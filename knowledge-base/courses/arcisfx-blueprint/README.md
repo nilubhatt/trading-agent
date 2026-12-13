@@ -25,11 +25,11 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 10 | Live Session 7 - Risk Management and Hedging | 1:02:06 | Read on screen ([notes](lessons/10-live-session-7-risk-management-and-hedging.md)); handout captured well; conflicts with hard stops |
 | 11 | Live Session 8(b) - Energies (NATGAS, Crude and Uranium) | ~1h | Read on screen ([notes](lessons/11-live-session-8b-energies.md)); handout mostly captured; key for UNG |
 | 12 | Live Session 9 - Personalities of Different Instruments | 37:46 | Read on screen ([notes](lessons/12-live-session-9-personalities-of-instruments.md)); handout mostly captured |
-| 13 | Live Session 10 - Putting it all Together | 53:04 | Locked |
-| 14 | Natural Gas Hedging Strategy | 8:06 | Locked |
-| 15 | Natural Gas Course Introduction | 2:16 | Locked |
-| 16 | Natural Gas Hedging Strategy - Max Profit/Min Risk | 14:49 | Locked |
-| 17 | Swing Trading Essentials - Beginner to Advanced | 44:36 | Locked |
+| 13 | Live Session 10 - Putting it all Together | 53:04 | Read on screen ([notes](lessons/13-live-session-10-putting-it-all-together.md)); handout mostly captured; key summary of his system |
+| 14 | Natural Gas Hedging Strategy | 8:06 | Read on screen ([notes](lessons/14-natural-gas-hedging-strategy.md)); charts only, speech not captured |
+| 15 | Natural Gas Course Introduction | 2:16 | Read on screen ([notes](lessons/15-natural-gas-course-introduction.md)); short intro, partial |
+| 16 | Natural Gas Hedging Strategy - Max Profit/Min Risk | 14:49 | Read on screen ([notes](lessons/16-natural-gas-hedging-max-profit-min-risk.md)); chart only, speech not captured |
+| 17 | Swing Trading Essentials - Beginner to Advanced | 44:36 | Read on screen ([notes](lessons/17-swing-trading-essentials.md)); script captured well (sections 1–4) |
 | 18 | Swing Trading 2nd Live Session Pre-Record | 20:29 | Locked |
 | 19 | Swing Trading Blueprint 2nd Live Session Pre-Record 3 | 27:19 | Locked |
 | 20 | Swing Trading Blueprint Pre-Record 4 - 2nd Session | 19:31 | Locked |
