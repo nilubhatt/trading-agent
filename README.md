@@ -9,14 +9,14 @@ Private repo. Paper trading only: the code refuses any Alpaca address except the
   own benchmarks, exits that let winners run, backtester with spread and fees, Alpaca paper
   broker, minute-by-minute live runner, multi-agent nightly review with a plain-code validator
   and signed settings (both versions), audit trail, daily report, knowledge base, AWS template
-  with a token-free GitHub sync, a secured TradingView webhook, 40 passing tests.
+  with a token-free GitHub sync, a secured TradingView webhook, a discipline auditor, 55 passing tests.
 - **Strategy:** only a **placeholder** (`orb_placeholder`, an opening-range breakout) that
   exists to prove the pipeline end to end. The real strategies will come from the ArcisFX
   Swing Trading Blueprint course, the Brooks Trading Course and the books, once they are read
   and written up in `knowledge-base/`. See [docs/ADDING_A_STRATEGY.md](docs/ADDING_A_STRATEGY.md).
 - **Not yet run on real market data.** The AWS end-of-day job saves Alpaca minute bars to
   `data/bars/1min/` every day, and the backtester and review use them from then on.
-- **Not deployed yet.** See [docs/SETUP.md](docs/SETUP.md).
+- **Deployed to AWS** (us-east-2) on December 13, 2026. Setup: [docs/SETUP.md](docs/SETUP.md).
 
 ## The rules it trades by
 
@@ -41,6 +41,15 @@ group, sized by the engine, checked by the risk gate and guardrails, managed by 
 stop, and recorded whether accepted or not. Setup and the exact alert message:
 [docs/SETUP.md](docs/SETUP.md#tradingview-alerts-optional).
 
+## Discipline auditor
+
+Plain-code checks for the habits that hurt traders: sizing up after losses, overtrading after a
+strong morning, entries on spike candles, cutting winners early, changing rules after one bad
+day, rules drifting one way, and manual overrides. It reports in the journal and the evening
+email, and it can hold back a proposed settings change. It can never loosen the risk gate.
+Manual `pause` and `resume` commands are logged as overrides. Details:
+[knowledge-base/discipline/README.md](knowledge-base/discipline/README.md).
+
 ## Two versions, one codebase
 
 | | Trading | Review agents | Validator | Report |
@@ -60,7 +69,8 @@ AI proposes, plain code decides ([docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)).
    one account-wide, each citing numbers from the facts table. A **critic**, who doesn't see the
    analyst's notes, approves or vetoes each. They are separate AI calls and can only write files.
 3. The **validator** (plain code) rejects anything off-limits, out of range or citing numbers
-   that aren't in the facts, honours vetoes, and backtests each change on that group's ETFs. A
+   that aren't in the facts, honours vetoes, lets the **discipline auditor** hold back changes
+   with too little live evidence or that keep pushing one setting the same way, and backtests each change on that group's ETFs. A
    change is kept only if it wins on held-back recent days and on both earlier halves without a
    worse drawdown.
 4. Accepted changes are signed and go live the next morning. The live runner ignores unsigned

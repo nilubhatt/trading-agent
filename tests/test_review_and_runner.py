@@ -17,10 +17,28 @@ from trading_agent.universe import UNIVERSE
 DAY = "2026-06-16"
 
 
-def _repo(tmp_path, days=12):
+def _trade(sym, day, i, pnl):
+    return {"symbol": sym, "side": "long", "qty": 10, "entry_ts": f"{day}T15:{10 + i:02d}:00+00:00",
+            "entry_price": 100.0, "exit_ts": f"{day}T15:{40 + i:02d}:00+00:00", "exit_price": 100.0 + pnl / 10,
+            "strategy": "orb_placeholder", "entry_reason": "test", "exit_reason": "trailing stop",
+            "gross_pnl": pnl + 1, "fees": 0.0, "spread_cost": 1.0, "net_pnl": pnl, "initial_risk_usd": 100.0,
+            "tags": {}}
+
+
+def _seed_live(files, n_days=6):
+    """Enough live paper history that the discipline auditor lets a change go on to the test."""
+    for k in range(n_days):
+        d = f"2026-06-{8 + k:02d}"
+        files.write(f"data/trades/{d}.json", json.dumps(
+            [_trade(sym, d, i, 50.0 if (i + k) % 2 else -40.0) for sym in UNIVERSE for i in range(2)]))
+
+
+def _repo(tmp_path, days=12, live=True):
     files = LocalFileStore(tmp_path)
     signing.write_signed(files, params.default_params(), "test", "defaults")
     data.save_days(generate(UNIVERSE, date(2026, 6, 1), days, bar_minutes=1, seed=5), tmp_path / "data/bars/1min")
+    if live:
+        _seed_live(files)
     files.write(f"data/trades/{DAY}.json", "[]")
     return files
 
@@ -200,3 +218,16 @@ def test_runner_ignores_tampered_settings_and_alerts(tmp_path):
     broker, res, day = _run_session(tmp_path, files)
     assert res["status"] == "finalized"
     assert "ALERT" in files.read(f"knowledge-base/journal/{day}.md")
+
+
+def test_manual_pause_stops_new_trades_and_shows_in_the_journal(tmp_path):
+    from trading_agent.review import discipline
+    files = LocalFileStore(tmp_path)
+    signing.write_signed(files, params.default_params(), "test", "defaults")
+    discipline.set_pause(files, True, "nil", "test pause", now=datetime(2026, 6, 4, 13, 0, tzinfo=timezone.utc))
+    broker, res, day = _run_session(tmp_path, files)
+    assert res["status"] == "finalized"
+    assert json.loads(files.read(f"data/trades/{day}.json")) == []
+    journal = files.read(f"knowledge-base/journal/{day}.md")
+    assert "## Discipline" in journal and "pause by nil" in journal
+    assert json.loads(files.read(f"review/discipline/{day}.json"))["overrides"]["count"] == 1

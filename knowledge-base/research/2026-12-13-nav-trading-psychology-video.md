@@ -72,4 +72,4 @@ system can still go wrong, through its AI parts and through Nil's own hands on i
 
 ## Status
 
-Research only. No code changed. Nil decides whether to build a discipline agent from the checks above.
+Built on December 13, 2026 after Nil said to build it. See `knowledge-base/discipline/README.md`. Not built yet: the written playbooks for named scenarios and the optional soft cap after a big day.

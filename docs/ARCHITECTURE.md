@@ -17,6 +17,7 @@ mistake or appetite for risk can reach the account. The rule that holds everythi
 | **Analyst** | AI | read the packet; write notes (`analysis.json`) | propose, trade, sign, edit files |
 | **Strategist** | AI | read packet + analysis; propose at most one change per group and one account-wide, each citing numbers from the facts table (`proposals.json`) | trade, sign, test its own idea, change code or guardrails |
 | **Critic** | AI | read packet + proposals (**not** the analysis); approve or veto each (`critiques.json`) | propose, trade, sign |
+| **Discipline auditor** (`review/discipline.py`) | plain code | report revenge sizing, overtrading after a strong morning, spike entries, cut winners and manual overrides; hold back a proposed change for thin evidence, no cooldown, or rule drift | accept a change, edit settings, touch the risk gate or guardrails |
 | **Validator** (Validate Lambda) | plain code | check rules, check every cited number against the facts table, honour any veto, backtest on held-back days, sign accepted settings, write the record | run any AI; place orders |
 | **Orchestrator / audit** (`review/orchestrator.py`, `review/audit.py`) | plain code | fix the order of steps; record each step's input hash, output and author under `audit/<day>/` | — |
 
@@ -27,12 +28,14 @@ same three files and the same validator judges them.
 ## The nightly loop
 
 ```
-16:10 ET  EndOfDay   bars, trades, journal -> facts.json + packet.md          (code)
+16:10 ET  EndOfDay   bars, trades, journal, discipline audit -> facts + packet (code)
 16:30 ET  Agents     analyst -> strategist -> critic, each a separate AI call (AI, propose only)
           Validator  starts when critiques.json lands in S3 (fallback 20:00)  (code)
             1. schema and rules: path is tunable, value in range, scope matches, one per scope
             2. evidence: every cited metric and trade exists in facts.json, numbers match
             3. critic: a veto, or a missing critique, rejects the proposal
+            3b. discipline: hold if under 20 live trades in scope, under 5 sessions since
+                the last change in scope, today-only evidence, or a 3rd same-way change
             4. test: baseline vs candidate on the group's own ETFs over the last 60 days.
                Must win on the held-back last 30% of days AND on both earlier halves, with
                drawdown no worse than 1.1x, and at least 20 trades in the earlier days
@@ -74,6 +77,10 @@ on all ETFs, on top of the accepted group changes.
   until a named person turns it on for a group or ETF (the review cannot), sized by the engine,
   checked by the gate, managed by the same exits. The webhook Lambda holds only its passphrase
   and can write only to `signals/tradingview/` in the bucket.
+- **Discipline auditor.** Holds a change made on too little live evidence, too soon after the
+  last change, or as one more small step the same way, so the review can't chase one bad day or
+  drift. It only holds; it never accepts or loosens anything. Manual overrides are logged and
+  compared with a replay of the day without them.
 - **Code changes need Nil.** No part of the running system can change code. A new strategy or a
   guardrail change takes effect only when Nil deploys it with `sam deploy`.
 
@@ -86,3 +93,6 @@ on all ETFs, on top of the accepted group changes.
 | Secrets | SSM Parameter Store SecureString, us-east-2 (see SETUP.md) |
 | Audit trail | `audit/<day>/<step>.json` |
 | Every test result | `knowledge-base/experiments/` and `review/outcomes/<day>.json` |
+| Discipline audits | `review/discipline/<day>.json`, plus a "Discipline" section in each journal |
+| Manual actions (overrides) | `data/overrides/<day>.jsonl` |
+| Manual pause switch | `control/pause.json` (read by the runner every minute) |

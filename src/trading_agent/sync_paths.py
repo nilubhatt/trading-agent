@@ -19,6 +19,8 @@ AWS_OWNED = [
     "knowledge-base/changelog.md",
     "knowledge-base/lessons.md",
     "review/outcomes/",
+    "review/discipline/",
+    "control/",
     "review/inbox/*/facts.json",
     "review/inbox/*/packet.md",
     "audit/",

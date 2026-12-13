@@ -10,7 +10,11 @@ in order:
    (``evidence.py``).
 4. Critic: a veto from the critic agent throws the proposal out. A missing critique counts as
    a veto.
-5. Test: backtest baseline vs candidate on the group's own instruments, with held-back recent
+5. Discipline: the discipline auditor (``discipline.gate``) may hold a change back for recency
+   bias (too little live evidence, too soon after the last change, today's trades only) or rule
+   drift (a third same-direction tweak in a row, or too big a cumulative move). It can only hold;
+   it never accepts a change or touches the risk gate.
+6. Test: backtest baseline vs candidate on the group's own instruments, with held-back recent
    days (``experiment.py``). Group changes are tested independently against the current
    settings (they touch different instruments). An account-wide change is tested last, on all
    instruments, on top of any accepted group changes.
@@ -29,7 +33,7 @@ from .. import params as params_mod
 from .. import signing
 from ..knowledge import journal
 from ..universe import GROUPS, UNIVERSE
-from . import audit, evidence, roles
+from . import audit, discipline, evidence, roles
 from .experiment import ExperimentResult, load_recent_bars, run_experiment
 
 WINDOW_DAYS = 60
@@ -104,6 +108,17 @@ def validate_day(files, day: str, bars=None, who: str = "validator") -> dict:
             r.update(status="rejected", stage="critic", reason=why)
             continue
         r["critic"] = crit["reasons"]
+        held = discipline.gate(files, day, p, facts, params)
+        if held:
+            r.update(status="held", stage="discipline", reason=held)
+            outcome.setdefault("discipline_holds", []).append(
+                {"path": p["path"], "proposed": p["proposed_value_json"], "reason": held})
+            journal.append_changelog(files, {
+                "day": day, "path": p["path"], "old": params_mod.get_path(params, p["path"]),
+                "new": p["proposed_value_json"], "decision": "held", "hypothesis": p["hypothesis"],
+                "reviewer": "strategist + critic agents, discipline auditor", "baseline": "not tested",
+                "candidate": "not tested", "decision_reason": held, "record": "none (held before testing)"})
+            continue
         r["old"] = params_mod.get_path(params, p["path"])
         r["new"] = value
         to_test.append((i, p, r, value))

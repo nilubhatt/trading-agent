@@ -75,18 +75,34 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     actions = list(engine.check_guard(acct.equity, now))
     for b in five:
         actions += engine.on_bar(b, acct.equity)
+    paused = _paused(files, state)
+    if paused:  # manual pause: no new entries; stops, exits and the end-of-day flatten still run
+        for a in [a for a in actions if isinstance(a, EnterAction)]:
+            engine.on_entry_cancelled(a.symbol)
+            engine.rejections.append({"ts": now.isoformat(), "symbol": a.symbol, "strategy": a.strategy,
+                                      "why": f"manual pause by {paused.get('who', '?')}"})
+        actions = [a for a in actions if not isinstance(a, EnterAction)]
     if five:
         state["last_bar_end"] = max(b.ts for b in five) + timedelta(minutes=BAR_MINUTES)
 
     _execute(actions, engine, broker, orders, state, now)
-    tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars)
+    tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars, paused)
     store.save(state)
     return {"status": "ok", "bars": len(five), "actions": len(actions), "tradingview": tv,
             "open": list(engine.open_trades), "equity": acct.equity}
 
 
+def _paused(files: FileStore, state: dict) -> dict | None:
+    try:
+        from ..review.discipline import pause_state
+        return pause_state(files)
+    except Exception as e:  # can't read the switch: keep trading as normal, but say so
+        _log(state, f"ERROR reading the pause switch: {e}")
+        return None
+
+
 def _tradingview(engine: Engine, broker: Broker, orders: dict, state: dict, files: FileStore,
-                 day: str, now: datetime, equity: float, minute_bars) -> int:
+                 day: str, now: datetime, equity: float, minute_bars, paused: dict | None = None) -> int:
     """Hand queued TradingView alerts to the engine and the risk gate, oldest first."""
     try:
         pending = tradingview.queued(files, day)
@@ -102,6 +118,9 @@ def _tradingview(engine: Engine, broker: Broker, orders: dict, state: dict, file
             tradingview.mark(files, rec, "expired", "too old by the time the runner saw it", now)
             continue
         sym = rec["symbol"]
+        if paused and rec["action"] != "exit":
+            tradingview.mark(files, rec, "refused", f"manual pause by {paused.get('who', '?')}", now)
+            continue
         price = last_close.get(sym) or engine.last_price.get(sym)
         side = None if rec["action"] == "exit" else Side(rec["action"])
         action, why = engine.external_signal(sym, side, rec.get("stop"), tradingview.STRATEGY,

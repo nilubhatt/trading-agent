@@ -155,6 +155,9 @@ def cmd_sign_params(a) -> int:
         params = params_mod.enable_by_human(params, path, False, a.who, date.today().isoformat())
     signing.write_signed(files, params, f"human:{a.who}", f"Settings v{params['version']} signed by {a.who}",
                          key=_signing_key(a))
+    from .review import discipline
+    discipline.log_override(files, "sign-params", a.who, f"signed settings v{params['version']}",
+                            {"approve": a.approve, "enable": a.enable or [], "disable": a.disable or []})
     where = f"s3://{a.bucket or 'STATE_BUCKET'}/repo/" if a.s3 else a.repo
     print(f"signed settings v{params['version']} as {a.who} and wrote them to {where}")
     return 0
@@ -184,7 +187,42 @@ def cmd_reset_halt(a) -> int:
     from .guardrails import RiskGuard
     RiskGuard(state["guard"]).reset_halt(a.equity, who=a.who)
     store.save(state)
+    try:
+        from .review import discipline
+        discipline.log_override(_store(a), "reset-halt", a.who, f"cleared the drawdown halt at equity {a.equity}")
+    except Exception as e:
+        print(f"halt cleared, but the override log could not be written: {e}")
+        return 0
     print("halt cleared")
+    return 0
+
+
+def cmd_pause(a) -> int:
+    from .review import discipline
+    files = _store(a)
+    if a.cmd == "pause":
+        discipline.set_pause(files, True, a.who, a.reason or "")
+        print("paused: no new trades until `trading-agent resume`; open trades keep their stops and still close by the end of the day")
+    else:
+        discipline.set_pause(files, False, a.who, a.reason or "")
+        print("resumed: new trades allowed again")
+    return 0
+
+
+def cmd_override(a) -> int:
+    from .review import discipline
+    rec = discipline.log_override(_store(a), a.kind, a.who, a.note or "",
+                                  {"symbol": a.symbol} if a.symbol else None)
+    print(f"logged {rec['kind']} by {rec['who']} for {rec['day']}")
+    return 0
+
+
+def cmd_discipline(a) -> int:
+    from .review import discipline
+    from .review.validator import current_params
+    files = _store(a)
+    audit = discipline.audit_day(files, a.day, current_params(files))
+    print("\n".join(discipline.summary_lines(audit)))
     return 0
 
 
@@ -252,7 +290,29 @@ def main(argv=None) -> int:
     h.add_argument("--state", default=str(REPO / ".state/runner.pkl"))
     h.add_argument("--s3", action="store_true")
     h.add_argument("--bucket")
+    h.add_argument("--repo", default=str(REPO))
     h.set_defaults(fn=cmd_reset_halt)
+
+    for name, text in (("pause", "HUMAN ONLY: stop new trades (exits and stops still run); logged as an override"),
+                       ("resume", "HUMAN ONLY: allow new trades again; logged as an override")):
+        x = sub.add_parser(name, help=text)
+        x.add_argument("--who", required=True)
+        x.add_argument("--reason", help="why, in a few words (shows in the evening report)")
+        where(x)
+        x.set_defaults(fn=cmd_pause)
+
+    o = sub.add_parser("override", help="HUMAN ONLY: log something done by hand, e.g. a trade closed in Alpaca")
+    o.add_argument("kind", choices=["manual-trade", "manual-close", "note"])
+    o.add_argument("--who", required=True)
+    o.add_argument("--note", help="what and why")
+    o.add_argument("--symbol")
+    where(o)
+    o.set_defaults(fn=cmd_override)
+
+    dc = sub.add_parser("discipline", help="run the discipline audit for a day")
+    dc.add_argument("--day", default=date.today().isoformat())
+    where(dc)
+    dc.set_defaults(fn=cmd_discipline)
 
     a = ap.parse_args(argv)
     return a.fn(a)

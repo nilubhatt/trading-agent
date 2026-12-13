@@ -91,6 +91,16 @@ def build(files: FileStore, day: str) -> dict:
                          f"({r.get('stage', '')}: {r.get('reason', '')}).")
         if outcome.get("accepted"):
             lines.append(f"- Live from the next session as settings v{outcome.get('params_version')}.")
+    lines += ["", "Discipline:"]
+    try:
+        from ..review import discipline
+        audit = json.loads(files.read(f"review/discipline/{day}.json") or "null")
+        if audit and "error" in audit:
+            lines.append(f"- The discipline audit failed: {audit['error']}")
+        else:
+            lines += discipline.summary_lines(audit, (outcome or {}).get("discipline_holds"))
+    except Exception as e:
+        lines.append(f"- The discipline audit could not be read: {type(e).__name__}")
     alerts = [l for l in journal_text.splitlines() if l.startswith("- ALERT")]
     if alerts:
         lines += ["", "Alerts:", *alerts]

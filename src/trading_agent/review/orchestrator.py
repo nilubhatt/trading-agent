@@ -17,7 +17,7 @@ from __future__ import annotations
 import json
 from typing import Callable
 
-from . import audit, roles
+from . import audit, discipline, roles
 from .experiment import load_recent_bars
 from .facts import build_facts
 from .packet import build_packet
@@ -35,6 +35,13 @@ def prepare(files, day: str, bars=None) -> dict:
     if bars is None:
         bars = load_recent_bars(files, WINDOW_DAYS)
     facts = build_facts(files, day, params, bars)
+    try:
+        audit_out = discipline.audit_day(files, day, params)
+        discipline.append_to_journal(files, day, audit_out)
+    except Exception as e:  # the review still runs; the report says the audit failed
+        audit_out = None
+        files.write(f"review/discipline/{day}.json", json.dumps({"day": day, "error": f"{type(e).__name__}: {e}"}) + "\n",
+                    f"Discipline audit failed {day}")
     packet = build_packet(files, day, params, facts)
     files.write(f"{inbox(day)}/facts.json", json.dumps(facts, indent=1) + "\n", f"Review facts {day}")
     files.write(f"{inbox(day)}/packet.md", packet, f"Review packet {day}")

@@ -178,7 +178,12 @@ trading-agent sign-params --s3 --who nil --approve groups.equity_index.strategie
 
 ## Stopping it
 
-- Pause: in the EventBridge Scheduler console, disable the schedules (or `sam delete`; the bucket
-  is kept).
+- Pause new trades for a while (logged as an override and shown in the evening email):
+  `trading-agent pause --s3 --who nil --reason "..."`, then `trading-agent resume --s3 --who nil`.
+  Open trades keep their stops and still close by the end of the day.
+- Something done by hand in Alpaca: log it with
+  `trading-agent override manual-close --s3 --who nil --symbol XLE --note "..."`.
+- Stop everything: in the EventBridge Scheduler console, disable the schedules (or `sam delete`;
+  the bucket is kept).
 - The 10% drawdown halt can only be cleared by a person:
   `trading-agent reset-halt --s3 --who <name> --equity <value> --confirm I-UNDERSTAND`.
