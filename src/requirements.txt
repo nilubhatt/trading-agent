@@ -1,0 +1,2 @@
+# Installed into the Lambda package by `sam build`. Only the API review uses it.
+anthropic

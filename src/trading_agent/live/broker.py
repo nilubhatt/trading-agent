@@ -1,0 +1,162 @@
+"""Broker adapters for live (paper) trading.
+
+``AlpacaPaperBroker`` talks to Alpaca's REST API with the standard library only. It is
+locked to the paper endpoint: it refuses to start if pointed anywhere else, so a real-money
+account cannot be traded by mistake (paper keys also do not work on the live endpoint).
+
+Each entry is sent as a one-triggers-other order: a market order plus a protective stop
+held *at the broker*. If our code stops running, every open position still has its stop.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import urllib.error
+import urllib.parse
+import urllib.request
+from dataclasses import dataclass
+from datetime import datetime
+from typing import Protocol
+
+from ..guardrails import ALPACA_PAPER_URL
+from ..models import Bar, Side
+
+ALPACA_DATA_URL = "https://data.alpaca.markets"
+
+
+@dataclass
+class Clock:
+    is_open: bool
+    timestamp: datetime
+    next_open: datetime
+    next_close: datetime
+
+
+@dataclass
+class Account:
+    equity: float
+    last_equity: float  # equity at the previous close
+    trading_blocked: bool
+
+
+@dataclass
+class OrderStatus:
+    id: str
+    status: str  # new, accepted, filled, partially_filled, canceled, rejected, expired, ...
+    filled_qty: int
+    filled_avg_price: float | None
+    filled_at: datetime | None
+    stop_leg_id: str | None = None
+
+
+class Broker(Protocol):
+    def clock(self) -> Clock: ...
+    def account(self) -> Account: ...
+    def positions(self) -> dict[str, int]: ...  # symbol -> signed qty
+    def submit_entry(self, symbol: str, side: Side, qty: int, stop_price: float, client_id: str) -> str: ...
+    def order(self, order_id: str) -> OrderStatus: ...
+    def replace_stop(self, stop_order_id: str, stop_price: float) -> None: ...
+    def cancel(self, order_id: str) -> None: ...
+    def close_position(self, symbol: str) -> str: ...
+    def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min") -> list[Bar]: ...
+
+
+def _ts(s: str | None) -> datetime | None:
+    if not s:
+        return None
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+class AlpacaPaperBroker:
+    def __init__(self, key_id: str | None = None, secret: str | None = None,
+                 base_url: str = ALPACA_PAPER_URL, data_feed: str = "iex"):
+        if base_url.rstrip("/") != ALPACA_PAPER_URL:
+            raise RuntimeError("Refusing to start: only Alpaca paper trading is allowed.")
+        self.base = ALPACA_PAPER_URL
+        self.key_id = key_id or os.environ["ALPACA_KEY_ID"]
+        self.secret = secret or os.environ["ALPACA_SECRET_KEY"]
+        self.feed = data_feed
+
+    # -- http ----------------------------------------------------------------------------------
+    def _req(self, method: str, url: str, body: dict | None = None):
+        data = json.dumps(body).encode() if body is not None else None
+        req = urllib.request.Request(url, data=data, method=method, headers={
+            "APCA-API-KEY-ID": self.key_id,
+            "APCA-API-SECRET-KEY": self.secret,
+            "Content-Type": "application/json",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                raw = r.read()
+                return json.loads(raw) if raw else None
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"Alpaca {method} {url} -> {e.code}: {e.read()[:300]!r}") from e
+
+    def _api(self, method: str, path: str, body: dict | None = None):
+        return self._req(method, f"{self.base}{path}", body)
+
+    # -- account -------------------------------------------------------------------------------
+    def clock(self) -> Clock:
+        c = self._api("GET", "/v2/clock")
+        return Clock(c["is_open"], _ts(c["timestamp"]), _ts(c["next_open"]), _ts(c["next_close"]))
+
+    def account(self) -> Account:
+        a = self._api("GET", "/v2/account")
+        return Account(float(a["equity"]), float(a["last_equity"]), bool(a.get("trading_blocked")))
+
+    def positions(self) -> dict[str, int]:
+        return {p["symbol"]: int(float(p["qty"])) for p in self._api("GET", "/v2/positions")}
+
+    # -- orders --------------------------------------------------------------------------------
+    def submit_entry(self, symbol: str, side: Side, qty: int, stop_price: float, client_id: str) -> str:
+        o = self._api("POST", "/v2/orders", {
+            "symbol": symbol, "qty": str(qty),
+            "side": "buy" if side is Side.LONG else "sell",
+            "type": "market", "time_in_force": "day",
+            "order_class": "oto", "stop_loss": {"stop_price": f"{stop_price:.2f}"},
+            "client_order_id": client_id,
+        })
+        return o["id"]
+
+    def order(self, order_id: str) -> OrderStatus:
+        o = self._api("GET", f"/v2/orders/{order_id}?nested=true")
+        legs = o.get("legs") or []
+        return OrderStatus(
+            id=o["id"], status=o["status"], filled_qty=int(float(o.get("filled_qty") or 0)),
+            filled_avg_price=float(o["filled_avg_price"]) if o.get("filled_avg_price") else None,
+            filled_at=_ts(o.get("filled_at")),
+            stop_leg_id=legs[0]["id"] if legs else None,
+        )
+
+    def replace_stop(self, stop_order_id: str, stop_price: float) -> None:
+        self._api("PATCH", f"/v2/orders/{stop_order_id}", {"stop_price": f"{stop_price:.2f}"})
+
+    def cancel(self, order_id: str) -> None:
+        try:
+            self._api("DELETE", f"/v2/orders/{order_id}")
+        except RuntimeError as e:
+            if "422" not in str(e):  # already filled or cancelled
+                raise
+
+    def close_position(self, symbol: str) -> str:
+        o = self._api("DELETE", f"/v2/positions/{symbol}")
+        return o["id"]
+
+    # -- market data ---------------------------------------------------------------------------
+    def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min") -> list[Bar]:
+        out: list[Bar] = []
+        token = None
+        while True:
+            q = {"symbols": ",".join(symbols), "timeframe": timeframe, "start": start.isoformat(),
+                 "end": end.isoformat(), "feed": self.feed, "limit": "10000", "adjustment": "raw"}
+            if token:
+                q["page_token"] = token
+            r = self._req("GET", f"{ALPACA_DATA_URL}/v2/stocks/bars?{urllib.parse.urlencode(q)}")
+            for sym, rows in (r.get("bars") or {}).items():
+                for b in rows:
+                    out.append(Bar(_ts(b["t"]), sym, b["o"], b["h"], b["l"], b["c"], b.get("v", 0)))
+            token = r.get("next_page_token")
+            if not token:
+                break
+        return sorted(out, key=lambda b: (b.ts, b.symbol))

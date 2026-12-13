@@ -1,0 +1,24 @@
+[project]
+name = "trading-agent"
+version = "0.1.0"
+description = "Self-improving intraday ETF paper-trading agent (Alpaca paper)"
+requires-python = ">=3.12"
+dependencies = []  # the trading core is standard library only
+
+[project.optional-dependencies]
+api-review = ["anthropic"]
+dev = ["pytest"]
+
+[project.scripts]
+trading-agent = "trading_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,52 @@
+from datetime import time
+
+from trading_agent import guardrails, params
+from trading_agent.guardrails import RiskGuard
+
+
+def test_guardrail_values_are_pinned():
+    # Changing any of these is a human decision. If this test fails, someone edited a guardrail.
+    assert guardrails.DAILY_LOSS_LIMIT_PCT == 0.01
+    assert guardrails.MAX_DRAWDOWN_PCT == 0.10
+    assert guardrails.FLATTEN_BY_ET == time(15, 55)
+    assert guardrails.ALPACA_PAPER_URL == "https://paper-api.alpaca.markets"
+
+
+def test_guardrails_are_not_tunable():
+    for path in params.allowed_paths():
+        low = path.lower()
+        assert "loss_limit" not in low and "drawdown" not in low and "flatten" not in low and "url" not in low
+
+
+def test_daily_loss_halt():
+    g = RiskGuard.fresh(100_000)
+    g.start_day("2026-12-14", 100_000)
+    assert not g.update(99_100)
+    assert g.update(98_999)  # down more than 1%
+    assert g.state.day_halted and not g.state.halted
+    ok, _ = g.can_open(99_500, 0, 100)
+    assert not ok
+    g.start_day("2026-12-15", 98_999)
+    assert not g.state.day_halted
+
+
+def test_drawdown_halt_is_permanent_until_reset():
+    g = RiskGuard.fresh(100_000)
+    g.start_day("d1", 100_000)
+    g.update(110_000)
+    g.start_day("d2", 104_000)
+    g.update(99_000)  # 10% below the 110k high
+    assert g.state.halted
+    g.start_day("d3", 99_000)
+    assert g.must_flatten
+    g.reset_halt(99_000, who="test")
+    assert not g.state.halted
+
+
+def test_worst_case_check_blocks_entry_that_could_breach_limit():
+    g = RiskGuard.fresh(100_000)
+    g.start_day("d", 100_000)
+    ok, _ = g.can_open(99_200, open_risk_usd=200, new_risk_usd=100)  # -800 -200 -100 = -1100
+    assert not ok
+    ok, _ = g.can_open(99_800, open_risk_usd=200, new_risk_usd=100)
+    assert ok

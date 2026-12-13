@@ -1,0 +1,67 @@
+"""The strategy interface.
+
+A strategy only decides *when* and *which way* to trade and where the initial stop goes.
+It never sizes positions, never touches the broker and cannot override the guardrails:
+the engine does all of that. This keeps every strategy small, testable, and safe to add
+straight from course notes.
+"""
+
+from __future__ import annotations
+
+from abc import ABC, abstractmethod
+from dataclasses import dataclass
+from datetime import datetime
+
+from ..models import Bar, OpenTrade, Signal
+from ..params import ParamSpec
+
+
+@dataclass
+class BarContext:
+    symbol: str
+    bar: Bar
+    day_bars: list[Bar]  # today's bars so far, including ``bar``
+    atr: float
+    vwap: float | None
+    minutes_since_open: float
+    entries_allowed: bool  # False after the no-new-entries time
+
+    @property
+    def ts(self) -> datetime:
+        return self.bar.ts
+
+
+class Strategy(ABC):
+    #: Unique id, used in params.json and the knowledge base folder name.
+    name: str = ""
+    #: One line in plain words. Shown in reports and review packets.
+    summary: str = ""
+    #: Where the idea comes from (course lesson, book chapter, research note).
+    source: str = ""
+    #: Parameters the nightly review may tune, with their allowed ranges.
+    param_space: dict[str, ParamSpec] = {}
+    enabled_by_default: bool = False
+
+    def __init__(self, params: dict, symbol: str):
+        self.p = {k: s.default for k, s in self.param_space.items()}
+        self.p.update(params or {})
+        self.symbol = symbol
+
+    def start_day(self) -> None:
+        """Called before the first bar of each session."""
+
+    @abstractmethod
+    def on_bar(self, ctx: BarContext) -> Signal | None:
+        """Called on every bar of the session (so the strategy can keep its own state).
+
+        Return a Signal only when ``ctx.entries_allowed`` is True; otherwise return None.
+        ``entries_allowed`` is False while a trade is already open on this symbol, after the
+        no-new-entries time, or when a limit has been reached.
+        """
+
+    def on_trade_opened(self, trade: OpenTrade) -> None:
+        """Called when the broker confirms an entry from this strategy."""
+
+    def setup_valid(self, trade: OpenTrade, ctx: BarContext) -> bool:
+        """Return False to close an open trade because the setup no longer holds."""
+        return True

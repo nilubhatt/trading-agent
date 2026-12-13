@@ -1,0 +1,122 @@
+"""Hard risk limits.
+
+These values were agreed with Nil and are **not** tunable. The nightly AI review can only
+change values listed in ``params.PARAM_SPACE``; anything here is outside that list, and
+``review.apply`` refuses any proposal that mentions it. A unit test pins these numbers so
+an accidental edit fails CI.
+
+Changing a guardrail is a human decision: edit this file in a reviewed commit.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from datetime import time
+
+# Stop opening trades and flatten for the rest of the day once the day's loss
+# (realized + open) reaches 1% of the account value at the start of the day.
+DAILY_LOSS_LIMIT_PCT = 0.01
+
+# Stop trading entirely once the account falls 10% below its highest value.
+# Only a human can clear this (``trading-agent reset-halt``).
+MAX_DRAWDOWN_PCT = 0.10
+
+# Flat by the close: every position is closed by this time (US/Eastern). No overnight risk.
+FLATTEN_BY_ET = time(15, 55)
+
+# Paper trading only. The live broker refuses any other endpoint.
+ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
+
+LOCKED_NAMES = frozenset(
+    {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL"}
+)
+
+
+@dataclass
+class GuardState:
+    """Persisted between runs (state store in live, in memory in backtests)."""
+
+    high_water_mark: float
+    day: str | None = None
+    day_start_equity: float | None = None
+    day_halted: bool = False
+    day_halt_reason: str = ""
+    halted: bool = False  # permanent until a human resets it
+    halt_reason: str = ""
+    events: list = field(default_factory=list)
+
+
+class RiskGuard:
+    """Enforces the guardrails. Pure logic, no I/O."""
+
+    def __init__(self, state: GuardState):
+        self.state = state
+
+    @classmethod
+    def fresh(cls, equity: float) -> "RiskGuard":
+        return cls(GuardState(high_water_mark=equity))
+
+    # -- day lifecycle ---------------------------------------------------------------------
+    def start_day(self, day: str, equity: float) -> None:
+        if self.state.day == day:
+            return
+        self.state.day = day
+        self.state.day_start_equity = equity
+        self.state.day_halted = False
+        self.state.day_halt_reason = ""
+
+    # -- checks ----------------------------------------------------------------------------
+    @property
+    def daily_loss_limit_usd(self) -> float:
+        assert self.state.day_start_equity is not None, "start_day() not called"
+        return self.state.day_start_equity * DAILY_LOSS_LIMIT_PCT
+
+    def day_pnl(self, equity: float) -> float:
+        assert self.state.day_start_equity is not None, "start_day() not called"
+        return equity - self.state.day_start_equity
+
+    def update(self, equity: float, ts_label: str = "") -> bool:
+        """Feed the latest account value. Returns True if trading must stop now (flatten)."""
+        if equity > self.state.high_water_mark:
+            self.state.high_water_mark = equity
+        if not self.state.halted and equity <= self.state.high_water_mark * (1 - MAX_DRAWDOWN_PCT):
+            self.state.halted = True
+            self.state.halt_reason = (
+                f"Account {equity:,.2f} is {MAX_DRAWDOWN_PCT:.0%} below its high "
+                f"{self.state.high_water_mark:,.2f}. Trading stopped until a person resets it."
+            )
+            self.state.events.append({"ts": ts_label, "event": "max_drawdown_halt", "equity": equity})
+        if (
+            self.state.day_start_equity is not None
+            and not self.state.day_halted
+            and self.day_pnl(equity) <= -self.daily_loss_limit_usd
+        ):
+            self.state.day_halted = True
+            self.state.day_halt_reason = (
+                f"Day loss {self.day_pnl(equity):,.2f} reached the 1% limit "
+                f"({self.daily_loss_limit_usd:,.2f}). No more trades today."
+            )
+            self.state.events.append({"ts": ts_label, "event": "daily_loss_halt", "equity": equity})
+        return self.must_flatten
+
+    @property
+    def must_flatten(self) -> bool:
+        return self.state.halted or self.state.day_halted
+
+    def can_open(self, equity: float, open_risk_usd: float, new_risk_usd: float) -> tuple[bool, str]:
+        """A new trade is allowed only if hitting every stop at once would stay inside the day limit."""
+        if self.state.halted:
+            return False, "halted (max drawdown)"
+        if self.state.day_halted:
+            return False, "halted for the day (daily loss)"
+        worst_case = self.day_pnl(equity) - open_risk_usd - new_risk_usd
+        if worst_case <= -self.daily_loss_limit_usd:
+            return False, "worst case of open stops would breach the daily loss limit"
+        return True, ""
+
+    def reset_halt(self, equity: float, who: str) -> None:
+        """Human-only. Clears the drawdown halt and restarts the high-water mark from today."""
+        self.state.halted = False
+        self.state.halt_reason = ""
+        self.state.high_water_mark = equity
+        self.state.events.append({"event": "halt_reset", "by": who, "equity": equity})

@@ -1,0 +1,127 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Self-improving ETF paper-trading agent (Alpaca PAPER only). Trades every minute during
+  market hours, writes the day to the GitHub repo after the close, and (in "api" review
+  mode) runs the nightly Claude review and emails the report.
+
+Parameters:
+  GitHubRepo:
+    Type: String
+    Default: nilubhatt/trading-agent
+  ReviewMode:
+    Type: String
+    AllowedValues: [api, channel]
+    Default: channel
+    Description: "api = review runs here with a Claude API key; channel = review runs in the Duet channel"
+  ReportTo:
+    Type: String
+    Default: ""
+    Description: Email address for the daily report (api mode). Must be verified in SES.
+  SecretPrefix:
+    Type: String
+    Default: trading-agent
+
+Conditions:
+  ApiReview: !Equals [!Ref ReviewMode, api]
+
+Globals:
+  Function:
+    Runtime: python3.13
+    CodeUri: ../src
+    MemorySize: 512
+    Architectures: [arm64]
+    Environment:
+      Variables:
+        GITHUB_REPO: !Ref GitHubRepo
+        STATE_BUCKET: !Ref StateBucket
+        ALPACA_SECRET_ID: !Sub "${SecretPrefix}/alpaca"
+        GITHUB_SECRET_ID: !Sub "${SecretPrefix}/github"
+        ANTHROPIC_SECRET_ID: !Sub "${SecretPrefix}/anthropic"
+        REPORT_TO: !Ref ReportTo
+
+Resources:
+  StateBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      VersioningConfiguration: {Status: Enabled}
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: {SSEAlgorithm: AES256}
+
+  TickFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.tick_handler
+      Timeout: 55
+      ReservedConcurrentExecutions: 1   # never two ticks at once
+      Policies:
+        - S3CrudPolicy: {BucketName: !Ref StateBucket}
+        - Statement:
+            - Effect: Allow
+              Action: secretsmanager:GetSecretValue
+              Resource:
+                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/alpaca-*"
+                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/github-*"
+      Events:
+        EveryMinuteMarketHours:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(* 9-15 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+            RetryPolicy: {MaximumRetryAttempts: 0}
+
+  EndOfDayFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.end_of_day_handler
+      Timeout: 300
+      Policies:
+        - S3CrudPolicy: {BucketName: !Ref StateBucket}
+        - Statement:
+            - Effect: Allow
+              Action: secretsmanager:GetSecretValue
+              Resource:
+                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/alpaca-*"
+                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/github-*"
+      Events:
+        AfterClose:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(10 16 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+
+  ReviewFunction:
+    Type: AWS::Serverless::Function
+    Condition: ApiReview
+    Properties:
+      Handler: trading_agent.aws_handlers.review_handler
+      Timeout: 900
+      MemorySize: 1024
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: secretsmanager:GetSecretValue
+              Resource:
+                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/github-*"
+                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/anthropic-*"
+            - Effect: Allow
+              Action: ses:SendEmail
+              Resource: "*"
+      Events:
+        NightlyReview:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(30 16 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+
+Outputs:
+  StateBucketName:
+    Value: !Ref StateBucket
+  ReviewMode:
+    Value: !Ref ReviewMode

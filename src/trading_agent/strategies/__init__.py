@@ -1,0 +1,11 @@
+"""Strategies. Importing this package registers every strategy module listed below.
+
+To add a strategy: create a module here, subclass ``Strategy``, decorate it with
+``@register``, and import it below. See docs/ADDING_A_STRATEGY.md.
+"""
+
+from . import registry  # noqa: F401
+from .base import BarContext, Strategy  # noqa: F401
+
+# --- strategy modules (import = register) ---
+from . import orb_placeholder  # noqa: F401,E402
