@@ -70,13 +70,17 @@ def _ts(s: str | None) -> datetime | None:
 
 class AlpacaPaperBroker:
     def __init__(self, key_id: str | None = None, secret: str | None = None,
-                 base_url: str = ALPACA_PAPER_URL, data_feed: str = "iex"):
+                 base_url: str = ALPACA_PAPER_URL, data_feed: str | None = None):
         if base_url.rstrip("/") != ALPACA_PAPER_URL:
             raise RuntimeError("Refusing to start: only Alpaca paper trading is allowed.")
         self.base = ALPACA_PAPER_URL
         self.key_id = key_id or os.environ["ALPACA_KEY_ID"]
         self.secret = secret or os.environ["ALPACA_SECRET_KEY"]
-        self.feed = data_feed
+        # "sip" = full consolidated feed (needs Alpaca Algo Trader Plus); "iex" = free, IEX only.
+        feed = (data_feed or os.environ.get("ALPACA_DATA_FEED") or "sip").strip().lower()
+        if feed not in ("sip", "iex"):
+            raise RuntimeError(f"Unknown Alpaca data feed {feed!r}; use 'sip' or 'iex'.")
+        self.feed = feed
 
     # -- http ----------------------------------------------------------------------------------
     def _req(self, method: str, url: str, body: dict | None = None):

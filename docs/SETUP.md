@@ -42,6 +42,10 @@ review agents never hold Alpaca keys and the trading functions never hold the Cl
 
 The code only ever talks to `paper-api.alpaca.markets` and refuses anything else.
 
+Market data comes from Alpaca's **SIP** feed (all US exchanges), which needs the Algo Trader Plus
+data plan. On the free plan, deploy with `--parameter-overrides DataFeed=iex` to use the IEX-only
+feed. The feed is a deploy setting, not part of the signed settings, so changing it needs no re-sign.
+
 ## 2. GitHub: no token needed
 
 AWS never pulls from or pushes to GitHub, and no GitHub token is stored anywhere.

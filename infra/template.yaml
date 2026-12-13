@@ -18,6 +18,11 @@ Parameters:
     Description: >-
       The same repo as GitHub now names it in its sign-in token: owner@ownerId/name@repoId.
       GitHub sends this form for this repo, so the sync role accepts it as well as owner/name.
+  DataFeed:
+    Type: String
+    AllowedValues: [sip, iex]
+    Default: sip
+    Description: "Alpaca market data feed: sip = full consolidated feed (Algo Trader Plus), iex = free IEX-only feed"
   ReviewMode:
     Type: String
     AllowedValues: [api, channel]
@@ -76,6 +81,7 @@ Globals:
         STATE_BUCKET: !Sub "trading-agent-${AWS::AccountId}-state"
         REVIEW_MODE: !Ref ReviewMode
         REPORT_TO: !Ref ReportTo
+        ALPACA_DATA_FEED: !Ref DataFeed
 
 Resources:
   StateBucket:
