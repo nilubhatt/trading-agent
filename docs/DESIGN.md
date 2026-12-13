@@ -21,10 +21,11 @@ even if AWS stops. Moving the stop is a PATCH; exits cancel the stop and close t
 
 ## Sizing and stops
 `qty = risk_per_trade / (stop distance + round-trip cost per share)`, capped by
-`max_notional_per_trade`. Once open profit reaches `trail_activation_usd`, the stop jumps to lock
-`lock_in_usd`, then trails the best price by `trail_atr_mult × ATR`. A strategy can end a trade
-early with `setup_valid()`. Lock-in defaults to $75 rather than $100 so the first small wiggle
-after +$100 doesn't close a trade that is still working; Nil can change it.
+`max_notional_per_trade`. Exits cap the risk and let winners run, with no profit target: at
++`breakeven_trigger_usd` the stop moves to breakeven plus costs and a buffer, from
++`trail_start_usd` it trails by `trail_method` (default: below the last few bars' swing low), and
+past +`giveback_from_usd` it keeps at least `1 - max_giveback_pct` of the best profit. A strategy
+can end a trade early with `setup_valid()`. Full detail: `knowledge-base/trade-management/exits.md`.
 
 ## Guardrails
 `RiskGuard` checks before every entry that worst-case loss of open trades plus the new one can't

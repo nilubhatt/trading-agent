@@ -56,9 +56,16 @@ class ParamSpec:
 
 RISK_PARAM_SPACE: dict[str, ParamSpec] = {
     "risk_per_trade_usd": ParamSpec(100, 50, 150, help="Loss if the initial stop is hit, costs included."),
-    "trail_activation_usd": ParamSpec(100, 60, 300, help="Open profit at which the stop jumps to lock in a gain."),
-    "lock_in_usd": ParamSpec(75, 0, 200, help="Profit the stop locks in once activated. Must stay below activation."),
-    "trail_atr_mult": ParamSpec(1.0, 0.3, 4.0, help="After activation the stop trails the best price by this many ATRs."),
+    "breakeven_trigger_usd": ParamSpec(100, 40, 300, help="Open profit at which the stop moves to breakeven plus costs and a buffer."),
+    "breakeven_buffer_usd": ParamSpec(10, 0, 60, help="Net profit the breakeven stop guarantees, after costs."),
+    "trail_start_usd": ParamSpec(100, 40, 400, help="Open profit at which the trailing stop starts. Not below the breakeven trigger."),
+    "trail_method": ParamSpec("swing", choices=("swing", "atr", "wider", "tighter"),
+                              help="swing = below recent swing lows; atr = ATRs behind the best price; wider/tighter = the looser/closer of the two."),
+    "trail_atr_mult": ParamSpec(2.0, 0.5, 5.0, help="ATR trail distance behind the best price."),
+    "swing_lookback_bars": ParamSpec(3, 2, 12, help="Bars (5-minute) that define the recent swing low/high for the swing trail."),
+    "swing_buffer_atr": ParamSpec(0.2, 0.0, 1.5, help="Extra room below the swing low (above the swing high), in ATRs."),
+    "giveback_from_usd": ParamSpec(300, 150, 2000, help="Open profit after which the giveback cap applies."),
+    "max_giveback_pct": ParamSpec(0.5, 0.2, 0.9, help="Most of the best open profit a big winner may give back."),
     "max_notional_per_trade": ParamSpec(50_000, 5_000, 100_000, help="Cap on dollars in one position."),
     "max_concurrent_positions": ParamSpec(3, 1, 6),
     "max_trades_per_day": ParamSpec(12, 1, 30),
@@ -141,8 +148,8 @@ def validate(params: dict) -> None:
             raise ValueError(f"unknown risk parameter '{k}'")
         RISK_PARAM_SPACE[k].validate(v)
     r = params.get("risk", {})
-    if r.get("lock_in_usd", 0) >= r.get("trail_activation_usd", 1):
-        raise ValueError("lock_in_usd must be below trail_activation_usd")
+    if r.get("trail_start_usd", 0) < r.get("breakeven_trigger_usd", 0):
+        raise ValueError("trail_start_usd must not be below breakeven_trigger_usd")
     for name, cfg in params.get("strategies", {}).items():
         cls = registry.get(name)
         for k, v in cfg.get("params", {}).items():

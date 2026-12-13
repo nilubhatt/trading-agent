@@ -65,6 +65,8 @@ def build_packet(files: FileStore, day: str, params: dict, recent_days: int = 5)
         _tail(files.read("knowledge-base/lessons.md"), 6000),
         "## Recent changes (change log)",
         _tail(files.read("knowledge-base/changelog.md"), 6000),
+        "## How exits work (trade management)",
+        _tail(files.read("knowledge-base/trade-management/exits.md"), 5000),
         "## Strategy notes",
     ]
     for name, cfg in params["strategies"].items():

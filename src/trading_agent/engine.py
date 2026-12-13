@@ -9,7 +9,7 @@ Order of checks on each bar
 ---------------------------
 1. Indicators update (ATR, VWAP, today's bars).
 2. Open trade on this symbol: flatten if it is the close; exit if the strategy says the
-   setup is gone; otherwise move the stop if the lock-in / trail rule says so.
+   setup is gone; otherwise move the stop if the breakeven / trail rule says so.
 3. No open trade: ask the symbol's strategies for a signal; size it to the risk budget;
    reject it if the stop is too tight, a limit is hit, or the guardrails say no.
 """
@@ -147,10 +147,10 @@ class Engine:
         strat = self._strategy(trade)
         if strat is not None and not strat.setup_valid(trade, ctx):
             return [ExitAction(trade.symbol, "setup no longer valid")]
-        new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, self.risk)
+        new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, self.risk, ctx.day_bars)
         if new_stop is not None:
             trade.stop_price = new_stop
-            return [MoveStopAction(trade.symbol, new_stop, "lock in / trail")]
+            return [MoveStopAction(trade.symbol, new_stop, "breakeven / trail")]
         return []
 
     def _size_signal(self, sig, bar: Bar, atr: float, equity: float) -> EnterAction | None:

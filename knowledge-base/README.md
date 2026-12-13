@@ -22,3 +22,4 @@ Rules for writing here
 - Course and book notes are summaries in our own words, organised by setup and rule. This
   repository is private because those notes come from paid material.
 - Nothing here can change the guardrails. Those live in code (`src/trading_agent/guardrails.py`).
+- `trade-management/`: how trades are exited (stops, breakeven, trailing).

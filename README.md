@@ -23,7 +23,7 @@ Private repo. Paper trading only: the code refuses any Alpaca address except the
 | Universe | SPY, QQQ, IWM, XLK, XLF, XLE, UNG, GLD | Nil |
 | Style | Intraday, long or short, flat by 15:55 ET | Nil |
 | Risk per trade | ~$100 (size = risk / (stop distance + costs)), so UNG gets fewer dollars | review, within $50–150 |
-| Winners | at +$100 the stop moves to lock in a gain ($75 by default), then trails by ATR while the setup holds | review, within ranges |
+| Winners | no profit cap: once up $100 the stop moves to breakeven plus $10, then trails below recent swing lows so a trade stays in while the move holds; big winners keep at least half their best profit ([details](knowledge-base/trade-management/exits.md)) | review, within ranges |
 | Daily loss stop | stop trading for the day after −1% of the account | **nobody (hard-coded)** |
 | Drawdown stop | stop entirely after −10% from the high; only a person can restart | **nobody (hard-coded)** |
 | Benchmark | beat SPY buy-and-hold; stretch goal $10–15k a month | Nil |

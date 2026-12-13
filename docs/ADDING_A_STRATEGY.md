@@ -42,7 +42,7 @@ The real strategies will come from the course and book notes. Each becomes one s
 5. **Add a test** in `tests/` for its entry and exit rules on hand-made bars.
 
 What a strategy cannot do, by design: size positions, place orders, move stops past the
-lock-in/trail rule, trade after 15:55 ET, or touch the guardrails. The engine owns all of that,
+breakeven/trail rules, trade after 15:55 ET, or touch the guardrails. The engine owns all of that,
 so a new strategy cannot break the risk rules.
 
 Swing setups (multi-day) do not fit "flat by the close" as written; adapting them (for

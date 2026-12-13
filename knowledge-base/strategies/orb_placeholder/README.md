@@ -13,7 +13,7 @@ we intend to trade. Real strategies will come from the course and book notes in
   VWAP and shorts only below.
 - Initial stop `stop_atr_mult` ATRs from the signal bar's close (default 1.5), sized so a
   hit loses about $100 after spread and fees.
-- Exits: the stop; the lock-in and trailing stop after +$100; price closing back inside the
+- Exits: the stop; the breakeven and trailing stop (see ../../trade-management/exits.md); price closing back inside the
   range (setup no longer valid); 15:55 ET flatten.
 - At most `max_trades_per_symbol` trades per ETF per day (default 1).
 
