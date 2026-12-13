@@ -98,6 +98,11 @@ re-running `sam deploy` with the other value; nothing else changes.
 3. Sign the starting settings, so the runner trades them (it refuses unsigned settings and
    falls back to the built-in defaults with an alert):
 
+   If the run fails with "Not authorized to perform sts:AssumeRoleWithWebIdentity", GitHub is
+   naming the repo in a form the role doesn't list. AWS CloudTrail (event AssumeRoleWithWebIdentity)
+   shows the name it sent; set the stack parameter `GitHubRepoWithIds` to the part between
+   `repo:` and `:ref:` and redeploy. For this repo it is `nilubhatt@5972273/trading-agent@1494581691`.
+
    ```
    pip install -e '.[aws]'
    trading-agent sign-params --s3 --who nil --params config/params.json

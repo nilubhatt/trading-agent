@@ -12,6 +12,12 @@ Parameters:
     Type: String
     Default: nilubhatt/trading-agent
     Description: owner/name of the private repo. Only its main branch may use the sync role.
+  GitHubRepoWithIds:
+    Type: String
+    Default: nilubhatt@5972273/trading-agent@1494581691
+    Description: >-
+      The same repo as GitHub now names it in its sign-in token: owner@ownerId/name@repoId.
+      GitHub sends this form for this repo, so the sync role accepts it as well as owner/name.
   ReviewMode:
     Type: String
     AllowedValues: [api, channel]
@@ -300,7 +306,9 @@ Resources:
             Condition:
               StringEquals:
                 "token.actions.githubusercontent.com:aud": sts.amazonaws.com
-                "token.actions.githubusercontent.com:sub": !Sub "repo:${GitHubRepo}:ref:refs/heads/main"
+                "token.actions.githubusercontent.com:sub":
+                  - !Sub "repo:${GitHubRepo}:ref:refs/heads/main"
+                  - !Sub "repo:${GitHubRepoWithIds}:ref:refs/heads/main"
       Policies:
         - PolicyName: repo-folder-only
           PolicyDocument:
