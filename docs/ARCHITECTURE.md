@@ -12,6 +12,7 @@ mistake or appetite for risk can reach the account. The rule that holds everythi
 | **Execution** (`live/runner.py`, Tick Lambda, every minute) | plain code | trade the strategies that are enabled **and approved**, with signed settings, through the risk gate | read anything an AI wrote except signed settings; change settings |
 | **Risk gate** (`risk_gate.py`) | plain code | check every order and stop move at the broker boundary; refuse and log | be changed by settings or by any AI |
 | **Guardrails** (`guardrails.py`) | plain code, constants | 1% daily loss stop, 10% drawdown halt, hard caps | be changed by anything but a code change Nil deploys |
+| **TradingView webhook** (`tradingview.py`, its own Lambda with a public HTTPS address) | plain code | check the sender's address and passphrase, check the alert's shape and ETF, record it, queue it | trade, size, or skip the gate: the runner turns queued alerts into orders through the engine and the risk gate, only where a person has turned TradingView alerts on |
 | **Prepare** (EndOfDay Lambda) | plain code | write the day's facts table and the review packet | — |
 | **Analyst** | AI | read the packet; write notes (`analysis.json`) | propose, trade, sign, edit files |
 | **Strategist** | AI | read packet + analysis; propose at most one change per group and one account-wide, each citing numbers from the facts table (`proposals.json`) | trade, sign, test its own idea, change code or guardrails |
@@ -69,6 +70,10 @@ on all ETFs, on top of the accepted group changes.
   functions get Alpaca and the signing key; the review agents get only the Claude key; the
   validator gets only the signing key. The GitHub sync role can touch `repo/` in the bucket and
   nothing else.
+- **Outside signals get no shortcut.** A TradingView alert is a strategy slot like any other: off
+  until a named person turns it on for a group or ETF (the review cannot), sized by the engine,
+  checked by the gate, managed by the same exits. The webhook Lambda holds only its passphrase
+  and can write only to `signals/tradingview/` in the bucket.
 - **Code changes need Nil.** No part of the running system can change code. A new strategy or a
   guardrail change takes effect only when Nil deploys it with `sam deploy`.
 

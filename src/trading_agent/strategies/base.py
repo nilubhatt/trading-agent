@@ -41,6 +41,9 @@ class Strategy(ABC):
     #: Parameters the nightly review may tune, with their allowed ranges.
     param_space: dict[str, ParamSpec] = {}
     enabled_by_default: bool = False
+    #: True when only a named person may turn it on (the nightly review may still tune its
+    #: settings). Used for strategies the validator cannot backtest, such as TradingView alerts.
+    human_only: bool = False
 
     def __init__(self, params: dict, symbol: str):
         self.p = {k: s.default for k, s in self.param_space.items()}

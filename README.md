@@ -9,7 +9,7 @@ Private repo. Paper trading only: the code refuses any Alpaca address except the
   own benchmarks, exits that let winners run, backtester with spread and fees, Alpaca paper
   broker, minute-by-minute live runner, multi-agent nightly review with a plain-code validator
   and signed settings (both versions), audit trail, daily report, knowledge base, AWS template
-  with a token-free GitHub sync, 33 passing tests.
+  with a token-free GitHub sync, a secured TradingView webhook, 40 passing tests.
 - **Strategy:** only a **placeholder** (`orb_placeholder`, an opening-range breakout) that
   exists to prove the pipeline end to end. The real strategies will come from the ArcisFX
   Swing Trading Blueprint course, the Brooks Trading Course and the books, once they are read
@@ -32,6 +32,14 @@ Private repo. Paper trading only: the code refuses any Alpaca address except the
 | Strategies per group | each group (and ETF) has its own strategies and settings, evolved on its own data | review proposes, code validates |
 
 Every result counts the bid-ask spread, stop slippage and SEC/FINRA sell fees.
+
+## TradingView alerts
+
+Alerts from Nil's TradingView can send trades in through a webhook (AWS version of the trading,
+so either review version). They get no shortcut: only our ETFs, off until Nil turns them on for a
+group, sized by the engine, checked by the risk gate and guardrails, managed by the same trailing
+stop, and recorded whether accepted or not. Setup and the exact alert message:
+[docs/SETUP.md](docs/SETUP.md#tradingview-alerts-optional).
 
 ## Two versions, one codebase
 

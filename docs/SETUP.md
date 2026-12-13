@@ -16,6 +16,7 @@ Chrome.
 | `/trading-app/apeca-secret` | Alpaca **paper** API secret | Tick and EndOfDay Lambdas |
 | `/trading-app/params-signing-key` | random key that signs approved settings | Tick, EndOfDay, Validate Lambdas, and you (`sign-params`) |
 | `/trading-app/anthropic-key` | Claude API key (**API version only**) | Review Lambda only |
+| `/trading-app/tv-webhook-secret` | passphrase your TradingView alerts carry (optional) | TradingView webhook Lambda only |
 
 The two Alpaca ones already exist (you created them on Dec 13). The names are the template's
 defaults, so you don't type them at deploy. If any of yours has a different name, give it at
@@ -110,6 +111,61 @@ re-running `sam deploy` with the other value; nothing else changes.
 - CloudWatch Logs for `TickFunction` shows a line every minute during market hours.
 - After the evening sync, the repo has `knowledge-base/journal/<day>.md`, `data/trades/<day>.json`
   and `review/inbox/<day>/packet.md`, and later `reports/<day>.md`.
+
+## TradingView alerts (optional)
+
+TradingView alerts can send trades in through a webhook. They follow the same rules as the coded
+strategies: only our 8 ETFs, sized by the engine for each ETF's risk budget (any quantity in the
+alert is ignored), checked by the risk gate and the guardrails, managed with the same breakeven
+and trailing stop, and flat by the close. Every alert is recorded, accepted or not, in
+`signals/tradingview/<day>/` and in the day's journal and report.
+
+1. Create the passphrase (a long random string; you will paste it into each alert):
+
+   ```
+   aws ssm put-parameter --region us-east-2 --type SecureString \
+     --name /trading-app/tv-webhook-secret --value "$(openssl rand -hex 24)"
+   aws ssm get-parameter --region us-east-2 --with-decryption \
+     --name /trading-app/tv-webhook-secret --query Parameter.Value --output text
+   ```
+
+   The second command shows it in your own terminal so you can copy it into TradingView.
+
+2. After deploy, `sam deploy` prints **TradingViewWebhookUrl** (it ends in `/tradingview`).
+   The address exists only once the stack is deployed.
+
+3. Turn alerts on for the groups you want (off everywhere by default, and only a person can turn
+   them on; the nightly review cannot):
+
+   ```
+   trading-agent sign-params --s3 --who nil --enable groups.equity_index.strategies.tradingview
+   ```
+
+   Use `sectors` or `commodities` for the other groups, or `symbols.SPY.strategies.tradingview`
+   for a single ETF. `--disable` turns it off again.
+
+4. In TradingView, create the alert. On the **Notifications** tab tick **Webhook URL** and paste
+   the TradingViewWebhookUrl. In **Message**, paste exactly (your passphrase in place of the
+   placeholder):
+
+   ```json
+   {"passphrase": "PASTE-YOUR-PASSPHRASE", "symbol": "{{ticker}}", "action": "buy", "id": "{{timenow}}", "note": "my setup name"}
+   ```
+
+   - `action`: `buy` opens a long, `sell` opens a short, `exit` closes the position that
+     TradingView alerts opened (it never closes a coded strategy's trade).
+   - For a strategy alert you can use `"action": "{{strategy.order.action}}"`, but `sell` then
+     means "open a short". Use a separate alert with `exit` to close.
+   - `stop` (optional): an initial stop price, for example `"stop": {{plot_0}}` or a number.
+     Without it the stop is 1.5 ATR from the price (the review may tune this).
+   - `id` stops repeats; `note` (up to 200 characters) shows in the journal.
+
+What happens to an alert: the webhook checks it comes from TradingView's sending addresses and
+carries the passphrase, then queues it. Within a minute the runner hands it to the engine and
+the risk gate. It is dropped if it is more than 3 minutes old by then, if it arrives outside
+09:30–16:00 ET, if alerts are not turned on for that ETF, if a position is already open on that
+ETF, or if any limit would be broken. TradingView needs a paid plan for webhooks and two-factor
+sign-in on your TradingView account.
 
 ## Signing settings by hand
 

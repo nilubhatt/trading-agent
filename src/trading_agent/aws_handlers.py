@@ -6,6 +6,7 @@ Which secrets each function gets is decided by its IAM role in the template, not
 * Review (API version only):  Claude API key. No Alpaca keys, no signing key.
 * Validate:                   settings-signing key (to sign accepted changes). No Alpaca keys,
                               no Claude key: it runs no AI.
+* TradingView webhook:        the webhook passphrase only. It queues alerts; it cannot trade.
 
 Secrets are SSM Parameter Store SecureStrings, read once at cold start into the process
 environment. They are never logged or written anywhere. Files the system reads and writes live
@@ -26,6 +27,7 @@ PARAMS = {
     "ALPACA_SECRET_KEY_PARAM": "ALPACA_SECRET_KEY",
     "ANTHROPIC_KEY_PARAM": "ANTHROPIC_API_KEY",
     "SIGNING_KEY_PARAM": "PARAMS_SIGNING_KEY",
+    "TV_WEBHOOK_SECRET_PARAM": "TV_WEBHOOK_SECRET",
 }
 
 
@@ -117,3 +119,16 @@ def validate_handler(event, context):
     if os.environ.get("REVIEW_MODE") == "api" and os.environ.get("REPORT_TO"):
         daily.send_ses(rep)
     return json.loads(json.dumps({"day": day, "status": outcome.get("status")}, default=str))
+
+
+def tradingview_webhook_handler(event, context):
+    """Public HTTPS endpoint (Lambda function URL) for TradingView alerts. Checks the sender's
+    address and the passphrase, records the request and queues valid alerts. The minute runner
+    trades them through the engine and the risk gate; this function has no broker keys."""
+    _load_secrets()
+    from .tradingview import TRADINGVIEW_IPS, handle_request
+
+    ips = os.environ.get("TV_ALLOWED_IPS", "tradingview").strip()
+    allowed = TRADINGVIEW_IPS if ips == "tradingview" else None if ips == "any" else tuple(
+        x.strip() for x in ips.split(",") if x.strip())
+    return handle_request(event or {}, _files(), os.environ.get("TV_WEBHOOK_SECRET"), allowed)

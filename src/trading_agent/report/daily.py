@@ -68,6 +68,17 @@ def build(files: FileStore, day: str) -> dict:
     for t in trades:
         lines.append(f"- {t['entry_ts'][11:16]} UTC {t['side']} {t['qty']} {t['symbol']}: "
                      f"${t['net_pnl']:,.2f} ({t['exit_reason']})")
+    try:
+        from .. import tradingview
+        tv = tradingview.day_records(files, day)
+    except Exception:
+        tv = []
+    if tv:
+        counts: dict[str, int] = {}
+        for r in tv:
+            counts[r.get("status", "?")] = counts.get(r.get("status", "?"), 0) + 1
+        lines += ["", f"TradingView alerts: {len(tv)} received (" +
+                  ", ".join(f"{n} {k}" for k, n in sorted(counts.items())) + "). Details in the journal."]
     lines += ["", "Tonight's review (agents propose, plain-code checks decide):"]
     if outcome is None:
         lines.append("- not run yet")

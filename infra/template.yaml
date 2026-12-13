@@ -37,6 +37,16 @@ Parameters:
     Type: String
     Default: /trading-app/anthropic-key
     Description: SSM SecureString holding the Claude API key (api mode only)
+  TradingViewSecretParam:
+    Type: String
+    Default: /trading-app/tv-webhook-secret
+    Description: SSM SecureString holding the passphrase TradingView alerts must carry
+  TradingViewAllowedIps:
+    Type: String
+    Default: tradingview
+    Description: >
+      Who may call the webhook: "tradingview" (TradingView's published sending addresses),
+      a comma-separated list of addresses, or "any" (passphrase only).
   ExistingGitHubOidcProviderArn:
     Type: String
     Default: ""
@@ -220,6 +230,50 @@ Resources:
             ScheduleExpression: "cron(0 20 ? * MON-FRI *)"
             ScheduleExpressionTimezone: America/New_York
 
+  # ---------- TradingView webhook: passphrase only. Queues alerts; cannot trade ----------
+  # The minute runner trades queued alerts through the engine and the risk gate.
+  TradingViewWebhookFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.tradingview_webhook_handler
+      Timeout: 10
+      MemorySize: 256
+      ReservedConcurrentExecutions: 2   # caps how hard anyone can hammer it
+      Environment:
+        Variables:
+          TV_WEBHOOK_SECRET_PARAM: !Ref TradingViewSecretParam
+          TV_ALLOWED_IPS: !Ref TradingViewAllowedIps
+      FunctionUrlConfig:
+        AuthType: NONE   # TradingView cannot sign requests; the passphrase and sender check guard it
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [s3:GetObject, s3:PutObject]
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/signals/tradingview/*"
+            - Effect: Allow
+              Action: s3:ListBucket
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+              Condition:
+                StringLike: {"s3:prefix": "repo/signals/tradingview/*"}
+            - Effect: Allow
+              Action: ssm:GetParameter
+              Resource: !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${TradingViewSecretParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+
+  # Function URLs made since October 2025 also need lambda:InvokeFunction, limited here to calls
+  # that come through the URL. (Newer SAM versions add this too; a second copy does no harm.)
+  TradingViewUrlInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref TradingViewWebhookFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
   # ---------- GitHub sync: OIDC, no stored token ----------
   GitHubOidcProvider:
     Type: AWS::IAM::OIDCProvider
@@ -267,5 +321,8 @@ Outputs:
   SyncRoleArn:
     Description: Put this in the repo's Actions variable AWS_SYNC_ROLE_ARN (not a secret)
     Value: !GetAtt SyncRole.Arn
+  TradingViewWebhookUrl:
+    Description: Paste this into the TradingView alert's Webhook URL box
+    Value: !Sub "${TradingViewWebhookFunctionUrl.FunctionUrl}tradingview"
   ReviewMode:
     Value: !Ref ReviewMode

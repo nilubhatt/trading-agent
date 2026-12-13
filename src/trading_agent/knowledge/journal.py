@@ -25,7 +25,8 @@ def _money(x: float | None) -> str:
 
 def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejections: list[dict],
               guard, start_equity: float | None, end_equity: float | None,
-              params_version, log: list[str] | None = None, alerts: list[str] | None = None) -> None:
+              params_version, log: list[str] | None = None, alerts: list[str] | None = None,
+              tradingview: list[str] | None = None) -> None:
     net = sum(t.net_pnl for t in trades)
     lines = [
         f"# Trade journal {day}",
@@ -51,6 +52,8 @@ def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejectio
     if rejections:
         lines += ["", "## Signals not taken", ""]
         lines += [f"- {r['ts'][11:16]} {r['symbol']} ({r['strategy']}): {r['why']}" for r in rejections[:40]]
+    if tradingview:
+        lines += ["", "## TradingView alerts", ""] + [f"- {x}" for x in tradingview[:60]]
     lines += ["", "## Notes for the review", "", "_(The nightly review adds observations here.)_", ""]
     if log:
         lines += ["<details><summary>Runner log</summary>", "", "```", *log, "```", "</details>", ""]

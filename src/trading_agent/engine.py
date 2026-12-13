@@ -26,7 +26,7 @@ from .clock import et_time, minutes_since_open, parse_hhmm, session_day
 from .guardrails import RiskGuard
 from .indicators import RollingATR, SessionVWAP
 from .models import (
-    Action, Bar, ClosedTrade, EnterAction, ExitAction, MoveStopAction, OpenTrade, Side,
+    Action, Bar, ClosedTrade, EnterAction, ExitAction, MoveStopAction, OpenTrade, Side, Signal,
 )
 from .sizing import risk_usd, shares_for_risk
 from .strategies import BarContext, registry
@@ -164,7 +164,7 @@ class Engine:
         for sig in signals:
             if sig is None:
                 continue
-            action = self._size_signal(sig, bar, atr, equity)
+            action = self._size_signal(sig, bar.close, bar.ts, atr, equity)
             if action is not None:
                 self.pending[sym] = action
                 return [action]
@@ -182,27 +182,74 @@ class Engine:
             return [MoveStopAction(trade.symbol, new_stop, "breakeven / trail")]
         return []
 
-    def _size_signal(self, sig, bar: Bar, atr: float, equity: float) -> EnterAction | None:
-        est_entry = bar.close + sig.side.sign * costs_for(sig.symbol).half_spread
+    def _size_signal(self, sig, price: float, ts: datetime, atr: float, equity: float) -> EnterAction | None:
+        est_entry = price + sig.side.sign * costs_for(sig.symbol).half_spread
         dist = abs(est_entry - sig.stop_price)
         wrong_side = (sig.stop_price >= est_entry) if sig.side is Side.LONG else (sig.stop_price <= est_entry)
         if wrong_side:
-            return self._reject(sig, bar, "stop is on the wrong side of the entry")
+            return self._reject(sig, ts, "stop is on the wrong side of the entry")
         if dist < self.account["min_stop_atr"] * atr:
-            return self._reject(sig, bar, f"stop {dist:.3f} tighter than {self.account['min_stop_atr']} ATR")
+            return self._reject(sig, ts, f"stop {dist:.3f} tighter than {self.account['min_stop_atr']} ATR")
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
                               self.risk_for(sig.symbol), self.account["max_notional_per_trade"])
         if qty <= 0:
-            return self._reject(sig, bar, "size rounds to zero shares")
+            return self._reject(sig, ts, "size rounds to zero shares")
         new_risk = risk_usd(sig.symbol, est_entry, sig.stop_price, qty)
         ok, why = self.guard.can_open(equity, self.open_risk_usd(), new_risk)
         if not ok:
-            return self._reject(sig, bar, why)
+            return self._reject(sig, ts, why)
         return EnterAction(sig.symbol, sig.side, qty, sig.stop_price, sig.strategy, sig.reason)
 
-    def _reject(self, sig, bar, why: str) -> None:
-        self.rejections.append({"ts": bar.ts.isoformat(), "symbol": sig.symbol, "strategy": sig.strategy, "why": why})
+    def _reject(self, sig, ts: datetime, why: str) -> None:
+        self.rejections.append({"ts": ts.isoformat(), "symbol": sig.symbol, "strategy": sig.strategy, "why": why})
         return None
+
+    # -- signals from outside (TradingView alerts) ----------------------------------------------
+    def external_signal(self, symbol: str, side: Side | None, stop: float | None, strategy: str,
+                        reason: str, ts: datetime, price: float | None, equity: float) -> tuple[Action | None, str]:
+        """Turn an outside signal into an action, under the same rules as a coded strategy.
+
+        ``side`` None means "close the position this strategy opened". Returns (action, why); the
+        risk gate still checks the action before it reaches the broker.
+        """
+        strat = next((s for s in self.strategies.get(symbol, []) if s.name == strategy), None)
+        if strat is None:
+            why = self.blocked.get(symbol, {}).get(strategy) or f"'{strategy}' is not turned on for {symbol}"
+            return None, why
+        trade = self.open_trades.get(symbol)
+        if side is None:
+            if trade is None:
+                return None, f"no open {symbol} position to close"
+            if trade.strategy != strategy:
+                return None, f"the open {symbol} position belongs to '{trade.strategy}'"
+            return ExitAction(symbol, f"{strategy}: {reason}"), "exit"
+        end_t = et_time(ts)
+        checks = [
+            (bool(price), f"no recent price for {symbol}"),
+            (trade is None, f"a {symbol} position is already open"),
+            (symbol not in self.pending, f"a {symbol} entry is already waiting"),
+            (self.atr[symbol].ready, "not enough bars yet to measure volatility"),
+            (end_t < self.no_entries_after, "past the no-new-entries time"),
+            (end_t < guardrails.FLATTEN_BY_ET, "too close to the close"),
+            (self.trades_today < self.account["max_trades_per_day"], "daily trade limit reached"),
+            (len(self.open_trades) + len(self.pending) < self.account["max_concurrent_positions"],
+             "open position limit reached"),
+            (not self.guard.must_flatten, "trading is stopped by the guardrails"),
+        ]
+        for ok, why in checks:
+            if not ok:
+                return None, why
+        atr = self.atr[symbol].value
+        if stop is None:
+            stop = price - side.sign * strat.p["stop_atr_mult"] * atr
+        sig = Signal(symbol, side, round(stop, 4), f"{strategy}: {reason}", strategy)
+        before = len(self.rejections)
+        self.last_price[symbol] = price
+        action = self._size_signal(sig, price, ts, atr, equity)
+        if action is None:
+            return None, self.rejections[before]["why"] if len(self.rejections) > before else "not sized"
+        self.pending[symbol] = action
+        return action, "sized"
 
     def _strategy(self, trade: OpenTrade):
         for s in self.strategies.get(trade.symbol, []):

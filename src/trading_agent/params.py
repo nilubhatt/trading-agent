@@ -148,6 +148,8 @@ def spec_for(path: str) -> ParamSpec:
         if p[2] == "strategies" and len(p) >= 5:
             cls = registry.get(p[3])
             if len(p) == 5 and p[4] == "enabled":
+                if cls.human_only:
+                    raise KeyError(f"only a named person can turn '{p[3]}' on or off")
                 return ParamSpec(True)
             if len(p) == 6 and p[4] == "params" and p[5] in cls.param_space:
                 return cls.param_space[p[5]]
@@ -164,7 +166,8 @@ def allowed_paths(scope: str | None = None) -> list[str]:
         paths += [f"{kind}.{owner}.exits.{k}" for k in EXIT_PARAM_SPACE]
         paths += [f"{kind}.{owner}.sizing.{k}" for k in SIZING_PARAM_SPACE]
         for name, cls in registry.all_strategies().items():
-            paths.append(f"{kind}.{owner}.strategies.{name}.enabled")
+            if not cls.human_only:
+                paths.append(f"{kind}.{owner}.strategies.{name}.enabled")
             paths += [f"{kind}.{owner}.strategies.{name}.params.{k}" for k in cls.param_space]
     return [p for p in paths if scope is None or scope_of(p) == scope]
 
@@ -228,6 +231,22 @@ def approve(params: dict, path_to_strategy: str, by: str, on: str) -> dict:
         node = node.setdefault(part, {})
     node["approval"] = {"by": by, "on": on}
     return new
+
+
+def enable_by_human(params: dict, path_to_strategy: str, enabled: bool, who: str, on: str) -> dict:
+    """A person turns a strategy on (approved in their name) or off. Used by ``sign-params``."""
+    p = path_to_strategy.split(".")
+    if len(p) != 4 or p[0] not in ("groups", "symbols") or p[2] != "strategies":
+        raise ValueError("expected groups.<group>.strategies.<name> or symbols.<SYM>.strategies.<name>")
+    from .strategies import registry
+    registry.get(p[3])
+    out = copy.deepcopy(params)
+    node = out.setdefault(p[0], {}).setdefault(p[1], {}).setdefault("strategies", {}).setdefault(p[3], {})
+    node["enabled"] = bool(enabled)
+    node["approval"] = {"by": f"human:{who}", "on": on} if enabled else node.get("approval")
+    out["version"] = int(out.get("version", 0)) + 1
+    validate(out)
+    return out
 
 
 def is_approved(approval: Any) -> bool:

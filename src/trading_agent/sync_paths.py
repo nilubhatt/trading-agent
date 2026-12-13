@@ -13,6 +13,7 @@ import sys
 
 AWS_OWNED = [
     "data/",
+    "signals/",
     "knowledge-base/journal/",
     "knowledge-base/experiments/",
     "knowledge-base/changelog.md",

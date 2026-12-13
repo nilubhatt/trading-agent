@@ -25,3 +25,10 @@ was kept. One variable at a time. Newest at the bottom.
 - Review: analyst, strategist and critic (separate AI calls) propose; a plain-code validator
   checks the evidence, honours vetoes and tests on held-back days; accepted changes are signed.
   A deterministic risk gate checks every order. See docs/ARCHITECTURE.md.
+
+## 2026-12-13: TradingView alerts can send trades (off by default)
+
+- Nil has a paid TradingView plan and asked for a webhook bridge.
+- New strategy slot `tradingview`, off in every group; only a named person can turn it on.
+  Alerts are checked (sender address, passphrase, our ETFs only), recorded, queued, then sized by
+  the engine and checked by the risk gate like any signal. See strategies/tradingview/.

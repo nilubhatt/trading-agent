@@ -30,8 +30,9 @@ from ..backtest.data import bars_to_csv, resample
 from ..clock import ET, session_day
 from ..engine import Engine
 from ..guardrails import GuardState, RiskGuard
+from .. import tradingview
 from ..knowledge import journal
-from ..models import EnterAction, ExitAction, MoveStopAction
+from ..models import EnterAction, ExitAction, MoveStopAction, Side
 from ..risk_gate import RiskGate
 from ..storage import FileStore
 from .broker import Broker
@@ -78,9 +79,43 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
         state["last_bar_end"] = max(b.ts for b in five) + timedelta(minutes=BAR_MINUTES)
 
     _execute(actions, engine, broker, orders, state, now)
+    tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars)
     store.save(state)
-    return {"status": "ok", "bars": len(five), "actions": len(actions),
+    return {"status": "ok", "bars": len(five), "actions": len(actions), "tradingview": tv,
             "open": list(engine.open_trades), "equity": acct.equity}
+
+
+def _tradingview(engine: Engine, broker: Broker, orders: dict, state: dict, files: FileStore,
+                 day: str, now: datetime, equity: float, minute_bars) -> int:
+    """Hand queued TradingView alerts to the engine and the risk gate, oldest first."""
+    try:
+        pending = tradingview.queued(files, day)
+    except Exception as e:  # a storage hiccup must not stop the rest of the tick
+        _log(state, f"ERROR reading TradingView alerts: {e}")
+        return 0
+    last_close = {}
+    for b in sorted(state["today_bars"], key=lambda b: b.ts):
+        last_close[b.symbol] = b.close
+    for rec in pending:
+        received = datetime.fromisoformat(rec["received"])
+        if now - received > tradingview.MAX_AGE:
+            tradingview.mark(files, rec, "expired", "too old by the time the runner saw it", now)
+            continue
+        sym = rec["symbol"]
+        price = last_close.get(sym) or engine.last_price.get(sym)
+        side = None if rec["action"] == "exit" else Side(rec["action"])
+        action, why = engine.external_signal(sym, side, rec.get("stop"), tradingview.STRATEGY,
+                                             rec.get("note") or "TradingView alert", now, price, equity)
+        if action is None:
+            tradingview.mark(files, rec, "refused", why, now)
+            _log(state, f"TradingView {rec['action']} {sym} refused: {why}")
+            continue
+        result = _execute([action], engine, broker, orders, state, now)[0]
+        if result[0]:
+            tradingview.mark(files, rec, "sent", f"{type(action).__name__} sent to the broker", now)
+        else:
+            tradingview.mark(files, rec, "refused", f"risk gate: {result[1]}", now)
+    return len(pending)
 
 
 def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity: float, now: datetime) -> dict:
@@ -151,16 +186,20 @@ def _sync_fills(engine: Engine, broker: Broker, orders: dict, state: dict) -> No
 
 
 def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
-             now: datetime | None = None) -> None:
+             now: datetime | None = None) -> list[tuple[bool, str]]:
+    """Send actions that pass the risk gate. Returns (sent, reason) per action."""
     gate: RiskGate = state["gate"]
     now = now or datetime.now(timezone.utc)
+    results: list[tuple[bool, str]] = []
     for a in actions:
         decision = gate.check(a, ts=now, price=engine.last_price.get(a.symbol, 0.0), engine=engine)
         if not decision.allowed:
             if isinstance(a, EnterAction):
                 engine.on_entry_cancelled(a.symbol)
             _log(state, f"RISK GATE refused {type(a).__name__} {a.symbol}: {decision.reason}")
+            results.append((False, decision.reason))
             continue
+        results.append((True, "sent"))
         try:
             if isinstance(a, EnterAction):
                 cid = f"ta-{a.symbol}-{uuid.uuid4().hex[:10]}"
@@ -187,6 +226,17 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
                 _log(state, f"exit {a.symbol}: {a.reason}")
         except Exception as e:  # keep going; the broker-side stop still protects the position
             _log(state, f"ERROR {type(a).__name__} {a.symbol}: {e}")
+            results[-1] = (False, f"broker error: {e}")
+    return results
+
+
+def _tradingview_day(files: FileStore, day: str) -> list[str]:
+    try:
+        for rec in tradingview.queued(files, day):  # never picked up (market closed, runner down)
+            tradingview.mark(files, rec, "expired", "not picked up before the close")
+        return tradingview.summary(files, day)
+    except Exception as e:
+        return [f"could not read TradingView alerts: {e}"]
 
 
 def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_review: bool = True) -> dict:
@@ -210,7 +260,8 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
     journal.write_day(files, day=day, trades=engine.closed, rejections=engine.rejections + gate_refusals,
                       guard=engine.guard.state, start_equity=engine.guard.state.day_start_equity,
                       end_equity=acct.equity, params_version=state.get("params_version"),
-                      log=state.get("log", [])[-50:], alerts=state.get("alerts", []))
+                      log=state.get("log", [])[-50:], alerts=state.get("alerts", []),
+                      tradingview=_tradingview_day(files, day))
     state["finalized"] = True
     store.save(state)
     out = {"status": "finalized", "day": day, "trades": len(engine.closed)}

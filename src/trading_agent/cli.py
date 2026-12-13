@@ -149,6 +149,10 @@ def cmd_sign_params(a) -> int:
     params = params_mod.merged(json.loads(text))
     if a.approve:
         params = params_mod.approve(params, a.approve, f"human:{a.who}", date.today().isoformat())
+    for path in a.enable or []:
+        params = params_mod.enable_by_human(params, path, True, a.who, date.today().isoformat())
+    for path in a.disable or []:
+        params = params_mod.enable_by_human(params, path, False, a.who, date.today().isoformat())
     signing.write_signed(files, params, f"human:{a.who}", f"Settings v{params['version']} signed by {a.who}",
                          key=_signing_key(a))
     where = f"s3://{a.bucket or 'STATE_BUCKET'}/repo/" if a.s3 else a.repo
@@ -227,6 +231,10 @@ def main(argv=None) -> int:
     sp.add_argument("--who", required=True)
     sp.add_argument("--params", help="file to sign (default: the current settings file in the store)")
     sp.add_argument("--approve", help="also approve a strategy, e.g. groups.sectors.strategies.<name>")
+    sp.add_argument("--enable", action="append", metavar="groups.G.strategies.S",
+                    help="turn a strategy on and approve it in your name (repeatable)")
+    sp.add_argument("--disable", action="append", metavar="groups.G.strategies.S",
+                    help="turn a strategy off (repeatable)")
     sp.add_argument("--ssm-param", default="/trading-app/params-signing-key")
     sp.add_argument("--region", default="us-east-2")
     where(sp)
