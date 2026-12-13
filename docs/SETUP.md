@@ -1,5 +1,8 @@
 # Setup: keys, accounts and deploying to AWS
 
+For the short, copy-paste version (fresh install, daily controls from any browser,
+troubleshooting), see [INSTALL.md](../INSTALL.md). This page has the longer background.
+
 You add every key yourself. Never paste a key into a chat, an email, a file in this repo or a
 commit. On AWS, keys live only in **SSM Parameter Store as SecureString** (free; no Secrets
 Manager). For local runs, in your own shell.

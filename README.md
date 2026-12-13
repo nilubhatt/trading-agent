@@ -3,13 +3,16 @@
 A self-improving intraday ETF trading agent for an **Alpaca paper account** ($100k).
 Private repo. Paper trading only: the code refuses any Alpaca address except the paper one.
 
+**To install it, or to run it day to day from any browser or phone, start with [INSTALL.md](INSTALL.md).**
+
 ## Status (December 2026)
 
 - **Built:** engine, guardrails and a deterministic risk gate, per-instrument groups with their
   own benchmarks, exits that let winners run, backtester with spread and fees, Alpaca paper
   broker, minute-by-minute live runner, multi-agent nightly review with a plain-code validator
   and signed settings (both versions), audit trail, daily report, knowledge base, AWS template
-  with a token-free GitHub sync, a secured TradingView webhook, a discipline auditor, 55 passing tests.
+  with a token-free GitHub sync, a secured TradingView webhook, a discipline auditor, 59 passing tests.
+- **Deployed:** on AWS us-east-2 since Dec 13 2026, armed for paper trading from Mon Dec 14.
 - **Strategy:** only a **placeholder** (`orb_placeholder`, an opening-range breakout) that
   exists to prove the pipeline end to end. The real strategies will come from the ArcisFX
   Swing Trading Blueprint course, the Brooks Trading Course and the books, once they are read
