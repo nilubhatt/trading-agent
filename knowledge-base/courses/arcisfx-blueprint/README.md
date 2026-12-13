@@ -8,7 +8,8 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 - Videos have no captions or transcript on the site, so notes come from what is shown on screen
   (scripts, slides, charts), sampled through each video. Spoken commentary that is not on screen
   is not captured. Each lesson file says how much of it was seen.
-- Lessons unlock one at a time: each needs the previous one marked complete.
+- Lessons unlock one at a time: each needs the previous one marked complete. Lessons 31–37 are also on a
+  release schedule: Circle says lesson 31 opens on Dec 19, 2026, so 31–37 could not be read yet.
 
 ## Lesson index (course order)
 | # | Lesson | Length | Status |
@@ -41,17 +42,73 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 26 | Swing Trading Blueprint V4 V1 | 45:29 | Read on screen ([notes](lessons/26-swing-trading-blueprint-v4-v1.md)); TA basics outline + S&P daily walkthrough |
 | 27 | Widow Maker Natural Gas Chapt. 6 Pre-Record | 42:58 | Read on screen ([notes](lessons/27-widow-maker-natural-gas-ch6.md)); NG Module 6 steps captured; swing/fundamental |
 | 28 | Widow Maker Natural Gas Trading Techniques V1 | 1:48:15 | Read on screen ([notes](lessons/28-widow-maker-natural-gas-techniques-v1.md)); webinar/Q&A, mostly speech (not captured) |
-| 29 | Addendum - Technical Analysis Essentials | 15:23 | Locked |
-| 30 | Advanced Technical analysis V1 | 26:03 | Locked |
-| 31 | My 4 Best Moving Averages and How I Trade Them | 8:57 | Locked |
-| 32 | My 7 Best Chart Setups for High-Probability Trades | 21:46 | Locked |
-| 33 | Swing Trading Blueprint V4 V1 (second copy) | 45:29 | Locked |
-| 34 | Swing Trading V21 | 49:56 | Locked |
-| 35 | Swing Trading V22 | 24:03 | Locked |
-| 36 | Swing Trading V23 | 31:34 | Locked |
-| 37 | Swing Trading V24 | 26:23 | Locked |
+| 29 | Addendum - Technical Analysis Essentials | 15:23 | Read on screen ([notes](lessons/29-addendum-technical-analysis-essentials.md)); follow-on to 26, S&P daily/4H MSB + demand zones |
+| 30 | Advanced Technical analysis V1 | 26:03 | Read on screen ([notes](lessons/30-advanced-technical-analysis-v1.md)); GBPUSD top-down weekly→1H, best worked example |
+| 31 | My 4 Best Moving Averages and How I Trade Them | 8:57 | Not yet released to this account: Circle shows "available on Dec 19, 2026, 07:56 AM CST" |
+| 32 | My 7 Best Chart Setups for High-Probability Trades | 21:46 | Not yet released (drip schedule; unlocks after 31) |
+| 33 | Swing Trading Blueprint V4 V1 (second copy) | 45:29 | Not yet released (drip schedule; unlocks after 31) |
+| 34 | Swing Trading V21 | 49:56 | Not yet released (drip schedule; unlocks after 31) |
+| 35 | Swing Trading V22 | 24:03 | Not yet released (drip schedule; unlocks after 31) |
+| 36 | Swing Trading V23 | 31:34 | Not yet released (drip schedule; unlocks after 31) |
+| 37 | Swing Trading V24 | 26:23 | Not yet released (drip schedule; unlocks after 31) |
 
-Lessons 4/29 and 2/30 have the same length and may be repeats; 26 and 33 share a title.
+Lessons 29 and 30 turned out to be the same videos as 4 and 2 (read both ways; the 29/30 notes are fuller). 26 and 33 share a title and length, so 33 is probably a repeat too.
 
 ## Summary and fit with the intraday ETF plan
-To be written once the setup lessons are read. Nothing in lesson 1 conflicts with the plan.
+Based on lessons 1–30 (31–37 not yet released). On-screen material only; see "What was not captured".
+
+### His core system in a few lines
+1. **Top down.** Weekly and daily set the trend and the big levels; 4H finds the zone; 1H times the entry
+   (lessons 13, 24, 30).
+2. **Trend = 20/50/100/200 SMA.** Bullish when price is above them and they're stacked 20>50>100>200;
+   the longer MA matters more, and deeper pullbacks find the longer MAs (18, 19, 26).
+3. **Where to trade = zones, not lines.** Prior support/resistance, order blocks left after a market
+   structure break (MSB), Fibonacci 38.2/50/61.8/78.6 pullbacks, round numbers, channel lines (18, 19, 24, 26, 30).
+4. **When to trade = a trigger at the zone.** A candlestick pattern that closes (engulfing, hammer/pin bar,
+   piercing/dark cloud, stars), the 5/13 MA crossover on the 1H, BOPB (breakout, pull back, enter on the
+   retest), divergence on RSI/Stochastic/MACD, or a Bollinger "third pierce" at 2.5–3 SD (8, 17, 19, 20, 24).
+5. **Recurring "third touch" idea:** megaphone third touch, Bollinger third pierce, triple spike/triple top,
+   trend line valid at three touches (7, 17, 21, 25).
+6. **Fade failed moves.** False breakouts and Wyckoff springs are traded the other way once they fail (7, 21, 25).
+7. **Risk.** 1–2% per trade, stops beyond the level or wick, breakeven then trailing stop, partial profits
+   at Fib extensions or Bollinger reversals (10, 13, 24). But he often **hedges instead of stopping out**,
+   scales in (DCA 20–25%), uses 2–5x leverage, and says to ignore fixed reward/risk (10, 22).
+8. **Bias from outside the chart.** COT positioning, economic calendar, seasonality and weather (natural gas),
+   and each instrument's "personality": indices and gold trend, energies range (9, 11, 12, 27).
+
+### What fits the intraday ETF agent (codable, worth paper-testing)
+- **False-breakout fade** of the prior-day high/low or opening range (7, 25). Clear rules, good first candidate.
+- **BOPB:** break of a level, pullback to it, entry on the retest with a stop just beyond (20, 24).
+- **MSB + order-block entries** on 5-min bars inside the 60-min trend (18, 29, 30).
+- **Candlestick trigger only at a key level** with one confluence, entered on the candle close, stop
+  beyond the wick (17, 24, 25).
+- **Pullback to 50–61.8% of the morning impulse** with the higher timeframe agreeing (19, 30).
+- **Bollinger third pierce / triple spike** mean-reversion, especially for UNG, which he treats as
+  range-bound (11, 19, 21).
+- **5/13 MA crossover** in the direction of the 20/50 trend (13, 19, 24).
+- **Filters:** no new trades around high-impact US news (CPI, jobs, FOMC) or the Thursday EIA gas report
+  for UNG; no new longs at a channel top/resistance or with bearish divergence; a cap on correlated
+  positions (SPY/QQQ/IWM/XLK move together) (9, 22, 23, 26, 27).
+- **Trailing stop once ahead, breakeven first** — matches our design (13, 24).
+- **Per-instrument behaviour:** trend-following for SPY/QQQ/IWM/sectors and GLD; mean reversion for UNG
+  (12) — fits the plan of a separate strategy per ETF group.
+
+### Conflicts with being flat by the close (for Nil to decide; I haven't changed anything)
+- **Holding period:** the course is built on weekly/daily/4H charts with trades held days to weeks.
+  Intraday we can only borrow the rules and run them on smaller bars; whether they still work there is
+  something to test, not assume.
+- **Hedging, scaling in and leverage instead of hard stops:** these clash with our hard-coded $100 stop,
+  daily 1% loss limit and 10% drawdown limit. My suggestion is to leave them out, but it's your call.
+- **Ignoring reward/risk** vs our ~$100 risk / ~$100+ target with a trailing stop.
+- **COT, seasonality and weather** are multi-week views. They could feed a daily long/short/neutral bias
+  input but can't drive intraday entries.
+- **UNG overnight** isn't something he addresses for intraday, but his own notes on contango and
+  tracking error support staying flat overnight in UNG.
+
+### What was not captured
+- **Speech in every video** (no captions or transcript on the Circle course). Lessons that were mostly
+  talk or live Q&A are thin: 1, 14, 16, 22, 28.
+- **Lessons 31–37** aren't released to this account yet (lesson 31 opens Dec 19, 2026). Lesson 31 should
+  confirm the four MAs (currently read from his documents as 20/50/100/200 SMA).
+- Seen on screen in lesson 24: his separate community site has a "Video Transcripts" post. That site is
+  outside this course and wasn't opened; it could fill the speech gap if you want it read.
