@@ -1,4 +1,57 @@
-# ArcisFX: Swing Trading Blueprint
+# ArcisFX — The Swing Trading Blueprint (course notes)
 
-_Placeholder. Lesson notes go here, one file per lesson, plus a summary of the setups and
-rules worth turning into strategies._
+Source: ArcisFX community course "The Swing Trading Blueprint" (James DeWet), read in Nil's
+signed-in browser. Notes are our own summaries, organised by setup and rule. Private: paid material.
+
+## How these notes are made
+- The course is 37 video lessons in 35 sections, about 22 hours 18 minutes in total.
+- Videos have no captions or transcript on the site, so notes come from what is shown on screen
+  (scripts, slides, charts), sampled through each video. Spoken commentary that is not on screen
+  is not captured. Each lesson file says how much of it was seen.
+- Lessons unlock one at a time: each needs the previous one marked complete.
+
+## Lesson index (course order)
+| # | Lesson | Length | Status |
+|---|---|---|---|
+| 1 | Traders' Psychology | 25:37 | Read on screen, partial (see file) |
+| 2 | Advanced Technical Analysis | 26:03 | Locked |
+| 3 | Candlestick Patterns Made Easy(er) | 52:33 | Locked |
+| 4 | Addendum - Advanced Analysis 2 | 15:23 | Locked |
+| 5 | Candlestick Patterns - Best Trade Setups | 31:04 | Locked |
+| 6 | Introduction to Swing Trading | 13:28 | Locked |
+| 7 | Live Session 4 - Advanced Chart Patterns | 46:07 | Locked |
+| 8 | Live Session 5 - Advanced Indicator Analysis | 59:48 | Locked |
+| 9 | Live Session 6 - Fundamental and COT Analysis | 1:12:14 | Locked |
+| 10 | Live Session 7 - Risk Management and Hedging | 1:02:06 | Locked |
+| 11 | Live Session 8(b) - Energies (NATGAS, Crude and Uranium) | ~1h | Locked |
+| 12 | Live Session 9 - Personalities of Different Instruments | ~38m | Locked |
+| 13 | Live Session 10 - Putting it all Together | 53:04 | Locked |
+| 14 | Natural Gas Hedging Strategy | 8:06 | Locked |
+| 15 | Natural Gas Course Introduction | 2:16 | Locked |
+| 16 | Natural Gas Hedging Strategy - Max Profit/Min Risk | 14:49 | Locked |
+| 17 | Swing Trading Essentials - Beginner to Advanced | 44:36 | Locked |
+| 18 | Swing Trading 2nd Live Session Pre-Record | 20:29 | Locked |
+| 19 | Swing Trading Blueprint 2nd Live Session Pre-Record 3 | 27:19 | Locked |
+| 20 | Swing Trading Blueprint Pre-Record 4 - 2nd Session | 19:31 | Locked |
+| 21 | Swing Trading Blueprint Pre-Record 5 - 2nd Live Session | ~15m | Locked |
+| 22 | Risk Management | 20:48 | Locked |
+| 23 | Setting up for Swing Trading | 18:50 | Locked |
+| 24 | Advanced Candlestick Trading | 1:25:56 | Locked |
+| 25 | Advanced Chart Pattern Trading | 56:37 | Locked |
+| 26 | Swing Trading Blueprint V4 V1 | 45:29 | Locked |
+| 27 | Widow Maker Natural Gas Chapt. 6 Pre-Record | 42:58 | Locked |
+| 28 | Widow Maker Natural Gas Trading Techniques V1 | 1:48:15 | Locked |
+| 29 | Addendum - Technical Analysis Essentials | 15:23 | Locked |
+| 30 | Advanced Technical analysis V1 | 26:03 | Locked |
+| 31 | My 4 Best Moving Averages and How I Trade Them | 8:57 | Locked |
+| 32 | My 7 Best Chart Setups for High-Probability Trades | 21:46 | Locked |
+| 33 | Swing Trading Blueprint V4 V1 (second copy) | 45:29 | Locked |
+| 34 | Swing Trading V21 | 49:56 | Locked |
+| 35 | Swing Trading V22 | 24:03 | Locked |
+| 36 | Swing Trading V23 | 31:34 | Locked |
+| 37 | Swing Trading V24 | 26:23 | Locked |
+
+Lessons 4/29 and 2/30 have the same length and may be repeats; 26 and 33 share a title.
+
+## Summary and fit with the intraday ETF plan
+To be written once the setup lessons are read. Nothing in lesson 1 conflicts with the plan.
