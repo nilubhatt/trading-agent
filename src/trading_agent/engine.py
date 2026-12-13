@@ -75,6 +75,9 @@ class Engine:
         self.ranges = {s: sit_out.RangeHistory() for s in self.symbols}
         # Morning market-bias floors per symbol (premarket.py). They can only raise min_pace.
         self.bias_floor: dict[str, float] = {}
+        self.trend_dir: dict[str, str] = {}     # multi-day trend per symbol where the trend filter is on
+        self.morning: dict[str, dict] = {}      # morning market bias per symbol (input for strategies)
+        self.regime: dict[str, str] = {}        # "trend" or "range" per symbol today (strategy selector)
         # Today's movement status per symbol, for the journal and the evening report.
         self.movement: dict[str, dict] = {}
         self.last_price: dict[str, float] = {}
@@ -100,6 +103,9 @@ class Engine:
         self.trades_today = 0
         self.guard.start_day(day, equity)
         self.bias_floor = {}
+        self.trend_dir = {}
+        self.morning = {}
+        self.regime = {}
         self.movement = {}
         for s in self.symbols:
             self.ranges[s].start_day()
@@ -166,7 +172,7 @@ class Engine:
         ctx = BarContext(
             symbol=sym, bar=bar, day_bars=self.day_bars[sym], atr=atr,
             vwap=self.vwap[sym].value, minutes_since_open=minutes_since_open(bar.ts),
-            entries_allowed=entries_allowed,
+            entries_allowed=entries_allowed, bias=self.morning.get(sym),
         )
 
         signals = [s.on_bar(ctx) for s in self.strategies[sym]]
@@ -179,14 +185,53 @@ class Engine:
         for sig in signals:
             if sig is None:
                 continue
+            off = self._wrong_regime(sym, sig.strategy)
+            if off:
+                self._reject(sig, bar.ts, off)
+                continue
             if sig.quality is not None and sig.quality < min_q:
                 self._reject(sig, bar.ts, f"setup quality {sig.quality:.2f} below {min_q:.2f}")
+                continue
+            against = self._against_trend(sym, sig.side)
+            if against:
+                self._reject(sig, bar.ts, against)
                 continue
             action = self._size_signal(sig, bar.close, bar.ts, atr, equity)
             if action is not None:
                 self.pending[sym] = action
                 return [action]
         return []
+
+    # -- morning bias and multi-day trend (inputs that can only make us pickier) ------------------
+    def set_morning(self, bias_by_symbol: dict[str, dict], trends: dict[str, dict], hot_groups: set[str]) -> None:
+        """Call after ``start_day``. ``hot_groups`` have a high-impact release today."""
+        from .universe import group_of
+
+        for s in self.symbols:
+            cfg = self.settings[s]
+            self.morning[s] = {**(bias_by_symbol.get(s) or {}), "trend": trends.get(s)}
+            if group_of(s) in hot_groups and cfg["bias"]["event_extra_pace"] > 0:
+                self.bias_floor[s] = cfg["sit_out"]["min_pace"] + cfg["bias"]["event_extra_pace"]
+            d = (trends.get(s) or {}).get("direction")
+            if trends:
+                self.regime[s] = "trend" if d in ("up", "down") else "range"
+            if cfg["bias"]["trend_filter"] and d in ("up", "down"):
+                self.trend_dir[s] = d
+
+    def _wrong_regime(self, sym: str, strategy: str) -> str | None:
+        regime = self.regime.get(sym)
+        if regime is None:
+            return None  # no daily data (backtests): every strategy runs
+        for st in self.strategies[sym]:
+            if st.name == strategy and "any" not in st.regimes and regime not in st.regimes:
+                return f"{strategy} is for {'/'.join(st.regimes)} days; today is a {regime} day"
+        return None
+
+    def _against_trend(self, sym: str, side: Side) -> str | None:
+        d = self.trend_dir.get(sym)
+        if (d == "up" and side is Side.SHORT) or (d == "down" and side is Side.LONG):
+            return f"against the multi-day {d} trend"
+        return None
 
     # -- sit out quiet markets ----------------------------------------------------------------
     def _moving_enough(self, sym: str, now: datetime) -> bool:
@@ -294,6 +339,9 @@ class Engine:
             ok, why, _ = sit_out.check(cfg, list(self.ranges[symbol].ranges), self.ranges[symbol].today,
                                        minutes_since_open(ts), self.bias_floor.get(symbol))
             checks.append((ok, f"sitting out: {why}"))
+            if side is not None:
+                against = self._against_trend(symbol, side)
+                checks.append((not against, against or ""))
         for ok, why in checks:
             if not ok:
                 return None, why

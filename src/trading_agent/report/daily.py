@@ -62,6 +62,10 @@ def build(files: FileStore, day: str) -> dict:
             bh = f"${BENCHMARK_CAPITAL_USD * moves[sym]:,.0f}" if sym in moves else "n/a"
             parts.append(f"{sym} ${pnl:,.0f} ({len(st)} trades) vs {bh}")
         lines.append(f"- {g}: " + "; ".join(parts))
+    from .. import premarket
+    lines += ["", "Morning market bias (an input only; it never trades):", *premarket.report_lines(files, day)]
+    from .. import shadow_overnight
+    lines += ["", "Intraday vs overnight hold, side by side (your pick: test both; overnight is a shadow, no orders):", *shadow_overnight.report_lines(files, day)]
     movement = json.loads(files.read(f"data/movement/{day}.json") or "null")
     if movement:
         sat = {k: v for k, v in movement.items() if v.get("status") != "active"}

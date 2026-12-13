@@ -25,6 +25,7 @@ class BarContext:
     vwap: float | None
     minutes_since_open: float
     entries_allowed: bool  # False after the no-new-entries time
+    bias: dict | None = None  # morning market bias and multi-day trend for this symbol (input only)
 
     @property
     def ts(self) -> datetime:
@@ -44,6 +45,10 @@ class Strategy(ABC):
     #: True when only a named person may turn it on (the nightly review may still tune its
     #: settings). Used for strategies the validator cannot backtest, such as TradingView alerts.
     human_only: bool = False
+    #: Market conditions this strategy is built for (Nil: "There is no one solution"). Several
+    #: strategies can run on one ETF; each day the engine only takes signals from those whose regime
+    #: matches: "trend" (a clear multi-day up or down leg), "range" (no clear leg) or "any".
+    regimes: tuple[str, ...] = ("any",)
 
     def __init__(self, params: dict, symbol: str):
         self.p = {k: s.default for k, s in self.param_space.items()}

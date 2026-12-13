@@ -48,6 +48,10 @@ Parameters:
     Type: String
     Default: /trading-app/anthropic-key
     Description: SSM SecureString holding the Claude API key (api mode only)
+  EiaKeyParam:
+    Type: String
+    Default: /trading-app/eia-api-key
+    Description: Optional SSM SecureString with a free EIA API key (natural gas storage numbers); skipped if absent
   TradingViewSecretParam:
     Type: String
     Default: /trading-app/tv-webhook-secret
@@ -138,6 +142,50 @@ Resources:
             ScheduleExpression: "cron(* 9-15 ? * MON-FRI *)"
             ScheduleExpressionTimezone: America/New_York
             RetryPolicy: {MaximumRetryAttempts: 0}
+
+  PremarketFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.premarket_handler
+      Timeout: 120
+      Environment:
+        Variables:
+          ALPACA_KEY_ID_PARAM: !Ref AlpacaKeyIdParam
+          ALPACA_SECRET_KEY_PARAM: !Ref AlpacaSecretKeyParam
+          EIA_KEY_PARAM: !Ref EiaKeyParam
+      Policies:
+        - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
+        - Statement:
+            - Effect: Allow
+              Action: ssm:GetParameter
+              Resource:
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaKeyIdParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaSecretKeyParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${EiaKeyParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+      Events:
+        Early:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(0 4 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+            RetryPolicy: {MaximumRetryAttempts: 1}
+        EuropeMidday:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(0 8 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+            RetryPolicy: {MaximumRetryAttempts: 1}
+        BeforeOpen:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(15 9 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+            RetryPolicy: {MaximumRetryAttempts: 1}
 
   EndOfDayFunction:
     Type: AWS::Serverless::Function

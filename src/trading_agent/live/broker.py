@@ -60,6 +60,7 @@ class Broker(Protocol):
     def cancel(self, order_id: str) -> None: ...
     def close_position(self, symbol: str) -> str: ...
     def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min") -> list[Bar]: ...
+    def news(self, symbols: list[str], start: datetime) -> list[dict]: ...
 
 
 def _ts(s: str | None) -> datetime | None:
@@ -164,3 +165,12 @@ class AlpacaPaperBroker:
             if not token:
                 break
         return sorted(out, key=lambda b: (b.ts, b.symbol))
+
+    def news(self, symbols: list[str], start: datetime) -> list[dict]:
+        """Recent headlines for these symbols (Alpaca news API). Third-party text: information only."""
+        q = {"symbols": ",".join(symbols), "start": start.isoformat(), "limit": "50", "sort": "desc",
+             "include_content": "false"}
+        r = self._req("GET", f"{ALPACA_DATA_URL}/v1beta1/news?{urllib.parse.urlencode(q)}") or {}
+        return [{"headline": str(n.get("headline", ""))[:300], "source": str(n.get("source", "")),
+                 "symbols": [x for x in n.get("symbols", []) if isinstance(x, str)],
+                 "created_at": n.get("created_at")} for n in r.get("news", [])]

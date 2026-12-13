@@ -47,6 +47,14 @@ def _discipline(files, day: str) -> list[str]:
     return discipline.summary_lines(audit)
 
 
+def _premarket(files, day: str) -> list[str]:
+    from .. import premarket
+    try:
+        return premarket.report_lines(files, day)
+    except Exception as e:  # noqa: BLE001
+        return [f"- unavailable ({type(e).__name__})"]
+
+
 def build_packet(files, day: str, params: dict, facts: dict, recent_days: int = 5) -> str:
     journals = [p for p in files.list("knowledge-base/journal") if p.endswith(".md") and "README" not in p]
     recent = [j for j in journals if j.split("/")[-1][:-3] <= day][-recent_days:]
@@ -67,6 +75,8 @@ def build_packet(files, day: str, params: dict, facts: dict, recent_days: int = 
         f"{discipline.MIN_LIVE_TRADES} live trades in its scope, fewer than {discipline.MIN_SESSIONS_SINCE_CHANGE} "
         "sessions since the last change in that scope, trade evidence only from today, or that would be the "
         f"{discipline.DRIFT_RUN}rd change in a row pushing one setting the same way. Don't propose those.",
+        "## Morning market bias (plain code; input only, judge it by its track record)",
+        "\n".join(_premarket(files, day)),
         "## Current settings",
         "```json\n" + params_mod.dumps(params) + "```",
         "## Account-wide settings you may change (scope: account)",

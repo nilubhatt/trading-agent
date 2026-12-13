@@ -171,6 +171,22 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
         _log_later = f"ALERT: could not load range history for the sit-out filter ({type(e).__name__}); sitting out today"
     else:
         _log_later = None
+
+    # Morning market bias (pre-market job) and multi-day trend: inputs that can only make the engine
+    # pickier. The trend is computed here from daily bars so the trend filter works even when the
+    # pre-market job failed; events come from the calendar in the knowledge base.
+    from .. import premarket, trend
+    morning_note = None
+    try:
+        daily = broker.bars(engine.symbols, session_open - timedelta(days=45), session_open, timeframe="1Day")
+        closes = trend.daily_closes([b for b in daily if b.ts.astimezone(ET).date().isoformat() < day])
+        trends = {s: trend.detect(closes.get(s, [])) for s in engine.symbols}
+    except Exception as e:  # noqa: BLE001
+        trends = {}
+        morning_note = f"could not load daily bars for the trend ({type(e).__name__}); no trend filter today"
+    events = premarket.events_for(day, files)
+    bias = premarket.load(files, day) or {}
+    engine.set_morning(bias.get("symbols", {}), trends, premarket.high_impact_groups(events))
     state = {
         "day": day, "engine": engine, "guard": guard_state, "orders": {},
         "last_bar_end": session_open, "today_bars": [], "params_version": params.get("version"),
@@ -184,6 +200,13 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     if _log_later:
         state["alerts"].append(_log_later)
         _log(state, _log_later)
+    if morning_note:
+        _log(state, morning_note)
+    if engine.trend_dir:
+        _log(state, "trend filter: " + ", ".join(f"{s} only {'long' if d == 'up' else 'short'}"
+                                                   for s, d in sorted(engine.trend_dir.items())))
+    if events:
+        _log(state, "events today: " + "; ".join(f"{e['time']} {e['name']}" for e in events))
     return state
 
 
@@ -291,6 +314,18 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
     acct = broker.account()
     day_bars = sorted({(b.ts, b.symbol): b for b in state["today_bars"]}.values(), key=lambda b: (b.ts, b.symbol))
     files.write(f"data/bars/1min/{day}.csv", bars_to_csv(day_bars), f"Bars for {day}")
+    from .. import premarket, shadow_overnight
+    try:  # overnight-hold shadow for commodities (no orders; Nil: "Test both")
+        start = datetime.fromisoformat(f"{day}T09:30:00").replace(tzinfo=ET).astimezone(timezone.utc)
+        hist = [b for b in broker.bars(list(shadow_overnight.SYMBOLS), start - timedelta(days=60), start, timeframe="1Day")
+                if b.ts.astimezone(ET).date().isoformat() < day]
+        shadow_overnight.update(files, day, hist, day_bars)
+    except Exception as e:  # noqa: BLE001
+        _log(state, f"could not run the overnight shadow ({type(e).__name__})")
+    try:  # how well did this morning's bias call the open and the day?
+        premarket.score_day(files, day, day_bars)
+    except Exception as e:  # noqa: BLE001
+        _log(state, f"could not score the morning bias ({type(e).__name__})")
     gate_refusals = [{"ts": r["ts"], "symbol": r["symbol"], "strategy": r.get("strategy", ""),
                       "why": "risk gate: " + r["refused"]} for r in state["gate"].log]
     journal.write_day(files, day=day, trades=engine.closed, rejections=engine.rejections + gate_refusals,

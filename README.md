@@ -11,7 +11,7 @@ Private repo. Paper trading only: the code refuses any Alpaca address except the
   own benchmarks, exits that let winners run, backtester with spread and fees, Alpaca paper
   broker, minute-by-minute live runner, multi-agent nightly review with a plain-code validator
   and signed settings (both versions), audit trail, daily report, knowledge base, AWS template
-  with a token-free GitHub sync, a secured TradingView webhook, a discipline auditor, 59 passing tests.
+  with a token-free GitHub sync, a secured TradingView webhook, a discipline auditor, the sit-out rule, a morning market bias, an overnight-hold shadow test, 83 passing tests.
 - **Deployed:** on AWS us-east-2 since Dec 13 2026, armed for paper trading from Mon Dec 14.
 - **Strategy:** only a **placeholder** (`orb_placeholder`, an opening-range breakout) that
   exists to prove the pipeline end to end. The real strategies will come from the ArcisFX

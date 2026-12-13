@@ -15,6 +15,7 @@ AWS_OWNED = [
     "data/",
     "signals/",
     "knowledge-base/journal/",
+    "knowledge-base/premarket/",
     "knowledge-base/experiments/",
     "knowledge-base/changelog.md",
     "knowledge-base/lessons.md",

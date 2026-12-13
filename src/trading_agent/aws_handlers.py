@@ -28,6 +28,7 @@ PARAMS = {
     "ANTHROPIC_KEY_PARAM": "ANTHROPIC_API_KEY",
     "SIGNING_KEY_PARAM": "PARAMS_SIGNING_KEY",
     "TV_WEBHOOK_SECRET_PARAM": "TV_WEBHOOK_SECRET",
+    "EIA_KEY_PARAM": "EIA_API_KEY",
 }
 
 
@@ -69,6 +70,25 @@ def tick_handler(event, context):
     from .live.state import S3StateStore
 
     return tick(AlpacaPaperBroker(), S3StateStore(), _files())
+
+
+def premarket_handler(event, context):
+    """04:00, 08:00 and 09:15 ET on weekdays: write the morning market bias. Never trades."""
+    _load_secrets()
+    from . import premarket
+    from .live.broker import AlpacaPaperBroker
+
+    broker = AlpacaPaperBroker()
+    now = datetime.now(timezone.utc)
+    day = (event or {}).get("day")
+    if not day:
+        clk = broker.clock()
+        from .clock import ET
+        day = now.astimezone(ET).date().isoformat()
+        if not clk.is_open and clk.next_open.astimezone(ET).date().isoformat() != day:
+            return {"skipped": f"no session on {day}"}
+    b = premarket.run(broker, _files(), day, now, eia_key=os.environ.get("EIA_API_KEY"))
+    return {"day": day, "groups": {g: i["direction"] for g, i in b["groups"].items()}, "missing": b["missing"]}
 
 
 def end_of_day_handler(event, context):

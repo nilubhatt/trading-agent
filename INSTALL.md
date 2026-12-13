@@ -11,9 +11,9 @@ The agent trades **Alpaca paper only** (it refuses any other Alpaca address). Re
 
 | Piece | Where | What it does |
 |---|---|---|
-| Stack `trading-agent` | AWS us-east-2 (SAM) | Five Lambdas: Tick (every minute in market hours), EndOfDay (16:10 ET), Review (16:30 ET), Validate (20:00 ET fallback), TradingView webhook |
+| Stack `trading-agent` | AWS us-east-2 (SAM) | Six Lambdas: Premarket (04:00, 08:00, 09:15 ET morning market bias; never trades), Tick (every minute in market hours), EndOfDay (16:10 ET), Review (16:30 ET), Validate (20:00 ET fallback), TradingView webhook |
 | State bucket `trading-agent-<account>-state` | S3 | Everything the Lambdas read and write, under `repo/`; trading state in `state/runner.pkl` |
-| Schedules | EventBridge **Scheduler** | Starts the four timed Lambdas (they do not show under EventBridge "Rules") |
+| Schedules | EventBridge **Scheduler** | Starts the five timed Lambdas (they do not show under EventBridge "Rules") |
 | GitHub repo `nilubhatt/trading-agent` (private) | GitHub | The code and the knowledge base. A GitHub Action copies files between the repo and the bucket; no GitHub token is stored anywhere |
 | Evening report | Email via Amazon SES | Sent to the address given as `ReportTo` at deploy |
 
@@ -31,6 +31,7 @@ an email, the repo or a commit. You add them yourself, in your own terminal or C
 | `/family-calendar/anthropic-api-key` | Claude API key (nightly review on AWS) |
 | `/trading-app/params-signing-key` | random key that signs approved settings |
 | `/trading-app/tv-webhook-secret` | TradingView passphrase (only once you turn alerts on) |
+| `/trading-app/eia-api-key` | Optional free EIA API key for natural gas storage numbers; skipped if absent |
 
 The only GitHub setting is one repo **variable** (not a secret): `AWS_SYNC_ROLE_ARN`.
 
@@ -178,6 +179,19 @@ aws lambda get-function-configuration --region us-east-2 --function-name $(aws l
 
 You want four schedules `ENABLED`, a signature with `"signed_by": "human:nil"` (or a later one
 signed by the review), and `"sip"`.
+
+## Morning market bias
+
+Read today's note:
+
+```
+aws s3 cp s3://trading-agent-489642051562-state/repo/knowledge-base/premarket/$(TZ=America/New_York date +%F).md -
+```
+
+Run it by hand (for example after a redeploy): `aws lambda invoke --region us-east-2 --function-name $(aws cloudformation describe-stack-resource --region us-east-2 --stack-name trading-agent --logical-resource-id PremarketFunction --query StackResourceDetail.PhysicalResourceId --output text) /dev/stdout`
+
+Optional gas storage numbers: register for a free key at the EIA open-data site, then store it
+yourself: `aws ssm put-parameter --region us-east-2 --name /trading-app/eia-api-key --type SecureString --value '<your key>'`.
 
 ## Day-to-day controls
 

@@ -186,6 +186,8 @@ class FakeBroker:
 
     def bars(self, symbols, start, end, timeframe="1Min"):
         got = [b for b in self.all if b.symbol in symbols and start <= b.ts < end]
+        if timeframe == "1Day":
+            return []  # no daily history in this fake: no multi-day trend
         if timeframe == "5Min":
             got = [b for b in self.HISTORY if b.symbol in symbols and start <= b.ts < end] + data.resample(got, 5)
         return got

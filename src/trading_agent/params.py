@@ -116,6 +116,14 @@ SIT_OUT_PARAM_SPACE: dict[str, ParamSpec] = {
     "min_setup_quality": ParamSpec(0.5, 0.0, 1.0, help="Skip signals whose setup score (0 to 1) is below this, when the strategy scores them."),
 }
 
+# Morning market bias and multi-day trend (Nil, Dec 13 2026). See premarket.py and trend.py. These are
+# inputs that can only make the engine pickier, never looser. Human-only, like the sit-out settings.
+BIAS_PARAM_SPACE: dict[str, ParamSpec] = {
+    "trend_filter": ParamSpec(False, help="Only enter in the direction of the multi-day trend when one is clear."),
+    "event_extra_pace": ParamSpec(0.1, 0.0, 0.5, help="On a high-impact event day for this group, raise min_pace by this much."),
+}
+DEFAULT_GROUP_BIAS = {"commodities": {"trend_filter": True}}
+
 DEFAULT_SYMBOL_OVERRIDES = {"UNG": {"sizing": {"risk_scale": 0.5}}}
 
 SETUP_APPROVAL = {"by": "human:setup", "on": "2026-12-13", "note": "placeholder, pipeline test on paper only"}
@@ -136,6 +144,7 @@ def default_params() -> dict:
             "exits": {k: s.default for k, s in EXIT_PARAM_SPACE.items()},
             "sizing": {k: s.default for k, s in SIZING_PARAM_SPACE.items()},
             "sit_out": {k: s.default for k, s in SIT_OUT_PARAM_SPACE.items()},
+            "bias": {**{k: s.default for k, s in BIAS_PARAM_SPACE.items()}, **DEFAULT_GROUP_BIAS.get(g, {})},
             "strategies": {name: _strategy_defaults(cls) for name, cls in registry.all_strategies().items()},
         }
     return {"schema": SCHEMA, "version": 1,
@@ -160,6 +169,8 @@ def spec_for(path: str) -> ParamSpec:
             return SIZING_PARAM_SPACE[p[3]]
         if len(p) == 4 and p[2] == "sit_out":
             raise KeyError("only a named person can change the sit-out settings (sign-params)")
+        if len(p) == 4 and p[2] == "bias":
+            raise KeyError("only a named person can change the market-bias settings (sign-params)")
         if p[2] == "strategies" and len(p) >= 5:
             cls = registry.get(p[3])
             if len(p) == 5 and p[4] == "enabled":
@@ -283,6 +294,8 @@ def resolve(params: dict, symbol: str) -> dict:
               **over.get("sizing", {})}
     sit_out = {**{k: v.default for k, v in SIT_OUT_PARAM_SPACE.items()}, **group.get("sit_out", {}),
                **over.get("sit_out", {})}
+    bias = {**{k: v.default for k, v in BIAS_PARAM_SPACE.items()}, **DEFAULT_GROUP_BIAS.get(g, {}),
+            **group.get("bias", {}), **over.get("bias", {})}
     strategies, blocked = {}, {}
     names = set(group["strategies"]) | set(over.get("strategies", {}))
     for name in sorted(names):
@@ -298,7 +311,7 @@ def resolve(params: dict, symbol: str) -> dict:
         strategies[name] = {**cfg.get("params", {}), **so.get("params", {})}
     risk = round(params["account"]["risk_per_trade_usd"] * sizing["risk_scale"], 2)
     return {"group": g, "account": params["account"], "exits": exits, "sizing": sizing,
-            "risk_per_trade_usd": risk, "sit_out": sit_out, "strategies": strategies, "blocked": blocked}
+            "risk_per_trade_usd": risk, "sit_out": sit_out, "bias": bias, "strategies": strategies, "blocked": blocked}
 
 
 # -- checks -------------------------------------------------------------------------------------
@@ -321,6 +334,13 @@ def _check_sit_out(cfg: dict, where: str) -> None:
         if k not in SIT_OUT_PARAM_SPACE:
             raise ValueError(f"unknown sit-out setting '{k}' in {where}")
         SIT_OUT_PARAM_SPACE[k].validate(v)
+
+
+def _check_bias(cfg: dict, where: str) -> None:
+    for k, v in cfg.items():
+        if k not in BIAS_PARAM_SPACE:
+            raise ValueError(f"unknown market-bias setting '{k}' in {where}")
+        BIAS_PARAM_SPACE[k].validate(v)
 
 
 def _check_strategies(strats: dict, where: str, partial: bool) -> None:
@@ -355,16 +375,18 @@ def validate(params: dict) -> None:
         _check_exits(cfg.get("exits", {}), g)
         _check_sizing(cfg.get("sizing", {}), g)
         _check_sit_out(cfg.get("sit_out", {}), g)
+        _check_bias(cfg.get("bias", {}), g)
         _check_strategies(cfg.get("strategies", {}), g, partial=False)
     for sym, cfg in params.get("symbols", {}).items():
         if sym not in UNIVERSE:
             raise ValueError(f"{sym} is not in the ETF universe")
         for k in cfg:
-            if k not in ("exits", "sizing", "sit_out", "strategies"):
+            if k not in ("exits", "sizing", "sit_out", "bias", "strategies"):
                 raise ValueError(f"unknown key '{k}' for symbol {sym}")
         _check_exits(cfg.get("exits", {}), sym)
         _check_sizing(cfg.get("sizing", {}), sym)
         _check_sit_out(cfg.get("sit_out", {}), sym)
+        _check_bias(cfg.get("bias", {}), sym)
         _check_strategies(cfg.get("strategies", {}), sym, partial=True)
     for sym in UNIVERSE:
         if params.get("groups", {}).get(group_of(sym)) is None:
@@ -390,6 +412,7 @@ def merged(params: dict) -> dict:
         out["groups"][g]["exits"].update(cfg.get("exits", {}))
         out["groups"][g]["sizing"].update(cfg.get("sizing", {}))
         out["groups"][g]["sit_out"].update(cfg.get("sit_out", {}))
+        out["groups"][g]["bias"].update(cfg.get("bias", {}))
         for name, sc in cfg.get("strategies", {}).items():
             tgt = out["groups"][g]["strategies"].setdefault(name, {"enabled": False, "params": {}, "approval": None})
             tgt["enabled"] = sc.get("enabled", tgt["enabled"])
