@@ -35,9 +35,9 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 20 | Swing Trading Blueprint Pre-Record 4 - 2nd Session | 19:31 | Read on screen ([notes](lessons/20-swing-trading-blueprint-pre-record-4.md)); script captured well; BOPB rule |
 | 21 | Swing Trading Blueprint Pre-Record 5 - 2nd Live Session | 14:55 | Read on screen ([notes](lessons/21-swing-trading-blueprint-pre-record-5.md)); document partly captured |
 | 22 | Risk Management | 20:48 | Read on screen ([notes](lessons/22-risk-management.md)); slides captured, speech not; DCA/hedging/leverage conflict with hard stops |
-| 23 | Setting up for Swing Trading | 18:50 | Locked |
-| 24 | Advanced Candlestick Trading | 1:25:56 | Locked |
-| 25 | Advanced Chart Pattern Trading | 56:37 | Locked |
+| 23 | Setting up for Swing Trading | 18:50 | Read on screen ([notes](lessons/23-setting-up-for-swing-trading.md)); tools tour, little system content |
+| 24 | Advanced Candlestick Trading | 1:25:56 | Read on screen ([notes](lessons/24-advanced-candlestick-trading.md)); the 7-step method + candlestick rules captured well |
+| 25 | Advanced Chart Pattern Trading | 56:37 | Read on screen ([notes](lessons/25-advanced-chart-pattern-trading.md)); pattern document captured well |
 | 26 | Swing Trading Blueprint V4 V1 | 45:29 | Locked |
 | 27 | Widow Maker Natural Gas Chapt. 6 Pre-Record | 42:58 | Locked |
 | 28 | Widow Maker Natural Gas Trading Techniques V1 | 1:48:15 | Locked |
