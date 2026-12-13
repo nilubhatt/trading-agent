@@ -20,11 +20,11 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 5 | Candlestick Patterns - Best Trade Setups | 31:04 | Read on screen ([notes](lessons/05-candlestick-best-trade-setups.md)); chart walkthrough, partial |
 | 6 | Introduction to Swing Trading | 13:28 | Read on screen ([notes](lessons/06-introduction-to-swing-trading.md)); slides captured well |
 | 7 | Live Session 4 - Advanced Chart Patterns | 46:07 | Read on screen ([notes](lessons/07-live-session-4-advanced-chart-patterns.md)); handout captured well |
-| 8 | Live Session 5 - Advanced Indicator Analysis | 59:48 | Locked |
-| 9 | Live Session 6 - Fundamental and COT Analysis | 1:12:14 | Locked |
-| 10 | Live Session 7 - Risk Management and Hedging | 1:02:06 | Locked |
-| 11 | Live Session 8(b) - Energies (NATGAS, Crude and Uranium) | ~1h | Locked |
-| 12 | Live Session 9 - Personalities of Different Instruments | ~38m | Locked |
+| 8 | Live Session 5 - Advanced Indicator Analysis | 59:48 | Read on screen ([notes](lessons/08-live-session-5-advanced-indicator-analysis.md)); handout captured well |
+| 9 | Live Session 6 - Fundamental and COT Analysis | 1:12:14 | Read on screen ([notes](lessons/09-live-session-6-fundamental-and-cot-analysis.md)); handout mostly captured |
+| 10 | Live Session 7 - Risk Management and Hedging | 1:02:06 | Read on screen ([notes](lessons/10-live-session-7-risk-management-and-hedging.md)); handout captured well; conflicts with hard stops |
+| 11 | Live Session 8(b) - Energies (NATGAS, Crude and Uranium) | ~1h | Read on screen ([notes](lessons/11-live-session-8b-energies.md)); handout mostly captured; key for UNG |
+| 12 | Live Session 9 - Personalities of Different Instruments | 37:46 | Read on screen ([notes](lessons/12-live-session-9-personalities-of-instruments.md)); handout mostly captured |
 | 13 | Live Session 10 - Putting it all Together | 53:04 | Locked |
 | 14 | Natural Gas Hedging Strategy | 8:06 | Locked |
 | 15 | Natural Gas Course Introduction | 2:16 | Locked |
