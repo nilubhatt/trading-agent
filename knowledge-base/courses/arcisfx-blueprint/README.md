@@ -30,11 +30,11 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 15 | Natural Gas Course Introduction | 2:16 | Read on screen ([notes](lessons/15-natural-gas-course-introduction.md)); short intro, partial |
 | 16 | Natural Gas Hedging Strategy - Max Profit/Min Risk | 14:49 | Read on screen ([notes](lessons/16-natural-gas-hedging-max-profit-min-risk.md)); chart only, speech not captured |
 | 17 | Swing Trading Essentials - Beginner to Advanced | 44:36 | Read on screen ([notes](lessons/17-swing-trading-essentials.md)); script captured well (sections 1–4) |
-| 18 | Swing Trading 2nd Live Session Pre-Record | 20:29 | Locked |
-| 19 | Swing Trading Blueprint 2nd Live Session Pre-Record 3 | 27:19 | Locked |
-| 20 | Swing Trading Blueprint Pre-Record 4 - 2nd Session | 19:31 | Locked |
-| 21 | Swing Trading Blueprint Pre-Record 5 - 2nd Live Session | ~15m | Locked |
-| 22 | Risk Management | 20:48 | Locked |
+| 18 | Swing Trading 2nd Live Session Pre-Record | 20:29 | Read on screen ([notes](lessons/18-swing-trading-2nd-live-session-pre-record.md)); script captured well |
+| 19 | Swing Trading Blueprint 2nd Live Session Pre-Record 3 | 27:19 | Read on screen ([notes](lessons/19-swing-trading-blueprint-pre-record-3.md)); script captured well |
+| 20 | Swing Trading Blueprint Pre-Record 4 - 2nd Session | 19:31 | Read on screen ([notes](lessons/20-swing-trading-blueprint-pre-record-4.md)); script captured well; BOPB rule |
+| 21 | Swing Trading Blueprint Pre-Record 5 - 2nd Live Session | 14:55 | Read on screen ([notes](lessons/21-swing-trading-blueprint-pre-record-5.md)); document partly captured |
+| 22 | Risk Management | 20:48 | Read on screen ([notes](lessons/22-risk-management.md)); slides captured, speech not; DCA/hedging/leverage conflict with hard stops |
 | 23 | Setting up for Swing Trading | 18:50 | Locked |
 | 24 | Advanced Candlestick Trading | 1:25:56 | Locked |
 | 25 | Advanced Chart Pattern Trading | 56:37 | Locked |
