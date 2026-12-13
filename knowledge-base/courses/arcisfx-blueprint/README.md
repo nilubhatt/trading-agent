@@ -13,13 +13,13 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 ## Lesson index (course order)
 | # | Lesson | Length | Status |
 |---|---|---|---|
-| 1 | Traders' Psychology | 25:37 | Read on screen, partial (see file) |
-| 2 | Advanced Technical Analysis | 26:03 | Locked |
-| 3 | Candlestick Patterns Made Easy(er) | 52:33 | Locked |
-| 4 | Addendum - Advanced Analysis 2 | 15:23 | Locked |
-| 5 | Candlestick Patterns - Best Trade Setups | 31:04 | Locked |
-| 6 | Introduction to Swing Trading | 13:28 | Locked |
-| 7 | Live Session 4 - Advanced Chart Patterns | 46:07 | Locked |
+| 1 | Traders' Psychology | 25:37 | Read on screen ([notes](lessons/01-traders-psychology.md)); partial |
+| 2 | Advanced Technical Analysis | 26:03 | Read on screen ([notes](lessons/02-advanced-technical-analysis.md)); chart walkthrough, partial |
+| 3 | Candlestick Patterns Made Easy(er) | 52:33 | Read on screen ([notes](lessons/03-candlestick-patterns-made-easier.md)); slides captured well |
+| 4 | Addendum - Advanced Analysis 2 | 15:23 | Read on screen ([notes](lessons/04-addendum-advanced-analysis-2.md)); chart walkthrough, partial |
+| 5 | Candlestick Patterns - Best Trade Setups | 31:04 | Read on screen ([notes](lessons/05-candlestick-best-trade-setups.md)); chart walkthrough, partial |
+| 6 | Introduction to Swing Trading | 13:28 | Read on screen ([notes](lessons/06-introduction-to-swing-trading.md)); slides captured well |
+| 7 | Live Session 4 - Advanced Chart Patterns | 46:07 | Read on screen ([notes](lessons/07-live-session-4-advanced-chart-patterns.md)); handout captured well |
 | 8 | Live Session 5 - Advanced Indicator Analysis | 59:48 | Locked |
 | 9 | Live Session 6 - Fundamental and COT Analysis | 1:12:14 | Locked |
 | 10 | Live Session 7 - Risk Management and Hedging | 1:02:06 | Locked |
