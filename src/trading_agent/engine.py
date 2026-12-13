@@ -12,6 +12,9 @@ Order of checks on each bar
    setup is gone; otherwise move the stop if the breakeven / trail rule says so.
 3. No open trade: ask the symbol's strategies for a signal; size it to the risk budget;
    reject it if the stop is too tight, a limit is hit, or the guardrails say no.
+
+Every action then goes through the risk gate (``risk_gate.py``) at the broker boundary,
+which re-checks the hard limits in plain code before anything reaches a broker.
 """
 
 from __future__ import annotations
@@ -27,32 +30,47 @@ from .models import (
 )
 from .sizing import risk_usd, shares_for_risk
 from .strategies import BarContext, registry
+from .params import resolve
 from .trade_manager import update_stop
-from .universe import costs_for, sell_fees
+from .universe import UNIVERSE, costs_for, sell_fees
 
 
 class Engine:
-    def __init__(self, params: dict, guard: RiskGuard, bar_minutes: int = 5):
+    """``params`` is the full schema-2 settings file. Each symbol gets its own resolved
+    settings (``params.resolve``): its group's exits with any symbol override, and only the
+    strategies that are enabled AND approved for it. ``symbols`` limits the engine to some
+    instruments (used to backtest one group at a time)."""
+
+    def __init__(self, params: dict, guard: RiskGuard, bar_minutes: int = 5,
+                 symbols: list[str] | tuple[str, ...] | None = None):
         self.params = params
-        self.risk = params["risk"]
+        self.account = params["account"]
         self.guard = guard
         self.bar = timedelta(minutes=bar_minutes)
-        self.no_entries_after = parse_hhmm(self.risk["no_new_entries_after"])
+        self.no_entries_after = parse_hhmm(self.account["no_new_entries_after"])
 
+        wanted = set(symbols) if symbols is not None else set(UNIVERSE)
+        self.settings: dict[str, dict] = {}
         self.strategies: dict[str, list] = {}
-        for name, cfg in params["strategies"].items():
-            if not cfg.get("enabled"):
+        self.blocked: dict[str, dict] = {}
+        for sym in UNIVERSE:
+            if sym not in wanted:
                 continue
-            cls = registry.get(name)
-            for sym in cfg["symbols"]:
-                self.strategies.setdefault(sym, []).append(cls(cfg["params"], sym))
+            r = resolve(params, sym)
+            if r["blocked"]:
+                self.blocked[sym] = r["blocked"]
+            if not r["strategies"]:
+                continue
+            self.settings[sym] = r
+            self.strategies[sym] = [registry.get(n)(p, sym) for n, p in r["strategies"].items()]
         self.symbols = sorted(self.strategies)
 
-        period = int(self.risk["atr_period"])
+        period = int(self.account["atr_period"])
         self.atr = {s: RollingATR(period) for s in self.symbols}
         self.vwap = {s: SessionVWAP() for s in self.symbols}
         self.day_bars: dict[str, list[Bar]] = {s: [] for s in self.symbols}
         self.last_price: dict[str, float] = {}
+        self.last_equity: float = guard.state.high_water_mark
 
         self.open_trades: dict[str, OpenTrade] = {}
         self.pending: dict[str, EnterAction] = {}
@@ -60,6 +78,13 @@ class Engine:
         self.rejections: list[dict] = []
         self.day: str | None = None
         self.trades_today = 0
+
+    def exits_for(self, symbol: str) -> dict:
+        """Exit settings for one symbol, plus the account risk budget the trail rules use."""
+        return {**self.settings[symbol]["exits"], "risk_per_trade_usd": self.settings[symbol]["risk_per_trade_usd"]}
+
+    def risk_for(self, symbol: str) -> float:
+        return self.settings[symbol]["risk_per_trade_usd"]
 
     # -- day lifecycle -------------------------------------------------------------------------
     def start_day(self, day: str, equity: float) -> None:
@@ -73,17 +98,20 @@ class Engine:
                 strat.start_day()
 
     # -- risk helpers --------------------------------------------------------------------------
-    def open_risk_usd(self) -> float:
+    def open_trade_risk_usd(self) -> float:
+        """What open trades would lose if every stop were hit now (0 for trades past breakeven)."""
         total = 0.0
         for t in self.open_trades.values():
             loss_to_stop = (t.entry_price - t.stop_price) * t.qty * t.side.sign
             total += max(loss_to_stop, 0.0)
-        for a in self.pending.values():
-            total += self.risk["risk_per_trade_usd"]
         return total
+
+    def open_risk_usd(self) -> float:
+        return self.open_trade_risk_usd() + sum(self.risk_for(s) for s in self.pending)
 
     def check_guard(self, equity: float, ts: datetime) -> list[Action]:
         """Call once per timestamp with the marked account value. Flattens everything on a breach."""
+        self.last_equity = equity
         if self.guard.update(equity, ts.isoformat()):
             return self.flatten_all(self.guard.state.halt_reason or self.guard.state.day_halt_reason)
         return []
@@ -95,6 +123,7 @@ class Engine:
     # -- main entry point ------------------------------------------------------------------------
     def on_bar(self, bar: Bar, equity: float) -> list[Action]:
         sym = bar.symbol
+        self.last_equity = equity
         if sym not in self.strategies:
             return []
         if self.day != session_day(bar.ts):
@@ -116,8 +145,8 @@ class Engine:
             and self.atr[sym].ready
             and end_t < self.no_entries_after
             and end_t < guardrails.FLATTEN_BY_ET
-            and self.trades_today < self.risk["max_trades_per_day"]
-            and len(self.open_trades) + len(self.pending) < self.risk["max_concurrent_positions"]
+            and self.trades_today < self.account["max_trades_per_day"]
+            and len(self.open_trades) + len(self.pending) < self.account["max_concurrent_positions"]
             and not self.guard.must_flatten
         )
         ctx = BarContext(
@@ -147,7 +176,7 @@ class Engine:
         strat = self._strategy(trade)
         if strat is not None and not strat.setup_valid(trade, ctx):
             return [ExitAction(trade.symbol, "setup no longer valid")]
-        new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, self.risk, ctx.day_bars)
+        new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, self.exits_for(trade.symbol), ctx.day_bars)
         if new_stop is not None:
             trade.stop_price = new_stop
             return [MoveStopAction(trade.symbol, new_stop, "breakeven / trail")]
@@ -159,10 +188,10 @@ class Engine:
         wrong_side = (sig.stop_price >= est_entry) if sig.side is Side.LONG else (sig.stop_price <= est_entry)
         if wrong_side:
             return self._reject(sig, bar, "stop is on the wrong side of the entry")
-        if dist < self.risk["min_stop_atr"] * atr:
-            return self._reject(sig, bar, f"stop {dist:.3f} tighter than {self.risk['min_stop_atr']} ATR")
+        if dist < self.account["min_stop_atr"] * atr:
+            return self._reject(sig, bar, f"stop {dist:.3f} tighter than {self.account['min_stop_atr']} ATR")
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
-                              self.risk["risk_per_trade_usd"], self.risk["max_notional_per_trade"])
+                              self.risk_for(sig.symbol), self.account["max_notional_per_trade"])
         if qty <= 0:
             return self._reject(sig, bar, "size rounds to zero shares")
         new_risk = risk_usd(sig.symbol, est_entry, sig.stop_price, qty)

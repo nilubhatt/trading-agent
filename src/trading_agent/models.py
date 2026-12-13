@@ -85,6 +85,7 @@ class OpenTrade:
     peak_price: float  # best price seen since entry (high for longs, low for shorts)
     locked_in: bool = False
     entry_costs: float = 0.0  # fees paid on entry, in dollars
+    gate_stop: float | None = None  # last stop the risk gate passed to the broker
 
     def unrealized(self, price: float) -> float:
         return (price - self.entry_price) * self.qty * self.side.sign

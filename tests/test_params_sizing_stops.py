@@ -10,14 +10,39 @@ from trading_agent.trade_manager import update_stop
 
 def test_one_change_validated_and_versioned():
     p = params.default_params()
-    new = params.with_change(p, "risk.trail_atr_mult", 1.5)
-    assert new["risk"]["trail_atr_mult"] == 1.5 and new["version"] == p["version"] + 1
+    path = "groups.commodities.exits.trail_atr_mult"
+    new = params.with_change(p, path, 1.5)
+    assert new["groups"]["commodities"]["exits"]["trail_atr_mult"] == 1.5 and new["version"] == p["version"] + 1
+    assert new["groups"]["equity_index"]["exits"]["trail_atr_mult"] == 2.0  # other groups untouched
+    assert params.scope_of(path) == "commodities"
     with pytest.raises(ValueError):
-        params.with_change(p, "risk.trail_atr_mult", 99)
+        params.with_change(p, path, 99)
     with pytest.raises(KeyError):
         params.with_change(p, "guardrails.DAILY_LOSS_LIMIT_PCT", 0.05)
     with pytest.raises(ValueError):
-        params.with_change(p, "risk.trail_start_usd", 60)  # below breakeven trigger
+        params.with_change(p, "groups.sectors.exits.trail_start_usd", 60)  # below breakeven trigger
+
+
+def test_symbol_override_and_ung_half_size():
+    p = params.default_params()
+    assert params.resolve(p, "UNG")["risk_per_trade_usd"] == 50.0
+    assert params.resolve(p, "GLD")["risk_per_trade_usd"] == 100.0
+    p2 = params.with_change(p, "symbols.UNG.exits.trail_atr_mult", 3.0)
+    assert params.resolve(p2, "UNG")["exits"]["trail_atr_mult"] == 3.0
+    assert params.resolve(p2, "GLD")["exits"]["trail_atr_mult"] == 2.0
+    assert params.scope_of("symbols.UNG.exits.trail_atr_mult") == "commodities"
+
+
+def test_enabling_a_strategy_leaves_it_pending_until_approved():
+    p = params.with_change(params.default_params(), "groups.sectors.strategies.orb_placeholder.enabled", False)
+    assert "orb_placeholder" not in params.resolve(p, "XLK")["strategies"]
+    p = params.with_change(p, "groups.sectors.strategies.orb_placeholder.enabled", True)
+    r = params.resolve(p, "XLK")
+    assert "orb_placeholder" not in r["strategies"] and "orb_placeholder" in r["blocked"]
+    p = params.approve(p, "groups.sectors.strategies.orb_placeholder", "validation:record.md", "2026-12-14")
+    assert "orb_placeholder" in params.resolve(p, "XLK")["strategies"]
+    with pytest.raises(ValueError):
+        params.approve(p, "groups.sectors.strategies.orb_placeholder", "agent:strategist", "2026-12-14")
 
 
 def test_sizing_keeps_loss_near_budget_for_every_etf():

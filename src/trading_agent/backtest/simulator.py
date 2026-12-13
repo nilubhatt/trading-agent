@@ -21,14 +21,15 @@ from ..clock import session_day
 from ..engine import Engine
 from ..guardrails import RiskGuard
 from ..models import Bar, ClosedTrade, EnterAction, ExitAction, MoveStopAction, Side
+from ..risk_gate import RiskGate
 from ..universe import costs_for
 
 
 @dataclass
 class BacktestResult:
     trades: list[ClosedTrade]
-    daily: list[dict]  # one row per session: day, pnl, equity, spy_close
-    rejections: list[dict]
+    daily: list[dict]  # one row per session: day, pnl, equity, spy_close, prices {sym: [first open, last close]}
+    rejections: list[dict]  # signals the engine turned down, plus anything the risk gate refused
     guard_events: list[dict]
     start_equity: float
     params_version: int
@@ -36,13 +37,23 @@ class BacktestResult:
 
 
 class SimBroker:
-    def __init__(self, engine: Engine):
+    """Every action passes the same risk gate the live runner uses before it is queued."""
+
+    def __init__(self, engine: Engine, gate: RiskGate):
         self.engine = engine
+        self.gate = gate
         self.queued_entries: dict[str, EnterAction] = {}
         self.queued_exits: dict[str, str] = {}
+        self.now: datetime | None = None
 
     def submit(self, actions) -> None:
         for a in actions:
+            price = self.engine.last_price.get(a.symbol, 0.0)
+            decision = self.gate.check(a, ts=self.now, price=price, engine=self.engine)
+            if not decision.allowed:
+                if isinstance(a, EnterAction):
+                    self.engine.on_entry_cancelled(a.symbol)
+                continue
             if isinstance(a, EnterAction):
                 self.queued_entries[a.symbol] = a
             elif isinstance(a, ExitAction):
@@ -93,15 +104,18 @@ class SimBroker:
 
 
 def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
-                 bar_minutes: int = 5) -> BacktestResult:
+                 bar_minutes: int = 5, symbols: list[str] | None = None) -> BacktestResult:
+    """Replay ``bars`` through the engine. ``symbols`` limits trading to some instruments
+    (the nightly review tests a change on its own group only); buy-and-hold prices are still
+    recorded for every symbol in the data."""
     guard = RiskGuard.fresh(start_equity)
-    engine = Engine(params, guard, bar_minutes=bar_minutes)
-    broker = SimBroker(engine)
+    engine = Engine(params, guard, bar_minutes=bar_minutes, symbols=symbols)
+    gate = RiskGate(params)
+    broker = SimBroker(engine, gate)
 
     by_ts: dict[datetime, list[Bar]] = defaultdict(list)
     for b in bars:
-        if b.symbol in engine.strategies or b.symbol == "SPY":
-            by_ts[b.ts].append(b)
+        by_ts[b.ts].append(b)
 
     realized = 0.0
     daily: list[dict] = []
@@ -109,6 +123,7 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
     last_bars: dict[str, Bar] = {}
     day_trade_start = 0
     spy_close = None
+    prices: dict[str, list[float]] = {}
 
     def close_day():
         nonlocal realized
@@ -117,7 +132,8 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
         pnl = sum(t.net_pnl for t in day_trades)
         realized += pnl
         daily.append({"day": current_day, "pnl": round(pnl, 2), "equity": round(start_equity + realized, 2),
-                      "trades": len(day_trades), "spy_close": spy_close})
+                      "trades": len(day_trades), "spy_close": spy_close,
+                      "prices": {k: [round(v[0], 4), round(v[1], 4)] for k, v in sorted(prices.items())}})
 
     for ts in sorted(by_ts):
         day = session_day(ts)
@@ -127,18 +143,21 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
             current_day = day
             day_trade_start = len(engine.closed)
             last_bars = {}
+            prices = {}
             engine.start_day(day, start_equity + realized)
 
         for b in by_ts[ts]:
             if b.symbol in engine.strategies:
                 broker.on_bar_open(b)
             last_bars[b.symbol] = b
+            prices.setdefault(b.symbol, [b.open, b.close])[1] = b.close
             if b.symbol == "SPY":
                 spy_close = b.close
 
         day_realized = sum(t.net_pnl for t in engine.closed[day_trade_start:])
         unreal = sum(t.unrealized(last_bars[s].close) for s, t in engine.open_trades.items() if s in last_bars)
         equity = start_equity + realized + day_realized + unreal
+        broker.now = ts + engine.bar  # actions are sent when the bar closes
         broker.submit(engine.check_guard(equity, ts))
 
         for b in by_ts[ts]:
@@ -149,7 +168,11 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
         close_day()
 
     return BacktestResult(
-        trades=list(engine.closed), daily=daily, rejections=engine.rejections,
+        trades=list(engine.closed), daily=daily,
+        rejections=engine.rejections + [
+            {"ts": r["ts"], "symbol": r["symbol"], "strategy": r.get("strategy", ""),
+             "why": "risk gate: " + r["refused"]} for r in gate.log],
         guard_events=list(guard.state.events), start_equity=start_equity,
         params_version=int(params.get("version", 0)),
+        meta={"symbols": engine.symbols, "blocked": engine.blocked},
     )

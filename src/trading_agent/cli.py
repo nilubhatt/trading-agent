@@ -31,7 +31,13 @@ def cmd_backtest(a) -> int:
     if not bars:
         print(f"No bars found in {a.data}. Add data (AWS end-of-day job) or use --synthetic.")
         return 1
-    res = run_backtest(bars, params)
+    symbols = None
+    if a.group:
+        from .universe import GROUPS
+        symbols = list(GROUPS[a.group])
+    elif a.symbols:
+        symbols = a.symbols.split(",")
+    res = run_backtest(bars, params, symbols=symbols)
     s = summarize(res)
     print(format_summary(s))
     if a.json:
@@ -40,6 +46,8 @@ def cmd_backtest(a) -> int:
 
 
 def cmd_params(a) -> int:
+    if a.action == "init":
+        return cmd_params_init(a)
     p = params_mod.load(a.params)
     if a.action == "show":
         print(params_mod.dumps(p))
@@ -50,35 +58,108 @@ def cmd_params(a) -> int:
     elif a.action == "validate":
         params_mod.validate(p)
         print("params OK")
-    elif a.action == "init":
-        Path(a.params).write_text(params_mod.dumps(params_mod.default_params()))
-        print(f"wrote defaults to {a.params}")
     return 0
 
 
-def cmd_review(a) -> int:
-    from .review import loop
+def cmd_params_init(a) -> int:
+    path = Path(a.params)
+    if path.exists() and not a.force:
+        print(f"{path} exists; use --force to overwrite it with the defaults")
+        return 1
+    path.write_text(params_mod.dumps(params_mod.default_params()))
+    print(f"wrote defaults to {path} (unsigned; sign with `trading-agent sign-params`)")
+    return 0
 
-    files = LocalFileStore(a.repo)
+
+def _store(a):
+    if getattr(a, "s3", False):
+        from .storage import S3FileStore
+        a.bucket = _bucket(a)
+        return S3FileStore(a.bucket)
+    return LocalFileStore(a.repo)
+
+
+def _bucket(a) -> str:
+    """The state bucket: --bucket, $STATE_BUCKET, or the name the SAM template gives it in the
+    caller's own AWS account."""
+    import os
+    bucket = getattr(a, "bucket", None) or os.environ.get("STATE_BUCKET")
+    if not bucket:
+        import boto3
+        acct = boto3.client("sts", region_name="us-east-2").get_caller_identity()["Account"]
+        bucket = f"trading-agent-{acct}-state"
+    return bucket
+
+
+def cmd_review(a) -> int:
+    from .review import orchestrator, validator
+
+    files = _store(a)
     if a.action == "prepare":
-        loop.prepare(files, a.day)
-        print(f"wrote review/inbox/{a.day}/packet.md")
-        return 0
-    if a.reviewer == "channel":
-        from .review.reviewers.channel import ChannelReviewer
-        reviewer = ChannelReviewer(files)
-    else:
-        from .review.reviewers.api import ClaudeApiReviewer
-        reviewer = ClaudeApiReviewer()
-    out = loop.run_review(files, a.day, reviewer)
-    print(json.dumps(out, indent=1, default=str))
+        facts = orchestrator.prepare(files, a.day)
+        print(f"wrote review/inbox/{a.day}/facts.json ({len(facts['metrics'])} metrics) and packet.md")
+    elif a.action == "agents":
+        from .review.reviewers.api import ClaudeApiAgents
+        orchestrator.run_agents(files, a.day, ClaudeApiAgents())
+        print(f"agents wrote analysis.json, proposals.json, critiques.json in review/inbox/{a.day}/")
+    elif a.action == "prompt":
+        # the exact input one in-channel subagent gets: same text the API version sends
+        from .review import roles
+        if not a.role:
+            print("--role is required for prompt")
+            return 1
+        box = orchestrator.inbox(a.day)
+        packet = files.read(f"{box}/packet.md")
+        if not packet:
+            print(f"no packet for {a.day}")
+            return 1
+        def _j(name):
+            t = files.read(f"{box}/{name}")
+            return json.loads(t) if t else None
+        print(roles.prompt_for(a.role, packet, analysis=_j("analysis.json"), proposals=_j("proposals.json")))
+    elif a.action == "check":
+        if not a.role:
+            print("--role is required for check")
+            return 1
+        v = orchestrator.check_agent_file(files, a.day, a.role, who=a.who)
+        print(f"{a.role} file OK: " + json.dumps(v)[:300])
+    elif a.action == "validate":
+        out = validator.validate_day(files, a.day)
+        print(json.dumps(out, indent=1, default=str))
+    return 0
+
+
+def _signing_key(a) -> str:
+    import os
+    if os.environ.get("PARAMS_SIGNING_KEY"):
+        return os.environ["PARAMS_SIGNING_KEY"]
+    import boto3  # uses the AWS credentials of whoever runs this (Nil), never stored here
+    return boto3.client("ssm", region_name=a.region).get_parameter(
+        Name=a.ssm_param, WithDecryption=True)["Parameter"]["Value"].strip()
+
+
+def cmd_sign_params(a) -> int:
+    """HUMAN USE: sign a settings file so the live runner will trade it."""
+    from . import signing
+    files = _store(a)
+    text = Path(a.params).read_text() if a.params else files.read(signing.PARAMS_PATH)
+    if not text:
+        print("no settings file to sign")
+        return 1
+    params = params_mod.merged(json.loads(text))
+    if a.approve:
+        params = params_mod.approve(params, a.approve, f"human:{a.who}", date.today().isoformat())
+    signing.write_signed(files, params, f"human:{a.who}", f"Settings v{params['version']} signed by {a.who}",
+                         key=_signing_key(a))
+    where = f"s3://{a.bucket or 'STATE_BUCKET'}/repo/" if a.s3 else a.repo
+    print(f"signed settings v{params['version']} as {a.who} and wrote them to {where}")
     return 0
 
 
 def cmd_report(a) -> int:
     from .report import daily
 
-    files = LocalFileStore(a.repo)
+    files = _store(a)
     rep = daily.build(files, a.day)
     path = daily.save(files, a.day, rep)
     print(rep["text"])
@@ -91,7 +172,7 @@ def cmd_reset_halt(a) -> int:
         print("This clears the 10% drawdown halt. Re-run with --confirm I-UNDERSTAND. Human use only.")
         return 1
     from .live.state import LocalStateStore, S3StateStore
-    store = S3StateStore() if a.s3 else LocalStateStore(a.state)
+    store = S3StateStore(_bucket(a)) if a.s3 else LocalStateStore(a.state)
     state = store.load()
     if not state or "guard" not in state:
         print("no state found")
@@ -116,31 +197,53 @@ def main(argv=None) -> int:
     b.add_argument("--days", type=int, default=60)
     b.add_argument("--seed", type=int, default=7)
     b.add_argument("--json", action="store_true")
+    b.add_argument("--group", help="trade only one instrument group (equity_index, sectors, commodities)")
+    b.add_argument("--symbols", help="comma-separated symbols to trade")
     b.set_defaults(fn=cmd_backtest)
 
     p = sub.add_parser("params", help="show, list or validate parameters")
     p.add_argument("action", choices=["show", "paths", "validate", "init"])
     p.add_argument("--params", default=str(REPO / "config/params.json"))
+    p.add_argument("--force", action="store_true", help="init: overwrite an existing file")
     p.set_defaults(fn=cmd_params)
 
-    r = sub.add_parser("review", help="nightly review")
-    r.add_argument("action", choices=["prepare", "run"])
+    def where(x):
+        x.add_argument("--repo", default=str(REPO))
+        x.add_argument("--s3", action="store_true", help="use the AWS bucket instead of a local checkout")
+        x.add_argument("--bucket", help="bucket name (default: STATE_BUCKET env var)")
+
+    r = sub.add_parser("review", help="nightly review steps")
+    r.add_argument("action", choices=["prepare", "agents", "prompt", "check", "validate"],
+                   help="prepare: facts + packet; agents: run the 3 agents via the Claude API; "
+                        "prompt: print one agent's full input (in-channel version); "
+                        "check: check one in-channel agent file; validate: plain-code validator")
     r.add_argument("--day", default=date.today().isoformat())
-    r.add_argument("--reviewer", choices=["channel", "api"], default="channel")
-    r.add_argument("--repo", default=str(REPO))
+    r.add_argument("--role", choices=["analyst", "strategist", "critic"])
+    r.add_argument("--who", default="in-channel subagent")
+    where(r)
     r.set_defaults(fn=cmd_review)
+
+    sp = sub.add_parser("sign-params", help="HUMAN ONLY: sign settings so the live runner trades them")
+    sp.add_argument("--who", required=True)
+    sp.add_argument("--params", help="file to sign (default: the current settings file in the store)")
+    sp.add_argument("--approve", help="also approve a strategy, e.g. groups.sectors.strategies.<name>")
+    sp.add_argument("--ssm-param", default="/trading-app/params-signing-key")
+    sp.add_argument("--region", default="us-east-2")
+    where(sp)
+    sp.set_defaults(fn=cmd_sign_params)
 
     rp = sub.add_parser("report", help="build the daily report")
     rp.add_argument("--day", default=date.today().isoformat())
-    rp.add_argument("--repo", default=str(REPO))
+    where(rp)
     rp.set_defaults(fn=cmd_report)
 
-    h = sub.add_parser("reset-halt", help="HUMAN ONLY: clear the 10% drawdown halt")
+    h = sub.add_parser("reset-halt", help="HUMAN ONLY: clear the 10%% drawdown halt")
     h.add_argument("--confirm", default="")
     h.add_argument("--who", required=True)
     h.add_argument("--equity", type=float, required=True)
     h.add_argument("--state", default=str(REPO / ".state/runner.pkl"))
     h.add_argument("--s3", action="store_true")
+    h.add_argument("--bucket")
     h.set_defaults(fn=cmd_reset_halt)
 
     a = ap.parse_args(argv)

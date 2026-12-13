@@ -8,51 +8,108 @@ from trading_agent.live.broker import Account, Clock, OrderStatus
 from trading_agent.live.runner import end_of_day, tick
 from trading_agent.live.state import LocalStateStore
 from trading_agent.models import Side
-from trading_agent.review import loop
-from trading_agent.review.reviewers.channel import ChannelReviewer
+from trading_agent import signing
+from trading_agent.review import orchestrator, roles, validator
 from trading_agent.storage import LocalFileStore
 from trading_agent.universe import UNIVERSE
 
 
+DAY = "2026-06-16"
+
+
 def _repo(tmp_path, days=12):
     files = LocalFileStore(tmp_path)
-    files.write("config/params.json", params.dumps(params.default_params()))
+    signing.write_signed(files, params.default_params(), "test", "defaults")
     data.save_days(generate(UNIVERSE, date(2026, 6, 1), days, bar_minutes=1, seed=5), tmp_path / "data/bars/1min")
+    files.write(f"data/trades/{DAY}.json", "[]")
     return files
 
 
-def _proposal(path, value, action="change"):
-    return json.dumps({"action": action, "observations": "test", "hypothesis": "h", "path": path,
-                       "proposed_value_json": json.dumps(value), "expected_effect": "e", "lessons": ["keep it simple"]})
+def _analysis():
+    return {"groups": [{"group": "commodities", "observations": "o", "concerns": "c"}],
+            "account_observations": "a", "lessons": ["keep it simple"]}
 
 
-def test_channel_review_waits_then_runs(tmp_path):
+def _proposal(facts, path, value, scope, metric_key=None, value_override=None):
+    key = metric_key or next(k for k in facts["metrics"] if k.startswith(f"bt.group.{scope}.") or scope == "account")
+    v = facts["metrics"][key] if value_override is None else value_override
+    return {"scope": scope, "path": path, "proposed_value_json": json.dumps(value), "hypothesis": "h",
+            "expected_effect": "e", "evidence": {"metrics": [{"key": key, "value": v}], "trades": []}}
+
+
+def _fake_agents(proposals, verdicts):
+    def call(role, prompt, schema):
+        if role == "analyst":
+            return json.dumps(_analysis()), "fake analyst"
+        if role == "strategist":
+            assert "Analyst's notes" in prompt
+            return json.dumps({"proposals": proposals, "notes": ""}), "fake strategist"
+        assert "Analyst's notes" not in prompt  # the critic never sees the analyst
+        return json.dumps({"critiques": [{"index": i, "verdict": v, "reasons": "r"}
+                                         for i, v in enumerate(verdicts)]}), "fake critic"
+    return call
+
+
+def test_full_review_pipeline_records_everything(tmp_path):
     files = _repo(tmp_path)
-    day = "2026-06-16"
-    loop.prepare(files, day)
-    assert "Tunable parameters" in files.read(f"review/inbox/{day}/packet.md")
-    assert loop.run_review(files, day, ChannelReviewer(files))["status"] == "waiting for reviewer"
-
-    files.write(f"review/inbox/{day}/proposal.json", _proposal("strategies.orb_placeholder.params.stop_atr_mult", 2.0))
-    out = loop.run_review(files, day, ChannelReviewer(files))
-    assert out["status"] in ("accepted", "rejected")
-    assert files.read(f"review/outcomes/{day}.json")
+    facts = orchestrator.prepare(files, DAY)
+    assert files.read(f"review/inbox/{DAY}/packet.md").count("## Group ") == 3
+    assert any(k.startswith("bt.group.commodities.") for k in facts["metrics"])
+    props = [_proposal(facts, "groups.commodities.exits.trail_atr_mult", 3.0, "commodities"),
+             _proposal(facts, "groups.sectors.strategies.orb_placeholder.params.stop_atr_mult", 2.0, "sectors")]
+    orchestrator.run_agents(files, DAY, _fake_agents(props, ["approve", "veto"]))
+    out = validator.validate_day(files, DAY)
+    r0, r1 = out["results"]
+    assert r0["stage"] == "test" and r0["status"] in ("accepted", "rejected")
+    assert r1["status"] == "rejected" and r1["stage"] == "critic"
+    for step in ("prepare", "analyst", "strategist", "critic", "validator"):
+        assert files.read(f"audit/{DAY}/{step}.json"), step
+    assert files.read(f"review/outcomes/{DAY}.json")
     assert "keep it simple" in files.read("knowledge-base/lessons.md")
-    assert "stop_atr_mult" in files.read("knowledge-base/changelog.md")
-    stored = json.loads(files.read("config/params.json"))
-    if out["status"] == "accepted":
-        assert stored["strategies"]["orb_placeholder"]["params"]["stop_atr_mult"] == 2.0
-    else:
-        assert stored["strategies"]["orb_placeholder"]["params"]["stop_atr_mult"] == 1.5
+    assert "trail_atr_mult" in files.read("knowledge-base/changelog.md")
+    live, note = signing.read_verified(files)
+    assert live is not None, note
+    want = 3.0 if r0["status"] == "accepted" else 2.0
+    assert live["groups"]["commodities"]["exits"]["trail_atr_mult"] == want
+    assert live["groups"]["equity_index"]["exits"]["trail_atr_mult"] == 2.0
 
 
-def test_review_cannot_touch_guardrails(tmp_path):
-    files = _repo(tmp_path, days=2)
-    day = "2026-06-02"
-    files.write(f"review/inbox/{day}/packet.md", "x")
-    files.write(f"review/inbox/{day}/proposal.json", _proposal("guardrails.MAX_DRAWDOWN_PCT", 0.5))
-    out = loop.run_review(files, day, ChannelReviewer(files))
-    assert out["status"] == "rejected" and "not allowed" in out["decision"]
+def test_validator_rejects_bad_proposals_before_testing(tmp_path):
+    files = _repo(tmp_path, days=3)
+    facts = orchestrator.prepare(files, DAY)
+    key = next(iter(facts["metrics"]))
+    props = [
+        {**_proposal(facts, "guardrails.MAX_DRAWDOWN_PCT", 0.5, "account", key)},                 # not tunable
+        _proposal(facts, "groups.equity_index.exits.trail_atr_mult", 2.5, "sectors", key),           # wrong scope
+        _proposal(facts, "groups.sectors.exits.trail_atr_mult", 2.5, "sectors", "bt.made.up", 1.0),  # invented metric
+        _proposal(facts, "groups.commodities.exits.trail_atr_mult", 2.5, "commodities", key, 123456.0),  # wrong number
+        _proposal(facts, "account.risk_per_trade_usd", 500, "account", key),                         # out of range
+    ]
+    orchestrator.run_agents(files, DAY, _fake_agents(props, ["approve"] * 5))
+    out = validator.validate_day(files, DAY)
+    stages = [(r["status"], r["stage"]) for r in out["results"]]
+    assert stages == [("rejected", "rules"), ("rejected", "rules"), ("rejected", "evidence"),
+                      ("rejected", "evidence"), ("rejected", "rules")]
+    assert out["accepted"] == []
+
+
+def test_agent_answers_must_match_their_schema():
+    import pytest
+    with pytest.raises(ValueError):
+        roles.parse("critic", json.dumps({"critiques": [{"index": 0, "verdict": "maybe", "reasons": ""}]}))
+    with pytest.raises(ValueError):
+        roles.parse("strategist", json.dumps({"proposals": [], "notes": "", "place_order": True}))
+
+
+def test_unsigned_or_tampered_settings_are_not_trusted(tmp_path):
+    files = LocalFileStore(tmp_path)
+    p = params.default_params()
+    signing.write_signed(files, p, "test", "x")
+    assert signing.read_verified(files)[0] is not None
+    tampered = params.with_change(p, "account.risk_per_trade_usd", 150)
+    files.write("config/params.json", params.dumps(tampered))  # an agent edits the file directly
+    got, note = signing.read_verified(files)
+    assert got is None and "signature" in note
 
 
 class FakeBroker:
@@ -110,9 +167,7 @@ class FakeBroker:
         return [b for b in self.all if b.symbol in symbols and start <= b.ts < end]
 
 
-def test_runner_trades_a_session_and_writes_the_journal(tmp_path):
-    files = LocalFileStore(tmp_path)
-    files.write("config/params.json", params.dumps(params.default_params()))
+def _run_session(tmp_path, files):
     bars = generate(UNIVERSE, date(2026, 6, 1), 4, bar_minutes=1, seed=11)
     day = "2026-06-04"
     open_utc = datetime(2026, 6, 4, 13, 30, tzinfo=timezone.utc)  # 09:30 ET in June
@@ -121,10 +176,27 @@ def test_runner_trades_a_session_and_writes_the_journal(tmp_path):
     for m in range(1, 391):
         broker.now = open_utc + timedelta(minutes=m)
         tick(broker, store, files)
-    res = end_of_day(broker, store, files)
+    return broker, end_of_day(broker, store, files), day
+
+
+def test_runner_trades_a_session_and_writes_the_journal(tmp_path):
+    files = LocalFileStore(tmp_path)
+    signing.write_signed(files, params.default_params(), "test", "defaults")
+    broker, res, day = _run_session(tmp_path, files)
     assert res["status"] == "finalized"
+    assert files.read(f"review/inbox/{day}/packet.md")
     assert files.read(f"knowledge-base/journal/{day}.md")
     assert files.read(f"data/bars/1min/{day}.csv")
     trades = json.loads(files.read(f"data/trades/{day}.json"))
     assert all(t["exit_ts"][:10] == day for t in trades)
     assert not broker.positions()
+
+
+def test_runner_ignores_tampered_settings_and_alerts(tmp_path):
+    files = LocalFileStore(tmp_path)
+    signing.write_signed(files, params.default_params(), "test", "defaults")
+    bad = params.with_change(params.default_params(), "groups.equity_index.strategies.orb_placeholder.params.stop_atr_mult", 0.5)
+    files.write("config/params.json", params.dumps(bad))
+    broker, res, day = _run_session(tmp_path, files)
+    assert res["status"] == "finalized"
+    assert "ALERT" in files.read(f"knowledge-base/journal/{day}.md")

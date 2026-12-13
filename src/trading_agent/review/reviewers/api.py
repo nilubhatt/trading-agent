@@ -1,42 +1,35 @@
-"""The Claude API reviewer (AWS always-on version).
+"""Claude API calls for the review agents (AWS always-on version).
 
-Needs the ``anthropic`` package and an API key in ``ANTHROPIC_API_KEY`` (set by the Lambda
-from AWS Secrets Manager; never in code or the repo). The answer is constrained to the
-proposal JSON schema, so it can be parsed without guesswork.
+The key is read from the environment (``ANTHROPIC_API_KEY``), which the Lambda fills from an
+SSM Parameter Store SecureString at start-up; never from code or the repo. Each role is its own
+API call with no shared history, and its answer is held to that role's JSON schema.
 """
 
 from __future__ import annotations
 
 import os
 
-from ..proposal import PROPOSAL_SCHEMA, Proposal
-
 DEFAULT_MODEL = "claude-opus-5-5"
 
 
-class ClaudeApiReviewer:
-    name = "claude-api"
-
+class ClaudeApiAgents:
     def __init__(self, model: str | None = None, effort: str = "high"):
         import anthropic  # imported here so the trading Lambda never needs it
 
-        self.client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
+        self.client = anthropic.Anthropic()
         self.model = model or os.environ.get("REVIEW_MODEL", DEFAULT_MODEL)
         self.effort = effort
 
-    def propose(self, packet: str, day: str) -> Proposal | None:
+    def __call__(self, role: str, prompt: str, schema: dict) -> tuple[str, str]:
         response = self.client.beta.messages.create(
             model=self.model,
             max_tokens=16000,
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
-            output_config={
-                "effort": self.effort,
-                "format": {"type": "json_schema", "schema": PROPOSAL_SCHEMA},
-            },
-            messages=[{"role": "user", "content": packet}],
+            output_config={"effort": self.effort, "format": {"type": "json_schema", "schema": schema}},
+            messages=[{"role": "user", "content": prompt}],
         )
         if response.stop_reason == "refusal":
-            raise RuntimeError(f"review declined by the model: {getattr(response, 'stop_details', None)}")
+            raise RuntimeError(f"{role} declined by the model: {getattr(response, 'stop_details', None)}")
         text = next(b.text for b in response.content if b.type == "text")
-        return Proposal.from_json(text, f"{self.name}:{response.model}")
+        return text, f"{role} agent (claude-api:{response.model})"

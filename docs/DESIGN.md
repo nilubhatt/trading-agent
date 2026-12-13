@@ -27,20 +27,29 @@ even if AWS stops. Moving the stop is a PATCH; exits cancel the stop and close t
 past +`giveback_from_usd` it keeps at least `1 - max_giveback_pct` of the best profit. A strategy
 can end a trade early with `setup_valid()`. Full detail: `knowledge-base/trade-management/exits.md`.
 
-## Guardrails
+## Per-instrument groups
+ETFs are in groups (`universe.py`): equity_index (SPY, QQQ, IWM), sectors (XLK, XLF, XLE),
+commodities (UNG, GLD). Each group has its own exits, sizing and strategies in the settings, and a
+single ETF can override its group (UNG trades at half risk). Each ETF is judged against
+buy-and-hold of that same ETF on $50k; SPY buy-and-hold is the portfolio benchmark. A crypto ETF
+can be added as a new group.
+
+## Guardrails and the risk gate
 `RiskGuard` checks before every entry that worst-case loss of open trades plus the new one can't
 breach the 1% daily limit, flattens and stops for the day when it is breached, and halts
-everything at a 10% drawdown from the equity high until a person runs `reset-halt`.
+everything at a 10% drawdown from the equity high until a person runs `reset-halt`. Hard caps
+(risk $150, notional $100k, 6 open positions, 30 trades a day) are constants next to them.
+`RiskGate` checks every order and stop move against all of these at the broker boundary, in the
+backtest and live alike. See ARCHITECTURE.md.
 
 ## Parameters
-`config/params.json` holds the version, global risk settings and each strategy's settings. Every
-tunable setting has a range in a `ParamSpec`. `params.with_change` refuses anything outside the
-range or the allowed list. On AWS the file is read and written through the GitHub contents API
-with a token limited to this repository.
+`config/params.json` (schema 2) holds the version, account settings, each group's exits, sizing
+and strategies (with their approval), and per-ETF overrides. Every tunable setting has a range in
+a `ParamSpec`; `params.with_change` refuses anything outside the range or the allowed list
+(`trading-agent params paths`). `config/params.sig` signs the file; the runner trades only
+signed settings. On AWS both live under `repo/` in the S3 bucket and are synced to this repo.
 
 ## Review
-`review/loop.py` builds the packet, gets one proposal from the reviewer (channel or API), runs
-`experiment.py` on the last 40 trading days, and accepts only a change that wins on both halves
-with no worse drawdown, with at least 20 baseline trades over 4 days. The API reviewer uses
-`claude-opus-5-5` with structured output and the server-side model fallback, and treats a refusal
-as "no change".
+Multi-agent with a plain-code validator; see ARCHITECTURE.md. The API agents use
+`claude-opus-5-5` with structured output and the server-side model fallback, and treat a
+refusal as no answer (which the validator counts as a veto).

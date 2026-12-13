@@ -1,29 +1,52 @@
 AWSTemplateFormatVersion: "2010-09-09"
 Transform: AWS::Serverless-2016-10-31
 Description: >
-  Self-improving ETF paper-trading agent (Alpaca PAPER only). Trades every minute during
-  market hours, writes the day to the GitHub repo after the close, and (in "api" review
-  mode) runs the nightly Claude review and emails the report.
+  Self-improving ETF paper-trading agent (Alpaca PAPER only, us-east-2). Trades every minute in
+  market hours through a deterministic risk gate, records the day after the close, runs the
+  nightly review (API version) and the deterministic validator, and keeps every file it reads
+  and writes under repo/ in a private S3 bucket. A GitHub Actions job syncs that folder with the
+  private GitHub repo through GitHub OIDC, so no GitHub token is stored in AWS.
 
 Parameters:
   GitHubRepo:
     Type: String
     Default: nilubhatt/trading-agent
+    Description: owner/name of the private repo. Only its main branch may use the sync role.
   ReviewMode:
     Type: String
     AllowedValues: [api, channel]
     Default: channel
-    Description: "api = review runs here with a Claude API key; channel = review runs in the Duet channel"
+    Description: "api = the review agents run here with a Claude API key; channel = they run in the Duet channel"
   ReportTo:
     Type: String
     Default: ""
-    Description: Email address for the daily report (api mode). Must be verified in SES.
-  SecretPrefix:
+    Description: Email for the daily report in api mode. Must be verified in SES. Leave empty in channel mode.
+  AlpacaKeyIdParam:
     Type: String
-    Default: trading-agent
+    Default: /trading-app/apeca-key
+    Description: SSM SecureString holding the Alpaca PAPER API key id
+  AlpacaSecretKeyParam:
+    Type: String
+    Default: /trading-app/apeca-secret
+    Description: SSM SecureString holding the Alpaca PAPER API secret
+  SigningKeyParam:
+    Type: String
+    Default: /trading-app/params-signing-key
+    Description: SSM SecureString holding the key that signs approved settings changes
+  AnthropicKeyParam:
+    Type: String
+    Default: /trading-app/anthropic-key
+    Description: SSM SecureString holding the Claude API key (api mode only)
+  ExistingGitHubOidcProviderArn:
+    Type: String
+    Default: ""
+    Description: >
+      ARN of an existing token.actions.githubusercontent.com OIDC provider in this account, if
+      there is one already (an account can hold only one). Leave empty to create it.
 
 Conditions:
   ApiReview: !Equals [!Ref ReviewMode, api]
+  CreateOidcProvider: !Equals [!Ref ExistingGitHubOidcProviderArn, ""]
 
 Globals:
   Function:
@@ -33,18 +56,24 @@ Globals:
     Architectures: [arm64]
     Environment:
       Variables:
-        GITHUB_REPO: !Ref GitHubRepo
-        STATE_BUCKET: !Ref StateBucket
-        ALPACA_SECRET_ID: !Sub "${SecretPrefix}/alpaca"
-        GITHUB_SECRET_ID: !Sub "${SecretPrefix}/github"
-        ANTHROPIC_SECRET_ID: !Sub "${SecretPrefix}/anthropic"
+        # fixed name (not !Ref) so the S3 trigger below does not make a circular dependency
+        STATE_BUCKET: !Sub "trading-agent-${AWS::AccountId}-state"
+        REVIEW_MODE: !Ref ReviewMode
         REPORT_TO: !Ref ReportTo
 
 Resources:
   StateBucket:
     Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
     Properties:
+      BucketName: !Sub "trading-agent-${AWS::AccountId}-state"
       VersioningConfiguration: {Status: Enabled}
+      LifecycleConfiguration:
+        Rules:
+          - Id: drop-old-versions
+            Status: Enabled
+            NoncurrentVersionExpiration: {NoncurrentDays: 30}
       PublicAccessBlockConfiguration:
         BlockPublicAcls: true
         BlockPublicPolicy: true
@@ -54,20 +83,32 @@ Resources:
         ServerSideEncryptionConfiguration:
           - ServerSideEncryptionByDefault: {SSEAlgorithm: AES256}
 
+  # ---------- trading: Alpaca keys + signing key (to check settings signatures) ----------
   TickFunction:
     Type: AWS::Serverless::Function
     Properties:
       Handler: trading_agent.aws_handlers.tick_handler
       Timeout: 55
       ReservedConcurrentExecutions: 1   # never two ticks at once
+      Environment:
+        Variables:
+          ALPACA_KEY_ID_PARAM: !Ref AlpacaKeyIdParam
+          ALPACA_SECRET_KEY_PARAM: !Ref AlpacaSecretKeyParam
+          SIGNING_KEY_PARAM: !Ref SigningKeyParam
       Policies:
-        - S3CrudPolicy: {BucketName: !Ref StateBucket}
+        - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
         - Statement:
             - Effect: Allow
-              Action: secretsmanager:GetSecretValue
+              Action: ssm:GetParameter
               Resource:
-                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/alpaca-*"
-                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/github-*"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaKeyIdParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaSecretKeyParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${SigningKeyParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
       Events:
         EveryMinuteMarketHours:
           Type: ScheduleV2
@@ -80,15 +121,27 @@ Resources:
     Type: AWS::Serverless::Function
     Properties:
       Handler: trading_agent.aws_handlers.end_of_day_handler
-      Timeout: 300
+      Timeout: 600
+      MemorySize: 1024
+      Environment:
+        Variables:
+          ALPACA_KEY_ID_PARAM: !Ref AlpacaKeyIdParam
+          ALPACA_SECRET_KEY_PARAM: !Ref AlpacaSecretKeyParam
+          SIGNING_KEY_PARAM: !Ref SigningKeyParam
       Policies:
-        - S3CrudPolicy: {BucketName: !Ref StateBucket}
+        - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
         - Statement:
             - Effect: Allow
-              Action: secretsmanager:GetSecretValue
+              Action: ssm:GetParameter
               Resource:
-                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/alpaca-*"
-                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/github-*"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaKeyIdParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaSecretKeyParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${SigningKeyParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
       Events:
         AfterClose:
           Type: ScheduleV2
@@ -96,6 +149,7 @@ Resources:
             ScheduleExpression: "cron(10 16 ? * MON-FRI *)"
             ScheduleExpressionTimezone: America/New_York
 
+  # ---------- review agents (API version only): Claude key only, no Alpaca, no signing ----------
   ReviewFunction:
     Type: AWS::Serverless::Function
     Condition: ApiReview
@@ -103,16 +157,20 @@ Resources:
       Handler: trading_agent.aws_handlers.review_handler
       Timeout: 900
       MemorySize: 1024
+      Environment:
+        Variables:
+          ANTHROPIC_KEY_PARAM: !Ref AnthropicKeyParam
       Policies:
+        - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
         - Statement:
             - Effect: Allow
-              Action: secretsmanager:GetSecretValue
-              Resource:
-                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/github-*"
-                - !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${SecretPrefix}/anthropic-*"
+              Action: ssm:GetParameter
+              Resource: !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AnthropicKeyParam}"
             - Effect: Allow
-              Action: ses:SendEmail
+              Action: kms:Decrypt
               Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
       Events:
         NightlyReview:
           Type: ScheduleV2
@@ -120,8 +178,94 @@ Resources:
             ScheduleExpression: "cron(30 16 ? * MON-FRI *)"
             ScheduleExpressionTimezone: America/New_York
 
+  # ---------- validator: signing key only. Runs no AI and cannot trade ----------
+  ValidateFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.validate_handler
+      Timeout: 900
+      MemorySize: 1024
+      ReservedConcurrentExecutions: 1
+      Environment:
+        Variables:
+          SIGNING_KEY_PARAM: !Ref SigningKeyParam
+      Policies:
+        - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
+        - Statement:
+            - Effect: Allow
+              Action: ssm:GetParameter
+              Resource: !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${SigningKeyParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+            - Effect: Allow
+              Action: ses:SendEmail
+              Resource: "*"
+      Events:
+        CriticFileLanded:
+          Type: S3
+          Properties:
+            Bucket: !Ref StateBucket
+            Events: s3:ObjectCreated:*
+            Filter:
+              S3Key:
+                Rules:
+                  - {Name: prefix, Value: repo/review/inbox/}
+                  - {Name: suffix, Value: critiques.json}
+        EveningFallback:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: "cron(0 20 ? * MON-FRI *)"
+            ScheduleExpressionTimezone: America/New_York
+
+  # ---------- GitHub sync: OIDC, no stored token ----------
+  GitHubOidcProvider:
+    Type: AWS::IAM::OIDCProvider
+    Condition: CreateOidcProvider
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList: [sts.amazonaws.com]
+      ThumbprintList:
+        - 6938fd4d98bab03faadb97b34396831e3780aea1
+        - 1c58a3a8518e8759bf075b76b750d4f2df264fcd
+
+  SyncRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: Lets only the main branch of the trading-agent repo sync files with repo/ in the state bucket
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !If [CreateOidcProvider, !Ref GitHubOidcProvider, !Ref ExistingGitHubOidcProviderArn]
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                "token.actions.githubusercontent.com:aud": sts.amazonaws.com
+                "token.actions.githubusercontent.com:sub": !Sub "repo:${GitHubRepo}:ref:refs/heads/main"
+      Policies:
+        - PolicyName: repo-folder-only
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: s3:ListBucket
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+                Condition:
+                  StringLike: {"s3:prefix": ["repo/", "repo/*"]}
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject]   # no delete, and no access to state/
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/*"
+
 Outputs:
   StateBucketName:
     Value: !Ref StateBucket
+  SyncRoleArn:
+    Description: Put this in the repo's Actions variable AWS_SYNC_ROLE_ARN (not a secret)
+    Value: !GetAtt SyncRole.Arn
   ReviewMode:
     Value: !Ref ReviewMode

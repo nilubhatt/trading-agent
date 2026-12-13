@@ -13,19 +13,20 @@ import os
 
 from ..backtest.data import csv_to_bars
 from ..storage import FileStore
+from ..universe import BENCHMARK_CAPITAL_USD, GROUPS
 
 MONTHLY_TARGET = (10_000, 15_000)  # stretch target agreed with Nil; a guide, not a promise
 ACCOUNT = 100_000
 
 
-def _spy_day_pnl(files: FileStore, day: str) -> float | None:
-    text = files.read(f"data/bars/1min/{day}.csv")
-    if not text:
-        return None
-    spy = [b for b in csv_to_bars(text) if b.symbol == "SPY"]
-    if len(spy) < 2:
-        return None
-    return round(ACCOUNT * (spy[-1].close / spy[0].open - 1), 2)
+def _day_moves(files: FileStore, day: str) -> dict[str, float]:
+    """Each symbol's open-to-close move today, as a fraction."""
+    first: dict[str, float] = {}
+    last: dict[str, float] = {}
+    for b in csv_to_bars(files.read(f"data/bars/1min/{day}.csv") or ""):
+        first.setdefault(b.symbol, b.open)
+        last[b.symbol] = b.close
+    return {s: last[s] / first[s] - 1 for s in first if s in last and first[s]}
 
 
 def _trades(files: FileStore, day: str) -> list[dict]:
@@ -37,7 +38,8 @@ def build(files: FileStore, day: str) -> dict:
     net = round(sum(t["net_pnl"] for t in trades), 2)
     month_days = [p for p in files.list("data/trades") if p.split("/")[-1].startswith(day[:7])]
     mtd = round(sum(sum(t["net_pnl"] for t in json.loads(files.read(p) or "[]")) for p in month_days), 2)
-    spy = _spy_day_pnl(files, day)
+    moves = _day_moves(files, day)
+    spy = round(ACCOUNT * moves["SPY"], 2) if "SPY" in moves else None
     outcome = json.loads(files.read(f"review/outcomes/{day}.json") or "null")
     journal_text = files.read(f"knowledge-base/journal/{day}.md") or ""
     halted = "HALTED" in journal_text
@@ -51,25 +53,36 @@ def build(files: FileStore, day: str) -> dict:
     ]
     if halted:
         lines.append("A guardrail stopped trading today. See the journal for details.")
+    lines += ["", f"By instrument (buy-and-hold is ${BENCHMARK_CAPITAL_USD:,} held open to close):"]
+    for g, syms in GROUPS.items():
+        parts = []
+        for sym in syms:
+            st = [t for t in trades if t["symbol"] == sym]
+            pnl = sum(t["net_pnl"] for t in st)
+            bh = f"${BENCHMARK_CAPITAL_USD * moves[sym]:,.0f}" if sym in moves else "n/a"
+            parts.append(f"{sym} ${pnl:,.0f} ({len(st)} trades) vs {bh}")
+        lines.append(f"- {g}: " + "; ".join(parts))
     lines += ["", "Trades:"]
     if not trades:
         lines.append("- none")
     for t in trades:
         lines.append(f"- {t['entry_ts'][11:16]} UTC {t['side']} {t['qty']} {t['symbol']}: "
                      f"${t['net_pnl']:,.2f} ({t['exit_reason']})")
-    lines += ["", "Tonight's review:"]
+    lines += ["", "Tonight's review (agents propose, plain-code checks decide):"]
     if outcome is None:
         lines.append("- not run yet")
     else:
-        p = outcome.get("proposal", {})
-        if p.get("action") == "change":
-            lines.append(f"- Tested {p['path']}: {outcome.get('old')} -> {outcome.get('new')}. "
-                         f"{outcome['status'].capitalize()}: {outcome['decision']}.")
-            lines.append(f"- Why: {p.get('hypothesis')}")
-            if outcome["status"] == "accepted":
-                lines.append("- This change is live from the next session.")
-        else:
-            lines.append("- No change tonight. " + (p.get("observations", "")[:300]))
+        results = outcome.get("results", [])
+        if not results:
+            lines.append(f"- {outcome.get('status', 'no proposals')}.")
+        for r in results:
+            lines.append(f"- {r['scope']}: {r['path']} -> {r['proposed']}: {r.get('status', '?')} "
+                         f"({r.get('stage', '')}: {r.get('reason', '')}).")
+        if outcome.get("accepted"):
+            lines.append(f"- Live from the next session as settings v{outcome.get('params_version')}.")
+    alerts = [l for l in journal_text.splitlines() if l.startswith("- ALERT")]
+    if alerts:
+        lines += ["", "Alerts:", *alerts]
     lines += ["", "Paper account only. No real money is traded."]
     text = "\n".join(lines) + "\n"
     body_html = "<pre style='font-family:system-ui, sans-serif; white-space:pre-wrap'>" + html.escape(text) + "</pre>"

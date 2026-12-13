@@ -37,9 +37,14 @@ The real strategies will come from the course and book notes. Each becomes one s
    ```
 
 3. **Register** it by importing it in `src/trading_agent/strategies/__init__.py`.
-4. **Enable** it in `config/params.json` (`"enabled": true`) or start it disabled and backtest:
-   `python -m trading_agent backtest`.
-5. **Add a test** in `tests/` for its entry and exit rules on hand-made bars.
+4. **Add it to a group** in `params.DEFAULT_GROUPS` (or a group's `strategies` in
+   `config/params.json`), disabled, and backtest it on that group:
+   `python -m trading_agent backtest --group equity_index`.
+5. **Approve it.** A strategy trades only when it is enabled and approved. Either the nightly
+   review proposes enabling it and the validator's test passes, or Nil signs it on:
+   `trading-agent sign-params --s3 --who nil --approve groups.<group>.strategies.<name>`.
+   It goes live after Nil deploys the code with `sam deploy`.
+6. **Add a test** in `tests/` for its entry and exit rules on hand-made bars.
 
 What a strategy cannot do, by design: size positions, place orders, move stops past the
 breakeven/trail rules, trade after 15:55 ET, or touch the guardrails. The engine owns all of that,

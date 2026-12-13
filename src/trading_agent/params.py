@@ -1,18 +1,38 @@
 """Tunable parameters: what the nightly review may change, and within what range.
 
-The live parameter file is ``config/params.json`` in the repo. Shape::
+Each instrument group (see ``universe.GROUPS``) has its own exit settings and its own
+strategies with their own settings, because an index ETF, a sector ETF and a commodity ETF
+behave differently. A single symbol can override its group. The live file is
+``config/params.json``::
 
     {
-      "version": 3,
-      "risk": {...},                        # keys from RISK_PARAM_SPACE
-      "strategies": {
-        "<name>": {"enabled": true, "symbols": [...], "params": {...}}
+      "schema": 2,
+      "version": 7,
+      "account": {...},                    # ACCOUNT_PARAM_SPACE, shared by all instruments
+      "groups": {
+        "equity_index": {
+          "exits": {...},                  # EXIT_PARAM_SPACE
+          "sizing": {"risk_scale": 1.0},   # SIZING_PARAM_SPACE
+          "strategies": {
+            "<name>": {"enabled": true, "params": {...}, "approval": {"by": "...", "on": "..."}}
+          }
+        },
+        ...
+      },
+      "symbols": {                         # optional per-symbol overrides
+        "UNG": {"sizing": {"risk_scale": 0.5}, "exits": {"trail_atr_mult": 3.0},
+                "strategies": {"<name>": {"params": {...}}}}
       }
     }
 
-A change is addressed by a dotted path, for example ``risk.trail_atr_mult`` or
-``strategies.orb_placeholder.params.stop_atr_mult``. ``allowed_paths()`` lists every path
-the review may touch. Guardrails never appear here.
+A change is addressed by a dotted path, for example ``groups.commodities.exits.trail_method``
+or ``symbols.UNG.strategies.orb_placeholder.params.stop_atr_mult``. ``scope_of(path)`` says
+which group a change belongs to (or ``account``), so the review tests it on that group's
+instruments only.
+
+A strategy only trades when it is enabled AND has an approval: either a passed validation
+(written by the deterministic validator) or a named human. Turning a strategy on through a
+proposal leaves it ``pending`` until the validator accepts it. Guardrails never appear here.
 """
 
 from __future__ import annotations
@@ -23,7 +43,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from .universe import UNIVERSE
+from .universe import GROUPS, UNIVERSE, group_of
+
+SCHEMA = 2
 
 
 @dataclass(frozen=True)
@@ -54,8 +76,17 @@ class ParamSpec:
         return value
 
 
-RISK_PARAM_SPACE: dict[str, ParamSpec] = {
+ACCOUNT_PARAM_SPACE: dict[str, ParamSpec] = {
     "risk_per_trade_usd": ParamSpec(100, 50, 150, help="Loss if the initial stop is hit, costs included."),
+    "max_notional_per_trade": ParamSpec(50_000, 5_000, 100_000, help="Cap on dollars in one position."),
+    "max_concurrent_positions": ParamSpec(3, 1, 6),
+    "max_trades_per_day": ParamSpec(12, 1, 30),
+    "min_stop_atr": ParamSpec(0.5, 0.2, 3.0, help="Reject signals whose stop is tighter than this many ATRs (noise)."),
+    "no_new_entries_after": ParamSpec("15:30", choices=("14:30", "15:00", "15:15", "15:30", "15:45")),
+    "atr_period": ParamSpec(14, 5, 50),
+}
+
+EXIT_PARAM_SPACE: dict[str, ParamSpec] = {
     "breakeven_trigger_usd": ParamSpec(100, 40, 300, help="Open profit at which the stop moves to breakeven plus costs and a buffer."),
     "breakeven_buffer_usd": ParamSpec(10, 0, 60, help="Net profit the breakeven stop guarantees, after costs."),
     "trail_start_usd": ParamSpec(100, 40, 400, help="Open profit at which the trailing stop starts. Not below the breakeven trigger."),
@@ -66,118 +97,271 @@ RISK_PARAM_SPACE: dict[str, ParamSpec] = {
     "swing_buffer_atr": ParamSpec(0.2, 0.0, 1.5, help="Extra room below the swing low (above the swing high), in ATRs."),
     "giveback_from_usd": ParamSpec(300, 150, 2000, help="Open profit after which the giveback cap applies."),
     "max_giveback_pct": ParamSpec(0.5, 0.2, 0.9, help="Most of the best open profit a big winner may give back."),
-    "max_notional_per_trade": ParamSpec(50_000, 5_000, 100_000, help="Cap on dollars in one position."),
-    "max_concurrent_positions": ParamSpec(3, 1, 6),
-    "max_trades_per_day": ParamSpec(12, 1, 30),
-    "min_stop_atr": ParamSpec(0.5, 0.2, 3.0, help="Reject signals whose stop is tighter than this many ATRs (noise)."),
-    "no_new_entries_after": ParamSpec("15:30", choices=("14:30", "15:00", "15:15", "15:30", "15:45")),
-    "atr_period": ParamSpec(14, 5, 50),
 }
+
+# Per group or symbol: a more volatile instrument risks less per trade. Effective risk per trade
+# = account risk_per_trade_usd x risk_scale. UNG (natural gas) starts at half size.
+SIZING_PARAM_SPACE: dict[str, ParamSpec] = {
+    "risk_scale": ParamSpec(1.0, 0.25, 1.0, help="Fraction of the account risk per trade used on this instrument."),
+}
+DEFAULT_SYMBOL_OVERRIDES = {"UNG": {"sizing": {"risk_scale": 0.5}}}
+
+SETUP_APPROVAL = {"by": "human:setup", "on": "2026-12-13", "note": "placeholder, pipeline test on paper only"}
+
+
+def _strategy_defaults(cls) -> dict:
+    approval = dict(SETUP_APPROVAL) if cls.enabled_by_default else None
+    return {"enabled": cls.enabled_by_default, "params": {k: s.default for k, s in cls.param_space.items()},
+            "approval": approval}
 
 
 def default_params() -> dict:
     from .strategies import registry
 
-    strategies = {}
-    for name, cls in registry.all_strategies().items():
-        strategies[name] = {
-            "enabled": cls.enabled_by_default,
-            "symbols": list(UNIVERSE),
-            "params": {k: s.default for k, s in cls.param_space.items()},
+    groups = {}
+    for g in GROUPS:
+        groups[g] = {
+            "exits": {k: s.default for k, s in EXIT_PARAM_SPACE.items()},
+            "sizing": {k: s.default for k, s in SIZING_PARAM_SPACE.items()},
+            "strategies": {name: _strategy_defaults(cls) for name, cls in registry.all_strategies().items()},
         }
-    return {
-        "version": 1,
-        "risk": {k: s.default for k, s in RISK_PARAM_SPACE.items()},
-        "strategies": strategies,
-    }
+    return {"schema": SCHEMA, "version": 1,
+            "account": {k: s.default for k, s in ACCOUNT_PARAM_SPACE.items()},
+            "groups": groups, "symbols": copy.deepcopy(DEFAULT_SYMBOL_OVERRIDES)}
 
 
+# -- paths ---------------------------------------------------------------------------------------
 def spec_for(path: str) -> ParamSpec:
     from .strategies import registry
 
-    parts = path.split(".")
-    if len(parts) == 2 and parts[0] == "risk" and parts[1] in RISK_PARAM_SPACE:
-        return RISK_PARAM_SPACE[parts[1]]
-    if len(parts) == 4 and parts[0] == "strategies" and parts[2] == "params":
-        cls = registry.get(parts[1])
-        if parts[3] in cls.param_space:
-            return cls.param_space[parts[3]]
-    if len(parts) == 3 and parts[0] == "strategies" and parts[2] == "enabled":
-        registry.get(parts[1])
-        return ParamSpec(True)
+    p = path.split(".")
+    if len(p) == 2 and p[0] == "account" and p[1] in ACCOUNT_PARAM_SPACE:
+        return ACCOUNT_PARAM_SPACE[p[1]]
+    if len(p) >= 4 and p[0] in ("groups", "symbols"):
+        owner = p[1]
+        if (p[0] == "groups" and owner not in GROUPS) or (p[0] == "symbols" and owner not in UNIVERSE):
+            raise KeyError(f"unknown {p[0][:-1]} '{owner}'")
+        if len(p) == 4 and p[2] == "exits" and p[3] in EXIT_PARAM_SPACE:
+            return EXIT_PARAM_SPACE[p[3]]
+        if len(p) == 4 and p[2] == "sizing" and p[3] in SIZING_PARAM_SPACE:
+            return SIZING_PARAM_SPACE[p[3]]
+        if p[2] == "strategies" and len(p) >= 5:
+            cls = registry.get(p[3])
+            if len(p) == 5 and p[4] == "enabled":
+                return ParamSpec(True)
+            if len(p) == 6 and p[4] == "params" and p[5] in cls.param_space:
+                return cls.param_space[p[5]]
     raise KeyError(f"'{path}' is not a tunable parameter")
 
 
-def allowed_paths() -> list[str]:
+def allowed_paths(scope: str | None = None) -> list[str]:
+    """Every path the review may change, optionally only those in one scope."""
     from .strategies import registry
 
-    paths = [f"risk.{k}" for k in RISK_PARAM_SPACE]
-    for name, cls in registry.all_strategies().items():
-        paths.append(f"strategies.{name}.enabled")
-        paths += [f"strategies.{name}.params.{k}" for k in cls.param_space]
-    return paths
+    paths = [f"account.{k}" for k in ACCOUNT_PARAM_SPACE]
+    owners = [("groups", g) for g in GROUPS] + [("symbols", s) for s in UNIVERSE]
+    for kind, owner in owners:
+        paths += [f"{kind}.{owner}.exits.{k}" for k in EXIT_PARAM_SPACE]
+        paths += [f"{kind}.{owner}.sizing.{k}" for k in SIZING_PARAM_SPACE]
+        for name, cls in registry.all_strategies().items():
+            paths.append(f"{kind}.{owner}.strategies.{name}.enabled")
+            paths += [f"{kind}.{owner}.strategies.{name}.params.{k}" for k in cls.param_space]
+    return [p for p in paths if scope is None or scope_of(p) == scope]
 
 
-def get_path(params: dict, path: str) -> Any:
+def scope_of(path: str) -> str:
+    """'account', or the instrument group a change belongs to."""
+    p = path.split(".")
+    if p[0] == "account":
+        return "account"
+    if p[0] == "groups" and len(p) > 1 and p[1] in GROUPS:
+        return p[1]
+    if p[0] == "symbols" and len(p) > 1:
+        return group_of(p[1])
+    raise KeyError(f"'{path}' is not a tunable parameter")
+
+
+def get_path(params: dict, path: str, default: Any = None) -> Any:
     node: Any = params
-    for p in path.split("."):
-        node = node[p]
+    for part in path.split("."):
+        if not isinstance(node, dict) or part not in node:
+            return default
+        node = node[part]
     return node
 
 
+def effective_value(params: dict, path: str) -> Any:
+    """The value that applies today at ``path``, following symbol -> group."""
+    p = path.split(".")
+    v = get_path(params, path)
+    if v is not None or p[0] != "symbols":
+        return v
+    return get_path(params, ".".join(["groups", group_of(p[1])] + p[2:]))
+
+
 def with_change(params: dict, path: str, value: Any) -> dict:
-    """Return a copy of ``params`` with one validated change applied."""
+    """Return a copy of ``params`` with one validated change applied (version bumped).
+
+    Turning a strategy on marks it ``pending`` approval; only the validator or a human approves.
+    """
     value = spec_for(path).validate(value)
     new = copy.deepcopy(params)
     node = new
     parts = path.split(".")
-    for p in parts[:-1]:
-        node = node.setdefault(p, {})
+    for part in parts[:-1]:
+        node = node.setdefault(part, {})
     node[parts[-1]] = value
+    if parts[-1] == "enabled" and value is True:
+        node["approval"] = {"by": "pending"}
     validate(new)
     new["version"] = int(params.get("version", 0)) + 1
     return new
 
 
-def validate(params: dict) -> None:
-    """Raise ValueError if any value is out of range or the file has unknown keys."""
+def approve(params: dict, path_to_strategy: str, by: str, on: str) -> dict:
+    """Record an approval on ``groups.<g>.strategies.<s>`` or ``symbols.<S>.strategies.<s>``."""
+    if not (by.startswith("validation:") or by.startswith("human:")):
+        raise ValueError("approval must be by 'validation:<record>' or 'human:<name>'")
+    new = copy.deepcopy(params)
+    node = new
+    for part in path_to_strategy.split("."):
+        node = node.setdefault(part, {})
+    node["approval"] = {"by": by, "on": on}
+    return new
+
+
+def is_approved(approval: Any) -> bool:
+    return isinstance(approval, dict) and str(approval.get("by", "")).split(":")[0] in ("validation", "human")
+
+
+# -- what applies to one symbol -----------------------------------------------------------------
+def resolve(params: dict, symbol: str) -> dict:
+    """Settings that apply to one symbol: account, exits, and the strategies allowed to trade.
+
+    Returns ``{"group", "account", "exits", "sizing", "risk_per_trade_usd" (scaled for this
+    symbol), "strategies": {name: params}, "blocked": {name: why}}``.
+    """
+    g = group_of(symbol)
+    group = params["groups"][g]
+    over = params.get("symbols", {}).get(symbol, {})
+    exits = {**group["exits"], **over.get("exits", {})}
+    sizing = {**{k: v.default for k, v in SIZING_PARAM_SPACE.items()}, **group.get("sizing", {}),
+              **over.get("sizing", {})}
+    strategies, blocked = {}, {}
+    names = set(group["strategies"]) | set(over.get("strategies", {}))
+    for name in sorted(names):
+        cfg = group["strategies"].get(name, {})
+        so = over.get("strategies", {}).get(name, {})
+        enabled = so.get("enabled", cfg.get("enabled", False))
+        approval = so.get("approval") if "enabled" in so else cfg.get("approval")
+        if not enabled:
+            continue
+        if not is_approved(approval):
+            blocked[name] = "enabled but not approved (needs a passed validation or a named human)"
+            continue
+        strategies[name] = {**cfg.get("params", {}), **so.get("params", {})}
+    risk = round(params["account"]["risk_per_trade_usd"] * sizing["risk_scale"], 2)
+    return {"group": g, "account": params["account"], "exits": exits, "sizing": sizing,
+            "risk_per_trade_usd": risk, "strategies": strategies, "blocked": blocked}
+
+
+# -- checks -------------------------------------------------------------------------------------
+def _check_exits(exits: dict, where: str) -> None:
+    for k, v in exits.items():
+        if k not in EXIT_PARAM_SPACE:
+            raise ValueError(f"unknown exit setting '{k}' in {where}")
+        EXIT_PARAM_SPACE[k].validate(v)
+
+
+def _check_sizing(sizing: dict, where: str) -> None:
+    for k, v in sizing.items():
+        if k not in SIZING_PARAM_SPACE:
+            raise ValueError(f"unknown sizing setting '{k}' in {where}")
+        SIZING_PARAM_SPACE[k].validate(v)
+
+
+def _check_strategies(strats: dict, where: str, partial: bool) -> None:
     from .strategies import registry
 
-    for k, v in params.get("risk", {}).items():
-        if k not in RISK_PARAM_SPACE:
-            raise ValueError(f"unknown risk parameter '{k}'")
-        RISK_PARAM_SPACE[k].validate(v)
-    r = params.get("risk", {})
-    if r.get("trail_start_usd", 0) < r.get("breakeven_trigger_usd", 0):
-        raise ValueError("trail_start_usd must not be below breakeven_trigger_usd")
-    for name, cfg in params.get("strategies", {}).items():
+    for name, cfg in strats.items():
         cls = registry.get(name)
+        for k in cfg:
+            if k not in ("enabled", "params", "approval"):
+                raise ValueError(f"unknown key '{k}' for strategy '{name}' in {where}")
+        if "enabled" in cfg and not isinstance(cfg["enabled"], bool):
+            raise ValueError(f"enabled must be true/false for '{name}' in {where}")
         for k, v in cfg.get("params", {}).items():
             if k not in cls.param_space:
-                raise ValueError(f"unknown parameter '{k}' for strategy '{name}'")
+                raise ValueError(f"unknown parameter '{k}' for strategy '{name}' in {where}")
             cls.param_space[k].validate(v)
-        for s in cfg.get("symbols", []):
-            if s not in UNIVERSE:
-                raise ValueError(f"{s} is not in the ETF universe")
+        if not partial and "params" not in cfg:
+            raise ValueError(f"strategy '{name}' in {where} has no params")
+
+
+def validate(params: dict) -> None:
+    """Raise ValueError if anything is unknown or out of range."""
+    if params.get("schema") != SCHEMA:
+        raise ValueError(f"params schema must be {SCHEMA}")
+    for k, v in params.get("account", {}).items():
+        if k not in ACCOUNT_PARAM_SPACE:
+            raise ValueError(f"unknown account setting '{k}'")
+        ACCOUNT_PARAM_SPACE[k].validate(v)
+    for g, cfg in params.get("groups", {}).items():
+        if g not in GROUPS:
+            raise ValueError(f"unknown instrument group '{g}'")
+        _check_exits(cfg.get("exits", {}), g)
+        _check_sizing(cfg.get("sizing", {}), g)
+        _check_strategies(cfg.get("strategies", {}), g, partial=False)
+    for sym, cfg in params.get("symbols", {}).items():
+        if sym not in UNIVERSE:
+            raise ValueError(f"{sym} is not in the ETF universe")
+        for k in cfg:
+            if k not in ("exits", "sizing", "strategies"):
+                raise ValueError(f"unknown key '{k}' for symbol {sym}")
+        _check_exits(cfg.get("exits", {}), sym)
+        _check_sizing(cfg.get("sizing", {}), sym)
+        _check_strategies(cfg.get("strategies", {}), sym, partial=True)
+    for sym in UNIVERSE:
+        if params.get("groups", {}).get(group_of(sym)) is None:
+            continue
+        ex = resolve(params, sym)["exits"]
+        if ex.get("trail_start_usd", 0) < ex.get("breakeven_trigger_usd", 0):
+            raise ValueError(f"trail_start_usd must not be below breakeven_trigger_usd ({sym})")
 
 
 def merged(params: dict) -> dict:
-    """Fill in defaults for anything missing (e.g. a new strategy added in code)."""
+    """Fill in defaults for anything missing (a new group, strategy or setting added in code)."""
     base = default_params()
+    if not params:
+        return base
+    if params.get("schema") != SCHEMA:
+        raise ValueError("config/params.json uses an old layout; regenerate it with `trading-agent params init --force`")
     out = copy.deepcopy(base)
     out["version"] = params.get("version", base["version"])
-    out["risk"].update(params.get("risk", {}))
-    for name, cfg in params.get("strategies", {}).items():
-        if name in out["strategies"]:
-            out["strategies"][name]["enabled"] = cfg.get("enabled", out["strategies"][name]["enabled"])
-            out["strategies"][name]["symbols"] = cfg.get("symbols", out["strategies"][name]["symbols"])
-            out["strategies"][name]["params"].update(cfg.get("params", {}))
+    out["account"].update(params.get("account", {}))
+    for g, cfg in params.get("groups", {}).items():
+        if g not in out["groups"]:
+            raise ValueError(f"unknown instrument group '{g}'")
+        out["groups"][g]["exits"].update(cfg.get("exits", {}))
+        out["groups"][g]["sizing"].update(cfg.get("sizing", {}))
+        for name, sc in cfg.get("strategies", {}).items():
+            tgt = out["groups"][g]["strategies"].setdefault(name, {"enabled": False, "params": {}, "approval": None})
+            tgt["enabled"] = sc.get("enabled", tgt["enabled"])
+            tgt["params"].update(sc.get("params", {}))
+            tgt["approval"] = sc.get("approval", tgt.get("approval"))
+    if "symbols" in params:
+        out["symbols"] = copy.deepcopy(params["symbols"])
     validate(out)
     return out
 
 
 def load(path: str | Path) -> dict:
     return merged(json.loads(Path(path).read_text()))
+
+
+def canonical(params: dict) -> str:
+    """Stable text form used for signing."""
+    return json.dumps(params, sort_keys=True, separators=(",", ":"))
 
 
 def dumps(params: dict) -> str:

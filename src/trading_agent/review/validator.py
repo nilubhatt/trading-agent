@@ -1,0 +1,181 @@
+"""The deterministic validator: the only step that can change the live settings.
+
+No AI runs here. It reads the agents' files from ``review/inbox/<day>/`` and, for each proposal,
+in order:
+
+1. Shape: the answers match their schemas (bad files mean no change tonight).
+2. Rules: the path is tunable, the value is inside its range, the scope matches the path, and
+   there is at most one proposal per group and one account-wide.
+3. Evidence: every cited metric and trade exists in tonight's facts table and matches it
+   (``evidence.py``).
+4. Critic: a veto from the critic agent throws the proposal out. A missing critique counts as
+   a veto.
+5. Test: backtest baseline vs candidate on the group's own instruments, with held-back recent
+   days (``experiment.py``). Group changes are tested independently against the current
+   settings (they touch different instruments). An account-wide change is tested last, on all
+   instruments, on top of any accepted group changes.
+
+Accepted changes are written to ``config/params.json`` and signed (``signing.py``). A strategy
+turned on by an accepted change gets ``approval: validation:<record>``. Everything is recorded:
+experiment notes, change log, lessons, ``review/outcomes/<day>.json`` and the audit trail.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+
+from .. import params as params_mod
+from .. import signing
+from ..knowledge import journal
+from ..universe import GROUPS, UNIVERSE
+from . import audit, evidence, roles
+from .experiment import ExperimentResult, load_recent_bars, run_experiment
+
+WINDOW_DAYS = 60
+
+
+def _slug(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
+
+
+def _read_json(files, path: str, role: str):
+    text = files.read(path)
+    if text is None:
+        return None, f"{path} missing"
+    try:
+        return roles.parse(role, text), ""
+    except (ValueError, json.JSONDecodeError) as e:
+        return None, f"{path} invalid: {e}"
+
+
+def current_params(files) -> dict:
+    """The settings the validator builds on: the last signed ones (falls back to defaults)."""
+    params, _ = signing.read_verified(files)
+    return params or params_mod.default_params()
+
+
+def validate_day(files, day: str, bars=None, who: str = "validator") -> dict:
+    inbox = f"review/inbox/{day}"
+    facts = json.loads(files.read(f"{inbox}/facts.json") or "null")
+    analysis, a_err = _read_json(files, f"{inbox}/analysis.json", "analyst")
+    proposals, p_err = _read_json(files, f"{inbox}/proposals.json", "strategist")
+    critiques, c_err = _read_json(files, f"{inbox}/critiques.json", "critic")
+
+    outcome: dict = {"day": day, "results": [], "accepted": [], "errors": [e for e in (a_err, p_err, c_err) if e]}
+    if facts is None:
+        outcome.update(status="no facts for this day; nothing validated")
+        return _finish(files, day, outcome, analysis)
+    if proposals is None:
+        outcome.update(status="no usable proposals; settings unchanged")
+        return _finish(files, day, outcome, analysis)
+
+    params = current_params(files)
+    verdicts = {c["index"]: c for c in (critiques or {}).get("critiques", [])}
+    seen_scopes: set[str] = set()
+    to_test: list[tuple[int, dict, dict, object]] = []
+
+    for i, p in enumerate(proposals["proposals"]):
+        r = {"index": i, "scope": p["scope"], "path": p["path"], "proposed": p["proposed_value_json"],
+             "hypothesis": p["hypothesis"]}
+        outcome["results"].append(r)
+        try:
+            value = json.loads(p["proposed_value_json"])
+            true_scope = params_mod.scope_of(p["path"])
+            params_mod.spec_for(p["path"])
+            candidate = params_mod.with_change(params, p["path"], value)
+        except (KeyError, ValueError, json.JSONDecodeError) as e:
+            r.update(status="rejected", stage="rules", reason=f"not allowed: {e}")
+            continue
+        if true_scope != p["scope"]:
+            r.update(status="rejected", stage="rules", reason=f"scope says {p['scope']} but the path belongs to {true_scope}")
+            continue
+        if true_scope in seen_scopes:
+            r.update(status="rejected", stage="rules", reason=f"more than one proposal for {true_scope}")
+            continue
+        seen_scopes.add(true_scope)
+        problems = evidence.check(p, facts)
+        if problems:
+            r.update(status="rejected", stage="evidence", reason="; ".join(problems))
+            continue
+        crit = verdicts.get(i)
+        if crit is None or crit["verdict"] != "approve":
+            why = "no critique (counts as a veto)" if crit is None else f"critic vetoed: {crit['reasons']}"
+            r.update(status="rejected", stage="critic", reason=why)
+            continue
+        r["critic"] = crit["reasons"]
+        r["old"] = params_mod.get_path(params, p["path"])
+        r["new"] = value
+        to_test.append((i, p, r, value))
+
+    if to_test and bars is None:
+        bars = load_recent_bars(files, WINDOW_DAYS)
+
+    new_params = params
+    group_items = [t for t in to_test if t[1]["scope"] != "account"]
+    account_items = [t for t in to_test if t[1]["scope"] == "account"]
+    for i, p, r, value in group_items + account_items:
+        scope = p["scope"]
+        base = params if scope != "account" else new_params
+        cand = params_mod.with_change(base, p["path"], value)
+        symbols = list(UNIVERSE) if scope == "account" else list(GROUPS[scope])
+        result = run_experiment(bars or [], base, cand, symbols)
+        record = f"knowledge-base/experiments/{day}-{_slug(p['path'])}.md"
+        r.update(status="accepted" if result.accepted else "rejected", stage="test", reason=result.reason,
+                 record=record, experiment={"symbols": result.symbols, "days": result.days,
+                                            "baseline": result.baseline, "candidate": result.candidate,
+                                            "segments": result.segments})
+        if result.accepted:
+            new_params = params_mod.with_change(new_params, p["path"], value)
+            if p["path"].endswith(".enabled") and value is True:
+                strat_path = p["path"].rsplit(".", 1)[0]
+                new_params = params_mod.approve(new_params, strat_path, f"validation:{record}", day)
+            outcome["accepted"].append(p["path"])
+        _write_experiment(files, day, record, p, r, result, who)
+
+    if outcome["accepted"]:
+        new_params["version"] = params["version"] + 1
+        signing.write_signed(files, new_params, who,
+                             f"Review {day}: accepted {', '.join(outcome['accepted'])}")
+        outcome["params_version"] = new_params["version"]
+        outcome["status"] = f"{len(outcome['accepted'])} change(s) accepted; live from the next session"
+    else:
+        outcome["status"] = "no change accepted; settings unchanged"
+    return _finish(files, day, outcome, analysis)
+
+
+def _write_experiment(files, day, record, p, r, result: ExperimentResult, who) -> None:
+    body = [
+        f"# Review {day}: {p['path']}",
+        f"- Scope: {p['scope']} ({', '.join(result.symbols)})",
+        f"- Status: **{r['status']}**, {r['reason']}",
+        f"- Change: `{p['path']}` {json.dumps(r.get('old'))} -> {json.dumps(r.get('new'))}",
+        "", "## Hypothesis (strategist)", p["hypothesis"],
+        "", "## Expected effect", p["expected_effect"],
+        "", "## Evidence cited", "```json", json.dumps(p["evidence"], indent=1), "```",
+        "", "## Critic", r.get("critic", ""),
+        "", "## Test", f"{result.days} sessions; last 30% held back.",
+        f"- Baseline: {json.dumps(result.baseline)}", f"- Candidate: {json.dumps(result.candidate)}",
+        *[f"- {s['segment']}: baseline {s['baseline_net']}, candidate {s['candidate_net']}" for s in result.segments],
+        "", f"_Checked by {who} (plain code, no AI)._",
+    ]
+    journal.write_experiment(files, record, "\n".join(body) + "\n")
+    journal.append_changelog(files, {
+        "day": day, "path": p["path"], "old": r.get("old"), "new": r.get("new"), "decision": r["status"],
+        "hypothesis": p["hypothesis"], "reviewer": "strategist + critic agents, validator",
+        "baseline": json.dumps(result.baseline), "candidate": json.dumps(result.candidate),
+        "decision_reason": r["reason"], "record": record,
+    })
+
+
+def _finish(files, day: str, outcome: dict, analysis: dict | None) -> dict:
+    if analysis and analysis.get("lessons"):
+        files.append("knowledge-base/lessons.md",
+                     "".join(f"- {day}: {l}\n" for l in analysis["lessons"][:3]), f"Lessons {day}")
+    files.write(f"review/outcomes/{day}.json", json.dumps(outcome, indent=1, default=str) + "\n",
+                f"Review outcome {day}")
+    inbox = f"review/inbox/{day}"
+    inputs = {name: files.read(f"{inbox}/{name}") or "" for name in
+              ("facts.json", "analysis.json", "proposals.json", "critiques.json")}
+    audit.record(files, day, "validator", who="validator (plain code)", inputs=inputs, output=outcome)
+    return outcome

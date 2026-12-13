@@ -1,0 +1,83 @@
+# Keeps repo/ in the AWS state bucket and this private repo in step, with no GitHub token in AWS.
+# GitHub signs a short-lived OIDC token; AWS lets only this repo's main branch assume SyncRole,
+# which can read and write repo/ in the bucket and nothing else.
+#
+# Each file has one owner (src/trading_agent/sync_paths.py):
+#   AWS -> repo: data, journal, experiments, changelog, lessons, review outcomes, facts and
+#                packets, audit trail, reports, signed settings
+#   repo -> AWS: the rest of the knowledge base
+#   both ways:   the review agents' daily answers (written once, by the channel or by AWS)
+#
+# Runs after the close, overnight and before the open (times in UTC; they cover both EST and
+# EDT), and whenever the channel review routine dispatches it.
+name: sync with AWS
+
+on:
+  schedule:
+    - cron: "30 20 * * 1-5"   # after the close (16:30 EDT)
+    - cron: "30 21 * * 1-5"   # after the close (16:30 EST)
+    - cron: "15 3 * * 2-6"    # overnight, after the validator and report
+    - cron: "30 12 * * 1-5"   # before the open: push knowledge-base edits to AWS
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "First run after deploy only: also upload the repo's copies of AWS-owned files"
+        type: boolean
+        default: false
+
+permissions:
+  id-token: write   # OIDC token for AWS
+  contents: write   # commit the files AWS wrote
+
+concurrency:
+  group: aws-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: vars.AWS_SYNC_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0   # full history, for commit times
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+
+      - name: Work out the bucket and file times
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+        run: |
+          echo "BUCKET=trading-agent-$(echo "$ROLE" | cut -d: -f5)-state" >> "$GITHUB_ENV"
+          PYTHONPATH=src python -m trading_agent.sync_paths restore-mtimes
+
+      - name: Seed AWS-owned files (first run only)
+        if: inputs.seed
+        run: eval aws s3 sync . "s3://$BUCKET/repo/" $(PYTHONPATH=src python -m trading_agent.sync_paths s3-to-repo)
+
+      - name: Repo -> AWS (knowledge base, review answers)
+        run: eval aws s3 sync . "s3://$BUCKET/repo/" --no-progress $(PYTHONPATH=src python -m trading_agent.sync_paths repo-to-s3)
+
+      - name: AWS -> repo (data, journal, review results, signed settings)
+        run: eval aws s3 sync "s3://$BUCKET/repo/" . --no-progress $(PYTHONPATH=src python -m trading_agent.sync_paths s3-to-repo)
+
+      - name: Commit what AWS wrote
+        run: |
+          git config user.name "trading-agent sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data knowledge-base review audit reports config 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing new from AWS"; exit 0; fi
+          git commit -q -m "Sync from AWS $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git push -q origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1

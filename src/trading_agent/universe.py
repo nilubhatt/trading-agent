@@ -9,7 +9,29 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-UNIVERSE = ("SPY", "QQQ", "IWM", "XLK", "XLF", "XLE", "UNG", "GLD")
+# Instruments behave differently (an index ETF is not natural gas), so each group runs its own
+# strategies and settings and is judged against buy-and-hold of its own instruments. A symbol can
+# also override its group (see params.py). To add a crypto ETF later: add a "crypto" group here,
+# its costs below, and it gets its own section in config/params.json automatically.
+GROUPS: dict[str, tuple[str, ...]] = {
+    "equity_index": ("SPY", "QQQ", "IWM"),
+    "sectors": ("XLK", "XLF", "XLE"),
+    "commodities": ("UNG", "GLD"),
+}
+
+UNIVERSE: tuple[str, ...] = tuple(s for syms in GROUPS.values() for s in syms)
+
+# Buy-and-hold benchmark for an instrument: what holding this many dollars of it from the first
+# to the last session of the period would have made. Matches the most a single trade may hold.
+BENCHMARK_CAPITAL_USD = 50_000
+PORTFOLIO_BENCHMARK = "SPY"  # account-level benchmark, on the whole $100k
+
+
+def group_of(symbol: str) -> str:
+    for g, syms in GROUPS.items():
+        if symbol in syms:
+            return g
+    raise KeyError(f"{symbol} is not in any instrument group")
 
 
 @dataclass(frozen=True)

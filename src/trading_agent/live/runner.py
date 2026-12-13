@@ -9,7 +9,13 @@ Each tick:
 5. Carry out the engine's actions at the broker. Save state.
 
 After the close, ``end_of_day()`` writes the journal, the day's bars and trades to the
-knowledge base so the nightly review (either version) can work from the repo alone.
+knowledge base and prepares the review packet, so the nightly review (either version) can
+work from those files alone.
+
+Two plain-code checks sit between the engine and the broker:
+* settings are only used if their signature verifies (``signing.py``); otherwise the runner
+  keeps the last verified settings (or the built-in defaults) and raises an alert;
+* every action passes the risk gate (``risk_gate.py``) before it is sent.
 """
 
 from __future__ import annotations
@@ -19,12 +25,14 @@ import uuid
 from datetime import datetime, timedelta, timezone
 
 from .. import params as params_mod
+from .. import signing
 from ..backtest.data import bars_to_csv, resample
 from ..clock import ET, session_day
 from ..engine import Engine
 from ..guardrails import GuardState, RiskGuard
 from ..knowledge import journal
 from ..models import EnterAction, ExitAction, MoveStopAction
+from ..risk_gate import RiskGate
 from ..storage import FileStore
 from .broker import Broker
 from .state import StateStore
@@ -69,7 +77,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     if five:
         state["last_bar_end"] = max(b.ts for b in five) + timedelta(minutes=BAR_MINUTES)
 
-    _execute(actions, engine, broker, orders, state)
+    _execute(actions, engine, broker, orders, state, now)
     store.save(state)
     return {"status": "ok", "bars": len(five), "actions": len(actions),
             "open": list(engine.open_trades), "equity": acct.equity}
@@ -78,7 +86,12 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
 def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity: float, now: datetime) -> dict:
     guard_state = old.get("guard") or GuardState(high_water_mark=equity)
     guard = RiskGuard(guard_state)
-    params = params_mod.merged(json.loads(files.read("config/params.json") or "{}"))
+    params, note = signing.read_verified(files)
+    alert = None
+    if params is None:
+        params = old.get("last_good_params") or params_mod.default_params()
+        source = "last verified settings" if old.get("last_good_params") else "built-in defaults"
+        alert = f"ALERT: {note}; trading on the {source} (v{params.get('version')}) instead"
     engine = Engine(params, guard, bar_minutes=BAR_MINUTES)
 
     session_open = datetime.fromisoformat(f"{day}T09:30:00").replace(tzinfo=ET).astimezone(timezone.utc)
@@ -94,8 +107,12 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
         "day": day, "engine": engine, "guard": guard_state, "orders": {},
         "last_bar_end": session_open, "today_bars": [], "params_version": params.get("version"),
         "finalized": False, "log": old.get("log", []),
+        "gate": RiskGate(params), "last_good_params": params if alert is None else old.get("last_good_params"),
+        "alerts": [alert] if alert else [],
     }
-    _log(state, f"session {day} started, equity {equity:,.2f}, params v{params.get('version')}")
+    _log(state, f"session {day} started, equity {equity:,.2f}, params v{params.get('version')} ({note})")
+    if alert:
+        _log(state, alert)
     return state
 
 
@@ -133,8 +150,17 @@ def _sync_fills(engine: Engine, broker: Broker, orders: dict, state: dict) -> No
                 _log(state, f"stop filled {sym} @ {st.filled_avg_price}")
 
 
-def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict) -> None:
+def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
+             now: datetime | None = None) -> None:
+    gate: RiskGate = state["gate"]
+    now = now or datetime.now(timezone.utc)
     for a in actions:
+        decision = gate.check(a, ts=now, price=engine.last_price.get(a.symbol, 0.0), engine=engine)
+        if not decision.allowed:
+            if isinstance(a, EnterAction):
+                engine.on_entry_cancelled(a.symbol)
+            _log(state, f"RISK GATE refused {type(a).__name__} {a.symbol}: {decision.reason}")
+            continue
         try:
             if isinstance(a, EnterAction):
                 cid = f"ta-{a.symbol}-{uuid.uuid4().hex[:10]}"
@@ -163,7 +189,7 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict)
             _log(state, f"ERROR {type(a).__name__} {a.symbol}: {e}")
 
 
-def end_of_day(broker: Broker, store: StateStore, files: FileStore) -> dict:
+def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_review: bool = True) -> dict:
     """After the close: make sure we are flat, then write the day to the knowledge base."""
     state = store.load()
     if not state or state.get("finalized"):
@@ -179,10 +205,20 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore) -> dict:
     acct = broker.account()
     day_bars = sorted({(b.ts, b.symbol): b for b in state["today_bars"]}.values(), key=lambda b: (b.ts, b.symbol))
     files.write(f"data/bars/1min/{day}.csv", bars_to_csv(day_bars), f"Bars for {day}")
-    journal.write_day(files, day=day, trades=engine.closed, rejections=engine.rejections,
+    gate_refusals = [{"ts": r["ts"], "symbol": r["symbol"], "strategy": r.get("strategy", ""),
+                      "why": "risk gate: " + r["refused"]} for r in state["gate"].log]
+    journal.write_day(files, day=day, trades=engine.closed, rejections=engine.rejections + gate_refusals,
                       guard=engine.guard.state, start_equity=engine.guard.state.day_start_equity,
                       end_equity=acct.equity, params_version=state.get("params_version"),
-                      log=state.get("log", [])[-50:])
+                      log=state.get("log", [])[-50:], alerts=state.get("alerts", []))
     state["finalized"] = True
     store.save(state)
-    return {"status": "finalized", "day": day, "trades": len(engine.closed)}
+    out = {"status": "finalized", "day": day, "trades": len(engine.closed)}
+    if prepare_review:
+        from ..review.orchestrator import prepare
+        try:
+            prepare(files, day)
+            out["review_packet"] = f"review/inbox/{day}/packet.md"
+        except Exception as e:  # the day is recorded either way; the review just has no packet
+            out["review_packet_error"] = f"{type(e).__name__}: {e}"
+    return out

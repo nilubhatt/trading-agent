@@ -12,7 +12,7 @@ import pickle
 from pathlib import Path
 from typing import Protocol
 
-STATE_SCHEMA = 1
+STATE_SCHEMA = 2  # 2: per-instrument engine, risk gate, signed settings
 
 
 class StateStore(Protocol):

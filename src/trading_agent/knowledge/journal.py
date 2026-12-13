@@ -25,7 +25,7 @@ def _money(x: float | None) -> str:
 
 def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejections: list[dict],
               guard, start_equity: float | None, end_equity: float | None,
-              params_version, log: list[str] | None = None) -> None:
+              params_version, log: list[str] | None = None, alerts: list[str] | None = None) -> None:
     net = sum(t.net_pnl for t in trades)
     lines = [
         f"# Trade journal {day}",
@@ -36,9 +36,10 @@ def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejectio
         f"- Guardrails: {'DAY HALTED: ' + guard.day_halt_reason if guard.day_halted else 'no daily stop'}"
         f"{'; ACCOUNT HALTED: ' + guard.halt_reason if guard.halted else ''}",
         "",
-        "## Trades",
-        "",
     ]
+    if alerts:
+        lines += ["## Alerts", "", *[f"- {a}" for a in alerts], ""]
+    lines += ["## Trades", ""]
     if not trades:
         lines.append("No trades.")
     else:

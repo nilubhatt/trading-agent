@@ -1,8 +1,8 @@
 """Hard risk limits.
 
 These values were agreed with Nil and are **not** tunable. The nightly AI review can only
-change values listed in ``params.PARAM_SPACE``; anything here is outside that list, and
-``review.apply`` refuses any proposal that mentions it. A unit test pins these numbers so
+change values listed in ``params.allowed_paths()``; nothing here is in that list, and the
+risk gate (``risk_gate.py``) checks every order against these values in plain code. A unit test pins these numbers so
 an accidental edit fails CI.
 
 Changing a guardrail is a human decision: edit this file in a reviewed commit.
@@ -27,8 +27,18 @@ FLATTEN_BY_ET = time(15, 55)
 # Paper trading only. The live broker refuses any other endpoint.
 ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
 
+# Absolute caps enforced by the risk gate on every order, whatever the settings file says.
+# They sit at or above the top of each tunable range, so a bad settings file or a buggy
+# strategy still cannot exceed them.
+HARD_MAX_RISK_PER_TRADE_USD = 150.0
+HARD_MAX_NOTIONAL_PER_TRADE = 100_000.0
+HARD_MAX_OPEN_POSITIONS = 6
+HARD_MAX_TRADES_PER_DAY = 30
+
 LOCKED_NAMES = frozenset(
-    {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL"}
+    {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL",
+     "HARD_MAX_RISK_PER_TRADE_USD", "HARD_MAX_NOTIONAL_PER_TRADE", "HARD_MAX_OPEN_POSITIONS",
+     "HARD_MAX_TRADES_PER_DAY"}
 )
 
 

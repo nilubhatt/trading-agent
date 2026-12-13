@@ -1,16 +1,8 @@
 {
+  "schema": 2,
   "version": 1,
-  "risk": {
+  "account": {
     "risk_per_trade_usd": 100,
-    "breakeven_trigger_usd": 100,
-    "breakeven_buffer_usd": 10,
-    "trail_start_usd": 100,
-    "trail_method": "swing",
-    "trail_atr_mult": 2.0,
-    "swing_lookback_bars": 3,
-    "swing_buffer_atr": 0.2,
-    "giveback_from_usd": 300,
-    "max_giveback_pct": 0.5,
     "max_notional_per_trade": 50000,
     "max_concurrent_positions": 3,
     "max_trades_per_day": 12,
@@ -18,26 +10,114 @@
     "no_new_entries_after": "15:30",
     "atr_period": 14
   },
-  "strategies": {
-    "orb_placeholder": {
-      "enabled": true,
-      "symbols": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "XLK",
-        "XLF",
-        "XLE",
-        "UNG",
-        "GLD"
-      ],
-      "params": {
-        "range_minutes": 15,
-        "breakout_buffer_atr": 0.1,
-        "stop_atr_mult": 1.5,
-        "use_vwap_filter": true,
-        "exit_on_reentry": true,
-        "max_trades_per_symbol": 1
+  "groups": {
+    "equity_index": {
+      "exits": {
+        "breakeven_trigger_usd": 100,
+        "breakeven_buffer_usd": 10,
+        "trail_start_usd": 100,
+        "trail_method": "swing",
+        "trail_atr_mult": 2.0,
+        "swing_lookback_bars": 3,
+        "swing_buffer_atr": 0.2,
+        "giveback_from_usd": 300,
+        "max_giveback_pct": 0.5
+      },
+      "sizing": {
+        "risk_scale": 1.0
+      },
+      "strategies": {
+        "orb_placeholder": {
+          "enabled": true,
+          "params": {
+            "range_minutes": 15,
+            "breakout_buffer_atr": 0.1,
+            "stop_atr_mult": 1.5,
+            "use_vwap_filter": true,
+            "exit_on_reentry": true,
+            "max_trades_per_symbol": 1
+          },
+          "approval": {
+            "by": "human:setup",
+            "on": "2026-12-13",
+            "note": "placeholder, pipeline test on paper only"
+          }
+        }
+      }
+    },
+    "sectors": {
+      "exits": {
+        "breakeven_trigger_usd": 100,
+        "breakeven_buffer_usd": 10,
+        "trail_start_usd": 100,
+        "trail_method": "swing",
+        "trail_atr_mult": 2.0,
+        "swing_lookback_bars": 3,
+        "swing_buffer_atr": 0.2,
+        "giveback_from_usd": 300,
+        "max_giveback_pct": 0.5
+      },
+      "sizing": {
+        "risk_scale": 1.0
+      },
+      "strategies": {
+        "orb_placeholder": {
+          "enabled": true,
+          "params": {
+            "range_minutes": 15,
+            "breakout_buffer_atr": 0.1,
+            "stop_atr_mult": 1.5,
+            "use_vwap_filter": true,
+            "exit_on_reentry": true,
+            "max_trades_per_symbol": 1
+          },
+          "approval": {
+            "by": "human:setup",
+            "on": "2026-12-13",
+            "note": "placeholder, pipeline test on paper only"
+          }
+        }
+      }
+    },
+    "commodities": {
+      "exits": {
+        "breakeven_trigger_usd": 100,
+        "breakeven_buffer_usd": 10,
+        "trail_start_usd": 100,
+        "trail_method": "swing",
+        "trail_atr_mult": 2.0,
+        "swing_lookback_bars": 3,
+        "swing_buffer_atr": 0.2,
+        "giveback_from_usd": 300,
+        "max_giveback_pct": 0.5
+      },
+      "sizing": {
+        "risk_scale": 1.0
+      },
+      "strategies": {
+        "orb_placeholder": {
+          "enabled": true,
+          "params": {
+            "range_minutes": 15,
+            "breakout_buffer_atr": 0.1,
+            "stop_atr_mult": 1.5,
+            "use_vwap_filter": true,
+            "exit_on_reentry": true,
+            "max_trades_per_symbol": 1
+          },
+          "approval": {
+            "by": "human:setup",
+            "on": "2026-12-13",
+            "note": "placeholder, pipeline test on paper only"
+          }
+        }
+      }
+    }
+  },
+  "symbols": {
+    "UNG": {
+      "sizing": {
+        "risk_scale": 0.5
       }
     }
   }

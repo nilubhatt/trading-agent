@@ -7,6 +7,7 @@ dependencies = []  # the trading core is standard library only
 
 [project.optional-dependencies]
 api-review = ["anthropic"]
+aws = ["boto3"]  # for the human commands with --s3 (sign-params, reset-halt)
 dev = ["pytest"]
 
 [project.scripts]

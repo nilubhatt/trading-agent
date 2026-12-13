@@ -1,17 +1,13 @@
 """Where the knowledge base, bar data, journal and params live.
 
 ``FileStore`` hides whether we are writing to a local checkout of the repo (laptop, Duet
-routine, tests) or straight to GitHub through its API (the AWS Lambdas, which have no
-checkout). Every knowledge-base write goes through this interface.
+routine, tests) or to the private S3 bucket the AWS Lambdas use (synced with GitHub by a
+scheduled GitHub Actions job). Every knowledge-base write goes through this interface.
 """
 
 from __future__ import annotations
 
-import base64
-import json
 import os
-import urllib.error
-import urllib.request
 from pathlib import Path
 from typing import Protocol
 
@@ -44,56 +40,40 @@ class LocalFileStore:
         return sorted(str(p.relative_to(self.root)) for p in d.iterdir()) if d.exists() else []
 
 
-class GitHubFileStore:
-    """Reads and commits files through the GitHub contents API.
-
-    Needs a fine-grained personal access token limited to this one repository with
-    "Contents: read and write". The token is read from the environment (set from AWS Secrets
-    Manager), never from code or config.
+class S3FileStore:
+    """The repo's files as the AWS Lambdas see them: objects under ``repo/`` in the private state
+    bucket. No GitHub token is needed anywhere in AWS. A scheduled GitHub Actions job copies
+    files between this prefix and the GitHub repo (see ``.github/workflows/sync.yml`` and
+    ``sync_paths.py``), signing in to AWS with GitHub's OIDC identity, not a stored key.
     """
 
-    API = "https://api.github.com"
+    def __init__(self, bucket: str | None = None, prefix: str = "repo/"):
+        import boto3  # available in the Lambda runtime
 
-    def __init__(self, repo: str, token: str | None = None, branch: str = "main"):
-        self.repo = repo
-        self.branch = branch
-        self.token = token or os.environ["GITHUB_TOKEN"]
-
-    def _req(self, method: str, url: str, body: dict | None = None):
-        data = json.dumps(body).encode() if body is not None else None
-        req = urllib.request.Request(url, data=data, method=method, headers={
-            "Authorization": f"Bearer {self.token}",
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "trading-agent",
-        })
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read() or b"null")
-        except urllib.error.HTTPError as e:
-            if e.code == 404:
-                return None
-            raise
-
-    def _get(self, path: str):
-        return self._req("GET", f"{self.API}/repos/{self.repo}/contents/{path}?ref={self.branch}")
+        self.s3 = boto3.client("s3")
+        self.bucket = bucket or os.environ["STATE_BUCKET"]
+        self.prefix = prefix
 
     def read(self, path: str) -> str | None:
-        meta = self._get(path)
-        if not meta or isinstance(meta, list):
+        try:
+            obj = self.s3.get_object(Bucket=self.bucket, Key=self.prefix + path)
+        except self.s3.exceptions.NoSuchKey:
             return None
-        return base64.b64decode(meta["content"]).decode()
+        return obj["Body"].read().decode()
 
     def write(self, path: str, content: str, message: str = "") -> None:
-        meta = self._get(path)
-        body = {"message": message or f"Update {path}", "branch": self.branch,
-                "content": base64.b64encode(content.encode()).decode()}
-        if meta and not isinstance(meta, list):
-            body["sha"] = meta["sha"]
-        self._req("PUT", f"{self.API}/repos/{self.repo}/contents/{path}", body)
+        self.s3.put_object(Bucket=self.bucket, Key=self.prefix + path, Body=content.encode(),
+                           ContentType="text/plain; charset=utf-8")
 
     def append(self, path: str, content: str, message: str = "") -> None:
         self.write(path, (self.read(path) or "") + content, message)
 
     def list(self, directory: str) -> list[str]:
-        meta = self._get(directory)
-        return sorted(m["path"] for m in meta) if isinstance(meta, list) else []
+        base = self.prefix + directory.rstrip("/") + "/"
+        out: set[str] = set()
+        for page in self.s3.get_paginator("list_objects_v2").paginate(Bucket=self.bucket, Prefix=base, Delimiter="/"):
+            for o in page.get("Contents", []):
+                out.add(o["Key"][len(self.prefix):])
+            for cp in page.get("CommonPrefixes", []):
+                out.add(cp["Prefix"][len(self.prefix):].rstrip("/"))
+        return sorted(out)

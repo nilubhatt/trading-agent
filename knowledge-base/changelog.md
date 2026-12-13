@@ -15,3 +15,13 @@ was kept. One variable at a time. Newest at the bottom.
 - Replaced "lock in $75 at +$100, trail by 1 ATR" with: breakeven + $10 at +$100, then a swing-low
   trail (3 bars, 0.2 ATR buffer), and a 50% giveback cap past +$300. No profit target.
 - Not tested on real data yet (none collected). See trade-management/exits.md.
+
+## 2026-12-13: per-instrument groups and multi-agent review (settings schema 2, before any trading)
+
+- Nil asked for each kind of ETF to have its own strategies and benchmark, and for a multi-agent
+  setup so no single model can hallucinate or take risk unchecked.
+- ETFs are now in three groups (equity_index, sectors, commodities), each with its own exits,
+  sizing and strategies; UNG trades at half risk. Each ETF is compared with its own buy-and-hold.
+- Review: analyst, strategist and critic (separate AI calls) propose; a plain-code validator
+  checks the evidence, honours vetoes and tests on held-back days; accepted changes are signed.
+  A deterministic risk gate checks every order. See docs/ARCHITECTURE.md.
