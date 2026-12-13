@@ -38,9 +38,9 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 23 | Setting up for Swing Trading | 18:50 | Read on screen ([notes](lessons/23-setting-up-for-swing-trading.md)); tools tour, little system content |
 | 24 | Advanced Candlestick Trading | 1:25:56 | Read on screen ([notes](lessons/24-advanced-candlestick-trading.md)); the 7-step method + candlestick rules captured well |
 | 25 | Advanced Chart Pattern Trading | 56:37 | Read on screen ([notes](lessons/25-advanced-chart-pattern-trading.md)); pattern document captured well |
-| 26 | Swing Trading Blueprint V4 V1 | 45:29 | Locked |
-| 27 | Widow Maker Natural Gas Chapt. 6 Pre-Record | 42:58 | Locked |
-| 28 | Widow Maker Natural Gas Trading Techniques V1 | 1:48:15 | Locked |
+| 26 | Swing Trading Blueprint V4 V1 | 45:29 | Read on screen ([notes](lessons/26-swing-trading-blueprint-v4-v1.md)); TA basics outline + S&P daily walkthrough |
+| 27 | Widow Maker Natural Gas Chapt. 6 Pre-Record | 42:58 | Read on screen ([notes](lessons/27-widow-maker-natural-gas-ch6.md)); NG Module 6 steps captured; swing/fundamental |
+| 28 | Widow Maker Natural Gas Trading Techniques V1 | 1:48:15 | Read on screen ([notes](lessons/28-widow-maker-natural-gas-techniques-v1.md)); webinar/Q&A, mostly speech (not captured) |
 | 29 | Addendum - Technical Analysis Essentials | 15:23 | Locked |
 | 30 | Advanced Technical analysis V1 | 26:03 | Locked |
 | 31 | My 4 Best Moving Averages and How I Trade Them | 8:57 | Locked |
