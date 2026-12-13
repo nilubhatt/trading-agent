@@ -40,6 +40,7 @@ from .state import StateStore
 
 BAR_MINUTES = 5
 WARMUP_DAYS = 3
+RANGE_HISTORY_DAYS = 21  # calendar days of 5-minute bars, about 14 sessions, for the sit-out filter
 
 
 def _log(state: dict, msg: str) -> None:
@@ -157,6 +158,19 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
             engine.atr[b.symbol].update(b.high, b.low, b.close)
 
     engine.start_day(day, equity)
+
+    # Range history for the sit-out filter (Nil's rule: sit out quiet markets). 5-minute bars over
+    # the last few weeks give each ETF's normal regular-session range. If this fails, the filter
+    # has no history and every ETF sits out today, which is the safe side.
+    from .. import sit_out
+    try:
+        hist = broker.bars(engine.symbols, session_open - timedelta(days=RANGE_HISTORY_DAYS), session_open,
+                           timeframe="5Min")
+        engine.seed_ranges(sit_out.daily_ranges(hist))
+    except Exception as e:  # noqa: BLE001
+        _log_later = f"ALERT: could not load range history for the sit-out filter ({type(e).__name__}); sitting out today"
+    else:
+        _log_later = None
     state = {
         "day": day, "engine": engine, "guard": guard_state, "orders": {},
         "last_bar_end": session_open, "today_bars": [], "params_version": params.get("version"),
@@ -167,6 +181,9 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     _log(state, f"session {day} started, equity {equity:,.2f}, params v{params.get('version')} ({note})")
     if alert:
         _log(state, alert)
+    if _log_later:
+        state["alerts"].append(_log_later)
+        _log(state, _log_later)
     return state
 
 
@@ -280,7 +297,7 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
                       guard=engine.guard.state, start_equity=engine.guard.state.day_start_equity,
                       end_equity=acct.equity, params_version=state.get("params_version"),
                       log=state.get("log", [])[-50:], alerts=state.get("alerts", []),
-                      tradingview=_tradingview_day(files, day))
+                      tradingview=_tradingview_day(files, day), movement=engine.movement_summary())
     state["finalized"] = True
     store.save(state)
     out = {"status": "finalized", "day": day, "trades": len(engine.closed)}

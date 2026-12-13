@@ -11,6 +11,8 @@ pick it up at any time. The nightly review reads it before every decision.
 | `experiments/` | Full record of each nightly test | The review loop |
 | `lessons.md` | Short plain-language lessons worth keeping | The reviewer |
 | `journal/<day>.md` | Each session's trades, signals not taken, guardrail events | The AWS end-of-day job |
+| `rules/` | Nil's standing trading rules, in his words, and how the code applies them | Claude, when Nil sets a rule |
+| `premarket/<day>.md` | The morning market-bias note and how it scored against the open | The AWS pre-market job |
 | `research/` | Market research, articles, community notes | Claude, from sources Nil points to |
 | `charts/` | Chart-reading notes from material Nil provides | Claude |
 | `courses/` | Course notes (ArcisFX Swing Trading Blueprint, Brooks Trading Course) | Claude, as each course is read |

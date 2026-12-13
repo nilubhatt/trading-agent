@@ -38,6 +38,9 @@ class Signal:
     stop_price: float
     reason: str
     strategy: str
+    #: Optional setup score from 0 (weak) to 1 (textbook). Signals below the sit-out setting
+    #: ``min_setup_quality`` are not taken. None means the strategy doesn't score its setups.
+    quality: float | None = None
 
 
 # ---- Actions the engine asks a broker to carry out -------------------------------------------

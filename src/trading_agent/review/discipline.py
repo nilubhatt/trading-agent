@@ -301,6 +301,12 @@ def _winners_check(files, day: str) -> dict:
 
 # ---- the day audit ------------------------------------------------------------------------------
 
+def _sat_out(files, day: str) -> dict:
+    movement = json.loads(files.read(f"data/movement/{day}.json") or "null") or {}
+    syms = sorted(s for s, m in movement.items() if m.get("status") != "active")
+    return {"symbols": syms, "all": bool(movement) and len(syms) == len(movement), "flag": False}
+
+
 def audit_day(files, day: str, params: dict | None = None) -> dict:
     days = _trade_days(files, day)
     if day not in days:
@@ -313,6 +319,8 @@ def audit_day(files, day: str, params: dict | None = None) -> dict:
         "spike_entries": _spike_check(files, day, days),
         "cutting_winners": _winners_check(files, day),
         "overrides": _override_check(files, day, trades, params),
+        # Nil's rule: no trade on a quiet day is a valid outcome. Reported, never flagged.
+        "sat_out": _sat_out(files, day),
         "change_gate": {"min_live_trades": MIN_LIVE_TRADES, "min_sessions_since_change": MIN_SESSIONS_SINCE_CHANGE,
                         "drift_run": DRIFT_RUN, "drift_range_fraction": DRIFT_RANGE_FRACTION},
     }
@@ -327,7 +335,13 @@ def summary_lines(audit: dict | None, holds: list[dict] | None = None) -> list[s
     """Plain lines for the evening email, the journal and the review packet."""
     if not audit:
         return ["- Discipline audit not run yet."]
-    lines = [
+    lines = []
+    sat = audit.get("sat_out") or {}
+    if sat.get("all"):
+        lines.append("- Sat out the whole day because the market was too quiet. Following the rule, not a miss.")
+    elif sat.get("symbols"):
+        lines.append(f"- Sat out on {', '.join(sat['symbols'])} (too quiet). Following the rule, not a miss.")
+    lines += [
         f"- Sizing after losses: {audit['revenge_sizing']['status']}.",
         f"- After a strong morning: {audit['strong_morning']['status']}.",
         f"- Spike entries: {audit['spike_entries']['status']}.",

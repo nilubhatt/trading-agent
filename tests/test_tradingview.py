@@ -86,7 +86,12 @@ def _tv_on_orb_off():
     p = params.default_params()
     for g in ("equity_index", "sectors", "commodities"):
         p = params.enable_by_human(p, f"groups.{g}.strategies.orb_placeholder", False, "test", "2026-06-01")
-    return params.enable_by_human(p, "groups.equity_index.strategies.tradingview", True, "nil", "2026-06-01")
+    p = params.enable_by_human(p, "groups.equity_index.strategies.tradingview", True, "nil", "2026-06-01")
+    # These tests are about routing alerts; the synthetic midday is quieter than the sit-out
+    # filter allows, so a person turns the filter off here. test_sit_out.py covers the filter.
+    for g in ("equity_index", "sectors", "commodities"):
+        p["groups"][g]["sit_out"]["enabled"] = False
+    return p
 
 
 def test_alerts_trade_only_through_the_engine_and_risk_gate(tmp_path):

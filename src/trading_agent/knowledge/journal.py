@@ -26,7 +26,7 @@ def _money(x: float | None) -> str:
 def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejections: list[dict],
               guard, start_equity: float | None, end_equity: float | None,
               params_version, log: list[str] | None = None, alerts: list[str] | None = None,
-              tradingview: list[str] | None = None) -> None:
+              tradingview: list[str] | None = None, movement: dict | None = None) -> None:
     net = sum(t.net_pnl for t in trades)
     lines = [
         f"# Trade journal {day}",
@@ -49,6 +49,9 @@ def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejectio
         for t in trades:
             lines.append(f"| {t.entry_ts[11:16]} | {t.symbol} | {t.side} | {t.qty} | {t.entry_price:.2f} | "
                          f"{t.exit_price:.2f} | {_money(t.net_pnl)} | {t.strategy} | {t.entry_reason} | {t.exit_reason} |")
+    if movement:
+        lines += ["", "## Market movement (sit-out rule)", ""]
+        lines += movement_lines(movement)
     if rejections:
         lines += ["", "## Signals not taken", ""]
         lines += [f"- {r['ts'][11:16]} {r['symbol']} ({r['strategy']}): {r['why']}" for r in rejections[:40]]
@@ -60,6 +63,25 @@ def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejectio
     files.write(f"knowledge-base/journal/{day}.md", "\n".join(lines), f"Journal {day}")
     files.write(f"data/trades/{day}.json",
                 json.dumps([t.to_dict() for t in trades], indent=1), f"Trades {day}")
+    if movement is not None:
+        files.write(f"data/movement/{day}.json", json.dumps(movement, indent=1, sort_keys=True) + "\n",
+                    f"Movement {day}")
+
+
+def movement_lines(movement: dict) -> list[str]:
+    """One line per ETF: active (moving enough to trade) or sat out, with the reason."""
+    out = []
+    for sym in sorted(movement):
+        m = movement[sym]
+        pace = f", best {m['best_pace']:.0%} of normal pace" if m.get("best_pace") is not None else ""
+        if m["status"] == "active":
+            out.append(f"- {sym}: moving enough to trade from {m['from'][11:16]} UTC{pace}")
+        else:
+            out.append(f"- {sym}: {m['status']}: {m.get('reason', '')}{pace}")
+    sat = [s for s, m in movement.items() if m["status"] != "active"]
+    if movement and len(sat) == len(movement):
+        out.append("- Sat out the whole day: the market was too quiet. That is a valid result, not a failure.")
+    return out
 
 
 def append_changelog(files: FileStore, entry: dict) -> None:

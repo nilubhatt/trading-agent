@@ -133,6 +133,9 @@ def test_unsigned_or_tampered_settings_are_not_trusted(tmp_path):
 class FakeBroker:
     """Fills market orders instantly at the latest close; enough to drive the runner."""
 
+    # Earlier sessions for the sit-out filter's range history (5-minute bars only).
+    HISTORY = generate(UNIVERSE, date(2026, 5, 22), 6, bar_minutes=5, seed=99)
+
     def __init__(self, bars, now):
         self.all = bars
         self.now = now
@@ -182,7 +185,10 @@ class FakeBroker:
         return oid
 
     def bars(self, symbols, start, end, timeframe="1Min"):
-        return [b for b in self.all if b.symbol in symbols and start <= b.ts < end]
+        got = [b for b in self.all if b.symbol in symbols and start <= b.ts < end]
+        if timeframe == "5Min":
+            got = [b for b in self.HISTORY if b.symbol in symbols and start <= b.ts < end] + data.resample(got, 5)
+        return got
 
 
 def _run_session(tmp_path, files):

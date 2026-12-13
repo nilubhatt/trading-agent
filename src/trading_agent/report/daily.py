@@ -62,6 +62,17 @@ def build(files: FileStore, day: str) -> dict:
             bh = f"${BENCHMARK_CAPITAL_USD * moves[sym]:,.0f}" if sym in moves else "n/a"
             parts.append(f"{sym} ${pnl:,.0f} ({len(st)} trades) vs {bh}")
         lines.append(f"- {g}: " + "; ".join(parts))
+    movement = json.loads(files.read(f"data/movement/{day}.json") or "null")
+    if movement:
+        sat = {k: v for k, v in movement.items() if v.get("status") != "active"}
+        lines += ["", "Market movement (we only trade when an ETF is moving enough):"]
+        if not sat:
+            lines.append("- All ETFs were moving enough to trade.")
+        elif len(sat) == len(movement):
+            lines.append("- Sat out: market too quiet. No ETF moved enough to trade today. That is fine; "
+                         "we don't need to trade every day.")
+        for sym, m in sorted(sat.items()):
+            lines.append(f"- {sym} sat out: {m.get('reason', 'market too quiet')}.")
     lines += ["", "Trades:"]
     if not trades:
         lines.append("- none")

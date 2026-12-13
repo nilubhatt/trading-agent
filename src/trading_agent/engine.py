@@ -10,8 +10,10 @@ Order of checks on each bar
 1. Indicators update (ATR, VWAP, today's bars).
 2. Open trade on this symbol: flatten if it is the close; exit if the strategy says the
    setup is gone; otherwise move the stop if the breakeven / trail rule says so.
-3. No open trade: ask the symbol's strategies for a signal; size it to the risk budget;
-   reject it if the stop is too tight, a limit is hit, or the guardrails say no.
+3. No open trade: check the market is moving enough to trade this ETF (``sit_out.py``, Nil's
+   rule that we don't need to trade every day); ask the symbol's strategies for a signal; size
+   it to the risk budget; reject it if the stop is too tight, a limit is hit, or the guardrails
+   say no.
 
 Every action then goes through the risk gate (``risk_gate.py``) at the broker boundary,
 which re-checks the hard limits in plain code before anything reaches a broker.
@@ -29,6 +31,7 @@ from .models import (
     Action, Bar, ClosedTrade, EnterAction, ExitAction, MoveStopAction, OpenTrade, Side, Signal,
 )
 from .sizing import risk_usd, shares_for_risk
+from . import sit_out
 from .strategies import BarContext, registry
 from .params import resolve
 from .trade_manager import update_stop
@@ -69,6 +72,11 @@ class Engine:
         self.atr = {s: RollingATR(period) for s in self.symbols}
         self.vwap = {s: SessionVWAP() for s in self.symbols}
         self.day_bars: dict[str, list[Bar]] = {s: [] for s in self.symbols}
+        self.ranges = {s: sit_out.RangeHistory() for s in self.symbols}
+        # Morning market-bias floors per symbol (premarket.py). They can only raise min_pace.
+        self.bias_floor: dict[str, float] = {}
+        # Today's movement status per symbol, for the journal and the evening report.
+        self.movement: dict[str, dict] = {}
         self.last_price: dict[str, float] = {}
         self.last_equity: float = guard.state.high_water_mark
 
@@ -91,7 +99,10 @@ class Engine:
         self.day = day
         self.trades_today = 0
         self.guard.start_day(day, equity)
+        self.bias_floor = {}
+        self.movement = {}
         for s in self.symbols:
+            self.ranges[s].start_day()
             self.day_bars[s] = []
             self.vwap[s].reset()
             for strat in self.strategies[s]:
@@ -132,6 +143,7 @@ class Engine:
         self.atr[sym].update(bar.high, bar.low, bar.close)
         self.vwap[sym].update(bar.high, bar.low, bar.close, bar.volume)
         self.day_bars[sym].append(bar)
+        self.ranges[sym].update(bar.high, bar.low)
         self.last_price[sym] = bar.close
 
         bar_end = bar.ts + self.bar
@@ -149,6 +161,8 @@ class Engine:
             and len(self.open_trades) + len(self.pending) < self.account["max_concurrent_positions"]
             and not self.guard.must_flatten
         )
+        if entries_allowed:
+            entries_allowed = self._moving_enough(sym, bar_end)
         ctx = BarContext(
             symbol=sym, bar=bar, day_bars=self.day_bars[sym], atr=atr,
             vwap=self.vwap[sym].value, minutes_since_open=minutes_since_open(bar.ts),
@@ -161,14 +175,53 @@ class Engine:
             return self._manage_open_trade(trade, bar, ctx, end_t)
         if not entries_allowed:
             return []
+        min_q = self.settings[sym]["sit_out"]["min_setup_quality"]
         for sig in signals:
             if sig is None:
+                continue
+            if sig.quality is not None and sig.quality < min_q:
+                self._reject(sig, bar.ts, f"setup quality {sig.quality:.2f} below {min_q:.2f}")
                 continue
             action = self._size_signal(sig, bar.close, bar.ts, atr, equity)
             if action is not None:
                 self.pending[sym] = action
                 return [action]
         return []
+
+    # -- sit out quiet markets ----------------------------------------------------------------
+    def _moving_enough(self, sym: str, now: datetime) -> bool:
+        """Nil's rule: trade an ETF only while it is moving enough. Records why for the report."""
+        cfg = self.settings[sym]["sit_out"]
+        ok, why, pace = sit_out.check(cfg, list(self.ranges[sym].ranges), self.ranges[sym].today,
+                                      minutes_since_open(now), self.bias_floor.get(sym))
+        m = self.movement.setdefault(sym, {"traded_ok": False, "first_ok": None, "best_pace": None,
+                                           "last_reason": "", "checks": 0})
+        m["checks"] += 1
+        m["last_reason"] = why
+        if pace is not None and (m["best_pace"] is None or pace > m["best_pace"]):
+            m["best_pace"] = pace
+        if ok and not m["traded_ok"]:
+            m["traded_ok"], m["first_ok"] = True, now.isoformat()
+        return ok
+
+    def seed_ranges(self, ranges: dict[str, list[float]]) -> None:
+        """Load past sessions' daily ranges (live warm-up). Oldest first."""
+        for sym, rs in ranges.items():
+            if sym in self.ranges:
+                self.ranges[sym].seed(rs)
+
+    def movement_summary(self) -> dict[str, dict]:
+        """Per symbol: whether it was ever moving enough to trade today, and if not, why."""
+        out = {}
+        for sym in self.symbols:
+            m = self.movement.get(sym)
+            if m is None:
+                out[sym] = {"status": "not checked", "reason": "no bars reached the entry check"}
+            elif m["traded_ok"]:
+                out[sym] = {"status": "active", "from": m["first_ok"], "best_pace": m["best_pace"]}
+            else:
+                out[sym] = {"status": "sat out", "reason": m["last_reason"], "best_pace": m["best_pace"]}
+        return out
 
     def _manage_open_trade(self, trade: OpenTrade, bar: Bar, ctx: BarContext, end_t) -> list[Action]:
         if end_t >= guardrails.FLATTEN_BY_ET:
@@ -236,6 +289,11 @@ class Engine:
              "open position limit reached"),
             (not self.guard.must_flatten, "trading is stopped by the guardrails"),
         ]
+        if all(ok for ok, _ in checks):
+            cfg = self.settings[symbol]["sit_out"]
+            ok, why, _ = sit_out.check(cfg, list(self.ranges[symbol].ranges), self.ranges[symbol].today,
+                                       minutes_since_open(ts), self.bias_floor.get(symbol))
+            checks.append((ok, f"sitting out: {why}"))
         for ok, why in checks:
             if not ok:
                 return None, why

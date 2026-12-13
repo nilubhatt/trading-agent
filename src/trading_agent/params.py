@@ -13,6 +13,7 @@ behave differently. A single symbol can override its group. The live file is
         "equity_index": {
           "exits": {...},                  # EXIT_PARAM_SPACE
           "sizing": {"risk_scale": 1.0},   # SIZING_PARAM_SPACE
+          "sit_out": {"min_pace": 0.75},   # SIT_OUT_PARAM_SPACE (human-only; defaults in code)
           "strategies": {
             "<name>": {"enabled": true, "params": {...}, "approval": {"by": "...", "on": "..."}}
           }
@@ -104,6 +105,17 @@ EXIT_PARAM_SPACE: dict[str, ParamSpec] = {
 SIZING_PARAM_SPACE: dict[str, ParamSpec] = {
     "risk_scale": ParamSpec(1.0, 0.25, 1.0, help="Fraction of the account risk per trade used on this instrument."),
 }
+# Sit out quiet markets (Nil's rule, Dec 13 2026). See sit_out.py. Human-only: the nightly review
+# cannot change these, so it can never loosen the filter to get more trades.
+SIT_OUT_PARAM_SPACE: dict[str, ParamSpec] = {
+    "enabled": ParamSpec(True, help="Sit out an ETF while it is moving less than usual."),
+    "min_pace": ParamSpec(0.75, 0.3, 2.0, help="Today's range must be at least this share of a normal day's pace by now."),
+    "check_from_minutes": ParamSpec(15, 5, 120, help="No entries before this many minutes after the open."),
+    "lookback_days": ParamSpec(10, 5, 30, help="Sessions that define a normal daily range."),
+    "min_history_days": ParamSpec(5, 3, 20, help="With fewer sessions of history than this, sit out."),
+    "min_setup_quality": ParamSpec(0.5, 0.0, 1.0, help="Skip signals whose setup score (0 to 1) is below this, when the strategy scores them."),
+}
+
 DEFAULT_SYMBOL_OVERRIDES = {"UNG": {"sizing": {"risk_scale": 0.5}}}
 
 SETUP_APPROVAL = {"by": "human:setup", "on": "2026-12-13", "note": "placeholder, pipeline test on paper only"}
@@ -123,6 +135,7 @@ def default_params() -> dict:
         groups[g] = {
             "exits": {k: s.default for k, s in EXIT_PARAM_SPACE.items()},
             "sizing": {k: s.default for k, s in SIZING_PARAM_SPACE.items()},
+            "sit_out": {k: s.default for k, s in SIT_OUT_PARAM_SPACE.items()},
             "strategies": {name: _strategy_defaults(cls) for name, cls in registry.all_strategies().items()},
         }
     return {"schema": SCHEMA, "version": 1,
@@ -145,6 +158,8 @@ def spec_for(path: str) -> ParamSpec:
             return EXIT_PARAM_SPACE[p[3]]
         if len(p) == 4 and p[2] == "sizing" and p[3] in SIZING_PARAM_SPACE:
             return SIZING_PARAM_SPACE[p[3]]
+        if len(p) == 4 and p[2] == "sit_out":
+            raise KeyError("only a named person can change the sit-out settings (sign-params)")
         if p[2] == "strategies" and len(p) >= 5:
             cls = registry.get(p[3])
             if len(p) == 5 and p[4] == "enabled":
@@ -266,6 +281,8 @@ def resolve(params: dict, symbol: str) -> dict:
     exits = {**group["exits"], **over.get("exits", {})}
     sizing = {**{k: v.default for k, v in SIZING_PARAM_SPACE.items()}, **group.get("sizing", {}),
               **over.get("sizing", {})}
+    sit_out = {**{k: v.default for k, v in SIT_OUT_PARAM_SPACE.items()}, **group.get("sit_out", {}),
+               **over.get("sit_out", {})}
     strategies, blocked = {}, {}
     names = set(group["strategies"]) | set(over.get("strategies", {}))
     for name in sorted(names):
@@ -281,7 +298,7 @@ def resolve(params: dict, symbol: str) -> dict:
         strategies[name] = {**cfg.get("params", {}), **so.get("params", {})}
     risk = round(params["account"]["risk_per_trade_usd"] * sizing["risk_scale"], 2)
     return {"group": g, "account": params["account"], "exits": exits, "sizing": sizing,
-            "risk_per_trade_usd": risk, "strategies": strategies, "blocked": blocked}
+            "risk_per_trade_usd": risk, "sit_out": sit_out, "strategies": strategies, "blocked": blocked}
 
 
 # -- checks -------------------------------------------------------------------------------------
@@ -297,6 +314,13 @@ def _check_sizing(sizing: dict, where: str) -> None:
         if k not in SIZING_PARAM_SPACE:
             raise ValueError(f"unknown sizing setting '{k}' in {where}")
         SIZING_PARAM_SPACE[k].validate(v)
+
+
+def _check_sit_out(cfg: dict, where: str) -> None:
+    for k, v in cfg.items():
+        if k not in SIT_OUT_PARAM_SPACE:
+            raise ValueError(f"unknown sit-out setting '{k}' in {where}")
+        SIT_OUT_PARAM_SPACE[k].validate(v)
 
 
 def _check_strategies(strats: dict, where: str, partial: bool) -> None:
@@ -330,15 +354,17 @@ def validate(params: dict) -> None:
             raise ValueError(f"unknown instrument group '{g}'")
         _check_exits(cfg.get("exits", {}), g)
         _check_sizing(cfg.get("sizing", {}), g)
+        _check_sit_out(cfg.get("sit_out", {}), g)
         _check_strategies(cfg.get("strategies", {}), g, partial=False)
     for sym, cfg in params.get("symbols", {}).items():
         if sym not in UNIVERSE:
             raise ValueError(f"{sym} is not in the ETF universe")
         for k in cfg:
-            if k not in ("exits", "sizing", "strategies"):
+            if k not in ("exits", "sizing", "sit_out", "strategies"):
                 raise ValueError(f"unknown key '{k}' for symbol {sym}")
         _check_exits(cfg.get("exits", {}), sym)
         _check_sizing(cfg.get("sizing", {}), sym)
+        _check_sit_out(cfg.get("sit_out", {}), sym)
         _check_strategies(cfg.get("strategies", {}), sym, partial=True)
     for sym in UNIVERSE:
         if params.get("groups", {}).get(group_of(sym)) is None:
@@ -363,6 +389,7 @@ def merged(params: dict) -> dict:
             raise ValueError(f"unknown instrument group '{g}'")
         out["groups"][g]["exits"].update(cfg.get("exits", {}))
         out["groups"][g]["sizing"].update(cfg.get("sizing", {}))
+        out["groups"][g]["sit_out"].update(cfg.get("sit_out", {}))
         for name, sc in cfg.get("strategies", {}).items():
             tgt = out["groups"][g]["strategies"].setdefault(name, {"enabled": False, "params": {}, "approval": None})
             tgt["enabled"] = sc.get("enabled", tgt["enabled"])
