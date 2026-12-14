@@ -27,6 +27,7 @@ from .review import ladder
 from .universe import GROUPS, UNIVERSE
 
 RESULTS_DIR = "knowledge-base/test-results"
+RESULTS_VERSION = 2  # bump when the results gain a part, so the next run redoes them
 
 
 def invariants(res, params: dict) -> list[str]:
@@ -143,9 +144,10 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
         return {"status": "loading history", "stored": len(bf["stored"]), "remaining": len(bf["remaining"])}
     stamp = today.isoformat()
     md_path, js_path = f"{RESULTS_DIR}/history-{stamp}.md", f"{RESULTS_DIR}/history-{stamp}.json"
-    if files.read(js_path) is not None:
+    prev = files.read(js_path)
+    if prev is not None and json.loads(prev).get("version") == RESULTS_VERSION:
         return {"status": "already written", "json": js_path}
-    work_path = f"{RESULTS_DIR}/work-{stamp}.json"
+    work_path = f"{RESULTS_DIR}/work-{stamp}-v{RESULTS_VERSION}.json"
     work = json.loads(files.read(work_path) or "{}")
     save = lambda: files.write(work_path, json.dumps(work, default=str), f"past-data test work {stamp}")  # noqa: E731
     params, rb, note = _settings(files)
@@ -157,6 +159,27 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
         res = run_backtest(bars, params, rulebook=rb)
         work["summary"] = perf.summarize(res, syms)
         work["invariants"] = invariants(res, params)
+        save()
+        did += 1
+    # each year as a fresh $100,000 account: the drawdown halt ends the whole-period run for good
+    fresh = work.setdefault("fresh_years", {})
+    years = sorted({session_day(b.ts)[:4] for b in bars})
+    if len(fresh) < len(years):
+        _status(files, step="each year as a fresh account", done=len(fresh), of=len(years),
+                elapsed_s=round(time.monotonic() - t0))
+    for y in years:
+        if y in fresh:
+            continue
+        if did and left() < 60:
+            return {"status": "in progress", "step": "each year as a fresh account", "done": len(fresh), "of": len(years)}
+        yr = run_backtest([b for b in bars if session_day(b.ts)[:4] == y], params, rulebook=rb)
+        ys = perf.summarize(yr, syms)
+        fresh[y] = {"net": ys["portfolio"]["net"], "spy_buy_and_hold": ys["portfolio"]["spy_buy_and_hold"],
+                    "max_drawdown_usd": ys["portfolio"]["max_drawdown_usd"], "trades": ys["trades"]["count"],
+                    "win_rate": ys["trades"]["win_rate"], "flat_days": ys["portfolio"]["flat_days"],
+                    "days": ys["portfolio"]["days"], "daily_loss_stops": ys["guard"]["daily_loss_stops"],
+                    "drawdown_halt_on": ys["guard"]["drawdown_halt_on"],
+                    "groups": {g: v["net"] for g, v in ys["groups"].items()}}
         save()
         did += 1
     # sample sessions, a few at a time
@@ -205,9 +228,26 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
     summary, inv = work["summary"], work["invariants"]
     rep["days"] = sorted(rep["days"])
     rnd = {g: _random_stats(v) for g, v in rnd.items()}
-    data = {"written_at": datetime.now(timezone.utc).isoformat(), "rulebook": {"version": rb.get("version"), "note": note},
+    fresh = work["fresh_years"]
+    data = {"version": RESULTS_VERSION, "fresh_years": fresh,
+            "written_at": datetime.now(timezone.utc).isoformat(), "rulebook": {"version": rb.get("version"), "note": note},
             "bars": len(bars), "summary": summary, "invariants": inv, "replay": rep, "random_entry": rnd}
-    extra = ["## Invariants (checked on every trade)", "",
+    won = sum(1 for v in fresh.values() if v["net"] > 0)
+    beat = sum(1 for v in fresh.values() if v["spy_buy_and_hold"] is not None and v["net"] > v["spy_buy_and_hold"])
+    extra = ["## Each year as a fresh $100,000 account", "",
+             "The 10% drawdown halt ends the whole-period run for good, as it would live, so each year is also "
+             "replayed on its own from a fresh account. This is where every year gets tested.", "",
+             f"Years with a profit: {won} of {len(fresh)}. Years that beat SPY buy-and-hold: {beat} of {len(fresh)}.", "",
+             "| Year | Net | SPY buy-and-hold | Equity index | Sectors | Commodities | Trades | Win rate | Days sat out | "
+             "1% day stops | 10% halt | Largest drop |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for y, v in sorted(fresh.items()):
+        gr = v.get("groups", {})
+        extra.append(f"| {y} | {perf._m(v['net'])} | {perf._m(v['spy_buy_and_hold'])} | "
+                     f"{perf._m(gr.get('equity_index'))} | {perf._m(gr.get('sectors'))} | {perf._m(gr.get('commodities'))} | "
+                     f"{v['trades']} | {perf._pct(v['win_rate'])} | {v['flat_days']} of {v['days']} | "
+                     f"{v['daily_loss_stops']} | {str(v['drawdown_halt_on'])[:10] if v['drawdown_halt_on'] else 'no'} | "
+                     f"{perf._m(v['max_drawdown_usd'])} |")
+    extra += ["", "## Invariants (checked on every trade)", "",
              ("- All held: every trade risked no more than the per-trade budget, closed the same day, and no trade "
               "started after a daily stop or the drawdown halt." if not inv else
               f"- {len(inv)} problems found. First ones: " + "; ".join(inv[:5])), "",

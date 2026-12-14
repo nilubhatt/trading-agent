@@ -83,3 +83,22 @@ def test_current_year_downloads_once_a_day(tmp_path):
     assert len(broker.calls) == n and out["remaining"] == []
     H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 11))
     assert len(broker.calls) == n + 1
+
+
+def test_each_year_is_also_run_as_a_fresh_account(tmp_path):
+    """The 10% drawdown halt stops the whole-period run for good, as it would live, so each year is
+    also replayed as a fresh $100,000 account; otherwise one bad early year hides all the rest."""
+    files = LocalFileStore(tmp_path)
+    syms = list(UNIVERSE)
+    bars = synthetic.generate(syms, date(2025, 10, 1), 70, seed=7)
+    broker = _Broker(bars)
+    kw = dict(today=date(2026, 1, 10), first_year=2025, random_runs=3, sample_days=2, budget_s=600)
+    out = R.run(files, broker, **kw)
+    while out["status"] not in ("written",):
+        out = R.run(files, broker, **kw)
+    data = json.loads(files.read(out["json"]))
+    fy = data["fresh_years"]
+    assert set(fy) == {"2025", "2026"} and all("net" in v and "spy_buy_and_hold" in v for v in fy.values())
+    assert "fresh $100,000 account" in files.read(out["markdown"])
+    # an older results file without this part is redone, not kept
+    assert R.run(files, broker, **kw)["status"] == "already written"
