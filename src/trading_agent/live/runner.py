@@ -64,6 +64,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     engine: Engine = state["engine"]
     orders: dict = state["orders"]  # symbol -> {"entry": id, "stop": id, "exit": id, "exit_reason": str}
 
+    engine.tick_now = now  # for the decision log's lag figure only
     _sync_fills(engine, broker, orders, state)
 
     # New completed bars since the last one processed.
@@ -147,7 +148,12 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
         params = old.get("last_good_params") or params_mod.default_params()
         source = "last verified settings" if old.get("last_good_params") else "built-in defaults"
         alert = f"ALERT: {note}; trading on the {source} (v{params.get('version')}) instead"
-    engine = Engine(params, guard, bar_minutes=BAR_MINUTES)
+    # Rule tables (signed, versioned): which strategies may trade under which conditions. A missing
+    # file means the built-in default (every enabled strategy, full size); a bad one means the
+    # default plus an alert. Rules can only restrict, never loosen the risk gate.
+    from .. import rulebook as rulebook_mod
+    rb, rb_note = rulebook_mod.read_verified(files, params)
+    engine = Engine(params, guard, bar_minutes=BAR_MINUTES, rulebook=rb, record_decisions=True)
 
     session_open = datetime.fromisoformat(f"{day}T09:30:00").replace(tzinfo=ET).astimezone(timezone.utc)
 
@@ -187,14 +193,23 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     events = premarket.events_for(day, files)
     bias = premarket.load(files, day) or {}
     engine.set_morning(bias.get("symbols", {}), trends, premarket.high_impact_groups(events))
+    # Replay check: keep a copy of the engine as it stands after the morning setup, and journal
+    # every call into it from here on. After the close the copy is fed the same calls (replay.py).
+    import pickle
+    engine.journal = []
+    engine_start = pickle.dumps(engine)
     state = {
         "day": day, "engine": engine, "guard": guard_state, "orders": {},
         "last_bar_end": session_open, "today_bars": [], "params_version": params.get("version"),
         "finalized": False, "log": old.get("log", []),
         "gate": RiskGate(params), "last_good_params": params if alert is None else old.get("last_good_params"),
         "alerts": [alert] if alert else [],
+        "engine_start": engine_start, "rulebook_note": rb_note,
     }
     _log(state, f"session {day} started, equity {equity:,.2f}, params v{params.get('version')} ({note})")
+    _log(state, rb_note)
+    if rb_note.startswith("ALERT"):
+        state["alerts"].append(rb_note)
     if alert:
         _log(state, alert)
     if _log_later:
@@ -326,6 +341,20 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
         premarket.score_day(files, day, day_bars)
     except Exception as e:  # noqa: BLE001
         _log(state, f"could not score the morning bias ({type(e).__name__})")
+    from .. import decision_loop
+    try:  # decision log + replay check (decisions reproducible from the logged inputs?)
+        dl = decision_loop.end_of_day(files, day, engine, state.get("engine_start"), getattr(engine, "journal", None))
+        if dl["alert"]:
+            state.setdefault("alerts", []).append(dl["alert"])
+            _log(state, dl["alert"])
+        elif dl["replay"]:
+            _log(state, f"replay check identical ({dl['replay']['events']} engine calls)")
+    except Exception as e:  # noqa: BLE001
+        msg = f"ALERT: decision log or replay check failed ({type(e).__name__}: {e}); rule changes held tonight"
+        state.setdefault("alerts", []).append(msg)
+        _log(state, msg)
+        files.write(f"data/replay-checks/{day}.json", json.dumps({"day": day, "identical": False,
+                    "events": 0, "mismatches": [{"call": "end_of_day", "live": "", "replay": msg}]}), "Replay check")
     gate_refusals = [{"ts": r["ts"], "symbol": r["symbol"], "strategy": r.get("strategy", ""),
                       "why": "risk gate: " + r["refused"]} for r in state["gate"].log]
     journal.write_day(files, day=day, trades=engine.closed, rejections=engine.rejections + gate_refusals,

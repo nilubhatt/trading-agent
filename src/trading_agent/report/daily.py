@@ -88,6 +88,9 @@ def build(files: FileStore, day: str) -> dict:
             counts[r.get("status", "?")] = counts.get(r.get("status", "?"), 0) + 1
         lines += ["", f"TradingView alerts: {len(tv)} received (" +
                   ", ".join(f"{n} {k}" for k, n in sorted(counts.items())) + "). Details in the journal."]
+    from .. import decision_loop
+    lines += ["", "Decision log and replay check (are today's decisions reproducible from the data?):",
+              *decision_loop.report_lines(files, day)]
     lines += ["", "Tonight's review (agents propose, plain-code checks decide):", *decisions.review_lines(outcome)]
     lines += ["", "Discipline:"]
     try:

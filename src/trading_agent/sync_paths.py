@@ -28,6 +28,8 @@ AWS_OWNED = [
     "reports/",
     "config/params.json",
     "config/params.sig",
+    "config/rulebook.json",
+    "config/rulebook.sig",
 ]
 
 REPO_OWNED = [

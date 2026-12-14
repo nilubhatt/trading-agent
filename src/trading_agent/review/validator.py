@@ -70,6 +70,17 @@ def validate_day(files, day: str, bars=None, who: str = "validator") -> dict:
     if facts is None:
         outcome.update(status="no facts for this day; nothing validated")
         return _finish(files, day, outcome, analysis)
+    from .. import decision_loop
+    if not decision_loop.replay_ok(files, day):
+        # Today's decisions could not be reproduced from the logged inputs, so nothing learned from
+        # them can be trusted to test a change. Hold everything until the mismatch is explained.
+        for i, p in enumerate((proposals or {}).get("proposals", [])):
+            outcome["results"].append({"index": i, "scope": p["scope"], "path": p["path"],
+                                       "proposed": p["proposed_value_json"], "hypothesis": p["hypothesis"],
+                                       "status": "held", "stage": "replay",
+                                       "reason": "today's replay check did not match; changes wait"})
+        outcome.update(status="replay check failed; every change held tonight")
+        return _finish(files, day, outcome, analysis)
     if proposals is None:
         outcome.update(status="no usable proposals; settings unchanged")
         return _finish(files, day, outcome, analysis)

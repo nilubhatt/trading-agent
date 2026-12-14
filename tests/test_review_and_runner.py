@@ -239,3 +239,42 @@ def test_manual_pause_stops_new_trades_and_shows_in_the_journal(tmp_path):
     journal = files.read(f"knowledge-base/journal/{day}.md")
     assert "## Discipline" in journal and "pause by nil" in journal
     assert json.loads(files.read(f"review/discipline/{day}.json"))["overrides"]["count"] == 1
+
+
+def test_a_full_live_session_replays_identically_and_logs_every_bar(tmp_path):
+    files = LocalFileStore(tmp_path)
+    signing.write_signed(files, params.default_params(), "test", "defaults")
+    broker, res, day = _run_session(tmp_path, files)
+    check = json.loads(files.read(f"data/replay-checks/{day}.json"))
+    assert check["identical"] is True, check["mismatches"][:3]
+    assert check["events"] > 300
+    summary = json.loads(files.read(f"data/decision-log/{day}.json"))
+    assert summary["records"] >= 8 * 70 and summary["lag_s"] is not None
+    assert files.read(f"decisions/{day}.jsonl").count("\n") == summary["records"]
+    trades = json.loads(files.read(f"data/trades/{day}.json"))
+    assert summary["actions"] >= len(trades)
+    from trading_agent.report import daily
+    text = daily.build(files, day)["text"]
+    assert "Replay check: identical" in text
+
+
+def test_a_signed_rule_table_is_used_live_and_a_bad_one_falls_back_with_an_alert(tmp_path):
+    from trading_agent import rulebook as R
+    files = LocalFileStore(tmp_path)
+    prm = params.default_params()
+    signing.write_signed(files, prm, "test", "defaults")
+    rb = R.default_rulebook(prm)
+    rb["version"] = 1
+    for g in rb["groups"]:
+        rb["groups"][g]["rows"] = []  # no matching row: no new entries anywhere
+    R.write_signed(files, rb, prm, "nil", "test: no entries")
+    broker, res, day = _run_session(tmp_path, files)
+    assert json.loads(files.read(f"data/trades/{day}.json")) == []
+    assert json.loads(files.read(f"data/replay-checks/{day}.json"))["identical"] is True
+
+    files2 = LocalFileStore(tmp_path / "b")
+    signing.write_signed(files2, prm, "test", "defaults")
+    R.write_signed(files2, rb, prm, "nil", "test")
+    files2.write(R.RULEBOOK_PATH, files2.read(R.RULEBOOK_PATH).replace('"version": 1', '"version": 2'))
+    _run_session(tmp_path / "b", files2)
+    assert "rulebook signature" in files2.read(f"knowledge-base/journal/{day}.md")
