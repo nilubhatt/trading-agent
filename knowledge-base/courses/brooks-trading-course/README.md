@@ -5,7 +5,7 @@ Nil owns the Brooks Trading Course (video) and the Al Brooks books. The books ar
 YouTube videos Nil shared on Dec 14 2026, read through YouTube's transcript panel. The videos would
 not play in our browser, so the charts were not seen; each page says so.
 
-- [rules.md](rules.md): the setups written as exact, testable rules (not tested yet).
+- [rules.md](rules.md): every setup, exit, filter and measurement from all the notes, merged into exact, testable rules, with conflicts and a suggested test order (not tested yet).
 - `videos/`: one page per video.
 
 ## Video index
