@@ -130,11 +130,12 @@ def read_trials(files) -> list[dict]:
 
 
 def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None = None, log=print,
-         only: str | None = None) -> dict:
+         only: str | None = None, days: dict | None = None) -> dict:
     """``only``: comma-separated id prefixes (e.g. "B" for the Brooks rules). Tests not run here
-    still count in the luck check from the trial log."""
+    still count in the luck check from the trial log. ``days``: sessions already built from these
+    bars (the scalp tests pass days carrying 1-minute bars)."""
     run_id = run_id or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%MZ")
-    by_sym = build_days(bars)
+    by_sym = days if days is not None else build_days(bars)
     all_days = sorted({d.day for v in by_sym.values() for d in v})
     assert_design(all_days)  # the vault never reaches the scan
     tags, notes = cal.build(all_days, files)

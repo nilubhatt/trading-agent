@@ -50,8 +50,13 @@ def test_run_waits_for_history_then_writes_results_once(tmp_path):
     data = json.loads(files.read(done["json"]))
     assert data["invariants"] == [] and data["replay"]["identical"] == 2
     assert set(data["random_entry"]) == {"equity_index", "sectors", "commodities"}
+    n = len(broker.calls)
     again = R.run(files, broker, today=date(2026, 1, 10), first_year=2025, budget_s=60, random_runs=3, sample_days=2)
     assert again["status"] == "already written"
+    # once tonight's results are written, the rest of the run loads 1-minute bars for the scalp tests
+    assert again["minute_bars"]["remaining"] == 0
+    assert {c[0][0] for c in broker.calls[n:] if c[3] == "1Min"} == set(H.MINUTE_SYMBOLS)
+    assert files.read(H.path("SPY", 2025, "1min")) and files.read(H.path("SPY", 2025))
 
 
 def test_run_resumes_across_short_runs_and_says_where_it_is(tmp_path):

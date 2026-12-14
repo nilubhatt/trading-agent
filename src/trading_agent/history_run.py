@@ -146,7 +146,11 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
     md_path, js_path = f"{RESULTS_DIR}/history-{stamp}.md", f"{RESULTS_DIR}/history-{stamp}.json"
     prev = files.read(js_path)
     if prev is not None and json.loads(prev).get("version") == RESULTS_VERSION:
-        return {"status": "already written", "json": js_path}
+        # tonight's results are done: spend the rest of the run on 1-minute bars (scalp tests)
+        mb = history.backfill(broker, files, list(history.MINUTE_SYMBOLS), first_year, today.year, today=today,
+                              time_budget_s=max(30.0, left() - 120), tf="1min")
+        return {"status": "already written", "json": js_path,
+                "minute_bars": {"stored": len(mb["stored"]), "remaining": len(mb["remaining"])}}
     work_path = f"{RESULTS_DIR}/work-{stamp}-v{RESULTS_VERSION}.json"
     work = json.loads(files.read(work_path) or "{}")
     save = lambda: files.write(work_path, json.dumps(work, default=str), f"past-data test work {stamp}")  # noqa: E731

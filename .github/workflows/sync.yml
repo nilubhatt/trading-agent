@@ -87,5 +87,7 @@ jobs:
         run: |
           aws s3 ls "s3://$BUCKET/repo/history/5min/" --recursive --summarize | tail -2 || true
           aws s3 ls "s3://$BUCKET/repo/history/5min/" --recursive | awk '{print $4}' | cut -d/ -f4 | sort | uniq -c | tr '\n' ' ' || true
+          echo; echo "1-minute bars (SPY, QQQ, IWM; for the scalp tests):"
+          aws s3 ls "s3://$BUCKET/repo/history/1min/" --recursive --summarize | tail -2 || true
           echo; echo "Past-data test files on AWS:"
           aws s3 ls "s3://$BUCKET/repo/knowledge-base/test-results/" || echo "(none yet)"

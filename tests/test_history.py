@@ -60,3 +60,18 @@ def test_coverage_lists_years_and_bar_counts(tmp_path):
     H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 10))
     cov = H.coverage(files, ["SPY"], 2025, 2026)
     assert cov["SPY"]["2025"]["bars"] > 0 and cov["SPY"]["2025"]["first"].startswith("2025-12-22")
+
+
+def test_one_minute_bars_go_to_their_own_folder_and_leave_5_minute_files_alone(tmp_path):
+    files = LocalFileStore(tmp_path)
+    broker = _Broker(synthetic.generate(["SPY"], date(2025, 12, 22), 10, seed=1))
+    H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 10))
+    five = files.read(H.path("SPY", 2025))
+    n = len(broker.calls)
+    out = H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 10), tf="1min")
+    assert sorted(out["stored"]) == ["SPY/2025", "SPY/2026"]
+    assert all(c[3] == "1Min" and c[4] == "all" for c in broker.calls[n:])
+    assert files.read(H.path("SPY", 2025, "1min")) and files.read(H.path("SPY", 2025)) == five
+    assert files.read(H.refreshed_path("1min")) and H.load(files, ["SPY"], 2025, 2026, tf="1min")
+    again = H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 10), tf="1min")
+    assert len(again["skipped"]) == 2

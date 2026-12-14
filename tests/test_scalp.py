@@ -66,3 +66,33 @@ def test_half_exit_books_half_at_the_target_and_never_loses_after_it():
                 # half at +0.1%, the rest at breakeven or better (less a stop's slippage)
                 assert t["gross"] >= 0.5 * sc.TARGET * 1e4 - 2
     assert seen > 20
+
+
+def test_one_minute_bars_settle_which_came_first_inside_a_5_minute_bar():
+    from trading_agent.research.days import Day, SLOTS
+    o, h, l, c, v = ([100.0] * SLOTS for _ in range(5))
+    # slot 10 touches both a long's 0.1% target (100.11) and its 0.1% stop (99.9)
+    h[10], l[10] = 100.2, 99.8
+    d = Day("SPY", "2020-01-02", o, h, l, c, v)
+    tgt, stp = 100.0 * 1.001, 100.0 * 0.999
+    assert sc._leg_exit(d, 1, 100.0, 10, 20, stp, None, tgt, False)[2] == "stop"  # no minutes: cautious
+    d._tf["m1"] = {10: [(100, 100.05, 99.95, 100), (100, 100.2, 100, 100.1), (100, 100, 99.8, 99.9)]}
+    assert sc._leg_exit(d, 1, 100.0, 10, 20, stp, None, tgt, False)[2] == "target"
+    d._tf["m1"] = {10: [(100, 100, 99.8, 99.9), (100, 100.2, 100, 100.1)]}
+    assert sc._leg_exit(d, 1, 100.0, 10, 20, stp, None, tgt, False)[2] == "stop"
+    d._tf["m1"] = {10: [(100, 100.2, 99.8, 100)]}  # one minute touches both: still the stop
+    assert sc._leg_exit(d, 1, 100.0, 10, 20, stp, None, tgt, False)[2] == "stop"
+
+
+def test_attach_minutes_groups_1_minute_bars_by_5_minute_slot():
+    from datetime import datetime, timedelta
+    from trading_agent.clock import ET
+    from trading_agent.models import Bar
+    by = build_days(_walk(30, 2))
+    d = by["SPY"][3]
+    t0 = datetime.fromisoformat(d.day + "T09:30:00").replace(tzinfo=ET)
+    mins = [Bar(t0 + timedelta(minutes=k), "SPY", 1, 2, 0.5, 1.5, 10) for k in range(10)]
+    assert sc.attach_minutes(by, mins) >= 1
+    assert sc.minute_coverage(by) > 0
+    m1 = d._tf["m1"]
+    assert sum(len(x) for x in m1.values()) == 10 and all(len(x) <= 5 for x in m1.values())

@@ -306,11 +306,17 @@ def cmd_research(a) -> int:
         from .research.days import build_days
         stamp = date.today().isoformat()
         by = {s: v for s, v in build_days(bars).items() if s in syms}
-        md = sc.report(sc.measure(by), stamp)
+        # 1-minute bars (when downloaded) settle which of stop and target came first inside a 5-minute bar
+        m1 = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR, tf="1min"))
+        sc.attach_minutes(by, m1)
+        del m1
+        cov = sc.minute_coverage(by)
+        print(f"1-minute bars cover {100 * cov:.0f}% of design days")
+        md = sc.report(sc.measure(by), stamp, cov)
         files.write(f"knowledge-base/research/patterns/scalp-facts-{stamp}.md", md, "Scalp facts")
         print(md)
         a.rules, a.name = "S", "scalp"
-    res = rs.scan(bars, files, syms, only=a.rules or None)
+    res = rs.scan(bars, files, syms, only=a.rules or None, days=by if a.action == "scalp" else None)
     stamp = res["run"][:10]
     base = f"knowledge-base/research/patterns/scan-{a.name + '-' if a.name else ''}{stamp}"
     files.write(base + ".md", rs.report(res), "Pattern scan")

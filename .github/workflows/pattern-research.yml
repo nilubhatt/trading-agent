@@ -89,6 +89,18 @@ jobs:
             done
           done
           ls history/5min/*/ | head -90
+      - name: 1-minute bars for the scalp tests (design years only, when loaded)
+        if: inputs.action == 'scalp'
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          for s in SPY QQQ IWM; do
+            for y in 2016 2017 2018 2019 2020 2021 2022 2023 2024; do
+              aws s3 cp "s3://$BUCKET/repo/history/1min/$s/$y.csv" "history/1min/$s/$y.csv" --no-progress --only-show-errors || echo "missing 1-minute $s/$y"
+            done
+          done
+          ls -la history/1min/*/ 2>/dev/null | head -40 || echo "no 1-minute bars yet"
       - name: Scan
         if: inputs.action != 'cases' && inputs.action != 'open' && inputs.action != 'scalp' && inputs.action != 'ladder'
         env:

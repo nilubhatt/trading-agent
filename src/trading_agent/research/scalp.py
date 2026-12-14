@@ -23,7 +23,7 @@ import hashlib
 
 from ..universe import FINRA_TAF_PER_SHARE, SEC_FEE_PER_DOLLAR_SOLD, costs_for
 from .brooks import TICK, Ctx, _good
-from .days import EXIT_SLOT, Day, slot_of
+from .days import EXIT_SLOT, SLOTS, Day, slot_of
 
 TARGET = 0.001                     # 0.1%
 STOPS = (0.0005, 0.001, 0.002)     # 0.05%, 0.1%, 0.2%
@@ -127,6 +127,10 @@ def _leg_exit(d: Day, side: int, e: float, t0: int, end: int, stop: float, trail
             continue
         hit_t = target is not None and ((d.h[t] >= target + TICK) if side > 0 else (d.l[t] <= target - TICK))
         hit_s = (d.l[t] <= stop) if side > 0 else (d.h[t] >= stop)
+        if hit_s and hit_t and not best_case:
+            first = _minute_order(d, t, side, stop, target)
+            if first == "target":
+                return t, target, "target"
         if hit_s and (not hit_t or not best_case):
             gap = (d.o[t] < stop) if side > 0 else (d.o[t] > stop)
             return t, (d.o[t] if gap and t > t0 else stop), "stop"
@@ -139,6 +143,46 @@ def _leg_exit(d: Day, side: int, e: float, t0: int, end: int, stop: float, trail
                 new = max(new, floor) if side > 0 else min(new, floor)
             stop = max(stop, new) if side > 0 else min(stop, new)
     return end, d.open_at(end), "time"
+
+
+def _minute_order(d: Day, t: int, side: int, stop: float, target: float) -> str | None:
+    """Which of stop and target the 1-minute bars inside 5-minute slot t touched first. A minute
+    that touches both counts as the stop (cautious). None when there are no 1-minute bars."""
+    mins = d._tf.get("m1", {}).get(t)
+    if not mins:
+        return None
+    d._tf["m1_used"] = d._tf.get("m1_used", 0) + 1
+    for _, h, l, _c in mins:
+        if (l <= stop) if side > 0 else (h >= stop):
+            return "stop"
+        if (h >= target + TICK) if side > 0 else (l <= target - TICK):
+            return "target"
+    return "stop"  # the 5-minute bar touched both; minute data disagree, stay cautious
+
+
+def attach_minutes(by_sym: dict[str, list[Day]], minute_bars) -> int:
+    """Put each session's 1-minute bars on its Day, grouped by 5-minute slot. Returns slots filled."""
+    from ..clock import session_day, to_et
+    index = {(sym, d.day): d for sym, days in by_sym.items() for d in days}
+    n = 0
+    for b in minute_bars:
+        d = index.get((b.symbol, session_day(b.ts)))
+        if d is None:
+            continue
+        t = to_et(b.ts)
+        m = t.hour * 60 + t.minute - 570
+        if not 0 <= m < SLOTS * 5:
+            continue
+        slot = d._tf.setdefault("m1", {}).setdefault(m // 5, [])
+        if not slot:
+            n += 1
+        slot.append((b.open, b.high, b.low, b.close))
+    return n
+
+
+def minute_coverage(by_sym: dict[str, list[Day]]) -> float:
+    days = [d for ds in by_sym.values() for d in ds]
+    return sum(1 for d in days if d._tf.get("m1")) / len(days) if days else 0.0
 
 
 def _costs(d: Day, side: int, e: float, legs) -> float:
@@ -256,7 +300,7 @@ def measure(by_sym: dict[str, list[Day]]) -> list[dict]:
     return rows
 
 
-def report(rows: list[dict], stamp: str) -> str:
+def report(rows: list[dict], stamp: str, minutes: float = 0.0) -> str:
     def pct(x):
         return "-" if x is None else f"{100 * x:.0f}%"
 
@@ -272,10 +316,18 @@ def report(rows: list[dict], stamp: str) -> str:
          "$ figures are for a $100k position; a month is 21 trading days.", "",
          "Three exits (Nil, Dec 14: let winners run past $100 if that makes more with fewer trades):"]
     L += [f"- {k}: {v}" for k, v in EXITS.items()]
-    L += ["",
-          "Our bars are 5 minutes, so when one bar touches both the stop and the target we can't tell which "
-          "came first. 'Cautious' counts the stop (this is the counted test); 'best case' counts the target. "
-          "The truth is in between.", "",
+    if minutes:
+        L += ["",
+              f"Entries are on 5-minute bars. When one 5-minute bar touches both the stop and the target, its five "
+              f"1-minute bars say which came first (1-minute bars cover {100 * minutes:.0f}% of these days; a minute "
+              f"that touches both counts as the stop). 'Cautious' is that reading and is the counted test; 'best "
+              f"case' always counts the target.", ""]
+    else:
+        L += ["",
+              "Our bars are 5 minutes, so when one bar touches both the stop and the target we can't tell which "
+              "came first. 'Cautious' counts the stop (this is the counted test); 'best case' counts the target. "
+              "The truth is in between.", ""]
+    L += [
           "## Best rule for each exit (cautious), against the coin toss", "",
           "| Exit | Best rule | ETF | Stop | Trades a day | Win | $ a day cautious | $ a day best case | $ a month cautious | Coin toss $ a day |",
           "|---|---|---|---|---|---|---|---|---|---|"]
