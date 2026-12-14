@@ -252,19 +252,45 @@ def cmd_discipline(a) -> int:
     return 0
 
 
+def cmd_research(a) -> int:
+    """Our own strategy research: fetch public event sources, or scan the design years for
+    patterns (GitHub Actions "pattern research"). Never trades, never reads the vault."""
+    import json as _json
+    from .research import scan as rs
+    from .research import sources, vault
+    from .storage import LocalFileStore
+    files = LocalFileStore(a.root)
+    if a.action == "events":
+        print(_json.dumps(sources.fetch_all(files, a.only.split(",") if a.only else None), indent=1))
+        return 0
+    from . import history
+    from .universe import GROUPS
+    syms = a.symbols.split(",") if a.symbols else sorted({s for g in GROUPS.values() for s in g})
+    bars = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR))
+    print(f"{len(bars)} design bars loaded")
+    res = rs.scan(bars, files, syms)
+    stamp = res["run"][:10]
+    files.write(f"knowledge-base/research/patterns/scan-{stamp}.md", rs.report(res), "Pattern scan")
+    files.write(f"knowledge-base/research/patterns/scan-{stamp}.json", _json.dumps(res, indent=0, default=str),
+                "Pattern scan")
+    rs.log_trials(files, res)
+    print(f"{sum(1 for r in res['results'] if r['candidate'])} candidates of {res['tests_this_run']} tests")
+    return 0
+
+
 def cmd_lab(a) -> int:
     """Past-data test of strategies (GitHub Actions strategy-lab). Never trades or writes settings."""
     from . import lab
     from .storage import LocalFileStore
     if a.combine:
         print(lab.combine(a.combine, a.out_dir, a.stamp or date.today().isoformat(),
-                          "strategies-exits" if a.exits else "strategies"))
+                          a.name or ("strategies-exits" if a.exits else "strategies")))
         return 0
     names = a.strategies.split(",") if a.strategies else list(lab.COURSE_STRATEGIES)
     files = LocalFileStore(a.root)
     last = a.last_year or date.today().year
     lab.main_run(files, a.out, a.group, names, a.first_year, last, a.random_runs, a.prior_trials,
-                 exits_test=a.exits)
+                 exits_test=a.exits, exit_set=a.exit_set)
     return 0
 
 
@@ -377,7 +403,17 @@ def main(argv=None) -> int:
     lb.add_argument("--out-dir", default=str(REPO / "knowledge-base/test-results"))
     lb.add_argument("--stamp")
     lb.add_argument("--exits", action="store_true", help="also try each exit rule set (lab.EXIT_SETS)")
+    lb.add_argument("--exit-set", help="run with this one exit rule set from lab.EXIT_SETS")
+    lb.add_argument("--name", help="results file name for --combine")
     lb.set_defaults(fn=cmd_lab)
+
+    rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
+    rs_.add_argument("action", choices=["events", "scan"])
+    rs_.add_argument("--root", default=str(REPO))
+    rs_.add_argument("--only", help="events: comma-separated sources (bls-releases, earnings-8k, insider-purchases, fomc-check)")
+    rs_.add_argument("--symbols", help="scan: comma-separated ETFs (default all eight)")
+    rs_.add_argument("--first-year", type=int, default=2016)
+    rs_.set_defaults(fn=cmd_research)
 
     a = ap.parse_args(argv)
     return a.fn(a)

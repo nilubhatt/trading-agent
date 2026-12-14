@@ -1,0 +1,240 @@
+"""Fetch the public event sources (run in GitHub Actions; the internet is open there).
+
+Only free, official, legally published sources, read the way the publisher offers them:
+
+* bls.gov news release archives: CPI and Employment Situation release days (the archive file
+  names carry the release date, e.g. ``cpi_01152016.htm``). Released 08:30 ET.
+* SEC EDGAR company submissions: 8-K filings with item 2.02 ("Results of Operations") for a short
+  list of companies that move our ETFs. EDGAR's acceptance time is when the result was public.
+* SEC insider transaction data sets (Forms 3, 4, 5, one zip per quarter): per filing day, how many
+  companies had an open-market insider purchase (code P) and the dollars bought and sold.
+* federalreserve.gov FOMC calendars: used only to check our FOMC date list.
+
+Each fetcher writes one JSON file under ``calendar.EVENTS_DIR`` with its source and fetch time. A
+failure is recorded, not hidden, and the scan then skips that source.
+"""
+
+from __future__ import annotations
+
+import csv
+import io
+import json
+import re
+import time
+import urllib.request
+import zipfile
+from datetime import datetime, timezone
+
+from . import calendar as cal
+
+UA = "trading-agent-research/1.0 (private non-commercial research script)"
+
+# SEC central index keys (CIK) for the 8-K earnings list.
+CIKS = {
+    "AAPL": 320193, "MSFT": 789019, "NVDA": 1045810, "AMZN": 1018724, "GOOGL": 1652044, "META": 1326801,
+    "TSLA": 1318605, "AVGO": 1730168, "JPM": 19617, "BAC": 70858, "WFC": 72971, "C": 831001,
+    "GS": 886982, "MS": 895421, "XOM": 34088, "CVX": 93410,
+}
+
+
+def _get(url: str, binary: bool = False, tries: int = 3, pause: float = 0.25):
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+            time.sleep(pause)  # SEC asks for no more than 10 requests a second
+            return data if binary else data.decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001 - network: retry, then report
+            last = e
+            time.sleep(2 * (i + 1))
+    raise RuntimeError(f"{url}: {last}")
+
+
+def _now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+# -- BLS --------------------------------------------------------------------------------------------
+BLS_PAGES = {"cpi": "https://www.bls.gov/bls/news-release/cpi.htm",
+             "jobs": "https://www.bls.gov/bls/news-release/empsit.htm"}
+BLS_PREFIX = {"cpi": "cpi", "jobs": "empsit"}
+
+
+def parse_bls_archive(html: str, prefix: str) -> list[str]:
+    days = set()
+    for mm, dd, yyyy in re.findall(rf"{prefix}_(\d{{2}})(\d{{2}})(\d{{4}})\.(?:htm|pdf)", html):
+        try:
+            days.add(datetime(int(yyyy), int(mm), int(dd)).date().isoformat())
+        except ValueError:
+            continue
+    return sorted(days)
+
+
+def fetch_bls() -> dict:
+    out: dict = {"source": "bls.gov news release archives", "fetched": _now()}
+    for kind, url in BLS_PAGES.items():
+        out[kind] = [d for d in parse_bls_archive(_get(url), BLS_PREFIX[kind]) if d >= "2015-01-01"]
+    return out
+
+
+# -- SEC EDGAR 8-K item 2.02 -------------------------------------------------------------------------
+def earnings_rows(sub: dict, ticker: str) -> list[dict]:
+    """Rows from one EDGAR submissions block (``filings.recent`` or an older page)."""
+    rows = []
+    forms, items, acc = sub.get("form", []), sub.get("items", []), sub.get("acceptanceDateTime", [])
+    for i, f in enumerate(forms):
+        if f != "8-K" or i >= len(items) or "2.02" not in (items[i] or ""):
+            continue
+        # EDGAR writes Eastern time with a "Z" suffix; it is not UTC.
+        ts = acc[i][:19]
+        rows.append({"ticker": ticker, "date": ts[:10], "time": ts[11:16]})
+    return rows
+
+
+def fetch_earnings(first_day: str = "2015-06-01") -> dict:
+    out = {"source": "SEC EDGAR submissions, 8-K item 2.02", "fetched": _now(), "filings": [], "errors": {}}
+    for tk, cik in CIKS.items():
+        try:
+            j = json.loads(_get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json"))
+            out.setdefault("names", {})[tk] = j.get("name")
+            blocks = [j["filings"]["recent"]]
+            for f in j["filings"].get("files", []):
+                if f.get("filingTo", "9999") >= first_day:
+                    blocks.append(json.loads(_get(f"https://data.sec.gov/submissions/{f['name']}")))
+            for b in blocks:
+                out["filings"] += [r for r in earnings_rows(b, tk) if r["date"] >= first_day]
+        except Exception as e:  # noqa: BLE001
+            out["errors"][tk] = str(e)[:200]
+    out["filings"] = sorted({(r["date"], r["time"], r["ticker"]): r for r in out["filings"]}.values(),
+                            key=lambda r: (r["date"], r["time"], r["ticker"]))
+    return out
+
+
+# -- SEC insider transaction data sets -------------------------------------------------------------
+INSIDER_URL = "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/{y}q{q}_form345.zip"
+
+
+def _date(s: str) -> str | None:
+    s = (s or "").strip()
+    for fmt in ("%d-%b-%Y", "%Y-%m-%d", "%m/%d/%Y"):
+        try:
+            return datetime.strptime(s.title() if "-" in s and s[3:6].isalpha() else s, fmt).date().isoformat()
+        except ValueError:
+            continue
+    return None
+
+
+def insider_daily_from_zip(blob: bytes) -> dict[str, dict]:
+    """Per filing day: companies with an open-market purchase (code P), dollars bought (P) and sold (S).
+    Form 4 (and 4/A) only, non-derivative transactions."""
+    z = zipfile.ZipFile(io.BytesIO(blob))
+    names = {n.upper().split("/")[-1]: n for n in z.namelist()}
+    sub = csv.DictReader(io.TextIOWrapper(z.open(names["SUBMISSION.TSV"]), "utf-8", "replace"), delimiter="\t")
+    filing: dict[str, tuple[str, str]] = {}
+    for r in sub:
+        if (r.get("DOCUMENT_TYPE") or "").strip() not in ("4", "4/A"):
+            continue
+        d = _date(r.get("FILING_DATE", ""))
+        if d:
+            filing[r["ACCESSION_NUMBER"]] = (d, r.get("ISSUERCIK", ""))
+    out: dict[str, dict] = {}
+    buyers: dict[str, set] = {}
+    tr = csv.DictReader(io.TextIOWrapper(z.open(names["NONDERIV_TRANS.TSV"]), "utf-8", "replace"), delimiter="\t")
+    for r in tr:
+        f = filing.get(r.get("ACCESSION_NUMBER", ""))
+        code = (r.get("TRANS_CODE") or "").strip()
+        if not f or code not in ("P", "S"):
+            continue
+        d, issuer = f
+        try:
+            usd = float(r.get("TRANS_SHARES") or 0) * float(r.get("TRANS_PRICEPERSHARE") or 0)
+        except ValueError:
+            usd = 0.0
+        row = out.setdefault(d, {"buy_issuers": 0, "buy_usd": 0.0, "sell_usd": 0.0})
+        if code == "P":
+            row["buy_usd"] += usd
+            buyers.setdefault(d, set()).add(issuer)
+        else:
+            row["sell_usd"] += usd
+    for d, s in buyers.items():
+        out[d]["buy_issuers"] = len(s)
+    for row in out.values():
+        row["buy_usd"], row["sell_usd"] = round(row["buy_usd"]), round(row["sell_usd"])
+    return out
+
+
+def fetch_insider(first_year: int = 2015, last_year: int | None = None) -> dict:
+    last_year = last_year or datetime.now(timezone.utc).year
+    out = {"source": "SEC insider transaction data sets (Forms 3, 4, 5)", "fetched": _now(), "daily": {},
+           "quarters": [], "errors": {}}
+    for y in range(first_year, last_year + 1):
+        for q in range(1, 5):
+            key = f"{y}q{q}"
+            try:
+                daily = insider_daily_from_zip(_get(INSIDER_URL.format(y=y, q=q), binary=True))
+                for d, row in daily.items():
+                    cur = out["daily"].setdefault(d, {"buy_issuers": 0, "buy_usd": 0, "sell_usd": 0})
+                    for k in cur:
+                        cur[k] += row[k]
+                out["quarters"].append(key)
+            except Exception as e:  # noqa: BLE001 - the current quarter is not published yet
+                out["errors"][key] = str(e)[:200]
+    out["daily"] = dict(sorted(out["daily"].items()))
+    return out
+
+
+# -- FOMC check -------------------------------------------------------------------------------------
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+
+
+def fomc_page_days(html: str, year: int) -> set[str]:
+    """Statement days named on a federalreserve.gov calendar page for one year (last day of each
+    "Month d-d" meeting). Loose on purpose: used only to flag differences for a person to check."""
+    out = set()
+    for mon, d1, d2 in re.findall(rf"({MONTHS})\s*(?:/[A-Za-z]+\s*)?(\d{{1,2}})(?:\s*-\s*(\d{{1,2}}))?", html):
+        m = MONTHS.split("|").index(mon) + 1
+        try:
+            out.add(datetime(year, m, int(d2 or d1)).date().isoformat())
+        except ValueError:
+            continue
+    return out
+
+
+def check_fomc() -> dict:
+    ours = cal.fomc_days()
+    out = {"source": "federalreserve.gov", "fetched": _now(), "missing_on_fed_page": [], "errors": {}}
+    for y in range(2016, 2027):
+        url = (f"https://www.federalreserve.gov/monetarypolicy/fomchistorical{y}.htm" if y <= 2020
+               else "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm")
+        try:
+            html = _get(url)
+            if y > 2020:  # the current page holds several years: cut out this year's panel
+                i = html.find(f"{y} FOMC Meetings")
+                j = html.find(f"{y - 1} FOMC Meetings")
+                html = html[i:j if j > i else None] if i >= 0 else ""
+            seen = fomc_page_days(html, y)
+            for d, kind in ours.items():
+                if d.startswith(str(y)) and kind == "scheduled" and d not in seen:
+                    out["missing_on_fed_page"].append(d)
+        except Exception as e:  # noqa: BLE001
+            out["errors"][str(y)] = str(e)[:200]
+    return out
+
+
+def fetch_all(files, only: list[str] | None = None) -> dict:
+    """Run each fetcher, write its file, return a summary for the log."""
+    jobs = {"bls-releases.json": fetch_bls, "earnings-8k.json": fetch_earnings,
+            "insider-purchases.json": fetch_insider, "fomc-check.json": check_fomc}
+    summary = {}
+    for name, fn in jobs.items():
+        if only and name.split(".")[0] not in only:
+            continue
+        try:
+            data = fn()
+            files.write(f"{cal.EVENTS_DIR}/{name}", json.dumps(data, indent=0, sort_keys=True), f"Events: {name}")
+            summary[name] = {k: (len(v) if isinstance(v, (list, dict)) else v) for k, v in data.items()}
+        except Exception as e:  # noqa: BLE001
+            summary[name] = {"error": str(e)[:300]}
+    return summary

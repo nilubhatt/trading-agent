@@ -47,6 +47,7 @@ NEIGHBOURS: dict[str, list[dict]] = {
     "breakout_retest": [{"retest_atr": 0.2}, {"retest_atr": 0.5}],
     "candle_at_level": [{"approach_atr": 1.0}, {"approach_atr": 2.5}],
     "fib_pullback": [{"impulse_atr": 3.0}, {"impulse_atr": 6.0}],
+    "fib_pullback_trend": [{"trend_sma_days": 5}, {"trend_slope_days": 3}],
     "bollinger_third_pierce": [{"bb_sd": 2.0}, {"bb_sd": 3.0}],
     "ma_cross_trend": [{"trend_days": 3}, {"trend_days": 8}],
     BASELINE: [{"range_minutes": 30}, {"stop_atr_mult": 2.0}],
@@ -146,7 +147,8 @@ def r_has_trades(v: dict, y: str) -> bool:
 
 def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: int = 200,
               min_random_runs: int = 200, random_years: float = 2.0, replay_days: int = 10,
-              prior_trials: int = 0, log=print, exit_sets: dict | None = None) -> dict:
+              prior_trials: int = 0, log=print, exit_sets: dict | None = None,
+              fixed_exits: str | None = None) -> dict:
     gsyms = list(GROUPS[group])
     gbars = [b for b in bars if b.symbol in gsyms or b.symbol == "SPY"]
     years = _by_year(gbars)
@@ -175,7 +177,11 @@ def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: 
             all_sharpes.extend(screen[k]["sharpe"] for k in screen if k != chosen)
             log(f"[{group}] {name} exits: " + ", ".join(f"{k} {screen[k]['total']:,.0f}" for k in screen)
                 + f" -> {chosen}")
-        ex = exit_sets[chosen] if chosen else None
+        if fixed_exits and not chosen:
+            chosen = fixed_exits
+            ex = EXIT_SETS[fixed_exits]
+        else:
+            ex = exit_sets[chosen] if chosen else None
         p = lab_params(base, group, name, exits=ex)
         main = run_variant(years, p, gsyms, check=True)
         nbs = [run_variant(years, lab_params(base, group, name, o, exits=ex), gsyms) for o in NEIGHBOURS.get(name, [])]
@@ -268,8 +274,12 @@ def _m(x):
 
 
 def report(group_results: list[dict], stamp: str) -> str:
-    exits_test = any(r.get("exit_set") for g in group_results for r in g["strategies"].values())
-    L = [f"# Course strategies on past data{' with new exit rules' if exits_test else ''}, {stamp}", ""]
+    exits_test = any(r.get("exit_screen") for g in group_results for r in g["strategies"].values())
+    fixed = sorted({r["exit_set"] for g in group_results for r in g["strategies"].values()
+                    if r.get("exit_set") and not r.get("exit_screen")})
+    L = [f"# Strategies on past data{' with new exit rules' if exits_test else ''}, {stamp}", ""]
+    if fixed:
+        L += ["Exit rules: " + "; ".join(f"{k} ({EXIT_SET_WORDS.get(k, '')})" for k in fixed) + ".", ""]
     if group_results:
         g0 = group_results[0]
         L += [f"Period: {g0['first_day']} to {g0['last_day']}. Alpaca SIP 5-minute bars, regular hours, "
@@ -349,7 +359,7 @@ def report(group_results: list[dict], stamp: str) -> str:
 
 
 def main_run(files, out_path: str, group: str, strategies: list[str], first_year: int, last_year: int,
-             random_runs: int, prior_trials: int = 0, exits_test: bool = False) -> dict:
+             random_runs: int, prior_trials: int = 0, exits_test: bool = False, exit_set: str | None = None) -> dict:
     import os
     raw = files.read("config/params.json")
     base = json.loads(raw) if raw else params_mod.default_params()
@@ -357,7 +367,8 @@ def main_run(files, out_path: str, group: str, strategies: list[str], first_year
     bars = history.load(files, syms, first_year, last_year)
     print(f"[{group}] {len(bars)} bars loaded")
     res = run_group(bars, base, group, strategies, random_runs=random_runs, min_random_runs=random_runs,
-                    prior_trials=prior_trials, exit_sets=EXIT_SETS if exits_test else None)
+                    prior_trials=prior_trials, exit_sets=EXIT_SETS if exits_test else None,
+                    fixed_exits=exit_set)
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(res, f, indent=1, default=str)

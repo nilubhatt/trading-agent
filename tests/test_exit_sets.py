@@ -49,3 +49,13 @@ def test_lab_screens_exit_sets_and_counts_them_as_trials():
     assert r["n_trials"] == 4  # two exit sets + two neighbours
     text = lab.report([r], "x")
     assert "with new exit rules" in text and "target_2x" in text
+
+
+def test_lab_can_run_one_fixed_exit_set():
+    bars = generate(["SPY", "QQQ", "IWM"], date(2024, 1, 2), 30, seed=2)
+    bars.sort(key=lambda b: (b.ts, b.symbol))
+    r = lab.run_group(bars, P.default_params(), "equity_index", ["fib_pullback_trend"], random_runs=2,
+                      replay_days=1, log=lambda *_: None, fixed_exits="late_wide_trail")
+    s = r["strategies"]["fib_pullback_trend"]
+    assert s["exit_set"] == "late_wide_trail" and not s["exit_screen"]
+    assert "late_wide_trail" in lab.report([r], "2026-12-14")

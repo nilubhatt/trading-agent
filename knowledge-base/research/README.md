@@ -15,3 +15,5 @@ become a testable rule.
 - `2026-12-14-decision-and-feedback-loop-design.md`: proposal for a deterministic, replayable
   decision model (signed rulebook, feature snapshots, decision records) and a validated feedback
   loop. Proposal only, awaiting Nil.
+- `patterns/README.md`: our own patterns, stage 1 chart-only (Dec 14). 34 rules written down before
+  the scan, 2025-2026 locked as a vault, every trial logged in `patterns/trials.jsonl`.

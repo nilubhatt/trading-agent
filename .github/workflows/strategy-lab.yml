@@ -22,6 +22,18 @@ on:
         description: "Also try each exit rule set and test the best one per strategy"
         type: boolean
         default: false
+      exit_set:
+        description: "Run every strategy with this one exit rule set (lab.EXIT_SETS), e.g. late_wide_trail"
+        type: string
+        default: ""
+      last_year:
+        description: "Last year tested; 2024 keeps the vault (2025 onward) locked for our own strategies"
+        type: string
+        default: ""
+      name:
+        description: "Results file name (default strategies / strategies-exits)"
+        type: string
+        default: ""
 
 permissions:
   id-token: write   # OIDC token for AWS
@@ -70,18 +82,27 @@ jobs:
           for s in $SYMS; do
             aws s3 sync "s3://$BUCKET/repo/history/5min/$s/" "history/5min/$s/" --no-progress --exclude "*" --include "*.csv"
           done
+          if [ -n "${{ inputs.last_year }}" ]; then  # keep later years (the vault) off this machine
+            for f in history/5min/*/*.csv; do
+              y=$(basename "$f" .csv); [ "$y" -gt "${{ inputs.last_year }}" ] && rm -f "$f" && echo "vault: removed $f"
+            done
+          fi
           ls -R history/5min | head -60
 
-      - name: Run the tests on 10 years
+      - name: Run the tests on past years
         env:
           GROUP: ${{ matrix.group }}
           STRATS: ${{ inputs.strategies }}
           RUNS: ${{ inputs.random_runs }}
           EXITS: ${{ inputs.exits }}
+          EXIT_SET: ${{ inputs.exit_set }}
+          LAST: ${{ inputs.last_year }}
         run: |
           ARGS=""
           [ -n "$STRATS" ] && ARGS="--strategies $STRATS"
           [ "$EXITS" = "true" ] && ARGS="$ARGS --exits"
+          [ -n "$EXIT_SET" ] && ARGS="$ARGS --exit-set $EXIT_SET"
+          [ -n "$LAST" ] && ARGS="$ARGS --last-year $LAST"
           PYTHONPATH=src python -u -m trading_agent lab --group "$GROUP" --root . --random-runs "$RUNS" \
             --out "lab-results/$GROUP.json" $ARGS
 
@@ -111,13 +132,15 @@ jobs:
       - name: Write the results page
         env:
           EXITS: ${{ inputs.exits }}
+          RNAME: ${{ inputs.name }}
         run: |
           ls lab-results
           NAME=strategies; X=""
           [ "$EXITS" = "true" ] && NAME=strategies-exits && X="--exits"
+          [ -n "$RNAME" ] && NAME="$RNAME"
           echo "NAME=$NAME" >> "$GITHUB_ENV"
           PYTHONPATH=src python -m trading_agent lab --combine lab-results/*.json $X \
-            --out-dir knowledge-base/test-results --stamp "$(date -u +%Y-%m-%d)"
+            --out-dir knowledge-base/test-results --stamp "$(date -u +%Y-%m-%d)" --name "$NAME"
 
       - uses: aws-actions/configure-aws-credentials@v4
         with:

@@ -215,3 +215,22 @@ def test_bollinger_track_survives_a_reset_while_still_outside_the_band():
     st = {"n": 0, "ext": None, "in": True}  # still outside after a signal reset the count
     s._track(st, True, 101.0, lambda a, c: a > c)
     assert st["ext"] == 101.0
+
+
+def test_fib_pullback_trend_only_trades_with_the_daily_trend():
+    from trading_agent.strategies.own import daily_trend
+    up_days = [{"day": f"d{i}", "open": 90 + i, "high": 91 + i, "low": 89 + i, "close": 90 + i} for i in range(10)]
+    down_days = [dict(d, close=110 - i) for i, d in enumerate(up_days)]
+    flat = [dict(d, close=100.0) for d in up_days]
+    assert daily_trend(up_days) == 1 and daily_trend(down_days) == -1 and daily_trend(flat) == 0
+    assert daily_trend(up_days[:5]) == 0  # not enough sessions: no trades
+    up = [bar(i, 100 + 0.5 * i, 100.6 + 0.5 * i, 99.9 + 0.5 * i, 100.5 + 0.5 * i) for i in range(8)]
+    down = [bar(8, 104.0, 104.0, 103.0, 103.1), bar(9, 103.1, 103.2, 102.0, 102.1)]
+    conf = bar(10, 102.1, 103.4, 102.0, 103.3)
+    base = feed(registry.get("fib_pullback")({}, "SPY"), up + down + [conf], atr=0.5)
+    assert base and base[-1][1].side is Side.LONG
+    s = registry.get("fib_pullback_trend")
+    assert feed(s({}, "SPY"), up + down + [conf], atr=0.5, prior=up_days)[-1][1].side is Side.LONG
+    assert feed(s({}, "SPY"), up + down + [conf], atr=0.5, prior=down_days) == []
+    assert feed(s({}, "SPY"), up + down + [conf], atr=0.5, prior=flat) == []
+    assert not s.enabled_by_default

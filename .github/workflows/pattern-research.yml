@@ -1,0 +1,93 @@
+# Our own strategy research (src/trading_agent/research/). Never trades, never writes or signs
+# settings, never reads the vault: only the 2016-2024 history files are downloaded.
+#
+# "events" fetches the public event sources (bls.gov release archives, SEC EDGAR 8-K earnings
+# filings, SEC insider transaction data sets, a check of our FOMC dates against federalreserve.gov)
+# into knowledge-base/research/patterns/events/. "scan" runs every registered pattern on the design
+# years and commits the results page and the trial log.
+name: pattern research
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "events, scan, or both"
+        type: choice
+        options: [both, events, scan]
+        default: both
+
+permissions:
+  id-token: write   # OIDC token for AWS (history download)
+  contents: write   # commit the results
+
+concurrency:
+  group: pattern-research
+  cancel-in-progress: false
+
+jobs:
+  events:
+    if: github.ref == 'refs/heads/main' && inputs.action != 'scan'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Fetch the public event sources
+        run: PYTHONPATH=src python -u -m trading_agent research events --root .
+      - name: Commit them
+        run: |
+          git config user.name "trading-agent research"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge-base/research/patterns/events/
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Pattern research: public event sources $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
+
+  scan:
+    needs: events
+    if: always() && github.ref == 'refs/heads/main' && vars.AWS_SYNC_ROLE_ARN != '' && inputs.action != 'events' && needs.events.result != 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Take the event files just committed
+        run: git pull -q --ff-only origin main || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Unit tests and behaviour fingerprints first
+        run: |
+          pip install -q pytest
+          python -m pytest -q
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+      - name: Download the design years only (2016-2024; the vault stays in AWS)
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          for s in SPY QQQ IWM XLK XLF XLE UNG GLD; do
+            for y in 2016 2017 2018 2019 2020 2021 2022 2023 2024; do
+              aws s3 cp "s3://$BUCKET/repo/history/5min/$s/$y.csv" "history/5min/$s/$y.csv" --no-progress --only-show-errors || echo "missing $s/$y"
+            done
+          done
+          ls history/5min/*/ | head -90
+      - name: Scan
+        run: PYTHONPATH=src python -u -m trading_agent research scan --root .
+      - name: Commit the results
+        run: |
+          git config user.name "trading-agent research"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge-base/research/patterns/
+          git commit -q -m "Pattern research: stage 1 scan $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
