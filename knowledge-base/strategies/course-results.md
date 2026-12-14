@@ -27,3 +27,12 @@ Each course setup runs on every exit set below for all years; the set with the b
 - target_2x: take profit at $200, breakeven from $100, no trail before the target.
 
 The profit target (`exits.target_r`, default 0 = none) is new and human-only: Nil's design has no profit cap, so the nightly review can never propose it; only a signed settings change by Nil could turn it on. It closes at the next open after a 5-minute bar ends at or past the target.
+
+### Exits test results (run 2026-12-14, commit 4bd9a43; results ../test-results/strategies-exits-2026-12-14.md)
+
+- **No strategy passed.** Unit tests and behaviour fingerprints passed in every job; 180 of 180 sampled replays identical; no crashes.
+- Exit rules moved totals by roughly 5 to 25%, never enough to turn a group profitable except one case. The entries, not the exits, are the main problem: the average win stays close to the average loss (sectors fib_pullback $71 win vs $67 loss at 40% wins; commodities $55 vs $50).
+- Only profitable case: **fib_pullback on SPY/QQQ/IWM with late_wide_trail** (breakeven from $200, trail 3 ATRs): +$2,205 over 11 years (about $0.47 a trade, 4,703 trades), 6 of 11 years positive, lost in 2026, beat 84% of random entries (needs 95%), beat the placeholder 7 of 11 years, overfitting probability 0.18, deflated Sharpe 0.00 after 42 variants. Average win $91, average loss $74, 45% wins. Effectively break-even.
+- The wider, later trail won most often, which fits Nil's "let winners run". The take-profit sets won only for the weakest setups and are not recommended (they also conflict with his no-cap rule).
+- Sectors: every strategy lost in every year; commodities: only one strategy-year was positive. Sectors also show far more trades over the risk budget (137 to 347 per strategy vs 1 to 37 elsewhere), worth a separate look at sizing and spread on XLF.
+- Suggested next test (not started): fib_pullback on the equity group with a trend filter (trade only in the direction of the daily trend), past data only.
