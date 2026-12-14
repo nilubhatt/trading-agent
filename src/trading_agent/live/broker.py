@@ -149,12 +149,13 @@ class AlpacaPaperBroker:
         return o["id"]
 
     # -- market data ---------------------------------------------------------------------------
-    def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min") -> list[Bar]:
+    def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min",
+             adjustment: str = "raw") -> list[Bar]:
         out: list[Bar] = []
         token = None
         while True:
             q = {"symbols": ",".join(symbols), "timeframe": timeframe, "start": start.isoformat(),
-                 "end": end.isoformat(), "feed": self.feed, "limit": "10000", "adjustment": "raw"}
+                 "end": end.isoformat(), "feed": self.feed, "limit": "10000", "adjustment": adjustment}
             if token:
                 q["page_token"] = token
             r = self._req("GET", f"{ALPACA_DATA_URL}/v2/stocks/bars?{urllib.parse.urlencode(q)}")

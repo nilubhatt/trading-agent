@@ -36,6 +36,7 @@ class BacktestResult:
     params_version: int
     meta: dict = field(default_factory=dict)
     decisions: list[dict] = field(default_factory=list)  # one record per ETF per bar, when asked for
+    day_notes: list[dict] = field(default_factory=list)  # per day: which ETFs the sit-out rule kept flat
 
 
 class SimBroker:
@@ -129,8 +130,12 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
     spy_close = None
     prices: dict[str, list[float]] = {}
 
+    day_notes: list[dict] = []
+
     def close_day():
         nonlocal realized
+        day_notes.append({"day": current_day, "sat_out": sorted(s for s, m in engine.movement_summary().items()
+                                                                 if m["status"] == "sat out")})
         broker.close_session(last_bars)
         day_trades = engine.closed[day_trade_start:]
         pnl = sum(t.net_pnl for t in day_trades)
@@ -182,6 +187,7 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
         params_version=int(params.get("version", 0)),
         meta={"symbols": engine.symbols, "blocked": engine.blocked},
         decisions=list(engine.decisions),
+        day_notes=day_notes,
     )
 
 

@@ -1,0 +1,83 @@
+"""Long price history for the validation ladder: Alpaca SIP 5-minute bars since 2016 (included in
+Nil's Algo Trader Plus plan), split- and dividend-adjusted (UNG has had reverse splits), regular
+hours only (09:30 to 16:00 New York time), stored once per ETF per year in AWS at
+history/5min/{SYMBOL}/{YEAR}.csv. Past years never change, so they are downloaded once; the
+current year is refreshed. These files stay in AWS (they are not synced to GitHub)."""
+
+from __future__ import annotations
+
+import time
+from datetime import date, datetime, timezone
+
+from .backtest.data import bars_to_csv, csv_to_bars
+from .clock import ET
+
+FIRST_YEAR = 2016
+
+
+def path(symbol: str, year: int) -> str:
+    return f"history/5min/{symbol}/{year}.csv"
+
+
+def regular_hours(ts: datetime) -> bool:
+    t = ts.astimezone(ET)
+    if t.weekday() >= 5:
+        return False
+    m = t.hour * 60 + t.minute
+    return 9 * 60 + 30 <= m < 16 * 60
+
+
+def backfill(broker, files, symbols: list[str], first_year: int = FIRST_YEAR, last_year: int | None = None,
+             today: date | None = None, time_budget_s: float | None = None) -> dict:
+    today = today or datetime.now(timezone.utc).date()
+    last_year = last_year or today.year
+    t0 = time.monotonic()
+    out = {"stored": [], "skipped": [], "remaining": [], "bars": 0}
+    todo = [(s, y) for y in range(first_year, last_year + 1) for s in symbols]
+    for i, (sym, year) in enumerate(todo):
+        key = f"{sym}/{year}"
+        if year < today.year and files.read(path(sym, year)):
+            out["skipped"].append(key)
+            continue
+        if time_budget_s is not None and time.monotonic() - t0 >= time_budget_s:
+            out["remaining"] = [f"{s}/{y}" for s, y in todo[i:] if f"{s}/{y}" not in out["skipped"]]
+            break
+        start = datetime(year, 1, 1, tzinfo=timezone.utc)
+        end = min(datetime(year + 1, 1, 1, tzinfo=timezone.utc),
+                  datetime(today.year, today.month, today.day, tzinfo=timezone.utc))
+        bars = [b for b in broker.bars([sym], start, end, timeframe="5Min", adjustment="all")
+                if regular_hours(b.ts)]
+        bars.sort(key=lambda b: b.ts)
+        if bars:
+            files.write(path(sym, year), bars_to_csv(bars), f"History {key}")
+            out["stored"].append(key)
+            out["bars"] += len(bars)
+        else:
+            out["skipped"].append(key + " (no data)")
+    return out
+
+
+def load(files, symbols: list[str], first_year: int = FIRST_YEAR, last_year: int | None = None) -> list:
+    last_year = last_year or datetime.now(timezone.utc).year
+    bars = []
+    for y in range(first_year, last_year + 1):
+        for s in symbols:
+            text = files.read(path(s, y))
+            if text:
+                bars.extend(csv_to_bars(text))
+    bars.sort(key=lambda b: (b.ts, b.symbol))
+    return bars
+
+
+def coverage(files, symbols: list[str], first_year: int = FIRST_YEAR, last_year: int | None = None) -> dict:
+    last_year = last_year or datetime.now(timezone.utc).year
+    out: dict = {}
+    for s in symbols:
+        for y in range(first_year, last_year + 1):
+            text = files.read(path(s, y))
+            if not text:
+                continue
+            lines = text.strip().splitlines()[1:]
+            out.setdefault(s, {})[str(y)] = {"bars": len(lines), "first": lines[0].split(",")[0],
+                                            "last": lines[-1].split(",")[0]}
+    return out
