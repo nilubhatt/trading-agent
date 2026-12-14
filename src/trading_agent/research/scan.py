@@ -39,7 +39,8 @@ def _stats(xs: list[float]) -> dict:
         return {"n": n, "mean": (xs[0] if xs else 0.0), "t": 0.0}
     m = sum(xs) / n
     sd = math.sqrt(sum((x - m) ** 2 for x in xs) / (n - 1))
-    return {"n": n, "mean": m, "t": (m / (sd / math.sqrt(n)) if sd else 0.0)}
+    # two equal trades leave a rounding-size spread; treat that as no spread, not as huge evidence
+    return {"n": n, "mean": m, "t": (m / (sd / math.sqrt(n)) if sd > 1e-9 * max(1.0, abs(m)) else 0.0)}
 
 
 def p_value(t: float) -> float:

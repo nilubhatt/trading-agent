@@ -32,12 +32,12 @@ def test_round_two_rules_do_not_look_ahead_and_fire():
                 side, a, b = sig
                 assert side in (1, -1) and 0 < a < b == EXIT_SLOT
                 assert h.fn(_scramble_after(d, a, rng)) == sig, f"{h.id} {d.day} looked ahead"
-    assert fired >= {"Q20s_5", "Q20f_5", "Q20h_5", "Q50s_5", "Q50f_5", "Q75s_5", "Q75r_5"}, fired
+    assert fired >= {"Q20s_5", "Q20f_5", "Q20h_5", "Q20t_5", "Q70s_5", "Q71s_5", "Q50s_5", "Q50f_5", "Q75s_5", "Q75r_5"}, fired
 
 
 def test_round_two_family_groups_every_exit_of_a_rule():
     fam = ladder.family("Q20h_5")
-    assert set(fam) == {"Q20s_5", "Q20f_5", "Q20h_5"}
+    assert set(fam) == {"Q20s_5", "Q20f_5", "Q20h_5", "Q20t_5"}
     assert "B9af_60" in ladder.family("B9as_60") and not any(v.startswith("Q") for v in ladder.family("B9as_60"))
 
 
@@ -47,3 +47,29 @@ def test_round_two_rules_find_nothing_on_random_walks(tmp_path):
     res = rs.scan(_walk(500, 23), files, ["SPY"], log=lambda *_: None, only="Q")
     assert res["results"] and all(r["variant"].startswith("Q") for r in res["results"])
     assert not any(r["candidate"] for r in res["results"])
+
+
+def test_trail_only_moves_the_stop_with_swings_confirmed_by_closed_bars():
+    rng = random.Random(8)
+    days = _days(n=200, seed=13)[25:]
+    h = next(x for x in hy.BROOKS_MORE if x.id == "Q20t_5")
+    checked = 0
+    for d in days:
+        sig = h.fn(d)
+        if not sig:
+            continue
+        side, a, b, pa, pb = sig[0]
+        if b >= EXIT_SLOT - 1:
+            continue
+        # scrambling everything after the exit bar can't change the exit
+        again = h.fn(_scramble_after(d, b + 1, rng))
+        assert again and again[0][2] == b and again[0][4] == pb, d.day
+        checked += 1
+    assert checked > 10
+
+
+def test_equal_trades_give_no_t_value():
+    from trading_agent.research.scan import _stats
+    x = 14.80000000000001
+    assert _stats([x, 14.8])["t"] == 0.0
+    assert abs(_stats([10.0, 12.0, 11.0])["t"]) > 5

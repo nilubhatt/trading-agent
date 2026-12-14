@@ -12,5 +12,13 @@ src/trading_agent/research/brooks_more.py. 5-minute bars, one trade a day per ru
 | Q50 | B50 first EMA test after 20 bars away | s, f (target the trend extreme), r (2R) | variant (b) only: buy stop above the touching bar, live 3 bars |
 | Q75 | B75 one bracket swing in the first 2 hours | s, f (0.20% target), r (2R) | skip when risk > target; exit X65 not coded (stop, target or 15:55) |
 
+Round 3 (added the same evening, also before any result):
+
+| Id | Rules page | Forms | Choices made here (Ours) |
+|---|---|---|---|
+| Q20t | B20 with the X41 trail | t | stop past the day's other extreme, then 1 cent past each new swing low (high) confirmed by closed bars; no target; no half at 2R yet |
+| Q70 | B70 failed strong breakout | s, f (bottom minus H), r (2R) | strong breakout as defined in section 1; order live until 24 bars after the breakout |
+| Q71 | B71 breakout past a failed climax | s, f (that level plus H), r (2R) | stop past the extreme from the breakout to the bad follow-through bar |
+
 B12 (18-bar breakout) was already tested as O1. B30 (gap-day EMA flag), B71/B60 and B4/B5 with
 X10/X80 exits are next. Every version above is one logged trial on each ETF; the luck bar rises with them.

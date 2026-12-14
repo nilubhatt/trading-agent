@@ -22,7 +22,7 @@ Scan forms (s) take the first signal's way at the next bar's open and hold to 15
 
 from __future__ import annotations
 
-from .brooks import TICK, Ctx, Sig, _fill, _good, manage
+from .brooks import SLIP, TICK, Ctx, Sig, _fill, _good, manage
 from .days import EXIT_SLOT, Day
 
 SOURCE = "Al Brooks, written setups round 2 (rules.md section 7)"
@@ -204,6 +204,115 @@ def bx75(d: Day, kind: str):
     return []
 
 
+def _sbo(c: Ctx, i: int, max_bars: int = 4):
+    """A strong breakout ending at bar i (rules page, section 1): 1-4 good signal bars one way, the
+    first opening inside the prior 20 bars' range, the last closing beyond its extreme, bodies
+    together >= 2 x R20. Returns (side, first index, height H) or None."""
+    for n in range(1, max_bars + 1):
+        a = i - n + 1
+        if a < 21:
+            break
+        side = c.good[i]
+        if not side or any(c.good[k] != side for k in range(a, i + 1)):
+            break
+        hi, lo = max(c.H[a - 20:a]), min(c.L[a - 20:a])
+        first, last = c.b[a], c.b[i]
+        if not (lo <= first.open <= hi):
+            continue
+        if not ((side > 0 and last.close > hi) or (side < 0 and last.close < lo)):
+            continue
+        if sum(abs(c.b[k].close - c.b[k].open) for k in range(a, i + 1)) < 2 * c.r20[a - 1]:
+            continue
+        return side, a, abs(last.close - first.open)
+    return None
+
+
+def q70(d: Day, kind: str):
+    """B70: a strong breakout fails: within 24 bars, 2 opposite trend bars in a row closing in their
+    far third -> stop entry past the bottom (top) of the breakout; stop past the extreme since the
+    breakout; target the bottom minus H (mm) or 2x (2r)."""
+    c = _ctx(d)
+    for i in range(c.t0, len(c.b)):
+        if not c.ok_signal(i):
+            break
+        sb = _sbo(c, i)
+        if not sb:
+            continue
+        side, a, H = sb
+        bottom = c.b[a].low if side > 0 else c.b[a].high
+        for k in range(i + 2, min(i + 25, len(c.b))):
+            if not c.ok_signal(k):
+                break
+            ok = True
+            for m in (k - 1, k):
+                x = c.b[m]
+                r = x.high - x.low
+                far = (x.close <= x.low + r / 3) if side > 0 else (x.close >= x.high - r / 3)
+                if r <= 0 or (x.close - x.open) * side >= 0 or not far:
+                    ok = False
+            if ok:
+                ext = max(c.H[a:k + 1]) if side > 0 else min(c.L[a:k + 1])
+                trig = bottom - TICK if side > 0 else bottom + TICK
+                stop = ext + TICK if side > 0 else ext - TICK
+                left = i + 24 - k
+                if left < 1:
+                    break
+                return [(Sig(k - c.t0, -side, trig, stop, left), kind, bottom - side * H)]
+    return []
+
+
+def q71(d: Day, kind: str):
+    """B71: a 1-2 bar strong breakout with bad follow-through within 2 bars (an opposite bar, or a
+    close back past its midpoint) -> stop entry past the breakout's far extreme within 24 bars; stop
+    past the extreme since; target that level plus H (mm) or 2x (2r)."""
+    c = _ctx(d)
+    for i in range(c.t0, len(c.b)):
+        if not c.ok_signal(i):
+            break
+        sb = _sbo(c, i, 2)
+        if not sb:
+            continue
+        side, a, H = sb
+        mid = (c.b[a].open + c.b[i].close) / 2
+        for k in range(i + 1, min(i + 3, len(c.b))):
+            x = c.b[k]
+            bad = (x.close - x.open) * side < 0 or (x.close < mid if side > 0 else x.close > mid)
+            if not bad:
+                continue
+            if not c.ok_signal(k):
+                break
+            far = max(c.H[a:k + 1]) if side < 0 else min(c.L[a:k + 1])   # the SBO's top (bear) / bottom (bull)
+            ext = min(c.L[a:k + 1]) if side < 0 else max(c.H[a:k + 1])
+            trig = far + TICK if side < 0 else far - TICK
+            stop = ext - TICK if side < 0 else ext + TICK
+            return [(Sig(k - c.t0, -side, trig, stop, max(1, i + 24 - k)), kind, far - side * H)]
+    return []
+
+
+def trail(d: Day, t0: int, side: int, stop: float) -> tuple[int, float | None]:
+    """X41: start with the given stop, then after each 5-minute bar closes move it 1 cent past each
+    new confirmed swing low (high) since the entry; no target; flat at 15:55."""
+    c = _ctx(d)
+    by_start = {c.b[k].start: k for k in range(c.t0, len(c.b))}
+    k0 = by_start.get(t0)
+    for t in range(t0, EXIT_SLOT):
+        if d.h[t] is None:
+            continue
+        o, h, lo = d.o[t], d.h[t], d.l[t]
+        if (side > 0 and lo <= stop) or (side < 0 and h >= stop):
+            if side > 0:
+                return t, (stop - SLIP if t == t0 else min(stop - SLIP, o))
+            return t, (stop + SLIP if t == t0 else max(stop + SLIP, o))
+        i = by_start.get(t)
+        if i is None or k0 is None:
+            continue
+        # once bar i has closed, swings up to i - K are confirmed; the new stop applies from the next bar
+        for j in c.swings("l" if side > 0 else "h", i, back=i - k0):
+            if j >= k0:
+                stop = max(stop, c.L[j] - TICK) if side > 0 else min(stop, c.H[j] + TICK)
+    return EXIT_SLOT, d.open_at(EXIT_SLOT)
+
+
 # -- forms -----------------------------------------------------------------------------------------
 def _target(kind: str, side: int, entry: float, stop: float, val):
     risk = abs(entry - stop)
@@ -214,7 +323,9 @@ def _target(kind: str, side: int, entry: float, stop: float, val):
     if kind == "pct20":
         t = entry * (1 + side * 0.002)
         return None if risk > abs(t - entry) else t
-    if kind in ("open", "ext"):
+    if kind == "trail":
+        return None
+    if kind in ("open", "ext", "mm"):
         if val is None or (val - entry) * side <= 0:
             return None
         return val
@@ -237,9 +348,12 @@ def full(setup):
                 continue
             if kind == "pct20" and _target(kind, side, entry, stop, val) is None:
                 continue   # Q75: skip when the risk is bigger than the 0.20% target
-            if kind in ("open", "ext") and _target(kind, side, entry, stop, val) is None:
+            if kind in ("open", "ext", "mm") and _target(kind, side, entry, stop, val) is None:
                 continue   # the target is already behind the entry
-            x, px = manage(d, t0, side, stop, _target(kind, side, entry, stop, val))
+            if kind == "trail":
+                x, px = trail(d, t0, side, stop)
+            else:
+                x, px = manage(d, t0, side, stop, _target(kind, side, entry, stop, val))
             if px is not None:
                 trades.append((side, t0, x, entry, px))
             break   # one trade a day per rule (Ours)
@@ -274,5 +388,13 @@ RULES = {
     "Q75s": ("One swing a day in the first two hours, side with more good signal bars; hold to 15:55", scan(lambda d: bx75(d, "pct20"))),
     "Q75f": ("One swing a day in the first two hours: stop entry, stop past the signal bar, 0.20% target", full(lambda d: bx75(d, "pct20"))),
     "Q75r": ("One swing a day in the first two hours: stop entry, stop past the signal bar, 2x target", full(lambda d: bx75(d, "2r"))),
+    # round 3 (Dec 14): X41 trail on the trend-from-open entry; failed and failed-then-reversed breakouts
+    "Q20t": ("Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing", full(lambda d: bx20(d, "trail"))),
+    "Q70s": ("Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55", scan(lambda d: q70(d, "mm"))),
+    "Q70f": ("Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target", full(lambda d: q70(d, "mm"))),
+    "Q70r": ("Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target", full(lambda d: q70(d, "2r"))),
+    "Q71s": ("1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55", scan(lambda d: q71(d, "mm"))),
+    "Q71f": ("Breakout above a failed climax: stop entry past its extreme, measured-move target", full(lambda d: q71(d, "mm"))),
+    "Q71r": ("Breakout above a failed climax: stop entry past its extreme, 2x target", full(lambda d: q71(d, "2r"))),
 }
 FULL = {k for k in RULES if not k.endswith("s")}
