@@ -96,6 +96,27 @@ jobs:
             done
           done
           ls history/5min/*/ | head -90
+      - name: Event files the nightly AWS job fetched (news counts, congress trades), merged in
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          E=knowledge-base/research/patterns/events
+          mkdir -p /tmp/aws-events
+          for f in news-attention.json congress-trades.json; do
+            aws s3 cp "s3://$BUCKET/repo/$E/$f" "/tmp/aws-events/$f" --no-progress --only-show-errors || echo "no $f in AWS yet"
+          done
+          [ -f /tmp/aws-events/congress-trades.json ] && cp /tmp/aws-events/congress-trades.json "$E/" || true
+          PYTHONPATH=src python - <<'PY'
+          import json, os
+          from trading_agent.research.sources import merge_attention
+          E = "knowledge-base/research/patterns/events/news-attention.json"
+          rd = lambda p: json.load(open(p)) if os.path.exists(p) else None
+          m = merge_attention(rd(E), rd("/tmp/aws-events/news-attention.json"))
+          if m:
+              json.dump(m, open(E, "w"), indent=0, sort_keys=True)
+              print({t: len(v) for t, v in m.get("daily", {}).items()})
+          PY
       - name: 1-minute bars for the scalp tests (design years only, when loaded)
         if: inputs.action == 'scalp'
         env:

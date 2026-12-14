@@ -291,6 +291,8 @@ def fetch_gdelt(first_year: int = 2017, last_year: int | None = None, get=None, 
             for a, b in ((f"{y}0101", f"{y}0630"), (f"{y}0701", f"{y}1231")):
                 if _window_done(rows, a, b):
                     continue
+                if not stopped and spent >= budget_s:
+                    stopped = True
                 if stopped:
                     errors.append(f"{name} {a}: not asked (stopped early; next run fills it)")
                     continue
@@ -315,6 +317,21 @@ def fetch_gdelt(first_year: int = 2017, last_year: int | None = None, get=None, 
     return {"source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)", "fetched_at": _now(),
             "themes": GDELT_THEMES, "usable_from": "the session after each UTC day", "daily": daily,
             "errors": errors}
+
+
+def merge_attention(a: dict | None, b: dict | None) -> dict | None:
+    """Union of two news-attention files (e.g. the GitHub run's and the nightly AWS run's), per theme
+    and day; on the same day the later fetch wins."""
+    if not a or not b:
+        return a or b
+    first, second = sorted((a, b), key=lambda x: x.get("fetched_at", ""))
+    out = dict(second)
+    out["daily"] = {}
+    for t in set(first.get("daily", {})) | set(second.get("daily", {})):
+        rows = dict(first.get("daily", {}).get(t, {}))
+        rows.update(second.get("daily", {}).get(t, {}))
+        out["daily"][t] = dict(sorted(rows.items()))
+    return out
 
 
 def fetch_all(files, only: list[str] | None = None) -> dict:

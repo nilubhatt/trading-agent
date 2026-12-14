@@ -129,6 +129,24 @@ def run(files, broker, today: date | None = None, **kw) -> dict:
         raise
 
 
+def _news_counts(files, budget_s: float) -> dict:
+    """Research only (never trades): add GDELT daily article counts to the events file in S3, resuming
+    from what earlier runs got. Runs only inside AWS Lambda; the pattern-research job merges it."""
+    if not os.environ.get("AWS_LAMBDA_FUNCTION_NAME") or budget_s < 30:
+        return {"status": "skipped"}
+    from .research import calendar as cal
+    from .research import sources
+    path = f"{cal.EVENTS_DIR}/news-attention.json"
+    try:
+        prev = files.read(path)
+        gd = sources.fetch_gdelt(existing=json.loads(prev) if prev else None, budget_s=budget_s)
+        files.write(path, json.dumps(gd, indent=0, sort_keys=True), "News counts (GDELT)")
+        return {"days": sum(len(v) for v in gd["daily"].values()),
+                "refused": sum(1 for e in gd["errors"] if "not asked" not in e)}
+    except Exception as e:  # noqa: BLE001 - research data must never break the nightly job
+        return {"status": "error", "error": type(e).__name__}
+
+
 def _run(files, broker, today: date | None = None, first_year: int = history.FIRST_YEAR, budget_s: float = 780,
         random_runs: int = 100, sample_days: int = 20, backfill_budget_s: float | None = None) -> dict:
     """One AWS run has 15 minutes and the whole job takes longer, so it goes in steps saved to a
@@ -147,7 +165,9 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
     md_path, js_path = f"{RESULTS_DIR}/history-{stamp}.md", f"{RESULTS_DIR}/history-{stamp}.json"
     prev = files.read(js_path)
     if prev is not None and json.loads(prev).get("version") == RESULTS_VERSION:
-        # tonight's results are done: spend the rest of the run on 1-minute bars (scalp tests)
+        # tonight's results are done: a few minutes of daily news counts (GDELT refuses GitHub's
+        # servers), then the rest of the run on 1-minute bars (scalp tests)
+        news = _news_counts(files, min(240.0, max(0.0, left() - 300)))
         mb = history.backfill(broker, files, list(history.MINUTE_SYMBOLS), first_year, today.year, today=today,
                               time_budget_s=max(30.0, left() - 120), tf="1min")
         from .research import quiver
@@ -155,7 +175,7 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
             qv = quiver.refresh(files, os.environ.get("QUIVER_API_KEY"), stamp)
         except Exception as e:  # noqa: BLE001 - research data must never break the nightly job
             qv = {"status": "error", "error": type(e).__name__}
-        return {"status": "already written", "json": js_path, "congress_trades": qv,
+        return {"status": "already written", "json": js_path, "congress_trades": qv, "news_counts": news,
                 "minute_bars": {"stored": len(mb["stored"]), "remaining": len(mb["remaining"])}}
     work_path = f"{RESULTS_DIR}/work-{stamp}-v{RESULTS_VERSION}.json"
     work = json.loads(files.read(work_path) or "{}")
