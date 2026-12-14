@@ -23,6 +23,10 @@ on:
         description: "Results file name part (e.g. brooks)"
         type: string
         default: ""
+      ordinary:
+        description: "Scan: judge rules on ordinary sessions only (big-news sessions reported apart; ids get ~ord)"
+        type: boolean
+        default: false
 
 permissions:
   id-token: write   # OIDC token for AWS (history download)
@@ -106,7 +110,8 @@ jobs:
         env:
           RULES: ${{ inputs.rules }}
           RNAME: ${{ inputs.name }}
-        run: PYTHONPATH=src python -u -m trading_agent research scan --root . --rules "$RULES" --name "$RNAME"
+          ORD: ${{ inputs.ordinary && '--ordinary' || '' }}
+        run: PYTHONPATH=src python -u -m trading_agent research scan --root . --rules "$RULES" --name "$RNAME" $ORD
       - name: Big news events, footprints before the news
         if: inputs.action == 'cases'
         run: PYTHONPATH=src python -u -m trading_agent research cases --root .

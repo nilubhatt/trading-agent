@@ -52,6 +52,10 @@ Parameters:
     Type: String
     Default: /trading-app/eia-api-key
     Description: Optional SSM SecureString with a free EIA API key (natural gas storage numbers); skipped if absent
+  QuiverKeyParam:
+    Type: String
+    Default: /trading-app/quiver-api-key
+    Description: Optional SSM SecureString with Nil's Quiver Quantitative API key (congress trades research); skipped if absent
   TradingViewSecretParam:
     Type: String
     Default: /trading-app/tv-webhook-secret
@@ -238,6 +242,7 @@ Resources:
         Variables:
           ALPACA_KEY_ID_PARAM: !Ref AlpacaKeyIdParam
           ALPACA_SECRET_KEY_PARAM: !Ref AlpacaSecretKeyParam
+          QUIVER_KEY_PARAM: !Ref QuiverKeyParam
       Policies:
         - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
         - Statement:
@@ -246,6 +251,7 @@ Resources:
               Resource:
                 - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaKeyIdParam}"
                 - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaSecretKeyParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${QuiverKeyParam}"
             - Effect: Allow
               Action: kms:Decrypt
               Resource: "*"

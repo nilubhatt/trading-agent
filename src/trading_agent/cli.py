@@ -316,7 +316,10 @@ def cmd_research(a) -> int:
         files.write(f"knowledge-base/research/patterns/scalp-facts-{stamp}.md", md, "Scalp facts")
         print(md)
         a.rules, a.name = "S", "scalp"
-    res = rs.scan(bars, files, syms, only=a.rules or None, days=by if a.action == "scalp" else None)
+    res = rs.scan(bars, files, syms, only=a.rules or None, days=by if a.action == "scalp" else None,
+                  ordinary=a.ordinary)
+    if a.ordinary:
+        a.name = (a.name + "-" if a.name else "") + "ordinary"
     stamp = res["run"][:10]
     base = f"knowledge-base/research/patterns/scan-{a.name + '-' if a.name else ''}{stamp}"
     files.write(base + ".md", rs.report(res), "Pattern scan")
@@ -463,6 +466,8 @@ def main(argv=None) -> int:
     rs_.add_argument("--only", help="events: comma-separated sources (bls-releases, earnings-8k, insider-purchases, fomc-check)")
     rs_.add_argument("--symbols", help="scan: comma-separated ETFs (default all eight)")
     rs_.add_argument("--first-year", type=int, default=2016)
+    rs_.add_argument("--ordinary", action="store_true",
+                     help="scan: judge rules on ordinary sessions only (big-news sessions reported apart)")
     rs_.set_defaults(fn=cmd_research)
 
     a = ap.parse_args(argv)

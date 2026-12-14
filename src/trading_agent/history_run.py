@@ -15,6 +15,7 @@ The strategy is still the placeholder, so the figures test the machinery, not an
 from __future__ import annotations
 
 import json
+import os
 import random
 import time
 from datetime import date, datetime, timezone
@@ -149,7 +150,12 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
         # tonight's results are done: spend the rest of the run on 1-minute bars (scalp tests)
         mb = history.backfill(broker, files, list(history.MINUTE_SYMBOLS), first_year, today.year, today=today,
                               time_budget_s=max(30.0, left() - 120), tf="1min")
-        return {"status": "already written", "json": js_path,
+        from .research import quiver
+        try:
+            qv = quiver.refresh(files, os.environ.get("QUIVER_API_KEY"), stamp)
+        except Exception as e:  # noqa: BLE001 - research data must never break the nightly job
+            qv = {"status": "error", "error": type(e).__name__}
+        return {"status": "already written", "json": js_path, "congress_trades": qv,
                 "minute_bars": {"stored": len(mb["stored"]), "remaining": len(mb["remaining"])}}
     work_path = f"{RESULTS_DIR}/work-{stamp}-v{RESULTS_VERSION}.json"
     work = json.loads(files.read(work_path) or "{}")

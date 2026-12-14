@@ -130,10 +130,12 @@ def read_trials(files) -> list[dict]:
 
 
 def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None = None, log=print,
-         only: str | None = None, days: dict | None = None) -> dict:
+         only: str | None = None, days: dict | None = None, ordinary: bool = False) -> dict:
     """``only``: comma-separated id prefixes (e.g. "B" for the Brooks rules). Tests not run here
     still count in the luck check from the trial log. ``days``: sessions already built from these
-    bars (the scalp tests pass days carrying 1-minute bars)."""
+    bars (the scalp tests pass days carrying 1-minute bars). ``ordinary``: judge every rule on ordinary
+    sessions only (big-news sessions flagged by research/ordinary.py left out); these are separate
+    counted tests with "~ord" in their id."""
     run_id = run_id or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%MZ")
     by_sym = days if days is not None else build_days(bars)
     all_days = sorted({d.day for v in by_sym.values() for d in v})
@@ -145,15 +147,24 @@ def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None 
     symbols = symbols or sorted(by_sym)
     results = []
     prefixes = tuple(only.split(",")) if only else None
+    flagged = {}
+    if ordinary:
+        from . import ordinary as od
+        flagged = od.flags(by_sym)
     for vid, h, skip in hy.variants():
         if prefixes and not vid.startswith(prefixes):
             continue
+        vkey = vid + ("~ord" if ordinary else "")
         for sym in symbols:
-            rows = run_one(by_sym.get(sym, []), h, skip)
+            sd = by_sym.get(sym, [])
+            if ordinary:
+                fl = flagged.get(sym, {})
+                sd = [d for d in sd if d.day not in fl]
+            rows = run_one(sd, h, skip)
             if not rows:
                 continue
             j = judge(rows, h.fixed_dir)
-            results.append({"key": f"{vid}|{sym}", "variant": vid, "hypothesis": h.id, "symbol": sym,
+            results.append({"key": f"{vkey}|{sym}", "variant": vkey, "hypothesis": h.id, "symbol": sym,
                             "skip_macro": skip, "words": h.words, "source": h.source, **j})
         log(f"{vid} done")
     # false-discovery control over every test ever logged (a re-run of the same test replaces it)
@@ -169,7 +180,11 @@ def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None 
     for r in results:
         for k in ("_agree", "_counted", "_dir"):
             r.pop(k, None)
+    flag_note = None
+    if ordinary:
+        flag_note = {s: len(flagged.get(s, {})) for s in symbols}
     return {"run": run_id, "stage": 1, "design_years": f"{all_days[0]} to {all_days[-1]}",
+            "ordinary_only": ordinary, "flagged_sessions": flag_note,
             "design_last_year": DESIGN_LAST_YEAR, "tests_this_run": len(results),
             "tests_counted": len(ps), "event_sources": notes,
             "event_counts": _event_counts(tags), "results": results}
@@ -204,6 +219,12 @@ def report(res: dict) -> str:
          "Returns are per trade in basis points, no stops, entered at the open of the bar after the "
          "signal and closed at 15:55 unless the rule says otherwise; spread is taken off. Brooks full-form "
          "tests (ids with f_) use his stop entry, stop and 2x target, and count each day's trades as one result.", ""]
+    if res.get("ordinary_only"):
+        fs = res.get("flagged_sessions") or {}
+        L += ["**Ordinary sessions only** (Nil, Dec 14): big-news sessions (news-shock windows, SPY price shocks "
+              "known by the open, big report days for the ETF's largest holdings; rule in "
+              "src/trading_agent/research/ordinary.py, written before any results) are left out. Sessions left out: "
+              + ", ".join(f"{k} {v}" for k, v in sorted(fs.items())) + ".", ""]
     L += ["## Verdict", ""]
     if cands:
         L.append(f"{len(cands)} test(s) met every rule and go on to become strategies for the lab ladder:")

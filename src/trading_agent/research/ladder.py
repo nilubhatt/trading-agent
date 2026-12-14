@@ -85,10 +85,29 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
     trials = [t for t in read_trials(files) if t.get("stage") == 1 and t.get("n")]
     n_trials = len(trials)
     out = []
+    fl_all = None
     for lead in leads:
         vid, sym = lead.split("|")
+        ordinary = vid.endswith("~ord")
+        vid = vid.removesuffix("~ord")
         h = hyps[vid]
         days = [d for d in by_sym.get(sym, []) if d.complete()]
+        flagged_out = None
+        if ordinary:
+            if fl_all is None:
+                from . import calendar as cal
+                from . import ordinary as od
+                tags, _ = cal.build(all_days, files)
+                for v in by_sym.values():
+                    for d in v:
+                        d.tags = tags.get(d.day, {})
+                fl_all = od.flags(by_sym)
+            fl = fl_all.get(sym, {})
+            # judged on ordinary sessions; the flagged ones are reported apart, never hidden
+            ft = _trades([d for d in days if d.day in fl], h)
+            flagged_out = {"sessions": len(fl), "trades": len(ft), "net_bps_total": round(sum(x[4] for x in ft), 1),
+                           "worst_days": sorted(((round(x[4], 1), x[0], fl.get(x[0], "")) for x in ft))[:5]}
+            days = [d for d in days if d.day not in fl]
         tr = _trades(days, h)
         by_day: dict[str, float] = {}
         for day, _, _, _, net in tr:
@@ -140,7 +159,8 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
                     "beat_random": round(beat, 3), "random_median_bps": round(statistics.median(rand), 1),
                     "deflated_sharpe": round(dsr, 3), "n_trials": n_trials, "pbo": None if p is None else round(p, 3),
                     "family": fam, "avg_hold_min": round(avg_hold), "first_entry": hhmm(min(a for _, _, a, _, _ in tr)) if tr else None,
-                    "expected_50_trades": exp50, "checks": checks, "passed": all(checks.values())})
+                    "expected_50_trades": exp50, "checks": checks, "passed": all(checks.values()),
+                    "ordinary_only": ordinary, "flagged": flagged_out})
     return out
 
 
@@ -160,6 +180,11 @@ def report(res: list[dict], stamp: str) -> str:
         L.append(f"- {r['lead']}: {r['words']}. Average hold {r['avg_hold_min']} min. By year (bps): "
                  + ", ".join(f"{y} {v}" for y, v in r["years"].items())
                  + (f". Failed: {', '.join(failed)}." if failed else ". Passed every check."))
+        if r.get("flagged"):
+            f = r["flagged"]
+            L.append(f"  - Big-news sessions left out ({f['sessions']}), shown apart: {f['trades']} trades, "
+                     f"{f['net_bps_total']} bps in total. Worst: "
+                     + "; ".join(f"{day} {v} bps ({why})" for v, day, why in f["worst_days"]) + ".")
     ps = [r for r in res if r["passed"] and r.get("expected_50_trades")]
     if ps:
         L += ["", "## What 50 paper trades should look like (10th / 50th / 90th percentile, from history)", "",
