@@ -1,0 +1,492 @@
+[
+ {
+  "lead": "B9as_60~ord|QQQ",
+  "words": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 922,
+  "trade_days": 922,
+  "net_bps_total": 6730.9,
+  "net_bps_per_trade": 7.3,
+  "usd_per_year_100k": 7479,
+  "years": {
+   "2016": -101.8,
+   "2017": 317.7,
+   "2018": 837.6,
+   "2019": 354.4,
+   "2020": 1541.9,
+   "2021": 1260.8,
+   "2022": 1107.9,
+   "2023": 618.8,
+   "2024": 793.7
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": -536.5,
+  "deflated_sharpe": 0.338,
+  "n_trials": 3077,
+  "pbo": 0.006,
+  "family": [
+   "B9as_5",
+   "B9af_5",
+   "B9as_15",
+   "B9af_15",
+   "B9as_60",
+   "B9af_60"
+  ],
+  "avg_hold_min": 245,
+  "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.52,
+    0.6
+   ],
+   "net_bps_total": [
+    -327.296,
+    345.098,
+    999.779
+   ],
+   "avg_win_bps": [
+    39.264,
+    52.101,
+    67.553
+   ],
+   "avg_loss_bps": [
+    -53.902,
+    -40.839,
+    -30.081
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 391,
+   "trades": 205,
+   "net_bps_total": 3526.1,
+   "worst_days": [
+    [
+     -442.0,
+     "2020-03-10",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -425.5,
+     "2018-02-05",
+     "volatility blow-up (VIX funds)"
+    ],
+    [
+     -293.7,
+     "2022-04-28",
+     "big report day: META"
+    ],
+    [
+     -268.9,
+     "2022-01-21",
+     "SPY's prior session range was 2.6x normal"
+    ],
+    [
+     -260.3,
+     "2020-03-26",
+     "Covid crash and lockdowns"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "B6uf_15~ord|UNG",
+  "words": "Contracting triangle, upside breakout only; 15-min bars; Brooks's stop entry, stop, 2x target",
+  "trades": 494,
+  "trade_days": 483,
+  "net_bps_total": 5104.5,
+  "net_bps_per_trade": 10.33,
+  "usd_per_year_100k": 5672,
+  "years": {
+   "2016": 367.3,
+   "2017": -72.5,
+   "2018": 1072.9,
+   "2019": 205.0,
+   "2020": 278.1,
+   "2021": 170.7,
+   "2022": 1411.7,
+   "2023": 685.0,
+   "2024": 986.4
+  },
+  "years_up": "8/9",
+  "beat_random": 0.995,
+  "random_median_bps": -1147.7,
+  "deflated_sharpe": 0.126,
+  "n_trials": 3077,
+  "pbo": 0.238,
+  "family": [
+   "B6us_5",
+   "B6uf_5",
+   "B6us_15",
+   "B6uf_15",
+   "B6us_60",
+   "B6uf_60"
+  ],
+  "avg_hold_min": 78,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.36,
+    0.44,
+    0.54
+   ],
+   "net_bps_total": [
+    -321.844,
+    495.25,
+    1332.371
+   ],
+   "avg_win_bps": [
+    61.296,
+    83.039,
+    108.293
+   ],
+   "avg_loss_bps": [
+    -59.048,
+    -49.249,
+    -39.862
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 180,
+   "trades": 47,
+   "net_bps_total": 162.7,
+   "worst_days": [
+    [
+     -157.2,
+     "2020-03-03",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -134.2,
+     "2023-03-16",
+     "Silicon Valley Bank and bank failures"
+    ],
+    [
+     -116.2,
+     "2020-04-28",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -102.6,
+     "2020-05-26",
+     "SPY opened +2.2% from its prior close"
+    ],
+    [
+     -101.1,
+     "2020-03-24",
+     "Covid crash and lockdowns"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "B4lls_60~ord|QQQ",
+  "words": "Double bottom with a lower low (top with a higher high); 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 406,
+  "trade_days": 406,
+  "net_bps_total": 3887.8,
+  "net_bps_per_trade": 9.58,
+  "usd_per_year_100k": 4320,
+  "years": {
+   "2016": 128.6,
+   "2017": 51.6,
+   "2018": 515.1,
+   "2019": 156.3,
+   "2020": 626.6,
+   "2021": 590.6,
+   "2022": 1205.1,
+   "2023": 339.8,
+   "2024": 274.0
+  },
+  "years_up": "9/9",
+  "beat_random": 0.995,
+  "random_median_bps": -296.7,
+  "deflated_sharpe": 0.168,
+  "n_trials": 3077,
+  "pbo": 0.266,
+  "family": [
+   "B4lls_5",
+   "B4llf_5",
+   "B4lls_15",
+   "B4llf_15",
+   "B4lls_60",
+   "B4llf_60"
+  ],
+  "avg_hold_min": 239,
+  "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.44,
+    0.54,
+    0.62
+   ],
+   "net_bps_total": [
+    -188.759,
+    466.014,
+    1118.557
+   ],
+   "avg_win_bps": [
+    39.451,
+    53.452,
+    71.147
+   ],
+   "avg_loss_bps": [
+    -54.612,
+    -40.627,
+    -31.139
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 391,
+   "trades": 92,
+   "net_bps_total": 666.1,
+   "worst_days": [
+    [
+     -442.0,
+     "2020-03-10",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -293.7,
+     "2022-04-28",
+     "big report day: META"
+    ],
+    [
+     -260.3,
+     "2020-03-26",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -257.3,
+     "2020-09-08",
+     "SPY's prior session range was 3.8x normal"
+    ],
+    [
+     -235.9,
+     "2022-02-03",
+     "big report day: META"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "B9af_60~ord|QQQ",
+  "words": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; Brooks's stop entry, stop, 2x target",
+  "trades": 826,
+  "trade_days": 764,
+  "net_bps_total": 3686.2,
+  "net_bps_per_trade": 4.46,
+  "usd_per_year_100k": 4096,
+  "years": {
+   "2016": -107.9,
+   "2017": 94.1,
+   "2018": 170.7,
+   "2019": 347.6,
+   "2020": 629.8,
+   "2021": 708.4,
+   "2022": 1087.8,
+   "2023": 198.5,
+   "2024": 557.3
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": -308.7,
+  "deflated_sharpe": 0.111,
+  "n_trials": 3077,
+  "pbo": 0.006,
+  "family": [
+   "B9as_5",
+   "B9af_5",
+   "B9as_15",
+   "B9af_15",
+   "B9as_60",
+   "B9af_60"
+  ],
+  "avg_hold_min": 160,
+  "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.38,
+    0.46,
+    0.56
+   ],
+   "net_bps_total": [
+    -255.12,
+    216.193,
+    719.28
+   ],
+   "avg_win_bps": [
+    34.503,
+    45.454,
+    58.233
+   ],
+   "avg_loss_bps": [
+    -38.225,
+    -32.062,
+    -26.115
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 391,
+   "trades": 183,
+   "net_bps_total": 2860.7,
+   "worst_days": [
+    [
+     -280.7,
+     "2020-03-10",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -183.0,
+     "2020-03-24",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -182.8,
+     "2022-03-08",
+     "Russia invades Ukraine"
+    ],
+    [
+     -162.6,
+     "2022-07-28",
+     "big report day: META"
+    ],
+    [
+     -155.3,
+     "2020-03-13",
+     "Covid crash and lockdowns"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "B4s_60~ord|QQQ",
+  "words": "Double bottom or top (higher or lower second test) then a good signal bar; 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 702,
+  "trade_days": 702,
+  "net_bps_total": 4783.7,
+  "net_bps_per_trade": 6.81,
+  "usd_per_year_100k": 5315,
+  "years": {
+   "2016": 29.7,
+   "2017": -101.6,
+   "2018": 257.9,
+   "2019": -106.8,
+   "2020": 1377.0,
+   "2021": 753.3,
+   "2022": 967.0,
+   "2023": 969.5,
+   "2024": 637.8
+  },
+  "years_up": "7/9",
+  "beat_random": 1.0,
+  "random_median_bps": -465.6,
+  "deflated_sharpe": 0.134,
+  "n_trials": 3077,
+  "pbo": 0.154,
+  "family": [
+   "B4s_5",
+   "B4f_5",
+   "B4s_15",
+   "B4f_15",
+   "B4s_60",
+   "B4f_60"
+  ],
+  "avg_hold_min": 251,
+  "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.52,
+    0.6
+   ],
+   "net_bps_total": [
+    -306.045,
+    362.937,
+    1003.668
+   ],
+   "avg_win_bps": [
+    41.676,
+    54.446,
+    69.549
+   ],
+   "avg_loss_bps": [
+    -58.101,
+    -42.376,
+    -31.813
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 391,
+   "trades": 142,
+   "net_bps_total": 2428.6,
+   "worst_days": [
+    [
+     -442.0,
+     "2020-03-10",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -293.7,
+     "2022-04-28",
+     "big report day: META"
+    ],
+    [
+     -260.3,
+     "2020-03-26",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -257.3,
+     "2020-09-08",
+     "SPY's prior session range was 3.8x normal"
+    ],
+    [
+     -235.9,
+     "2022-02-03",
+     "big report day: META"
+    ]
+   ]
+  }
+ }
+]
