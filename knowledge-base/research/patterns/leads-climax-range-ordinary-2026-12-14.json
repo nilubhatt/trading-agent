@@ -1,0 +1,477 @@
+[
+ {
+  "lead": "Q60f_5~ord|GLD",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 697,
+  "trade_days": 697,
+  "net_bps_total": 2982.5,
+  "net_bps_per_trade": 4.28,
+  "usd_per_year_100k": 3314,
+  "years": {
+   "2016": 222.1,
+   "2017": -23.2,
+   "2018": -11.5,
+   "2019": 303.6,
+   "2020": 400.8,
+   "2021": 340.5,
+   "2022": 338.1,
+   "2023": 858.4,
+   "2024": 553.7
+  },
+  "years_up": "7/9",
+  "beat_random": 1.0,
+  "random_median_bps": -1882.4,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3407,
+  "pbo": 0.407,
+  "family": [
+   "Q60s_5",
+   "Q60f_5",
+   "Q60r_5"
+  ],
+  "avg_hold_min": 4,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.46,
+    0.54,
+    0.64
+   ],
+   "net_bps_total": [
+    78.514,
+    207.31,
+    364.08
+   ],
+   "avg_win_bps": [
+    9.514,
+    13.095,
+    17.717
+   ],
+   "avg_loss_bps": [
+    -8.038,
+    -6.529,
+    -5.233
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 180,
+   "trades": 46,
+   "net_bps_total": 406.1,
+   "worst_days": [
+    [
+     -33.9,
+     "2020-03-18",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -21.3,
+     "2024-08-05",
+     "yen carry-trade unwind"
+    ],
+    [
+     -17.6,
+     "2022-10-14",
+     "SPY's prior session range was 2.7x normal"
+    ],
+    [
+     -17.2,
+     "2020-09-21",
+     "SPY opened -1.5% from its prior close"
+    ],
+    [
+     -17.1,
+     "2016-11-09",
+     "US election result"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "Q60f_5~ord|IWM",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 600,
+  "trade_days": 600,
+  "net_bps_total": 5845.7,
+  "net_bps_per_trade": 9.74,
+  "usd_per_year_100k": 6495,
+  "years": {
+   "2016": 328.8,
+   "2017": 604.4,
+   "2018": 398.0,
+   "2019": 814.2,
+   "2020": 252.4,
+   "2021": 917.6,
+   "2022": 687.8,
+   "2023": 1034.7,
+   "2024": 807.7
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -406.0,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3407,
+  "pbo": 0.668,
+  "family": [
+   "Q60s_5",
+   "Q60f_5",
+   "Q60r_5"
+  ],
+  "avg_hold_min": 3,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.54,
+    0.62,
+    0.72
+   ],
+   "net_bps_total": [
+    242.621,
+    479.753,
+    737.954
+   ],
+   "avg_win_bps": [
+    17.47,
+    22.649,
+    28.751
+   ],
+   "avg_loss_bps": [
+    -14.843,
+    -11.981,
+    -9.321
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 180,
+   "trades": 46,
+   "net_bps_total": 935.6,
+   "worst_days": [
+    [
+     -45.8,
+     "2020-04-15",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -32.2,
+     "2020-04-07",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -30.7,
+     "2022-11-15",
+     "SPY opened +1.5% from its prior close"
+    ],
+    [
+     -26.1,
+     "2022-11-04",
+     "SPY opened +1.6% from its prior close"
+    ],
+    [
+     -22.6,
+     "2022-10-17",
+     "SPY opened +1.8% from its prior close"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "Q60f_5~ord|UNG",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 533,
+  "trade_days": 533,
+  "net_bps_total": 10392.4,
+  "net_bps_per_trade": 19.5,
+  "usd_per_year_100k": 11547,
+  "years": {
+   "2016": 1018.2,
+   "2017": 680.2,
+   "2018": 1458.4,
+   "2019": 1469.0,
+   "2020": 618.6,
+   "2021": 978.6,
+   "2022": 2451.5,
+   "2023": 719.5,
+   "2024": 998.4
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -1051.7,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3407,
+  "pbo": 0.779,
+  "family": [
+   "Q60s_5",
+   "Q60f_5",
+   "Q60r_5"
+  ],
+  "avg_hold_min": 3,
+  "first_entry": "09:50",
+  "expected_50_trades": {
+   "win_rate": [
+    0.54,
+    0.62,
+    0.7
+   ],
+   "net_bps_total": [
+    507.137,
+    928.222,
+    1506.376
+   ],
+   "avg_win_bps": [
+    31.78,
+    42.077,
+    57.284
+   ],
+   "avg_loss_bps": [
+    -24.491,
+    -19.307,
+    -14.936
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 180,
+   "trades": 45,
+   "net_bps_total": 893.0,
+   "worst_days": [
+    [
+     -69.0,
+     "2020-10-02",
+     "SPY opened -1.6% from its prior close"
+    ],
+    [
+     -60.3,
+     "2020-04-21",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -57.4,
+     "2020-04-01",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -37.5,
+     "2016-09-12",
+     "SPY's prior session range was 3.3x normal"
+    ],
+    [
+     -34.8,
+     "2022-10-17",
+     "SPY opened +1.8% from its prior close"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "Q60f_5~ord|QQQ",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 453,
+  "trade_days": 453,
+  "net_bps_total": 3645.8,
+  "net_bps_per_trade": 8.05,
+  "usd_per_year_100k": 4051,
+  "years": {
+   "2016": 135.4,
+   "2017": -34.8,
+   "2018": 255.8,
+   "2019": 280.8,
+   "2020": 175.4,
+   "2021": 828.6,
+   "2022": 1034.5,
+   "2023": 751.3,
+   "2024": 218.8
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": -222.1,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3407,
+  "pbo": 0.916,
+  "family": [
+   "Q60s_5",
+   "Q60f_5",
+   "Q60r_5"
+  ],
+  "avg_hold_min": 3,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.5,
+    0.58,
+    0.66
+   ],
+   "net_bps_total": [
+    211.21,
+    390.621,
+    621.314
+   ],
+   "avg_win_bps": [
+    14.578,
+    19.376,
+    25.79
+   ],
+   "avg_loss_bps": [
+    -10.091,
+    -8.247,
+    -6.556
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 391,
+   "trades": 79,
+   "net_bps_total": 1044.0,
+   "worst_days": [
+    [
+     -32.5,
+     "2022-02-24",
+     "Russia invades Ukraine"
+    ],
+    [
+     -31.9,
+     "2022-12-09",
+     "big report day: AVGO"
+    ],
+    [
+     -30.0,
+     "2024-11-21",
+     "big report day: NVDA"
+    ],
+    [
+     -19.1,
+     "2023-09-01",
+     "big report day: AVGO"
+    ],
+    [
+     -19.0,
+     "2022-07-21",
+     "big report day: TSLA"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "Q60f_5~ord|SPY",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 323,
+  "trade_days": 323,
+  "net_bps_total": 1706.5,
+  "net_bps_per_trade": 5.28,
+  "usd_per_year_100k": 1896,
+  "years": {
+   "2016": 82.8,
+   "2017": 31.5,
+   "2018": 204.5,
+   "2019": 143.8,
+   "2020": 160.5,
+   "2021": 399.5,
+   "2022": 237.7,
+   "2023": 237.8,
+   "2024": 208.4
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -124.6,
+  "deflated_sharpe": 0.997,
+  "n_trials": 3407,
+  "pbo": 0.981,
+  "family": [
+   "Q60s_5",
+   "Q60f_5",
+   "Q60r_5"
+  ],
+  "avg_hold_min": 4,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.52,
+    0.6,
+    0.7
+   ],
+   "net_bps_total": [
+    114.304,
+    253.445,
+    432.28
+   ],
+   "avg_win_bps": [
+    9.163,
+    12.613,
+    17.433
+   ],
+   "avg_loss_bps": [
+    -8.396,
+    -6.505,
+    -4.963
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 180,
+   "trades": 27,
+   "net_bps_total": 582.7,
+   "worst_days": [
+    [
+     -14.2,
+     "2016-11-09",
+     "US election result"
+    ],
+    [
+     -13.6,
+     "2020-04-23",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -12.5,
+     "2021-11-29",
+     "SPY opened +1.6% from its prior close"
+    ],
+    [
+     -9.7,
+     "2016-02-11",
+     "SPY opened -1.6% from its prior close"
+    ],
+    [
+     -8.1,
+     "2019-05-06",
+     "SPY opened -1.6% from its prior close"
+    ]
+   ]
+  }
+ }
+]
