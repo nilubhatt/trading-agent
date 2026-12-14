@@ -89,6 +89,10 @@ class OpenTrade:
     locked_in: bool = False
     entry_costs: float = 0.0  # fees paid on entry, in dollars
     gate_stop: float | None = None  # last stop the risk gate passed to the broker
+    #: The data points behind the entry (bar, indicators, filters, morning bias, sizing), for the report.
+    context: dict = field(default_factory=dict)
+    #: Every stop move: when, from, to, the price and best price at the time.
+    stop_moves: list = field(default_factory=list)
 
     def unrealized(self, price: float) -> float:
         return (price - self.entry_price) * self.qty * self.side.sign
@@ -112,6 +116,9 @@ class ClosedTrade:
     net_pnl: float
     initial_risk_usd: float
     tags: dict = field(default_factory=dict)
+    #: Why it was entered, how its stop moved and why it closed, with the numbers (Nil: the report must
+    #: show what data points drove what decisions).
+    decision: dict = field(default_factory=dict)
 
     def to_dict(self) -> dict:
         return asdict(self)

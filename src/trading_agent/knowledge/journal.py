@@ -4,7 +4,9 @@ local checkout or straight to GitHub from AWS.
 Files written
 -------------
 knowledge-base/journal/<day>.md                 plain-language trade journal for the day
-data/trades/<day>.json                          machine-readable trades for that day
+data/trades/<day>.json                          machine-readable trades for that day, each with the
+                                                data behind its entry, stop moves and exit
+data/decisions/<day>.json                       every signal not taken, why, and the inputs at the time
 knowledge-base/changelog.md                     one entry per parameter change, why, and result
 knowledge-base/experiments/<day>-<slug>.md      full record of each nightly experiment
 knowledge-base/strategies/<name>/results.md     running results history per strategy
@@ -63,6 +65,9 @@ def write_day(files: FileStore, *, day: str, trades: list[ClosedTrade], rejectio
     files.write(f"knowledge-base/journal/{day}.md", "\n".join(lines), f"Journal {day}")
     files.write(f"data/trades/{day}.json",
                 json.dumps([t.to_dict() for t in trades], indent=1), f"Trades {day}")
+    files.write(f"data/decisions/{day}.json",
+                json.dumps({"signals_not_taken": rejections[:500]}, indent=1, default=str) + "\n",
+                f"Decisions {day}")
     if movement is not None:
         files.write(f"data/movement/{day}.json", json.dumps(movement, indent=1, sort_keys=True) + "\n",
                     f"Movement {day}")

@@ -46,6 +46,10 @@ ANALYST_INSTRUCTIONS = COMMON + """
 Your role: ANALYST. Describe what happened, per instrument group, and what the knowledge base
 says about it. Propose no changes. Point out where results look like noise (few trades) and
 where costs (spread, fees) explain the result. Add 0-3 short lessons worth keeping.
+Review EVERY trade of the day in trade_reviews, winners and losers alike (Nil wants the outcome
+for both). For each, use its reference (YYYY-MM-DD#n) and its recorded decision data: what drove
+the entry, what worked, what went wrong, and one lesson (or "none"). Judge the decision, not just
+the result: a good decision can lose and a bad one can win.
 """
 
 STRATEGIST_INSTRUCTIONS = COMMON + """
@@ -81,8 +85,15 @@ ANALYSIS_SCHEMA = {
             "required": ["group", "observations", "concerns"], "additionalProperties": False}},
         "account_observations": {"type": "string"},
         "lessons": {"type": "array", "items": {"type": "string"}},
+        "trade_reviews": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"trade": {"type": "string"}, "result": {"type": "string", "enum": ["win", "loss", "flat"]},
+                           "what_drove_it": {"type": "string"}, "what_worked": {"type": "string"},
+                           "what_went_wrong": {"type": "string"}, "lesson": {"type": "string"}},
+            "required": ["trade", "result", "what_drove_it", "what_worked", "what_went_wrong", "lesson"],
+            "additionalProperties": False}},
     },
-    "required": ["groups", "account_observations", "lessons"],
+    "required": ["groups", "account_observations", "lessons", "trade_reviews"],
     "additionalProperties": False,
 }
 

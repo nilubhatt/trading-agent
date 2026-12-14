@@ -61,6 +61,21 @@ def _put(metrics: dict, prefix: str, stats: dict) -> None:
             metrics[f"{prefix}.{k}"] = v
 
 
+def decision_summary(dec: dict) -> dict:
+    """The few numbers behind a trade that the review agents need, kept small."""
+    e, x = dec.get("entry") or {}, dec.get("exit") or {}
+    sz = e.get("sizing") or {}
+    return {k: v for k, v in {
+        "signal": e.get("signal"), "quality": e.get("quality"), "atr": e.get("atr"), "vwap": e.get("vwap"),
+        "movement": e.get("movement"), "morning_bias": e.get("morning_bias"), "trend": e.get("trend"),
+        "regime": e.get("regime"), "stop_atr": sz.get("stop_atr"), "risk_usd": sz.get("risk_usd"),
+        "spread_round_trip_usd": sz.get("spread_round_trip_usd"),
+        "slippage_vs_estimate": (e.get("fill") or {}).get("vs_estimate"),
+        "stop_moves": len(dec.get("stop_moves") or []), "best_unrealized_usd": x.get("best_unrealized_usd"),
+        "r_multiple": x.get("r_multiple"), "gain_locked": x.get("gain_locked"),
+    }.items() if v not in (None, {}, "")}
+
+
 def build_facts(files, day: str, params: dict, bars=None, live_window: int = LIVE_WINDOW) -> dict:
     metrics: dict[str, float] = {}
     trade_table: dict[str, dict] = {}
@@ -74,6 +89,8 @@ def build_facts(files, day: str, params: dict, bars=None, live_window: int = LIV
             trade_table[ref] = {k: t.get(k) for k in ("symbol", "side", "qty", "strategy", "entry_ts",
                                                       "entry_price", "exit_price", "net_pnl", "exit_reason",
                                                       "entry_reason", "initial_risk_usd")}
+            if d == day and t.get("decision"):
+                trade_table[ref]["decision"] = decision_summary(t["decision"])
             live.append(t)
     w = f"live.{len(days)}d"
     _put(metrics, f"{w}.account", _stats(live))

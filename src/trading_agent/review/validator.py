@@ -183,8 +183,31 @@ def _write_experiment(files, day, record, p, r, result: ExperimentResult, who) -
     })
 
 
+def _trade_reviews(files, day: str, analysis: dict | None) -> list[dict]:
+    """The analyst's verdict on each of today's trades (winners and losers), checked against the trades."""
+    known = {f"{day}#{i}" for i in range(1, len(json.loads(files.read(f"data/trades/{day}.json") or "[]")) + 1)}
+    out = []
+    for r in (analysis or {}).get("trade_reviews") or []:
+        if not isinstance(r, dict) or r.get("trade") not in known:
+            continue
+        out.append({k: str(r.get(k, ""))[:600] for k in
+                    ("trade", "result", "what_drove_it", "what_worked", "what_went_wrong", "lesson")})
+    return out
+
+
 def _finish(files, day: str, outcome: dict, analysis: dict | None) -> dict:
+    reviews = _trade_reviews(files, day, analysis)
+    if reviews:
+        outcome["trade_reviews"] = reviews
+        body = [f"# Trade reviews {day}", "",
+                "_The analyst agent's view of each trade, winners and losers. Opinions, not rules._", ""]
+        for r in reviews:
+            body += [f"## {r['trade']} ({r['result']})", "", f"- What drove it: {r['what_drove_it']}",
+                     f"- What worked: {r['what_worked']}", f"- What went wrong: {r['what_went_wrong']}",
+                     f"- Lesson: {r['lesson']}", ""]
+        files.write(f"knowledge-base/trade-reviews/{day}.md", "\n".join(body), f"Trade reviews {day}")
     if analysis and analysis.get("lessons"):
+        outcome["lessons"] = [str(l)[:400] for l in analysis["lessons"][:3]]
         files.append("knowledge-base/lessons.md",
                      "".join(f"- {day}: {l}\n" for l in analysis["lessons"][:3]), f"Lessons {day}")
     files.write(f"review/outcomes/{day}.json", json.dumps(outcome, indent=1, default=str) + "\n",

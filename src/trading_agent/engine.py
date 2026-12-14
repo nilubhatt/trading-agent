@@ -87,6 +87,8 @@ class Engine:
         self.pending: dict[str, EnterAction] = {}
         self.closed: list[ClosedTrade] = []
         self.rejections: list[dict] = []
+        self.entry_context: dict[str, dict] = {}  # symbol -> the inputs behind a pending entry
+        self.exit_context: dict[str, dict] = {}   # symbol -> the inputs behind an exit the engine asked for
         self.day: str | None = None
         self.trades_today = 0
 
@@ -182,25 +184,58 @@ class Engine:
         if not entries_allowed:
             return []
         min_q = self.settings[sym]["sit_out"]["min_setup_quality"]
+        inputs = None
         for sig in signals:
             if sig is None:
                 continue
+            inputs = inputs or self.inputs_for(sym, bar, atr, equity)
             off = self._wrong_regime(sym, sig.strategy)
             if off:
-                self._reject(sig, bar.ts, off)
+                self._reject(sig, bar.ts, off, inputs)
                 continue
             if sig.quality is not None and sig.quality < min_q:
-                self._reject(sig, bar.ts, f"setup quality {sig.quality:.2f} below {min_q:.2f}")
+                self._reject(sig, bar.ts, f"setup quality {sig.quality:.2f} below {min_q:.2f}", inputs)
                 continue
             against = self._against_trend(sym, sig.side)
             if against:
-                self._reject(sig, bar.ts, against)
+                self._reject(sig, bar.ts, against, inputs)
                 continue
-            action = self._size_signal(sig, bar.close, bar.ts, atr, equity)
+            action = self._size_signal(sig, bar.close, bar.ts, atr, equity, inputs)
             if action is not None:
                 self.pending[sym] = action
                 return [action]
         return []
+
+    # -- the data points behind each decision (for the evening report) --------------------------
+    def inputs_for(self, sym: str, bar: Bar, atr: float, equity: float) -> dict:
+        """A snapshot of everything the entry checks looked at, in plain numbers."""
+        m = self.movement.get(sym) or {}
+        cfg = self.settings[sym]["sit_out"]
+        morning = self.morning.get(sym) or {}
+        trend = morning.get("trend") or {}
+        conv = morning.get("conviction") or {}
+        g = self.guard.state
+        start = g.day_start_equity or equity
+        return {
+            "bar": {"start": bar.ts.isoformat(), "minutes": int(self.bar.total_seconds() // 60),
+                    "open": bar.open, "high": bar.high, "low": bar.low, "close": bar.close,
+                    "volume": bar.volume},
+            "atr": round(atr, 4) if atr else atr,
+            "vwap": round(self.vwap[sym].value, 4) if self.vwap[sym].value else None,
+            "minutes_since_open": round(minutes_since_open(bar.ts)),
+            "movement": m.get("last_reason", ""),
+            "movement_needed": self.bias_floor.get(sym, cfg.get("min_pace")),
+            "morning_bias": {k: morning.get(k) for k in ("direction", "gap_pct", "volatility", "premarket_volume")
+                             if morning.get(k) is not None},
+            "high_conviction": conv.get("reasons") if conv.get("high") else None,
+            "trend": trend.get("direction"),
+            "trend_filter": self.trend_dir.get(sym),
+            "regime": self.regime.get(sym),
+            "day_pnl_pct": round(equity / start - 1, 4) if start else None,
+            "drawdown_pct": round(equity / g.high_water_mark - 1, 4) if g.high_water_mark else None,
+            "trades_today": self.trades_today,
+            "open_positions": len(self.open_trades) + len(self.pending),
+        }
 
     # -- morning bias and multi-day trend (inputs that can only make us pickier) ------------------
     def set_morning(self, bias_by_symbol: dict[str, dict], trends: dict[str, dict], hot_groups: set[str]) -> None:
@@ -243,6 +278,7 @@ class Engine:
                                            "last_reason": "", "checks": 0})
         m["checks"] += 1
         m["last_reason"] = why
+        m["need"] = max(cfg.get("min_pace", 0.0), self.bias_floor.get(sym) or 0.0)
         if pace is not None and (m["best_pace"] is None or pace > m["best_pace"]):
             m["best_pace"] = pace
         if ok and not m["traded_ok"]:
@@ -263,9 +299,11 @@ class Engine:
             if m is None:
                 out[sym] = {"status": "not checked", "reason": "no bars reached the entry check"}
             elif m["traded_ok"]:
-                out[sym] = {"status": "active", "from": m["first_ok"], "best_pace": m["best_pace"]}
+                out[sym] = {"status": "active", "from": m["first_ok"], "best_pace": m["best_pace"],
+                            "need": m.get("need"), "checks": m["checks"]}
             else:
-                out[sym] = {"status": "sat out", "reason": m["last_reason"], "best_pace": m["best_pace"]}
+                out[sym] = {"status": "sat out", "reason": m["last_reason"], "best_pace": m["best_pace"],
+                            "need": m.get("need"), "checks": m["checks"]}
         return out
 
     def _manage_open_trade(self, trade: OpenTrade, bar: Bar, ctx: BarContext, end_t) -> list[Action]:
@@ -273,33 +311,66 @@ class Engine:
             return [ExitAction(trade.symbol, "flat by the close")]
         strat = self._strategy(trade)
         if strat is not None and not strat.setup_valid(trade, ctx):
+            self.exit_context[trade.symbol] = {
+                "why": f"{trade.strategy} says the setup is gone", "bar_close": bar.close,
+                "atr": round(ctx.atr, 4) if ctx.atr else ctx.atr,
+                "vwap": round(ctx.vwap, 4) if ctx.vwap else None, "at": (bar.ts + self.bar).isoformat()}
             return [ExitAction(trade.symbol, "setup no longer valid")]
+        old_stop, was_locked = trade.stop_price, trade.locked_in
         new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, self.exits_for(trade.symbol), ctx.day_bars)
         if new_stop is not None:
             trade.stop_price = new_stop
+            moves = getattr(trade, "stop_moves", None)
+            if moves is not None:
+                rule = "trailing" if was_locked else ("breakeven / gain locked" if trade.locked_in else "trail")
+                moves.append({"at": (bar.ts + self.bar).isoformat(), "from": old_stop, "to": new_stop,
+                              "price": bar.close, "best_price": trade.peak_price,
+                              "atr": round(ctx.atr, 4) if ctx.atr else ctx.atr, "rule": rule})
             return [MoveStopAction(trade.symbol, new_stop, "breakeven / trail")]
         return []
 
-    def _size_signal(self, sig, price: float, ts: datetime, atr: float, equity: float) -> EnterAction | None:
-        est_entry = price + sig.side.sign * costs_for(sig.symbol).half_spread
+    def _size_signal(self, sig, price: float, ts: datetime, atr: float, equity: float,
+                     inputs: dict | None = None) -> EnterAction | None:
+        half = costs_for(sig.symbol).half_spread
+        est_entry = price + sig.side.sign * half
         dist = abs(est_entry - sig.stop_price)
         wrong_side = (sig.stop_price >= est_entry) if sig.side is Side.LONG else (sig.stop_price <= est_entry)
         if wrong_side:
-            return self._reject(sig, ts, "stop is on the wrong side of the entry")
+            return self._reject(sig, ts, "stop is on the wrong side of the entry", inputs)
         if dist < self.account["min_stop_atr"] * atr:
-            return self._reject(sig, ts, f"stop {dist:.3f} tighter than {self.account['min_stop_atr']} ATR")
+            return self._reject(sig, ts, f"stop {dist:.3f} tighter than {self.account['min_stop_atr']} ATR", inputs)
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
                               self.risk_for(sig.symbol), self.account["max_notional_per_trade"])
         if qty <= 0:
-            return self._reject(sig, ts, "size rounds to zero shares")
+            return self._reject(sig, ts, "size rounds to zero shares", inputs)
         new_risk = risk_usd(sig.symbol, est_entry, sig.stop_price, qty)
-        ok, why = self.guard.can_open(equity, self.open_risk_usd(), new_risk)
+        open_risk = self.open_risk_usd()
+        ok, why = self.guard.can_open(equity, open_risk, new_risk)
         if not ok:
-            return self._reject(sig, ts, why)
+            return self._reject(sig, ts, why, inputs)
+        self.entry_context[sig.symbol] = {
+            **(inputs or {}),
+            "signal": sig.reason, "strategy": sig.strategy, "side": sig.side.value,
+            "quality": sig.quality, "signal_at": ts.isoformat(),
+            "sizing": {"price": price, "est_entry": round(est_entry, 4), "half_spread": half,
+                       "stop": sig.stop_price, "stop_distance": round(dist, 4),
+                       "stop_atr": round(dist / atr, 2) if atr else None, "qty": qty,
+                       "risk_usd": round(new_risk, 2), "risk_budget_usd": self.risk_for(sig.symbol),
+                       "notional": round(qty * est_entry, 2),
+                       "max_notional": self.account["max_notional_per_trade"],
+                       "open_risk_before_usd": round(open_risk, 2),
+                       "spread_round_trip_usd": round(2 * half * qty, 2)},
+        }
         return EnterAction(sig.symbol, sig.side, qty, sig.stop_price, sig.strategy, sig.reason)
 
-    def _reject(self, sig, ts: datetime, why: str) -> None:
-        self.rejections.append({"ts": ts.isoformat(), "symbol": sig.symbol, "strategy": sig.strategy, "why": why})
+    def _reject(self, sig, ts: datetime, why: str, inputs: dict | None = None) -> None:
+        rec = {"ts": ts.isoformat(), "symbol": sig.symbol, "strategy": sig.strategy, "why": why,
+               "side": sig.side.value, "signal": sig.reason}
+        if inputs:
+            rec["inputs"] = {k: inputs.get(k) for k in ("atr", "movement", "trend", "regime", "morning_bias",
+                                                        "day_pnl_pct", "trades_today", "open_positions")}
+            rec["inputs"]["price"] = (inputs.get("bar") or {}).get("close")
+        self.rejections.append(rec)
         return None
 
     # -- signals from outside (TradingView alerts) ----------------------------------------------
@@ -351,7 +422,9 @@ class Engine:
         sig = Signal(symbol, side, round(stop, 4), f"{strategy}: {reason}", strategy)
         before = len(self.rejections)
         self.last_price[symbol] = price
-        action = self._size_signal(sig, price, ts, atr, equity)
+        last = self.day_bars[symbol][-1] if self.day_bars.get(symbol) else Bar(ts, symbol, price, price, price, price)
+        inputs = {**self.inputs_for(symbol, last, atr, equity), "source": "TradingView alert"}
+        action = self._size_signal(sig, price, ts, atr, equity, inputs)
         if action is None:
             return None, self.rejections[before]["why"] if len(self.rejections) > before else "not sized"
         self.pending[symbol] = action
@@ -373,6 +446,11 @@ class Engine:
             stop_price=action.stop_price, initial_stop=action.stop_price,
             strategy=action.strategy, reason=action.reason, peak_price=price, entry_costs=fees,
         )
+        ctx = getattr(self, "entry_context", {}).pop(symbol, {})
+        if ctx:
+            ctx["fill"] = {"price": price, "qty": qty, "at": ts.isoformat(),
+                           "vs_estimate": round((price - ctx["sizing"]["est_entry"]) * side.sign, 4)}
+        trade.context = ctx
         self.open_trades[symbol] = trade
         self.trades_today += 1
         strat = self._strategy(trade)
@@ -382,6 +460,7 @@ class Engine:
 
     def on_entry_cancelled(self, symbol: str) -> None:
         self.pending.pop(symbol, None)
+        getattr(self, "entry_context", {}).pop(symbol, None)
 
     def on_exit_fill(self, symbol: str, price: float, ts: datetime, reason: str) -> ClosedTrade:
         t = self.open_trades.pop(symbol)
@@ -399,5 +478,15 @@ class Engine:
             spread_cost=round(2 * half * t.qty, 2), net_pnl=round(gross - fees, 2),
             initial_risk_usd=round(initial_risk, 2), tags={"locked_in": t.locked_in},
         )
+        best = (t.peak_price - t.entry_price) * t.qty * t.side.sign
+        closed.decision = {
+            "entry": getattr(t, "context", {}) or {},
+            "stop_moves": (getattr(t, "stop_moves", []) or [])[-20:],
+            "exit": {"reason": reason, "price": round(price, 4), "at": ts.isoformat(),
+                     "initial_stop": t.initial_stop, "final_stop": t.stop_price, "best_price": t.peak_price,
+                     "best_unrealized_usd": round(best, 2), "gain_locked": t.locked_in,
+                     "r_multiple": round(closed.net_pnl / initial_risk, 2) if initial_risk else None,
+                     **(getattr(self, "exit_context", {}).pop(symbol, {}) or {})},
+        }
         self.closed.append(closed)
         return closed

@@ -45,7 +45,7 @@ def _repo(tmp_path, days=12, live=True):
 
 def _analysis():
     return {"groups": [{"group": "commodities", "observations": "o", "concerns": "c"}],
-            "account_observations": "a", "lessons": ["keep it simple"]}
+            "account_observations": "a", "lessons": ["keep it simple"], "trade_reviews": []}
 
 
 def _proposal(facts, path, value, scope, metric_key=None, value_override=None):

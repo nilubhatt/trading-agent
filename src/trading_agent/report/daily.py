@@ -13,6 +13,7 @@ import os
 
 from ..backtest.data import csv_to_bars
 from ..storage import FileStore
+from . import decisions
 from ..universe import BENCHMARK_CAPITAL_USD, GROUPS
 
 MONTHLY_TARGET = (10_000, 15_000)  # stretch target agreed with Nil; a guide, not a promise
@@ -65,24 +66,17 @@ def build(files: FileStore, day: str) -> dict:
     from .. import premarket
     lines += ["", "Morning market bias (an input only; it never trades):", *premarket.report_lines(files, day)]
     from .. import shadow_overnight
-    lines += ["", "Intraday vs overnight hold, side by side (your pick: test both; overnight is a shadow, no orders):", *shadow_overnight.report_lines(files, day)]
+    lines += ["", "Intraday vs overnight hold, side by side (your pick: test both; overnight is a shadow, no orders):",
+              *shadow_overnight.report_lines(files, day), *decisions.conviction_lines(files, day)]
     movement = json.loads(files.read(f"data/movement/{day}.json") or "null")
     if movement:
-        sat = {k: v for k, v in movement.items() if v.get("status") != "active"}
-        lines += ["", "Market movement (we only trade when an ETF is moving enough):"]
-        if not sat:
-            lines.append("- All ETFs were moving enough to trade.")
-        elif len(sat) == len(movement):
-            lines.append("- Sat out: market too quiet. No ETF moved enough to trade today. That is fine; "
-                         "we don't need to trade every day.")
-        for sym, m in sorted(sat.items()):
-            lines.append(f"- {sym} sat out: {m.get('reason', 'market too quiet')}.")
-    lines += ["", "Trades:"]
-    if not trades:
-        lines.append("- none")
-    for t in trades:
-        lines.append(f"- {t['entry_ts'][11:16]} UTC {t['side']} {t['qty']} {t['symbol']}: "
-                     f"${t['net_pnl']:,.2f} ({t['exit_reason']})")
+        lines += ["", "Market movement, measured against the sit-out threshold (we only trade when an ETF is moving enough):",
+                  *decisions.movement_lines(movement)]
+    reviews = {r.get("trade"): r for r in (outcome or {}).get("trade_reviews") or []}
+    lines += ["", "Trades, with the data behind each decision and the review's verdict:",
+              *decisions.trade_lines(trades, reviews, day)]
+    lines += ["", "Signals not taken (blocked by a filter, the sizing check or the risk gate):",
+              *decisions.not_taken_lines(files, day)]
     try:
         from .. import tradingview
         tv = tradingview.day_records(files, day)
@@ -94,18 +88,7 @@ def build(files: FileStore, day: str) -> dict:
             counts[r.get("status", "?")] = counts.get(r.get("status", "?"), 0) + 1
         lines += ["", f"TradingView alerts: {len(tv)} received (" +
                   ", ".join(f"{n} {k}" for k, n in sorted(counts.items())) + "). Details in the journal."]
-    lines += ["", "Tonight's review (agents propose, plain-code checks decide):"]
-    if outcome is None:
-        lines.append("- not run yet")
-    else:
-        results = outcome.get("results", [])
-        if not results:
-            lines.append(f"- {outcome.get('status', 'no proposals')}.")
-        for r in results:
-            lines.append(f"- {r['scope']}: {r['path']} -> {r['proposed']}: {r.get('status', '?')} "
-                         f"({r.get('stage', '')}: {r.get('reason', '')}).")
-        if outcome.get("accepted"):
-            lines.append(f"- Live from the next session as settings v{outcome.get('params_version')}.")
+    lines += ["", "Tonight's review (agents propose, plain-code checks decide):", *decisions.review_lines(outcome)]
     lines += ["", "Discipline:"]
     try:
         from ..review import discipline
