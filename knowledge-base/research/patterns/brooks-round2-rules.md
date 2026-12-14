@@ -31,3 +31,11 @@ Round 4 (Dec 14 evening, before any result):
 | Q60 | B60 fade inside a climax pair's range | s, f (target the middle), r (2R) | climax pair = two bars in a row, each >= 2x the 20-bar average range, opposite directions; first pair of the day only; one trade |
 | Q55 | B55 afternoon trend resumption | s, f (hold to 15:55), r (2R) | order placed after bar 54, live bars 55-66; B55b (failed break first) left for later |
 | Q90 | B90 second entry after a new 20-bar low/high | s, f (1x risk, at least 10 cents), r (2R) | S2 within 10 bars of S1; stop past the lowest low since the new low; earliest chain of the day |
+
+Round 5 (Dec 14 night, before any result; written while the climax-range fade Q60 waits on its 1-minute re-check):
+
+| Id | Rules page | Forms | Choices made here (Ours) |
+|---|---|---|---|
+| Q61 | B61 fade the late climax bar at its close | s, f (target its open), r (1x risk, at least 10 cents) | late = range >= 2x the average, body >= 60% of the range, the 30-bar extreme, after a 20-bar move its way >= 2x the average range; entry = next bar's open; stop = close plus body; first one of the day |
+| Q53 | B53 two-bar reversal at a 12-bar extreme | s, f (2R), r (1R) | B within 0.75-1.33x A's range, closing past A's midpoint; entry past both bars if B overlaps >= 75% of A, else past B; F43 skip not applied |
+| Q65 | B65 reversal by close after a tight channel | s, f (2R), r (1R) | tight channel = 10 bars, net >= 2x the average range, >= 7 higher lows (lower highs), ending 1-3 bars before the reversal; 3 reversal bars each closing in the far third, bodies not shrinking; entry = next bar's open; stop past the channel's extreme |

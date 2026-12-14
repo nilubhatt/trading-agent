@@ -461,6 +461,103 @@ def _target(kind: str, side: int, entry: float, stop: float, val):
     raise ValueError(kind)
 
 
+# -- round 5 (Dec 14, written before testing): B61 late climax bar, B53 two-bar reversal, B65 reversal
+#    by close after a tight channel. "At the close" entries use a trigger the next bar always meets, so
+#    the fill is the next bar's open.
+AT_OPEN = {1: 0.0, -1: 1e9}
+
+
+def q61(d: Day, kind: str):
+    """B61: a late climax bar: range >= 2x the average, body >= 60% of the range, the highest high
+    (lowest low) of the last 30 bars, after a 20-bar move its way of >= 2x the average range. Enter
+    against it at its close (next bar's open); stop at its close plus its body; target its open
+    (open) or 1x risk (1r)."""
+    c = _ctx(d)
+    for i in range(max(c.t0, 30), len(c.b) - 1):
+        if not c.ok_signal(i):
+            break
+        x, r = c.b[i], c.r20[i - 1]
+        rng, body = x.high - x.low, x.close - x.open
+        if rng < 2 * r or abs(body) < 0.6 * rng:
+            continue
+        up = body > 0
+        run = c.b[i - 1].close - c.b[i - 20].close
+        if up and run >= 2 * r and x.high >= max(c.H[i - 29:i + 1]):
+            return [(Sig(i - c.t0, -1, AT_OPEN[-1], x.close + abs(body), 1), kind, x.open)]
+        if not up and -run >= 2 * r and x.low <= min(c.L[i - 29:i + 1]):
+            return [(Sig(i - c.t0, 1, AT_OPEN[1], x.close - abs(body), 1), kind, x.open)]
+    return []
+
+
+def q53(d: Day, kind: str):
+    """B53: bar A a good trend bar at the lowest low (highest high) of the last 12 bars; bar B the next
+    bar, a good trend bar the other way, range 0.75-1.33x A, closing past A's midpoint. Stop entry past
+    both bars if B overlaps >= 75% of A, else past B; stop past the pair; 2x (2r) or 1x (1r)."""
+    c = _ctx(d)
+    for i in range(max(c.t0 + 1, 12), len(c.b) - 1):
+        if not c.ok_signal(i):
+            break
+        a, b = c.b[i - 1], c.b[i]
+        ra, rb = a.high - a.low, b.high - b.low
+        if ra <= 0 or not 0.75 * ra <= rb <= 1.33 * ra:
+            continue
+        mid = (a.high + a.low) / 2
+        over = (min(a.high, b.high) - max(a.low, b.low)) / ra
+        for side in (1, -1):
+            if c.good[i - 1] != -side or c.good[i] != side or (b.close - mid) * side <= 0:
+                continue
+            if side > 0 and a.low > min(c.L[i - 12:i]):
+                continue
+            if side < 0 and a.high < max(c.H[i - 12:i]):
+                continue
+            if side > 0:
+                trig = (max(a.high, b.high) if over >= 0.75 else b.high) + TICK
+                stop = min(a.low, b.low) - TICK
+            else:
+                trig = (min(a.low, b.low) if over >= 0.75 else b.low) - TICK
+                stop = max(a.high, b.high) + TICK
+            return [(Sig(i - c.t0, side, trig, stop, 1), kind, None)]
+    return []
+
+
+def q65(d: Day, kind: str):
+    """B65: a tight channel (10 bars, net move >= 2x the average range, at least 7 bars with a higher
+    low, or lower high) ending within the last 3 bars; then 3 bars in a row the other way, each closing
+    in its far third with a body at least the prior's. Enter at the third close (next bar's open); stop
+    past the channel's extreme; 2x (2r) or 1x (1r)."""
+    c = _ctx(d)
+    for i in range(max(c.t0 + 2, 16), len(c.b) - 1):
+        if not c.ok_signal(i):
+            break
+        bars = c.b[i - 2:i + 1]
+        for side in (1, -1):   # side = the trade's way (against the channel)
+            ok = True
+            last = 0.0
+            for x in bars:
+                rng, body = x.high - x.low, (x.close - x.open) * side
+                if rng <= 0:
+                    ok = False
+                    break
+                far = (x.close - x.low) / rng if side > 0 else (x.high - x.close) / rng
+                if body <= 0 or far < 2 / 3 or body < last:
+                    ok = False
+                    break
+                last = body
+            if not ok:
+                continue
+            for e in range(i - 5, i - 2):   # the channel ends 1-3 bars before the first reversal bar
+                if e - 9 < 0:
+                    continue
+                ch = c.b[e - 9:e + 1]
+                net = (ch[-1].close - ch[0].open) * -side
+                steps = sum(1 for k in range(1, 10) if ((ch[k].low > ch[k - 1].low) if side < 0
+                                                         else (ch[k].high < ch[k - 1].high)))
+                if net >= 2 * c.r20[e] and steps >= 7:
+                    stop = (max(c.H[e - 9:i + 1]) + TICK) if side < 0 else (min(c.L[e - 9:i + 1]) - TICK)
+                    return [(Sig(i - c.t0, side, AT_OPEN[side], stop, 1), kind, None)]
+    return []
+
+
 # -- 1-minute re-check (Dec 14): the climax-range fade's trades last 3-4 minutes, so which of entry,
 #    stop and target came first inside a 5-minute bar decides the result. With MINUTE["on"] and a
 #    day's 1-minute bars attached (scalp.attach_minutes), full forms replay each trade minute by
@@ -580,5 +677,15 @@ RULES = {
     "Q90s": ("Second entry after a new 20-bar low (high): with the reversal; hold to 15:55", scan(lambda d: q90(d, "1r"))),
     "Q90f": ("Second entry after a new 20-bar low: stop entry, stop past the lowest low, target 1x risk", full(lambda d: q90(d, "1r"))),
     "Q90r": ("Second entry after a new 20-bar low: stop entry, stop past the lowest low, 2x target", full(lambda d: q90(d, "2r"))),
+    # round 5 (Dec 14): B61, B53, B65
+    "Q61s": ("Late climax bar (biggest in a 30-bar run): fade it at its close; hold to 15:55", scan(lambda d: q61(d, "open"))),
+    "Q61f": ("Late climax bar fade: enter at its close, stop at close plus body, target its open", full(lambda d: q61(d, "open"))),
+    "Q61r": ("Late climax bar fade: enter at its close, stop at close plus body, 1x target", full(lambda d: q61(d, "1r"))),
+    "Q53s": ("Two-bar reversal at a 12-bar extreme: the reversal's way; hold to 15:55", scan(lambda d: q53(d, "2r"))),
+    "Q53f": ("Two-bar reversal at a 12-bar extreme: stop entry past the pair, stop past the pair, 2x target", full(lambda d: q53(d, "2r"))),
+    "Q53r": ("Two-bar reversal at a 12-bar extreme: stop entry past the pair, stop past the pair, 1x target", full(lambda d: q53(d, "1r"))),
+    "Q65s": ("Tight channel then 3 growing bars the other way: that way at the third close; hold to 15:55", scan(lambda d: q65(d, "2r"))),
+    "Q65f": ("Reversal by close after a tight channel: enter at the third close, stop past the channel, 2x target", full(lambda d: q65(d, "2r"))),
+    "Q65r": ("Reversal by close after a tight channel: enter at the third close, stop past the channel, 1x target", full(lambda d: q65(d, "1r"))),
 }
 FULL = {k for k in RULES if not k.endswith("s")}
