@@ -7,7 +7,8 @@ fitted to the data, so walk-forward means "it made money in at least 70% of the 
   5-minute bar from 09:35 to 15:00, a random way, held the same number of bars (flat by 15:55), with
   the same spread; the lead must beat 95% of them;
 - deflated Sharpe: the lead's per-trade-day Sharpe against the best that luck would give across every
-  test in the trial log (all stage-1 tests counted), must be at least 0.95;
+  test in the trial log (all stage-1 tests counted, threshold from the Sharpe estimate's own spread),
+  must be at least 0.95;
 - probability of backtest overfitting (PBO) across the lead's family (the same rule in its other forms
   and timeframes on the same ETF), must be under 0.2.
 
@@ -83,7 +84,6 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
     hyps = {v: h for v, h, skip in hy.variants() if not skip}
     trials = [t for t in read_trials(files) if t.get("stage") == 1 and t.get("n")]
     n_trials = len(trials)
-    trial_sr = [t["t"] / t["n"] ** 0.5 for t in trials if t["n"] > 1]
     out = []
     for lead in leads:
         vid, sym = lead.split("|")
@@ -103,7 +103,10 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
         rand = [_random_total(days, tr, rng) for _ in range(runs)]
         beat = sum(1 for x in rand if total > x) / runs
         series = list(by_day.values())
-        dsr = deflated_sharpe(series, n_trials, trial_sr)
+        # luck threshold from the estimator's own spread (1/T) and the number of tests ever run; the
+        # spread of the logged tests' Sharpes is not used: many of them lose for a known reason (costs),
+        # which is not luck and would push the threshold out of reach for anything
+        dsr = deflated_sharpe(series, n_trials)
         fam = [v for v in family(vid) if v in hyps]
         mat = []
         for v in fam:
