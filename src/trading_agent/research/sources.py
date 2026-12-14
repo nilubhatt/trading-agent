@@ -22,6 +22,7 @@ import json
 import os
 import re
 import time
+import urllib.parse
 import urllib.request
 import zipfile
 from datetime import datetime, timezone
@@ -230,10 +231,64 @@ def check_fomc() -> dict:
     return out
 
 
+# -- GDELT news attention (free, public) ------------------------------------------------------------
+# Daily count of worldwide online news articles matching each theme, from the GDELT DOC 2.0 API
+# (coverage starts January 2017). A day's count is complete at the end of that UTC day (7-8 PM New
+# York), so a session may use counts up to the day before it: this is how news build-ups over days are
+# tracked (Nil, Dec 14). Themes were written before looking at any result.
+GDELT_URL = ("https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=timelinevolraw&format=json"
+             "&timelinesmooth=0&startdatetime={a}000000&enddatetime={b}235959")
+GDELT_THEMES = {
+    "iran": '(iran OR iranian) (missile OR strike OR attack OR sanctions)',
+    "russia_ukraine": '(ukraine OR russia) (invasion OR troops OR attack)',
+    "oil_opec": '(opec OR "oil prices" OR "crude oil")',
+    "natgas": '"natural gas" (prices OR storage OR lng OR pipeline)',
+    "fed_rates": '"federal reserve" (rates OR "rate hike" OR "rate cut")',
+    "bank_stress": '(bank OR banks) (collapse OR failure OR crisis OR bailout)',
+    "gold": '("gold prices" OR "price of gold")',
+    "chips": '(semiconductor OR chipmaker OR chips) (export OR ban OR shortage OR tariff)',
+    "outbreak": '(pandemic OR outbreak OR coronavirus OR covid)',
+    "trade_war": '(tariff OR tariffs OR "trade war")',
+}
+
+
+def gdelt_rows(js: dict) -> dict[str, dict]:
+    """{YYYY-MM-DD: {"n": matching articles, "all": all articles monitored}} from one API reply."""
+    out = {}
+    for series in js.get("timeline", []):
+        for pt in series.get("data", []):
+            d = pt.get("date", "")
+            if len(d) >= 8:
+                day = f"{d[:4]}-{d[4:6]}-{d[6:8]}"
+                out[day] = {"n": int(pt.get("value", 0) or 0), "all": int(pt.get("norm", 0) or 0)}
+    return out
+
+
+def fetch_gdelt(first_year: int = 2017, last_year: int | None = None, get=None) -> dict:
+    get = get or _get
+    last_year = last_year or datetime.now(timezone.utc).year
+    daily: dict[str, dict] = {}
+    errors = []
+    for name, q in GDELT_THEMES.items():
+        rows: dict[str, dict] = {}
+        for y in range(first_year, last_year + 1):
+            for a, b in ((f"{y}0101", f"{y}0630"), (f"{y}0701", f"{y}1231")):
+                url = GDELT_URL.format(q=urllib.parse.quote(q), a=a, b=b)
+                try:
+                    rows.update(gdelt_rows(json.loads(get(url, pause=6.0))))
+                except Exception as e:  # noqa: BLE001 - one window missing is reported, not fatal
+                    errors.append(f"{name} {a}: {str(e)[:120]}")
+        daily[name] = dict(sorted(rows.items()))
+    return {"source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)", "fetched_at": _now(),
+            "themes": GDELT_THEMES, "usable_from": "the session after each UTC day", "daily": daily,
+            "errors": errors}
+
+
 def fetch_all(files, only: list[str] | None = None) -> dict:
     """Run each fetcher, write its file, return a summary for the log."""
     jobs = {"bls-releases.json": fetch_bls, "earnings-8k.json": fetch_earnings,
-            "insider-purchases.json": fetch_insider, "fomc-check.json": check_fomc}
+            "insider-purchases.json": fetch_insider, "fomc-check.json": check_fomc,
+            "news-attention.json": fetch_gdelt}
     summary = {}
     for name, fn in jobs.items():
         if only and name.split(".")[0] not in only:
