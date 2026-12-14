@@ -21,9 +21,15 @@ which re-checks the hard limits in plain code before anything reaches a broker.
 
 from __future__ import annotations
 
+import functools
+import json
+from dataclasses import asdict, is_dataclass
 from datetime import datetime, timedelta
+from enum import Enum
 
+from . import features as features_mod
 from . import guardrails
+from . import rulebook as rulebook_mod
 from .clock import et_time, minutes_since_open, parse_hhmm, session_day
 from .guardrails import RiskGuard
 from .indicators import RollingATR, SessionVWAP
@@ -35,7 +41,44 @@ from . import sit_out
 from .strategies import BarContext, registry
 from .params import resolve
 from .trade_manager import update_stop
-from .universe import UNIVERSE, costs_for, sell_fees
+from .universe import UNIVERSE, costs_for, group_of, sell_fees
+
+
+def _plain(o):
+    if is_dataclass(o) and not isinstance(o, type):
+        return asdict(o)
+    if isinstance(o, Enum):
+        return o.value
+    if isinstance(o, datetime):
+        return o.isoformat()
+    return str(o)
+
+
+def normalize(out) -> str:
+    """A stable text form of an engine call's result, for the replay check."""
+    return json.dumps(out, default=_plain, sort_keys=True)
+
+
+def _journaled(fn):
+    """Record the call's inputs and result when the engine's journal is on (live sessions), so the
+    replay check can feed the same inputs to the start-of-day engine and compare every result.
+    Nested calls (one journaled method calling another) are recorded once, at the outside."""
+    name = fn.__name__
+
+    @functools.wraps(fn)
+    def wrapper(self, *args, **kwargs):
+        j = getattr(self, "journal", None)
+        if j is None or getattr(self, "_depth", 0):
+            return fn(self, *args, **kwargs)
+        self._depth = 1
+        try:
+            out = fn(self, *args, **kwargs)
+        finally:
+            self._depth = 0
+        j.append({"m": name, "a": args, "k": kwargs, "o": normalize(out)})
+        return out
+
+    return wrapper
 
 
 class Engine:
@@ -45,7 +88,8 @@ class Engine:
     instruments (used to backtest one group at a time)."""
 
     def __init__(self, params: dict, guard: RiskGuard, bar_minutes: int = 5,
-                 symbols: list[str] | tuple[str, ...] | None = None):
+                 symbols: list[str] | tuple[str, ...] | None = None, rulebook: dict | None = None,
+                 record_decisions: bool = False):
         self.params = params
         self.account = params["account"]
         self.guard = guard
@@ -92,6 +136,21 @@ class Engine:
         self.day: str | None = None
         self.trades_today = 0
 
+        # Rule tables (rulebook.py): which strategies may trade, decided by a signed table lookup.
+        # The built-in default allows every enabled strategy at full size (unchanged behavior).
+        rb = rulebook if rulebook is not None else rulebook_mod.default_rulebook(params)
+        rulebook_mod.validate(rb, params)
+        self.rulebook = rb
+        self.rulebook_hash = rulebook_mod.digest(rb)
+        self.group = {s: group_of(s) for s in self.symbols}
+        # Decision log: one record per ETF per bar (features, rule, versions, signals, actions).
+        self.record_decisions = record_decisions
+        self.decisions: list[dict] = []
+        self.tick_now: datetime | None = None  # set by the live runner each tick, to measure lag
+        # Input journal for the replay check (None = off; the live runner turns it on).
+        self.journal: list[dict] | None = None
+        self._depth = 0
+
     def exits_for(self, symbol: str) -> dict:
         """Exit settings for one symbol, plus the account risk budget the trail rules use."""
         return {**self.settings[symbol]["exits"], "risk_per_trade_usd": self.settings[symbol]["risk_per_trade_usd"]}
@@ -100,6 +159,7 @@ class Engine:
         return self.settings[symbol]["risk_per_trade_usd"]
 
     # -- day lifecycle -------------------------------------------------------------------------
+    @_journaled
     def start_day(self, day: str, equity: float) -> None:
         self.day = day
         self.trades_today = 0
@@ -128,6 +188,7 @@ class Engine:
     def open_risk_usd(self) -> float:
         return self.open_trade_risk_usd() + sum(self.risk_for(s) for s in self.pending)
 
+    @_journaled
     def check_guard(self, equity: float, ts: datetime) -> list[Action]:
         """Call once per timestamp with the marked account value. Flattens everything on a breach."""
         self.last_equity = equity
@@ -135,12 +196,27 @@ class Engine:
             return self.flatten_all(self.guard.state.halt_reason or self.guard.state.day_halt_reason)
         return []
 
+    @_journaled
     def flatten_all(self, reason: str) -> list[Action]:
         self.pending.clear()
         return [ExitAction(sym, reason) for sym in list(self.open_trades)]
 
     # -- main entry point ------------------------------------------------------------------------
+    @_journaled
     def on_bar(self, bar: Bar, equity: float) -> list[Action]:
+        rec: dict | None = {} if getattr(self, "record_decisions", False) else None
+        actions = self._on_bar(bar, equity, rec)
+        if rec:
+            rec["act"] = [_action_text(a) for a in actions]
+            self.decisions.append(rec)
+        return actions
+
+    def _features(self, sym: str, bar: Bar, atr, equity: float, cache: dict) -> dict:
+        if "f" not in cache:
+            cache["f"] = features_mod.snapshot(self, sym, bar, atr, equity)
+        return cache["f"]
+
+    def _on_bar(self, bar: Bar, equity: float, rec: dict | None) -> list[Action]:
         sym = bar.symbol
         self.last_equity = equity
         if sym not in self.strategies:
@@ -171,6 +247,24 @@ class Engine:
         )
         if entries_allowed:
             entries_allowed = self._moving_enough(sym, bar_end)
+        cache: dict = {}
+        decision = None
+        rb = getattr(self, "rulebook", None)
+        if trade is None and rb is not None:
+            decision = rulebook_mod.evaluate(rb, self.group[sym],
+                                             lambda: self._features(sym, bar, atr, equity, cache))
+            if entries_allowed and decision.block:
+                entries_allowed = False
+        if rec is not None:
+            f = self._features(sym, bar, atr, equity, cache)
+            rec.update({"t": bar_end.isoformat(), "s": sym, "rb": self.rulebook_hash,
+                        "rbv": self.rulebook.get("version"), "pv": self.params.get("version"),
+                        "fsv": rulebook_mod.FEATURE_SET_VERSION, "fh": features_mod.digest(f), "f": f,
+                        "open": trade is not None, "row": decision.row_id if decision else None,
+                        "rule": decision.reason if decision else "managing open trade",
+                        "size": decision.size_mult if decision else None,
+                        "shadow": decision.shadow_rows if decision else [], "ok": entries_allowed,
+                        "lag_s": round((self.tick_now - bar_end).total_seconds(), 1) if self.tick_now else None})
         ctx = BarContext(
             symbol=sym, bar=bar, day_bars=self.day_bars[sym], atr=atr,
             vwap=self.vwap[sym].value, minutes_since_open=minutes_since_open(bar.ts),
@@ -178,6 +272,8 @@ class Engine:
         )
 
         signals = [s.on_bar(ctx) for s in self.strategies[sym]]
+        if rec is not None:
+            rec["sig"] = [f"{g.strategy}:{g.side.value}" for g in signals if g is not None]
 
         if trade is not None:
             return self._manage_open_trade(trade, bar, ctx, end_t)
@@ -189,6 +285,9 @@ class Engine:
             if sig is None:
                 continue
             inputs = inputs or self.inputs_for(sym, bar, atr, equity)
+            if decision is not None and not decision.allows(sig.strategy):
+                self._reject(sig, bar.ts, f"{decision.reason} does not allow {sig.strategy}", inputs)
+                continue
             off = self._wrong_regime(sym, sig.strategy)
             if off:
                 self._reject(sig, bar.ts, off, inputs)
@@ -200,7 +299,12 @@ class Engine:
             if against:
                 self._reject(sig, bar.ts, against, inputs)
                 continue
-            action = self._size_signal(sig, bar.close, bar.ts, atr, equity, inputs)
+            if decision is not None and (decision.size_mult != 1.0 or decision.row_id != "default"):
+                inputs = {**inputs, "rule": {"row": decision.row_id, "size_mult": decision.size_mult,
+                                             "rulebook": self.rulebook_hash,
+                                             "rulebook_version": self.rulebook.get("version")}}
+            mult = decision.size_mult if decision is not None else 1.0
+            action = self._size_signal(sig, bar.close, bar.ts, atr, equity, inputs, size_mult=mult)
             if action is not None:
                 self.pending[sym] = action
                 return [action]
@@ -238,6 +342,7 @@ class Engine:
         }
 
     # -- morning bias and multi-day trend (inputs that can only make us pickier) ------------------
+    @_journaled
     def set_morning(self, bias_by_symbol: dict[str, dict], trends: dict[str, dict], hot_groups: set[str]) -> None:
         """Call after ``start_day``. ``hot_groups`` have a high-impact release today."""
         from .universe import group_of
@@ -278,6 +383,7 @@ class Engine:
                                            "last_reason": "", "checks": 0})
         m["checks"] += 1
         m["last_reason"] = why
+        m["pace"], m["ok_now"], m["checked_at"] = pace, ok, now.isoformat()
         m["need"] = max(cfg.get("min_pace", 0.0), self.bias_floor.get(sym) or 0.0)
         if pace is not None and (m["best_pace"] is None or pace > m["best_pace"]):
             m["best_pace"] = pace
@@ -285,6 +391,7 @@ class Engine:
             m["traded_ok"], m["first_ok"] = True, now.isoformat()
         return ok
 
+    @_journaled
     def seed_ranges(self, ranges: dict[str, list[float]]) -> None:
         """Load past sessions' daily ranges (live warm-up). Oldest first."""
         for sym, rs in ranges.items():
@@ -330,7 +437,7 @@ class Engine:
         return []
 
     def _size_signal(self, sig, price: float, ts: datetime, atr: float, equity: float,
-                     inputs: dict | None = None) -> EnterAction | None:
+                     inputs: dict | None = None, size_mult: float = 1.0) -> EnterAction | None:
         half = costs_for(sig.symbol).half_spread
         est_entry = price + sig.side.sign * half
         dist = abs(est_entry - sig.stop_price)
@@ -339,8 +446,11 @@ class Engine:
             return self._reject(sig, ts, "stop is on the wrong side of the entry", inputs)
         if dist < self.account["min_stop_atr"] * atr:
             return self._reject(sig, ts, f"stop {dist:.3f} tighter than {self.account['min_stop_atr']} ATR", inputs)
+        budget = self.risk_for(sig.symbol)
+        if size_mult != 1.0:  # a rule can only scale the budget down (0 < size_mult <= 1)
+            budget = budget * min(1.0, max(size_mult, 0.0))
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
-                              self.risk_for(sig.symbol), self.account["max_notional_per_trade"])
+                              budget, self.account["max_notional_per_trade"])
         if qty <= 0:
             return self._reject(sig, ts, "size rounds to zero shares", inputs)
         new_risk = risk_usd(sig.symbol, est_entry, sig.stop_price, qty)
@@ -355,7 +465,7 @@ class Engine:
             "sizing": {"price": price, "est_entry": round(est_entry, 4), "half_spread": half,
                        "stop": sig.stop_price, "stop_distance": round(dist, 4),
                        "stop_atr": round(dist / atr, 2) if atr else None, "qty": qty,
-                       "risk_usd": round(new_risk, 2), "risk_budget_usd": self.risk_for(sig.symbol),
+                       "risk_usd": round(new_risk, 2), "risk_budget_usd": budget,
                        "notional": round(qty * est_entry, 2),
                        "max_notional": self.account["max_notional_per_trade"],
                        "open_risk_before_usd": round(open_risk, 2),
@@ -374,6 +484,7 @@ class Engine:
         return None
 
     # -- signals from outside (TradingView alerts) ----------------------------------------------
+    @_journaled
     def external_signal(self, symbol: str, side: Side | None, stop: float | None, strategy: str,
                         reason: str, ts: datetime, price: float | None, equity: float) -> tuple[Action | None, str]:
         """Turn an outside signal into an action, under the same rules as a coded strategy.
@@ -437,6 +548,7 @@ class Engine:
         return None
 
     # -- broker callbacks ----------------------------------------------------------------------
+    @_journaled
     def on_entry_fill(self, symbol: str, price: float, qty: int, ts: datetime) -> OpenTrade:
         action = self.pending.pop(symbol)
         side = action.side
@@ -458,10 +570,12 @@ class Engine:
             strat.on_trade_opened(trade)
         return trade
 
+    @_journaled
     def on_entry_cancelled(self, symbol: str) -> None:
         self.pending.pop(symbol, None)
         getattr(self, "entry_context", {}).pop(symbol, None)
 
+    @_journaled
     def on_exit_fill(self, symbol: str, price: float, ts: datetime, reason: str) -> ClosedTrade:
         t = self.open_trades.pop(symbol)
         exit_fees = sell_fees(price, t.qty) if t.side is Side.LONG else 0.0
@@ -490,3 +604,13 @@ class Engine:
         }
         self.closed.append(closed)
         return closed
+
+
+def _action_text(a) -> str:
+    if isinstance(a, EnterAction):
+        return f"enter {a.side.value} {a.qty} stop {a.stop_price} ({a.strategy})"
+    if isinstance(a, MoveStopAction):
+        return f"stop -> {a.stop_price}"
+    if isinstance(a, ExitAction):
+        return f"exit ({a.reason})"
+    return type(a).__name__

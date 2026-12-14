@@ -21,3 +21,7 @@ def get(name: str) -> type:
 
 def all_strategies() -> dict[str, type]:
     return dict(_REGISTRY)
+
+
+def exists(name: str) -> bool:
+    return name in _REGISTRY

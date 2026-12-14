@@ -14,6 +14,7 @@ Fill rules (deliberately conservative)
 from __future__ import annotations
 
 from collections import defaultdict
+import json
 from dataclasses import dataclass, field
 from datetime import datetime
 
@@ -34,6 +35,7 @@ class BacktestResult:
     start_equity: float
     params_version: int
     meta: dict = field(default_factory=dict)
+    decisions: list[dict] = field(default_factory=list)  # one record per ETF per bar, when asked for
 
 
 class SimBroker:
@@ -104,12 +106,14 @@ class SimBroker:
 
 
 def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
-                 bar_minutes: int = 5, symbols: list[str] | None = None) -> BacktestResult:
+                 bar_minutes: int = 5, symbols: list[str] | None = None, rulebook: dict | None = None,
+                 record_decisions: bool = False, on_day_start=None) -> BacktestResult:
     """Replay ``bars`` through the engine. ``symbols`` limits trading to some instruments
     (the nightly review tests a change on its own group only); buy-and-hold prices are still
     recorded for every symbol in the data."""
     guard = RiskGuard.fresh(start_equity)
-    engine = Engine(params, guard, bar_minutes=bar_minutes, symbols=symbols)
+    engine = Engine(params, guard, bar_minutes=bar_minutes, symbols=symbols, rulebook=rulebook,
+                    record_decisions=record_decisions)
     gate = RiskGate(params)
     broker = SimBroker(engine, gate)
 
@@ -145,6 +149,8 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
             last_bars = {}
             prices = {}
             engine.start_day(day, start_equity + realized)
+            if on_day_start is not None:
+                on_day_start(engine, day)
 
         for b in by_ts[ts]:
             if b.symbol in engine.strategies:
@@ -175,4 +181,29 @@ def run_backtest(bars: list[Bar], params: dict, start_equity: float = 100_000.0,
         guard_events=list(guard.state.events), start_equity=start_equity,
         params_version=int(params.get("version", 0)),
         meta={"symbols": engine.symbols, "blocked": engine.blocked},
+        decisions=list(engine.decisions),
     )
+
+
+class SimSession:
+    """Runs past days the way the live runner runs one: the engine is copied right after the
+    morning setup of the last day and every call into it is journaled, so the replay check can be
+    tested end to end without a broker."""
+
+    @staticmethod
+    def run_day_with_journal(bars: list[Bar], params: dict, rulebook: dict | None = None,
+                             start_equity: float = 100_000.0):
+        import pickle
+        last_day = max(session_day(b.ts) for b in bars)
+        held: dict = {}
+
+        def start(engine, day):
+            if day == last_day:
+                held["snap"] = pickle.dumps(engine)
+                engine.journal = []
+                held["engine"] = engine
+
+        run_backtest(bars, params, start_equity=start_equity, rulebook=rulebook, on_day_start=start)
+        events = held["engine"].journal
+        n_actions = sum(len(json.loads(e["o"]) or []) for e in events if e["m"] in ("on_bar", "check_guard"))
+        return held["snap"], events, n_actions
