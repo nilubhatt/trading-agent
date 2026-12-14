@@ -17,13 +17,13 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | # | Video | Length | Status |
 |---|---|---|---|
 | 1 | Brooks Price Action: Trading Opening Breakouts & Reversals | 1:10:01 | Read ([notes](videos/opening-breakouts-and-reversals.md)) |
-| 2 | Al Brooks Webinar, TradersEXPO Las Vegas: Trading the Open | 47:30 | To read |
+| 2 | Al Brooks Webinar, TradersEXPO Las Vegas: Trading the Open | 47:30 | Read ([notes](videos/trading-the-open-tradersexpo.md)) |
 | 3 | BTC Sample 42A: Trading Climactic Reversals | 13:46 | To read |
 | 4 | Al Brooks: Entering Late in Trends | 46:15 | To read |
 | 5 | Ask Al Brooks: Scalps vs swings for beginner traders | 9:04 | To read |
 | 6 | BTC Sample 12A: Market Cycle | 43:29 | To read |
 | 7 | Al Brooks: Trading Channels (NexusFi) | 2:13:01 | To read |
-| 8 | Scalping during the open, Las Vegas Traders Expo 2014 | 1:02:18 | To read |
+| 8 | Scalping during the open, Las Vegas Traders Expo 2014 | 1:02:18 | Read ([notes](videos/scalping-during-the-open.md)) |
 | 9 | Al Brooks on Probabilities, Timing, Scaling | 1:36:11 | To read |
 | 10 | Breakout/pullback moving average crossover (Forex Pasha) | 14:19 | Not Al Brooks; skipped |
 | 11 | BTC Sample 37AB: How to Trade | 14:28 | To read |
