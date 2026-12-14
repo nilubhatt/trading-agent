@@ -174,10 +174,10 @@ def test_bh_q():
     assert q == pytest.approx([0.04, 0.05333, 0.05333, 0.5], rel=1e-3)
 
 
-def _planted(n_days=2240, seed=3, edge=0.0006):
+def _planted(n_days=2240, seed=3, edge=0.0006, start="2016-01-04"):
     """SPY bars where the last half hour follows the first half hour's direction (a planted edge)."""
     rng = random.Random(seed)
-    out, d, px = [], date(2016, 1, 4), 200.0
+    out, d, px = [], date.fromisoformat(start), 200.0
     while len({b.ts.date() for b in out}) < n_days:
         if d.weekday() < 5:
             first = None
@@ -213,3 +213,23 @@ def test_planted_edge_is_found_and_noise_is_not(tmp_path):
     assert more["tests_counted"] == res["tests_counted"] + 2000
     assert next(r for r in more["results"] if r["variant"] == "C01b")["q"] >= c01b["q"]
     assert "Chart-only pattern scan" in rs.report(more)
+
+
+def test_event_footprints_run_on_design_years_and_refuse_the_vault():
+    from trading_agent.research import case_studies as cs
+    from trading_agent.research.vault import VaultLocked
+    for e in cs.EVENTS:
+        assert e.public[:4] <= "2024"
+    bars = _planted(n_days=400, edge=0.0, seed=3, start="2023-06-01")
+    res = cs.study(bars)
+    names = {r["event"] for r in res["rows"]}
+    assert "btc_etf" in names and "iran_oct2024" in names
+    oct1 = [r for r in res["rows"] if r["event"] == "iran_oct2024"][0]
+    assert oct1["reaction_day"] == "2024-10-01" and "hour_vol_z" in oct1
+    assert "Each event" in cs.report(res, "x")
+    late = _planted(n_days=30, edge=0.0, seed=3, start="2025-01-02")
+    try:
+        cs.study(late)
+        assert False, "vault should be refused"
+    except VaultLocked:
+        pass

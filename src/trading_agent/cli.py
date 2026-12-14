@@ -268,6 +268,16 @@ def cmd_research(a) -> int:
     syms = a.symbols.split(",") if a.symbols else sorted({s for g in GROUPS.values() for s in g})
     bars = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR))
     print(f"{len(bars)} design bars loaded")
+    if a.action == "cases":
+        from .research import case_studies as cs
+        res = cs.study(bars)
+        stamp = date.today().isoformat()
+        files.write(f"knowledge-base/research/patterns/event-footprints-{stamp}.md", cs.report(res, stamp),
+                    "Event footprints")
+        files.write(f"knowledge-base/research/patterns/event-footprints-{stamp}.json",
+                    _json.dumps(res, indent=0, default=str), "Event footprints")
+        print(cs.report(res, stamp))
+        return 0
     res = rs.scan(bars, files, syms)
     stamp = res["run"][:10]
     files.write(f"knowledge-base/research/patterns/scan-{stamp}.md", rs.report(res), "Pattern scan")
@@ -408,7 +418,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan"])
+    rs_.add_argument("action", choices=["events", "scan", "cases"])
     rs_.add_argument("--root", default=str(REPO))
     rs_.add_argument("--only", help="events: comma-separated sources (bls-releases, earnings-8k, insider-purchases, fomc-check)")
     rs_.add_argument("--symbols", help="scan: comma-separated ETFs (default all eight)")

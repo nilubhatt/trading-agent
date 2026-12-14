@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "events, scan, or both"
+        description: "events, scan, both, or cases (big news events: footprints before the news)"
         type: choice
-        options: [both, events, scan]
+        options: [both, events, scan, cases]
         default: both
 
 permissions:
@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   events:
-    if: github.ref == 'refs/heads/main' && inputs.action != 'scan'
+    if: github.ref == 'refs/heads/main' && (inputs.action == 'both' || inputs.action == 'events')
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -82,12 +82,17 @@ jobs:
           done
           ls history/5min/*/ | head -90
       - name: Scan
+        if: inputs.action != 'cases'
         run: PYTHONPATH=src python -u -m trading_agent research scan --root .
+      - name: Big news events, footprints before the news
+        if: inputs.action == 'cases'
+        run: PYTHONPATH=src python -u -m trading_agent research cases --root .
       - name: Commit the results
         run: |
           git config user.name "trading-agent research"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add knowledge-base/research/patterns/
-          git commit -q -m "Pattern research: stage 1 scan $(date -u +%Y-%m-%d)"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Pattern research: ${{ inputs.action }} $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
           exit 1
