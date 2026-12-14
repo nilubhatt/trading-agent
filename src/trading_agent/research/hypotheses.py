@@ -353,10 +353,21 @@ def _brooks_open() -> list[Hypothesis]:
 BROOKS_OPEN = _brooks_open()
 
 
+def _scalps() -> list[Hypothesis]:
+    from . import scalp as sc
+    return [Hypothesis(f"{rid}_{round(st * 1e4)}", f"{words}; 0.1% target, {sc.stop_label(st)} stop, 5-min bars",
+                       sc.hypothesis_fn(rid, st), "Nil's 0.1% scalping goal (Dec 14)", fixed_dir=True,
+                       macro_variant=False)
+            for rid, (words, _) in sc.RULES.items() for st in sc.STOPS]
+
+
+SCALPS = _scalps()
+
+
 def variants() -> list[tuple[str, Hypothesis, bool]]:
     """(variant id, hypothesis, skip macro days). Each variant on each ETF is one counted test."""
     out = []
-    for h in STAGE1 + BROOKS + BROOKS_OPEN:
+    for h in STAGE1 + BROOKS + BROOKS_OPEN + SCALPS:
         out.append((h.id, h, False))
         if h.macro_variant:
             out.append((h.id + "-nomacro", h, True))

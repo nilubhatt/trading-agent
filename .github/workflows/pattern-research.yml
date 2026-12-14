@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "events, scan, both, cases (big news events: footprints before the news), or open (Al Brooks opening claims, then his opening rules)"
+        description: "events, scan, both, cases (big news events: footprints before the news), open (Al Brooks opening claims, then his opening rules), or scalp (0.1% scalps on SPY, QQQ, IWM)"
         type: choice
-        options: [both, events, scan, cases, open]
+        options: [both, events, scan, cases, open, scalp]
         default: both
       rules:
         description: "Scan only rule ids starting with these prefixes (e.g. B for the Brooks rules); empty = all"
@@ -90,7 +90,7 @@ jobs:
           done
           ls history/5min/*/ | head -90
       - name: Scan
-        if: inputs.action != 'cases' && inputs.action != 'open'
+        if: inputs.action != 'cases' && inputs.action != 'open' && inputs.action != 'scalp'
         env:
           RULES: ${{ inputs.rules }}
           RNAME: ${{ inputs.name }}
@@ -101,6 +101,9 @@ jobs:
       - name: Brooks opening claims, then his opening rules
         if: inputs.action == 'open'
         run: PYTHONPATH=src python -u -m trading_agent research open --root .
+      - name: Scalping 0.1% moves (SPY, QQQ, IWM)
+        if: inputs.action == 'scalp'
+        run: PYTHONPATH=src python -u -m trading_agent research scalp --root .
       - name: Commit the results
         run: |
           git config user.name "trading-agent research"

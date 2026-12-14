@@ -266,6 +266,8 @@ def cmd_research(a) -> int:
     from . import history
     from .universe import GROUPS
     syms = a.symbols.split(",") if a.symbols else sorted({s for g in GROUPS.values() for s in g})
+    if a.action == "scalp" and not a.symbols:
+        syms = ["SPY", "QQQ", "IWM"]
     bars = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR))
     print(f"{len(bars)} design bars loaded")
     if a.action == "cases":
@@ -287,6 +289,16 @@ def cmd_research(a) -> int:
         files.write(f"knowledge-base/research/patterns/brooks-open-facts-{stamp}.md", md, "Brooks open facts")
         print(md)
         a.rules, a.name = "O", "brooks-open"
+    if a.action == "scalp":
+        # Nil's 0.1% scalps: what win rate is needed vs achieved, then the counted tests
+        from .research import scalp as sc
+        from .research.days import build_days
+        stamp = date.today().isoformat()
+        by = {s: v for s, v in build_days(bars).items() if s in syms}
+        md = sc.report(sc.measure(by), stamp)
+        files.write(f"knowledge-base/research/patterns/scalp-facts-{stamp}.md", md, "Scalp facts")
+        print(md)
+        a.rules, a.name = "S", "scalp"
     res = rs.scan(bars, files, syms, only=a.rules or None)
     stamp = res["run"][:10]
     base = f"knowledge-base/research/patterns/scan-{a.name + '-' if a.name else ''}{stamp}"
@@ -427,7 +439,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp"])
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
     rs_.add_argument("--root", default=str(REPO))
