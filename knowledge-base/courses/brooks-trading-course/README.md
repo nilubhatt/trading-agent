@@ -20,8 +20,8 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 2 | Al Brooks Webinar, TradersEXPO Las Vegas: Trading the Open | 47:30 | Read ([notes](videos/trading-the-open-tradersexpo.md)) |
 | 3 | BTC Sample 42A: Trading Climactic Reversals | 13:46 | Read ([notes](videos/climactic-reversals-42a.md)) |
 | 4 | Al Brooks: Entering Late in Trends | 46:15 | To read |
-| 5 | Ask Al Brooks: Scalps vs swings for beginner traders | 9:04 | To read |
-| 6 | BTC Sample 12A: Market Cycle | 43:29 | To read |
+| 5 | Ask Al Brooks: Scalps vs swings for beginner traders | 9:04 | Read ([notes](videos/scalps-vs-swings-for-beginners.md)) |
+| 6 | BTC Sample 12A: Market Cycle | 43:29 | Read ([notes](videos/market-cycle-12a.md)) |
 | 7 | Al Brooks: Trading Channels (NexusFi) | 2:13:01 | To read |
 | 8 | Scalping during the open, Las Vegas Traders Expo 2014 | 1:02:18 | Read ([notes](videos/scalping-during-the-open.md)) |
 | 9 | Al Brooks on Probabilities, Timing, Scaling | 1:36:11 | To read |
@@ -30,6 +30,6 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 12 | Al Brooks: Trading Channels (futures.io) | 2:13:01 | Likely a copy of #7; check |
 | 13 | BTC Sample 20AB: Measured Moves | 15:31 | Read ([notes](videos/measured-moves-20ab.md)) |
 | 14 | Patterns on the Open, futures.io webinar 2018 | 1:03:05 | Read ([notes](videos/patterns-on-the-open.md)) |
-| 15 | Al Brooks: 2019 Market Outlook | 13:55 | To read |
+| 15 | Al Brooks: 2019 Market Outlook | 13:55 | Read ([notes](videos/2019-market-outlook.md)) |
 
 Also shared separately: "Trading Price Action Trends" audiobook, chapters 1–12 (4:59:45, a third-party reading of Part 1 of Brooks's book, not the Brooks Trading Course channel). Read ([notes](videos/trading-price-action-trends-audiobook-ch1-12.md)).
