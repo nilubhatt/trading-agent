@@ -1,7 +1,12 @@
 {
- "step": "sample replays",
- "done": 0,
- "of": 20,
- "elapsed_s": 82,
- "at": "2026-12-14T08:41:58+00:00"
+ "step": "finished",
+ "result": {
+  "status": "written",
+  "markdown": "knowledge-base/test-results/history-2026-12-14.md",
+  "json": "knowledge-base/test-results/history-2026-12-14.json",
+  "invariants": 22,
+  "replay": "20/20",
+  "net": -9318.3
+ },
+ "at": "2026-12-14T08:51:57+00:00"
 }

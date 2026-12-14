@@ -49,6 +49,26 @@ Period: 2016-01-04 to 2026-12-11 (2752 sessions).
 | 2025 | $0 | $17,043 | 0 | n/a | 250 of 250 | $0 |
 | 2026 | $0 | $3,676 | 0 | n/a | 238 of 238 | $0 |
 
+## Each year as a fresh $100,000 account
+
+The 10% drawdown halt ends the whole-period run for good, as it would live, so each year is also replayed on its own from a fresh account. This is where every year gets tested.
+
+Years with a profit: 0 of 11. Years that beat SPY buy-and-hold: 1 of 11.
+
+| Year | Net | SPY buy-and-hold | Equity index | Sectors | Commodities | Trades | Win rate | Days sat out | 1% day stops | 10% halt | Largest drop |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2016 | $-9,318 | $13,311 | $-2,401 | $-4,841 | $-2,076 | 497 | 28% | 186 of 252 | 0 | 2016-04-14 | $9,906 |
+| 2017 | $-10,013 | $20,899 | $-720 | $-7,032 | $-2,261 | 561 | 26% | 175 of 251 | 0 | 2017-04-28 | $10,013 |
+| 2018 | $-10,074 | $-5,267 | $-931 | $-5,694 | $-3,449 | 654 | 29% | 162 of 251 | 0 | 2018-05-16 | $10,074 |
+| 2019 | $-9,721 | $33,341 | $-3,634 | $-3,883 | $-2,204 | 536 | 30% | 181 of 252 | 0 | 2019-04-22 | $9,792 |
+| 2020 | $-9,993 | $17,707 | $-3,163 | $-5,280 | $-1,550 | 1241 | 32% | 87 of 253 | 0 | 2020-09-03 | $9,993 |
+| 2021 | $-9,637 | $28,218 | $4,551 | $-9,387 | $-4,802 | 1802 | 35% | 11 of 252 | 0 | 2021-12-22 | $9,827 |
+| 2022 | $-9,772 | $-18,407 | $-2,572 | $-5,444 | $-1,756 | 983 | 31% | 122 of 251 | 0 | 2022-07-15 | $10,170 |
+| 2023 | $-10,044 | $25,551 | $-662 | $-4,912 | $-4,470 | 1586 | 34% | 45 of 250 | 0 | 2023-11-01 | $10,044 |
+| 2024 | $-9,831 | $25,703 | $-435 | $-6,450 | $-2,945 | 1142 | 31% | 100 of 252 | 0 | 2024-08-15 | $9,896 |
+| 2025 | $-9,766 | $17,043 | $-907 | $-7,360 | $-1,500 | 1501 | 32% | 47 of 250 | 0 | 2025-10-30 | $9,859 |
+| 2026 | $-8,058 | $3,676 | $593 | $-6,169 | $-2,482 | 1252 | 32% | 71 of 238 | 0 | 2026-09-09 | $9,576 |
+
 ## Invariants (checked on every trade)
 
 - 22 problems found. First ones: XLK 2016-01-11T16:20:00+00:00: risk $110.11 above the $100 budget; XLE 2016-01-25T14:55:00+00:00: risk $106.10 above the $100 budget; GLD 2016-01-26T15:05:00+00:00: risk $108.28 above the $100 budget; XLF 2016-01-29T16:10:00+00:00: risk $117.11 above the $100 budget; XLF 2016-02-09T15:40:00+00:00: risk $106.65 above the $100 budget
@@ -61,8 +81,8 @@ Period: 2016-01-04 to 2026-12-11 (2752 sessions).
 
 | Group | Strategy net | Random median | Share of random runs beaten | Runs |
 |---|---|---|---|---|
-| equity_index | $-1,352 | $-6,234 | 88% | 49 |
-| sectors | $-9,041 | $-9,646 | 85% | 55 |
-| commodities | $-5,638 | $-8,351 | 93% | 69 |
+| equity_index | $-1,352 | $-7,660 | 90% | 100 |
+| sectors | $-9,041 | $-9,612 | 82% | 100 |
+| commodities | $-5,638 | $-8,261 | 92% | 100 |
 
 A change only goes live if it beats random entries in at least 95% of runs, wins in at least 70% of years, and passes the overfitting checks (see knowledge-base/rules/decision-loop.md).
