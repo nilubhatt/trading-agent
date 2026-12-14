@@ -1,0 +1,299 @@
+[
+ {
+  "lead": "B9as_60|QQQ",
+  "words": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 1127,
+  "trade_days": 1127,
+  "net_bps_total": 10257.0,
+  "net_bps_per_trade": 9.1,
+  "usd_per_year_100k": 11397,
+  "years": {
+   "2016": -60.4,
+   "2017": 356.1,
+   "2018": 1056.0,
+   "2019": 1080.4,
+   "2020": 2403.4,
+   "2021": 1228.3,
+   "2022": 2000.8,
+   "2023": 865.3,
+   "2024": 1327.2
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": -304.7,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.013,
+  "family": [
+   "B9as_5",
+   "B9af_5",
+   "B9as_15",
+   "B9af_15",
+   "B9as_60",
+   "B9af_60"
+  ],
+  "avg_hold_min": 246,
+  "first_entry": "10:30",
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false
+ },
+ {
+  "lead": "B9as_60|XLK",
+  "words": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 1133,
+  "trade_days": 1133,
+  "net_bps_total": 2970.5,
+  "net_bps_per_trade": 2.62,
+  "usd_per_year_100k": 3301,
+  "years": {
+   "2016": -648.0,
+   "2017": -1218.9,
+   "2018": 192.0,
+   "2019": -1033.5,
+   "2020": 2135.1,
+   "2021": 1569.7,
+   "2022": 959.1,
+   "2023": 184.4,
+   "2024": 830.6
+  },
+  "years_up": "6/9",
+  "beat_random": 1.0,
+  "random_median_bps": -8567.6,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.0,
+  "family": [
+   "B9as_5",
+   "B9af_5",
+   "B9as_15",
+   "B9af_15",
+   "B9as_60",
+   "B9af_60"
+  ],
+  "avg_hold_min": 243,
+  "first_entry": "10:30",
+  "checks": {
+   "walk_forward": false,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false
+ },
+ {
+  "lead": "B9af_60|QQQ",
+  "words": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; Brooks's stop entry, stop, 2x target",
+  "trades": 1009,
+  "trade_days": 940,
+  "net_bps_total": 6546.9,
+  "net_bps_per_trade": 6.49,
+  "usd_per_year_100k": 7274,
+  "years": {
+   "2016": -220.5,
+   "2017": 107.7,
+   "2018": 837.4,
+   "2019": 509.5,
+   "2020": 1022.2,
+   "2021": 725.5,
+   "2022": 2179.4,
+   "2023": 490.1,
+   "2024": 895.4
+  },
+  "years_up": "8/9",
+  "beat_random": 0.995,
+  "random_median_bps": -132.8,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.013,
+  "family": [
+   "B9as_5",
+   "B9af_5",
+   "B9as_15",
+   "B9af_15",
+   "B9as_60",
+   "B9af_60"
+  ],
+  "avg_hold_min": 163,
+  "first_entry": "10:30",
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false
+ },
+ {
+  "lead": "B4s_60|QQQ",
+  "words": "Double bottom or top (higher or lower second test) then a good signal bar; 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 844,
+  "trade_days": 844,
+  "net_bps_total": 7212.4,
+  "net_bps_per_trade": 8.55,
+  "usd_per_year_100k": 8014,
+  "years": {
+   "2016": 22.7,
+   "2017": -207.1,
+   "2018": 732.6,
+   "2019": 652.4,
+   "2020": 1989.3,
+   "2021": 583.2,
+   "2022": 1661.4,
+   "2023": 817.1,
+   "2024": 960.9
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": 73.9,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.12,
+  "family": [
+   "B4s_5",
+   "B4f_5",
+   "B4s_15",
+   "B4f_15",
+   "B4s_60",
+   "B4f_60"
+  ],
+  "avg_hold_min": 251,
+  "first_entry": "10:30",
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false
+ },
+ {
+  "lead": "B4s_60|XLK",
+  "words": "Double bottom or top (higher or lower second test) then a good signal bar; 60-min bars; scan form (enter next bar, hold to 15:55)",
+  "trades": 812,
+  "trade_days": 812,
+  "net_bps_total": 1635.6,
+  "net_bps_per_trade": 2.01,
+  "usd_per_year_100k": 1817,
+  "years": {
+   "2016": -638.9,
+   "2017": -1025.1,
+   "2018": 275.2,
+   "2019": -633.9,
+   "2020": 1519.2,
+   "2021": 329.6,
+   "2022": 521.8,
+   "2023": 867.5,
+   "2024": 420.3
+  },
+  "years_up": "6/9",
+  "beat_random": 1.0,
+  "random_median_bps": -6403.6,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.001,
+  "family": [
+   "B4s_5",
+   "B4f_5",
+   "B4s_15",
+   "B4f_15",
+   "B4s_60",
+   "B4f_60"
+  ],
+  "avg_hold_min": 250,
+  "first_entry": "10:30",
+  "checks": {
+   "walk_forward": false,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false
+ },
+ {
+  "lead": "B6uf_15|UNG",
+  "words": "Contracting triangle, upside breakout only; 15-min bars; Brooks's stop entry, stop, 2x target",
+  "trades": 541,
+  "trade_days": 530,
+  "net_bps_total": 5267.2,
+  "net_bps_per_trade": 9.74,
+  "usd_per_year_100k": 5852,
+  "years": {
+   "2016": 348.7,
+   "2017": -117.1,
+   "2018": 1050.1,
+   "2019": 69.4,
+   "2020": 532.0,
+   "2021": 113.1,
+   "2022": 1598.5,
+   "2023": 548.5,
+   "2024": 1124.1
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": -1220.3,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.146,
+  "family": [
+   "B6us_5",
+   "B6uf_5",
+   "B6us_15",
+   "B6uf_15",
+   "B6us_60",
+   "B6uf_60"
+  ],
+  "avg_hold_min": 76,
+  "first_entry": "09:45",
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": true
+  },
+  "passed": false
+ },
+ {
+  "lead": "O2f_5|UNG",
+  "words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+  "trades": 317,
+  "trade_days": 317,
+  "net_bps_total": 6253.4,
+  "net_bps_per_trade": 19.73,
+  "usd_per_year_100k": 6948,
+  "years": {
+   "2016": 650.9,
+   "2017": -133.0,
+   "2018": -82.3,
+   "2019": 1161.0,
+   "2020": 80.6,
+   "2021": 1189.2,
+   "2022": 2970.5,
+   "2023": 1290.7,
+   "2024": -874.2
+  },
+  "years_up": "6/9",
+  "beat_random": 1.0,
+  "random_median_bps": -809.9,
+  "deflated_sharpe": 0.0,
+  "n_trials": 1669,
+  "pbo": 0.272,
+  "family": [
+   "O2s_5",
+   "O2f_5"
+  ],
+  "avg_hold_min": 115,
+  "first_entry": "11:15",
+  "checks": {
+   "walk_forward": false,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false
+ }
+]
