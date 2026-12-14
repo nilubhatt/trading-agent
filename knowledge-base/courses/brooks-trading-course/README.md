@@ -16,7 +16,7 @@ not play in our browser, so the charts were not seen; each page says so.
 Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Brooks):
 | # | Video | Length | Status |
 |---|---|---|---|
-| 1 | Brooks Price Action: Trading Opening Breakouts & Reversals | 1:10:01 | To read |
+| 1 | Brooks Price Action: Trading Opening Breakouts & Reversals | 1:10:01 | Read ([notes](videos/opening-breakouts-and-reversals.md)) |
 | 2 | Al Brooks Webinar, TradersEXPO Las Vegas: Trading the Open | 47:30 | To read |
 | 3 | BTC Sample 42A: Trading Climactic Reversals | 13:46 | To read |
 | 4 | Al Brooks: Entering Late in Trends | 46:15 | To read |
@@ -29,7 +29,7 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 11 | BTC Sample 37AB: How to Trade | 14:28 | To read |
 | 12 | Al Brooks: Trading Channels (futures.io) | 2:13:01 | Likely a copy of #7; check |
 | 13 | BTC Sample 20AB: Measured Moves | 15:31 | To read |
-| 14 | Patterns on the Open, futures.io webinar 2018 | 1:03:05 | To read |
+| 14 | Patterns on the Open, futures.io webinar 2018 | 1:03:05 | Read ([notes](videos/patterns-on-the-open.md)) |
 | 15 | Al Brooks: 2019 Market Outlook | 13:55 | To read |
 
 Also shared separately: video jfXOeOvmDYg (to read).
