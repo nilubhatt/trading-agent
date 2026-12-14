@@ -23,7 +23,7 @@ from __future__ import annotations
 
 import functools
 import json
-from dataclasses import asdict, is_dataclass
+from dataclasses import asdict, is_dataclass, replace
 from datetime import datetime, timedelta
 from enum import Enum
 
@@ -537,11 +537,18 @@ class Engine:
     # -- signals from outside (TradingView alerts) ----------------------------------------------
     @_journaled
     def external_signal(self, symbol: str, side: Side | None, stop: float | None, strategy: str,
-                        reason: str, ts: datetime, price: float | None, equity: float) -> tuple[Action | None, str]:
+                        reason: str, ts: datetime, price: float | None, equity: float, *,
+                        source: str = "TradingView alert", filters: bool = True,
+                        max_qty: int | None = None) -> tuple[Action | None, str]:
         """Turn an outside signal into an action, under the same rules as a coded strategy.
 
         ``side`` None means "close the position this strategy opened". Returns (action, why); the
         risk gate still checks the action before it reaches the broker.
+
+        ``filters=False`` (Nil's own desk orders) skips the agent's when-to-trade filters (sit-out
+        and multi-day trend) but none of the limits: strategy on and approved, position and trade
+        caps, entry time, guardrails, stop distance and sizing for the risk budget all still apply,
+        and the risk gate checks the result. ``max_qty`` can only make the trade smaller.
         """
         strat = next((s for s in self.strategies.get(symbol, []) if s.name == strategy), None)
         if strat is None:
@@ -567,7 +574,7 @@ class Engine:
              "open position limit reached"),
             (not self.guard.must_flatten, "trading is stopped by the guardrails"),
         ]
-        if all(ok for ok, _ in checks):
+        if filters and all(ok for ok, _ in checks):
             cfg = self.settings[symbol]["sit_out"]
             ok, why, _ = sit_out.check(cfg, list(self.ranges[symbol].ranges), self.ranges[symbol].today,
                                        minutes_since_open(ts), self.bias_floor.get(symbol))
@@ -585,10 +592,18 @@ class Engine:
         before = len(self.rejections)
         self.last_price[symbol] = price
         last = self.day_bars[symbol][-1] if self.day_bars.get(symbol) else Bar(ts, symbol, price, price, price, price)
-        inputs = {**self.inputs_for(symbol, last, atr, equity), "source": "TradingView alert"}
+        inputs = {**self.inputs_for(symbol, last, atr, equity), "source": source}
         action = self._size_signal(sig, price, ts, atr, equity, inputs)
         if action is None:
             return None, self.rejections[before]["why"] if len(self.rejections) > before else "not sized"
+        if max_qty is not None and 0 < int(max_qty) < action.qty:  # smaller only, so less risk
+            action = replace(action, qty=int(max_qty))
+            sz = self.entry_context.get(symbol, {}).get("sizing")
+            if sz:
+                est = sz["est_entry"]
+                sz.update(qty=action.qty, risk_usd=round(risk_usd(symbol, est, action.stop_price, action.qty), 2),
+                          notional=round(action.qty * est, 2), capped_by="max shares asked on the desk",
+                          spread_round_trip_usd=round(2 * sz["half_spread"] * action.qty, 2))
         self.pending[symbol] = action
         return action, "sized"
 

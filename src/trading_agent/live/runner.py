@@ -77,6 +77,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     actions = list(engine.check_guard(acct.equity, now))
     for b in five:
         actions += engine.on_bar(b, acct.equity)
+    actions = _apply_holds(actions, files, day, state)
     paused = _paused(files, state)
     if paused:  # manual pause: no new entries; stops, exits and the end-of-day flatten still run
         for a in [a for a in actions if isinstance(a, EnterAction)]:
@@ -89,9 +90,72 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
 
     _execute(actions, engine, broker, orders, state, now)
     tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars, paused)
+    desk = _desk(engine, broker, orders, state, files, day, now, acct.equity, {}, paused)
     store.save(state)
-    return {"status": "ok", "bars": len(five), "actions": len(actions), "tradingview": tv,
+    return {"status": "ok", "bars": len(five), "actions": len(actions), "tradingview": tv, "desk": desk,
             "open": list(engine.open_trades), "equity": acct.equity}
+
+
+def desk_tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | None = None) -> dict:
+    """A quick pass the trading desk asks for right after Nil places an order, so it does not wait
+    for the next minute. Only syncs fills and carries out desk orders (each through the engine and
+    the risk gate); bars and the agent's own signals stay with the minute tick. Runs in the same
+    function as the tick, which never runs twice at once, so the two cannot overwrite each other."""
+    state = store.load() or {}
+    clock = broker.clock()
+    now = now or clock.timestamp
+    if not clock.is_open or state.get("day") != session_day(now) or state.get("finalized"):
+        return {"status": "desk orders wait for the session's first tick"}
+    engine: Engine = state["engine"]
+    orders: dict = state["orders"]
+    _sync_fills(engine, broker, orders, state)
+    acct = broker.account()
+    try:
+        latest = broker.latest_prices(engine.symbols)
+    except Exception as e:  # noqa: BLE001  fall back to the last bar prices
+        _log(state, f"desk: could not read latest prices ({type(e).__name__})")
+        latest = {}
+    desk = _desk(engine, broker, orders, state, files, session_day(now), now, acct.equity, latest,
+                 _paused(files, state))
+    store.save(state)
+    return {"status": "ok", "desk": desk}
+
+
+def _apply_holds(actions: list, files: FileStore, day: str, state: dict) -> list:
+    """Nil's holds (trading desk): drop a held trade's strategy exits. Stops, the guardrails and the
+    end-of-day flatten still close it."""
+    if not any(isinstance(a, ExitAction) for a in actions):
+        return actions
+    try:
+        from ..desk import orders as desk_orders
+        held = desk_orders.holds(files, day)
+        if not held:
+            return actions
+        actions, dropped = desk_orders.drop_held_exits(actions, held)
+    except Exception as e:  # can't read the holds: exits go ahead as normal, but say so
+        _log(state, f"ERROR reading desk holds: {e}")
+        return actions
+    for a in dropped:
+        _log(state, f"desk hold: kept {a.symbol} open ({a.reason})")
+    return actions
+
+
+def _desk(engine: Engine, broker: Broker, orders: dict, state: dict, files: FileStore, day: str,
+          now: datetime, equity: float, latest: dict, paused: dict | None) -> dict | str:
+    """Carry out Nil's working desk orders through the engine and the risk gate."""
+    try:
+        from ..desk import orders as desk_orders
+        prices = dict(latest)
+        for b in sorted(state["today_bars"], key=lambda b: b.ts):
+            if b.symbol not in latest:
+                prices[b.symbol] = b.close
+        return desk_orders.process(
+            files, engine, day, now, equity, prices, state["today_bars"], paused,
+            execute=lambda acts: _execute(acts, engine, broker, orders, state, now),
+            log=lambda msg: _log(state, msg))
+    except Exception as e:  # a storage hiccup must not stop the rest of the tick
+        _log(state, f"ERROR handling desk orders: {type(e).__name__}: {e}")
+        return f"error: {type(e).__name__}"
 
 
 def _paused(files: FileStore, state: dict) -> dict | None:
@@ -315,6 +379,14 @@ def _tradingview_day(files: FileStore, day: str) -> list[str]:
         return [f"could not read TradingView alerts: {e}"]
 
 
+def _desk_day(files: FileStore, day: str) -> list[str]:
+    try:
+        from ..desk import orders as desk_orders
+        return desk_orders.expire_day(files, day)
+    except Exception as e:  # noqa: BLE001
+        return [f"could not read desk orders: {e}"]
+
+
 def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_review: bool = True) -> dict:
     """After the close: make sure we are flat, then write the day to the knowledge base."""
     state = store.load()
@@ -363,7 +435,8 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
                       guard=engine.guard.state, start_equity=engine.guard.state.day_start_equity,
                       end_equity=acct.equity, params_version=state.get("params_version"),
                       log=state.get("log", [])[-50:], alerts=state.get("alerts", []),
-                      tradingview=_tradingview_day(files, day), movement=engine.movement_summary())
+                      tradingview=_tradingview_day(files, day), movement=engine.movement_summary(),
+                      desk=_desk_day(files, day))
     state["finalized"] = True
     store.save(state)
     out = {"status": "finalized", "day": day, "trades": len(engine.closed)}

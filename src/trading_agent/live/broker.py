@@ -61,6 +61,7 @@ class Broker(Protocol):
     def close_position(self, symbol: str) -> str: ...
     def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min") -> list[Bar]: ...
     def news(self, symbols: list[str], start: datetime) -> list[dict]: ...
+    def latest_prices(self, symbols: list[str]) -> dict[str, float]: ...
 
 
 def _ts(s: str | None) -> datetime | None:
@@ -175,3 +176,33 @@ class AlpacaPaperBroker:
         return [{"headline": str(n.get("headline", ""))[:300], "source": str(n.get("source", "")),
                  "symbols": [x for x in n.get("symbols", []) if isinstance(x, str)],
                  "created_at": n.get("created_at")} for n in r.get("news", [])]
+
+    # -- read-only views for the trading desk ------------------------------------------------------
+    def latest_prices(self, symbols: list[str]) -> dict[str, float]:
+        """Last trade price per symbol (the desk's quick pass uses it to check trigger levels)."""
+        q = {"symbols": ",".join(symbols), "feed": self.feed}
+        r = self._req("GET", f"{ALPACA_DATA_URL}/v2/stocks/trades/latest?{urllib.parse.urlencode(q)}") or {}
+        return {s: float(t["p"]) for s, t in (r.get("trades") or {}).items() if t.get("p")}
+
+    def snapshots(self, symbols: list[str]) -> dict[str, dict]:
+        """Latest trade, quote, minute bar, today's bar and yesterday's bar per symbol."""
+        q = {"symbols": ",".join(symbols), "feed": self.feed}
+        r = self._req("GET", f"{ALPACA_DATA_URL}/v2/stocks/snapshots?{urllib.parse.urlencode(q)}") or {}
+        return r if isinstance(r, dict) else {}
+
+    def account_detail(self) -> dict:
+        a = self._api("GET", "/v2/account")
+        keep = ("equity", "last_equity", "cash", "buying_power", "long_market_value", "short_market_value",
+                "trading_blocked", "status")
+        return {k: a.get(k) for k in keep}
+
+    def positions_detail(self) -> list[dict]:
+        keep = ("symbol", "qty", "side", "avg_entry_price", "current_price", "market_value",
+                "unrealized_pl", "unrealized_plpc", "unrealized_intraday_pl", "change_today")
+        return [{k: p.get(k) for k in keep} for p in self._api("GET", "/v2/positions") or []]
+
+    def open_orders(self) -> list[dict]:
+        keep = ("id", "client_order_id", "symbol", "side", "type", "qty", "filled_qty", "status",
+                "stop_price", "limit_price", "submitted_at", "order_class")
+        return [{k: o.get(k) for k in keep}
+                for o in self._api("GET", "/v2/orders?status=open&nested=false&limit=100") or []]

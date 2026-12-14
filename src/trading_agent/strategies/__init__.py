@@ -10,4 +10,5 @@ from .base import BarContext, Strategy  # noqa: F401
 # --- strategy modules (import = register) ---
 from . import orb_placeholder  # noqa: F401,E402
 from . import tradingview  # noqa: F401,E402
+from . import manual  # noqa: F401,E402  (Nil's trading-desk orders, off until he signs it on)
 from . import course  # noqa: F401,E402  (course-derived setups, all off by default)
