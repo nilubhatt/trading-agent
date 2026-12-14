@@ -92,7 +92,27 @@ def _settings(files):
     return p, rb, "settings and rule table read without a signature check (this job has no signing key)"
 
 
-def run(files, broker, today: date | None = None, first_year: int = history.FIRST_YEAR, budget_s: float = 780,
+STATUS_PATH = f"{RESULTS_DIR}/status.json"
+
+
+def _status(files, **kw) -> None:
+    kw["at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    files.write(STATUS_PATH, json.dumps(kw, default=str, indent=1), f"past-data test: {kw.get('step')}")
+
+
+def run(files, broker, today: date | None = None, **kw) -> dict:
+    """Same as ``_run``, but leaves a progress file (and any error) where the sync copies it."""
+    import traceback
+    try:
+        out = _run(files, broker, today, **kw)
+        _status(files, step="finished", result=out)
+        return out
+    except Exception as e:
+        _status(files, step="failed", error=f"{type(e).__name__}: {e}", trace=traceback.format_exc()[-3000:])
+        raise
+
+
+def _run(files, broker, today: date | None = None, first_year: int = history.FIRST_YEAR, budget_s: float = 780,
         random_runs: int = 100, sample_days: int = 20, backfill_budget_s: float | None = None) -> dict:
     t0 = time.monotonic()
     today = today or datetime.now(timezone.utc).date()
@@ -106,8 +126,11 @@ def run(files, broker, today: date | None = None, first_year: int = history.FIRS
     if files.read(js_path) is not None:
         return {"status": "already written", "json": js_path}
     params, rb, note = _settings(files)
+    _status(files, step="loading bars", elapsed_s=round(time.monotonic() - t0))
     bars = history.load(files, syms, first_year, today.year)
+    _status(files, step="replaying the whole account", bars=len(bars), elapsed_s=round(time.monotonic() - t0))
     res = run_backtest(bars, params, rulebook=rb)
+    _status(files, step="sample replays and random entries", trades=len(res.trades), elapsed_s=round(time.monotonic() - t0))
     summary = perf.summarize(res, syms)
     inv = invariants(res, params)
     rep = replay_sample(bars, params, n_days=sample_days, rb=rb)
