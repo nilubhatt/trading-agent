@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05070a">
+<meta name="color-scheme" content="dark">
+<title>Trading Desk</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/icon-192.png">
+<link rel="apple-touch-icon" href="/static/icon-192.png">
+<link rel="stylesheet" href="/static/desk.css">
+<script src="/static/lightweight-charts.js" defer></script>
+<script src="/static/desk.js" defer></script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<div id="signin" class="signin">
+  <div class="signin-box">
+    <div class="brand">TRADING DESK <span class="paper">PAPER</span></div>
+    <p class="muted">Sign in with the Google account you allowed for the desk.</p>
+    <div id="gsi"></div>
+    <p id="signin-msg" class="msg"></p>
+  </div>
+</div>
+
+<div id="desk" class="desk hidden">
+  <header class="top">
+    <div class="brand">TRADING DESK <span class="paper">PAPER</span></div>
+    <div class="top-stats" id="top-stats"></div>
+    <div class="top-actions">
+      <span id="conn" class="dot" title="live data"></span>
+      <select id="layout" title="Layout"></select>
+      <button id="pause-btn" class="btn">Pause new trades</button>
+      <button id="signout" class="btn ghost">Sign out</button>
+    </div>
+  </header>
+  <main id="grid" class="grid"></main>
+  <nav id="tabs" class="tabs"></nav>
+</div>
+
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-head"><span id="modal-title"></span><button id="modal-close" class="btn ghost">Close</button></div>
+    <div id="modal-body" class="modal-body"></div>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+</body>
+</html>

@@ -124,6 +124,11 @@ re-running `sam deploy` with the other value; nothing else changes.
 - After the evening sync, the repo has `knowledge-base/journal/<day>.md`, `data/trades/<day>.json`
   and `review/inbox/<day>/packet.md`, and later `reports/<day>.md`.
 
+## Trading desk (web app)
+
+The live dashboard and order ticket. Setup (a free Google sign-in client, two SSM parameters, and
+turning desk entries on) is in [DESK.md](DESK.md).
+
 ## TradingView alerts (optional)
 
 TradingView alerts can send trades in through a webhook. They follow the same rules as the coded
