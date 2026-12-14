@@ -193,6 +193,24 @@ Run it by hand (for example after a redeploy): `aws lambda invoke --region us-ea
 Optional gas storage numbers: register for a free key at the EIA open-data site, then store it
 yourself: `aws ssm put-parameter --region us-east-2 --name /trading-app/eia-api-key --type SecureString --value '<your key>'`.
 
+## Rule table, decision log and past-data test
+
+- **Rule table:** `config/rulebook.json` (+ `.sig`). Missing means "trade as the settings allow",
+  which is how it starts. To change it you sign it, like the settings:
+  ```
+  cd ~/ta && PYTHONPATH=src python3 -m trading_agent sign-rulebook --s3 --who nil --rulebook config/rulebook.json
+  ```
+  A new row should start with `"status": "shadow"`. Never sign a row live that hasn't passed its shadow run.
+- **Decision log:** `decisions/<day>.jsonl` in the bucket (every bar, every ETF), summary in
+  `data/decision-log/<day>.json` (synced to GitHub). The evening report shows the replay check.
+- **Past-data test:** the HistoryFunction runs every 20 minutes from midnight to 6:40 AM ET. It loads
+  Alpaca history since 2016 into `history/5min/` in the bucket (resumes where it stopped), then
+  writes `knowledge-base/test-results/latest.md` once per day. The next sync copies it to GitHub.
+  Run it now from CloudShell:
+  ```
+  aws lambda invoke --function-name $(aws lambda list-functions --query "Functions[?contains(FunctionName,'HistoryFunction')].FunctionName" --output text) --cli-read-timeout 900 /tmp/out.json && cat /tmp/out.json
+  ```
+
 ## Day-to-day controls
 
 **Pause new trades** (open trades keep their stops and still close by the end of the day):

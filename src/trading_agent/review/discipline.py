@@ -60,7 +60,7 @@ DRIFT_RUN = 3                  # check 6: this many same-direction changes in a 
 DRIFT_RANGE_FRACTION = 0.5     # check 6: cumulative move limit, as a share of the allowed range
 DRIFT_LOOKBACK_SESSIONS = 20
 
-OVERRIDE_KINDS = ("pause", "resume", "sign-params", "reset-halt", "manual-trade", "manual-close", "note")
+OVERRIDE_KINDS = ("pause", "resume", "sign-params", "sign-rulebook", "reset-halt", "manual-trade", "manual-close", "note")
 PAUSE_PATH = "control/pause.json"
 
 

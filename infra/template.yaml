@@ -219,6 +219,38 @@ Resources:
             ScheduleExpression: "cron(10 16 ? * MON-FRI *)"
             ScheduleExpressionTimezone: America/New_York
 
+  # ---------- past-data test: Alpaca data keys only, no signing key, places no orders ----------
+  HistoryFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.history_handler
+      Timeout: 900
+      MemorySize: 3008
+      Environment:
+        Variables:
+          ALPACA_KEY_ID_PARAM: !Ref AlpacaKeyIdParam
+          ALPACA_SECRET_KEY_PARAM: !Ref AlpacaSecretKeyParam
+      Policies:
+        - S3CrudPolicy: {BucketName: !Sub "trading-agent-${AWS::AccountId}-state"}
+        - Statement:
+            - Effect: Allow
+              Action: ssm:GetParameter
+              Resource:
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaKeyIdParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaSecretKeyParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+      Events:
+        Overnight:
+          Type: ScheduleV2
+          Properties:
+            # every 20 minutes from midnight to 6:40 AM ET; each run picks up where the last stopped
+            ScheduleExpression: "cron(0/20 0-6 ? * * *)"
+            ScheduleExpressionTimezone: America/New_York
+
   # ---------- review agents (API version only): Claude key only, no Alpaca, no signing ----------
   ReviewFunction:
     Type: AWS::Serverless::Function
@@ -254,7 +286,7 @@ Resources:
     Properties:
       Handler: trading_agent.aws_handlers.validate_handler
       Timeout: 900
-      MemorySize: 1024
+      MemorySize: 3008
       ReservedConcurrentExecutions: 1
       Environment:
         Variables:

@@ -142,3 +142,22 @@ def test_shadow_variant_promotes_only_the_named_rows():
     assert R.evaluate(v, "equity_index", lambda: {}).row_id == "trial"
     assert R.evaluate(rb, "equity_index", lambda: {}).row_id == "otherwise"
     assert rb["groups"]["equity_index"]["rows"][0]["status"] == "shadow"  # original untouched
+
+
+def test_sign_rulebook_command_refuses_a_loosening_table_and_signs_a_good_one(tmp_path, monkeypatch):
+    import json as _j
+    from trading_agent import cli, signing
+    from trading_agent.storage import LocalFileStore
+    files = LocalFileStore(tmp_path)
+    p = P.default_params()
+    signing.write_signed(files, p, "nil", "x")
+    rb = R.default_rulebook(p)
+    rb["version"] = 1
+    good = tmp_path / "rb.json"
+    good.write_text(_j.dumps(rb))
+    assert cli.main(["sign-rulebook", "--who", "nil", "--rulebook", str(good), "--repo", str(tmp_path)]) == 0
+    live, note = R.read_verified(files, p)
+    assert live["version"] == 1 and "ALERT" not in note
+    rb["groups"]["sectors"]["rows"][0]["size_mult"] = 2.0
+    good.write_text(_j.dumps(rb))
+    assert cli.main(["sign-rulebook", "--who", "nil", "--rulebook", str(good), "--repo", str(tmp_path)]) == 1

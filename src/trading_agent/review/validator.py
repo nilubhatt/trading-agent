@@ -59,7 +59,29 @@ def current_params(files) -> dict:
     return params or params_mod.default_params()
 
 
-def validate_day(files, day: str, bars=None, who: str = "validator") -> dict:
+def long_history_check(files, baseline: dict, candidate: dict, group: str, symbols: list[str], label: str,
+                       time_budget_s: float) -> dict:
+    """Step 7: the change must also hold up on Alpaca history since 2016 (``ladder.run_ladder``:
+    walk-forward by year, random entries, deflated Sharpe, overfitting). With no full history in
+    S3 yet, the change is held, never accepted on 60 days alone."""
+    from .. import history
+    from .ladder import run_ladder
+    bars = history.load(files, symbols)
+    years = {}
+    for b in bars:
+        years.setdefault(b.symbol, set()).add(b.ts.year)
+    need = set(range(history.FIRST_YEAR, max((max(v) for v in years.values()), default=0) + 1))
+    missing = [s for s in symbols if not need or not need <= years.get(s, set())]
+    if not bars or missing:
+        return {"passed": False, "hold": True,
+                "reasons": [f"long history not loaded yet for {', '.join(missing or symbols)}; change held until it is"]}
+    v = run_ladder(files, bars, baseline, candidate, group, symbols, label, time_budget_s=time_budget_s)
+    v["hold"] = any("finished in time" in r for r in v["reasons"])
+    return v
+
+
+def validate_day(files, day: str, bars=None, who: str = "validator", long_check=None,
+                 long_budget_s: float = 600.0) -> dict:
     inbox = f"review/inbox/{day}"
     facts = json.loads(files.read(f"{inbox}/facts.json") or "null")
     analysis, a_err = _read_json(files, f"{inbox}/analysis.json", "analyst")
@@ -70,7 +92,11 @@ def validate_day(files, day: str, bars=None, who: str = "validator") -> dict:
     if facts is None:
         outcome.update(status="no facts for this day; nothing validated")
         return _finish(files, day, outcome, analysis)
-    from .. import decision_loop
+    from .. import decision_loop, shadow
+    try:
+        outcome["pulled_back"] = shadow.check_live_rows(files, current_params(files), day)
+    except Exception as e:  # never let the watch break the review
+        outcome["errors"].append(f"live-row watch failed: {e}")
     if not decision_loop.replay_ok(files, day):
         # Today's decisions could not be reproduced from the logged inputs, so nothing learned from
         # them can be trusted to test a change. Hold everything until the mismatch is explained.
@@ -152,6 +178,16 @@ def validate_day(files, day: str, bars=None, who: str = "validator") -> dict:
                                             "baseline": result.baseline, "candidate": result.candidate,
                                             "segments": result.segments})
         if result.accepted:
+            check = long_check or long_history_check
+            v = check(files, base, cand, scope, symbols, f"{day} {p['path']}={json.dumps(value)}",
+                      long_budget_s / max(1, len(group_items) + len(account_items)))
+            r["long_history"] = {k: v.get(k) for k in ("passed", "reasons", "steps", "first_day", "last_day",
+                                                       "current_net", "candidate_net")}
+            if not v["passed"]:
+                result.accepted = False
+                r.update(status="held" if v.get("hold") else "rejected", stage="long-history",
+                         reason="; ".join(v["reasons"]))
+        if result.accepted:
             new_params = params_mod.with_change(new_params, p["path"], value)
             if p["path"].endswith(".enabled") and value is True:
                 strat_path = p["path"].rsplit(".", 1)[0]
@@ -183,6 +219,8 @@ def _write_experiment(files, day, record, p, r, result: ExperimentResult, who) -
         "", "## Test", f"{result.days} sessions; last 30% held back.",
         f"- Baseline: {json.dumps(result.baseline)}", f"- Candidate: {json.dumps(result.candidate)}",
         *[f"- {s['segment']}: baseline {s['baseline_net']}, candidate {s['candidate_net']}" for s in result.segments],
+        "", "## Long history (Alpaca data since 2016)",
+        *(_long_lines(r["long_history"]) if r.get("long_history") else ["Not run (the 60-day test did not pass)."]),
         "", f"_Checked by {who} (plain code, no AI)._",
     ]
     journal.write_experiment(files, record, "\n".join(body) + "\n")
@@ -192,6 +230,20 @@ def _write_experiment(files, day, record, p, r, result: ExperimentResult, who) -
         "baseline": json.dumps(result.baseline), "candidate": json.dumps(result.candidate),
         "decision_reason": r["reason"], "record": record,
     })
+
+
+def _long_lines(v: dict) -> list[str]:
+    out = [f"- Passed: {v.get('passed')}" + (f" ({v.get('first_day')} to {v.get('last_day')})" if v.get("first_day") else "")]
+    out += [f"- Why not: {x}" for x in v.get("reasons") or []]
+    st = v.get("steps") or {}
+    if st:
+        wf, rnd = st.get("walk_forward", {}), st.get("random_entry", {})
+        out.append(f"- Years won: {wf.get('won')} of {wf.get('folds')}; random entries beaten: "
+                   f"{rnd.get('beaten_frac')} over {rnd.get('runs')} runs")
+        out.append(f"- Deflated Sharpe: {st.get('deflated_sharpe', {}).get('value')}; "
+                   f"overfitting probability: {st.get('pbo', {}).get('value')}")
+        out.append(f"- Net over the whole period: current {v.get('current_net')}, candidate {v.get('candidate_net')}")
+    return out
 
 
 def _trade_reviews(files, day: str, analysis: dict | None) -> list[dict]:

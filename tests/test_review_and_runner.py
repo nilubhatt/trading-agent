@@ -78,7 +78,7 @@ def test_full_review_pipeline_records_everything(tmp_path):
     orchestrator.run_agents(files, DAY, _fake_agents(props, ["approve", "veto"]))
     out = validator.validate_day(files, DAY)
     r0, r1 = out["results"]
-    assert r0["stage"] == "test" and r0["status"] in ("accepted", "rejected")
+    assert (r0["stage"], r0["status"]) in (("test", "rejected"), ("long-history", "held"))
     assert r1["status"] == "rejected" and r1["stage"] == "critic"
     for step in ("prepare", "analyst", "strategist", "critic", "validator"):
         assert files.read(f"audit/{DAY}/{step}.json"), step
@@ -87,7 +87,7 @@ def test_full_review_pipeline_records_everything(tmp_path):
     assert "trail_atr_mult" in files.read("knowledge-base/changelog.md")
     live, note = signing.read_verified(files)
     assert live is not None, note
-    want = 3.0 if r0["status"] == "accepted" else 2.0
+    want = 2.0  # no change goes live on 60 days alone: long history is not loaded in this test
     assert live["groups"]["commodities"]["exits"]["trail_atr_mult"] == want
     assert live["groups"]["equity_index"]["exits"]["trail_atr_mult"] == 2.0
 
@@ -278,3 +278,33 @@ def test_a_signed_rule_table_is_used_live_and_a_bad_one_falls_back_with_an_alert
     files2.write(R.RULEBOOK_PATH, files2.read(R.RULEBOOK_PATH).replace('"version": 1', '"version": 2'))
     _run_session(tmp_path / "b", files2)
     assert "rulebook signature" in files2.read(f"knowledge-base/journal/{day}.md")
+
+
+def _accepting_props(files):
+    facts = orchestrator.prepare(files, DAY)
+    return facts, [_proposal(facts, "groups.commodities.exits.trail_atr_mult", 3.0, "commodities")]
+
+
+def test_a_change_needs_the_long_history_check_too(tmp_path, monkeypatch):
+    from trading_agent.review import experiment as E
+    calls = []
+
+    def ok(files, base, cand, group, symbols, label, budget):
+        calls.append((group, tuple(symbols)))
+        return {"passed": True, "reasons": [], "steps": {}, "first_day": "2016-01-04", "last_day": "2026-12-11"}
+
+    def bad(files, base, cand, group, symbols, label, budget):
+        return {"passed": False, "reasons": ["random-entry benchmark: beat 40% of random runs (needs 95%)"]}
+
+    monkeypatch.setattr(validator, "run_experiment",
+                        lambda *a, **k: E.ExperimentResult(True, "beat baseline", ["UNG", "GLD"], {}, {}, [], 40))
+    for check, want in ((None, ("held", "long-history")), (bad, ("rejected", "long-history")), (ok, ("accepted", "test"))):
+        files = _repo(tmp_path / str(want), days=3)
+        facts, props = _accepting_props(files)
+        orchestrator.run_agents(files, DAY, _fake_agents(props, ["approve"]))
+        out = validator.validate_day(files, DAY, long_check=check)
+        r = out["results"][0]
+        assert (r["status"], r["stage"]) == want, r
+        live, _ = signing.read_verified(files)
+        assert live["groups"]["commodities"]["exits"]["trail_atr_mult"] == (3.0 if check is ok else 2.0)
+    assert calls == [("commodities", ("UNG", "GLD"))]

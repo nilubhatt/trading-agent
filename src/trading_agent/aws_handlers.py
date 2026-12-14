@@ -141,6 +141,17 @@ def validate_handler(event, context):
     return json.loads(json.dumps({"day": day, "status": outcome.get("status")}, default=str))
 
 
+def history_handler(event, context):
+    """Nightly, never trades: load Alpaca history since 2016 into S3 (resumable), then replay the
+    whole account over it, check invariants and replays, and write the past-data test results."""
+    _load_secrets()
+    from . import history_run
+    from .live.broker import AlpacaPaperBroker
+
+    budget = max(60.0, context.get_remaining_time_in_millis() / 1000 - 60) if context else 780.0
+    return json.loads(json.dumps(history_run.run(_files(), AlpacaPaperBroker(), budget_s=budget), default=str))
+
+
 def tradingview_webhook_handler(event, context):
     """Public HTTPS endpoint (Lambda function URL) for TradingView alerts. Checks the sender's
     address and the passphrase, records the request and queues valid alerts. The minute runner

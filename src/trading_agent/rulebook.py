@@ -52,7 +52,7 @@ FEATURE_SET_VERSION = 1
 STATUSES = ("shadow", "paper", "retired")
 MAX_ROWS = 50
 ROW_KEYS = {"id", "status", "when", "allow", "block", "size_mult", "note", "source", "added", "promoted",
-            "demoted", "replaces"}
+            "demoted", "replaces", "expected"}
 
 # The features a rule may test (built by features.snapshot). Changing what a name means needs a
 # new FEATURE_SET_VERSION so old decisions stay readable.
@@ -177,6 +177,11 @@ def validate(rb: dict, params: dict) -> None:
                 raise ValueError(f"{where}: size_mult must be above 0 and at most 1")
             if not isinstance(row.get("block", False), bool):
                 raise ValueError(f"{where}: block must be true or false")
+            exp = row.get("expected")
+            if exp is not None and not (isinstance(exp, dict) and set(exp) <= {"mean", "sd", "trades"}
+                                        and all(isinstance(v, (int, float)) and not isinstance(v, bool)
+                                                for v in exp.values()) and exp.get("sd", 1) > 0):
+                raise ValueError(f"{where}: expected must hold numbers mean, sd (above 0) and trades")
 
 
 def _holds(c: dict, feats: dict) -> bool:

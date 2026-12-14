@@ -163,6 +163,32 @@ def cmd_sign_params(a) -> int:
     return 0
 
 
+def cmd_sign_rulebook(a) -> int:
+    """HUMAN USE: sign a rule table (rows can only restrict what the signed settings allow)."""
+    from . import rulebook, signing
+    files = _store(a)
+    text = Path(a.rulebook).read_text() if a.rulebook else files.read(rulebook.RULEBOOK_PATH)
+    if not text:
+        print("no rule table to sign")
+        return 1
+    key = _signing_key(a)
+    params, note = signing.read_verified(files, key=key)
+    if params is None:
+        print(f"the live settings are not signed ({note}); sign them first")
+        return 1
+    rb = json.loads(text)
+    try:
+        rulebook.validate(rb, params)
+    except ValueError as e:
+        print(f"rule table refused: {e}")
+        return 1
+    rulebook.write_signed(files, rb, params, f"human:{a.who}", f"Rule table v{rb['version']} signed by {a.who}", key=key)
+    from .review import discipline
+    discipline.log_override(files, "sign-rulebook", a.who, f"signed rule table v{rb['version']}", {})
+    print(f"signed rule table v{rb['version']} as {a.who}")
+    return 0
+
+
 def cmd_report(a) -> int:
     from .report import daily
 
@@ -277,6 +303,14 @@ def main(argv=None) -> int:
     sp.add_argument("--region", default="us-east-2")
     where(sp)
     sp.set_defaults(fn=cmd_sign_params)
+
+    sr = sub.add_parser("sign-rulebook", help="HUMAN ONLY: sign a rule table (rows can only restrict)")
+    sr.add_argument("--who", required=True)
+    sr.add_argument("--rulebook", help="file to sign (default: the current rule table in the store)")
+    sr.add_argument("--ssm-param", default="/trading-app/params-signing-key")
+    sr.add_argument("--region", default="us-east-2")
+    where(sr)
+    sr.set_defaults(fn=cmd_sign_rulebook)
 
     rp = sub.add_parser("report", help="build the daily report")
     rp.add_argument("--day", default=date.today().isoformat())

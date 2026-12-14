@@ -1,0 +1,149 @@
+"""Tonight's end-to-end test on real past data (runs in AWS, never trades).
+
+1. Load Alpaca 5-minute history since 2016 into S3 (``history.backfill``, resumable across runs).
+2. Replay the whole account (all 8 ETFs, one $100k account, the real risk gate, sit-out rule and
+   1%/10% stops) over every year, with the signed settings and rule table.
+3. Check invariants on every trade: risk within the per-trade budget, flat by the close, no entries
+   after a daily stop or the drawdown halt.
+4. Replay a sample of past sessions from their journals and check the decisions come out identical.
+5. Compare each group with random entries on the last two years, and write a performance summary
+   (``perf``) to ``knowledge-base/test-results/`` for the sync to copy into GitHub.
+
+The strategy is still the placeholder, so the figures test the machinery, not an edge.
+"""
+
+from __future__ import annotations
+
+import json
+import random
+import time
+from datetime import date, datetime, timezone
+
+from . import history, perf, replay, rulebook, signing
+from . import params as params_mod
+from .backtest.simulator import SimSession, run_backtest
+from .clock import session_day
+from .review import ladder
+from .universe import GROUPS, UNIVERSE
+
+RESULTS_DIR = "knowledge-base/test-results"
+
+
+def invariants(res, params: dict) -> list[str]:
+    budget = float(params["account"]["risk_per_trade_usd"])
+    out: list[str] = []
+    for t in res.trades:
+        if t.initial_risk_usd > budget * 1.05 + 0.5:
+            out.append(f"{t.symbol} {t.entry_ts}: risk ${t.initial_risk_usd:.2f} above the ${budget:.0f} budget")
+        if str(t.entry_ts)[:10] != str(t.exit_ts)[:10]:
+            out.append(f"{t.symbol} {t.entry_ts}: held overnight (exit {t.exit_ts})")
+    halts = [e for e in res.guard_events if e.get("event") == "max_drawdown_halt"]
+    if halts:
+        h = str(halts[0]["ts"])
+        late = [t for t in res.trades if str(t.entry_ts) > h]
+        if late:
+            out.append(f"{len(late)} trades entered after the drawdown halt on {h}")
+    for e in res.guard_events:
+        if e.get("event") == "daily_loss_halt":
+            ts = str(e["ts"])
+            after = [t for t in res.trades if str(t.entry_ts)[:10] == ts[:10] and str(t.entry_ts) > ts]
+            if after:
+                out.append(f"{len(after)} trades entered after the daily stop on {ts[:10]}")
+    return out
+
+
+def replay_sample(bars, params: dict, n_days: int = 20, warmup: int = 20, seed: int = 0, rb=None) -> dict:
+    days = sorted({session_day(b.ts) for b in bars})
+    pool = days[warmup:]
+    picks = sorted(random.Random(seed).sample(pool, min(n_days, len(pool))))
+    by_day: dict[str, list] = {}
+    for b in bars:
+        by_day.setdefault(session_day(b.ts), []).append(b)
+    out = {"sessions": 0, "identical": 0, "actions": 0, "mismatches": []}
+    for d in picks:
+        i = days.index(d)
+        window = [b for dd in days[max(0, i - warmup):i + 1] for b in by_day[dd]]
+        snap, events, n = SimSession.run_day_with_journal(window, params, rulebook=rb)
+        chk = replay.check(snap, events)
+        out["sessions"] += 1
+        out["actions"] += n
+        if chk["identical"]:
+            out["identical"] += 1
+        else:
+            out["mismatches"].append({"day": d, "first": chk["mismatches"][:3]})
+    out["days"] = picks
+    return out
+
+
+def _settings(files):
+    """The live settings and rule table. This job never trades or writes settings, so in AWS it runs
+    without the signing key and reads the files unverified (said so in the results)."""
+    import os
+    if os.environ.get("PARAMS_SIGNING_KEY"):
+        p, _ = signing.read_verified(files)
+        p = p or params_mod.default_params()
+        rb, note = rulebook.read_verified(files, p)
+        return p, rb, note
+    raw = files.read("config/params.json")
+    p = json.loads(raw) if raw else params_mod.default_params()
+    rraw = files.read(rulebook.RULEBOOK_PATH)
+    rb = json.loads(rraw) if rraw else rulebook.default_rulebook(p)
+    rulebook.validate(rb, p)
+    return p, rb, "settings and rule table read without a signature check (this job has no signing key)"
+
+
+def run(files, broker, today: date | None = None, first_year: int = history.FIRST_YEAR, budget_s: float = 780,
+        random_runs: int = 100, sample_days: int = 20, backfill_budget_s: float | None = None) -> dict:
+    t0 = time.monotonic()
+    today = today or datetime.now(timezone.utc).date()
+    syms = list(UNIVERSE)
+    bf = history.backfill(broker, files, syms, first_year, today.year, today=today,
+                          time_budget_s=backfill_budget_s if backfill_budget_s is not None else budget_s * 0.6)
+    if bf["remaining"]:
+        return {"status": "loading history", "stored": len(bf["stored"]), "remaining": len(bf["remaining"])}
+    stamp = today.isoformat()
+    md_path, js_path = f"{RESULTS_DIR}/history-{stamp}.md", f"{RESULTS_DIR}/history-{stamp}.json"
+    if files.read(js_path) is not None:
+        return {"status": "already written", "json": js_path}
+    params, rb, note = _settings(files)
+    bars = history.load(files, syms, first_year, today.year)
+    res = run_backtest(bars, params, rulebook=rb)
+    summary = perf.summarize(res, syms)
+    inv = invariants(res, params)
+    rep = replay_sample(bars, params, n_days=sample_days, rb=rb)
+    left = max(10.0, budget_s - (time.monotonic() - t0) - 30)
+    recent = ladder._last_days(bars, 2.0)
+    rnd = {}
+    for g, members in GROUPS.items():
+        gsyms = [s for s in members if s in syms]
+        gb = [b for b in recent if b.symbol in gsyms]
+        cand = run_backtest(gb, params, symbols=gsyms, rulebook=rb)
+        net = round(sum(t.net_pnl for t in cand.trades), 2)
+        tpd = len(cand.trades) / max(1, len({d["day"] for d in cand.daily})) / max(1, len(gsyms))
+        b = ladder.random_entry_benchmark(gb, params, gsyms, net, runs=random_runs, seed=7,
+                                          trades_per_symbol_day=tpd, time_budget_s=left / len(GROUPS))
+        b.pop("nets", None)
+        rnd[g] = b
+    data = {"written_at": datetime.now(timezone.utc).isoformat(), "rulebook": {"version": rb.get("version"), "note": note},
+            "bars": len(bars), "summary": summary, "invariants": inv, "replay": rep, "random_entry": rnd}
+    extra = ["## Invariants (checked on every trade)", "",
+             ("- All held: every trade risked no more than the per-trade budget, closed the same day, and no trade "
+              "started after a daily stop or the drawdown halt." if not inv else
+              f"- {len(inv)} problems found. First ones: " + "; ".join(inv[:5])), "",
+             "## Replay check (past sessions rebuilt from their logged inputs)", "",
+             f"- {rep['identical']} of {rep['sessions']} sample sessions came out identical "
+             f"({rep['actions']} decisions compared). Days: {', '.join(rep['days'])}.", "",
+             "## Random entries (last two years, same stops, sizing and risk gate)", "",
+             "| Group | Strategy net | Random median | Share of random runs beaten | Runs |", "|---|---|---|---|---|"]
+    for g, b in rnd.items():
+        extra.append(f"| {g} | ${b['candidate_net']:,.0f} | "
+                     f"{perf._m(b['random_median'])} | "
+                     f"{b['beaten_frac']:.0%} | {b['runs']} |")
+    extra += ["", "A change only goes live if it beats random entries in at least 95% of runs, wins in at least "
+              "70% of years, and passes the overfitting checks (see knowledge-base/rules/decision-loop.md)."]
+    md = "\n".join(perf.markdown(summary, f"Past-data test, {stamp}", extra)) + "\n"
+    files.write(js_path, json.dumps(data, indent=1, default=str), f"history test {stamp}")
+    files.write(md_path, md, f"history test {stamp}")
+    files.write(f"{RESULTS_DIR}/latest.md", md, f"history test {stamp}")
+    return {"status": "written", "markdown": md_path, "json": js_path, "invariants": len(inv),
+            "replay": f"{rep['identical']}/{rep['sessions']}", "net": summary["portfolio"]["net"]}
