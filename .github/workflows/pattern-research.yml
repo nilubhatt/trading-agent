@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "events, scan, both, or cases (big news events: footprints before the news)"
+        description: "events, scan, both, cases (big news events: footprints before the news), or open (Al Brooks opening claims, then his opening rules)"
         type: choice
-        options: [both, events, scan, cases]
+        options: [both, events, scan, cases, open]
         default: both
       rules:
         description: "Scan only rule ids starting with these prefixes (e.g. B for the Brooks rules); empty = all"
@@ -90,7 +90,7 @@ jobs:
           done
           ls history/5min/*/ | head -90
       - name: Scan
-        if: inputs.action != 'cases'
+        if: inputs.action != 'cases' && inputs.action != 'open'
         env:
           RULES: ${{ inputs.rules }}
           RNAME: ${{ inputs.name }}
@@ -98,6 +98,9 @@ jobs:
       - name: Big news events, footprints before the news
         if: inputs.action == 'cases'
         run: PYTHONPATH=src python -u -m trading_agent research cases --root .
+      - name: Brooks opening claims, then his opening rules
+        if: inputs.action == 'open'
+        run: PYTHONPATH=src python -u -m trading_agent research open --root .
       - name: Commit the results
         run: |
           git config user.name "trading-agent research"

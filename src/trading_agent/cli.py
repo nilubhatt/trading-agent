@@ -278,6 +278,15 @@ def cmd_research(a) -> int:
                     _json.dumps(res, indent=0, default=str), "Event footprints")
         print(cs.report(res, stamp))
         return 0
+    if a.action == "open":
+        # Al Brooks's opening claims: measure them first, then scan the rules drawn from them
+        from .research import brooks_open as bo
+        from .research.days import build_days
+        stamp = date.today().isoformat()
+        md = bo.report(bo.measure(build_days(bars)), stamp, bo.measure({"RW": bo.random_walk()})["RW"])
+        files.write(f"knowledge-base/research/patterns/brooks-open-facts-{stamp}.md", md, "Brooks open facts")
+        print(md)
+        a.rules, a.name = "O", "brooks-open"
     res = rs.scan(bars, files, syms, only=a.rules or None)
     stamp = res["run"][:10]
     base = f"knowledge-base/research/patterns/scan-{a.name + '-' if a.name else ''}{stamp}"
@@ -418,7 +427,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open"])
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
     rs_.add_argument("--root", default=str(REPO))

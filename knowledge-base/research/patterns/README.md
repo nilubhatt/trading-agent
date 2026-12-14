@@ -75,3 +75,38 @@ Scheduled and knowable ahead: FOMC (14:00 ET), unscheduled Fed moves, CPI and jo
 The 9 rules in `knowledge-base/courses/brooks-trading-course/rules.md`, coded in `research/brooks.py` as 18 versions (B1, B1b, B2, B3, B4, B4hl, B4ll, B4b, B5, B6e, B6u, B6d, B6x, B7, B7b, B8, B9a, B9b), each on 5, 15 and 60-minute bars and in two forms: scan form (`s`, enter on the next bar, hold to 15:55) and full form (`f`, Brooks's stop entry 1 cent beyond the signal bar, stop beyond its other end, 2x target, early exit on an opposite signal, flat at 15:55). 108 tests per ETF, no event-filter copies. Full-form days with several trades count as one result; only the "follow" way counts for full form. Swing strength k = 2 only (k = 3 left for later, so it isn't counted). Big bar 2.0 x average range only (1.5 not run). Every Brooks test joins the same trial log, so the luck check now covers the earlier 544 tests too.
 
 Our rules close to his: C14 and C09 (inside-day and narrow-range breakouts) vs B7; C07 and C16 (three bars, opening drive) vs B8; C15 is already his failed breakout of the prior day's extreme.
+
+## Al Brooks on the open (added Dec 14, written before measuring or scanning)
+
+Source: his "trading the open" videos, notes in knowledge-base/courses/brooks-trading-course/videos/.
+Code: src/trading_agent/research/brooks_open.py. Design years 2016-2024 only; the vault is not read.
+
+First we measure his figures as facts (GitHub Actions "pattern research", action `open`; report
+`brooks-open-facts-<date>.md`), each beside the same figure on a random walk with the same bars,
+because some of these hold by arithmetic alone:
+- the day's high or low is already in by bar 1 / 7 / 12 / 15 / 18 / 30 (his 20/50/70/80/90/90+%);
+- a strong first 30 minutes later trades back to the open (his "about half reverse");
+- about 1 day in 5 trends from the open;
+- after 11:00 a break of the first 18 bars' range: the other end holds (his 90%), and a move the size
+  of that range is reached (his target);
+- a failed 18-bar breakout followed by a break of the other side does not come back (his 90%);
+- on a strong bull or bear day the tail was made in the first 90 minutes.
+
+Definitions (ours): strong first 30 minutes = range at least 0.3 x 14-day ATR and the 6th bar closing
+in the outer quarter; trend from the open = open in the outer 10% of the day's range and close in the
+opposite 25%; a breakout is the first bar from 11:00 to 15:00 trading 1 cent beyond the 18-bar range.
+
+Then the rules drawn from them, each a counted trial in trials.jsonl (5-minute bars only; scan form =
+enter at the next bar's open and hold to 15:55; full form = his stop entry, stop and target, flat by
+15:55, stops fill 1 cent worse):
+- O1: break of the 18-bar range, its way (full: stop at the other end, target a measured move).
+- O2: 18-bar breakout fails and the other side breaks, that way (full: stop beyond the day's extreme
+  so far, measured-move target).
+- O3: fade a strong first 30 minutes from 10:00 (full: stop beyond the 30-minute extreme, target the
+  day's open). Overlaps our C16.
+- O4: three strong trend bars in a row in the first 30 minutes, their way (full: stop beyond the day's
+  extreme so far, 2x target). His bar counting: 3-5 big bull bars means not a bear trend day.
+- O5: after four bull (bear) days in a row, buy (sell) at 10:00 when the first 30 minutes closed below
+  (above) the day's open. Scan form only.
+Same bar as the other stage-1 rules: at least 100 trades, Benjamini-Hochberg q <= 0.05 over every
+trial, at least 2 bps net of the spread, both halves and 2 in 3 years the same sign.

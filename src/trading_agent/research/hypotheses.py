@@ -344,10 +344,19 @@ def _brooks() -> list[Hypothesis]:
 BROOKS = _brooks()
 
 
+def _brooks_open() -> list[Hypothesis]:
+    from . import brooks_open as bo
+    return [Hypothesis(f"{rid}_5", f"{words}; 5-min bars", fn, bo.SOURCE, fixed_dir=rid in bo.FULL,
+                       macro_variant=False) for rid, (words, fn) in bo.RULES.items()]
+
+
+BROOKS_OPEN = _brooks_open()
+
+
 def variants() -> list[tuple[str, Hypothesis, bool]]:
     """(variant id, hypothesis, skip macro days). Each variant on each ETF is one counted test."""
     out = []
-    for h in STAGE1 + BROOKS:
+    for h in STAGE1 + BROOKS + BROOKS_OPEN:
         out.append((h.id, h, False))
         if h.macro_variant:
             out.append((h.id + "-nomacro", h, True))

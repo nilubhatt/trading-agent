@@ -510,35 +510,39 @@ def full_form(tf: int, rule: str):
                 busy_until = t0
                 continue
             target = entry + side * 2 * risk
-            exit_slot, exit_px = EXIT_SLOT, d.open_at(EXIT_SLOT)
             # early exit: an opposite good signal bar that finishes after the fill, then triggers
             early = []
             for k in range(s.i + 1, len(bars) - 1):
                 x = bars[k]
                 if x.end >= t0 and x.start < EXIT_SLOT and _good(x) == -side:
                     early.append((bars[k + 1].start, bars[k + 1].end, x.low - TICK if side > 0 else x.high + TICK))
-            for t in range(t0, EXIT_SLOT):
-                if d.h[t] is None:
-                    continue
-                o, h, lo = d.o[t], d.h[t], d.l[t]
-                if (side > 0 and lo <= stop) or (side < 0 and h >= stop):
-                    exit_slot = t
-                    exit_px = (stop - SLIP if t == t0 else min(stop - SLIP, o)) if side > 0 else \
-                        (stop + SLIP if t == t0 else max(stop + SLIP, o))
-                    break
-                if t == t0:
-                    continue
-                hit = next((e for e in early if e[0] <= t <= e[1] and
-                            ((side > 0 and lo <= e[2]) or (side < 0 and h >= e[2]))), None)
-                if hit:
-                    exit_slot, exit_px = t, (min(hit[2] - SLIP, o) if side > 0 else max(hit[2] + SLIP, o))
-                    break
-                if (side > 0 and h >= target + SLIP) or (side < 0 and lo <= target - SLIP):
-                    exit_slot, exit_px = t, (max(target, o) if side > 0 else min(target, o))
-                    break
+            exit_slot, exit_px = manage(d, t0, side, stop, target, early)
             if exit_px is None:
                 break
             trades.append((side, t0, exit_slot, entry, exit_px))
             busy_until = exit_slot
         return trades or None
     return f
+
+
+def manage(d: Day, t0: int, side: int, stop: float, target: float | None, early=()) -> tuple[int, float | None]:
+    """Run a trade filled in slot t0 on 5-minute bars: stop first, then an early-exit trigger
+    (slot range a..b and price), then the target; flat at 15:55. Stops fill 1 cent worse; a target
+    needs a trade 1 cent through it. In the fill bar only the stop is checked (the cautious reading)."""
+    for t in range(t0, EXIT_SLOT):
+        if d.h[t] is None:
+            continue
+        o, h, lo = d.o[t], d.h[t], d.l[t]
+        if (side > 0 and lo <= stop) or (side < 0 and h >= stop):
+            if side > 0:
+                return t, (stop - SLIP if t == t0 else min(stop - SLIP, o))
+            return t, (stop + SLIP if t == t0 else max(stop + SLIP, o))
+        if t == t0:
+            continue
+        hit = next((e for e in early if e[0] <= t <= e[1] and
+                    ((side > 0 and lo <= e[2]) or (side < 0 and h >= e[2]))), None)
+        if hit:
+            return t, (min(hit[2] - SLIP, o) if side > 0 else max(hit[2] + SLIP, o))
+        if target is not None and ((side > 0 and h >= target + SLIP) or (side < 0 and lo <= target - SLIP)):
+            return t, (max(target, o) if side > 0 else min(target, o))
+    return EXIT_SLOT, d.open_at(EXIT_SLOT)
