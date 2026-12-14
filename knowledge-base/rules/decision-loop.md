@@ -51,3 +51,12 @@ every trade (risk within budget, flat by the close, no entries after a stop), re
 sessions, compares each group with random entries, and writes a performance summary to
 `knowledge-base/test-results/`. While the strategy is the placeholder, these figures test the
 machinery, not a trading edge.
+
+## 6. First past-data results (Dec 14, 2026)
+
+Full write-up: `knowledge-base/test-results/history-2026-12-14.md`. The strategy is still the opening-range placeholder, so this tests the machinery, not an edge.
+
+- Machinery works: 20 of 20 sample sessions from 2016 to 2026 replayed identically (367 decisions); no trade held overnight; no entry after a daily stop or the drawdown halt.
+- Risk at the fill: about 4% of trades risked $106 to $117 instead of $100, because the next bar opened further from the stop than the price the size was set at. Open item: size with a buffer or recheck at the fill.
+- Placeholder result: each year as a fresh $100,000 account lost about $8,000 to $10,000 and hit the 10% drawdown halt, every year. Sectors (XLK, XLF, XLE) lost most; equity index made money in 2021 and 2026. The 1% daily stop never fired: three $100-risk trades a day can't lose $1,000.
+- Random entries, last two years: the placeholder beat 82% to 92% of random runs per group, below the 95% bar. No edge, as expected.
