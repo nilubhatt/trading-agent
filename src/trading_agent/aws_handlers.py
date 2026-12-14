@@ -7,6 +7,10 @@ Which secrets each function gets is decided by its IAM role in the template, not
 * Validate:                   settings-signing key (to sign accepted changes). No Alpaca keys,
                               no Claude key: it runs no AI.
 * TradingView webhook:        the webhook passphrase only. It queues alerts; it cannot trade.
+* Trading desk (web app):     Alpaca paper keys for READ calls only (a read-only wrapper hides the
+                              trading calls), the desk's Google client id and allowed accounts. No
+                              signing key, no Claude key. It records desk orders; the Tick runner
+                              carries them out through the risk gate.
 
 Secrets are SSM Parameter Store SecureStrings, read once at cold start into the process
 environment. They are never logged or written anywhere. Files the system reads and writes live
@@ -66,10 +70,64 @@ def _today(event) -> str:
 def tick_handler(event, context):
     _load_secrets()
     from .live.broker import AlpacaPaperBroker
-    from .live.runner import tick
+    from .live.runner import desk_tick, tick
     from .live.state import S3StateStore
 
+    if (event or {}).get("source") == "desk":  # the trading desk asks for a quick look at its orders
+        try:
+            sent = datetime.fromisoformat(str(event.get("sent")))
+        except ValueError:
+            sent = None
+        if sent is None or (datetime.now(timezone.utc) - sent).total_seconds() > 90:
+            return {"skipped": "old or unmarked desk nudge"}  # a nudge held back while a tick ran
+        return desk_tick(AlpacaPaperBroker(), S3StateStore(), _files())
     return tick(AlpacaPaperBroker(), S3StateStore(), _files())
+
+
+_desk = None
+_desk_config: dict = {"at": 0.0, "value": ("", set())}
+
+
+def _desk_settings() -> tuple[str, set]:
+    """The desk's Google client id and allowed accounts, re-read from SSM every minute so Nil can add
+    or change them without a redeploy."""
+    import time
+
+    if time.monotonic() - _desk_config["at"] < 60:
+        return _desk_config["value"]
+    import boto3
+
+    from .desk.auth import parse_allowed
+
+    ssm = boto3.client("ssm")
+
+    def get(var):
+        name = os.environ.get(var)
+        if not name:
+            return ""
+        try:
+            return ssm.get_parameter(Name=name, WithDecryption=True)["Parameter"]["Value"].strip()
+        except ssm.exceptions.ParameterNotFound:
+            return ""
+
+    value = (get("DESK_CLIENT_ID_PARAM"), parse_allowed(get("DESK_ALLOWED_PARAM")))
+    _desk_config.update(at=time.monotonic(), value=value)
+    return value
+
+
+def desk_handler(event, context):
+    """The trading desk web app (Function URL): pages, sign-in and the desk API."""
+    global _desk
+    if _desk is None:
+        _load_secrets()
+        from .desk import api, auth
+        from .live.broker import AlpacaPaperBroker
+
+        _desk = api.Desk(files=_files(), runner=api.S3Runner(), broker=api.ReadOnlyBroker(AlpacaPaperBroker()),
+                         sessions=auth.Sessions(api.S3Bytes()), keys=auth.GoogleKeys(), config=_desk_settings,
+                         nudge=api.lambda_nudge(os.environ.get("TICK_FUNCTION")),
+                         user=os.environ.get("DESK_USER_NAME", "nil"))
+    return _desk.handle(event or {})
 
 
 def premarket_handler(event, context):

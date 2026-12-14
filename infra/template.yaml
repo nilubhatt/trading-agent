@@ -62,6 +62,14 @@ Parameters:
     Description: >
       Who may call the webhook: "tradingview" (TradingView's published sending addresses),
       a comma-separated list of addresses, or "any" (passphrase only).
+  DeskClientIdParam:
+    Type: String
+    Default: /trading-desk/google-client-id
+    Description: SSM parameter (String) holding the Google OAuth web client id for the trading desk.
+  DeskAllowedParam:
+    Type: String
+    Default: /trading-desk/allowed-emails
+    Description: SSM parameter holding the Google account(s) allowed to sign in to the trading desk.
   ExistingGitHubOidcProviderArn:
     Type: String
     Default: ""
@@ -366,6 +374,69 @@ Resources:
       Principal: "*"
       InvokedViaFunctionUrl: true
 
+  # ---------- trading desk: Nil's live dashboard and order ticket (paper only) ----------
+  # Serves the web app and its API. Alpaca keys for READ calls only (the code hides trading calls);
+  # it records desk orders in repo/signals/desk/ and nudges TickFunction, which carries them out
+  # through the risk gate. It cannot write the runner state, signed settings or the rulebook.
+  DeskFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: trading_agent.aws_handlers.desk_handler
+      Timeout: 15
+      MemorySize: 1024
+      Environment:
+        Variables:
+          ALPACA_KEY_ID_PARAM: !Ref AlpacaKeyIdParam
+          ALPACA_SECRET_KEY_PARAM: !Ref AlpacaSecretKeyParam
+          DESK_CLIENT_ID_PARAM: !Ref DeskClientIdParam
+          DESK_ALLOWED_PARAM: !Ref DeskAllowedParam
+          DESK_USER_NAME: nil
+          TICK_FUNCTION: !Ref TickFunction
+      FunctionUrlConfig:
+        AuthType: NONE   # the desk itself checks Google sign-in and its own session on every API call
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: s3:GetObject
+              Resource:
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/state/runner.pkl"
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/*"
+            - Effect: Allow
+              Action: [s3:GetObject, s3:PutObject, s3:DeleteObject]
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/state/desk/*"
+            - Effect: Allow
+              Action: s3:PutObject
+              Resource:
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/signals/desk/*"
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/data/overrides/*"
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/control/pause.json"
+            - Effect: Allow
+              Action: s3:ListBucket   # so a missing file reads as missing, not as access denied
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+            - Effect: Allow
+              Action: ssm:GetParameter
+              Resource:
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaKeyIdParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AlpacaSecretKeyParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${DeskClientIdParam}"
+                - !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${DeskAllowedParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+            - Effect: Allow
+              Action: lambda:InvokeFunction
+              Resource: !GetAtt TickFunction.Arn
+
+  DeskUrlInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref DeskFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
   # ---------- GitHub sync: OIDC, no stored token ----------
   GitHubOidcProvider:
     Type: AWS::IAM::OIDCProvider
@@ -418,5 +489,8 @@ Outputs:
   TradingViewWebhookUrl:
     Description: Paste this into the TradingView alert's Webhook URL box
     Value: !Sub "${TradingViewWebhookFunctionUrl.FunctionUrl}tradingview"
+  DeskUrl:
+    Description: The trading desk web app (open it in Chrome; add it to the Pixel's home screen)
+    Value: !GetAtt DeskFunctionUrl.FunctionUrl
   ReviewMode:
     Value: !Ref ReviewMode
