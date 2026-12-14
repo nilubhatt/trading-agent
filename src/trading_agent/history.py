@@ -6,6 +6,7 @@ current year is refreshed. These files stay in AWS (they are not synced to GitHu
 
 from __future__ import annotations
 
+import json
 import time
 from datetime import date, datetime, timezone
 
@@ -13,6 +14,9 @@ from .backtest.data import bars_to_csv, csv_to_bars
 from .clock import ET
 
 FIRST_YEAR = 2016
+
+
+REFRESHED_PATH = "history/5min/refreshed.json"  # the day each ETF's current year was last downloaded
 
 
 def path(symbol: str, year: int) -> str:
@@ -34,12 +38,15 @@ def backfill(broker, files, symbols: list[str], first_year: int = FIRST_YEAR, la
     t0 = time.monotonic()
     out = {"stored": [], "skipped": [], "remaining": [], "bars": 0}
     todo = [(s, y) for y in range(first_year, last_year + 1) for s in symbols]
+    have = {p for s in symbols for p in files.list(f"history/5min/{s}")}
+    stamp = _read_json(files, REFRESHED_PATH) or {}
     for i, (sym, year) in enumerate(todo):
         key = f"{sym}/{year}"
-        if year < today.year and files.read(path(sym, year)):
+        if path(sym, year) in have and (year < today.year or stamp.get(sym) == today.isoformat()):
             out["skipped"].append(key)
             continue
-        if time_budget_s is not None and time.monotonic() - t0 >= time_budget_s:
+        if time_budget_s is not None and (out["stored"] or "(no data)" in " ".join(out["skipped"])) \
+                and time.monotonic() - t0 >= time_budget_s:  # always do at least one download per run
             out["remaining"] = [f"{s}/{y}" for s, y in todo[i:] if f"{s}/{y}" not in out["skipped"]]
             break
         start = datetime(year, 1, 1, tzinfo=timezone.utc)
@@ -54,7 +61,18 @@ def backfill(broker, files, symbols: list[str], first_year: int = FIRST_YEAR, la
             out["bars"] += len(bars)
         else:
             out["skipped"].append(key + " (no data)")
+        if year == today.year:
+            stamp[sym] = today.isoformat()
+            files.write(REFRESHED_PATH, json.dumps(stamp, indent=1), "History: current year refreshed")
     return out
+
+
+def _read_json(files, p):
+    text = files.read(p)
+    try:
+        return json.loads(text) if text else None
+    except ValueError:
+        return None
 
 
 def load(files, symbols: list[str], first_year: int = FIRST_YEAR, last_year: int | None = None) -> list:

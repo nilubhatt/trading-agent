@@ -52,3 +52,34 @@ def test_run_waits_for_history_then_writes_results_once(tmp_path):
     assert set(data["random_entry"]) == {"equity_index", "sectors", "commodities"}
     again = R.run(files, broker, today=date(2026, 1, 10), first_year=2025, budget_s=60, random_runs=3, sample_days=2)
     assert again["status"] == "already written"
+
+
+def test_run_resumes_across_short_runs_and_says_where_it_is(tmp_path):
+    """On AWS one run has 15 minutes, so the work is split into steps saved as it goes: each run
+    picks up where the last stopped, and the progress file always says which step it is on."""
+    files = LocalFileStore(tmp_path)
+    syms = list(UNIVERSE)
+    bars = synthetic.generate(syms, date(2025, 10, 1), 70, seed=7)
+    broker = _Broker(bars)
+    kw = dict(today=date(2026, 1, 10), first_year=2025, random_runs=4, sample_days=3)
+    outs = [R.run(files, broker, budget_s=0.0, **kw) for _ in range(40)]
+    statuses = [o["status"] for o in outs]
+    assert "in progress" in statuses, statuses
+    assert statuses[-1] in ("written", "already written"), statuses
+    status = json.loads(files.read(R.STATUS_PATH))
+    assert status["step"] == "finished"
+    data = json.loads(files.read(R.RESULTS_DIR + "/history-2026-01-10.json"))
+    assert data["replay"]["sessions"] == 3 and data["replay"]["identical"] == 3
+    assert all(b["runs"] >= 4 for b in data["random_entry"].values())
+
+
+def test_current_year_downloads_once_a_day(tmp_path):
+    files = LocalFileStore(tmp_path)
+    bars = synthetic.generate(["SPY"], date(2025, 12, 1), 40, seed=3)
+    broker = _Broker(bars)
+    H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 10))
+    n = len(broker.calls)
+    out = H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 10))
+    assert len(broker.calls) == n and out["remaining"] == []
+    H.backfill(broker, files, ["SPY"], 2025, 2026, today=date(2026, 1, 11))
+    assert len(broker.calls) == n + 1

@@ -40,8 +40,11 @@ def test_backfill_stores_one_file_per_symbol_year_and_skips_what_is_there(tmp_pa
     assert len(loaded) == len([b for b in bars if H.regular_hours(b.ts)])
     n = len(broker.calls)
     again = H.backfill(broker, files, ["SPY", "UNG"], 2025, 2026, today=date(2026, 1, 10))
-    # past years are kept; only the current year is refreshed
-    assert again["skipped"] == ["SPY/2025", "UNG/2025"] and len(broker.calls) == n + 2
+    # the same day: nothing is downloaded again
+    assert len(again["skipped"]) == 4 and len(broker.calls) == n
+    later = H.backfill(broker, files, ["SPY", "UNG"], 2025, 2026, today=date(2026, 1, 11))
+    # the next day: past years are kept; only the current year is refreshed
+    assert later["skipped"] == ["SPY/2025", "UNG/2025"] and len(broker.calls) == n + 2
 
 
 def test_backfill_stops_cleanly_at_its_time_budget_and_reports_what_is_left(tmp_path):

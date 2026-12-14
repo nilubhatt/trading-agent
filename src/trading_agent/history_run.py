@@ -52,10 +52,24 @@ def invariants(res, params: dict) -> list[str]:
     return out
 
 
-def replay_sample(bars, params: dict, n_days: int = 20, warmup: int = 20, seed: int = 0, rb=None) -> dict:
+def _sample_days(bars, n_days: int, warmup: int = 20, seed: int = 0) -> list[str]:
     days = sorted({session_day(b.ts) for b in bars})
     pool = days[warmup:]
-    picks = sorted(random.Random(seed).sample(pool, min(n_days, len(pool))))
+    return sorted(random.Random(seed).sample(pool, min(n_days, len(pool))))
+
+
+def _random_stats(v: dict) -> dict:
+    import statistics
+    nets, c = v["nets"], v.get("candidate_net", 0.0)
+    return {"runs": len(nets), "candidate_net": c,
+            "beaten_frac": round(sum(1 for n in nets if n < c) / len(nets), 4) if nets else 0.0,
+            "random_median": round(statistics.median(nets), 2) if nets else None}
+
+
+def replay_sample(bars, params: dict, n_days: int = 20, warmup: int = 20, seed: int = 0, rb=None,
+                  only_days: list[str] | None = None) -> dict:
+    days = sorted({session_day(b.ts) for b in bars})
+    picks = sorted(only_days) if only_days is not None else _sample_days(bars, n_days, warmup, seed)
     by_day: dict[str, list] = {}
     for b in bars:
         by_day.setdefault(session_day(b.ts), []).append(b)
@@ -103,9 +117,10 @@ def _status(files, **kw) -> None:
 def run(files, broker, today: date | None = None, **kw) -> dict:
     """Same as ``_run``, but leaves a progress file (and any error) where the sync copies it."""
     import traceback
+    _status(files, step="started")
     try:
         out = _run(files, broker, today, **kw)
-        _status(files, step="finished", result=out)
+        _status(files, step="finished" if out["status"] in ("written", "already written") else out["status"], result=out)
         return out
     except Exception as e:
         _status(files, step="failed", error=f"{type(e).__name__}: {e}", trace=traceback.format_exc()[-3000:])
@@ -114,7 +129,12 @@ def run(files, broker, today: date | None = None, **kw) -> dict:
 
 def _run(files, broker, today: date | None = None, first_year: int = history.FIRST_YEAR, budget_s: float = 780,
         random_runs: int = 100, sample_days: int = 20, backfill_budget_s: float | None = None) -> dict:
+    """One AWS run has 15 minutes and the whole job takes longer, so it goes in steps saved to a
+    work file as they finish: account replay, sample-session replays (a few days at a time), then
+    random entries for each group (a batch at a time). Each run picks up where the last stopped,
+    and always does at least one piece, so the job finishes over a few scheduled runs."""
     t0 = time.monotonic()
+    left = lambda: budget_s - (time.monotonic() - t0)  # noqa: E731
     today = today or datetime.now(timezone.utc).date()
     syms = list(UNIVERSE)
     bf = history.backfill(broker, files, syms, first_year, today.year, today=today,
@@ -125,28 +145,66 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
     md_path, js_path = f"{RESULTS_DIR}/history-{stamp}.md", f"{RESULTS_DIR}/history-{stamp}.json"
     if files.read(js_path) is not None:
         return {"status": "already written", "json": js_path}
+    work_path = f"{RESULTS_DIR}/work-{stamp}.json"
+    work = json.loads(files.read(work_path) or "{}")
+    save = lambda: files.write(work_path, json.dumps(work, default=str), f"past-data test work {stamp}")  # noqa: E731
     params, rb, note = _settings(files)
-    _status(files, step="loading bars", elapsed_s=round(time.monotonic() - t0))
+    _status(files, step="loading bars", done=sorted(work), elapsed_s=round(time.monotonic() - t0))
     bars = history.load(files, syms, first_year, today.year)
-    _status(files, step="replaying the whole account", bars=len(bars), elapsed_s=round(time.monotonic() - t0))
-    res = run_backtest(bars, params, rulebook=rb)
-    _status(files, step="sample replays and random entries", trades=len(res.trades), elapsed_s=round(time.monotonic() - t0))
-    summary = perf.summarize(res, syms)
-    inv = invariants(res, params)
-    rep = replay_sample(bars, params, n_days=sample_days, rb=rb)
-    left = max(10.0, budget_s - (time.monotonic() - t0) - 30)
-    recent = ladder._last_days(bars, 2.0)
-    rnd = {}
+    did = 0
+    if "summary" not in work:
+        _status(files, step="replaying the whole account", bars=len(bars), elapsed_s=round(time.monotonic() - t0))
+        res = run_backtest(bars, params, rulebook=rb)
+        work["summary"] = perf.summarize(res, syms)
+        work["invariants"] = invariants(res, params)
+        save()
+        did += 1
+    # sample sessions, a few at a time
+    rep = work.setdefault("replay", {"sessions": 0, "identical": 0, "actions": 0, "mismatches": [], "days": []})
+    picks = _sample_days(bars, sample_days)
+    todo = [d for d in picks if d not in rep["days"]]
+    if todo:
+        _status(files, step="sample replays", done=len(rep["days"]), of=len(picks), elapsed_s=round(time.monotonic() - t0))
+    for d in todo:
+        if did and left() < 60:
+            break
+        one = replay_sample(bars, params, rb=rb, only_days=[d])
+        for k in ("sessions", "identical", "actions"):
+            rep[k] += one[k]
+        rep["mismatches"] += one["mismatches"]
+        rep["days"].append(d)
+        save()
+        did += 1
+    if len(rep["days"]) < len(picks):
+        return {"status": "in progress", "step": "sample replays", "done": len(rep["days"]), "of": len(picks)}
+    # random entries, one group and a batch of runs at a time
+    rnd = work.setdefault("random", {})
+    recent = None
     for g, members in GROUPS.items():
         gsyms = [s for s in members if s in syms]
-        gb = [b for b in recent if b.symbol in gsyms]
-        cand = run_backtest(gb, params, symbols=gsyms, rulebook=rb)
-        net = round(sum(t.net_pnl for t in cand.trades), 2)
-        tpd = len(cand.trades) / max(1, len({d["day"] for d in cand.daily})) / max(1, len(gsyms))
-        b = ladder.random_entry_benchmark(gb, params, gsyms, net, runs=random_runs, seed=7,
-                                          trades_per_symbol_day=tpd, time_budget_s=left / len(GROUPS))
-        b.pop("nets", None)
-        rnd[g] = b
+        cur = rnd.setdefault(g, {"nets": [], "batches": 0})
+        while len(cur["nets"]) < random_runs:
+            if did and left() < 60:
+                return {"status": "in progress", "step": f"random entries ({g})", "done": len(cur["nets"]),
+                        "of": random_runs}
+            recent = recent if recent is not None else ladder._last_days(bars, 2.0)
+            gb = [b for b in recent if b.symbol in gsyms]
+            if "candidate_net" not in cur:
+                cand = run_backtest(gb, params, symbols=gsyms, rulebook=rb)
+                cur["candidate_net"] = round(sum(t.net_pnl for t in cand.trades), 2)
+                cur["tpd"] = len(cand.trades) / max(1, len({x["day"] for x in cand.daily})) / max(1, len(gsyms))
+            _status(files, step=f"random entries ({g})", done=len(cur["nets"]), of=random_runs,
+                    elapsed_s=round(time.monotonic() - t0))
+            b = ladder.random_entry_benchmark(gb, params, gsyms, cur["candidate_net"],
+                                              runs=random_runs - len(cur["nets"]), seed=7 + cur["batches"],
+                                              trades_per_symbol_day=cur["tpd"], time_budget_s=max(1.0, left() - 60))
+            cur["nets"] += b["nets"]
+            cur["batches"] += 1
+            save()
+            did += 1
+    summary, inv = work["summary"], work["invariants"]
+    rep["days"] = sorted(rep["days"])
+    rnd = {g: _random_stats(v) for g, v in rnd.items()}
     data = {"written_at": datetime.now(timezone.utc).isoformat(), "rulebook": {"version": rb.get("version"), "note": note},
             "bars": len(bars), "summary": summary, "invariants": inv, "replay": rep, "random_entry": rnd}
     extra = ["## Invariants (checked on every trade)", "",
