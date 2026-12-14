@@ -1,0 +1,484 @@
+{
+"events": [
+{
+"id": "brexit",
+"name": "UK votes to leave the EU",
+"public": "2016-06-23 23:00",
+"symbols": [
+"SPY",
+"GLD",
+"XLF",
+"IWM"
+],
+"note": "Result clear overnight after the US close."
+},
+{
+"id": "soleimani",
+"name": "US strike kills Soleimani",
+"public": "2020-01-02 20:30",
+"symbols": [
+"SPY",
+"XLE",
+"GLD",
+"UNG"
+],
+"note": "Reported in the evening after the US close."
+},
+{
+"id": "covid_italy",
+"name": "Covid outbreak in Italy over the weekend",
+"public": "2020-02-23 12:00",
+"symbols": [
+"SPY",
+"QQQ",
+"IWM",
+"GLD"
+],
+"note": "Weekend news; first US session Feb 24."
+},
+{
+"id": "russia_invasion",
+"name": "Russia invades Ukraine",
+"public": "2022-02-23 21:50",
+"symbols": [
+"SPY",
+"XLE",
+"GLD",
+"UNG"
+],
+"note": "Putin's announcement late evening US time."
+},
+{
+"id": "svb",
+"name": "SVB capital raise and losses announced",
+"public": "2023-03-08 16:30",
+"symbols": [
+"XLF",
+"SPY",
+"IWM"
+],
+"note": "After-close announcement; bank failed Mar 10."
+},
+{
+"id": "hamas_attack",
+"name": "Hamas attack on Israel",
+"public": "2023-10-07 06:00",
+"symbols": [
+"XLE",
+"GLD",
+"SPY"
+],
+"note": "Saturday; first US session Oct 9."
+},
+{
+"id": "btc_etf",
+"name": "SEC approves spot bitcoin ETFs",
+"public": "2024-01-10 16:15",
+"symbols": [
+"QQQ",
+"SPY"
+],
+"note": "None of our ETFs holds bitcoin; kept because Nil asked about it."
+},
+{
+"id": "iran_apr2024",
+"name": "Iran drone and missile attack on Israel",
+"public": "2024-04-13 16:00",
+"symbols": [
+"XLE",
+"GLD",
+"SPY"
+],
+"note": "Saturday; first US session Apr 15."
+},
+{
+"id": "iran_oct2024",
+"name": "US warns Iran is about to launch missiles at Israel",
+"public": "2024-10-01 11:00",
+"symbols": [
+"XLE",
+"GLD",
+"SPY"
+],
+"note": "Reported during the US session, so the hour before is visible."
+}
+],
+"rows": [
+{
+"event": "brexit",
+"name": "UK votes to leave the EU",
+"symbol": "SPY",
+"public": "2016-06-23 23:00",
+"reaction_day": "2016-06-24",
+"vol_z": 0.38781653816404116,
+"drift_sd": 1.2399651209523161,
+"vol_pctile": 72.40437158469945,
+"reaction_pct": -3.6123152161831706,
+"same_sign": false
+},
+{
+"event": "brexit",
+"name": "UK votes to leave the EU",
+"symbol": "GLD",
+"public": "2016-06-23 23:00",
+"reaction_day": "2016-06-24",
+"vol_z": 0.39494623446891697,
+"drift_sd": -1.5783816136155238,
+"vol_pctile": 73.36065573770492,
+"reaction_pct": 4.8792672772689505,
+"same_sign": false
+},
+{
+"event": "brexit",
+"name": "UK votes to leave the EU",
+"symbol": "XLF",
+"public": "2016-06-23 23:00",
+"reaction_day": "2016-06-24",
+"vol_z": 0.6491281141843994,
+"drift_sd": 0.9269518714647503,
+"vol_pctile": 79.09836065573771,
+"reaction_pct": -5.442176870748295,
+"same_sign": false
+},
+{
+"event": "brexit",
+"name": "UK votes to leave the EU",
+"symbol": "IWM",
+"public": "2016-06-23 23:00",
+"reaction_day": "2016-06-24",
+"vol_z": 0.1932870844065848,
+"drift_sd": 0.15271949732722154,
+"vol_pctile": 62.15846994535519,
+"reaction_pct": -3.8326163472819696,
+"same_sign": false
+},
+{
+"event": "soleimani",
+"name": "US strike kills Soleimani",
+"symbol": "SPY",
+"public": "2020-01-02 20:30",
+"reaction_day": "2020-01-03",
+"vol_z": -0.6574636910073983,
+"drift_sd": 0.8377079385078148,
+"vol_pctile": 29.918032786885245,
+"reaction_pct": -0.7381073302861085,
+"same_sign": false
+},
+{
+"event": "soleimani",
+"name": "US strike kills Soleimani",
+"symbol": "XLE",
+"public": "2020-01-02 20:30",
+"reaction_day": "2020-01-03",
+"vol_z": -0.43916506883302364,
+"drift_sd": -0.21236220135386857,
+"vol_pctile": 36.612021857923494,
+"reaction_pct": -0.30368763557483414,
+"same_sign": true
+},
+{
+"event": "soleimani",
+"name": "US strike kills Soleimani",
+"symbol": "GLD",
+"public": "2020-01-02 20:30",
+"reaction_day": "2020-01-03",
+"vol_z": -0.06906538749109628,
+"drift_sd": 0.7110764935346617,
+"vol_pctile": 53.41530054644809,
+"reaction_pct": 1.3547311379741522,
+"same_sign": true
+},
+{
+"event": "soleimani",
+"name": "US strike kills Soleimani",
+"symbol": "UNG",
+"public": "2020-01-02 20:30",
+"reaction_day": "2020-01-03",
+"vol_z": 0.9287901295040878,
+"drift_sd": -0.7945924348483538,
+"vol_pctile": 82.78688524590164,
+"reaction_pct": -0.4250151791135415,
+"same_sign": true
+},
+{
+"event": "covid_italy",
+"name": "Covid outbreak in Italy over the weekend",
+"symbol": "SPY",
+"public": "2020-02-23 12:00",
+"reaction_day": "2020-02-24",
+"vol_z": 0.5625110662165015,
+"drift_sd": -0.7684217310612814,
+"vol_pctile": 76.91256830601093,
+"reaction_pct": -3.3211305695722393,
+"same_sign": true
+},
+{
+"event": "covid_italy",
+"name": "Covid outbreak in Italy over the weekend",
+"symbol": "QQQ",
+"public": "2020-02-23 12:00",
+"reaction_day": "2020-02-24",
+"vol_z": 1.079364169315632,
+"drift_sd": -0.2719403778140492,
+"vol_pctile": 88.93442622950819,
+"reaction_pct": -3.872984236274679,
+"same_sign": true
+},
+{
+"event": "covid_italy",
+"name": "Covid outbreak in Italy over the weekend",
+"symbol": "IWM",
+"public": "2020-02-23 12:00",
+"reaction_day": "2020-02-24",
+"vol_z": 0.2242533263067779,
+"drift_sd": 0.11692472878536853,
+"vol_pctile": 63.387978142076506,
+"reaction_pct": -3.0549236269093227,
+"same_sign": false
+},
+{
+"event": "covid_italy",
+"name": "Covid outbreak in Italy over the weekend",
+"symbol": "GLD",
+"public": "2020-02-23 12:00",
+"reaction_day": "2020-02-24",
+"vol_z": 1.1075742632521322,
+"drift_sd": 4.293946741362171,
+"vol_pctile": 89.89071038251366,
+"reaction_pct": 0.9503491078355353,
+"same_sign": true
+},
+{
+"event": "russia_invasion",
+"name": "Russia invades Ukraine",
+"symbol": "SPY",
+"public": "2022-02-23 21:50",
+"reaction_day": "2022-02-24",
+"vol_z": 0.4022271812877336,
+"drift_sd": -2.0747958056202216,
+"vol_pctile": 73.08743169398907,
+"reaction_pct": 1.5023734976264969,
+"same_sign": false
+},
+{
+"event": "russia_invasion",
+"name": "Russia invades Ukraine",
+"symbol": "XLE",
+"public": "2022-02-23 21:50",
+"reaction_day": "2022-02-24",
+"vol_z": 0.23602641985132186,
+"drift_sd": 1.1889510780294332,
+"vol_pctile": 64.07103825136612,
+"reaction_pct": -0.8353637312913387,
+"same_sign": false
+},
+{
+"event": "russia_invasion",
+"name": "Russia invades Ukraine",
+"symbol": "GLD",
+"public": "2022-02-23 21:50",
+"reaction_day": "2022-02-24",
+"vol_z": 1.3446943301275587,
+"drift_sd": 5.041794052380568,
+"vol_pctile": 93.5792349726776,
+"reaction_pct": -0.6226161094906923,
+"same_sign": false
+},
+{
+"event": "russia_invasion",
+"name": "Russia invades Ukraine",
+"symbol": "UNG",
+"public": "2022-02-23 21:50",
+"reaction_day": "2022-02-24",
+"vol_z": -0.10107425248574474,
+"drift_sd": 1.041193545821702,
+"vol_pctile": 45.49180327868852,
+"reaction_pct": 1.1166253101736912,
+"same_sign": true
+},
+{
+"event": "svb",
+"name": "SVB capital raise and losses announced",
+"symbol": "XLF",
+"public": "2023-03-08 16:30",
+"reaction_day": "2023-03-09",
+"vol_z": 0.4230899872420768,
+"drift_sd": -1.3337980196154715,
+"vol_pctile": 72.1311475409836,
+"reaction_pct": -4.071710726223021,
+"same_sign": true
+},
+{
+"event": "svb",
+"name": "SVB capital raise and losses announced",
+"symbol": "SPY",
+"public": "2023-03-08 16:30",
+"reaction_day": "2023-03-09",
+"vol_z": 0.5632521657252798,
+"drift_sd": 0.44149930986904895,
+"vol_pctile": 76.91256830601093,
+"reaction_pct": -1.837153069806563,
+"same_sign": false
+},
+{
+"event": "svb",
+"name": "SVB capital raise and losses announced",
+"symbol": "IWM",
+"public": "2023-03-08 16:30",
+"reaction_day": "2023-03-09",
+"vol_z": 0.3016242095933747,
+"drift_sd": -0.7137447596170754,
+"vol_pctile": 67.21311475409836,
+"reaction_pct": -2.784313725490195,
+"same_sign": true
+},
+{
+"event": "hamas_attack",
+"name": "Hamas attack on Israel",
+"symbol": "XLE",
+"public": "2023-10-07 06:00",
+"reaction_day": "2023-10-09",
+"vol_z": 1.4521976065109807,
+"drift_sd": -2.2871610338499924,
+"vol_pctile": 94.39890710382514,
+"reaction_pct": 3.438542468565564,
+"same_sign": false
+},
+{
+"event": "hamas_attack",
+"name": "Hamas attack on Israel",
+"symbol": "GLD",
+"public": "2023-10-07 06:00",
+"reaction_day": "2023-10-09",
+"vol_z": 1.9642154351492067,
+"drift_sd": -1.198346112425832,
+"vol_pctile": 97.95081967213115,
+"reaction_pct": 1.856216853270487,
+"same_sign": false
+},
+{
+"event": "hamas_attack",
+"name": "Hamas attack on Israel",
+"symbol": "SPY",
+"public": "2023-10-07 06:00",
+"reaction_day": "2023-10-09",
+"vol_z": 1.126076553728762,
+"drift_sd": 0.32289281898439576,
+"vol_pctile": 90.57377049180327,
+"reaction_pct": 0.6397720962796782,
+"same_sign": true
+},
+{
+"event": "btc_etf",
+"name": "SEC approves spot bitcoin ETFs",
+"symbol": "QQQ",
+"public": "2024-01-10 16:15",
+"reaction_day": "2024-01-11",
+"vol_z": -0.5922418998120963,
+"drift_sd": 0.3984586792298495,
+"vol_pctile": 28.005464480874316,
+"reaction_pct": 0.19617581326050182,
+"same_sign": true
+},
+{
+"event": "btc_etf",
+"name": "SEC approves spot bitcoin ETFs",
+"symbol": "SPY",
+"public": "2024-01-10 16:15",
+"reaction_day": "2024-01-11",
+"vol_z": -0.2531102166309012,
+"drift_sd": 0.9639100787730227,
+"vol_pctile": 45.90163934426229,
+"reaction_pct": -0.04117902037278354,
+"same_sign": false
+},
+{
+"event": "iran_apr2024",
+"name": "Iran drone and missile attack on Israel",
+"symbol": "XLE",
+"public": "2024-04-13 16:00",
+"reaction_day": "2024-04-15",
+"vol_z": 0.6382761074623226,
+"drift_sd": -0.23107930411346808,
+"vol_pctile": 80.19125683060109,
+"reaction_pct": -0.8988764044943753,
+"same_sign": true
+},
+{
+"event": "iran_apr2024",
+"name": "Iran drone and missile attack on Israel",
+"symbol": "GLD",
+"public": "2024-04-13 16:00",
+"reaction_day": "2024-04-15",
+"vol_z": 2.114038302901245,
+"drift_sd": 1.3747994923844877,
+"vol_pctile": 98.08743169398907,
+"reaction_pct": 1.8626953755360054,
+"same_sign": true
+},
+{
+"event": "iran_apr2024",
+"name": "Iran drone and missile attack on Israel",
+"symbol": "SPY",
+"public": "2024-04-13 16:00",
+"reaction_day": "2024-04-15",
+"vol_z": 0.13117143152968094,
+"drift_sd": -0.9342508976207726,
+"vol_pctile": 64.75409836065573,
+"reaction_pct": -1.2375289730928163,
+"same_sign": true
+},
+{
+"event": "iran_oct2024",
+"name": "US warns Iran is about to launch missiles at Israel",
+"symbol": "XLE",
+"public": "2024-10-01 11:00",
+"reaction_day": "2024-10-01",
+"vol_z": 0.5666372416079912,
+"drift_sd": -0.8573133278698253,
+"vol_pctile": 78.55191256830601,
+"reaction_pct": 2.22706366497214,
+"hour_vol_z": 3.0729081111705487,
+"hour_move_pct": 0.7166746297180948,
+"same_sign": false
+},
+{
+"event": "iran_oct2024",
+"name": "US warns Iran is about to launch missiles at Israel",
+"symbol": "GLD",
+"public": "2024-10-01 11:00",
+"reaction_day": "2024-10-01",
+"vol_z": 0.7683215371829382,
+"drift_sd": -0.2853421512900949,
+"vol_pctile": 83.87978142076503,
+"reaction_pct": 1.0366104483751526,
+"hour_vol_z": 0.7964386854416905,
+"hour_move_pct": -0.352869600486716,
+"same_sign": false
+},
+{
+"event": "iran_oct2024",
+"name": "US warns Iran is about to launch missiles at Israel",
+"symbol": "SPY",
+"public": "2024-10-01 11:00",
+"reaction_day": "2024-10-01",
+"vol_z": -0.32747044289208366,
+"drift_sd": 0.34108170054011583,
+"vol_pctile": 43.5792349726776,
+"reaction_pct": -0.928615987879855,
+"hour_vol_z": 1.753544506682695,
+"hour_move_pct": -0.2551066237895805,
+"same_sign": false
+}
+],
+"ordinary_windows": {
+"GLD": 732,
+"IWM": 732,
+"QQQ": 732,
+"SPY": 732,
+"UNG": 732,
+"XLE": 732,
+"XLF": 732,
+"XLK": 732
+}
+}
