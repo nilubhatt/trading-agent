@@ -50,7 +50,7 @@
 "2026q3": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip: HTTP Error 403: Forbidden",
 "2026q4": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q4_form345.zip: HTTP Error 403: Forbidden"
 },
-"fetched": "2026-12-14T21:39:22+00:00",
+"fetched": "2026-12-14T22:13:37+00:00",
 "quarters": [],
 "source": "SEC insider transaction data sets (Forms 3, 4, 5)"
 }

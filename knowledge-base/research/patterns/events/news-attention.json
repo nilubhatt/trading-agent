@@ -5,6 +5,734 @@
 "fed_rates": {},
 "gold": {},
 "iran": {
+"2017-07-01": {
+"all": 396436,
+"n": 1640
+},
+"2017-07-02": {
+"all": 371913,
+"n": 2086
+},
+"2017-07-03": {
+"all": 556226,
+"n": 3031
+},
+"2017-07-04": {
+"all": 540275,
+"n": 2531
+},
+"2017-07-05": {
+"all": 528369,
+"n": 3108
+},
+"2017-07-06": {
+"all": 595517,
+"n": 3892
+},
+"2017-07-07": {
+"all": 566311,
+"n": 3586
+},
+"2017-07-08": {
+"all": 403913,
+"n": 2062
+},
+"2017-07-09": {
+"all": 376723,
+"n": 1684
+},
+"2017-07-10": {
+"all": 552863,
+"n": 1982
+},
+"2017-07-11": {
+"all": 610662,
+"n": 2581
+},
+"2017-07-12": {
+"all": 628745,
+"n": 2372
+},
+"2017-07-13": {
+"all": 582384,
+"n": 1792
+},
+"2017-07-14": {
+"all": 559190,
+"n": 1718
+},
+"2017-07-15": {
+"all": 375192,
+"n": 1647
+},
+"2017-07-16": {
+"all": 341556,
+"n": 1695
+},
+"2017-07-17": {
+"all": 559265,
+"n": 2750
+},
+"2017-07-18": {
+"all": 580912,
+"n": 5922
+},
+"2017-07-19": {
+"all": 630581,
+"n": 4556
+},
+"2017-07-20": {
+"all": 584050,
+"n": 2738
+},
+"2017-07-21": {
+"all": 553851,
+"n": 2432
+},
+"2017-07-22": {
+"all": 402609,
+"n": 3096
+},
+"2017-07-23": {
+"all": 355763,
+"n": 2821
+},
+"2017-07-24": {
+"all": 591647,
+"n": 2625
+},
+"2017-07-25": {
+"all": 649693,
+"n": 4511
+},
+"2017-07-26": {
+"all": 607441,
+"n": 6435
+},
+"2017-07-27": {
+"all": 622922,
+"n": 4828
+},
+"2017-07-28": {
+"all": 607879,
+"n": 6397
+},
+"2017-07-29": {
+"all": 438089,
+"n": 6011
+},
+"2017-07-30": {
+"all": 399877,
+"n": 3223
+},
+"2017-07-31": {
+"all": 630566,
+"n": 4063
+},
+"2017-08-01": {
+"all": 645817,
+"n": 3541
+},
+"2017-08-02": {
+"all": 690524,
+"n": 6585
+},
+"2017-08-03": {
+"all": 638560,
+"n": 5661
+},
+"2017-08-04": {
+"all": 635373,
+"n": 2765
+},
+"2017-08-05": {
+"all": 397022,
+"n": 2552
+},
+"2017-08-06": {
+"all": 361365,
+"n": 2298
+},
+"2017-08-07": {
+"all": 616868,
+"n": 3398
+},
+"2017-08-08": {
+"all": 644359,
+"n": 3102
+},
+"2017-08-09": {
+"all": 649714,
+"n": 2873
+},
+"2017-08-10": {
+"all": 577925,
+"n": 2502
+},
+"2017-08-11": {
+"all": 577369,
+"n": 2389
+},
+"2017-08-12": {
+"all": 407685,
+"n": 1862
+},
+"2017-08-13": {
+"all": 361785,
+"n": 3277
+},
+"2017-08-14": {
+"all": 560000,
+"n": 2779
+},
+"2017-08-15": {
+"all": 640227,
+"n": 4797
+},
+"2017-08-16": {
+"all": 639190,
+"n": 3545
+},
+"2017-08-17": {
+"all": 658802,
+"n": 3083
+},
+"2017-08-18": {
+"all": 570503,
+"n": 2072
+},
+"2017-08-19": {
+"all": 422148,
+"n": 1467
+},
+"2017-08-20": {
+"all": 369867,
+"n": 2172
+},
+"2017-08-21": {
+"all": 597743,
+"n": 2124
+},
+"2017-08-22": {
+"all": 611343,
+"n": 2568
+},
+"2017-08-23": {
+"all": 650017,
+"n": 2394
+},
+"2017-08-24": {
+"all": 265654,
+"n": 1400
+},
+"2017-08-25": {
+"all": 538796,
+"n": 2351
+},
+"2017-08-26": {
+"all": 435928,
+"n": 1702
+},
+"2017-08-27": {
+"all": 383250,
+"n": 1364
+},
+"2017-08-28": {
+"all": 390043,
+"n": 1610
+},
+"2017-08-29": {
+"all": 670206,
+"n": 2553
+},
+"2017-08-30": {
+"all": 682102,
+"n": 2592
+},
+"2017-08-31": {
+"all": 587787,
+"n": 1898
+},
+"2017-09-01": {
+"all": 579761,
+"n": 1502
+},
+"2017-09-02": {
+"all": 417828,
+"n": 1267
+},
+"2017-09-03": {
+"all": 375844,
+"n": 2075
+},
+"2017-09-04": {
+"all": 537094,
+"n": 2203
+},
+"2017-09-05": {
+"all": 610794,
+"n": 2433
+},
+"2017-09-06": {
+"all": 683987,
+"n": 2368
+},
+"2017-09-07": {
+"all": 668171,
+"n": 2689
+},
+"2017-09-08": {
+"all": 647998,
+"n": 2210
+},
+"2017-09-09": {
+"all": 429960,
+"n": 1448
+},
+"2017-09-10": {
+"all": 411500,
+"n": 1966
+},
+"2017-09-11": {
+"all": 643116,
+"n": 2885
+},
+"2017-09-12": {
+"all": 698020,
+"n": 3185
+},
+"2017-09-13": {
+"all": 679735,
+"n": 2522
+},
+"2017-09-14": {
+"all": 684334,
+"n": 4319
+},
+"2017-09-15": {
+"all": 568382,
+"n": 3988
+},
+"2017-09-16": {
+"all": 408913,
+"n": 2661
+},
+"2017-09-17": {
+"all": 402122,
+"n": 2604
+},
+"2017-09-18": {
+"all": 626067,
+"n": 4457
+},
+"2017-09-19": {
+"all": 676489,
+"n": 6525
+},
+"2017-09-20": {
+"all": 698366,
+"n": 7140
+},
+"2017-09-21": {
+"all": 697649,
+"n": 5894
+},
+"2017-09-22": {
+"all": 605271,
+"n": 4694
+},
+"2017-09-23": {
+"all": 443473,
+"n": 5865
+},
+"2017-09-24": {
+"all": 384082,
+"n": 4435
+},
+"2017-09-25": {
+"all": 651733,
+"n": 5846
+},
+"2017-09-26": {
+"all": 652905,
+"n": 4274
+},
+"2017-09-27": {
+"all": 622285,
+"n": 2746
+},
+"2017-09-28": {
+"all": 652886,
+"n": 2605
+},
+"2017-09-29": {
+"all": 597897,
+"n": 2406
+},
+"2017-09-30": {
+"all": 387916,
+"n": 1771
+},
+"2017-10-01": {
+"all": 348336,
+"n": 1240
+},
+"2017-10-02": {
+"all": 580615,
+"n": 2332
+},
+"2017-10-03": {
+"all": 657347,
+"n": 2655
+},
+"2017-10-04": {
+"all": 589476,
+"n": 2640
+},
+"2017-10-05": {
+"all": 655879,
+"n": 3292
+},
+"2017-10-06": {
+"all": 575176,
+"n": 4691
+},
+"2017-10-07": {
+"all": 415685,
+"n": 3337
+},
+"2017-10-08": {
+"all": 387895,
+"n": 3274
+},
+"2017-10-09": {
+"all": 641327,
+"n": 4256
+},
+"2017-10-10": {
+"all": 635922,
+"n": 3666
+},
+"2017-10-11": {
+"all": 675532,
+"n": 4041
+},
+"2017-10-12": {
+"all": 684010,
+"n": 4262
+},
+"2017-10-13": {
+"all": 661628,
+"n": 10767
+},
+"2017-10-14": {
+"all": 415407,
+"n": 6683
+},
+"2017-10-15": {
+"all": 408069,
+"n": 4522
+},
+"2017-10-16": {
+"all": 601534,
+"n": 5934
+},
+"2017-10-17": {
+"all": 719074,
+"n": 5171
+},
+"2017-10-18": {
+"all": 645581,
+"n": 3875
+},
+"2017-10-19": {
+"all": 706615,
+"n": 3382
+},
+"2017-10-20": {
+"all": 705739,
+"n": 4028
+},
+"2017-10-21": {
+"all": 420431,
+"n": 2332
+},
+"2017-10-22": {
+"all": 426803,
+"n": 2213
+},
+"2017-10-23": {
+"all": 691172,
+"n": 3473
+},
+"2017-10-24": {
+"all": 701093,
+"n": 2619
+},
+"2017-10-25": {
+"all": 707073,
+"n": 3050
+},
+"2017-10-26": {
+"all": 748252,
+"n": 3742
+},
+"2017-10-27": {
+"all": 662645,
+"n": 2522
+},
+"2017-10-28": {
+"all": 430856,
+"n": 1510
+},
+"2017-10-29": {
+"all": 402275,
+"n": 2526
+},
+"2017-10-30": {
+"all": 648194,
+"n": 2800
+},
+"2017-10-31": {
+"all": 713776,
+"n": 2787
+},
+"2017-11-01": {
+"all": 705234,
+"n": 4539
+},
+"2017-11-02": {
+"all": 680334,
+"n": 3954
+},
+"2017-11-03": {
+"all": 696481,
+"n": 2826
+},
+"2017-11-04": {
+"all": 426894,
+"n": 3815
+},
+"2017-11-05": {
+"all": 393052,
+"n": 3951
+},
+"2017-11-06": {
+"all": 659873,
+"n": 5465
+},
+"2017-11-07": {
+"all": 733233,
+"n": 5961
+},
+"2017-11-08": {
+"all": 708394,
+"n": 5006
+},
+"2017-11-09": {
+"all": 730383,
+"n": 4585
+},
+"2017-11-10": {
+"all": 687141,
+"n": 5121
+},
+"2017-11-11": {
+"all": 426572,
+"n": 3351
+},
+"2017-11-12": {
+"all": 402133,
+"n": 3733
+},
+"2017-11-13": {
+"all": 682491,
+"n": 6689
+},
+"2017-11-14": {
+"all": 734872,
+"n": 4627
+},
+"2017-11-15": {
+"all": 742764,
+"n": 3141
+},
+"2017-11-16": {
+"all": 630736,
+"n": 3068
+},
+"2017-11-17": {
+"all": 676637,
+"n": 3146
+},
+"2017-11-18": {
+"all": 409283,
+"n": 2374
+},
+"2017-11-19": {
+"all": 387959,
+"n": 2647
+},
+"2017-11-20": {
+"all": 644099,
+"n": 4897
+},
+"2017-11-21": {
+"all": 719406,
+"n": 5788
+},
+"2017-11-22": {
+"all": 667079,
+"n": 3050
+},
+"2017-11-23": {
+"all": 575169,
+"n": 2167
+},
+"2017-11-24": {
+"all": 594491,
+"n": 2919
+},
+"2017-11-25": {
+"all": 376547,
+"n": 1919
+},
+"2017-11-26": {
+"all": 377487,
+"n": 2671
+},
+"2017-11-27": {
+"all": 599212,
+"n": 2863
+},
+"2017-11-28": {
+"all": 713850,
+"n": 3193
+},
+"2017-11-29": {
+"all": 726734,
+"n": 3025
+},
+"2017-11-30": {
+"all": 702677,
+"n": 3201
+},
+"2017-12-03": {
+"all": 347532,
+"n": 3281
+},
+"2017-12-04": {
+"all": 603840,
+"n": 3673
+},
+"2017-12-05": {
+"all": 665504,
+"n": 3698
+},
+"2017-12-06": {
+"all": 669094,
+"n": 2494
+},
+"2017-12-07": {
+"all": 682878,
+"n": 4252
+},
+"2017-12-08": {
+"all": 645343,
+"n": 3307
+},
+"2017-12-09": {
+"all": 392702,
+"n": 1759
+},
+"2017-12-10": {
+"all": 386041,
+"n": 1866
+},
+"2017-12-11": {
+"all": 562684,
+"n": 2304
+},
+"2017-12-12": {
+"all": 668426,
+"n": 2572
+},
+"2017-12-13": {
+"all": 711463,
+"n": 3321
+},
+"2017-12-14": {
+"all": 680273,
+"n": 3953
+},
+"2017-12-15": {
+"all": 611220,
+"n": 2951
+},
+"2017-12-16": {
+"all": 367642,
+"n": 1654
+},
+"2017-12-17": {
+"all": 354372,
+"n": 1851
+},
+"2017-12-18": {
+"all": 568589,
+"n": 2537
+},
+"2017-12-19": {
+"all": 618096,
+"n": 4470
+},
+"2017-12-20": {
+"all": 611544,
+"n": 3861
+},
+"2017-12-21": {
+"all": 635258,
+"n": 2963
+},
+"2017-12-22": {
+"all": 577086,
+"n": 2413
+},
+"2017-12-23": {
+"all": 405042,
+"n": 1530
+},
+"2017-12-24": {
+"all": 351541,
+"n": 1181
+},
+"2017-12-25": {
+"all": 347346,
+"n": 1410
+},
+"2017-12-26": {
+"all": 440947,
+"n": 1786
+},
+"2017-12-27": {
+"all": 519620,
+"n": 2279
+},
+"2017-12-28": {
+"all": 561053,
+"n": 3736
+},
+"2017-12-29": {
+"all": 524027,
+"n": 2428
+},
+"2017-12-30": {
+"all": 362344,
+"n": 3473
+},
+"2017-12-31": {
+"all": 323669,
+"n": 4653
+},
 "2018-01-01": {
 "all": 372641,
 "n": 4890
@@ -6501,199 +7229,198 @@
 "trade_war": {}
 },
 "errors": [
-"iran 20170101: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20170701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20180701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20200701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20210101: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20210701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20230701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20240101: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20250701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20260101: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"iran 20260701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28iran%20OR%20iranian%29%20%28missile%20OR%20strike%20OR%20attack%20O",
-"russia_ukraine 20170101: https://api.gdeltproject.org/api/v2/doc/doc?query=%28ukraine%20OR%20russia%29%20%28invasion%20OR%20troops%20OR%20attack%",
-"russia_ukraine 20170701: https://api.gdeltproject.org/api/v2/doc/doc?query=%28ukraine%20OR%20russia%29%20%28invasion%20OR%20troops%20OR%20attack%",
-"russia_ukraine 20180101: https://api.gdeltproject.org/api/v2/doc/doc?query=%28ukraine%20OR%20russia%29%20%28invasion%20OR%20troops%20OR%20attack%",
-"russia_ukraine 20180701: skipped after 6 failures in a row",
-"russia_ukraine 20190101: skipped after 6 failures in a row",
-"russia_ukraine 20190701: skipped after 6 failures in a row",
-"russia_ukraine 20200101: skipped after 6 failures in a row",
-"russia_ukraine 20200701: skipped after 6 failures in a row",
-"russia_ukraine 20210101: skipped after 6 failures in a row",
-"russia_ukraine 20210701: skipped after 6 failures in a row",
-"russia_ukraine 20220101: skipped after 6 failures in a row",
-"russia_ukraine 20220701: skipped after 6 failures in a row",
-"russia_ukraine 20230101: skipped after 6 failures in a row",
-"russia_ukraine 20230701: skipped after 6 failures in a row",
-"russia_ukraine 20240101: skipped after 6 failures in a row",
-"russia_ukraine 20240701: skipped after 6 failures in a row",
-"russia_ukraine 20250101: skipped after 6 failures in a row",
-"russia_ukraine 20250701: skipped after 6 failures in a row",
-"russia_ukraine 20260101: skipped after 6 failures in a row",
-"russia_ukraine 20260701: skipped after 6 failures in a row",
-"oil_opec 20170101: skipped after 6 failures in a row",
-"oil_opec 20170701: skipped after 6 failures in a row",
-"oil_opec 20180101: skipped after 6 failures in a row",
-"oil_opec 20180701: skipped after 6 failures in a row",
-"oil_opec 20190101: skipped after 6 failures in a row",
-"oil_opec 20190701: skipped after 6 failures in a row",
-"oil_opec 20200101: skipped after 6 failures in a row",
-"oil_opec 20200701: skipped after 6 failures in a row",
-"oil_opec 20210101: skipped after 6 failures in a row",
-"oil_opec 20210701: skipped after 6 failures in a row",
-"oil_opec 20220101: skipped after 6 failures in a row",
-"oil_opec 20220701: skipped after 6 failures in a row",
-"oil_opec 20230101: skipped after 6 failures in a row",
-"oil_opec 20230701: skipped after 6 failures in a row",
-"oil_opec 20240101: skipped after 6 failures in a row",
-"oil_opec 20240701: skipped after 6 failures in a row",
-"oil_opec 20250101: skipped after 6 failures in a row",
-"oil_opec 20250701: skipped after 6 failures in a row",
-"oil_opec 20260101: skipped after 6 failures in a row",
-"oil_opec 20260701: skipped after 6 failures in a row",
-"natgas 20170101: skipped after 6 failures in a row",
-"natgas 20170701: skipped after 6 failures in a row",
-"natgas 20180101: skipped after 6 failures in a row",
-"natgas 20180701: skipped after 6 failures in a row",
-"natgas 20190101: skipped after 6 failures in a row",
-"natgas 20190701: skipped after 6 failures in a row",
-"natgas 20200101: skipped after 6 failures in a row",
-"natgas 20200701: skipped after 6 failures in a row",
-"natgas 20210101: skipped after 6 failures in a row",
-"natgas 20210701: skipped after 6 failures in a row",
-"natgas 20220101: skipped after 6 failures in a row",
-"natgas 20220701: skipped after 6 failures in a row",
-"natgas 20230101: skipped after 6 failures in a row",
-"natgas 20230701: skipped after 6 failures in a row",
-"natgas 20240101: skipped after 6 failures in a row",
-"natgas 20240701: skipped after 6 failures in a row",
-"natgas 20250101: skipped after 6 failures in a row",
-"natgas 20250701: skipped after 6 failures in a row",
-"natgas 20260101: skipped after 6 failures in a row",
-"natgas 20260701: skipped after 6 failures in a row",
-"fed_rates 20170101: skipped after 6 failures in a row",
-"fed_rates 20170701: skipped after 6 failures in a row",
-"fed_rates 20180101: skipped after 6 failures in a row",
-"fed_rates 20180701: skipped after 6 failures in a row",
-"fed_rates 20190101: skipped after 6 failures in a row",
-"fed_rates 20190701: skipped after 6 failures in a row",
-"fed_rates 20200101: skipped after 6 failures in a row",
-"fed_rates 20200701: skipped after 6 failures in a row",
-"fed_rates 20210101: skipped after 6 failures in a row",
-"fed_rates 20210701: skipped after 6 failures in a row",
-"fed_rates 20220101: skipped after 6 failures in a row",
-"fed_rates 20220701: skipped after 6 failures in a row",
-"fed_rates 20230101: skipped after 6 failures in a row",
-"fed_rates 20230701: skipped after 6 failures in a row",
-"fed_rates 20240101: skipped after 6 failures in a row",
-"fed_rates 20240701: skipped after 6 failures in a row",
-"fed_rates 20250101: skipped after 6 failures in a row",
-"fed_rates 20250701: skipped after 6 failures in a row",
-"fed_rates 20260101: skipped after 6 failures in a row",
-"fed_rates 20260701: skipped after 6 failures in a row",
-"bank_stress 20170101: skipped after 6 failures in a row",
-"bank_stress 20170701: skipped after 6 failures in a row",
-"bank_stress 20180101: skipped after 6 failures in a row",
-"bank_stress 20180701: skipped after 6 failures in a row",
-"bank_stress 20190101: skipped after 6 failures in a row",
-"bank_stress 20190701: skipped after 6 failures in a row",
-"bank_stress 20200101: skipped after 6 failures in a row",
-"bank_stress 20200701: skipped after 6 failures in a row",
-"bank_stress 20210101: skipped after 6 failures in a row",
-"bank_stress 20210701: skipped after 6 failures in a row",
-"bank_stress 20220101: skipped after 6 failures in a row",
-"bank_stress 20220701: skipped after 6 failures in a row",
-"bank_stress 20230101: skipped after 6 failures in a row",
-"bank_stress 20230701: skipped after 6 failures in a row",
-"bank_stress 20240101: skipped after 6 failures in a row",
-"bank_stress 20240701: skipped after 6 failures in a row",
-"bank_stress 20250101: skipped after 6 failures in a row",
-"bank_stress 20250701: skipped after 6 failures in a row",
-"bank_stress 20260101: skipped after 6 failures in a row",
-"bank_stress 20260701: skipped after 6 failures in a row",
-"gold 20170101: skipped after 6 failures in a row",
-"gold 20170701: skipped after 6 failures in a row",
-"gold 20180101: skipped after 6 failures in a row",
-"gold 20180701: skipped after 6 failures in a row",
-"gold 20190101: skipped after 6 failures in a row",
-"gold 20190701: skipped after 6 failures in a row",
-"gold 20200101: skipped after 6 failures in a row",
-"gold 20200701: skipped after 6 failures in a row",
-"gold 20210101: skipped after 6 failures in a row",
-"gold 20210701: skipped after 6 failures in a row",
-"gold 20220101: skipped after 6 failures in a row",
-"gold 20220701: skipped after 6 failures in a row",
-"gold 20230101: skipped after 6 failures in a row",
-"gold 20230701: skipped after 6 failures in a row",
-"gold 20240101: skipped after 6 failures in a row",
-"gold 20240701: skipped after 6 failures in a row",
-"gold 20250101: skipped after 6 failures in a row",
-"gold 20250701: skipped after 6 failures in a row",
-"gold 20260101: skipped after 6 failures in a row",
-"gold 20260701: skipped after 6 failures in a row",
-"chips 20170101: skipped after 6 failures in a row",
-"chips 20170701: skipped after 6 failures in a row",
-"chips 20180101: skipped after 6 failures in a row",
-"chips 20180701: skipped after 6 failures in a row",
-"chips 20190101: skipped after 6 failures in a row",
-"chips 20190701: skipped after 6 failures in a row",
-"chips 20200101: skipped after 6 failures in a row",
-"chips 20200701: skipped after 6 failures in a row",
-"chips 20210101: skipped after 6 failures in a row",
-"chips 20210701: skipped after 6 failures in a row",
-"chips 20220101: skipped after 6 failures in a row",
-"chips 20220701: skipped after 6 failures in a row",
-"chips 20230101: skipped after 6 failures in a row",
-"chips 20230701: skipped after 6 failures in a row",
-"chips 20240101: skipped after 6 failures in a row",
-"chips 20240701: skipped after 6 failures in a row",
-"chips 20250101: skipped after 6 failures in a row",
-"chips 20250701: skipped after 6 failures in a row",
-"chips 20260101: skipped after 6 failures in a row",
-"chips 20260701: skipped after 6 failures in a row",
-"outbreak 20170101: skipped after 6 failures in a row",
-"outbreak 20170701: skipped after 6 failures in a row",
-"outbreak 20180101: skipped after 6 failures in a row",
-"outbreak 20180701: skipped after 6 failures in a row",
-"outbreak 20190101: skipped after 6 failures in a row",
-"outbreak 20190701: skipped after 6 failures in a row",
-"outbreak 20200101: skipped after 6 failures in a row",
-"outbreak 20200701: skipped after 6 failures in a row",
-"outbreak 20210101: skipped after 6 failures in a row",
-"outbreak 20210701: skipped after 6 failures in a row",
-"outbreak 20220101: skipped after 6 failures in a row",
-"outbreak 20220701: skipped after 6 failures in a row",
-"outbreak 20230101: skipped after 6 failures in a row",
-"outbreak 20230701: skipped after 6 failures in a row",
-"outbreak 20240101: skipped after 6 failures in a row",
-"outbreak 20240701: skipped after 6 failures in a row",
-"outbreak 20250101: skipped after 6 failures in a row",
-"outbreak 20250701: skipped after 6 failures in a row",
-"outbreak 20260101: skipped after 6 failures in a row",
-"outbreak 20260701: skipped after 6 failures in a row",
-"trade_war 20170101: skipped after 6 failures in a row",
-"trade_war 20170701: skipped after 6 failures in a row",
-"trade_war 20180101: skipped after 6 failures in a row",
-"trade_war 20180701: skipped after 6 failures in a row",
-"trade_war 20190101: skipped after 6 failures in a row",
-"trade_war 20190701: skipped after 6 failures in a row",
-"trade_war 20200101: skipped after 6 failures in a row",
-"trade_war 20200701: skipped after 6 failures in a row",
-"trade_war 20210101: skipped after 6 failures in a row",
-"trade_war 20210701: skipped after 6 failures in a row",
-"trade_war 20220101: skipped after 6 failures in a row",
-"trade_war 20220701: skipped after 6 failures in a row",
-"trade_war 20230101: skipped after 6 failures in a row",
-"trade_war 20230701: skipped after 6 failures in a row",
-"trade_war 20240101: skipped after 6 failures in a row",
-"trade_war 20240701: skipped after 6 failures in a row",
-"trade_war 20250101: skipped after 6 failures in a row",
-"trade_war 20250701: skipped after 6 failures in a row",
-"trade_war 20260101: skipped after 6 failures in a row",
-"trade_war 20260701: skipped after 6 failures in a row"
+"iran 20170101: esmooth=0&startdatetime=20170101000000&enddatetime=20170630235959: HTTP Error 429: Too Many Requests",
+"iran 20180701: esmooth=0&startdatetime=20180701000000&enddatetime=20181231235959: HTTP Error 429: Too Many Requests",
+"iran 20200701: esmooth=0&startdatetime=20200701000000&enddatetime=20201231235959: HTTP Error 429: Too Many Requests",
+"iran 20210101: esmooth=0&startdatetime=20210101000000&enddatetime=20210630235959: HTTP Error 429: Too Many Requests",
+"iran 20210701: esmooth=0&startdatetime=20210701000000&enddatetime=20211231235959: HTTP Error 429: Too Many Requests",
+"iran 20230701: esmooth=0&startdatetime=20230701000000&enddatetime=20231231235959: HTTP Error 429: Too Many Requests",
+"iran 20240101: esmooth=0&startdatetime=20240101000000&enddatetime=20240630235959: HTTP Error 429: Too Many Requests",
+"iran 20250701: not asked (stopped early; next run fills it)",
+"iran 20260101: not asked (stopped early; next run fills it)",
+"iran 20260701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20170101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20170701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20180101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20180701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20190101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20190701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20200101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20200701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20210101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20210701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20220101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20220701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20230101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20230701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20240101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20240701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20250101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20250701: not asked (stopped early; next run fills it)",
+"russia_ukraine 20260101: not asked (stopped early; next run fills it)",
+"russia_ukraine 20260701: not asked (stopped early; next run fills it)",
+"oil_opec 20170101: not asked (stopped early; next run fills it)",
+"oil_opec 20170701: not asked (stopped early; next run fills it)",
+"oil_opec 20180101: not asked (stopped early; next run fills it)",
+"oil_opec 20180701: not asked (stopped early; next run fills it)",
+"oil_opec 20190101: not asked (stopped early; next run fills it)",
+"oil_opec 20190701: not asked (stopped early; next run fills it)",
+"oil_opec 20200101: not asked (stopped early; next run fills it)",
+"oil_opec 20200701: not asked (stopped early; next run fills it)",
+"oil_opec 20210101: not asked (stopped early; next run fills it)",
+"oil_opec 20210701: not asked (stopped early; next run fills it)",
+"oil_opec 20220101: not asked (stopped early; next run fills it)",
+"oil_opec 20220701: not asked (stopped early; next run fills it)",
+"oil_opec 20230101: not asked (stopped early; next run fills it)",
+"oil_opec 20230701: not asked (stopped early; next run fills it)",
+"oil_opec 20240101: not asked (stopped early; next run fills it)",
+"oil_opec 20240701: not asked (stopped early; next run fills it)",
+"oil_opec 20250101: not asked (stopped early; next run fills it)",
+"oil_opec 20250701: not asked (stopped early; next run fills it)",
+"oil_opec 20260101: not asked (stopped early; next run fills it)",
+"oil_opec 20260701: not asked (stopped early; next run fills it)",
+"natgas 20170101: not asked (stopped early; next run fills it)",
+"natgas 20170701: not asked (stopped early; next run fills it)",
+"natgas 20180101: not asked (stopped early; next run fills it)",
+"natgas 20180701: not asked (stopped early; next run fills it)",
+"natgas 20190101: not asked (stopped early; next run fills it)",
+"natgas 20190701: not asked (stopped early; next run fills it)",
+"natgas 20200101: not asked (stopped early; next run fills it)",
+"natgas 20200701: not asked (stopped early; next run fills it)",
+"natgas 20210101: not asked (stopped early; next run fills it)",
+"natgas 20210701: not asked (stopped early; next run fills it)",
+"natgas 20220101: not asked (stopped early; next run fills it)",
+"natgas 20220701: not asked (stopped early; next run fills it)",
+"natgas 20230101: not asked (stopped early; next run fills it)",
+"natgas 20230701: not asked (stopped early; next run fills it)",
+"natgas 20240101: not asked (stopped early; next run fills it)",
+"natgas 20240701: not asked (stopped early; next run fills it)",
+"natgas 20250101: not asked (stopped early; next run fills it)",
+"natgas 20250701: not asked (stopped early; next run fills it)",
+"natgas 20260101: not asked (stopped early; next run fills it)",
+"natgas 20260701: not asked (stopped early; next run fills it)",
+"fed_rates 20170101: not asked (stopped early; next run fills it)",
+"fed_rates 20170701: not asked (stopped early; next run fills it)",
+"fed_rates 20180101: not asked (stopped early; next run fills it)",
+"fed_rates 20180701: not asked (stopped early; next run fills it)",
+"fed_rates 20190101: not asked (stopped early; next run fills it)",
+"fed_rates 20190701: not asked (stopped early; next run fills it)",
+"fed_rates 20200101: not asked (stopped early; next run fills it)",
+"fed_rates 20200701: not asked (stopped early; next run fills it)",
+"fed_rates 20210101: not asked (stopped early; next run fills it)",
+"fed_rates 20210701: not asked (stopped early; next run fills it)",
+"fed_rates 20220101: not asked (stopped early; next run fills it)",
+"fed_rates 20220701: not asked (stopped early; next run fills it)",
+"fed_rates 20230101: not asked (stopped early; next run fills it)",
+"fed_rates 20230701: not asked (stopped early; next run fills it)",
+"fed_rates 20240101: not asked (stopped early; next run fills it)",
+"fed_rates 20240701: not asked (stopped early; next run fills it)",
+"fed_rates 20250101: not asked (stopped early; next run fills it)",
+"fed_rates 20250701: not asked (stopped early; next run fills it)",
+"fed_rates 20260101: not asked (stopped early; next run fills it)",
+"fed_rates 20260701: not asked (stopped early; next run fills it)",
+"bank_stress 20170101: not asked (stopped early; next run fills it)",
+"bank_stress 20170701: not asked (stopped early; next run fills it)",
+"bank_stress 20180101: not asked (stopped early; next run fills it)",
+"bank_stress 20180701: not asked (stopped early; next run fills it)",
+"bank_stress 20190101: not asked (stopped early; next run fills it)",
+"bank_stress 20190701: not asked (stopped early; next run fills it)",
+"bank_stress 20200101: not asked (stopped early; next run fills it)",
+"bank_stress 20200701: not asked (stopped early; next run fills it)",
+"bank_stress 20210101: not asked (stopped early; next run fills it)",
+"bank_stress 20210701: not asked (stopped early; next run fills it)",
+"bank_stress 20220101: not asked (stopped early; next run fills it)",
+"bank_stress 20220701: not asked (stopped early; next run fills it)",
+"bank_stress 20230101: not asked (stopped early; next run fills it)",
+"bank_stress 20230701: not asked (stopped early; next run fills it)",
+"bank_stress 20240101: not asked (stopped early; next run fills it)",
+"bank_stress 20240701: not asked (stopped early; next run fills it)",
+"bank_stress 20250101: not asked (stopped early; next run fills it)",
+"bank_stress 20250701: not asked (stopped early; next run fills it)",
+"bank_stress 20260101: not asked (stopped early; next run fills it)",
+"bank_stress 20260701: not asked (stopped early; next run fills it)",
+"gold 20170101: not asked (stopped early; next run fills it)",
+"gold 20170701: not asked (stopped early; next run fills it)",
+"gold 20180101: not asked (stopped early; next run fills it)",
+"gold 20180701: not asked (stopped early; next run fills it)",
+"gold 20190101: not asked (stopped early; next run fills it)",
+"gold 20190701: not asked (stopped early; next run fills it)",
+"gold 20200101: not asked (stopped early; next run fills it)",
+"gold 20200701: not asked (stopped early; next run fills it)",
+"gold 20210101: not asked (stopped early; next run fills it)",
+"gold 20210701: not asked (stopped early; next run fills it)",
+"gold 20220101: not asked (stopped early; next run fills it)",
+"gold 20220701: not asked (stopped early; next run fills it)",
+"gold 20230101: not asked (stopped early; next run fills it)",
+"gold 20230701: not asked (stopped early; next run fills it)",
+"gold 20240101: not asked (stopped early; next run fills it)",
+"gold 20240701: not asked (stopped early; next run fills it)",
+"gold 20250101: not asked (stopped early; next run fills it)",
+"gold 20250701: not asked (stopped early; next run fills it)",
+"gold 20260101: not asked (stopped early; next run fills it)",
+"gold 20260701: not asked (stopped early; next run fills it)",
+"chips 20170101: not asked (stopped early; next run fills it)",
+"chips 20170701: not asked (stopped early; next run fills it)",
+"chips 20180101: not asked (stopped early; next run fills it)",
+"chips 20180701: not asked (stopped early; next run fills it)",
+"chips 20190101: not asked (stopped early; next run fills it)",
+"chips 20190701: not asked (stopped early; next run fills it)",
+"chips 20200101: not asked (stopped early; next run fills it)",
+"chips 20200701: not asked (stopped early; next run fills it)",
+"chips 20210101: not asked (stopped early; next run fills it)",
+"chips 20210701: not asked (stopped early; next run fills it)",
+"chips 20220101: not asked (stopped early; next run fills it)",
+"chips 20220701: not asked (stopped early; next run fills it)",
+"chips 20230101: not asked (stopped early; next run fills it)",
+"chips 20230701: not asked (stopped early; next run fills it)",
+"chips 20240101: not asked (stopped early; next run fills it)",
+"chips 20240701: not asked (stopped early; next run fills it)",
+"chips 20250101: not asked (stopped early; next run fills it)",
+"chips 20250701: not asked (stopped early; next run fills it)",
+"chips 20260101: not asked (stopped early; next run fills it)",
+"chips 20260701: not asked (stopped early; next run fills it)",
+"outbreak 20170101: not asked (stopped early; next run fills it)",
+"outbreak 20170701: not asked (stopped early; next run fills it)",
+"outbreak 20180101: not asked (stopped early; next run fills it)",
+"outbreak 20180701: not asked (stopped early; next run fills it)",
+"outbreak 20190101: not asked (stopped early; next run fills it)",
+"outbreak 20190701: not asked (stopped early; next run fills it)",
+"outbreak 20200101: not asked (stopped early; next run fills it)",
+"outbreak 20200701: not asked (stopped early; next run fills it)",
+"outbreak 20210101: not asked (stopped early; next run fills it)",
+"outbreak 20210701: not asked (stopped early; next run fills it)",
+"outbreak 20220101: not asked (stopped early; next run fills it)",
+"outbreak 20220701: not asked (stopped early; next run fills it)",
+"outbreak 20230101: not asked (stopped early; next run fills it)",
+"outbreak 20230701: not asked (stopped early; next run fills it)",
+"outbreak 20240101: not asked (stopped early; next run fills it)",
+"outbreak 20240701: not asked (stopped early; next run fills it)",
+"outbreak 20250101: not asked (stopped early; next run fills it)",
+"outbreak 20250701: not asked (stopped early; next run fills it)",
+"outbreak 20260101: not asked (stopped early; next run fills it)",
+"outbreak 20260701: not asked (stopped early; next run fills it)",
+"trade_war 20170101: not asked (stopped early; next run fills it)",
+"trade_war 20170701: not asked (stopped early; next run fills it)",
+"trade_war 20180101: not asked (stopped early; next run fills it)",
+"trade_war 20180701: not asked (stopped early; next run fills it)",
+"trade_war 20190101: not asked (stopped early; next run fills it)",
+"trade_war 20190701: not asked (stopped early; next run fills it)",
+"trade_war 20200101: not asked (stopped early; next run fills it)",
+"trade_war 20200701: not asked (stopped early; next run fills it)",
+"trade_war 20210101: not asked (stopped early; next run fills it)",
+"trade_war 20210701: not asked (stopped early; next run fills it)",
+"trade_war 20220101: not asked (stopped early; next run fills it)",
+"trade_war 20220701: not asked (stopped early; next run fills it)",
+"trade_war 20230101: not asked (stopped early; next run fills it)",
+"trade_war 20230701: not asked (stopped early; next run fills it)",
+"trade_war 20240101: not asked (stopped early; next run fills it)",
+"trade_war 20240701: not asked (stopped early; next run fills it)",
+"trade_war 20250101: not asked (stopped early; next run fills it)",
+"trade_war 20250701: not asked (stopped early; next run fills it)",
+"trade_war 20260101: not asked (stopped early; next run fills it)",
+"trade_war 20260701: not asked (stopped early; next run fills it)"
 ],
-"fetched_at": "2026-12-14T22:04:38+00:00",
+"fetched_at": "2026-12-14T22:38:38+00:00",
 "source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)",
 "themes": {
 "bank_stress": "(bank OR banks) (collapse OR failure OR crisis OR bailout)",
