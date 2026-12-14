@@ -50,7 +50,7 @@ jobs:
           python-version: "3.13"
       - name: Fetch the public event sources
         env:
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
         run: PYTHONPATH=src python -u -m trading_agent research events --root .
       - name: Commit them
         run: |

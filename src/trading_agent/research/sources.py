@@ -32,8 +32,9 @@ from . import calendar as cal
 UA = "trading-agent-research/1.0 (private non-commercial research script)"
 # SEC's fair-access rule asks every script to declare a name and contact email in its User-Agent, and
 # www.sec.gov refuses downloads without one (the insider data sets came back 403 on Dec 14). Nil sets
-# it himself as the GitHub repository variable SEC_USER_AGENT (e.g. "Nil research name@example.com");
-# it is never written in code or the repo.
+# it himself as the GitHub repository SECRET SEC_USER_AGENT (e.g. "trading-agent research name@example.com"),
+# so GitHub masks it in run logs; a repository variable of the same name still works. It is never
+# written in code, logs, reports or the knowledge base.
 SEC_UA = os.environ.get("SEC_USER_AGENT", "").strip()
 
 # SEC central index keys (CIK) for the 8-K earnings list.

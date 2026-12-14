@@ -124,6 +124,13 @@ re-running `sam deploy` with the other value; nothing else changes.
 - After the evening sync, the repo has `knowledge-base/journal/<day>.md`, `data/trades/<day>.json`
   and `review/inbox/<day>/packet.md`, and later `reports/<day>.md`.
 
+## SEC contact for the research downloads (optional)
+
+SEC asks every script to name a contact email in its requests, and refuses insider-filing downloads
+without one. In GitHub open the repository, then Settings > Secrets and variables > Actions >
+New repository secret. Name: `SEC_USER_AGENT`. Value: `trading-agent research` followed by a space
+and your email. GitHub hides secrets in run logs; the research job sends it only to sec.gov.
+
 ## Trading desk (web app)
 
 The live dashboard and order ticket. Setup (a free Google sign-in client, two SSM parameters, and
