@@ -1,0 +1,144 @@
+"""The full checks for a stage-1 lead, on the design years (2016-2024), before any vault run.
+
+A lead is a scan test that met every stage-1 rule (e.g. "B9as_60|QQQ"). The rule has no settings
+fitted to the data, so walk-forward means "it made money in at least 70% of the years". Then:
+
+- random entries: 200 runs with the same number of trades, each on a random design day, at a random
+  5-minute bar from 09:35 to 15:00, a random way, held the same number of bars (flat by 15:55), with
+  the same spread; the lead must beat 95% of them;
+- deflated Sharpe: the lead's per-trade-day Sharpe against the best that luck would give across every
+  test in the trial log (all stage-1 tests counted), must be at least 0.95;
+- probability of backtest overfitting (PBO) across the lead's family (the same rule in its other forms
+  and timeframes on the same ETF), must be under 0.2.
+
+Thresholds are the ones the strategy lab uses (review/ladder.py). Passing all four earns one run on
+the locked 2025-2026 years; passing that earns the shadow lane on Nil's yes. Never reads the vault.
+"""
+
+from __future__ import annotations
+
+import random
+import statistics
+
+from ..review.ladder import DSR_MIN, PBO_MAX, RANDOM_MIN_BEAT, WF_MIN_WIN, deflated_sharpe, pbo
+from . import hypotheses as hy
+from .days import EXIT_SLOT, build_days, hhmm, slot_of
+from .scan import read_trials, run_one
+from .vault import assert_design
+
+RANDOM_RUNS = 200
+LAST_RANDOM_ENTRY = slot_of("15:00")
+
+
+def family(vid: str) -> list[str]:
+    """The lead's rule in all its forms and timeframes (B9as_60 -> B9as_5 ... B9af_60); for a scalp,
+    the rule with every stop and exit tried."""
+    base = vid.split("_")[0]
+    rule = base[:-1] if base[-1] in "sf" and base[0] in "BO" else base
+    out = []
+    for v, _, skip in hy.variants():
+        if skip:
+            continue
+        b = v.split("_")[0]
+        r = b[:-1] if b[-1] in "sf" and b[0] in "BO" else b
+        if r == rule:
+            out.append(v)
+    return out
+
+
+def _trades(days, h):
+    """(day, side, entry slot, exit slot, net bps) for every trade of the lead."""
+    out = []
+    for d in days:
+        if not d.complete():
+            continue
+        sig = h.fn(d)
+        if not sig:
+            continue
+        legs = sig if isinstance(sig, list) else [(sig[0], sig[1], sig[2], d.open_at(sig[1]), d.open_at(sig[2]))]
+        for sd, a, b, pa, pb in legs:
+            if pa and pb:
+                out.append((d.day, sd, a, b, sd * (pb - pa) / pa * 1e4 - d.cost_bps(pa)))
+    return out
+
+
+def _random_total(days, trades, rng) -> float:
+    tot = 0.0
+    for _, _, a, b, _ in trades:
+        hold = max(1, b - a)
+        d = rng.choice(days)
+        t0 = rng.randint(1, LAST_RANDOM_ENTRY)
+        t1 = min(t0 + hold, EXIT_SLOT)
+        pa, pb = d.open_at(t0), d.open_at(t1)
+        if not pa or not pb:
+            continue
+        tot += rng.choice((1, -1)) * (pb - pa) / pa * 1e4 - d.cost_bps(pa)
+    return tot
+
+
+def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1) -> list[dict]:
+    by_sym = build_days(bars)
+    all_days = sorted({d.day for v in by_sym.values() for d in v})
+    assert_design(all_days)
+    hyps = {v: h for v, h, skip in hy.variants() if not skip}
+    trials = [t for t in read_trials(files) if t.get("stage") == 1 and t.get("n")]
+    n_trials = len(trials)
+    trial_sr = [t["t"] / t["n"] ** 0.5 for t in trials if t["n"] > 1]
+    out = []
+    for lead in leads:
+        vid, sym = lead.split("|")
+        h = hyps[vid]
+        days = [d for d in by_sym.get(sym, []) if d.complete()]
+        tr = _trades(days, h)
+        by_day: dict[str, float] = {}
+        for day, _, _, _, net in tr:
+            by_day[day] = by_day.get(day, 0.0) + net
+        years: dict[str, float] = {}
+        for day, v in by_day.items():
+            years[day[:4]] = years.get(day[:4], 0.0) + v
+        total = sum(by_day.values())
+        yrs_up = sum(1 for v in years.values() if v > 0)
+        wf_ok = total > 0 and yrs_up / max(len(years), 1) >= WF_MIN_WIN
+        rng = random.Random(seed)
+        rand = [_random_total(days, tr, rng) for _ in range(runs)]
+        beat = sum(1 for x in rand if total > x) / runs
+        series = list(by_day.values())
+        dsr = deflated_sharpe(series, n_trials, trial_sr)
+        fam = [v for v in family(vid) if v in hyps]
+        mat = []
+        for v in fam:
+            rows = run_one(days, hyps[v], False)
+            m = {r["day"]: r["gross"] - r["cost"] for r in rows}
+            mat.append([m.get(d.day, 0.0) for d in days])
+        p = pbo(mat) if len(mat) >= 2 else None
+        checks = {"walk_forward": wf_ok, "random": beat >= RANDOM_MIN_BEAT, "deflated_sharpe": dsr >= DSR_MIN,
+                  "pbo": p is not None and p < PBO_MAX}
+        avg_hold = statistics.fmean([b - a for _, _, a, b, _ in tr]) * 5 if tr else 0
+        out.append({"lead": lead, "words": h.words, "trades": len(tr), "trade_days": len(by_day),
+                    "net_bps_total": round(total, 1), "net_bps_per_trade": round(total / len(tr), 2) if tr else 0,
+                    "usd_per_year_100k": round(total / 1e4 * 100_000 / max(len(years), 1)),
+                    "years": {y: round(v, 1) for y, v in sorted(years.items())}, "years_up": f"{yrs_up}/{len(years)}",
+                    "beat_random": round(beat, 3), "random_median_bps": round(statistics.median(rand), 1),
+                    "deflated_sharpe": round(dsr, 3), "n_trials": n_trials, "pbo": None if p is None else round(p, 3),
+                    "family": fam, "avg_hold_min": round(avg_hold), "first_entry": hhmm(min(a for _, _, a, _, _ in tr)) if tr else None,
+                    "checks": checks, "passed": all(checks.values())})
+    return out
+
+
+def report(res: list[dict], stamp: str) -> str:
+    L = [f"# Full checks for the stage-1 leads ({stamp})", "",
+         "Design years 2016-2024 only; the vault was not read. Thresholds: money in at least "
+         f"{WF_MIN_WIN:.0%} of years, beat {RANDOM_MIN_BEAT:.0%} of {RANDOM_RUNS} random-entry runs, deflated Sharpe "
+         f"at least {DSR_MIN}, PBO under {PBO_MAX}. $ a year assumes a $100k position on every trade.", "",
+         "| Lead | Trades | Net bps a trade | $ a year | Years up | Beat random | Deflated Sharpe | PBO | Passed |",
+         "|---|---|---|---|---|---|---|---|---|"]
+    for r in res:
+        L.append(f"| {r['lead']} | {r['trades']} | {r['net_bps_per_trade']} | ${r['usd_per_year_100k']:,} | {r['years_up']} | "
+                 f"{r['beat_random']:.0%} | {r['deflated_sharpe']} | {r['pbo']} | {'yes' if r['passed'] else 'no'} |")
+    L += [""]
+    for r in res:
+        failed = [k for k, v in r["checks"].items() if not v]
+        L.append(f"- {r['lead']}: {r['words']}. Average hold {r['avg_hold_min']} min. By year (bps): "
+                 + ", ".join(f"{y} {v}" for y, v in r["years"].items())
+                 + (f". Failed: {', '.join(failed)}." if failed else ". Passed every check."))
+    return "\n".join(L) + "\n"

@@ -289,6 +289,17 @@ def cmd_research(a) -> int:
         files.write(f"knowledge-base/research/patterns/brooks-open-facts-{stamp}.md", md, "Brooks open facts")
         print(md)
         a.rules, a.name = "O", "brooks-open"
+    if a.action == "ladder":
+        # the full checks for stage-1 leads (--rules "B9as_60|QQQ,O2f_5|UNG")
+        from .research import ladder as rl
+        stamp = date.today().isoformat()
+        res = rl.check(bars, files, [x for x in a.rules.split(",") if x])
+        md = rl.report(res, stamp)
+        base = f"knowledge-base/research/patterns/leads-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(base + ".md", md, "Lead checks")
+        files.write(base + ".json", _json.dumps(res, indent=1), "Lead checks")
+        print(md)
+        return 0
     if a.action == "scalp":
         # Nil's 0.1% scalps: what win rate is needed vs achieved, then the counted tests
         from .research import scalp as sc
@@ -439,7 +450,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "ladder"])
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
     rs_.add_argument("--root", default=str(REPO))
