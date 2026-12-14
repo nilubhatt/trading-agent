@@ -1,0 +1,411 @@
+{
+ "written_at": "2026-12-14T06:54:18.795727+00:00",
+ "rulebook": {
+  "version": 0,
+  "note": "settings and rule table read without a signature check (this job has no signing key)"
+ },
+ "bars": 1714539,
+ "summary": {
+  "first_day": "2016-01-04",
+  "last_day": "2026-12-11",
+  "portfolio": {
+   "net": -9318.3,
+   "net_pct": -0.0932,
+   "spy_buy_and_hold": 314362.92,
+   "max_drawdown_usd": 9906.03,
+   "max_drawdown_pct": 0.0985,
+   "days": 2752,
+   "flat_days": 2686
+  },
+  "groups": {
+   "equity_index": {
+    "net": -2401.06,
+    "trades": 189,
+    "buy_and_hold": 510183.04,
+    "symbols": [
+     "SPY",
+     "QQQ",
+     "IWM"
+    ]
+   },
+   "sectors": {
+    "net": -4840.83,
+    "trades": 186,
+    "buy_and_hold": 559083.66,
+    "symbols": [
+     "XLK",
+     "XLF",
+     "XLE"
+    ]
+   },
+   "commodities": {
+    "net": -2076.41,
+    "trades": 122,
+    "buy_and_hold": 69216.04,
+    "symbols": [
+     "UNG",
+     "GLD"
+    ]
+   }
+  },
+  "symbols": {
+   "SPY": {
+    "group": "equity_index",
+    "net": -531.26,
+    "trades": 62,
+    "buy_and_hold": 157181.46,
+    "sat_out_days": 5,
+    "win_rate": 0.29
+   },
+   "QQQ": {
+    "group": "equity_index",
+    "net": -762.12,
+    "trades": 64,
+    "buy_and_hold": 266679.85,
+    "sat_out_days": 6,
+    "win_rate": 0.312
+   },
+   "IWM": {
+    "group": "equity_index",
+    "net": -1107.68,
+    "trades": 63,
+    "buy_and_hold": 86321.73,
+    "sat_out_days": 5,
+    "win_rate": 0.286
+   },
+   "XLK": {
+    "group": "sectors",
+    "net": -2153.88,
+    "trades": 62,
+    "buy_and_hold": 364585.55,
+    "sat_out_days": 6,
+    "win_rate": 0.258
+   },
+   "XLF": {
+    "group": "sectors",
+    "net": -1350.11,
+    "trades": 60,
+    "buy_and_hold": 95862.44,
+    "sat_out_days": 5,
+    "win_rate": 0.317
+   },
+   "XLE": {
+    "group": "sectors",
+    "net": -1336.84,
+    "trades": 64,
+    "buy_and_hold": 98635.67,
+    "sat_out_days": 5,
+    "win_rate": 0.297
+   },
+   "UNG": {
+    "group": "commodities",
+    "net": -589.79,
+    "trades": 60,
+    "buy_and_hold": -45988.51,
+    "sat_out_days": 5,
+    "win_rate": 0.217
+   },
+   "GLD": {
+    "group": "commodities",
+    "net": -1486.62,
+    "trades": 62,
+    "buy_and_hold": 115204.55,
+    "sat_out_days": 6,
+    "win_rate": 0.242
+   }
+  },
+  "by_year": {
+   "2016": {
+    "net": -9318.3,
+    "trades": 497,
+    "days": 252,
+    "flat_days": 186,
+    "max_drawdown_usd": 9906.03,
+    "spy_buy_and_hold": 13311.4,
+    "trade_stats": {
+     "count": 497,
+     "win_rate": 0.278,
+     "avg_win": 80.91,
+     "avg_loss": -57.06,
+     "wins_at_or_above_target": 33,
+     "losses_beyond_risk": 2,
+     "worst": -109.64,
+     "best": 429.74
+    }
+   },
+   "2017": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 251,
+    "flat_days": 251,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 20899.21,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2018": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 251,
+    "flat_days": 251,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": -5267.4,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2019": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 252,
+    "flat_days": 252,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 33340.93,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2020": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 253,
+    "flat_days": 253,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 17707.45,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2021": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 252,
+    "flat_days": 252,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 28218.41,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2022": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 251,
+    "flat_days": 251,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": -18407.34,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2023": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 250,
+    "flat_days": 250,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 25551.01,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2024": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 252,
+    "flat_days": 252,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 25703.22,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2025": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 250,
+    "flat_days": 250,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 17042.96,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   },
+   "2026": {
+    "net": 0.0,
+    "trades": 0,
+    "days": 238,
+    "flat_days": 238,
+    "max_drawdown_usd": 0.0,
+    "spy_buy_and_hold": 3676.0,
+    "trade_stats": {
+     "count": 0,
+     "win_rate": null,
+     "avg_win": null,
+     "avg_loss": null,
+     "wins_at_or_above_target": 0,
+     "losses_beyond_risk": 0,
+     "worst": 0.0,
+     "best": 0.0
+    }
+   }
+  },
+  "trades": {
+   "count": 497,
+   "win_rate": 0.278,
+   "avg_win": 80.91,
+   "avg_loss": -57.06,
+   "wins_at_or_above_target": 33,
+   "losses_beyond_risk": 2,
+   "worst": -109.64,
+   "best": 429.74
+  },
+  "guard": {
+   "daily_loss_stops": 0,
+   "drawdown_halts": 1,
+   "drawdown_halt_on": "2016-04-14T13:55:00+00:00"
+  }
+ },
+ "invariants": [
+  "XLK 2016-01-11T16:20:00+00:00: risk $110.11 above the $100 budget",
+  "XLE 2016-01-25T14:55:00+00:00: risk $106.10 above the $100 budget",
+  "GLD 2016-01-26T15:05:00+00:00: risk $108.28 above the $100 budget",
+  "XLF 2016-01-29T16:10:00+00:00: risk $117.11 above the $100 budget",
+  "XLF 2016-02-09T15:40:00+00:00: risk $106.65 above the $100 budget",
+  "XLE 2016-02-11T14:50:00+00:00: risk $106.01 above the $100 budget",
+  "XLF 2016-02-16T14:50:00+00:00: risk $110.14 above the $100 budget",
+  "XLK 2016-02-17T15:05:00+00:00: risk $109.12 above the $100 budget",
+  "QQQ 2016-02-18T15:35:00+00:00: risk $105.59 above the $100 budget",
+  "GLD 2016-02-18T15:00:00+00:00: risk $106.63 above the $100 budget",
+  "XLE 2016-02-24T15:45:00+00:00: risk $106.96 above the $100 budget",
+  "XLE 2016-03-04T16:10:00+00:00: risk $108.02 above the $100 budget",
+  "XLK 2016-03-15T14:30:00+00:00: risk $111.20 above the $100 budget",
+  "XLE 2016-03-23T14:05:00+00:00: risk $107.94 above the $100 budget",
+  "XLE 2016-03-24T13:55:00+00:00: risk $107.43 above the $100 budget",
+  "IWM 2016-03-29T13:55:00+00:00: risk $111.58 above the $100 budget",
+  "XLE 2016-03-29T16:25:00+00:00: risk $110.58 above the $100 budget",
+  "GLD 2016-03-30T13:50:00+00:00: risk $107.78 above the $100 budget",
+  "XLF 2016-03-30T14:10:00+00:00: risk $114.54 above the $100 budget",
+  "GLD 2016-03-31T13:50:00+00:00: risk $105.53 above the $100 budget",
+  "XLF 2016-04-08T13:50:00+00:00: risk $114.52 above the $100 budget",
+  "GLD 2016-04-13T13:50:00+00:00: risk $106.48 above the $100 budget"
+ ],
+ "replay": {
+  "sessions": 20,
+  "identical": 20,
+  "actions": 367,
+  "mismatches": [],
+  "days": [
+   "2016-09-27",
+   "2017-08-16",
+   "2018-05-08",
+   "2018-05-10",
+   "2019-08-21",
+   "2020-03-02",
+   "2020-04-20",
+   "2020-09-01",
+   "2021-01-07",
+   "2021-11-26",
+   "2022-05-06",
+   "2022-09-01",
+   "2022-12-02",
+   "2023-11-02",
+   "2023-12-28",
+   "2024-04-19",
+   "2024-05-29",
+   "2024-10-02",
+   "2025-08-04",
+   "2026-02-27"
+  ]
+ },
+ "random_entry": {
+  "equity_index": {
+   "runs": 49,
+   "beaten_frac": 0.8776,
+   "entry_prob": 0.01578,
+   "stop_atr_mult": 1.5,
+   "candidate_net": -1351.59,
+   "random_median": -6233.72
+  },
+  "sectors": {
+   "runs": 55,
+   "beaten_frac": 0.8545,
+   "entry_prob": 0.01057,
+   "stop_atr_mult": 1.5,
+   "candidate_net": -9041.25,
+   "random_median": -9646.32
+  },
+  "commodities": {
+   "runs": 69,
+   "beaten_frac": 0.9275,
+   "entry_prob": 0.01619,
+   "stop_atr_mult": 1.5,
+   "candidate_net": -5638.16,
+   "random_median": -8350.63
+  }
+ }
+}
