@@ -21,7 +21,7 @@
   "years_up": "8/9",
   "beat_random": 1.0,
   "random_median_bps": -304.7,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.637,
   "n_trials": 1669,
   "pbo": 0.013,
   "family": [
@@ -34,6 +34,28 @@
   ],
   "avg_hold_min": 246,
   "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.52,
+    0.6
+   ],
+   "net_bps_total": [
+    -273.338,
+    466.091,
+    1195.848
+   ],
+   "avg_win_bps": [
+    46.337,
+    60.823,
+    79.147
+   ],
+   "avg_loss_bps": [
+    -62.562,
+    -45.667,
+    -33.162
+   ]
+  },
   "checks": {
    "walk_forward": true,
    "random": true,
@@ -64,7 +86,7 @@
   "years_up": "6/9",
   "beat_random": 1.0,
   "random_median_bps": -8567.6,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.01,
   "n_trials": 1669,
   "pbo": 0.0,
   "family": [
@@ -77,6 +99,28 @@
   ],
   "avg_hold_min": 243,
   "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.4,
+    0.5,
+    0.58
+   ],
+   "net_bps_total": [
+    -586.062,
+    95.138,
+    877.651
+   ],
+   "avg_win_bps": [
+    41.201,
+    56.116,
+    76.285
+   ],
+   "avg_loss_bps": [
+    -65.001,
+    -49.604,
+    -37.882
+   ]
+  },
   "checks": {
    "walk_forward": false,
    "random": true,
@@ -107,7 +151,7 @@
   "years_up": "8/9",
   "beat_random": 0.995,
   "random_median_bps": -132.8,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.467,
   "n_trials": 1669,
   "pbo": 0.013,
   "family": [
@@ -120,6 +164,28 @@
   ],
   "avg_hold_min": 163,
   "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.4,
+    0.48,
+    0.56
+   ],
+   "net_bps_total": [
+    -204.248,
+    330.98,
+    894.18
+   ],
+   "avg_win_bps": [
+    39.087,
+    51.788,
+    67.683
+   ],
+   "avg_loss_bps": [
+    -43.239,
+    -34.645,
+    -28.047
+   ]
+  },
   "checks": {
    "walk_forward": true,
    "random": true,
@@ -150,7 +216,7 @@
   "years_up": "8/9",
   "beat_random": 1.0,
   "random_median_bps": 73.9,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.341,
   "n_trials": 1669,
   "pbo": 0.12,
   "family": [
@@ -163,6 +229,28 @@
   ],
   "avg_hold_min": 251,
   "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.52,
+    0.6
+   ],
+   "net_bps_total": [
+    -302.715,
+    432.25,
+    1138.272
+   ],
+   "avg_win_bps": [
+    47.279,
+    61.307,
+    79.31
+   ],
+   "avg_loss_bps": [
+    -65.589,
+    -47.852,
+    -35.01
+   ]
+  },
   "checks": {
    "walk_forward": true,
    "random": true,
@@ -193,7 +281,7 @@
   "years_up": "6/9",
   "beat_random": 1.0,
   "random_median_bps": -6403.6,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.003,
   "n_trials": 1669,
   "pbo": 0.001,
   "family": [
@@ -206,6 +294,28 @@
   ],
   "avg_hold_min": 250,
   "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "net_bps_total": [
+    -667.29,
+    61.468,
+    817.73
+   ],
+   "avg_win_bps": [
+    39.959,
+    54.927,
+    71.738
+   ],
+   "avg_loss_bps": [
+    -69.758,
+    -52.271,
+    -39.623
+   ]
+  },
   "checks": {
    "walk_forward": false,
    "random": true,
@@ -236,7 +346,7 @@
   "years_up": "8/9",
   "beat_random": 1.0,
   "random_median_bps": -1220.3,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.158,
   "n_trials": 1669,
   "pbo": 0.146,
   "family": [
@@ -249,6 +359,28 @@
   ],
   "avg_hold_min": 76,
   "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.36,
+    0.44,
+    0.54
+   ],
+   "net_bps_total": [
+    -313.617,
+    476.457,
+    1358.09
+   ],
+   "avg_win_bps": [
+    61.805,
+    83.871,
+    108.078
+   ],
+   "avg_loss_bps": [
+    -60.207,
+    -50.036,
+    -40.758
+   ]
+  },
   "checks": {
    "walk_forward": true,
    "random": true,
@@ -279,7 +411,7 @@
   "years_up": "6/9",
   "beat_random": 1.0,
   "random_median_bps": -809.9,
-  "deflated_sharpe": 0.0,
+  "deflated_sharpe": 0.487,
   "n_trials": 1669,
   "pbo": 0.272,
   "family": [
@@ -288,6 +420,28 @@
   ],
   "avg_hold_min": 115,
   "first_entry": "11:15",
+  "expected_50_trades": {
+   "win_rate": [
+    0.48,
+    0.56,
+    0.66
+   ],
+   "net_bps_total": [
+    16.069,
+    972.642,
+    1931.504
+   ],
+   "avg_win_bps": [
+    74.069,
+    90.339,
+    106.638
+   ],
+   "avg_loss_bps": [
+    -91.324,
+    -73.639,
+    -56.461
+   ]
+  },
   "checks": {
    "walk_forward": false,
    "random": true,
