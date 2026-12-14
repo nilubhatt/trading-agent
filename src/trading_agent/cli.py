@@ -266,7 +266,7 @@ def cmd_research(a) -> int:
     from . import history
     from .universe import GROUPS
     syms = a.symbols.split(",") if a.symbols else sorted({s for g in GROUPS.values() for s in g})
-    if a.action == "scalp" and not a.symbols:
+    if a.action in ("scalp", "minute") and not a.symbols:
         syms = ["SPY", "QQQ", "IWM"]
     bars = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR))
     print(f"{len(bars)} design bars loaded")
@@ -298,6 +298,22 @@ def cmd_research(a) -> int:
         base = f"knowledge-base/research/patterns/leads-{a.name + '-' if a.name else ''}{stamp}"
         files.write(base + ".md", md, "Lead checks")
         files.write(base + ".json", _json.dumps(res, indent=1), "Lead checks")
+        print(md)
+        return 0
+    if a.action == "minute":
+        # 1-minute re-check of short-hold leads (--rules "Q60f_5|SPY,Q60f_5|QQQ")
+        from .research import minute_check as mc
+        from .research import scalp as sc
+        from .research.days import build_days
+        stamp = date.today().isoformat()
+        by = {s: v for s, v in build_days(bars).items() if s in syms}
+        m1 = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR, tf="1min"))
+        sc.attach_minutes(by, m1)
+        del m1
+        print(f"1-minute bars cover {100 * sc.minute_coverage(by):.0f}% of design days")
+        md = mc.report(mc.compare(by, [x for x in a.rules.split(",") if x]), stamp)
+        files.write(f"knowledge-base/research/patterns/minute-check-{a.name + '-' if a.name else ''}{stamp}.md",
+                    md, "1-minute re-check")
         print(md)
         return 0
     if a.action == "scalp":
@@ -459,7 +475,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "ladder"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder"])
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
     rs_.add_argument("--root", default=str(REPO))

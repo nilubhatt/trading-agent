@@ -461,6 +461,40 @@ def _target(kind: str, side: int, entry: float, stop: float, val):
     raise ValueError(kind)
 
 
+# -- 1-minute re-check (Dec 14): the climax-range fade's trades last 3-4 minutes, so which of entry,
+#    stop and target came first inside a 5-minute bar decides the result. With MINUTE["on"] and a
+#    day's 1-minute bars attached (scalp.attach_minutes), full forms replay each trade minute by
+#    minute. Not a new trial: same rule, same signals, finer prices.
+MINUTE = {"on": False}
+
+
+def manage_m1(d: Day, slot0: int, side: int, trig: float, stop: float, target: float | None):
+    """(fill slot, exit slot, entry, exit) replayed on 1-minute bars from the 5-minute fill slot, or
+    None when a needed slot has no minute data. In the fill minute only the stop is checked; a minute
+    that touches both stop and target counts as the stop."""
+    mins = d._tf.get("m1", {})
+    entry = None
+    for t in range(slot0, EXIT_SLOT):
+        rows = mins.get(t)
+        if not rows:
+            return None
+        for o, h, lo, _c in rows:
+            if entry is None:
+                if (side > 0 and h >= trig) or (side < 0 and lo <= trig):
+                    entry = max(trig + SLIP, o) if side > 0 else min(trig - SLIP, o)
+                    if (side > 0 and lo <= stop) or (side < 0 and h >= stop):
+                        return slot0, t, entry, stop - SLIP if side > 0 else stop + SLIP
+                continue
+            if (side > 0 and lo <= stop) or (side < 0 and h >= stop):
+                return slot0, t, entry, min(stop - SLIP, o) if side > 0 else max(stop + SLIP, o)
+            if target is not None and ((side > 0 and h >= target + SLIP) or (side < 0 and lo <= target - SLIP)):
+                return slot0, t, entry, max(target, o) if side > 0 else min(target, o)
+        if entry is None:
+            return None   # the 5-minute bars filled in slot0; the minutes disagree
+    px = d.open_at(EXIT_SLOT)
+    return (slot0, EXIT_SLOT, entry, px) if entry is not None and px else None
+
+
 def full(setup):
     def f(d: Day):
         bars = d.tf(TF)
@@ -470,8 +504,8 @@ def full(setup):
             if s.i + 1 < len(bars):
                 fl = _fill(d, bars, s)
                 if fl:
-                    fills.append((fl[0], s.i, fl, kind, val))
-        for _, _, fl, kind, val in sorted(fills, key=lambda x: (x[0], x[1])):   # the first order to fill
+                    fills.append((fl[0], s.i, fl, kind, val, s))
+        for _, _, fl, kind, val, sg in sorted(fills, key=lambda x: (x[0], x[1])):   # the first order to fill
             t0, side, entry, stop = fl
             if abs(entry - stop) <= 0:
                 continue
@@ -479,6 +513,14 @@ def full(setup):
                 continue   # Q75: skip when the risk is bigger than the 0.20% target
             if kind in ("open", "ext", "mm") and _target(kind, side, entry, stop, val) is None:
                 continue   # the target is already behind the entry
+            if MINUTE["on"] and kind != "trail":
+                trig = sg.trig if (side > 0 or sg.side < 0) else sg.stop
+                m = manage_m1(d, t0, side, trig, stop, _target(kind, side, entry, stop, val))
+                if m is None:
+                    return None   # no usable minute data: leave the day out of the comparison
+                t0, x, entry, px = m
+                trades.append((side, t0, x, entry, px))
+                break
             if kind == "trail":
                 x, px = trail(d, t0, side, stop)
             else:
