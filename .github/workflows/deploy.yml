@@ -41,7 +41,7 @@ jobs:
 
       - name: Run the tests first (no deploy if any fail)
         run: |
-          pip install -q pytest
+          pip install -q pytest pyyaml aws-sam-translator
           python -m pytest -q
 
       - name: Work out the account and roles

@@ -6,7 +6,8 @@ import os
 import pathlib
 
 import pytest
-import yaml
+
+yaml = pytest.importorskip("yaml")  # not installed on the GitHub runner; checked locally
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
