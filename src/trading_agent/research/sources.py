@@ -265,26 +265,52 @@ def gdelt_rows(js: dict) -> dict[str, dict]:
     return out
 
 
-def fetch_gdelt(first_year: int = 2017, last_year: int | None = None, get=None) -> dict:
+def _window_done(rows: dict, a: str, b: str) -> bool:
+    """A half-year window already holds most of its days (from an earlier run)."""
+    lo, hi = f"{a[:4]}-{a[4:6]}-{a[6:]}", f"{b[:4]}-{b[4:6]}-{b[6:]}"
+    return sum(1 for d in rows if lo <= d <= hi) >= 150
+
+
+def fetch_gdelt(first_year: int = 2017, last_year: int | None = None, get=None, existing: dict | None = None,
+                sleep=time.sleep, budget_s: float = 75 * 60) -> dict:
+    """Daily article counts per theme. Resumes: windows already filled by an earlier run are skipped,
+    so a run that GDELT throttles part-way is finished by the next one. GDELT allows about one request
+    every 5 seconds; after a refusal we wait longer each time (30 s, 60 s, ... up to 5 min) and stop
+    after 6 refusals in a row or when the time budget is used, keeping what we have."""
     get = get or _get
-    last_year = last_year or datetime.now(timezone.utc).year
+    last_year = min(last_year or datetime.now(timezone.utc).year, datetime.now(timezone.utc).year)
+    old = (existing or {}).get("daily", {}) if isinstance(existing, dict) else {}
     daily: dict[str, dict] = {}
     errors = []
     in_a_row = 0
+    spent = 0.0
+    stopped = False
     for name, q in GDELT_THEMES.items():
-        rows: dict[str, dict] = {}
+        rows: dict[str, dict] = dict(old.get(name, {}))
         for y in range(first_year, last_year + 1):
             for a, b in ((f"{y}0101", f"{y}0630"), (f"{y}0701", f"{y}1231")):
-                if in_a_row >= 6:   # the service is refusing us: stop rather than wait for hours
-                    errors.append(f"{name} {a}: skipped after 6 failures in a row")
+                if _window_done(rows, a, b):
+                    continue
+                if stopped:
+                    errors.append(f"{name} {a}: not asked (stopped early; next run fills it)")
                     continue
                 url = GDELT_URL.format(q=urllib.parse.quote(q), a=a, b=b)
+                body = ""
                 try:
-                    rows.update(gdelt_rows(json.loads(get(url, pause=6.0))))
+                    body = get(url, pause=6.0, tries=1)
+                    rows.update(gdelt_rows(json.loads(body)))
                     in_a_row = 0
+                    spent += 6.0
                 except Exception as e:  # noqa: BLE001 - one window missing is reported, not fatal
-                    errors.append(f"{name} {a}: {str(e)[:120]}")
+                    why = str(e)[-100:] if not body else f"not JSON: {body[:100]!r}"
+                    errors.append(f"{name} {a}: {why}")
                     in_a_row += 1
+                    if in_a_row >= 6 or spent >= budget_s:
+                        stopped = True
+                        continue
+                    wait = min(300.0, 30.0 * 2 ** (in_a_row - 1))
+                    sleep(wait)
+                    spent += wait
         daily[name] = dict(sorted(rows.items()))
     return {"source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)", "fetched_at": _now(),
             "themes": GDELT_THEMES, "usable_from": "the session after each UTC day", "daily": daily,
@@ -301,7 +327,11 @@ def fetch_all(files, only: list[str] | None = None) -> dict:
         if only and name.split(".")[0] not in only:
             continue
         try:
-            data = fn()
+            if name == "news-attention.json":   # resumes from what earlier runs got
+                prev = files.read(f"{cal.EVENTS_DIR}/{name}")
+                data = fn(existing=json.loads(prev) if prev else None)
+            else:
+                data = fn()
             files.write(f"{cal.EVENTS_DIR}/{name}", json.dumps(data, indent=0, sort_keys=True), f"Events: {name}")
             summary[name] = {k: (len(v) if isinstance(v, (list, dict)) else v) for k, v in data.items()}
         except Exception as e:  # noqa: BLE001
