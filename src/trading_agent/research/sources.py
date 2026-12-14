@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import os
 import re
 import time
 import urllib.request
@@ -28,6 +29,11 @@ from datetime import datetime, timezone
 from . import calendar as cal
 
 UA = "trading-agent-research/1.0 (private non-commercial research script)"
+# SEC's fair-access rule asks every script to declare a name and contact email in its User-Agent, and
+# www.sec.gov refuses downloads without one (the insider data sets came back 403 on Dec 14). Nil sets
+# it himself as the GitHub repository variable SEC_USER_AGENT (e.g. "Nil research name@example.com");
+# it is never written in code or the repo.
+SEC_UA = os.environ.get("SEC_USER_AGENT", "").strip()
 
 # SEC central index keys (CIK) for the 8-K earnings list.
 CIKS = {
@@ -41,7 +47,8 @@ def _get(url: str, binary: bool = False, tries: int = 3, pause: float = 0.25):
     last = None
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+            ua = SEC_UA if (SEC_UA and "sec.gov" in url) else UA
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Encoding": "identity"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = r.read()
             time.sleep(pause)  # SEC asks for no more than 10 requests a second
