@@ -1,0 +1,382 @@
+[
+ {
+  "lead": "C04l_60~ord|XLE|fade",
+  "words": "Large gap (0.5 ATR or more): gap's way, entered after the first 60-min bar",
+  "trades": 365,
+  "trade_days": 365,
+  "net_bps_total": 4870.5,
+  "net_bps_per_trade": 13.34,
+  "usd_per_year_100k": 5412,
+  "years": {
+   "2016": 830.1,
+   "2017": 529.4,
+   "2018": 447.0,
+   "2019": -1020.1,
+   "2020": 520.0,
+   "2021": -106.4,
+   "2022": 2341.0,
+   "2023": 184.7,
+   "2024": 1144.9
+  },
+  "years_up": "7/9",
+  "beat_random": 1.0,
+  "random_median_bps": -2896.4,
+  "deflated_sharpe": 0.162,
+  "n_trials": 3205,
+  "pbo": 0.564,
+  "family": [
+   "C04l_5",
+   "C04l_15",
+   "C04l_60"
+  ],
+  "avg_hold_min": 325,
+  "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.46,
+    0.56,
+    0.64
+   ],
+   "net_bps_total": [
+    -201.099,
+    672.247,
+    1543.692
+   ],
+   "avg_win_bps": [
+    60.711,
+    76.449,
+    95.1
+   ],
+   "avg_loss_bps": [
+    -83.242,
+    -65.938,
+    -51.171
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 184,
+   "trades": 78,
+   "net_bps_total": -4738.8,
+   "worst_days": [
+    [
+     -756.6,
+     "2020-03-18",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -637.4,
+     "2018-12-26",
+     "Christmas Eve sell-off and rebound"
+    ],
+    [
+     -469.2,
+     "2020-03-13",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -434.5,
+     "2020-03-09",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -411.9,
+     "2020-06-11",
+     "SPY opened -2.4% from its prior close"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "C04l_15~ord|XLE|fade",
+  "words": "Large gap (0.5 ATR or more): gap's way, entered after the first 15-min bar",
+  "trades": 365,
+  "trade_days": 365,
+  "net_bps_total": 4387.6,
+  "net_bps_per_trade": 12.02,
+  "usd_per_year_100k": 4875,
+  "years": {
+   "2016": 800.5,
+   "2017": 487.2,
+   "2018": 32.0,
+   "2019": -753.9,
+   "2020": 901.3,
+   "2021": -459.4,
+   "2022": 2015.8,
+   "2023": 201.3,
+   "2024": 1162.7
+  },
+  "years_up": "7/9",
+  "beat_random": 1.0,
+  "random_median_bps": -2996.2,
+  "deflated_sharpe": 0.067,
+  "n_trials": 3205,
+  "pbo": 0.564,
+  "family": [
+   "C04l_5",
+   "C04l_15",
+   "C04l_60"
+  ],
+  "avg_hold_min": 370,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "net_bps_total": [
+    -363.158,
+    544.071,
+    1565.672
+   ],
+   "avg_win_bps": [
+    76.236,
+    94.596,
+    115.068
+   ],
+   "avg_loss_bps": [
+    -91.295,
+    -73.799,
+    -58.751
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 184,
+   "trades": 78,
+   "net_bps_total": -5737.5,
+   "worst_days": [
+    [
+     -767.9,
+     "2020-03-18",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -730.7,
+     "2020-03-12",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -581.3,
+     "2020-03-24",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -560.2,
+     "2018-12-26",
+     "Christmas Eve sell-off and rebound"
+    ],
+    [
+     -504.7,
+     "2022-05-09",
+     "SPY opened -1.5% from its prior close"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "C04l_60-nomacro~ord|XLE|fade",
+  "words": "Large gap (0.5 ATR or more): gap's way, entered after the first 60-min bar",
+  "trades": 355,
+  "trade_days": 355,
+  "net_bps_total": 5295.5,
+  "net_bps_per_trade": 14.92,
+  "usd_per_year_100k": 5884,
+  "years": {
+   "2016": 821.2,
+   "2017": 653.6,
+   "2018": 447.0,
+   "2019": -1020.1,
+   "2020": 520.0,
+   "2021": 53.7,
+   "2022": 2449.3,
+   "2023": 271.6,
+   "2024": 1099.3
+  },
+  "years_up": "8/9",
+  "beat_random": 1.0,
+  "random_median_bps": -2829.8,
+  "deflated_sharpe": 0.246,
+  "n_trials": 3205,
+  "pbo": 0.484,
+  "family": [
+   "C04l_5",
+   "C04l_15",
+   "C04l_60"
+  ],
+  "avg_hold_min": 325,
+  "first_entry": "10:30",
+  "expected_50_trades": {
+   "win_rate": [
+    0.46,
+    0.56,
+    0.64
+   ],
+   "net_bps_total": [
+    -119.849,
+    722.193,
+    1589.609
+   ],
+   "avg_win_bps": [
+    60.631,
+    77.521,
+    95.819
+   ],
+   "avg_loss_bps": [
+    -81.5,
+    -64.524,
+    -49.978
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 184,
+   "trades": 77,
+   "net_bps_total": -4446.7,
+   "worst_days": [
+    [
+     -756.6,
+     "2020-03-18",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -637.4,
+     "2018-12-26",
+     "Christmas Eve sell-off and rebound"
+    ],
+    [
+     -469.2,
+     "2020-03-13",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -434.5,
+     "2020-03-09",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -411.9,
+     "2020-06-11",
+     "SPY opened -2.4% from its prior close"
+    ]
+   ]
+  }
+ },
+ {
+  "lead": "C04l_15-nomacro~ord|XLE|fade",
+  "words": "Large gap (0.5 ATR or more): gap's way, entered after the first 15-min bar",
+  "trades": 355,
+  "trade_days": 355,
+  "net_bps_total": 4761.1,
+  "net_bps_per_trade": 13.41,
+  "usd_per_year_100k": 5290,
+  "years": {
+   "2016": 835.8,
+   "2017": 676.4,
+   "2018": 9.5,
+   "2019": -753.9,
+   "2020": 901.3,
+   "2021": -394.0,
+   "2022": 2062.5,
+   "2023": 288.2,
+   "2024": 1135.3
+  },
+  "years_up": "7/9",
+  "beat_random": 1.0,
+  "random_median_bps": -2871.9,
+  "deflated_sharpe": 0.101,
+  "n_trials": 3205,
+  "pbo": 0.484,
+  "family": [
+   "C04l_5",
+   "C04l_15",
+   "C04l_60"
+  ],
+  "avg_hold_min": 370,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "net_bps_total": [
+    -293.145,
+    664.532,
+    1613.404
+   ],
+   "avg_win_bps": [
+    77.987,
+    96.702,
+    116.18
+   ],
+   "avg_loss_bps": [
+    -89.54,
+    -72.732,
+    -57.371
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": false,
+   "pbo": false
+  },
+  "passed": false,
+  "ordinary_only": true,
+  "flagged": {
+   "sessions": 184,
+   "trades": 77,
+   "net_bps_total": -5360.7,
+   "worst_days": [
+    [
+     -767.9,
+     "2020-03-18",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -730.7,
+     "2020-03-12",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -581.3,
+     "2020-03-24",
+     "Covid crash and lockdowns"
+    ],
+    [
+     -560.2,
+     "2018-12-26",
+     "Christmas Eve sell-off and rebound"
+    ],
+    [
+     -504.7,
+     "2022-05-09",
+     "SPY opened -1.5% from its prior close"
+    ]
+   ]
+  }
+ }
+]
