@@ -28,14 +28,14 @@ from .review import ladder
 from .universe import GROUPS, UNIVERSE
 
 RESULTS_DIR = "knowledge-base/test-results"
-RESULTS_VERSION = 2  # bump when the results gain a part, so the next run redoes them
+RESULTS_VERSION = 3  # bump when the results gain a part, so the next run redoes them
 
 
 def invariants(res, params: dict) -> list[str]:
     budget = float(params["account"]["risk_per_trade_usd"])
     out: list[str] = []
     for t in res.trades:
-        if t.initial_risk_usd > budget * 1.05 + 0.5:
+        if t.initial_risk_usd > budget + 0.5:  # sizing buffer (Dec 14): no trade over the budget at the fill
             out.append(f"{t.symbol} {t.entry_ts}: risk ${t.initial_risk_usd:.2f} above the ${budget:.0f} budget")
         if str(t.entry_ts)[:10] != str(t.exit_ts)[:10]:
             out.append(f"{t.symbol} {t.entry_ts}: held overnight (exit {t.exit_ts})")

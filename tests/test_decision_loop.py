@@ -44,7 +44,12 @@ def _repo_params():
 
 
 @pytest.mark.parametrize("seed", sorted(LOCK))
-def test_behavior_lock_default_rulebook_trades_exactly_as_before(seed):
+def test_behavior_lock_default_rulebook_trades_exactly_as_before(seed, monkeypatch):
+    # The Dec 14 fill buffer changes trade sizes on purpose; with it set to zero, every
+    # other decision must still match the locked fingerprints.
+    import trading_agent.sizing as sizing
+    monkeypatch.setattr(sizing, "ENTRY_SLIP_ATR", 0.0)
+    monkeypatch.setattr(sizing, "ENTRY_SLIP_MIN_USD", 0.0)
     bars = synthetic.generate(list(UNIVERSE), date(2026, 1, 5), 60, seed=seed)
     r = run_backtest(bars, _repo_params())
     n, net, sha = LOCK[seed]

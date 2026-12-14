@@ -36,7 +36,7 @@ from .indicators import RollingATR, SessionVWAP
 from .models import (
     Action, Bar, ClosedTrade, EnterAction, ExitAction, MoveStopAction, OpenTrade, Side, Signal,
 )
-from .sizing import risk_usd, shares_for_risk
+from .sizing import entry_slip_per_share, risk_usd, shares_for_risk
 from . import sit_out
 from .strategies import BarContext, registry
 from .params import resolve
@@ -500,8 +500,9 @@ class Engine:
         budget = self.risk_for(sig.symbol)
         if size_mult != 1.0:  # a rule can only scale the budget down (0 < size_mult <= 1)
             budget = budget * min(1.0, max(size_mult, 0.0))
+        slip = entry_slip_per_share(atr)
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
-                              budget, self.account["max_notional_per_trade"])
+                              budget, self.account["max_notional_per_trade"], slip=slip)
         if qty <= 0:
             return self._reject(sig, ts, "size rounds to zero shares", inputs)
         new_risk = risk_usd(sig.symbol, est_entry, sig.stop_price, qty)
@@ -517,6 +518,9 @@ class Engine:
                        "stop": sig.stop_price, "stop_distance": round(dist, 4),
                        "stop_atr": round(dist / atr, 2) if atr else None, "qty": qty,
                        "risk_usd": round(new_risk, 2), "risk_budget_usd": budget,
+                       "fill_buffer": {"per_share": round(slip, 4),
+                                       "risk_if_fill_that_much_worse_usd": round(risk_usd(
+                                           sig.symbol, est_entry + sig.side.sign * slip, sig.stop_price, qty), 2)},
                        "notional": round(qty * est_entry, 2),
                        "max_notional": self.account["max_notional_per_trade"],
                        "open_risk_before_usd": round(open_risk, 2),

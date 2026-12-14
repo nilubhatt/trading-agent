@@ -32,3 +32,9 @@ was kept. One variable at a time. Newest at the bottom.
 - New strategy slot `tradingview`, off in every group; only a named person can turn it on.
   Alerts are checked (sender address, passphrase, our ETFs only), recorded, queued, then sized by
   the engine and checked by the risk gate like any signal. See strategies/tradingview/.
+
+## 2026-12-14: fill buffer (Nil: "Add the buffer")
+
+- Sizing allows for a fill max(0.15 ATR, 2 cents) a share worse, so risk at the fill stays within $100.
+- Why: about 4% of past trades risked $106-117. Rule page: rules/fill-buffer.md.
+- Past-data check tightened to any trade over the budget; results version 3 (redone overnight).
