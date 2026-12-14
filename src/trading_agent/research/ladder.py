@@ -34,15 +34,16 @@ LAST_RANDOM_ENTRY = slot_of("15:00")
 def family(vid: str) -> list[str]:
     """The lead's rule in all its forms and timeframes (B9as_60 -> B9as_5 ... B9af_60); for a scalp,
     the rule with every stop and exit tried."""
-    base = vid.split("_")[0]
-    rule = base[:-1] if base[-1] in "sf" and base[0] in "BO" else base
+    def _rule(b: str) -> str:
+        if b.startswith("Q"):
+            return b[:-1]
+        return b[:-1] if b[-1] in "sf" and b[0] in "BO" else b
+    rule = _rule(vid.split("_")[0])
     out = []
     for v, _, skip in hy.variants():
         if skip:
             continue
-        b = v.split("_")[0]
-        r = b[:-1] if b[-1] in "sf" and b[0] in "BO" else b
-        if r == rule:
+        if _rule(v.split("_")[0]) == rule:
             out.append(v)
     return out
 
