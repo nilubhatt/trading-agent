@@ -27,3 +27,15 @@ def test_gdelt_rows_and_fetch_keep_one_count_per_day():
     assert out["daily"]["russia_ukraine"]["2022-02-24"]["n"] == 90
     assert len(out["errors"]) == len(src.GDELT_THEMES) and "timeout" in out["errors"][0]
     assert "startdatetime=20220101000000" in calls[0] and "mode=timelinevolraw" in calls[0]
+
+
+def test_gdelt_stops_asking_after_six_failures_in_a_row():
+    calls = []
+
+    def get(url, pause=0.0):
+        calls.append(url)
+        raise RuntimeError("429")
+
+    out = src.fetch_gdelt(2017, 2024, get=get)
+    assert len(calls) == 6 and out["daily"]["iran"] == {}
+    assert any("skipped" in e for e in out["errors"])

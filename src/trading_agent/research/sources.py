@@ -269,15 +269,21 @@ def fetch_gdelt(first_year: int = 2017, last_year: int | None = None, get=None) 
     last_year = last_year or datetime.now(timezone.utc).year
     daily: dict[str, dict] = {}
     errors = []
+    in_a_row = 0
     for name, q in GDELT_THEMES.items():
         rows: dict[str, dict] = {}
         for y in range(first_year, last_year + 1):
             for a, b in ((f"{y}0101", f"{y}0630"), (f"{y}0701", f"{y}1231")):
+                if in_a_row >= 6:   # the service is refusing us: stop rather than wait for hours
+                    errors.append(f"{name} {a}: skipped after 6 failures in a row")
+                    continue
                 url = GDELT_URL.format(q=urllib.parse.quote(q), a=a, b=b)
                 try:
                     rows.update(gdelt_rows(json.loads(get(url, pause=6.0))))
+                    in_a_row = 0
                 except Exception as e:  # noqa: BLE001 - one window missing is reported, not fatal
                     errors.append(f"{name} {a}: {str(e)[:120]}")
+                    in_a_row += 1
         daily[name] = dict(sorted(rows.items()))
     return {"source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)", "fetched_at": _now(),
             "themes": GDELT_THEMES, "usable_from": "the session after each UTC day", "daily": daily,
