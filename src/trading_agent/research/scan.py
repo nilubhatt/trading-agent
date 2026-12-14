@@ -263,7 +263,7 @@ def report(res: dict) -> str:
         if r["hypothesis"] in seen:
             continue
         seen.add(r["hypothesis"])
-        extra = " Also run with FOMC, CPI and jobs days skipped (-nomacro)." if not r["hypothesis"].startswith(("B", "N", "O", "Q", "S")) else ""
+        extra = " Also run with FOMC, CPI and jobs days skipped (-nomacro)." if not r["hypothesis"].startswith(("B", "I", "N", "O", "Q", "S")) else ""
         L.append(f"- **{r['hypothesis']}**: {r['words']} ({r['source']}).{extra}")
     L.append("")
     L += ["## Event tags available", ""]

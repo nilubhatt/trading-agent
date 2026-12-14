@@ -178,6 +178,10 @@ def add_fetched_tags(tags: dict[str, dict], files) -> dict[str, str]:
     ins = _read(files, "insider-purchases.json")
     if ins:
         tag_insider(tags, ins.get("daily", {}))
+        from . import filings
+        for d, kinds in filings.filing_tags(ins.get("daily", {}), days).items():
+            if d in tags:
+                tags[d].update(kinds)
         notes["insider"] = f"{len(ins.get('daily', {}))} filing days from SEC insider transaction data sets"
     else:
         notes["insider"] = "not fetched yet"
