@@ -49,3 +49,15 @@ def test_lead_check_on_ordinary_days_reports_flagged_days_apart():
     r = res[0]
     assert r["ordinary_only"] and r["flagged"]["sessions"] >= 4
     assert "Big-news sessions left out" in rl.report(res, "x")
+
+
+def test_ladder_fade_lead_turns_the_trades_round(tmp_path):
+    from test_brooks_rules import _walk
+    from trading_agent.research import ladder
+    from trading_agent.storage import LocalFileStore
+    files = LocalFileStore(tmp_path)
+    bars = _walk(300, 31)
+    follow, fade = ladder.check(bars, files, ["Q75s_5|SPY", "Q75s_5|SPY|fade"], runs=20)
+    assert follow["trades"] == fade["trades"] > 100
+    # both ways pay the spread, so the two totals add up to minus the costs
+    assert follow["net_bps_total"] + fade["net_bps_total"] < 0

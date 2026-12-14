@@ -48,7 +48,7 @@ def family(vid: str) -> list[str]:
     return out
 
 
-def _trades(days, h):
+def _trades(days, h, way: int = 1):
     """(day, side, entry slot, exit slot, net bps) for every trade of the lead."""
     out = []
     for d in days:
@@ -60,7 +60,7 @@ def _trades(days, h):
         legs = sig if isinstance(sig, list) else [(sig[0], sig[1], sig[2], d.open_at(sig[1]), d.open_at(sig[2]))]
         for sd, a, b, pa, pb in legs:
             if pa and pb:
-                out.append((d.day, sd, a, b, sd * (pb - pa) / pa * 1e4 - d.cost_bps(pa)))
+                out.append((d.day, way * sd, a, b, way * sd * (pb - pa) / pa * 1e4 - d.cost_bps(pa)))
     return out
 
 
@@ -88,28 +88,35 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
     out = []
     fl_all = None
     for lead in leads:
-        vid, sym = lead.split("|")
+        parts = lead.split("|")
+        vid, sym = parts[0], parts[1]
+        # a third part "fade" tests the scan's fade way (the rule's own way turned round)
+        way = -1 if len(parts) > 2 and parts[2] == "fade" else 1
         ordinary = vid.endswith("~ord")
         vid = vid.removesuffix("~ord")
+        nomacro = vid.endswith("-nomacro")
+        vid = vid.removesuffix("-nomacro")
         h = hyps[vid]
+        if (ordinary or nomacro) and fl_all is None:
+            from . import calendar as cal
+            from . import ordinary as od
+            tags, _ = cal.build(all_days, files)
+            for v in by_sym.values():
+                for d in v:
+                    d.tags = tags.get(d.day, {})
+            fl_all = od.flags(by_sym)
         days = [d for d in by_sym.get(sym, []) if d.complete()]
+        if nomacro:
+            days = [d for d in days if not any(k in d.tags for k in hy.MACRO)]
         flagged_out = None
         if ordinary:
-            if fl_all is None:
-                from . import calendar as cal
-                from . import ordinary as od
-                tags, _ = cal.build(all_days, files)
-                for v in by_sym.values():
-                    for d in v:
-                        d.tags = tags.get(d.day, {})
-                fl_all = od.flags(by_sym)
             fl = fl_all.get(sym, {})
             # judged on ordinary sessions; the flagged ones are reported apart, never hidden
-            ft = _trades([d for d in days if d.day in fl], h)
+            ft = _trades([d for d in days if d.day in fl], h, way)
             flagged_out = {"sessions": len(fl), "trades": len(ft), "net_bps_total": round(sum(x[4] for x in ft), 1),
                            "worst_days": sorted(((round(x[4], 1), x[0], fl.get(x[0], "")) for x in ft))[:5]}
             days = [d for d in days if d.day not in fl]
-        tr = _trades(days, h)
+        tr = _trades(days, h, way)
         by_day: dict[str, float] = {}
         for day, _, _, _, net in tr:
             by_day[day] = by_day.get(day, 0.0) + net
@@ -131,7 +138,7 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
         mat = []
         for v in fam:
             rows = run_one(days, hyps[v], False)
-            m = {r["day"]: r["gross"] - r["cost"] for r in rows}
+            m = {r["day"]: way * r["gross"] - r["cost"] for r in rows}
             mat.append([m.get(d.day, 0.0) for d in days])
         p = pbo(mat) if len(mat) >= 2 else None
         checks = {"walk_forward": wf_ok, "random": beat >= RANDOM_MIN_BEAT, "deflated_sharpe": dsr >= DSR_MIN,
