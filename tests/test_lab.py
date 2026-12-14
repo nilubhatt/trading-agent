@@ -38,3 +38,19 @@ def test_run_group_reports_every_check_and_is_honest_about_failures(tmp_path):
     md = lab.combine([str(f)], str(tmp_path / "out"), "2026-12-14")
     text = open(md).read()
     assert "No strategy passed every test" in text and "ma_cross_trend" in text and "orb_placeholder" in text
+
+
+def test_a_crashing_strategy_is_reported_and_the_rest_still_run(monkeypatch):
+    bars = generate(["SPY", "QQQ", "IWM"], date(2025, 1, 2), 30, seed=5)
+    real = lab.lab_params
+
+    def boom(base, group, name, overrides=None):
+        if name == "fib_pullback":
+            raise TypeError("boom")
+        return real(base, group, name, overrides)
+
+    monkeypatch.setattr(lab, "lab_params", boom)
+    r = lab.run_group(bars, P.default_params(), "equity_index", ["fib_pullback", "ma_cross_trend"], random_runs=1,
+                      replay_days=1, log=lambda *_: None)
+    assert "boom" in r["errors"]["fib_pullback"] and "ma_cross_trend" in r["strategies"]
+    assert "crashed in the test" in lab.report([r], "x")

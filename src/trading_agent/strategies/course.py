@@ -376,7 +376,7 @@ class BollingerThirdPierce(_CourseStrategy):
             st["in"] = True
             st["ext"] = extreme if st["ext"] is None or further(extreme, st["ext"]) else st["ext"]
         elif pierced:
-            st["ext"] = extreme if further(extreme, st["ext"]) else st["ext"]
+            st["ext"] = extreme if st["ext"] is None or further(extreme, st["ext"]) else st["ext"]
         else:
             st["in"] = False
 

@@ -206,3 +206,12 @@ def test_each_strategy_trades_safely_in_a_backtest(name):
         assert t.strategy == name
         assert t.initial_risk_usd <= 100 * 1.2
         assert str(t.entry_ts)[:10] == str(t.exit_ts)[:10]
+
+
+def test_bollinger_track_survives_a_reset_while_still_outside_the_band():
+    from trading_agent.strategies.course import BollingerThirdPierce
+    s = BollingerThirdPierce({k: v.default for k, v in BollingerThirdPierce.param_space.items()}, "XLE")
+    s.start_day()
+    st = {"n": 0, "ext": None, "in": True}  # still outside after a signal reset the count
+    s._track(st, True, 101.0, lambda a, c: a > c)
+    assert st["ext"] == 101.0

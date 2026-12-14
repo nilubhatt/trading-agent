@@ -134,14 +134,16 @@ def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: 
     log(f"[{group}] baseline done in {time.monotonic() - t0:.0f}s")
     results: dict[str, dict] = {}
     all_sharpes: list[float] = []
-    for name in strategies:
+    errors: dict[str, str] = {}
+
+    def _one(name: str) -> None:
         t1 = time.monotonic()
         p = lab_params(base, group, name)
         main = run_variant(years, p, gsyms, check=True)
         nbs = [run_variant(years, lab_params(base, group, name, o), gsyms) for o in NEIGHBOURS.get(name, [])]
         rets = [x / ladder.ACCOUNT for _, x in main["daily"]]
         sh = ladder.sharpe(rets)
-        all_sharpes += [sh] + [ladder.sharpe([x / ladder.ACCOUNT for _, x in n["daily"]]) for n in nbs]
+        all_sharpes.extend([sh] + [ladder.sharpe([x / ladder.ACCOUNT for _, x in n["daily"]]) for n in nbs])
         days = [d for d, _ in main["daily"]]
         fam = [[x for _, x in main["daily"]]] + [[dict(n["daily"]).get(d, 0.0) for d in days] for n in nbs] \
             + [[dict(baseline["daily"]).get(d, 0.0) for d in days]]
@@ -169,6 +171,15 @@ def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: 
                          "seconds": round(time.monotonic() - t1)}
         log(f"[{group}] {name}: net {absolute['total']:,.0f}, positive years {absolute['positive']}/{absolute['years']}, "
             f"random beaten {rnd['beaten_frac']:.0%}, {time.monotonic() - t1:.0f}s")
+
+    for name in strategies:
+        try:
+            _one(name)
+        except Exception as e:  # a crash fails that strategy (a bug to fix), not the whole run
+            import traceback
+            where = [ln.strip() for ln in traceback.format_exc().splitlines() if ln.strip().startswith("File")][-1:]
+            errors[name] = f"{type(e).__name__}: {e} ({where[0] if where else ''})"
+            log(f"[{group}] {name}: CRASHED {errors[name]}")
     n_trials = prior_trials + len(all_sharpes)
     for name, r in results.items():
         rets = [x / ladder.ACCOUNT for _, x in r["main"]["daily"]]
@@ -203,7 +214,7 @@ def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: 
         r["reasons"] = reasons
         r["main"]["daily"] = []  # keep the file small
     return {"group": group, "symbols": gsyms, "baseline": {"years": baseline["years"]},
-            "strategies": results, "n_trials": n_trials, "random_runs": random_runs,
+            "strategies": results, "errors": errors, "n_trials": n_trials, "random_runs": random_runs,
             "first_day": min(session_day(b.ts) for b in gbars) if gbars else None,
             "last_day": max(session_day(b.ts) for b in gbars) if gbars else None,
             "seconds": round(time.monotonic() - t0)}
@@ -268,6 +279,8 @@ def report(group_results: list[dict], stamp: str) -> str:
             row += [_m(r["main"]["years"].get(y, {}).get("net")) for r in g["strategies"].values()]
             L.append(f"| {y} | " + " | ".join(row) + " |")
         L.append("")
+        for n, e in g.get("errors", {}).items():
+            L.append(f"- **{n}** crashed in the test and did not finish: {e}.")
         for n, r in g["strategies"].items():
             if r["reasons"]:
                 L.append(f"- **{n}** failed: " + "; ".join(r["reasons"]) + ".")
