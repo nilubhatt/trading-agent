@@ -355,10 +355,11 @@ BROOKS_OPEN = _brooks_open()
 
 def _scalps() -> list[Hypothesis]:
     from . import scalp as sc
-    return [Hypothesis(f"{rid}_{round(st * 1e4)}", f"{words}; 0.1% target, {sc.stop_label(st)} stop, 5-min bars",
-                       sc.hypothesis_fn(rid, st), "Nil's 0.1% scalping goal (Dec 14)", fixed_dir=True,
+    return [Hypothesis(f"{rid}_{round(st * 1e4)}{sc.SUFFIX[ex]}",
+                       f"{words}; {sc.stop_label(st)} stop; exit: {sc.EXITS[ex]}; 5-min bars",
+                       sc.hypothesis_fn(rid, st, ex), "Nil's 0.1% scalping goal (Dec 14)", fixed_dir=True,
                        macro_variant=False)
-            for rid, (words, _) in sc.RULES.items() for st in sc.STOPS]
+            for rid, (words, _) in sc.RULES.items() for ex in sc.EXITS for st in sc.STOPS]
 
 
 SCALPS = _scalps()

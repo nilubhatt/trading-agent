@@ -109,13 +109,60 @@ RULES = {
 
 
 # -- the simulation ---------------------------------------------------------------------------------------
-def trades(d: Day, rule: str, stop_pct: float, best_case: bool = False) -> list[dict]:
-    """All trades of one day: dicts with side, slots, mid entry/exit, how it ended and net bps."""
+EXITS = {
+    "fixed": "take the whole position off at +0.1%; at most an hour",
+    "trail": "no target: a trailing stop the stop's distance behind the best price, flat by 15:55",
+    "half": "half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55",
+}
+SUFFIX = {"fixed": "", "trail": "t", "half": "h"}
+
+
+def _leg_exit(d: Day, side: int, e: float, t0: int, end: int, stop: float, trail: float | None,
+              target: float | None, best_case: bool, floor: float | None = None):
+    """Run one leg from slot t0: (slot, price, how). The stop is checked before the target unless
+    best_case; a trailing stop moves only after a bar closes (it never uses that bar's own high)."""
+    best = e
+    for t in range(t0, end):
+        if d.h[t] is None:
+            continue
+        hit_t = target is not None and ((d.h[t] >= target + TICK) if side > 0 else (d.l[t] <= target - TICK))
+        hit_s = (d.l[t] <= stop) if side > 0 else (d.h[t] >= stop)
+        if hit_s and (not hit_t or not best_case):
+            gap = (d.o[t] < stop) if side > 0 else (d.o[t] > stop)
+            return t, (d.o[t] if gap and t > t0 else stop), "stop"
+        if hit_t:
+            return t, target, "target"
+        if trail is not None:
+            best = max(best, d.h[t]) if side > 0 else min(best, d.l[t])
+            new = best * (1 - side * trail)
+            if floor is not None:
+                new = max(new, floor) if side > 0 else min(new, floor)
+            stop = max(stop, new) if side > 0 else min(stop, new)
+    return end, d.open_at(end), "time"
+
+
+def _costs(d: Day, side: int, e: float, legs) -> float:
+    """bps of the entry price: spread on entry and on each market/stop exit, stop slippage, sale fees.
+    legs: (share of the position, exit price, how)."""
+    cost = costs_for(d.symbol)
+    c = cost.half_spread / e * 1e4
+    for w, x, how in legs:
+        if how != "target":
+            c += w * cost.half_spread / x * 1e4
+        if how == "stop":
+            c += w * cost.stop_slippage_bps
+        qty = w * POSITION / e
+        sell_px = x if side > 0 else e
+        c += (sell_px * qty * SEC_FEE_PER_DOLLAR_SOLD + min(qty * FINRA_TAF_PER_SHARE, 8.30)) / POSITION * 1e4
+    return c
+
+
+def trades(d: Day, rule: str, stop_pct: float, best_case: bool = False, exit: str = "fixed") -> list[dict]:
+    """All trades of one day: dicts with side, slots, mid entry, blended exit, how it ended and net bps."""
     sig = RULES[rule][1]
     c = d._tf.get("scalp_ctx")
     if c is None:
         c = d._tf["scalp_ctx"] = Ctx(d, 5)
-    cost = costs_for(d.symbol)
     out, busy, day_bps = [], -1, 0.0
     for i in range(max(c.t0, 20), len(c.b) - 1):
         if day_bps <= DAY_LOSS_BPS:
@@ -130,50 +177,45 @@ def trades(d: Day, rule: str, stop_pct: float, best_case: bool = False) -> list[
             continue
         e = d.o[t0]
         tgt, stp = e * (1 + side * TARGET), e * (1 - side * stop_pct)
-        end = min(t0 + MAX_BARS, EXIT_SLOT)
-        how, t_out, x = "time", end, d.open_at(end)
-        for t in range(t0, end):
-            if d.h[t] is None:
-                continue
-            hit_t = (d.h[t] >= tgt + TICK) if side > 0 else (d.l[t] <= tgt - TICK)
-            hit_s = (d.l[t] <= stp) if side > 0 else (d.h[t] >= stp)
-            if hit_s and (not hit_t or not best_case):
-                gap = (d.o[t] < stp) if side > 0 else (d.o[t] > stp)
-                how, t_out, x = "stop", t, (d.o[t] if gap and t > t0 else stp)
-                break
-            if hit_t:
-                how, t_out, x = "target", t, tgt
-                break
-        if x is None:
+        if exit == "fixed":
+            t1, x1, how = _leg_exit(d, side, e, t0, min(t0 + MAX_BARS, EXIT_SLOT), stp, None, tgt, best_case)
+            legs = [(1.0, x1, how)]
+            t_out = t1
+        elif exit == "trail":
+            t1, x1, how = _leg_exit(d, side, e, t0, EXIT_SLOT, stp, stop_pct, None, best_case)
+            legs = [(1.0, x1, how)]
+            t_out = t1
+        else:  # half
+            t1, x1, how = _leg_exit(d, side, e, t0, EXIT_SLOT, stp, None, tgt, best_case)
+            if how != "target":
+                legs, t_out = [(1.0, x1, how)], t1
+            else:
+                t2, x2, how2 = _leg_exit(d, side, e, t1 + 1, EXIT_SLOT, e, stop_pct, None, best_case, floor=e) \
+                    if t1 + 1 < EXIT_SLOT else (EXIT_SLOT, d.open_at(EXIT_SLOT), "time")
+                legs, t_out, how = [(0.5, x1, "target"), (0.5, x2, how2)], t2, "target+" + how2
+        if any(x is None for _, x, _ in legs):
             break
-        # costs in bps of the entry price
-        c_bps = cost.half_spread / e * 1e4                                    # entry at market
-        if how != "target":
-            c_bps += cost.half_spread / x * 1e4                               # market or stop exit
-        if how == "stop":
-            c_bps += cost.stop_slippage_bps
-        qty = POSITION / e
-        sell_px = x if side > 0 else e
-        c_bps += (sell_px * qty * SEC_FEE_PER_DOLLAR_SOLD + min(qty * FINRA_TAF_PER_SHARE, 8.30)) / POSITION * 1e4
+        x = sum(w * px for w, px, _ in legs)
+        c_bps = _costs(d, side, e, legs)
         gross = side * (x - e) / e * 1e4
         net = gross - c_bps
         out.append({"side": side, "in": t0, "out": t_out, "entry": e, "exit": x, "how": how,
-                    "gross": gross, "net": net, "cost": c_bps})
+                    "gross": gross, "net": net, "cost": c_bps,
+                    "slip_exit": sum(w * px for w, px, h in legs if h == "stop")})
         day_bps += net
         busy = t_out + 1 if how != "time" else t_out
     return out
 
 
-def hypothesis_fn(rule: str, stop_pct: float):
+def hypothesis_fn(rule: str, stop_pct: float, exit: str = "fixed"):
     """For the stage-1 scan (cautious reading). Exit prices carry the stop slippage; the scan
     takes the spread off itself."""
     def f(d: Day):
-        ts = trades(d, rule, stop_pct)
         res = []
-        for x in ts:
-            px = x["exit"]
-            if x["how"] == "stop":
-                px -= x["side"] * x["entry"] * costs_for(d.symbol).stop_slippage_bps / 1e4
+        for x in trades(d, rule, stop_pct, exit=exit):
+            # the scan takes the full spread off (both sides); put the rest of our costs in the exit price
+            rest = x["cost"] - 2 * costs_for(d.symbol).half_spread / x["entry"] * 1e4
+            px = x["exit"] - x["side"] * x["entry"] * rest / 1e4
             res.append((x["side"], x["in"], x["out"], x["entry"], px))
         return res or None
     return f
@@ -190,23 +232,25 @@ def measure(by_sym: dict[str, list[Day]]) -> list[dict]:
         good_days = [d for d in days if d.complete()]
         nd = len(good_days)
         for rule in RULES:
+          for ex in EXITS:
             for s in STOPS:
-                r = {"symbol": sym, "rule": rule, "stop": s, "days": nd}
+                r = {"symbol": sym, "rule": rule, "stop": s, "exit": ex, "days": nd}
                 for mode, best in (("cautious", False), ("best", True)):
-                    ts = [t for d in good_days for t in trades(d, rule, s, best)]
+                    ts = [t for d in good_days for t in trades(d, rule, s, best, ex)]
                     n = len(ts)
                     wins = sum(1 for t in ts if t["net"] > 0)
                     avg_cost = sum(t["cost"] for t in ts) / n if n else 0.0
                     net = sum(t["net"] for t in ts)
                     r[mode] = {"n": n, "win": wins / n if n else None, "net_bps": net / n if n else None,
                                "per_day_usd": net / 1e4 * POSITION / nd if nd else None,
-                               "targets": sum(t["how"] == "target" for t in ts) / n if n else None,
+                               "targets": sum(t["how"].startswith("target") for t in ts) / n if n else None,
+                               "avg_win_bps": (sum(t["net"] for t in ts if t["net"] > 0) / wins) if wins else None,
                                "avg_cost_bps": avg_cost}
                 ca = r["cautious"]
                 # win rate needed to break even if wins make the target and losses take the stop
                 tb, sb = TARGET * 1e4, s * 1e4
                 c = ca["avg_cost_bps"]
-                r["needed"] = (sb + c) / (tb + sb) if tb + sb else None
+                r["needed"] = (sb + c) / (tb + sb) if ex == "fixed" else None
                 r["trades_per_day"] = ca["n"] / nd if nd else 0
                 rows.append(r)
     return rows
@@ -218,30 +262,41 @@ def report(rows: list[dict], stamp: str) -> str:
 
     def usd(x):
         return "-" if x is None else f"${x:,.0f}"
+
+    def nb(x):
+        return "-" if x is None else f"{x:.1f}"
     L = [f"# Scalping 0.1% moves: what our data says ({stamp})", "",
-         "Design years 2016-2024 only. Profit target 0.1% (about $100 on a $100k position), stops 0.05%, "
-         "0.1% or 0.2%, one trade at a time, at most an hour each, flat by 15:55, stop for the day after a "
-         "1% loss. Costs: spread, stop slippage, SEC and FINRA fees. A target needs a trade 1 cent through it.",
-         "",
-         "Our bars are 5 minutes, so when one bar touches both the target and the stop we can't tell which "
-         "came first. 'Cautious' counts the stop (this is the counted test); 'best case' counts the target. "
-         "The truth is in between.", "",
-         "Win rate needed = the rate at which full targets and full stops break even after the average cost. "
-         "$ a day and a month (21 trading days) are for a $100k position.", "",
-         "| ETF | Rule | Stop | Trades a day | Win needed | Win cautious | Win best case | Net bps a trade (cautious / best) | $ a day cautious | $ a day best | $ a month best |",
-         "|---|---|---|---|---|---|---|---|---|---|---|"]
+         "Design years 2016-2024 only, SPY, QQQ and IWM. Entries on 5-minute bars, one trade at a time, entries "
+         "09:35-15:30, flat by 15:55, stop for the day after a 1% loss. Stops 0.05%, 0.1% or 0.2%. Costs: "
+         "spread, stop slippage, SEC and FINRA fees; a target needs a trade 1 cent through it. "
+         "$ figures are for a $100k position; a month is 21 trading days.", "",
+         "Three exits (Nil, Dec 14: let winners run past $100 if that makes more with fewer trades):"]
+    L += [f"- {k}: {v}" for k, v in EXITS.items()]
+    L += ["",
+          "Our bars are 5 minutes, so when one bar touches both the stop and the target we can't tell which "
+          "came first. 'Cautious' counts the stop (this is the counted test); 'best case' counts the target. "
+          "The truth is in between.", "",
+          "## Best rule for each exit (cautious), against the coin toss", "",
+          "| Exit | Best rule | ETF | Stop | Trades a day | Win | $ a day cautious | $ a day best case | $ a month cautious | Coin toss $ a day |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
+    for ex in EXITS:
+        rs_ = [r for r in rows if r["exit"] == ex and r["rule"] != "S0" and r["cautious"]["per_day_usd"] is not None]
+        if not rs_:
+            continue
+        b = max(rs_, key=lambda r: r["cautious"]["per_day_usd"])
+        coin = [r for r in rows if r["exit"] == ex and r["rule"] == "S0" and r["symbol"] == b["symbol"]
+                and r["stop"] == b["stop"]]
+        L.append(f"| {ex} | {b['rule']} | {b['symbol']} | {stop_label(b['stop'])} | {b['trades_per_day']:.1f} | "
+                 f"{pct(b['cautious']['win'])} | {usd(b['cautious']['per_day_usd'])} | {usd(b['best']['per_day_usd'])} | "
+                 f"{usd(21 * b['cautious']['per_day_usd'])} | {usd(coin[0]['cautious']['per_day_usd'] if coin else None)} |")
+    L += ["", "## Every rule", "",
+          "Win needed applies to the fixed exit only (full target against full stop).", "",
+          "| ETF | Rule | Exit | Stop | Trades a day | Win needed | Win cautious | Win best | Avg win bps | Net bps a trade (cautious / best) | $ a day cautious | $ a day best |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         ca, be = r["cautious"], r["best"]
-        nb = lambda x: "-" if x is None else f"{x:.1f}"
-        L.append(f"| {r['symbol']} | {r['rule']} | {stop_label(r['stop'])} | {r['trades_per_day']:.1f} | "
-                 f"{pct(r['needed'])} | {pct(ca['win'])} | {pct(be['win'])} | {nb(ca['net_bps'])} / {nb(be['net_bps'])} | "
-                 f"{usd(ca['per_day_usd'])} | {usd(be['per_day_usd'])} | "
-                 f"{usd(None if be['per_day_usd'] is None else 21 * be['per_day_usd'])} |")
-    best = max((r for r in rows if r["rule"] != "S0" and r["cautious"]["per_day_usd"] is not None),
-               key=lambda r: r["cautious"]["per_day_usd"], default=None)
-    if best:
-        L += ["", f"Best cautious result: {best['symbol']} {best['rule']} with a {stop_label(best['stop'])} stop, "
-              f"{usd(best['cautious']['per_day_usd'])} a day ({usd(21 * best['cautious']['per_day_usd'])} a month) "
-              f"on {best['trades_per_day']:.1f} trades a day; best case {usd(best['best']['per_day_usd'])} a day."]
+        L.append(f"| {r['symbol']} | {r['rule']} | {r['exit']} | {stop_label(r['stop'])} | {r['trades_per_day']:.1f} | "
+                 f"{pct(r['needed'])} | {pct(ca['win'])} | {pct(be['win'])} | {nb(ca['avg_win_bps'])} | "
+                 f"{nb(ca['net_bps'])} / {nb(be['net_bps'])} | {usd(ca['per_day_usd'])} | {usd(be['per_day_usd'])} |")
     L += ["", "Rules:"] + [f"- {k}: {v[0]}" for k, v in RULES.items()]
     return "\n".join(L) + "\n"
