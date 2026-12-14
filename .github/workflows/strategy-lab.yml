@@ -18,6 +18,10 @@ on:
         description: "Random-entry runs per strategy (the ladder needs 200)"
         type: number
         default: 200
+      exits:
+        description: "Also try each exit rule set and test the best one per strategy"
+        type: boolean
+        default: false
 
 permissions:
   id-token: write   # OIDC token for AWS
@@ -73,9 +77,11 @@ jobs:
           GROUP: ${{ matrix.group }}
           STRATS: ${{ inputs.strategies }}
           RUNS: ${{ inputs.random_runs }}
+          EXITS: ${{ inputs.exits }}
         run: |
           ARGS=""
           [ -n "$STRATS" ] && ARGS="--strategies $STRATS"
+          [ "$EXITS" = "true" ] && ARGS="$ARGS --exits"
           PYTHONPATH=src python -u -m trading_agent lab --group "$GROUP" --root . --random-runs "$RUNS" \
             --out "lab-results/$GROUP.json" $ARGS
 
@@ -103,9 +109,14 @@ jobs:
           merge-multiple: true
 
       - name: Write the results page
+        env:
+          EXITS: ${{ inputs.exits }}
         run: |
           ls lab-results
-          PYTHONPATH=src python -m trading_agent lab --combine lab-results/*.json \
+          NAME=strategies; X=""
+          [ "$EXITS" = "true" ] && NAME=strategies-exits && X="--exits"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          PYTHONPATH=src python -m trading_agent lab --combine lab-results/*.json $X \
             --out-dir knowledge-base/test-results --stamp "$(date -u +%Y-%m-%d)"
 
       - uses: aws-actions/configure-aws-credentials@v4
@@ -119,13 +130,13 @@ jobs:
         run: |
           BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
           D=$(date -u +%Y-%m-%d)
-          for f in knowledge-base/test-results/strategies-$D.md knowledge-base/test-results/strategies-$D.json; do
+          for f in knowledge-base/test-results/$NAME-$D.md knowledge-base/test-results/$NAME-$D.json; do
             aws s3 cp "$f" "s3://$BUCKET/repo/$f" --no-progress
           done
           git config user.name "trading-agent lab"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add knowledge-base/test-results/strategies-$D.md knowledge-base/test-results/strategies-$D.json
-          git commit -q -m "Strategy lab results $D"
+          git add knowledge-base/test-results/$NAME-$D.md knowledge-base/test-results/$NAME-$D.json
+          git commit -q -m "Strategy lab results ($NAME) $D"
           for i in 1 2 3; do
             git push -q origin HEAD:main && exit 0
             git pull -q --rebase origin main

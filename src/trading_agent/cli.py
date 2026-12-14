@@ -257,12 +257,14 @@ def cmd_lab(a) -> int:
     from . import lab
     from .storage import LocalFileStore
     if a.combine:
-        print(lab.combine(a.combine, a.out_dir, a.stamp or date.today().isoformat()))
+        print(lab.combine(a.combine, a.out_dir, a.stamp or date.today().isoformat(),
+                          "strategies-exits" if a.exits else "strategies"))
         return 0
     names = a.strategies.split(",") if a.strategies else list(lab.COURSE_STRATEGIES)
     files = LocalFileStore(a.root)
     last = a.last_year or date.today().year
-    lab.main_run(files, a.out, a.group, names, a.first_year, last, a.random_runs, a.prior_trials)
+    lab.main_run(files, a.out, a.group, names, a.first_year, last, a.random_runs, a.prior_trials,
+                 exits_test=a.exits)
     return 0
 
 
@@ -374,6 +376,7 @@ def main(argv=None) -> int:
     lb.add_argument("--combine", nargs="+", help="merge per-group JSON files into the results page")
     lb.add_argument("--out-dir", default=str(REPO / "knowledge-base/test-results"))
     lb.add_argument("--stamp")
+    lb.add_argument("--exits", action="store_true", help="also try each exit rule set (lab.EXIT_SETS)")
     lb.set_defaults(fn=cmd_lab)
 
     a = ap.parse_args(argv)

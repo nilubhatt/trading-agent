@@ -15,3 +15,15 @@ Full tables: ../test-results/strategies-2026-12-14.md (written by the strategy l
 
 - The same entries with different exits (for example a fixed profit target at 1.5-2 times the risk, or a later breakeven), starting with fib_pullback.
 - Fewer, larger-timeframe setups (15-minute or hourly bars), closer to how the course trades.
+
+## Exits test (started 2026-12-14, Nil chose "Test new exits")
+
+Each course setup runs on every exit set below for all years; the set with the best total then goes through the full ladder (walk-forward, 200 random-entry runs with the same exits, deflated Sharpe counting every set tried, overfitting check including the other sets). Results: ../test-results/strategies-exits-<date>.md.
+
+- current: breakeven and trail from $100 profit (live rules).
+- later_breakeven: breakeven and trail from $150.
+- late_wide_trail: breakeven from $200, then a trail 3 ATRs behind the best price.
+- target_1.5x: take profit at $150 (1.5x the risk budget), current breakeven and trail before that.
+- target_2x: take profit at $200, breakeven from $100, no trail before the target.
+
+The profit target (`exits.target_r`, default 0 = none) is new and human-only: Nil's design has no profit cap, so the nightly review can never propose it; only a signed settings change by Nil could turn it on. It closes at the next open after a 5-minute bar ends at or past the target.

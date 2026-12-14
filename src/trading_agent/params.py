@@ -98,7 +98,11 @@ EXIT_PARAM_SPACE: dict[str, ParamSpec] = {
     "swing_buffer_atr": ParamSpec(0.2, 0.0, 1.5, help="Extra room below the swing low (above the swing high), in ATRs."),
     "giveback_from_usd": ParamSpec(300, 150, 2000, help="Open profit after which the giveback cap applies."),
     "max_giveback_pct": ParamSpec(0.5, 0.2, 0.9, help="Most of the best open profit a big winner may give back."),
+    # Nil's design has no profit cap ($100 is a minimum aim, Dec 12 2026). A fixed target is only
+    # for past-data tests unless he signs it in himself: human-only, like the sit-out settings.
+    "target_r": ParamSpec(0.0, 0.0, 5.0, help="Close on a bar that ends this many times the risk budget in profit (0 = no target). Human-only."),
 }
+HUMAN_ONLY_EXITS = ("target_r",)
 
 # Per group or symbol: a more volatile instrument risks less per trade. Effective risk per trade
 # = account risk_per_trade_usd x risk_scale. UNG (natural gas) starts at half size.
@@ -163,6 +167,8 @@ def spec_for(path: str) -> ParamSpec:
         owner = p[1]
         if (p[0] == "groups" and owner not in GROUPS) or (p[0] == "symbols" and owner not in UNIVERSE):
             raise KeyError(f"unknown {p[0][:-1]} '{owner}'")
+        if len(p) == 4 and p[2] == "exits" and p[3] in HUMAN_ONLY_EXITS:
+            raise KeyError(f"only a named person can change '{p[3]}' (sign-params)")
         if len(p) == 4 and p[2] == "exits" and p[3] in EXIT_PARAM_SPACE:
             return EXIT_PARAM_SPACE[p[3]]
         if len(p) == 4 and p[2] == "sizing" and p[3] in SIZING_PARAM_SPACE:
@@ -189,7 +195,7 @@ def allowed_paths(scope: str | None = None) -> list[str]:
     paths = [f"account.{k}" for k in ACCOUNT_PARAM_SPACE]
     owners = [("groups", g) for g in GROUPS] + [("symbols", s) for s in UNIVERSE]
     for kind, owner in owners:
-        paths += [f"{kind}.{owner}.exits.{k}" for k in EXIT_PARAM_SPACE]
+        paths += [f"{kind}.{owner}.exits.{k}" for k in EXIT_PARAM_SPACE if k not in HUMAN_ONLY_EXITS]
         paths += [f"{kind}.{owner}.sizing.{k}" for k in SIZING_PARAM_SPACE]
         for name, cls in registry.all_strategies().items():
             if not cls.human_only:

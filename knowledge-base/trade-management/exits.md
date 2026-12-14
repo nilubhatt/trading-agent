@@ -48,3 +48,7 @@ the trade's favour. The trade also ends if the strategy says the setup is gone, 
 - The defaults are starting guesses. Once real Alpaca data is collected, the review compares
   `swing` against `atr`, and the lookback and buffer, one change at a time.
 - Course and book material on trailing stops (Brooks, Nison, ArcisFX) should refine these.
+
+## Profit target (test only, added 2026-12-14)
+
+`target_r` (default 0 = no target) closes a trade at the next open after a 5-minute bar ends at least `target_r` x the risk budget in profit. It exists for past-data tests of exit rules. It is human-only: the review cannot propose it, because Nil's design has no profit cap ($100 is a minimum aim).

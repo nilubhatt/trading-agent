@@ -53,7 +53,27 @@ NEIGHBOURS: dict[str, list[dict]] = {
 }
 
 
-def lab_params(base: dict, group: str, name: str, overrides: dict | None = None) -> dict:
+# Exit rule sets tried in the exits test (Nil, Dec 14: "Test new exits"). "current" is the live
+# rule. A fixed target caps winners, which Nil's design avoids, so target sets are tests only.
+EXIT_SETS: dict[str, dict] = {
+    "current": {},
+    "later_breakeven": {"breakeven_trigger_usd": 150, "trail_start_usd": 150},
+    "late_wide_trail": {"breakeven_trigger_usd": 200, "trail_start_usd": 200, "trail_method": "atr",
+                        "trail_atr_mult": 3.0},
+    "target_1.5x": {"target_r": 1.5},
+    "target_2x": {"target_r": 2.0, "trail_start_usd": 200},
+}
+EXIT_SET_WORDS = {
+    "current": "today's rules (breakeven and trail from $100 profit)",
+    "later_breakeven": "breakeven and trail from $150 instead of $100",
+    "late_wide_trail": "breakeven from $200, then a trail 3 ATRs behind the best price",
+    "target_1.5x": "take profit at $150 (1.5x the risk), today's breakeven and trail before that",
+    "target_2x": "take profit at $200 (2x the risk), breakeven from $100, no trail before the target",
+}
+
+
+def lab_params(base: dict, group: str, name: str, overrides: dict | None = None,
+               exits: dict | None = None) -> dict:
     """``base`` with every strategy off except ``name`` in ``group``, approved for this test only.
     In memory only: never written or signed."""
     from .strategies import registry
@@ -70,6 +90,8 @@ def lab_params(base: dict, group: str, name: str, overrides: dict | None = None)
             cfg["enabled"] = True
             cfg["approval"] = {"by": "human:lab", "on": datetime.now(timezone.utc).date().isoformat(),
                                "note": "in-memory past-data test only"}
+            if exits:
+                body["exits"] = {**body.get("exits", {}), **exits}
     for s in p.get("symbols", {}).values():
         for n in list(s.get("strategies", {})):
             s["strategies"][n].pop("enabled", None)
@@ -124,7 +146,7 @@ def r_has_trades(v: dict, y: str) -> bool:
 
 def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: int = 200,
               min_random_runs: int = 200, random_years: float = 2.0, replay_days: int = 10,
-              prior_trials: int = 0, log=print) -> dict:
+              prior_trials: int = 0, log=print, exit_sets: dict | None = None) -> dict:
     gsyms = list(GROUPS[group])
     gbars = [b for b in bars if b.symbol in gsyms or b.symbol == "SPY"]
     years = _by_year(gbars)
@@ -138,14 +160,31 @@ def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: 
 
     def _one(name: str) -> None:
         t1 = time.monotonic()
-        p = lab_params(base, group, name)
+        screen: dict[str, dict] = {}
+        others: list = []
+        chosen = None
+        if exit_sets:
+            # screen every exit set on 10 years, keep the best for the full ladder; every set tried
+            # counts as a trial (deflated Sharpe) and stays in the overfitting family (PBO)
+            for xs, ov in exit_sets.items():
+                v = run_variant(years, lab_params(base, group, name, exits=ov), gsyms)
+                screen[xs] = {**_yearly_verdict(v), "daily": v["daily"],
+                              "sharpe": ladder.sharpe([x / ladder.ACCOUNT for _, x in v["daily"]])}
+            chosen = max(screen, key=lambda k: screen[k]["total"])
+            others = [screen[k]["daily"] for k in screen if k != chosen]
+            all_sharpes.extend(screen[k]["sharpe"] for k in screen if k != chosen)
+            log(f"[{group}] {name} exits: " + ", ".join(f"{k} {screen[k]['total']:,.0f}" for k in screen)
+                + f" -> {chosen}")
+        ex = exit_sets[chosen] if chosen else None
+        p = lab_params(base, group, name, exits=ex)
         main = run_variant(years, p, gsyms, check=True)
-        nbs = [run_variant(years, lab_params(base, group, name, o), gsyms) for o in NEIGHBOURS.get(name, [])]
+        nbs = [run_variant(years, lab_params(base, group, name, o, exits=ex), gsyms) for o in NEIGHBOURS.get(name, [])]
         rets = [x / ladder.ACCOUNT for _, x in main["daily"]]
         sh = ladder.sharpe(rets)
         all_sharpes.extend([sh] + [ladder.sharpe([x / ladder.ACCOUNT for _, x in n["daily"]]) for n in nbs])
         days = [d for d, _ in main["daily"]]
         fam = [[x for _, x in main["daily"]]] + [[dict(n["daily"]).get(d, 0.0) for d in days] for n in nbs] \
+            + [[dict(o).get(d, 0.0) for d in days] for o in others] \
             + [[dict(baseline["daily"]).get(d, 0.0) for d in days]]
         pbo = ladder.pbo(fam, blocks=16)
         wf = ladder.walk_forward_verdict({y: r["net"] for y, r in baseline["years"].items()},
@@ -168,6 +207,9 @@ def run_group(bars, base: dict, group: str, strategies: list[str], random_runs: 
                                     "random_median": rnd["random_median"], "candidate_net": cand_net,
                                     "trades_per_symbol_day": round(rate, 4)},
                          "replay": {k: rep[k] for k in ("sessions", "identical", "actions")} | {"mismatches": rep["mismatches"][:3]},
+                         "exit_set": chosen,
+                         "exit_screen": {k: {kk: vv for kk, vv in v.items() if kk not in ("daily", "sharpe")}
+                                         for k, v in screen.items()},
                          "seconds": round(time.monotonic() - t1)}
         log(f"[{group}] {name}: net {absolute['total']:,.0f}, positive years {absolute['positive']}/{absolute['years']}, "
             f"random beaten {rnd['beaten_frac']:.0%}, {time.monotonic() - t1:.0f}s")
@@ -226,7 +268,8 @@ def _m(x):
 
 
 def report(group_results: list[dict], stamp: str) -> str:
-    L = [f"# Course strategies on past data, {stamp}", ""]
+    exits_test = any(r.get("exit_set") for g in group_results for r in g["strategies"].values())
+    L = [f"# Course strategies on past data{' with new exit rules' if exits_test else ''}, {stamp}", ""]
     if group_results:
         g0 = group_results[0]
         L += [f"Period: {g0['first_day']} to {g0['last_day']}. Alpaca SIP 5-minute bars, regular hours, "
@@ -240,8 +283,25 @@ def report(group_results: list[dict], stamp: str) -> str:
           "beating the current settings (the placeholder) the same way; beating 95% of random-entry runs "
           "with the same exits; deflated Sharpe at least 0.95; overfitting probability under 0.20; "
           "every trade invariant and replay check holding.", ""]
+    if exits_test:
+        L += ["## Exit rule sets tried", "",
+              "Each strategy was run on every set for all years; the set with the best total went through "
+              "the full ladder. Every set tried counts as a trial in the deflated Sharpe and sits in the "
+              "overfitting check. The placeholder row uses today's rules.", ""]
+        L += [f"- **{k}**: {EXIT_SET_WORDS.get(k, '')}" for k in EXIT_SETS]
+        L.append("")
     for g in group_results:
         grp = g["group"]
+        if exits_test:
+            names = list(EXIT_SETS)
+            L += [f"### {grp}: total net over all years by exit set", "",
+                  "| Strategy | " + " | ".join(names) + " | Picked |", "|---|" + "---|" * (len(names) + 1)]
+            for n, r in g["strategies"].items():
+                sc = r.get("exit_screen", {})
+                L.append(f"| {n} | " + " | ".join(
+                    f"{_m(sc[k]['total'])} ({sc[k]['positive']}/{sc[k]['years']})" if k in sc else "n/a"
+                    for k in names) + f" | {r.get('exit_set') or 'n/a'} |")
+            L += ["", "(In brackets: years with a profit.)", ""]
         L += [f"## {grp} ({', '.join(g['symbols'])})", "",
               "| Strategy | Net (all years) | Years positive | Beat placeholder | Random beaten | Deflated Sharpe | "
               "Overfit prob. | Trades | Win rate | Passed |", "|---|---|---|---|---|---|---|---|---|---|"]
@@ -289,7 +349,7 @@ def report(group_results: list[dict], stamp: str) -> str:
 
 
 def main_run(files, out_path: str, group: str, strategies: list[str], first_year: int, last_year: int,
-             random_runs: int, prior_trials: int = 0) -> dict:
+             random_runs: int, prior_trials: int = 0, exits_test: bool = False) -> dict:
     import os
     raw = files.read("config/params.json")
     base = json.loads(raw) if raw else params_mod.default_params()
@@ -297,14 +357,14 @@ def main_run(files, out_path: str, group: str, strategies: list[str], first_year
     bars = history.load(files, syms, first_year, last_year)
     print(f"[{group}] {len(bars)} bars loaded")
     res = run_group(bars, base, group, strategies, random_runs=random_runs, min_random_runs=random_runs,
-                    prior_trials=prior_trials)
+                    prior_trials=prior_trials, exit_sets=EXIT_SETS if exits_test else None)
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(res, f, indent=1, default=str)
     return res
 
 
-def combine(paths: list[str], out_dir: str, stamp: str) -> str:
+def combine(paths: list[str], out_dir: str, stamp: str, name: str = "strategies") -> str:
     """Merge the per-group JSON files into one results page and one JSON file in the knowledge base."""
     import os
     groups = []
@@ -314,9 +374,9 @@ def combine(paths: list[str], out_dir: str, stamp: str) -> str:
     order = list(GROUPS)
     groups.sort(key=lambda g: order.index(g["group"]))
     os.makedirs(out_dir, exist_ok=True)
-    md = os.path.join(out_dir, f"strategies-{stamp}.md")
+    md = os.path.join(out_dir, f"{name}-{stamp}.md")
     with open(md, "w") as f:
         f.write(report(groups, stamp))
-    with open(os.path.join(out_dir, f"strategies-{stamp}.json"), "w") as f:
+    with open(os.path.join(out_dir, f"{name}-{stamp}.json"), "w") as f:
         json.dump(groups, f, indent=1, default=str)
     return md

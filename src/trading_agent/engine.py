@@ -467,8 +467,15 @@ class Engine:
                 "atr": round(ctx.atr, 4) if ctx.atr else ctx.atr,
                 "vwap": round(ctx.vwap, 4) if ctx.vwap else None, "at": (bar.ts + self.bar).isoformat()}
             return [ExitAction(trade.symbol, "setup no longer valid")]
+        exits = self.exits_for(trade.symbol)
+        target_r = float(exits.get("target_r") or 0.0)
+        if target_r > 0 and trade.unrealized(bar.close) >= target_r * exits["risk_per_trade_usd"]:
+            self.exit_context[trade.symbol] = {
+                "why": f"profit target {target_r:g}x the risk budget reached", "bar_close": bar.close,
+                "atr": round(ctx.atr, 4) if ctx.atr else ctx.atr, "at": (bar.ts + self.bar).isoformat()}
+            return [ExitAction(trade.symbol, "profit target")]
         old_stop, was_locked = trade.stop_price, trade.locked_in
-        new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, self.exits_for(trade.symbol), ctx.day_bars)
+        new_stop = update_stop(trade, bar.high, bar.low, ctx.atr, exits, ctx.day_bars)
         if new_stop is not None:
             trade.stop_price = new_stop
             moves = getattr(trade, "stop_moves", None)

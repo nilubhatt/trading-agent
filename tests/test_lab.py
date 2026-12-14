@@ -44,10 +44,10 @@ def test_a_crashing_strategy_is_reported_and_the_rest_still_run(monkeypatch):
     bars = generate(["SPY", "QQQ", "IWM"], date(2025, 1, 2), 30, seed=5)
     real = lab.lab_params
 
-    def boom(base, group, name, overrides=None):
+    def boom(base, group, name, overrides=None, exits=None):
         if name == "fib_pullback":
             raise TypeError("boom")
-        return real(base, group, name, overrides)
+        return real(base, group, name, overrides, exits=exits)
 
     monkeypatch.setattr(lab, "lab_params", boom)
     r = lab.run_group(bars, P.default_params(), "equity_index", ["fib_pullback", "ma_cross_trend"], random_runs=1,
