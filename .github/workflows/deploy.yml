@@ -55,9 +55,18 @@ jobs:
           echo "BUCKET=trading-agent-$ACCOUNT-state" >> "$GITHUB_ENV"
 
       - uses: aws-actions/configure-aws-credentials@v4
+        id: aws
         with:
           role-to-assume: ${{ env.DEPLOY_ROLE }}
           aws-region: us-east-2
+
+      - name: Explain a sign-in failure
+        if: failure() && steps.aws.outcome == 'failure'
+        run: |
+          MSG="AWS has no trading-agent-deploy-github role yet, or it does not trust this repo. Do the one-time setup in INSTALL.md (Deploy from your phone): run 'sync with AWS', then create the trading-agent-deploy-access stack from the link, then run this again."
+          echo "::error::$MSG"
+          echo "### $MSG" >> "$GITHUB_STEP_SUMMARY"
+          exit 1
 
       - uses: aws-actions/setup-sam@v2
         with:
