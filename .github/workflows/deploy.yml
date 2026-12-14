@@ -1,0 +1,108 @@
+# Redeploys the trading-agent stack from the latest main, started by hand: in the GitHub app,
+# Actions > "deploy to AWS" > Run workflow. Nothing deploys on a push, so a commit never changes
+# what trades until Nil taps Run.
+#
+# GitHub signs a short-lived OIDC token; AWS lets only this repo's main branch assume
+# trading-agent-deploy-github (made once from infra/deploy-access.yaml). That role can only run
+# CloudFormation on this one stack, through trading-agent-deploy-cfn. Neither role can read the
+# signing key or write the signed settings, so signing stays human-only.
+#
+# The stack keeps its current settings (review mode, report address, Claude key name), read from
+# the live stack, and always uses the full SIP data feed.
+name: deploy to AWS
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # OIDC token for AWS
+  contents: read
+
+concurrency:
+  group: aws-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main' && vars.AWS_SYNC_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AWS_REGION: us-east-2
+      STACK: trading-agent
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run the tests first (no deploy if any fail)
+        run: |
+          pip install -q pytest
+          python -m pytest -q
+
+      - name: Work out the account and roles
+        env:
+          SYNC_ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+        run: |
+          ACCOUNT=$(echo "$SYNC_ROLE" | cut -d: -f5)
+          echo "ACCOUNT=$ACCOUNT" >> "$GITHUB_ENV"
+          echo "DEPLOY_ROLE=arn:aws:iam::$ACCOUNT:role/trading-agent-deploy-github" >> "$GITHUB_ENV"
+          echo "CFN_ROLE=arn:aws:iam::$ACCOUNT:role/trading-agent-deploy-cfn" >> "$GITHUB_ENV"
+          echo "BUCKET=trading-agent-$ACCOUNT-state" >> "$GITHUB_ENV"
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.DEPLOY_ROLE }}
+          aws-region: us-east-2
+
+      - uses: aws-actions/setup-sam@v2
+        with:
+          use-installer: true
+
+      - name: Read the stack's current settings
+        run: |
+          get() { aws cloudformation describe-stacks --stack-name "$STACK" \
+                    --query "Stacks[0].Parameters[?ParameterKey=='$1'].ParameterValue" --output text; }
+          REVIEW_MODE=$(get ReviewMode); REPORT_TO=$(get ReportTo); CLAUDE_KEY=$(get AnthropicKeyParam)
+          for v in "$REVIEW_MODE" "$CLAUDE_KEY"; do
+            if [ -z "$v" ] || [ "$v" = "None" ]; then echo "Could not read the stack's settings"; exit 1; fi
+          done
+          [ "$REPORT_TO" = "None" ] && REPORT_TO=""
+          echo "::add-mask::$REPORT_TO"
+          { echo "REVIEW_MODE=$REVIEW_MODE"; echo "REPORT_TO=$REPORT_TO"; echo "CLAUDE_KEY=$CLAUDE_KEY"; } >> "$GITHUB_ENV"
+          echo "Review mode: $REVIEW_MODE, Claude key name: $CLAUDE_KEY, data feed: sip"
+
+      - name: Build
+        run: sam build -t infra/template.yaml
+
+      - name: Deploy
+        run: |
+          sam deploy --stack-name "$STACK" --region "$AWS_REGION" \
+            --s3-bucket "$BUCKET" --s3-prefix deploy-artifacts \
+            --role-arn "$CFN_ROLE" \
+            --capabilities CAPABILITY_IAM CAPABILITY_NAMED_IAM \
+            --no-confirm-changeset --no-fail-on-empty-changeset \
+            --parameter-overrides "ReviewMode=$REVIEW_MODE" "ReportTo=$REPORT_TO" \
+              "AnthropicKeyParam=$CLAUDE_KEY" DataFeed=sip
+
+      - name: Check it's live
+        run: |
+          STATUS=$(aws cloudformation describe-stacks --stack-name "$STACK" --query 'Stacks[0].StackStatus' --output text)
+          echo "Stack: $STATUS"
+          case "$STATUS" in *COMPLETE) ;; *) exit 1;; esac
+          case "$STATUS" in *ROLLBACK*) exit 1;; esac
+          echo "Functions (name, data feed):"
+          aws lambda list-functions --query "Functions[?starts_with(FunctionName, '$STACK-')].[FunctionName,Environment.Variables.ALPACA_DATA_FEED]" --output text
+          BAD=$(aws lambda list-functions --query "Functions[?starts_with(FunctionName, '$STACK-') && Environment.Variables.ALPACA_DATA_FEED!='sip'] | length(@)" --output text)
+          [ "$BAD" = "0" ] || { echo "Some functions are not on the sip feed"; exit 1; }
+          echo "Schedules for this stack:"
+          aws scheduler list-schedules --query "Schedules[?contains(Target.Arn, ':function:$STACK-')].[Name,State]" --output text
+          {
+            echo "### Deployed $(git rev-parse --short HEAD) to $STACK ($STATUS)"
+            echo
+            echo "All functions on the SIP data feed. Settings signature unchanged (no re-sign needed)."
+          } >> "$GITHUB_STEP_SUMMARY"

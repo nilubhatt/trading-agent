@@ -1,0 +1,225 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  One-time setup so GitHub Actions can redeploy the trading-agent stack, started by hand from the
+  GitHub app (.github/workflows/deploy.yml). Kept apart from the main stack so a deploy can never
+  change its own permissions. Two roles:
+  - trading-agent-deploy-github: assumed by the repo's main branch through GitHub OIDC. It can
+    upload code to deploy-artifacts/ in the state bucket and run CloudFormation on the
+    trading-agent stack only, handing the work to the role below. No IAM, no SSM, no access to
+    the signed settings.
+  - trading-agent-deploy-cfn: used only by CloudFormation for that stack. It can manage the
+    stack's own Lambdas, schedules, roles and bucket settings, nothing named outside it.
+  Both are explicitly denied the signing key and writing the signed settings, so signing stays
+  human-only.
+
+Parameters:
+  GitHubRepo:
+    Type: String
+    Default: nilubhatt/trading-agent
+  GitHubRepoWithIds:
+    Type: String
+    Default: nilubhatt@5972273/trading-agent@1494581691
+    Description: The same repo as GitHub names it in its sign-in token (owner@ownerId/name@repoId).
+  StackToDeploy:
+    Type: String
+    Default: trading-agent
+
+Resources:
+  GitHubDeployRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: trading-agent-deploy-github
+      Description: Lets only the main branch of the trading-agent repo redeploy the trading-agent stack
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !Sub "arn:aws:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com"
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                "token.actions.githubusercontent.com:aud": sts.amazonaws.com
+                "token.actions.githubusercontent.com:sub":
+                  - !Sub "repo:${GitHubRepo}:ref:refs/heads/main"
+                  - !Sub "repo:${GitHubRepoWithIds}:ref:refs/heads/main"
+      Policies:
+        - PolicyName: deploy-trading-agent-stack-only
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: RunTheStack
+                Effect: Allow
+                Action:
+                  - cloudformation:CreateChangeSet
+                  - cloudformation:DescribeChangeSet
+                  - cloudformation:ExecuteChangeSet
+                  - cloudformation:DeleteChangeSet
+                  - cloudformation:DescribeStacks
+                  - cloudformation:DescribeStackEvents
+                  - cloudformation:DescribeStackResources
+                  - cloudformation:ListStackResources
+                  - cloudformation:GetTemplate
+                  - cloudformation:ListChangeSets
+                Resource:
+                  - !Sub "arn:aws:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/${StackToDeploy}/*"
+                  - !Sub "arn:aws:cloudformation:${AWS::Region}:${AWS::AccountId}:changeSet/*/*"
+              - Sid: UseTheSamTransform
+                Effect: Allow
+                Action: cloudformation:CreateChangeSet
+                Resource: !Sub "arn:aws:cloudformation:${AWS::Region}:aws:transform/Serverless-2016-10-31"
+              - Sid: ReadOnlyLookups
+                Effect: Allow
+                Action:
+                  - cloudformation:GetTemplateSummary
+                  - cloudformation:ValidateTemplate
+                  - lambda:ListFunctions
+                  - scheduler:ListSchedules
+                Resource: "*"
+              - Sid: HandTheWorkToCloudFormation
+                Effect: Allow
+                Action: iam:PassRole
+                Resource: !GetAtt CloudFormationDeployRole.Arn
+                Condition:
+                  StringEquals: {"iam:PassedToService": cloudformation.amazonaws.com}
+              - Sid: UploadCode
+                Effect: Allow
+                Action: [s3:PutObject, s3:GetObject]
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/deploy-artifacts/*"
+              - Sid: FindTheBucket
+                Effect: Allow
+                Action: s3:GetBucketLocation
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+              - Sid: ListUploadedCode
+                Effect: Allow
+                Action: s3:ListBucket
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+                Condition:
+                  StringLike: {"s3:prefix": ["deploy-artifacts/", "deploy-artifacts/*"]}
+              - Sid: SigningStaysHuman   # no Parameter Store at all: not the signing key, not the API keys
+                Effect: Deny
+                Action: "ssm:*"
+                Resource: "*"
+              - Sid: NoDecryptingSecrets
+                Effect: Deny
+                Action: kms:Decrypt
+                Resource: "*"
+                Condition:
+                  StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+              - Sid: NeverTouchSignedSettings
+                Effect: Deny
+                Action: ["s3:PutObject*", "s3:DeleteObject*", "s3:RestoreObject"]
+                Resource:
+                  - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/config/*"
+                  - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/state/*"
+
+  CloudFormationDeployRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: trading-agent-deploy-cfn
+      Description: Used only by CloudFormation to update the trading-agent stack's own resources
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: {Service: cloudformation.amazonaws.com}
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals: {"aws:SourceAccount": !Ref "AWS::AccountId"}
+      Policies:
+        - PolicyName: trading-agent-resources-only
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: Lambdas
+                Effect: Allow
+                Action: "lambda:*"
+                Resource: !Sub "arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${StackToDeploy}-*"
+              - Sid: Schedules   # SAM names each schedule after its function and event
+                Effect: Allow
+                Action:
+                  - scheduler:CreateSchedule
+                  - scheduler:UpdateSchedule
+                  - scheduler:DeleteSchedule
+                  - scheduler:GetSchedule
+                  - scheduler:TagResource
+                  - scheduler:UntagResource
+                  - scheduler:ListTagsForResource
+                Resource: !Sub "arn:aws:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/default/*Function*"
+              - Sid: StackRoles
+                Effect: Allow
+                Action:
+                  - iam:GetRole
+                  - iam:CreateRole
+                  - iam:DeleteRole
+                  - iam:UpdateRole
+                  - iam:UpdateRoleDescription
+                  - iam:UpdateAssumeRolePolicy
+                  - iam:PutRolePolicy
+                  - iam:DeleteRolePolicy
+                  - iam:GetRolePolicy
+                  - iam:ListRolePolicies
+                  - iam:ListAttachedRolePolicies
+                  - iam:TagRole
+                  - iam:UntagRole
+                  - iam:ListRoleTags
+                  - iam:PassRole
+                Resource: !Sub "arn:aws:iam::${AWS::AccountId}:role/${StackToDeploy}-*"
+              - Sid: OnlyTheLambdaLogsPolicy
+                Effect: Allow
+                Action: [iam:AttachRolePolicy, iam:DetachRolePolicy]
+                Resource: !Sub "arn:aws:iam::${AWS::AccountId}:role/${StackToDeploy}-*"
+                Condition:
+                  ArnEquals: {"iam:PolicyARN": "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"}
+              - Sid: GitHubSignInProvider
+                Effect: Allow
+                Action:
+                  - iam:GetOpenIDConnectProvider
+                  - iam:ListOpenIDConnectProviderTags
+                  - iam:UpdateOpenIDConnectProviderThumbprint
+                  - iam:AddClientIDToOpenIDConnectProvider
+                  - iam:TagOpenIDConnectProvider
+                  - iam:UntagOpenIDConnectProvider
+                Resource: !Sub "arn:aws:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com"
+              - Sid: StateBucketSettings
+                Effect: Allow
+                Action:
+                  - s3:CreateBucket
+                  - s3:Get*    # on the bucket itself only, so bucket settings, not files
+                  - s3:List*
+                  - s3:PutBucketVersioning
+                  - s3:PutBucketNotification
+                  - s3:PutBucketPublicAccessBlock
+                  - s3:PutBucketTagging
+                  - s3:PutEncryptionConfiguration
+                  - s3:PutLifecycleConfiguration
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+              - Sid: ReadUploadedCode
+                Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/deploy-artifacts/*"
+              - Sid: NotTheseTwoRoles
+                Effect: Deny
+                Action: "iam:*"
+                Resource: !Sub "arn:aws:iam::${AWS::AccountId}:role/trading-agent-deploy-*"
+              - Sid: SigningStaysHuman   # no Parameter Store at all: not the signing key, not the API keys
+                Effect: Deny
+                Action: "ssm:*"
+                Resource: "*"
+              - Sid: NoDecryptingSecrets
+                Effect: Deny
+                Action: kms:Decrypt
+                Resource: "*"
+                Condition:
+                  StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+              - Sid: NeverTouchSignedSettings
+                Effect: Deny
+                Action: ["s3:PutObject*", "s3:DeleteObject*", "s3:RestoreObject", "s3:DeleteBucket", "s3:PutBucketPolicy"]
+                Resource:
+                  - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+                  - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/*"
+
+Outputs:
+  GitHubDeployRoleArn:
+    Value: !GetAtt GitHubDeployRole.Arn

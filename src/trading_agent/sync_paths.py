@@ -32,6 +32,9 @@ AWS_OWNED = [
 
 REPO_OWNED = [
     "knowledge-base/",  # minus the AWS-owned files above
+    # One-time setup for phone deploys: in S3 so CloudFormation's quick-create link can read it
+    # (INSTALL.md, "Deploy from your phone"). Only the sync role and Nil can write it.
+    "infra/deploy-access.yaml",
 ]
 
 # The review agents' answers are written once per day: in the repo by the channel version, or in

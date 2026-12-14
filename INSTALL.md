@@ -245,7 +245,69 @@ for s in $(aws scheduler list-schedules --region us-east-2 --query "Schedules[?c
 Redeploying (below) turns them all back on. You can also switch them off one by one in the
 console: EventBridge > Scheduler > Schedules.
 
-## Redeploy (after a code change)
+## Deploy from your phone (GitHub Actions)
+
+Once the one-time setup below is done, a redeploy is a tap in the GitHub app and needs no laptop,
+no AWS sign-in and no CloudShell. It deploys whatever is on `main`, runs the tests first (no
+deploy if any fail), keeps the stack's settings, always uses the full SIP data feed, and checks
+the result. Nothing deploys on its own when code is pushed; only your tap starts it.
+
+### Each deploy (about 5 to 10 minutes, all on GitHub)
+
+1. GitHub app > **trading-agent** > **Actions** > **deploy to AWS** > **Run workflow** > **Run**.
+2. Wait for the green tick. The run's summary says which commit went live; the last step lists
+   each function and its data feed and the stack's schedules.
+3. No re-sign. Settings only need signing again when `config/params.json` itself changes.
+
+A red cross means nothing changed in AWS, or CloudFormation rolled back to the last good
+version. Open the failed step to see why.
+
+### One-time setup (about 2 minutes, works from a phone)
+
+This makes two narrow AWS roles from `infra/deploy-access.yaml`, in a small stack of their own
+called `trading-agent-deploy-access`:
+
+- `trading-agent-deploy-github`: only this repo's `main` branch can use it, and only to run
+  CloudFormation on the `trading-agent` stack and upload code to `deploy-artifacts/` in the
+  state bucket.
+- `trading-agent-deploy-cfn`: used only by CloudFormation, and only for that stack's own
+  functions, schedules, roles and bucket settings.
+
+Neither can read Parameter Store (the signing key, the Alpaca and Claude keys) or write the
+signed settings, so signing stays yours alone.
+
+1. GitHub app > **Actions** > **sync with AWS** > **Run workflow** > **Run**, and wait for the
+   green tick. This puts `infra/deploy-access.yaml` in the state bucket where AWS can read it.
+2. On your phone, sign in to the AWS console in the browser, then open this link (it is for your
+   account, 489642051562, in us-east-2):
+
+   https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks/quickcreate?templateURL=https%3A%2F%2Ftrading-agent-489642051562-state.s3.us-east-2.amazonaws.com%2Frepo%2Finfra%2Fdeploy-access.yaml&stackName=trading-agent-deploy-access
+
+3. Scroll to the bottom, tick **I acknowledge that AWS CloudFormation might create IAM resources
+   with custom names**, and tap **Create stack**. Wait for `CREATE_COMPLETE` (under a minute).
+4. Run **deploy to AWS** as above. Nothing else to set: the workflow works out the role from the
+   `AWS_SYNC_ROLE_ARN` variable you already have.
+
+If the link says it can't read the template, use CloudShell instead (one command, copy it from
+this page):
+
+```bash
+aws s3 cp s3://trading-agent-489642051562-state/repo/infra/deploy-access.yaml /tmp/da.yaml && aws cloudformation deploy --template-file /tmp/da.yaml --stack-name trading-agent-deploy-access --capabilities CAPABILITY_NAMED_IAM --region us-east-2
+```
+
+For a different AWS account, swap `489642051562` for that account's number in both.
+
+Worth knowing:
+
+- After the first phone deploy, the `trading-agent` stack remembers to use
+  `trading-agent-deploy-cfn`, including for CloudShell deploys. If you later add a new kind of
+  AWS resource to `infra/template.yaml`, add its permissions to `infra/deploy-access.yaml` and
+  update that stack first (the CloudShell command above does it).
+- The roles stop anything outside the stack, but whoever can change `main` decides what the
+  stack does. Keep the repo private and `main` yours.
+- To turn phone deploys off: CloudFormation > `trading-agent-deploy-access` > **Delete**.
+
+## Redeploy from CloudShell (after a code change)
 
 1. Get the new code into CloudShell (Download ZIP, upload, unzip, as above).
 2. Run the same deploy command as in the fresh install, step 5. Keep `DataFeed=sip`; leaving it
