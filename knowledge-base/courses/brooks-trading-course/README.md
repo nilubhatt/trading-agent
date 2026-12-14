@@ -1,4 +1,35 @@
-# Brooks Trading Course (Al Brooks)
+# Brooks Trading Course (Al Brooks): notes
 
-_Placeholder. Lesson notes go here, one file per lesson, plus a summary of the setups and
-rules worth turning into strategies._
+Nil owns the Brooks Trading Course (video) and the Al Brooks books. The books are still blocked
+(the Drive files are too big and one is a scanned image PDF). These notes come from the free
+YouTube videos Nil shared on Dec 14 2026, read through YouTube's transcript panel. The videos would
+not play in our browser, so the charts were not seen; each page says so.
+
+- [rules.md](rules.md): the setups written as exact, testable rules (not tested yet).
+- `videos/`: one page per video.
+
+## Video index
+| # | Video | Length | Status |
+|---|---|---|---|
+| – | 5 Steps to Finding Today's Trades | 29:22 | Read ([notes](videos/5-steps-to-finding-todays-trades.md)) |
+
+Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Brooks):
+| # | Video | Length | Status |
+|---|---|---|---|
+| 1 | Brooks Price Action: Trading Opening Breakouts & Reversals | 1:10:01 | To read |
+| 2 | Al Brooks Webinar, TradersEXPO Las Vegas: Trading the Open | 47:30 | To read |
+| 3 | BTC Sample 42A: Trading Climactic Reversals | 13:46 | To read |
+| 4 | Al Brooks: Entering Late in Trends | 46:15 | To read |
+| 5 | Ask Al Brooks: Scalps vs swings for beginner traders | 9:04 | To read |
+| 6 | BTC Sample 12A: Market Cycle | 43:29 | To read |
+| 7 | Al Brooks: Trading Channels (NexusFi) | 2:13:01 | To read |
+| 8 | Scalping during the open, Las Vegas Traders Expo 2014 | 1:02:18 | To read |
+| 9 | Al Brooks on Probabilities, Timing, Scaling | 1:36:11 | To read |
+| 10 | Breakout/pullback moving average crossover (Forex Pasha) | 14:19 | Not Al Brooks; skipped |
+| 11 | BTC Sample 37AB: How to Trade | 14:28 | To read |
+| 12 | Al Brooks: Trading Channels (futures.io) | 2:13:01 | Likely a copy of #7; check |
+| 13 | BTC Sample 20AB: Measured Moves | 15:31 | To read |
+| 14 | Patterns on the Open, futures.io webinar 2018 | 1:03:05 | To read |
+| 15 | Al Brooks: 2019 Market Outlook | 13:55 | To read |
+
+Also shared separately: video jfXOeOvmDYg (to read).
