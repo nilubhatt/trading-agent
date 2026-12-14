@@ -289,6 +289,133 @@ def q71(d: Day, kind: str):
     return []
 
 
+# -- round 4 (Dec 14): opening EMA flag on gap days, climax-pair range fade, afternoon resumption,
+#    second entry at a new 20-bar low (rules.md B30, B60, B55, B90) ------------------------------------
+def q30(d: Day, kind: str):
+    """B30: gap day (open beyond yesterday's high/low); rally to H, pullback of >= 3 bars to near the
+    EMA (low within 0.25 R20 above it or 0.5 R20 through it), depth 35-65% of H back to yesterday's low;
+    a good signal bar its way in bars 6-30 near that low -> stop entry, stop past the pullback low,
+    target H + (H - L) (mm) or 2x (2r)."""
+    c = _ctx(d)
+    if not d.prior:
+        return []
+    y = d.prior[-1]
+    op = c.b[c.t0].open
+    side = 1 if op > y["high"] else -1 if op < y["low"] else 0
+    if not side:
+        return []
+    far = y["low"] if side > 0 else y["high"]
+    for i in range(c.t0 + 5, min(c.t0 + 30, len(c.b))):
+        if not c.ok_signal(i):
+            break
+        if c.good[i] != side:
+            continue
+        seg = range(c.t0, i)
+        if side > 0:
+            top = max(seg, key=lambda j: c.H[j])
+            H = c.H[top]
+            lo = min(range(top, i + 1), key=lambda j: c.L[j])
+            L = c.L[lo]
+            if i - top < 3 or H - far <= 0:
+                continue
+            near = -0.5 * c.r20[lo] <= L - c.ema[lo] <= 0.25 * c.r20[lo]
+            depth = (H - L) / (H - far)
+            at_low = c.L[i] <= L + 0.25 * c.r20[i]
+            stop = L - TICK
+        else:
+            top = min(seg, key=lambda j: c.L[j])
+            H = c.L[top]
+            lo = max(range(top, i + 1), key=lambda j: c.H[j])
+            L = c.H[lo]
+            if i - top < 3 or far - H <= 0:
+                continue
+            near = -0.5 * c.r20[lo] <= c.ema[lo] - L <= 0.25 * c.r20[lo]
+            depth = (L - H) / (far - H)
+            at_low = c.H[i] >= L - 0.25 * c.r20[i]
+            stop = L + TICK
+        if near and 0.35 <= depth <= 0.65 and at_low:
+            return [(_sig(c, i, side, stop), kind, H + side * abs(H - L))]
+    return []
+
+
+def q60(d: Day, kind: str):
+    """B60: a climax pair (two bars in a row, each >= 2x the average range, opposite directions);
+    in bars +2..+24, within 0.25 R20 of either end of the pair's range, a good signal bar back toward
+    the middle -> stop entry, stop past that end, target the middle (mm) or 2x (2r)."""
+    c = _ctx(d)
+    for j in range(max(c.t0, 21), len(c.b) - 2):
+        if not c.ok_signal(j):
+            break
+        a, b = c.b[j - 1], c.b[j]
+        big = all(x.high - x.low >= 2 * c.r20[j - 2] for x in (a, b))
+        if not big or (a.close - a.open) * (b.close - b.open) >= 0:
+            continue
+        hi, lo = max(a.high, b.high), min(a.low, b.low)
+        mid = (hi + lo) / 2
+        for i in range(j + 2, min(j + 25, len(c.b))):
+            if not c.ok_signal(i):
+                break
+            g, r = c.good[i], c.r20[i]
+            if g == -1 and c.H[i] >= hi - 0.25 * r:
+                return [(_sig(c, i, -1, hi + TICK), kind, mid)]
+            if g == 1 and c.L[i] <= lo + 0.25 * r:
+                return [(_sig(c, i, 1, lo - TICK), kind, mid)]
+        return []
+    return []
+
+
+def q55(d: Day, kind: str):
+    """B55: a strong morning (bars 1-12 net >= 3x the average range) and a quiet midday (bars 13-54
+    span <= half that move); after bar 54 a stop entry beyond the midday range in the morning's
+    direction, live for 12 bars (bars 55-66); stop at the range's other side; hold to 15:55 or 2x."""
+    c = _ctx(d)
+    i = c.t0 + 53
+    if i + 1 >= len(c.b) or not c.ok_signal(i):
+        return []
+    move = c.b[c.t0 + 11].close - c.b[c.t0].open
+    if abs(move) < 3 * c.r20[c.t0 + 11]:
+        return []
+    hi, lo = max(c.H[c.t0 + 12:i + 1]), min(c.L[c.t0 + 12:i + 1])
+    if hi - lo > 0.5 * abs(move):
+        return []
+    side = 1 if move > 0 else -1
+    trig = hi + TICK if side > 0 else lo - TICK
+    stop = lo - TICK if side > 0 else hi + TICK
+    return [(Sig(i - c.t0, side, trig, stop, 12), kind, None)]
+
+
+def q90(d: Day, kind: str):
+    """B90: a new 20-bar low (high); the first good signal bar back up (S1); within 10 bars a second
+    one (S2) whose low stays within 0.25 R20 of the new low -> stop entry above S2, stop below the
+    lowest low since the new low; target 1x risk, at least 10 cents (1r) or 2x (2r)."""
+    c = _ctx(d)
+    out = []   # every chain's second entry; the forms take the earliest, so no later bar decides
+    for j in range(max(c.t0, 20), len(c.b)):
+        if not c.ok_signal(j):
+            break
+        for side in (1, -1):
+            new = c.L[j] < min(c.L[j - 20:j]) if side > 0 else c.H[j] > max(c.H[j - 20:j])
+            if not new:
+                continue
+            ext = c.L[j] if side > 0 else c.H[j]
+            s1 = next((k for k in range(j + 1, min(j + 11, len(c.b))) if c.ok_signal(k) and c.good[k] == side), None)
+            if s1 is None:
+                continue
+            for k in range(s1 + 1, min(s1 + 11, len(c.b))):
+                if not c.ok_signal(k):
+                    break
+                ext = min(ext, c.L[k]) if side > 0 else max(ext, c.H[k])
+                if c.good[k] != side:
+                    continue
+                r = c.r20[k]
+                ok = c.L[k] >= c.L[j] - 0.25 * r if side > 0 else c.H[k] <= c.H[j] + 0.25 * r
+                if ok:
+                    stop = ext - TICK if side > 0 else ext + TICK
+                    out.append((_sig(c, k, side, stop), kind, None))
+                    break
+    return out
+
+
 def trail(d: Day, t0: int, side: int, stop: float) -> tuple[int, float | None]:
     """X41: start with the given stop, then after each 5-minute bar closes move it 1 cent past each
     new confirmed swing low (high) since the entry; no target; flat at 15:55."""
@@ -320,6 +447,8 @@ def _target(kind: str, side: int, entry: float, stop: float, val):
         return entry + side * 2 * risk
     if kind == "hold":
         return None
+    if kind == "1r":
+        return entry + side * max(risk, 0.10)
     if kind == "pct20":
         t = entry * (1 + side * 0.002)
         return None if risk > abs(t - entry) else t
@@ -396,5 +525,18 @@ RULES = {
     "Q71s": ("1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55", scan(lambda d: q71(d, "mm"))),
     "Q71f": ("Breakout above a failed climax: stop entry past its extreme, measured-move target", full(lambda d: q71(d, "mm"))),
     "Q71r": ("Breakout above a failed climax: stop entry past its extreme, 2x target", full(lambda d: q71(d, "2r"))),
+    # round 4 (Dec 14): B30, B60, B55, B90
+    "Q30s": ("Gap day: first pullback to the EMA, 35-65% deep, signal bar its way; hold to 15:55", scan(lambda d: q30(d, "mm"))),
+    "Q30f": ("Gap-day EMA flag: stop entry, stop past the pullback low, target the high plus the pullback", full(lambda d: q30(d, "mm"))),
+    "Q30r": ("Gap-day EMA flag: stop entry, stop past the pullback low, 2x target", full(lambda d: q30(d, "2r"))),
+    "Q60s": ("Climax pair (big bar then big opposite bar): fade a test of either end; hold to 15:55", scan(lambda d: q60(d, "mm"))),
+    "Q60f": ("Climax pair range: stop entry back toward the middle, stop past the end, target the middle", full(lambda d: q60(d, "mm"))),
+    "Q60r": ("Climax pair range: stop entry back toward the middle, stop past the end, 2x target", full(lambda d: q60(d, "2r"))),
+    "Q55s": ("Strong morning, quiet midday: afternoon break of the midday range the morning's way; hold to 15:55", scan(lambda d: q55(d, "hold"))),
+    "Q55f": ("Afternoon resumption: stop entry beyond the midday range, stop at its other side, hold to 15:55", full(lambda d: q55(d, "hold"))),
+    "Q55r": ("Afternoon resumption: stop entry beyond the midday range, stop at its other side, 2x target", full(lambda d: q55(d, "2r"))),
+    "Q90s": ("Second entry after a new 20-bar low (high): with the reversal; hold to 15:55", scan(lambda d: q90(d, "1r"))),
+    "Q90f": ("Second entry after a new 20-bar low: stop entry, stop past the lowest low, target 1x risk", full(lambda d: q90(d, "1r"))),
+    "Q90r": ("Second entry after a new 20-bar low: stop entry, stop past the lowest low, 2x target", full(lambda d: q90(d, "2r"))),
 }
 FULL = {k for k in RULES if not k.endswith("s")}

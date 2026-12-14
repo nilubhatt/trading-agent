@@ -51,7 +51,8 @@ jobs:
       - name: Fetch the public event sources
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
-        run: PYTHONPATH=src python -u -m trading_agent research events --root .
+          ONLY: ${{ inputs.rules }}   # for events: which sources (e.g. insider-purchases); empty = all
+        run: PYTHONPATH=src python -u -m trading_agent research events --root . ${ONLY:+--only "$ONLY"}
       - name: Commit them
         run: |
           git config user.name "trading-agent research"

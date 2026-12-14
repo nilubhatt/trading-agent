@@ -22,3 +22,12 @@ Round 3 (added the same evening, also before any result):
 
 B12 (18-bar breakout) was already tested as O1. B30 (gap-day EMA flag), B71/B60 and B4/B5 with
 X10/X80 exits are next. Every version above is one logged trial on each ETF; the luck bar rises with them.
+
+Round 4 (Dec 14 evening, before any result):
+
+| Id | Rules page | Forms | Choices made here (Ours) |
+|---|---|---|---|
+| Q30 | B30 opening flag at the EMA on gap days | s, f (high plus the pullback), r (2R) | gap = today's open beyond yesterday's high/low; pullback >= 3 bars; double bottom / wedge flag not required (any good signal bar near the pullback low) |
+| Q60 | B60 fade inside a climax pair's range | s, f (target the middle), r (2R) | climax pair = two bars in a row, each >= 2x the 20-bar average range, opposite directions; first pair of the day only; one trade |
+| Q55 | B55 afternoon trend resumption | s, f (hold to 15:55), r (2R) | order placed after bar 54, live bars 55-66; B55b (failed break first) left for later |
+| Q90 | B90 second entry after a new 20-bar low/high | s, f (1x risk, at least 10 cents), r (2R) | S2 within 10 bars of S1; stop past the lowest low since the new low; earliest chain of the day |

@@ -32,7 +32,8 @@ def test_round_two_rules_do_not_look_ahead_and_fire():
                 side, a, b = sig
                 assert side in (1, -1) and 0 < a < b == EXIT_SLOT
                 assert h.fn(_scramble_after(d, a, rng)) == sig, f"{h.id} {d.day} looked ahead"
-    assert fired >= {"Q20s_5", "Q20f_5", "Q20h_5", "Q20t_5", "Q70s_5", "Q71s_5", "Q50s_5", "Q50f_5", "Q75s_5", "Q75r_5"}, fired
+    assert fired >= {"Q20s_5", "Q20f_5", "Q20h_5", "Q20t_5", "Q70s_5", "Q71s_5", "Q50s_5", "Q50f_5", "Q75s_5", "Q75r_5",
+                     "Q30s_5", "Q60s_5", "Q60f_5", "Q90s_5", "Q90f_5"}, fired
 
 
 def test_round_two_family_groups_every_exit_of_a_rule():
