@@ -81,3 +81,8 @@ jobs:
             git pull -q --rebase origin main
           done
           exit 1
+
+      - name: How much past data is loaded (history/5min, one file per ETF per year)
+        run: |
+          aws s3 ls "s3://$BUCKET/repo/history/5min/" --recursive --summarize | tail -2 || true
+          aws s3 ls "s3://$BUCKET/repo/history/5min/" --recursive | awk '{print $4}' | cut -d/ -f4 | sort | uniq -c | tr '\n' ' ' || true
