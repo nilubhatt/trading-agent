@@ -297,6 +297,26 @@ aws s3 cp s3://trading-agent-489642051562-state/repo/infra/deploy-access.yaml /t
 
 For a different AWS account, swap `489642051562` for that account's number in both.
 
+### Updating the one-time setup (only when `infra/deploy-access.yaml` changes)
+
+The create link works once; after that, update the stack you already have. From a phone:
+
+1. GitHub app > **Actions** > **sync with AWS** > **Run workflow** > **Run**, and wait for the
+   green tick (this puts the new `infra/deploy-access.yaml` in the state bucket).
+2. AWS console > **CloudFormation** > **Stacks** > **trading-agent-deploy-access** > **Update**
+   (choose **Make a direct update** if asked).
+3. Pick **Replace existing template** > **Amazon S3 URL**, and paste:
+
+   ```
+   https://trading-agent-489642051562-state.s3.us-east-2.amazonaws.com/repo/infra/deploy-access.yaml
+   ```
+
+4. Tap **Next** through the pages, tick **I acknowledge that AWS CloudFormation might create IAM
+   resources with custom names**, then **Submit**. Wait for `UPDATE_COMPLETE` (under a minute).
+5. Run **deploy to AWS** again.
+
+The CloudShell command above does the same thing in one line, for a stack that already exists too.
+
 Worth knowing:
 
 - After the first phone deploy, the `trading-agent` stack remembers to use

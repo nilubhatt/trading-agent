@@ -132,7 +132,11 @@ Resources:
           PolicyDocument:
             Version: "2012-10-17"
             Statement:
-              - Sid: Lambdas
+              - Sid: ExpandTheServerlessTemplate   # with a service role, CloudFormation runs the SAM transform as this role
+                Effect: Allow
+                Action: cloudformation:CreateChangeSet
+                Resource: !Sub "arn:aws:cloudformation:${AWS::Region}:aws:transform/Serverless-2016-10-31"
+              - Sid: Lambdas   # functions, their URL, concurrency, permissions and tags
                 Effect: Allow
                 Action: "lambda:*"
                 Resource: !Sub "arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${StackToDeploy}-*"
@@ -197,7 +201,7 @@ Resources:
                 Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
               - Sid: ReadUploadedCode
                 Effect: Allow
-                Action: s3:GetObject
+                Action: [s3:GetObject, s3:GetObjectVersion]
                 Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/deploy-artifacts/*"
               - Sid: NotTheseTwoRoles
                 Effect: Deny
