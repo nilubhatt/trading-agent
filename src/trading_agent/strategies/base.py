@@ -26,6 +26,10 @@ class BarContext:
     minutes_since_open: float
     entries_allowed: bool  # False after the no-new-entries time
     bias: dict | None = None  # morning market bias and multi-day trend for this symbol (input only)
+    #: Completed regular sessions before today, oldest first: dicts with day, open, high, low, close.
+    #: Built the same way in a backtest and live (engine.prior_days_from_bars), so strategies may use
+    #: them for levels such as the prior day's high and low. Empty when there is no history yet.
+    prior_days: list | tuple = ()
 
     @property
     def ts(self) -> datetime:

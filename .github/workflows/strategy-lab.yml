@@ -1,0 +1,133 @@
+# Past-data test of new strategies (src/trading_agent/lab.py). Never trades, never writes or signs
+# settings: each strategy is switched on only inside the test process.
+#
+# Downloads the Alpaca SIP 5-minute history since 2016 that the nightly job keeps in the AWS state
+# bucket (read with SyncRole, which only this repo's main branch can assume), runs every strategy
+# on each instrument group, then commits the results page to knowledge-base/test-results/ and
+# copies it to the bucket so both sides have it.
+name: strategy lab
+
+on:
+  workflow_dispatch:
+    inputs:
+      strategies:
+        description: "Comma-separated strategy names (empty = all course strategies)"
+        type: string
+        default: ""
+      random_runs:
+        description: "Random-entry runs per strategy (the ladder needs 200)"
+        type: number
+        default: 200
+
+permissions:
+  id-token: write   # OIDC token for AWS
+  contents: write   # commit the results page
+
+concurrency:
+  group: strategy-lab
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: vars.AWS_SYNC_ROLE_ARN != '' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [equity_index, sectors, commodities]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Unit tests and behaviour fingerprints first
+        run: |
+          pip install -q pytest
+          python -m pytest -q
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+          role-duration-seconds: 3600
+
+      - name: Download past data for this group
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          GROUP: ${{ matrix.group }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          SYMS=$(PYTHONPATH=src python -c "from trading_agent.universe import GROUPS; import os; print(' '.join(sorted(set(GROUPS[os.environ['GROUP']]) | {'SPY'})))")
+          for s in $SYMS; do
+            aws s3 sync "s3://$BUCKET/repo/history/5min/$s/" "history/5min/$s/" --no-progress --exclude "*" --include "*.csv"
+          done
+          ls -R history/5min | head -60
+
+      - name: Run the tests on 10 years
+        env:
+          GROUP: ${{ matrix.group }}
+          STRATS: ${{ inputs.strategies }}
+          RUNS: ${{ inputs.random_runs }}
+        run: |
+          ARGS=""
+          [ -n "$STRATS" ] && ARGS="--strategies $STRATS"
+          PYTHONPATH=src python -u -m trading_agent lab --group "$GROUP" --root . --random-runs "$RUNS" \
+            --out "lab-results/$GROUP.json" $ARGS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lab-${{ matrix.group }}
+          path: lab-results/${{ matrix.group }}.json
+
+  results:
+    needs: test
+    if: always() && needs.test.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: lab-results
+          merge-multiple: true
+
+      - name: Write the results page
+        run: |
+          ls lab-results
+          PYTHONPATH=src python -m trading_agent lab --combine lab-results/*.json \
+            --out-dir knowledge-base/test-results --stamp "$(date -u +%Y-%m-%d)"
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+
+      - name: Copy the results to AWS and commit them
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          D=$(date -u +%Y-%m-%d)
+          for f in knowledge-base/test-results/strategies-$D.md knowledge-base/test-results/strategies-$D.json; do
+            aws s3 cp "$f" "s3://$BUCKET/repo/$f" --no-progress
+          done
+          git config user.name "trading-agent lab"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge-base/test-results/strategies-$D.md knowledge-base/test-results/strategies-$D.json
+          git commit -q -m "Strategy lab results $D"
+          for i in 1 2 3; do
+            git push -q origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1

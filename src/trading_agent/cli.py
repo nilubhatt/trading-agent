@@ -252,6 +252,20 @@ def cmd_discipline(a) -> int:
     return 0
 
 
+def cmd_lab(a) -> int:
+    """Past-data test of strategies (GitHub Actions strategy-lab). Never trades or writes settings."""
+    from . import lab
+    from .storage import LocalFileStore
+    if a.combine:
+        print(lab.combine(a.combine, a.out_dir, a.stamp or date.today().isoformat()))
+        return 0
+    names = a.strategies.split(",") if a.strategies else list(lab.COURSE_STRATEGIES)
+    files = LocalFileStore(a.root)
+    last = a.last_year or date.today().year
+    lab.main_run(files, a.out, a.group, names, a.first_year, last, a.random_runs, a.prior_trials)
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="trading-agent")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -347,6 +361,20 @@ def main(argv=None) -> int:
     dc.add_argument("--day", default=date.today().isoformat())
     where(dc)
     dc.set_defaults(fn=cmd_discipline)
+
+    lb = sub.add_parser("lab", help="past-data test of strategies on one group (never trades)")
+    lb.add_argument("--group", choices=["equity_index", "sectors", "commodities"])
+    lb.add_argument("--strategies", help="comma-separated; default: all course strategies")
+    lb.add_argument("--root", default=str(REPO), help="folder holding config/ and history/5min/")
+    lb.add_argument("--first-year", type=int, default=2016)
+    lb.add_argument("--last-year", type=int)
+    lb.add_argument("--random-runs", type=int, default=200)
+    lb.add_argument("--prior-trials", type=int, default=0)
+    lb.add_argument("--out", default="lab-results/group.json")
+    lb.add_argument("--combine", nargs="+", help="merge per-group JSON files into the results page")
+    lb.add_argument("--out-dir", default=str(REPO / "knowledge-base/test-results"))
+    lb.add_argument("--stamp")
+    lb.set_defaults(fn=cmd_lab)
 
     a = ap.parse_args(argv)
     return a.fn(a)

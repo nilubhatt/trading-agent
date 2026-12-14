@@ -43,6 +43,28 @@ from .params import resolve
 from .trade_manager import update_stop
 from .universe import UNIVERSE, costs_for, group_of, sell_fees
 
+PRIOR_DAYS_KEPT = 10  # sessions of daily open/high/low/close kept for strategies (live seeds ~14)
+
+
+def daily_ohlc(bars) -> dict:
+    """One session's regular-hours bars (oldest first) -> its day, open, high, low and close."""
+    return {"day": session_day(bars[0].ts), "open": bars[0].open, "high": max(b.high for b in bars),
+            "low": min(b.low for b in bars), "close": bars[-1].close}
+
+
+def prior_days_from_bars(bars, before_day: str) -> dict[str, list[dict]]:
+    """5-minute bars -> completed regular sessions per symbol before ``before_day``, oldest first.
+    The live runner uses this so its prior-day levels match what a backtest builds."""
+    start, end = parse_hhmm("09:30"), parse_hhmm("16:00")
+    by: dict[str, dict[str, list]] = {}
+    for b in sorted(bars, key=lambda b: b.ts):
+        if not (start <= et_time(b.ts) < end):
+            continue
+        d = session_day(b.ts)
+        if d < before_day:
+            by.setdefault(b.symbol, {}).setdefault(d, []).append(b)
+    return {s: [daily_ohlc(v) for _, v in sorted(days.items())][-PRIOR_DAYS_KEPT:] for s, days in by.items()}
+
 
 def _plain(o):
     if is_dataclass(o) and not isinstance(o, type):
@@ -117,6 +139,10 @@ class Engine:
         self.vwap = {s: SessionVWAP() for s in self.symbols}
         self.day_bars: dict[str, list[Bar]] = {s: [] for s in self.symbols}
         self.ranges = {s: sit_out.RangeHistory() for s in self.symbols}
+        # Completed regular sessions (open, high, low, close), oldest first, so strategies can use
+        # levels such as the prior day's high and low. In a backtest the engine builds them from the
+        # bars it saw; live, the runner seeds them from the same 5-minute history (seed_prior_days).
+        self.prior_days: dict[str, list[dict]] = {s: [] for s in self.symbols}
         # Morning market-bias floors per symbol (premarket.py). They can only raise min_pace.
         self.bias_floor: dict[str, float] = {}
         self.trend_dir: dict[str, str] = {}     # multi-day trend per symbol where the trend filter is on
@@ -171,6 +197,7 @@ class Engine:
         self.movement = {}
         for s in self.symbols:
             self.ranges[s].start_day()
+            self._close_prior_day(s)
             self.day_bars[s] = []
             self.vwap[s].reset()
             for strat in self.strategies[s]:
@@ -269,6 +296,7 @@ class Engine:
             symbol=sym, bar=bar, day_bars=self.day_bars[sym], atr=atr,
             vwap=self.vwap[sym].value, minutes_since_open=minutes_since_open(bar.ts),
             entries_allowed=entries_allowed, bias=self.morning.get(sym),
+            prior_days=(getattr(self, "prior_days", None) or {}).get(sym, ()),
         )
 
         signals = [s.on_bar(ctx) for s in self.strategies[sym]]
@@ -392,6 +420,22 @@ class Engine:
         return ok
 
     @_journaled
+    def _close_prior_day(self, sym: str) -> None:
+        bars = self.day_bars.get(sym) or []
+        if not bars:
+            return
+        pd = getattr(self, "prior_days", None)
+        if pd is None:  # engines pickled before prior days existed
+            pd = self.prior_days = {s: [] for s in self.symbols}
+        pd.setdefault(sym, []).append(daily_ohlc(bars))
+        del pd[sym][:-PRIOR_DAYS_KEPT]
+
+    def seed_prior_days(self, days: dict[str, list[dict]]) -> None:
+        """Load completed sessions (live warm-up), oldest first, as built by ``prior_days_from_bars``."""
+        for sym, rows in days.items():
+            if sym in self.prior_days:
+                self.prior_days[sym] = [dict(r) for r in rows][-PRIOR_DAYS_KEPT:]
+
     def seed_ranges(self, ranges: dict[str, list[float]]) -> None:
         """Load past sessions' daily ranges (live warm-up). Oldest first."""
         for sym, rs in ranges.items():

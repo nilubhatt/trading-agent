@@ -173,6 +173,8 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
         hist = broker.bars(engine.symbols, session_open - timedelta(days=RANGE_HISTORY_DAYS), session_open,
                            timeframe="5Min")
         engine.seed_ranges(sit_out.daily_ranges(hist))
+        from ..engine import prior_days_from_bars
+        engine.seed_prior_days(prior_days_from_bars(hist, day))
     except Exception as e:  # noqa: BLE001
         _log_later = f"ALERT: could not load range history for the sit-out filter ({type(e).__name__}); sitting out today"
     else:
