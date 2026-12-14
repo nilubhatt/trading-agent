@@ -22,12 +22,12 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 4 | Al Brooks: Entering Late in Trends | 46:15 | Read ([notes](videos/entering-late-in-trends.md)) |
 | 5 | Ask Al Brooks: Scalps vs swings for beginner traders | 9:04 | Read ([notes](videos/scalps-vs-swings-for-beginners.md)) |
 | 6 | BTC Sample 12A: Market Cycle | 43:29 | Read ([notes](videos/market-cycle-12a.md)) |
-| 7 | Al Brooks: Trading Channels (NexusFi) | 2:13:01 | To read |
+| 7 | Al Brooks: Trading Channels (NexusFi) | 2:13:01 | Read ([notes](videos/trading-channels.md)) |
 | 8 | Scalping during the open, Las Vegas Traders Expo 2014 | 1:02:18 | Read ([notes](videos/scalping-during-the-open.md)) |
 | 9 | Al Brooks on Probabilities, Timing, Scaling | 1:36:11 | Read ([notes](videos/probabilities-timing-scaling.md)) |
 | 10 | Breakout/pullback moving average crossover (Forex Pasha) | 14:19 | Not Al Brooks; skipped |
 | 11 | BTC Sample 37AB: How to Trade | 14:28 | Read ([notes](videos/how-to-trade-37ab.md)) |
-| 12 | Al Brooks: Trading Channels (futures.io) | 2:13:01 | Likely a copy of #7; check |
+| 12 | Al Brooks: Trading Channels (futures.io) | 2:13:01 | Same talk as #7 (checked word for word); no separate notes |
 | 13 | BTC Sample 20AB: Measured Moves | 15:31 | Read ([notes](videos/measured-moves-20ab.md)) |
 | 14 | Patterns on the Open, futures.io webinar 2018 | 1:03:05 | Read ([notes](videos/patterns-on-the-open.md)) |
 | 15 | Al Brooks: 2019 Market Outlook | 13:55 | Read ([notes](videos/2019-market-outlook.md)) |
