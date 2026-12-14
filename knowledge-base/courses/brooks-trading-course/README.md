@@ -32,4 +32,4 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 14 | Patterns on the Open, futures.io webinar 2018 | 1:03:05 | Read ([notes](videos/patterns-on-the-open.md)) |
 | 15 | Al Brooks: 2019 Market Outlook | 13:55 | To read |
 
-Also shared separately: video jfXOeOvmDYg (to read).
+Also shared separately: "Trading Price Action Trends" audiobook, chapters 1–12 (4:59:45, a third-party reading of Part 1 of Brooks's book, not the Brooks Trading Course channel). Read ([notes](videos/trading-price-action-trends-audiobook-ch1-12.md)).
