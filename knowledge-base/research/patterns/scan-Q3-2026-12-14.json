@@ -1,0 +1,2668 @@
+{
+"run": "2026-12-14T2056Z",
+"stage": 1,
+"design_years": "2016-01-04 to 2024-12-31",
+"ordinary_only": false,
+"flagged_sessions": null,
+"design_last_year": 2024,
+"tests_this_run": 56,
+"tests_counted": 3261,
+"event_sources": {
+"cpi": "not fetched yet",
+"jobs": "not fetched yet",
+"earnings": "792 8-K item 2.02 filings from SEC EDGAR",
+"insider": "0 filing days from SEC insider transaction data sets"
+},
+"event_counts": {
+"baker_hughes": 366,
+"earnings_banks": 7,
+"earnings_banks_intraday": 122,
+"earnings_energy": 5,
+"earnings_energy_intraday": 43,
+"earnings_mega_tech": 228,
+"earnings_mega_tech_intraday": 28,
+"eia_gas": 385,
+"fomc": 71,
+"fomc_next_day": 71,
+"fomc_unscheduled": 1,
+"month_end": 107,
+"month_start": 321,
+"opex": 106,
+"quad_witching": 36
+},
+"results": [
+{
+"key": "Q20t_5|GLD",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1002,
+"mean_gross_bps": -1.091,
+"t": -1.142,
+"p": 0.25335459728332643,
+"cost_bps": 2.623,
+"net_bps": -3.713,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 486,
+"mean": 1.046,
+"t": 0.754
+},
+"half2": {
+"n": 516,
+"mean": -3.103,
+"t": -2.367
+},
+"years": {
+"2016": 4.68,
+"2017": -1.63,
+"2018": -2.36,
+"2019": 0.12,
+"2020": 3.37,
+"2021": -3.21,
+"2022": 0.45,
+"2023": -3.93,
+"2024": -5.34
+},
+"years_agree": "4/9",
+"q": 0.61064,
+"reasons": [
+"q 0.61 (could be luck)",
+"-3.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|IWM",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1223,
+"mean_gross_bps": 0.09,
+"t": 0.053,
+"p": 0.9575065828253848,
+"cost_bps": 0.662,
+"net_bps": -0.572,
+"direction": "follow",
+"long_share": 0.496,
+"half1": {
+"n": 644,
+"mean": 0.594,
+"t": 0.266
+},
+"half2": {
+"n": 579,
+"mean": -0.47,
+"t": -0.183
+},
+"years": {
+"2016": 5.71,
+"2017": -1.42,
+"2018": 0.35,
+"2019": 1.46,
+"2020": -3.61,
+"2021": 7.73,
+"2022": -0.62,
+"2023": -1.24,
+"2024": -8.18
+},
+"years_agree": "4/9",
+"q": 0.99069,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|QQQ",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1151,
+"mean_gross_bps": 3.234,
+"t": 2.045,
+"p": 0.04087298379364525,
+"cost_bps": 0.493,
+"net_bps": 2.741,
+"direction": "follow",
+"long_share": 0.524,
+"half1": {
+"n": 625,
+"mean": 4.532,
+"t": 2.203
+},
+"half2": {
+"n": 526,
+"mean": 1.693,
+"t": 0.691
+},
+"years": {
+"2016": 5.58,
+"2017": -1.8,
+"2018": 8.06,
+"2019": 9.2,
+"2020": 1.74,
+"2021": 1.94,
+"2022": -0.23,
+"2023": -3.65,
+"2024": 9.23
+},
+"years_agree": "6/9",
+"q": 0.18309,
+"reasons": [
+"q 0.18 (could be luck)",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|SPY",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 909,
+"mean_gross_bps": -0.095,
+"t": -0.076,
+"p": 0.9393218894783895,
+"cost_bps": 0.346,
+"net_bps": -0.44,
+"direction": "follow",
+"long_share": 0.503,
+"half1": {
+"n": 489,
+"mean": 1.165,
+"t": 0.698
+},
+"half2": {
+"n": 420,
+"mean": -1.561,
+"t": -0.84
+},
+"years": {
+"2016": 2.56,
+"2017": -0.09,
+"2018": 2.79,
+"2019": 2.2,
+"2020": -2.09,
+"2021": 1.06,
+"2022": 0.04,
+"2023": -7.47,
+"2024": 0.18
+},
+"years_agree": "6/9",
+"q": 0.98662,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|UNG",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 848,
+"mean_gross_bps": -1.66,
+"t": -0.504,
+"p": 0.6144244705248547,
+"cost_bps": 2.121,
+"net_bps": -3.781,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 468,
+"mean": 3.848,
+"t": 1.034
+},
+"half2": {
+"n": 380,
+"mean": -8.443,
+"t": -1.473
+},
+"years": {
+"2016": -0.77,
+"2017": 3.27,
+"2018": 9.46,
+"2019": 1.17,
+"2020": 4.7,
+"2021": -1.49,
+"2022": 1.73,
+"2023": -30.2,
+"2024": -7.46
+},
+"years_agree": "5/9",
+"q": 0.87419,
+"reasons": [
+"q 0.87 (could be luck)",
+"-3.8 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|XLE",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1052,
+"mean_gross_bps": -9.453,
+"t": -3.329,
+"p": 0.0008731230637899261,
+"cost_bps": 8.264,
+"net_bps": -17.717,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 530,
+"mean": -13.782,
+"t": -3.284
+},
+"half2": {
+"n": 522,
+"mean": -5.058,
+"t": -1.325
+},
+"years": {
+"2016": -23.11,
+"2017": -0.41,
+"2018": -7.78,
+"2019": -7.26,
+"2020": -22.4,
+"2021": -13.11,
+"2022": -3.77,
+"2023": -2.75,
+"2024": -0.49
+},
+"years_agree": "0/9",
+"q": 0.00583,
+"reasons": [
+"-17.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|XLF",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 966,
+"mean_gross_bps": -8.106,
+"t": -4.477,
+"p": 7.55689072836138e-06,
+"cost_bps": 3.764,
+"net_bps": -11.87,
+"direction": "follow",
+"long_share": 0.534,
+"half1": {
+"n": 486,
+"mean": -9.128,
+"t": -3.599
+},
+"half2": {
+"n": 480,
+"mean": -7.071,
+"t": -2.734
+},
+"years": {
+"2016": -12.38,
+"2017": -12.35,
+"2018": -8.44,
+"2019": -8.74,
+"2020": -4.53,
+"2021": -8.43,
+"2022": -4.7,
+"2023": -8.01,
+"2024": -6.71
+},
+"years_agree": "0/9",
+"q": 6e-05,
+"reasons": [
+"-11.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q20t_5|XLK",
+"variant": "Q20t_5",
+"hypothesis": "Q20t_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Trend from the open: stop entry, stop past the day's other extreme, trail under each new swing; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1055,
+"mean_gross_bps": -1.312,
+"t": -0.698,
+"p": 0.48529603007546473,
+"cost_bps": 6.725,
+"net_bps": -8.037,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 529,
+"mean": -1.772,
+"t": -0.681
+},
+"half2": {
+"n": 526,
+"mean": -0.849,
+"t": -0.312
+},
+"years": {
+"2016": -1.25,
+"2017": -8.66,
+"2018": 6.48,
+"2019": 1.33,
+"2020": -8.18,
+"2021": -1.26,
+"2022": -3.17,
+"2023": -2.67,
+"2024": 3.68
+},
+"years_agree": "3/9",
+"q": 0.81032,
+"reasons": [
+"q 0.81 (could be luck)",
+"-8.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|GLD",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1519,
+"mean_gross_bps": 1.717,
+"t": 1.677,
+"p": 0.09354645582289058,
+"cost_bps": 2.708,
+"net_bps": -0.991,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 850,
+"mean": 1.735,
+"t": 1.27
+},
+"half2": {
+"n": 669,
+"mean": 1.694,
+"t": 1.095
+},
+"years": {
+"2016": 3.0,
+"2017": 2.9,
+"2018": 3.74,
+"2019": -1.08,
+"2020": 0.12,
+"2021": 6.27,
+"2022": -5.8,
+"2023": 2.85,
+"2024": 2.99
+},
+"years_agree": "7/9",
+"q": 0.33596,
+"reasons": [
+"q 0.34 (could be luck)",
+"-1.0 bps a trade after spread"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|IWM",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1484,
+"mean_gross_bps": -0.404,
+"t": -0.191,
+"p": 0.8486114488398356,
+"cost_bps": 0.665,
+"net_bps": -0.262,
+"direction": "fade",
+"long_share": 0.476,
+"half1": {
+"n": 801,
+"mean": 1.332,
+"t": 0.474
+},
+"half2": {
+"n": 683,
+"mean": -2.439,
+"t": -0.761
+},
+"years": {
+"2016": -0.74,
+"2017": -3.65,
+"2018": -5.37,
+"2019": 0.46,
+"2020": 16.17,
+"2021": -3.29,
+"2022": -6.12,
+"2023": 0.52,
+"2024": -0.46
+},
+"years_agree": "6/9",
+"q": 0.9653,
+"reasons": [
+"q 0.97 (could be luck)",
+"-0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|QQQ",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1438,
+"mean_gross_bps": -3.741,
+"t": -1.864,
+"p": 0.06229386241202552,
+"cost_bps": 0.507,
+"net_bps": 3.233,
+"direction": "fade",
+"long_share": 0.436,
+"half1": {
+"n": 810,
+"mean": -1.935,
+"t": -0.744
+},
+"half2": {
+"n": 628,
+"mean": -6.07,
+"t": -1.934
+},
+"years": {
+"2016": 4.52,
+"2017": -3.7,
+"2018": -14.31,
+"2019": 0.47,
+"2020": 4.09,
+"2021": -9.16,
+"2022": -11.11,
+"2023": -2.55,
+"2024": -1.23
+},
+"years_agree": "6/9",
+"q": 0.25194,
+"reasons": [
+"q 0.25 (could be luck)",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|SPY",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1298,
+"mean_gross_bps": 0.153,
+"t": 0.085,
+"p": 0.9319732839030394,
+"cost_bps": 0.351,
+"net_bps": -0.199,
+"direction": "follow",
+"long_share": 0.569,
+"half1": {
+"n": 737,
+"mean": -0.868,
+"t": -0.349
+},
+"half2": {
+"n": 561,
+"mean": 1.493,
+"t": 0.587
+},
+"years": {
+"2016": 2.15,
+"2017": -1.76,
+"2018": -8.81,
+"2019": 1.75,
+"2020": 2.31,
+"2021": 1.7,
+"2022": -0.76,
+"2023": -1.63,
+"2024": 6.16
+},
+"years_agree": "5/9",
+"q": 0.98634,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|UNG",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1580,
+"mean_gross_bps": -5.789,
+"t": -1.504,
+"p": 0.13264159919358326,
+"cost_bps": 2.136,
+"net_bps": 3.653,
+"direction": "fade",
+"long_share": 0.504,
+"half1": {
+"n": 879,
+"mean": -4.861,
+"t": -1.188
+},
+"half2": {
+"n": 701,
+"mean": -6.953,
+"t": -0.993
+},
+"years": {
+"2016": -9.65,
+"2017": 5.45,
+"2018": -10.96,
+"2019": -1.89,
+"2020": -5.07,
+"2021": -7.88,
+"2022": -3.47,
+"2023": 3.81,
+"2024": -18.99
+},
+"years_agree": "7/9",
+"q": 0.42282,
+"reasons": [
+"q 0.42 (could be luck)",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|XLE",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1429,
+"mean_gross_bps": 3.393,
+"t": 1.316,
+"p": 0.1882641391150919,
+"cost_bps": 8.274,
+"net_bps": -4.881,
+"direction": "follow",
+"long_share": 0.495,
+"half1": {
+"n": 779,
+"mean": 0.252,
+"t": 0.068
+},
+"half2": {
+"n": 650,
+"mean": 7.158,
+"t": 2.029
+},
+"years": {
+"2016": 4.02,
+"2017": 2.12,
+"2018": -9.73,
+"2019": -2.43,
+"2020": 6.91,
+"2021": 9.95,
+"2022": 8.77,
+"2023": 9.13,
+"2024": 0.19
+},
+"years_agree": "7/9",
+"q": 0.51808,
+"reasons": [
+"q 0.52 (could be luck)",
+"-4.9 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|XLF",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1243,
+"mean_gross_bps": 1.782,
+"t": 0.804,
+"p": 0.421344819458124,
+"cost_bps": 3.826,
+"net_bps": -2.044,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 657,
+"mean": 0.873,
+"t": 0.264
+},
+"half2": {
+"n": 586,
+"mean": 2.801,
+"t": 0.967
+},
+"years": {
+"2016": 1.39,
+"2017": -3.01,
+"2018": 1.58,
+"2019": 0.19,
+"2020": 3.9,
+"2021": 2.66,
+"2022": 5.35,
+"2023": -2.95,
+"2024": 5.72
+},
+"years_agree": "7/9",
+"q": 0.77128,
+"reasons": [
+"q 0.77 (could be luck)",
+"-2.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q70s_5|XLK",
+"variant": "Q70s_5",
+"hypothesis": "Q70s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1390,
+"mean_gross_bps": -3.353,
+"t": -1.565,
+"p": 0.11754700011961926,
+"cost_bps": 7.226,
+"net_bps": -3.873,
+"direction": "fade",
+"long_share": 0.445,
+"half1": {
+"n": 750,
+"mean": -1.641,
+"t": -0.579
+},
+"half2": {
+"n": 640,
+"mean": -5.358,
+"t": -1.646
+},
+"years": {
+"2016": -0.29,
+"2017": -5.75,
+"2018": -12.0,
+"2019": 0.03,
+"2020": 9.57,
+"2021": -11.48,
+"2022": -6.26,
+"2023": 2.44,
+"2024": -5.08
+},
+"years_agree": "6/9",
+"q": 0.39154,
+"reasons": [
+"q 0.39 (could be luck)",
+"-3.9 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|GLD",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 654,
+"mean_gross_bps": 1.58,
+"t": 1.93,
+"p": 0.05355716028774983,
+"cost_bps": 2.703,
+"net_bps": -1.123,
+"direction": "follow",
+"long_share": 0.492,
+"half1": {
+"n": 359,
+"mean": 1.041,
+"t": 0.945
+},
+"half2": {
+"n": 295,
+"mean": 2.236,
+"t": 1.827
+},
+"years": {
+"2016": -1.97,
+"2017": -2.4,
+"2018": 1.82,
+"2019": 1.68,
+"2020": 5.91,
+"2021": 0.55,
+"2022": 0.58,
+"2023": 0.94,
+"2024": 7.3
+},
+"years_agree": "7/9",
+"q": 0.22771,
+"reasons": [
+"q 0.23 (could be luck)",
+"-1.1 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|IWM",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 600,
+"mean_gross_bps": 1.496,
+"t": 0.686,
+"p": 0.4929003032081493,
+"cost_bps": 0.671,
+"net_bps": 0.825,
+"direction": "follow",
+"long_share": 0.528,
+"half1": {
+"n": 330,
+"mean": 2.919,
+"t": 0.927
+},
+"half2": {
+"n": 270,
+"mean": -0.244,
+"t": -0.083
+},
+"years": {
+"2016": -0.1,
+"2017": -5.31,
+"2018": 1.65,
+"2019": 0.8,
+"2020": 17.04,
+"2021": 11.92,
+"2022": -9.84,
+"2023": -4.73,
+"2024": 2.01
+},
+"years_agree": "5/9",
+"q": 0.81509,
+"reasons": [
+"q 0.82 (could be luck)",
+"0.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|QQQ",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 584,
+"mean_gross_bps": 2.34,
+"t": 1.236,
+"p": 0.21660740473850457,
+"cost_bps": 0.52,
+"net_bps": 1.819,
+"direction": "follow",
+"long_share": 0.62,
+"half1": {
+"n": 344,
+"mean": 3.173,
+"t": 1.36
+},
+"half2": {
+"n": 240,
+"mean": 1.145,
+"t": 0.361
+},
+"years": {
+"2016": 5.46,
+"2017": -0.61,
+"2018": 3.0,
+"2019": -2.85,
+"2020": 10.5,
+"2021": 2.12,
+"2022": -0.83,
+"2023": -3.63,
+"2024": 5.42
+},
+"years_agree": "5/9",
+"q": 0.56239,
+"reasons": [
+"q 0.56 (could be luck)",
+"1.8 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|SPY",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 536,
+"mean_gross_bps": -0.063,
+"t": -0.035,
+"p": 0.9717371811364514,
+"cost_bps": 0.346,
+"net_bps": -0.409,
+"direction": "follow",
+"long_share": 0.606,
+"half1": {
+"n": 302,
+"mean": -0.221,
+"t": -0.09
+},
+"half2": {
+"n": 234,
+"mean": 0.141,
+"t": 0.055
+},
+"years": {
+"2016": 0.13,
+"2017": -0.38,
+"2018": -4.17,
+"2019": 0.94,
+"2020": 2.32,
+"2021": -1.87,
+"2022": 4.29,
+"2023": -11.3,
+"2024": 7.02
+},
+"years_agree": "5/9",
+"q": 0.99425,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|UNG",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 675,
+"mean_gross_bps": -2.903,
+"t": -0.912,
+"p": 0.36176437221381924,
+"cost_bps": 2.112,
+"net_bps": -5.015,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 375,
+"mean": 1.59,
+"t": 0.466
+},
+"half2": {
+"n": 300,
+"mean": -8.52,
+"t": -1.482
+},
+"years": {
+"2016": 5.29,
+"2017": 11.37,
+"2018": -6.12,
+"2019": 7.46,
+"2020": -5.14,
+"2021": 7.91,
+"2022": -21.48,
+"2023": 0.03,
+"2024": -23.81
+},
+"years_agree": "5/9",
+"q": 0.73093,
+"reasons": [
+"q 0.73 (could be luck)",
+"-5.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|XLE",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 557,
+"mean_gross_bps": 1.626,
+"t": 0.602,
+"p": 0.546940225950102,
+"cost_bps": 8.334,
+"net_bps": -6.708,
+"direction": "follow",
+"long_share": 0.485,
+"half1": {
+"n": 296,
+"mean": 2.193,
+"t": 0.573
+},
+"half2": {
+"n": 261,
+"mean": 0.983,
+"t": 0.259
+},
+"years": {
+"2016": -7.24,
+"2017": -11.35,
+"2018": 3.47,
+"2019": -12.95,
+"2020": 35.53,
+"2021": 6.58,
+"2022": -6.42,
+"2023": 8.33,
+"2024": -3.8
+},
+"years_agree": "4/9",
+"q": 0.84065,
+"reasons": [
+"q 0.84 (could be luck)",
+"-6.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|XLF",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 499,
+"mean_gross_bps": -9.314,
+"t": -3.638,
+"p": 0.0002746296770622863,
+"cost_bps": 3.837,
+"net_bps": -13.151,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 271,
+"mean": -8.309,
+"t": -2.138
+},
+"half2": {
+"n": 228,
+"mean": -10.508,
+"t": -3.306
+},
+"years": {
+"2016": -14.57,
+"2017": -10.97,
+"2018": -10.0,
+"2019": -10.84,
+"2020": 2.59,
+"2021": -14.48,
+"2022": -7.81,
+"2023": -8.69,
+"2024": -11.45
+},
+"years_agree": "1/9",
+"q": 0.00196,
+"reasons": [
+"-13.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70f_5|XLK",
+"variant": "Q70f_5",
+"hypothesis": "Q70f_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 551,
+"mean_gross_bps": -4.56,
+"t": -2.03,
+"p": 0.042348948269930374,
+"cost_bps": 7.129,
+"net_bps": -11.689,
+"direction": "follow",
+"long_share": 0.579,
+"half1": {
+"n": 301,
+"mean": -5.981,
+"t": -1.965
+},
+"half2": {
+"n": 250,
+"mean": -2.85,
+"t": -0.855
+},
+"years": {
+"2016": -10.5,
+"2017": -4.48,
+"2018": -12.71,
+"2019": -1.89,
+"2020": 0.55,
+"2021": -4.26,
+"2022": -3.04,
+"2023": -0.43,
+"2024": -3.6
+},
+"years_agree": "1/9",
+"q": 0.1884,
+"reasons": [
+"q 0.19 (could be luck)",
+"-11.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|GLD",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 701,
+"mean_gross_bps": 1.926,
+"t": 1.626,
+"p": 0.1039453008651397,
+"cost_bps": 2.702,
+"net_bps": -0.776,
+"direction": "follow",
+"long_share": 0.486,
+"half1": {
+"n": 381,
+"mean": 2.64,
+"t": 1.736
+},
+"half2": {
+"n": 320,
+"mean": 1.077,
+"t": 0.579
+},
+"years": {
+"2016": -0.55,
+"2017": 0.93,
+"2018": 4.56,
+"2019": 1.68,
+"2020": 6.72,
+"2021": 3.49,
+"2022": -6.69,
+"2023": 2.29,
+"2024": 3.93
+},
+"years_agree": "7/9",
+"q": 0.36526,
+"reasons": [
+"q 0.37 (could be luck)",
+"-0.8 bps a trade after spread",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|IWM",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 624,
+"mean_gross_bps": 4.209,
+"t": 1.386,
+"p": 0.16574193371269783,
+"cost_bps": 0.669,
+"net_bps": 3.54,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 341,
+"mean": 5.49,
+"t": 1.291
+},
+"half2": {
+"n": 283,
+"mean": 2.665,
+"t": 0.618
+},
+"years": {
+"2016": 3.12,
+"2017": -7.28,
+"2018": 4.34,
+"2019": 1.76,
+"2020": 24.4,
+"2021": 15.45,
+"2022": -11.68,
+"2023": 1.51,
+"2024": 7.14
+},
+"years_agree": "7/9",
+"q": 0.48387,
+"reasons": [
+"q 0.48 (could be luck)",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|QQQ",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 602,
+"mean_gross_bps": 1.006,
+"t": 0.402,
+"p": 0.6880052838314454,
+"cost_bps": 0.519,
+"net_bps": 0.487,
+"direction": "follow",
+"long_share": 0.61,
+"half1": {
+"n": 354,
+"mean": 0.596,
+"t": 0.196
+},
+"half2": {
+"n": 248,
+"mean": 1.592,
+"t": 0.373
+},
+"years": {
+"2016": 10.3,
+"2017": -4.59,
+"2018": -6.61,
+"2019": -7.11,
+"2020": 9.28,
+"2021": 4.04,
+"2022": 0.24,
+"2023": -7.56,
+"2024": 7.51
+},
+"years_agree": "5/9",
+"q": 0.9054,
+"reasons": [
+"q 0.91 (could be luck)",
+"0.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|SPY",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 552,
+"mean_gross_bps": 2.175,
+"t": 0.911,
+"p": 0.3623836256383221,
+"cost_bps": 0.346,
+"net_bps": 1.829,
+"direction": "follow",
+"long_share": 0.603,
+"half1": {
+"n": 310,
+"mean": 1.099,
+"t": 0.332
+},
+"half2": {
+"n": 242,
+"mean": 3.553,
+"t": 1.038
+},
+"years": {
+"2016": 4.48,
+"2017": -1.8,
+"2018": 3.06,
+"2019": 1.7,
+"2020": -2.25,
+"2021": -0.17,
+"2022": 12.9,
+"2023": -6.54,
+"2024": 6.84
+},
+"years_agree": "5/9",
+"q": 0.73172,
+"reasons": [
+"q 0.73 (could be luck)",
+"1.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|UNG",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 735,
+"mean_gross_bps": -1.323,
+"t": -0.285,
+"p": 0.7759817994996263,
+"cost_bps": 2.105,
+"net_bps": -3.428,
+"direction": "follow",
+"long_share": 0.468,
+"half1": {
+"n": 417,
+"mean": 3.228,
+"t": 0.673
+},
+"half2": {
+"n": 318,
+"mean": -7.292,
+"t": -0.837
+},
+"years": {
+"2016": 3.11,
+"2017": 14.3,
+"2018": -10.71,
+"2019": -2.24,
+"2020": 14.22,
+"2021": -0.56,
+"2022": -7.3,
+"2023": -14.93,
+"2024": -8.55
+},
+"years_agree": "3/9",
+"q": 0.9466,
+"reasons": [
+"q 0.95 (could be luck)",
+"-3.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|XLE",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 584,
+"mean_gross_bps": 3.313,
+"t": 0.896,
+"p": 0.37026961234511424,
+"cost_bps": 8.341,
+"net_bps": -5.028,
+"direction": "follow",
+"long_share": 0.488,
+"half1": {
+"n": 315,
+"mean": 5.655,
+"t": 1.037
+},
+"half2": {
+"n": 269,
+"mean": 0.57,
+"t": 0.117
+},
+"years": {
+"2016": 3.88,
+"2017": -8.5,
+"2018": -0.63,
+"2019": -14.33,
+"2020": 43.3,
+"2021": 1.31,
+"2022": -4.51,
+"2023": 9.39,
+"2024": -2.87
+},
+"years_agree": "4/9",
+"q": 0.73357,
+"reasons": [
+"q 0.73 (could be luck)",
+"-5.0 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|XLF",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 521,
+"mean_gross_bps": -4.765,
+"t": -1.398,
+"p": 0.16200111843679368,
+"cost_bps": 3.831,
+"net_bps": -8.596,
+"direction": "follow",
+"long_share": 0.507,
+"half1": {
+"n": 282,
+"mean": -1.919,
+"t": -0.36
+},
+"half2": {
+"n": 239,
+"mean": -8.124,
+"t": -2.049
+},
+"years": {
+"2016": -6.78,
+"2017": -6.78,
+"2018": -0.98,
+"2019": -10.51,
+"2020": 13.56,
+"2021": -13.8,
+"2022": -4.03,
+"2023": -8.45,
+"2024": -6.13
+},
+"years_agree": "1/9",
+"q": 0.47809,
+"reasons": [
+"q 0.48 (could be luck)",
+"-8.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q70r_5|XLK",
+"variant": "Q70r_5",
+"hypothesis": "Q70r_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Failed strong breakout: stop entry past its bottom, stop past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 582,
+"mean_gross_bps": -1.417,
+"t": -0.466,
+"p": 0.6412964486776135,
+"cost_bps": 7.179,
+"net_bps": -8.596,
+"direction": "follow",
+"long_share": 0.577,
+"half1": {
+"n": 317,
+"mean": -5.054,
+"t": -1.321
+},
+"half2": {
+"n": 265,
+"mean": 2.933,
+"t": 0.603
+},
+"years": {
+"2016": -13.44,
+"2017": -8.27,
+"2018": -7.07,
+"2019": -0.7,
+"2020": 3.88,
+"2021": -1.02,
+"2022": 13.12,
+"2023": 3.33,
+"2024": -1.83
+},
+"years_agree": "3/9",
+"q": 0.8844,
+"reasons": [
+"q 0.88 (could be luck)",
+"-8.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|GLD",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1510,
+"mean_gross_bps": 0.261,
+"t": 0.221,
+"p": 0.8252136332374225,
+"cost_bps": 2.712,
+"net_bps": -2.451,
+"direction": "follow",
+"long_share": 0.489,
+"half1": {
+"n": 855,
+"mean": 0.11,
+"t": 0.072
+},
+"half2": {
+"n": 655,
+"mean": 0.458,
+"t": 0.248
+},
+"years": {
+"2016": -1.94,
+"2017": 2.18,
+"2018": 4.29,
+"2019": -2.18,
+"2020": -1.65,
+"2021": 6.48,
+"2022": -8.44,
+"2023": 2.06,
+"2024": 0.9
+},
+"years_agree": "5/9",
+"q": 0.96186,
+"reasons": [
+"q 0.96 (could be luck)",
+"-2.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|IWM",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1317,
+"mean_gross_bps": -0.179,
+"t": -0.071,
+"p": 0.9430354900950911,
+"cost_bps": 0.671,
+"net_bps": -0.491,
+"direction": "fade",
+"long_share": 0.455,
+"half1": {
+"n": 729,
+"mean": 2.454,
+"t": 0.766
+},
+"half2": {
+"n": 588,
+"mean": -3.444,
+"t": -0.867
+},
+"years": {
+"2016": 4.08,
+"2017": -0.91,
+"2018": -4.43,
+"2019": -4.8,
+"2020": 19.51,
+"2021": -11.67,
+"2022": 4.36,
+"2023": -1.5,
+"2024": -5.06
+},
+"years_agree": "6/9",
+"q": 0.98787,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|QQQ",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1340,
+"mean_gross_bps": -4.256,
+"t": -1.903,
+"p": 0.05704025433310236,
+"cost_bps": 0.509,
+"net_bps": 3.747,
+"direction": "fade",
+"long_share": 0.401,
+"half1": {
+"n": 764,
+"mean": -0.364,
+"t": -0.127
+},
+"half2": {
+"n": 576,
+"mean": -9.419,
+"t": -2.649
+},
+"years": {
+"2016": 10.44,
+"2017": -3.05,
+"2018": -13.8,
+"2019": 0.0,
+"2020": 5.61,
+"2021": -2.95,
+"2022": -28.13,
+"2023": -2.45,
+"2024": -5.99
+},
+"years_agree": "6/9",
+"q": 0.23952,
+"reasons": [
+"q 0.24 (could be luck)",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|SPY",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1230,
+"mean_gross_bps": -0.38,
+"t": -0.204,
+"p": 0.8382832866850904,
+"cost_bps": 0.351,
+"net_bps": 0.029,
+"direction": "fade",
+"long_share": 0.397,
+"half1": {
+"n": 701,
+"mean": -2.595,
+"t": -1.077
+},
+"half2": {
+"n": 529,
+"mean": 2.556,
+"t": 0.876
+},
+"years": {
+"2016": 2.76,
+"2017": -2.93,
+"2018": -6.29,
+"2019": -1.88,
+"2020": -4.66,
+"2021": 3.13,
+"2022": 2.84,
+"2023": 0.88,
+"2024": 3.08
+},
+"years_agree": "4/9",
+"q": 0.96391,
+"reasons": [
+"q 0.96 (could be luck)",
+"0.0 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|UNG",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1573,
+"mean_gross_bps": -4.185,
+"t": -0.982,
+"p": 0.3259588047826382,
+"cost_bps": 2.098,
+"net_bps": 2.087,
+"direction": "fade",
+"long_share": 0.509,
+"half1": {
+"n": 889,
+"mean": -3.58,
+"t": -0.802
+},
+"half2": {
+"n": 684,
+"mean": -4.971,
+"t": -0.629
+},
+"years": {
+"2016": -11.89,
+"2017": -0.96,
+"2018": -4.29,
+"2019": -4.02,
+"2020": 2.33,
+"2021": -10.66,
+"2022": -7.9,
+"2023": 20.2,
+"2024": -15.76
+},
+"years_agree": "7/9",
+"q": 0.70344,
+"reasons": [
+"q 0.70 (could be luck)",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|XLE",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1301,
+"mean_gross_bps": 3.465,
+"t": 1.159,
+"p": 0.24662060377132558,
+"cost_bps": 8.247,
+"net_bps": -4.782,
+"direction": "follow",
+"long_share": 0.502,
+"half1": {
+"n": 715,
+"mean": 4.635,
+"t": 1.138
+},
+"half2": {
+"n": 586,
+"mean": 2.038,
+"t": 0.463
+},
+"years": {
+"2016": 6.11,
+"2017": 3.01,
+"2018": -4.17,
+"2019": 1.04,
+"2020": 16.97,
+"2021": 11.29,
+"2022": -4.23,
+"2023": 11.06,
+"2024": -9.61
+},
+"years_agree": "6/9",
+"q": 0.60287,
+"reasons": [
+"q 0.60 (could be luck)",
+"-4.8 bps a trade after spread",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|XLF",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1101,
+"mean_gross_bps": 5.302,
+"t": 2.082,
+"p": 0.03737728079934029,
+"cost_bps": 3.809,
+"net_bps": 1.493,
+"direction": "follow",
+"long_share": 0.519,
+"half1": {
+"n": 572,
+"mean": 6.78,
+"t": 1.767
+},
+"half2": {
+"n": 529,
+"mean": 3.705,
+"t": 1.122
+},
+"years": {
+"2016": 7.33,
+"2017": -1.39,
+"2018": 9.39,
+"2019": 2.96,
+"2020": 16.52,
+"2021": 4.42,
+"2022": 12.67,
+"2023": -4.59,
+"2024": 2.66
+},
+"years_agree": "7/9",
+"q": 0.17119,
+"reasons": [
+"q 0.17 (could be luck)",
+"1.5 bps a trade after spread"
+],
+"candidate": false
+},
+{
+"key": "Q71s_5|XLK",
+"variant": "Q71s_5",
+"hypothesis": "Q71s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "1-2 bar strong breakout with bad follow-through: the other way; hold to 15:55; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 1280,
+"mean_gross_bps": -3.274,
+"t": -1.381,
+"p": 0.1673064323292099,
+"cost_bps": 7.261,
+"net_bps": -3.987,
+"direction": "fade",
+"long_share": 0.445,
+"half1": {
+"n": 695,
+"mean": -1.094,
+"t": -0.359
+},
+"half2": {
+"n": 585,
+"mean": -5.865,
+"t": -1.577
+},
+"years": {
+"2016": -3.35,
+"2017": -4.47,
+"2018": -6.29,
+"2019": 1.36,
+"2020": 8.24,
+"2021": -7.9,
+"2022": -13.14,
+"2023": 4.46,
+"2024": -6.13
+},
+"years_agree": "6/9",
+"q": 0.48449,
+"reasons": [
+"q 0.48 (could be luck)",
+"-4.0 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|GLD",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 755,
+"mean_gross_bps": -0.112,
+"t": -0.143,
+"p": 0.8864465884908086,
+"cost_bps": 2.697,
+"net_bps": -2.809,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 413,
+"mean": -0.617,
+"t": -0.605
+},
+"half2": {
+"n": 342,
+"mean": 0.497,
+"t": 0.406
+},
+"years": {
+"2016": -2.67,
+"2017": -1.7,
+"2018": 2.36,
+"2019": 0.22,
+"2020": -1.87,
+"2021": 0.01,
+"2022": -1.39,
+"2023": 1.05,
+"2024": 2.02
+},
+"years_agree": "5/9",
+"q": 0.979,
+"reasons": [
+"q 0.98 (could be luck)",
+"-2.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|IWM",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 641,
+"mean_gross_bps": 0.258,
+"t": 0.125,
+"p": 0.9004295527012517,
+"cost_bps": 0.675,
+"net_bps": -0.416,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 363,
+"mean": 0.839,
+"t": 0.298
+},
+"half2": {
+"n": 278,
+"mean": -0.5,
+"t": -0.165
+},
+"years": {
+"2016": -1.04,
+"2017": -3.84,
+"2018": -1.71,
+"2019": 0.23,
+"2020": 10.69,
+"2021": 14.41,
+"2022": -2.73,
+"2023": -10.1,
+"2024": -3.35
+},
+"years_agree": "3/9",
+"q": 0.98363,
+"reasons": [
+"q 0.98 (could be luck)",
+"-0.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|QQQ",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 642,
+"mean_gross_bps": 0.421,
+"t": 0.245,
+"p": 0.8067130235678115,
+"cost_bps": 0.522,
+"net_bps": -0.101,
+"direction": "follow",
+"long_share": 0.639,
+"half1": {
+"n": 374,
+"mean": 1.927,
+"t": 0.899
+},
+"half2": {
+"n": 268,
+"mean": -1.681,
+"t": -0.593
+},
+"years": {
+"2016": 1.53,
+"2017": 0.05,
+"2018": 1.05,
+"2019": 2.82,
+"2020": 5.33,
+"2021": -0.25,
+"2022": -14.63,
+"2023": 1.01,
+"2024": 3.93
+},
+"years_agree": "7/9",
+"q": 0.95402,
+"reasons": [
+"q 0.95 (could be luck)",
+"-0.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|SPY",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 582,
+"mean_gross_bps": 0.065,
+"t": 0.041,
+"p": 0.96742692024031,
+"cost_bps": 0.348,
+"net_bps": -0.284,
+"direction": "follow",
+"long_share": 0.649,
+"half1": {
+"n": 327,
+"mean": -1.277,
+"t": -0.587
+},
+"half2": {
+"n": 255,
+"mean": 1.785,
+"t": 0.775
+},
+"years": {
+"2016": -1.74,
+"2017": -0.47,
+"2018": -1.37,
+"2019": 0.2,
+"2020": -2.92,
+"2021": 1.14,
+"2022": 2.23,
+"2023": -0.74,
+"2024": 4.35
+},
+"years_agree": "4/9",
+"q": 0.99236,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|UNG",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 748,
+"mean_gross_bps": -3.775,
+"t": -1.233,
+"p": 0.2176648743147672,
+"cost_bps": 2.094,
+"net_bps": -5.869,
+"direction": "follow",
+"long_share": 0.473,
+"half1": {
+"n": 420,
+"mean": 0.749,
+"t": 0.24
+},
+"half2": {
+"n": 328,
+"mean": -9.567,
+"t": -1.675
+},
+"years": {
+"2016": 2.83,
+"2017": 8.42,
+"2018": 1.61,
+"2019": 1.78,
+"2020": -6.13,
+"2021": 3.56,
+"2022": -26.2,
+"2023": 1.16,
+"2024": -13.68
+},
+"years_agree": "6/9",
+"q": 0.56334,
+"reasons": [
+"q 0.56 (could be luck)",
+"-5.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|XLE",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 599,
+"mean_gross_bps": 0.011,
+"t": 0.004,
+"p": 0.9966900336279817,
+"cost_bps": 8.319,
+"net_bps": -8.309,
+"direction": "follow",
+"long_share": 0.489,
+"half1": {
+"n": 326,
+"mean": -0.163,
+"t": -0.048
+},
+"half2": {
+"n": 273,
+"mean": 0.217,
+"t": 0.057
+},
+"years": {
+"2016": -5.42,
+"2017": -13.7,
+"2018": 0.83,
+"2019": -11.35,
+"2020": 28.1,
+"2021": 10.39,
+"2022": -9.12,
+"2023": 6.5,
+"2024": -7.41
+},
+"years_agree": "4/9",
+"q": 0.99858,
+"reasons": [
+"q 1.00 (could be luck)",
+"-8.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|XLF",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 478,
+"mean_gross_bps": -6.575,
+"t": -2.651,
+"p": 0.008030714895914873,
+"cost_bps": 3.801,
+"net_bps": -10.376,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 247,
+"mean": -3.953,
+"t": -1.022
+},
+"half2": {
+"n": 231,
+"mean": -9.378,
+"t": -3.088
+},
+"years": {
+"2016": -9.59,
+"2017": -9.66,
+"2018": -4.44,
+"2019": -4.5,
+"2020": 8.29,
+"2021": -6.96,
+"2022": -18.91,
+"2023": -10.17,
+"2024": -3.11
+},
+"years_agree": "1/9",
+"q": 0.04627,
+"reasons": [
+"-10.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71f_5|XLK",
+"variant": "Q71f_5",
+"hypothesis": "Q71f_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 591,
+"mean_gross_bps": -4.344,
+"t": -2.115,
+"p": 0.03447087380867357,
+"cost_bps": 7.216,
+"net_bps": -11.559,
+"direction": "follow",
+"long_share": 0.58,
+"half1": {
+"n": 322,
+"mean": -6.095,
+"t": -2.165
+},
+"half2": {
+"n": 269,
+"mean": -2.248,
+"t": -0.748
+},
+"years": {
+"2016": -12.01,
+"2017": -6.93,
+"2018": -10.38,
+"2019": -0.53,
+"2020": 1.71,
+"2021": 0.25,
+"2022": -10.88,
+"2023": -0.77,
+"2024": 0.21
+},
+"years_agree": "3/9",
+"q": 0.16006,
+"reasons": [
+"q 0.16 (could be luck)",
+"-11.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|GLD",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 756,
+"mean_gross_bps": -0.175,
+"t": -0.162,
+"p": 0.8715298586310671,
+"cost_bps": 2.698,
+"net_bps": -2.873,
+"direction": "follow",
+"long_share": 0.496,
+"half1": {
+"n": 414,
+"mean": -0.024,
+"t": -0.017
+},
+"half2": {
+"n": 342,
+"mean": -0.358,
+"t": -0.213
+},
+"years": {
+"2016": -4.19,
+"2017": 1.12,
+"2018": 4.06,
+"2019": -0.61,
+"2020": -0.79,
+"2021": 3.82,
+"2022": -9.59,
+"2023": 1.52,
+"2024": 0.72
+},
+"years_agree": "5/9",
+"q": 0.9737,
+"reasons": [
+"q 0.97 (could be luck)",
+"-2.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|IWM",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 641,
+"mean_gross_bps": 2.763,
+"t": 1.008,
+"p": 0.31351303442597545,
+"cost_bps": 0.675,
+"net_bps": 2.088,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 363,
+"mean": 1.539,
+"t": 0.428
+},
+"half2": {
+"n": 278,
+"mean": 4.361,
+"t": 1.028
+},
+"years": {
+"2016": 0.74,
+"2017": -7.26,
+"2018": -0.43,
+"2019": -3.11,
+"2020": 17.56,
+"2021": 20.86,
+"2022": 2.08,
+"2023": -4.71,
+"2024": -0.78
+},
+"years_agree": "4/9",
+"q": 0.69172,
+"reasons": [
+"q 0.69 (could be luck)",
+"weak or reversed in 2016-2020",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|QQQ",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 642,
+"mean_gross_bps": -0.111,
+"t": -0.051,
+"p": 0.9593765026196339,
+"cost_bps": 0.522,
+"net_bps": -0.632,
+"direction": "follow",
+"long_share": 0.639,
+"half1": {
+"n": 374,
+"mean": 1.233,
+"t": 0.454
+},
+"half2": {
+"n": 268,
+"mean": -1.985,
+"t": -0.556
+},
+"years": {
+"2016": 2.76,
+"2017": -1.79,
+"2018": 1.48,
+"2019": 1.51,
+"2020": 2.67,
+"2021": 0.24,
+"2022": -19.48,
+"2023": 0.27,
+"2024": 6.32
+},
+"years_agree": "7/9",
+"q": 0.99069,
+"reasons": [
+"q 0.99 (could be luck)",
+"-0.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|SPY",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 582,
+"mean_gross_bps": 1.389,
+"t": 0.709,
+"p": 0.4781233387725404,
+"cost_bps": 0.348,
+"net_bps": 1.04,
+"direction": "follow",
+"long_share": 0.649,
+"half1": {
+"n": 327,
+"mean": -0.478,
+"t": -0.192
+},
+"half2": {
+"n": 255,
+"mean": 3.783,
+"t": 1.211
+},
+"years": {
+"2016": 0.77,
+"2017": -0.55,
+"2018": 3.42,
+"2019": 1.29,
+"2020": -8.09,
+"2021": 3.57,
+"2022": 8.9,
+"2023": -2.38,
+"2024": 4.87
+},
+"years_agree": "6/9",
+"q": 0.8066,
+"reasons": [
+"q 0.81 (could be luck)",
+"1.0 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|UNG",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 748,
+"mean_gross_bps": -1.381,
+"t": -0.329,
+"p": 0.7418810708626818,
+"cost_bps": 2.094,
+"net_bps": -3.474,
+"direction": "follow",
+"long_share": 0.473,
+"half1": {
+"n": 420,
+"mean": 3.245,
+"t": 0.75
+},
+"half2": {
+"n": 328,
+"mean": -7.304,
+"t": -0.938
+},
+"years": {
+"2016": 2.71,
+"2017": 19.82,
+"2018": -3.7,
+"2019": -1.88,
+"2020": 5.62,
+"2021": -6.48,
+"2022": -21.88,
+"2023": -3.11,
+"2024": 5.67
+},
+"years_agree": "4/9",
+"q": 0.92904,
+"reasons": [
+"q 0.93 (could be luck)",
+"-3.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|XLE",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 599,
+"mean_gross_bps": 1.889,
+"t": 0.528,
+"p": 0.5978399110848885,
+"cost_bps": 8.319,
+"net_bps": -6.43,
+"direction": "follow",
+"long_share": 0.489,
+"half1": {
+"n": 326,
+"mean": 2.917,
+"t": 0.582
+},
+"half2": {
+"n": 273,
+"mean": 0.662,
+"t": 0.13
+},
+"years": {
+"2016": 1.82,
+"2017": -10.42,
+"2018": 1.62,
+"2019": -13.64,
+"2020": 34.34,
+"2021": 5.74,
+"2022": -5.35,
+"2023": 5.27,
+"2024": -3.1
+},
+"years_agree": "5/9",
+"q": 0.86793,
+"reasons": [
+"q 0.87 (could be luck)",
+"-6.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|XLF",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 478,
+"mean_gross_bps": -2.199,
+"t": -0.659,
+"p": 0.5096778390441579,
+"cost_bps": 3.801,
+"net_bps": -6.0,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 247,
+"mean": 0.292,
+"t": 0.055
+},
+"half2": {
+"n": 231,
+"mean": -4.862,
+"t": -1.215
+},
+"years": {
+"2016": -4.98,
+"2017": -6.18,
+"2018": 8.52,
+"2019": -8.56,
+"2020": 10.67,
+"2021": -3.44,
+"2022": -13.25,
+"2023": -7.73,
+"2024": 3.25
+},
+"years_agree": "3/9",
+"q": 0.82205,
+"reasons": [
+"q 0.82 (could be luck)",
+"-6.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "Q71r_5|XLK",
+"variant": "Q71r_5",
+"hypothesis": "Q71r_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Breakout above a failed climax: stop entry past its extreme, 2x target; 5-min bars",
+"source": "Al Brooks, written setups round 2 (rules.md section 7)",
+"n": 595,
+"mean_gross_bps": -3.632,
+"t": -1.407,
+"p": 0.15954233664823683,
+"cost_bps": 7.268,
+"net_bps": -10.9,
+"direction": "follow",
+"long_share": 0.582,
+"half1": {
+"n": 326,
+"mean": -5.705,
+"t": -1.716
+},
+"half2": {
+"n": 269,
+"mean": -1.119,
+"t": -0.276
+},
+"years": {
+"2016": -15.61,
+"2017": -8.95,
+"2018": -6.48,
+"2019": 4.95,
+"2020": 0.18,
+"2021": -2.76,
+"2022": 2.86,
+"2023": -2.39,
+"2024": -1.21
+},
+"years_agree": "3/9",
+"q": 0.47383,
+"reasons": [
+"q 0.47 (could be luck)",
+"-10.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+}
+]
+}
