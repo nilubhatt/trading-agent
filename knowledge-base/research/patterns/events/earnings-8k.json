@@ -1,0 +1,3985 @@
+{
+"errors": {},
+"fetched": "2026-12-14T17:53:58+00:00",
+"filings": [
+{
+"date": "2015-07-02",
+"ticker": "TSLA",
+"time": "10:07"
+},
+{
+"date": "2015-07-14",
+"ticker": "JPM",
+"time": "11:02"
+},
+{
+"date": "2015-07-14",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2015-07-15",
+"ticker": "BAC",
+"time": "11:02"
+},
+{
+"date": "2015-07-16",
+"ticker": "GS",
+"time": "11:38"
+},
+{
+"date": "2015-07-16",
+"ticker": "C",
+"time": "12:05"
+},
+{
+"date": "2015-07-20",
+"ticker": "MS",
+"time": "11:06"
+},
+{
+"date": "2015-07-21",
+"ticker": "MSFT",
+"time": "20:06"
+},
+{
+"date": "2015-07-21",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2015-07-23",
+"ticker": "AMZN",
+"time": "20:26"
+},
+{
+"date": "2015-07-29",
+"ticker": "META",
+"time": "20:03"
+},
+{
+"date": "2015-07-31",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2015-07-31",
+"ticker": "CVX",
+"time": "13:01"
+},
+{
+"date": "2015-08-05",
+"ticker": "TSLA",
+"time": "20:48"
+},
+{
+"date": "2015-08-06",
+"ticker": "NVDA",
+"time": "20:24"
+},
+{
+"date": "2015-10-02",
+"ticker": "TSLA",
+"time": "20:03"
+},
+{
+"date": "2015-10-13",
+"ticker": "JPM",
+"time": "20:15"
+},
+{
+"date": "2015-10-14",
+"ticker": "BAC",
+"time": "11:02"
+},
+{
+"date": "2015-10-14",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2015-10-15",
+"ticker": "GS",
+"time": "11:38"
+},
+{
+"date": "2015-10-15",
+"ticker": "C",
+"time": "12:15"
+},
+{
+"date": "2015-10-19",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2015-10-22",
+"ticker": "MSFT",
+"time": "20:06"
+},
+{
+"date": "2015-10-22",
+"ticker": "AMZN",
+"time": "20:24"
+},
+{
+"date": "2015-10-22",
+"ticker": "GOOGL",
+"time": "20:29"
+},
+{
+"date": "2015-10-27",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2015-10-30",
+"ticker": "XOM",
+"time": "12:06"
+},
+{
+"date": "2015-10-30",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2015-11-03",
+"ticker": "TSLA",
+"time": "21:06"
+},
+{
+"date": "2015-11-04",
+"ticker": "META",
+"time": "21:06"
+},
+{
+"date": "2015-11-05",
+"ticker": "NVDA",
+"time": "21:25"
+},
+{
+"date": "2016-01-04",
+"ticker": "TSLA",
+"time": "11:05"
+},
+{
+"date": "2016-01-14",
+"ticker": "JPM",
+"time": "11:39"
+},
+{
+"date": "2016-01-15",
+"ticker": "WFC",
+"time": "13:00"
+},
+{
+"date": "2016-01-15",
+"ticker": "C",
+"time": "13:13"
+},
+{
+"date": "2016-01-19",
+"ticker": "BAC",
+"time": "11:51"
+},
+{
+"date": "2016-01-19",
+"ticker": "MS",
+"time": "11:58"
+},
+{
+"date": "2016-01-20",
+"ticker": "GS",
+"time": "12:39"
+},
+{
+"date": "2016-01-26",
+"ticker": "AAPL",
+"time": "21:31"
+},
+{
+"date": "2016-01-27",
+"ticker": "META",
+"time": "21:07"
+},
+{
+"date": "2016-01-28",
+"ticker": "MSFT",
+"time": "21:07"
+},
+{
+"date": "2016-01-28",
+"ticker": "AMZN",
+"time": "21:27"
+},
+{
+"date": "2016-01-29",
+"ticker": "CVX",
+"time": "14:01"
+},
+{
+"date": "2016-02-01",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2016-02-02",
+"ticker": "XOM",
+"time": "13:00"
+},
+{
+"date": "2016-02-03",
+"ticker": "WFC",
+"time": "13:00"
+},
+{
+"date": "2016-02-10",
+"ticker": "TSLA",
+"time": "21:44"
+},
+{
+"date": "2016-02-17",
+"ticker": "NVDA",
+"time": "21:28"
+},
+{
+"date": "2016-02-19",
+"ticker": "XOM",
+"time": "20:05"
+},
+{
+"date": "2016-03-08",
+"ticker": "XOM",
+"time": "18:48"
+},
+{
+"date": "2016-04-04",
+"ticker": "TSLA",
+"time": "20:57"
+},
+{
+"date": "2016-04-12",
+"ticker": "C",
+"time": "00:49"
+},
+{
+"date": "2016-04-13",
+"ticker": "JPM",
+"time": "10:40"
+},
+{
+"date": "2016-04-14",
+"ticker": "BAC",
+"time": "10:47"
+},
+{
+"date": "2016-04-14",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2016-04-15",
+"ticker": "C",
+"time": "12:03"
+},
+{
+"date": "2016-04-18",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2016-04-19",
+"ticker": "GS",
+"time": "11:41"
+},
+{
+"date": "2016-04-21",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2016-04-21",
+"ticker": "MSFT",
+"time": "20:07"
+},
+{
+"date": "2016-04-26",
+"ticker": "AAPL",
+"time": "20:31"
+},
+{
+"date": "2016-04-27",
+"ticker": "META",
+"time": "20:28"
+},
+{
+"date": "2016-04-28",
+"ticker": "AMZN",
+"time": "20:08"
+},
+{
+"date": "2016-04-29",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2016-04-29",
+"ticker": "CVX",
+"time": "13:02"
+},
+{
+"date": "2016-05-04",
+"ticker": "TSLA",
+"time": "20:11"
+},
+{
+"date": "2016-05-12",
+"ticker": "NVDA",
+"time": "20:39"
+},
+{
+"date": "2016-07-05",
+"ticker": "TSLA",
+"time": "10:17"
+},
+{
+"date": "2016-07-14",
+"ticker": "JPM",
+"time": "10:40"
+},
+{
+"date": "2016-07-15",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2016-07-15",
+"ticker": "C",
+"time": "12:13"
+},
+{
+"date": "2016-07-18",
+"ticker": "BAC",
+"time": "11:01"
+},
+{
+"date": "2016-07-19",
+"ticker": "GS",
+"time": "11:38"
+},
+{
+"date": "2016-07-19",
+"ticker": "MSFT",
+"time": "20:06"
+},
+{
+"date": "2016-07-20",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2016-07-26",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2016-07-27",
+"ticker": "META",
+"time": "20:13"
+},
+{
+"date": "2016-07-28",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2016-07-28",
+"ticker": "AMZN",
+"time": "20:09"
+},
+{
+"date": "2016-07-29",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2016-07-29",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2016-08-03",
+"ticker": "TSLA",
+"time": "20:05"
+},
+{
+"date": "2016-08-11",
+"ticker": "NVDA",
+"time": "20:22"
+},
+{
+"date": "2016-10-03",
+"ticker": "TSLA",
+"time": "20:47"
+},
+{
+"date": "2016-10-14",
+"ticker": "JPM",
+"time": "10:39"
+},
+{
+"date": "2016-10-14",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2016-10-14",
+"ticker": "C",
+"time": "12:09"
+},
+{
+"date": "2016-10-17",
+"ticker": "BAC",
+"time": "10:51"
+},
+{
+"date": "2016-10-18",
+"ticker": "GS",
+"time": "11:39"
+},
+{
+"date": "2016-10-19",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2016-10-20",
+"ticker": "MSFT",
+"time": "20:06"
+},
+{
+"date": "2016-10-25",
+"ticker": "AAPL",
+"time": "20:32"
+},
+{
+"date": "2016-10-26",
+"ticker": "TSLA",
+"time": "20:32"
+},
+{
+"date": "2016-10-27",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2016-10-27",
+"ticker": "AMZN",
+"time": "20:11"
+},
+{
+"date": "2016-10-28",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2016-10-28",
+"ticker": "CVX",
+"time": "13:02"
+},
+{
+"date": "2016-11-02",
+"ticker": "META",
+"time": "20:11"
+},
+{
+"date": "2016-11-10",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2017-01-03",
+"ticker": "TSLA",
+"time": "21:25"
+},
+{
+"date": "2017-01-13",
+"ticker": "BAC",
+"time": "11:47"
+},
+{
+"date": "2017-01-13",
+"ticker": "JPM",
+"time": "12:54"
+},
+{
+"date": "2017-01-13",
+"ticker": "WFC",
+"time": "13:02"
+},
+{
+"date": "2017-01-17",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2017-01-18",
+"ticker": "GS",
+"time": "12:40"
+},
+{
+"date": "2017-01-18",
+"ticker": "C",
+"time": "14:16"
+},
+{
+"date": "2017-01-26",
+"ticker": "GOOGL",
+"time": "21:03"
+},
+{
+"date": "2017-01-26",
+"ticker": "MSFT",
+"time": "21:07"
+},
+{
+"date": "2017-01-27",
+"ticker": "CVX",
+"time": "14:04"
+},
+{
+"date": "2017-01-31",
+"ticker": "XOM",
+"time": "13:00"
+},
+{
+"date": "2017-01-31",
+"ticker": "AAPL",
+"time": "21:31"
+},
+{
+"date": "2017-02-01",
+"ticker": "META",
+"time": "21:04"
+},
+{
+"date": "2017-02-02",
+"ticker": "AMZN",
+"time": "21:09"
+},
+{
+"date": "2017-02-09",
+"ticker": "NVDA",
+"time": "21:23"
+},
+{
+"date": "2017-02-22",
+"ticker": "TSLA",
+"time": "21:16"
+},
+{
+"date": "2017-02-23",
+"ticker": "XOM",
+"time": "17:52"
+},
+{
+"date": "2017-04-03",
+"ticker": "TSLA",
+"time": "10:02"
+},
+{
+"date": "2017-04-06",
+"ticker": "C",
+"time": "21:26"
+},
+{
+"date": "2017-04-13",
+"ticker": "JPM",
+"time": "10:40"
+},
+{
+"date": "2017-04-13",
+"ticker": "WFC",
+"time": "12:05"
+},
+{
+"date": "2017-04-13",
+"ticker": "C",
+"time": "13:06"
+},
+{
+"date": "2017-04-18",
+"ticker": "BAC",
+"time": "10:52"
+},
+{
+"date": "2017-04-18",
+"ticker": "GS",
+"time": "11:41"
+},
+{
+"date": "2017-04-19",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2017-04-27",
+"ticker": "GOOGL",
+"time": "20:02"
+},
+{
+"date": "2017-04-27",
+"ticker": "AMZN",
+"time": "20:06"
+},
+{
+"date": "2017-04-27",
+"ticker": "MSFT",
+"time": "20:08"
+},
+{
+"date": "2017-04-28",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2017-04-28",
+"ticker": "CVX",
+"time": "13:01"
+},
+{
+"date": "2017-05-02",
+"ticker": "AAPL",
+"time": "20:31"
+},
+{
+"date": "2017-05-03",
+"ticker": "META",
+"time": "20:13"
+},
+{
+"date": "2017-05-03",
+"ticker": "TSLA",
+"time": "20:27"
+},
+{
+"date": "2017-05-09",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2017-07-03",
+"ticker": "TSLA",
+"time": "19:21"
+},
+{
+"date": "2017-07-07",
+"ticker": "TSLA",
+"time": "19:00"
+},
+{
+"date": "2017-07-14",
+"ticker": "JPM",
+"time": "10:54"
+},
+{
+"date": "2017-07-14",
+"ticker": "C",
+"time": "11:55"
+},
+{
+"date": "2017-07-14",
+"ticker": "WFC",
+"time": "11:59"
+},
+{
+"date": "2017-07-18",
+"ticker": "BAC",
+"time": "10:52"
+},
+{
+"date": "2017-07-18",
+"ticker": "GS",
+"time": "11:39"
+},
+{
+"date": "2017-07-19",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2017-07-20",
+"ticker": "MSFT",
+"time": "20:08"
+},
+{
+"date": "2017-07-24",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2017-07-26",
+"ticker": "META",
+"time": "20:07"
+},
+{
+"date": "2017-07-27",
+"ticker": "AMZN",
+"time": "20:07"
+},
+{
+"date": "2017-07-28",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2017-07-28",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2017-08-01",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2017-08-02",
+"ticker": "TSLA",
+"time": "20:21"
+},
+{
+"date": "2017-08-10",
+"ticker": "NVDA",
+"time": "20:23"
+},
+{
+"date": "2017-10-02",
+"ticker": "TSLA",
+"time": "21:19"
+},
+{
+"date": "2017-10-12",
+"ticker": "JPM",
+"time": "10:48"
+},
+{
+"date": "2017-10-12",
+"ticker": "C",
+"time": "12:25"
+},
+{
+"date": "2017-10-13",
+"ticker": "BAC",
+"time": "10:52"
+},
+{
+"date": "2017-10-13",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2017-10-17",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2017-10-17",
+"ticker": "GS",
+"time": "11:41"
+},
+{
+"date": "2017-10-26",
+"ticker": "GOOGL",
+"time": "20:02"
+},
+{
+"date": "2017-10-26",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2017-10-26",
+"ticker": "AMZN",
+"time": "20:09"
+},
+{
+"date": "2017-10-27",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2017-10-27",
+"ticker": "CVX",
+"time": "13:01"
+},
+{
+"date": "2017-11-01",
+"ticker": "META",
+"time": "20:11"
+},
+{
+"date": "2017-11-01",
+"ticker": "TSLA",
+"time": "20:58"
+},
+{
+"date": "2017-11-02",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2017-11-09",
+"ticker": "NVDA",
+"time": "21:23"
+},
+{
+"date": "2018-01-03",
+"ticker": "TSLA",
+"time": "22:10"
+},
+{
+"date": "2018-01-12",
+"ticker": "JPM",
+"time": "11:46"
+},
+{
+"date": "2018-01-12",
+"ticker": "WFC",
+"time": "13:00"
+},
+{
+"date": "2018-01-16",
+"ticker": "C",
+"time": "14:26"
+},
+{
+"date": "2018-01-17",
+"ticker": "BAC",
+"time": "11:55"
+},
+{
+"date": "2018-01-17",
+"ticker": "GS",
+"time": "12:38"
+},
+{
+"date": "2018-01-18",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2018-01-31",
+"ticker": "MSFT",
+"time": "21:05"
+},
+{
+"date": "2018-01-31",
+"ticker": "META",
+"time": "21:10"
+},
+{
+"date": "2018-02-01",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2018-02-01",
+"ticker": "AMZN",
+"time": "21:15"
+},
+{
+"date": "2018-02-01",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2018-02-02",
+"ticker": "XOM",
+"time": "13:00"
+},
+{
+"date": "2018-02-02",
+"ticker": "CVX",
+"time": "14:00"
+},
+{
+"date": "2018-02-07",
+"ticker": "TSLA",
+"time": "21:11"
+},
+{
+"date": "2018-02-08",
+"ticker": "NVDA",
+"time": "21:23"
+},
+{
+"date": "2018-02-09",
+"ticker": "XOM",
+"time": "20:24"
+},
+{
+"date": "2018-03-29",
+"ticker": "WFC",
+"time": "21:09"
+},
+{
+"date": "2018-04-03",
+"ticker": "TSLA",
+"time": "13:00"
+},
+{
+"date": "2018-04-09",
+"ticker": "C",
+"time": "14:33"
+},
+{
+"date": "2018-04-13",
+"ticker": "JPM",
+"time": "10:47"
+},
+{
+"date": "2018-04-13",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2018-04-13",
+"ticker": "C",
+"time": "12:14"
+},
+{
+"date": "2018-04-16",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2018-04-17",
+"ticker": "GS",
+"time": "11:39"
+},
+{
+"date": "2018-04-18",
+"ticker": "MS",
+"time": "11:17"
+},
+{
+"date": "2018-04-20",
+"ticker": "WFC",
+"time": "14:20"
+},
+{
+"date": "2018-04-23",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2018-04-25",
+"ticker": "META",
+"time": "20:18"
+},
+{
+"date": "2018-04-26",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2018-04-26",
+"ticker": "AMZN",
+"time": "20:16"
+},
+{
+"date": "2018-04-27",
+"ticker": "XOM",
+"time": "12:00"
+},
+{
+"date": "2018-04-27",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2018-05-01",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2018-05-02",
+"ticker": "TSLA",
+"time": "20:12"
+},
+{
+"date": "2018-05-10",
+"ticker": "NVDA",
+"time": "20:25"
+},
+{
+"date": "2018-06-07",
+"ticker": "AVGO",
+"time": "20:05"
+},
+{
+"date": "2018-07-02",
+"ticker": "TSLA",
+"time": "13:04"
+},
+{
+"date": "2018-07-13",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2018-07-13",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2018-07-13",
+"ticker": "C",
+"time": "12:21"
+},
+{
+"date": "2018-07-16",
+"ticker": "BAC",
+"time": "10:52"
+},
+{
+"date": "2018-07-17",
+"ticker": "GS",
+"time": "11:37"
+},
+{
+"date": "2018-07-18",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2018-07-19",
+"ticker": "MSFT",
+"time": "20:02"
+},
+{
+"date": "2018-07-23",
+"ticker": "GOOGL",
+"time": "20:02"
+},
+{
+"date": "2018-07-25",
+"ticker": "META",
+"time": "20:08"
+},
+{
+"date": "2018-07-26",
+"ticker": "AMZN",
+"time": "20:14"
+},
+{
+"date": "2018-07-27",
+"ticker": "XOM",
+"time": "12:01"
+},
+{
+"date": "2018-07-27",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2018-07-31",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2018-08-01",
+"ticker": "TSLA",
+"time": "20:32"
+},
+{
+"date": "2018-08-16",
+"ticker": "NVDA",
+"time": "20:20"
+},
+{
+"date": "2018-09-06",
+"ticker": "AVGO",
+"time": "20:22"
+},
+{
+"date": "2018-10-01",
+"ticker": "TSLA",
+"time": "10:14"
+},
+{
+"date": "2018-10-02",
+"ticker": "TSLA",
+"time": "12:35"
+},
+{
+"date": "2018-10-12",
+"ticker": "JPM",
+"time": "10:46"
+},
+{
+"date": "2018-10-12",
+"ticker": "WFC",
+"time": "12:00"
+},
+{
+"date": "2018-10-12",
+"ticker": "C",
+"time": "13:11"
+},
+{
+"date": "2018-10-15",
+"ticker": "BAC",
+"time": "10:49"
+},
+{
+"date": "2018-10-16",
+"ticker": "MS",
+"time": "10:55"
+},
+{
+"date": "2018-10-16",
+"ticker": "GS",
+"time": "11:38"
+},
+{
+"date": "2018-10-24",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2018-10-24",
+"ticker": "TSLA",
+"time": "20:27"
+},
+{
+"date": "2018-10-25",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2018-10-25",
+"ticker": "AMZN",
+"time": "20:18"
+},
+{
+"date": "2018-10-30",
+"ticker": "META",
+"time": "20:14"
+},
+{
+"date": "2018-11-01",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2018-11-02",
+"ticker": "XOM",
+"time": "11:55"
+},
+{
+"date": "2018-11-02",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2018-11-15",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2018-12-06",
+"ticker": "AVGO",
+"time": "21:23"
+},
+{
+"date": "2019-01-02",
+"ticker": "TSLA",
+"time": "13:38"
+},
+{
+"date": "2019-01-02",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2019-01-14",
+"ticker": "C",
+"time": "13:31"
+},
+{
+"date": "2019-01-15",
+"ticker": "JPM",
+"time": "11:46"
+},
+{
+"date": "2019-01-15",
+"ticker": "WFC",
+"time": "13:00"
+},
+{
+"date": "2019-01-16",
+"ticker": "BAC",
+"time": "11:46"
+},
+{
+"date": "2019-01-16",
+"ticker": "GS",
+"time": "12:41"
+},
+{
+"date": "2019-01-17",
+"ticker": "MS",
+"time": "12:50"
+},
+{
+"date": "2019-01-18",
+"ticker": "TSLA",
+"time": "11:04"
+},
+{
+"date": "2019-01-28",
+"ticker": "NVDA",
+"time": "14:04"
+},
+{
+"date": "2019-01-29",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2019-01-30",
+"ticker": "MSFT",
+"time": "21:03"
+},
+{
+"date": "2019-01-30",
+"ticker": "META",
+"time": "21:16"
+},
+{
+"date": "2019-01-30",
+"ticker": "TSLA",
+"time": "21:17"
+},
+{
+"date": "2019-01-31",
+"ticker": "AMZN",
+"time": "21:30"
+},
+{
+"date": "2019-02-01",
+"ticker": "XOM",
+"time": "12:58"
+},
+{
+"date": "2019-02-01",
+"ticker": "CVX",
+"time": "14:00"
+},
+{
+"date": "2019-02-04",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2019-02-14",
+"ticker": "NVDA",
+"time": "21:23"
+},
+{
+"date": "2019-02-26",
+"ticker": "XOM",
+"time": "21:54"
+},
+{
+"date": "2019-03-14",
+"ticker": "AVGO",
+"time": "20:23"
+},
+{
+"date": "2019-04-04",
+"ticker": "TSLA",
+"time": "00:22"
+},
+{
+"date": "2019-04-12",
+"ticker": "JPM",
+"time": "10:46"
+},
+{
+"date": "2019-04-12",
+"ticker": "WFC",
+"time": "11:59"
+},
+{
+"date": "2019-04-15",
+"ticker": "GS",
+"time": "11:29"
+},
+{
+"date": "2019-04-15",
+"ticker": "C",
+"time": "13:25"
+},
+{
+"date": "2019-04-16",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2019-04-17",
+"ticker": "MS",
+"time": "11:00"
+},
+{
+"date": "2019-04-24",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2019-04-24",
+"ticker": "META",
+"time": "20:09"
+},
+{
+"date": "2019-04-24",
+"ticker": "TSLA",
+"time": "21:15"
+},
+{
+"date": "2019-04-25",
+"ticker": "AMZN",
+"time": "20:10"
+},
+{
+"date": "2019-04-26",
+"ticker": "XOM",
+"time": "11:58"
+},
+{
+"date": "2019-04-26",
+"ticker": "CVX",
+"time": "13:01"
+},
+{
+"date": "2019-04-29",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2019-04-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2019-05-16",
+"ticker": "NVDA",
+"time": "20:22"
+},
+{
+"date": "2019-06-13",
+"ticker": "AVGO",
+"time": "20:23"
+},
+{
+"date": "2019-07-02",
+"ticker": "TSLA",
+"time": "20:22"
+},
+{
+"date": "2019-07-15",
+"ticker": "C",
+"time": "13:59"
+},
+{
+"date": "2019-07-16",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2019-07-16",
+"ticker": "GS",
+"time": "11:30"
+},
+{
+"date": "2019-07-16",
+"ticker": "WFC",
+"time": "11:59"
+},
+{
+"date": "2019-07-17",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2019-07-18",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2019-07-24",
+"ticker": "META",
+"time": "20:27"
+},
+{
+"date": "2019-07-24",
+"ticker": "TSLA",
+"time": "20:56"
+},
+{
+"date": "2019-07-25",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2019-07-25",
+"ticker": "AMZN",
+"time": "20:33"
+},
+{
+"date": "2019-07-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2019-08-02",
+"ticker": "XOM",
+"time": "11:28"
+},
+{
+"date": "2019-08-02",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2019-08-15",
+"ticker": "NVDA",
+"time": "20:27"
+},
+{
+"date": "2019-09-12",
+"ticker": "AVGO",
+"time": "20:25"
+},
+{
+"date": "2019-10-02",
+"ticker": "TSLA",
+"time": "21:26"
+},
+{
+"date": "2019-10-15",
+"ticker": "JPM",
+"time": "10:44"
+},
+{
+"date": "2019-10-15",
+"ticker": "WFC",
+"time": "11:57"
+},
+{
+"date": "2019-10-15",
+"ticker": "GS",
+"time": "12:05"
+},
+{
+"date": "2019-10-15",
+"ticker": "C",
+"time": "12:28"
+},
+{
+"date": "2019-10-16",
+"ticker": "BAC",
+"time": "10:56"
+},
+{
+"date": "2019-10-17",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2019-10-23",
+"ticker": "MSFT",
+"time": "20:06"
+},
+{
+"date": "2019-10-23",
+"ticker": "TSLA",
+"time": "21:25"
+},
+{
+"date": "2019-10-24",
+"ticker": "AMZN",
+"time": "23:53"
+},
+{
+"date": "2019-10-28",
+"ticker": "GOOGL",
+"time": "20:03"
+},
+{
+"date": "2019-10-30",
+"ticker": "META",
+"time": "20:13"
+},
+{
+"date": "2019-10-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2019-11-01",
+"ticker": "XOM",
+"time": "11:28"
+},
+{
+"date": "2019-11-01",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2019-11-14",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2019-12-12",
+"ticker": "AVGO",
+"time": "21:39"
+},
+{
+"date": "2020-01-03",
+"ticker": "TSLA",
+"time": "13:21"
+},
+{
+"date": "2020-01-14",
+"ticker": "JPM",
+"time": "11:46"
+},
+{
+"date": "2020-01-14",
+"ticker": "WFC",
+"time": "12:46"
+},
+{
+"date": "2020-01-14",
+"ticker": "C",
+"time": "13:35"
+},
+{
+"date": "2020-01-15",
+"ticker": "BAC",
+"time": "11:46"
+},
+{
+"date": "2020-01-15",
+"ticker": "GS",
+"time": "12:38"
+},
+{
+"date": "2020-01-16",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2020-01-28",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2020-01-29",
+"ticker": "MSFT",
+"time": "21:03"
+},
+{
+"date": "2020-01-29",
+"ticker": "META",
+"time": "21:10"
+},
+{
+"date": "2020-01-29",
+"ticker": "TSLA",
+"time": "22:12"
+},
+{
+"date": "2020-01-30",
+"ticker": "AMZN",
+"time": "21:46"
+},
+{
+"date": "2020-01-31",
+"ticker": "XOM",
+"time": "12:28"
+},
+{
+"date": "2020-01-31",
+"ticker": "CVX",
+"time": "14:00"
+},
+{
+"date": "2020-02-03",
+"ticker": "GOOGL",
+"time": "21:02"
+},
+{
+"date": "2020-02-13",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2020-03-12",
+"ticker": "AVGO",
+"time": "20:23"
+},
+{
+"date": "2020-04-02",
+"ticker": "TSLA",
+"time": "20:09"
+},
+{
+"date": "2020-04-14",
+"ticker": "JPM",
+"time": "10:43"
+},
+{
+"date": "2020-04-14",
+"ticker": "WFC",
+"time": "11:46"
+},
+{
+"date": "2020-04-15",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2020-04-15",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2020-04-15",
+"ticker": "C",
+"time": "12:28"
+},
+{
+"date": "2020-04-16",
+"ticker": "MS",
+"time": "11:16"
+},
+{
+"date": "2020-04-28",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2020-04-29",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2020-04-29",
+"ticker": "META",
+"time": "20:10"
+},
+{
+"date": "2020-04-29",
+"ticker": "TSLA",
+"time": "20:56"
+},
+{
+"date": "2020-04-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2020-04-30",
+"ticker": "AMZN",
+"time": "20:42"
+},
+{
+"date": "2020-05-01",
+"ticker": "XOM",
+"time": "11:33"
+},
+{
+"date": "2020-05-01",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2020-05-21",
+"ticker": "NVDA",
+"time": "20:22"
+},
+{
+"date": "2020-06-04",
+"ticker": "AVGO",
+"time": "20:29"
+},
+{
+"date": "2020-07-02",
+"ticker": "TSLA",
+"time": "12:01"
+},
+{
+"date": "2020-07-14",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2020-07-14",
+"ticker": "WFC",
+"time": "11:46"
+},
+{
+"date": "2020-07-14",
+"ticker": "C",
+"time": "13:37"
+},
+{
+"date": "2020-07-15",
+"ticker": "GS",
+"time": "11:33"
+},
+{
+"date": "2020-07-16",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2020-07-16",
+"ticker": "MS",
+"time": "11:15"
+},
+{
+"date": "2020-07-22",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2020-07-22",
+"ticker": "TSLA",
+"time": "20:54"
+},
+{
+"date": "2020-07-24",
+"ticker": "GS",
+"time": "11:04"
+},
+{
+"date": "2020-07-30",
+"ticker": "GOOGL",
+"time": "22:40"
+},
+{
+"date": "2020-07-30",
+"ticker": "AAPL",
+"time": "22:55"
+},
+{
+"date": "2020-07-30",
+"ticker": "AMZN",
+"time": "23:05"
+},
+{
+"date": "2020-07-30",
+"ticker": "META",
+"time": "23:18"
+},
+{
+"date": "2020-07-31",
+"ticker": "CVX",
+"time": "12:37"
+},
+{
+"date": "2020-07-31",
+"ticker": "XOM",
+"time": "12:39"
+},
+{
+"date": "2020-08-19",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2020-09-03",
+"ticker": "AVGO",
+"time": "20:17"
+},
+{
+"date": "2020-10-02",
+"ticker": "TSLA",
+"time": "12:00"
+},
+{
+"date": "2020-10-13",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2020-10-13",
+"ticker": "C",
+"time": "14:26"
+},
+{
+"date": "2020-10-14",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2020-10-14",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2020-10-14",
+"ticker": "WFC",
+"time": "11:45"
+},
+{
+"date": "2020-10-15",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2020-10-16",
+"ticker": "C",
+"time": "21:02"
+},
+{
+"date": "2020-10-21",
+"ticker": "TSLA",
+"time": "20:38"
+},
+{
+"date": "2020-10-22",
+"ticker": "GS",
+"time": "16:50"
+},
+{
+"date": "2020-10-27",
+"ticker": "MSFT",
+"time": "20:12"
+},
+{
+"date": "2020-10-29",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2020-10-29",
+"ticker": "META",
+"time": "20:07"
+},
+{
+"date": "2020-10-29",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2020-10-29",
+"ticker": "AMZN",
+"time": "20:42"
+},
+{
+"date": "2020-10-30",
+"ticker": "CVX",
+"time": "10:47"
+},
+{
+"date": "2020-10-30",
+"ticker": "XOM",
+"time": "11:28"
+},
+{
+"date": "2020-11-18",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2020-12-10",
+"ticker": "AVGO",
+"time": "21:19"
+},
+{
+"date": "2021-01-04",
+"ticker": "TSLA",
+"time": "11:05"
+},
+{
+"date": "2021-01-15",
+"ticker": "JPM",
+"time": "11:45"
+},
+{
+"date": "2021-01-15",
+"ticker": "WFC",
+"time": "12:45"
+},
+{
+"date": "2021-01-15",
+"ticker": "C",
+"time": "13:13"
+},
+{
+"date": "2021-01-19",
+"ticker": "BAC",
+"time": "11:45"
+},
+{
+"date": "2021-01-19",
+"ticker": "GS",
+"time": "12:30"
+},
+{
+"date": "2021-01-20",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2021-01-26",
+"ticker": "MSFT",
+"time": "21:04"
+},
+{
+"date": "2021-01-27",
+"ticker": "META",
+"time": "21:08"
+},
+{
+"date": "2021-01-27",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2021-01-27",
+"ticker": "TSLA",
+"time": "22:11"
+},
+{
+"date": "2021-01-29",
+"ticker": "CVX",
+"time": "12:32"
+},
+{
+"date": "2021-02-02",
+"ticker": "XOM",
+"time": "12:27"
+},
+{
+"date": "2021-02-02",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2021-02-02",
+"ticker": "AMZN",
+"time": "21:30"
+},
+{
+"date": "2021-02-24",
+"ticker": "NVDA",
+"time": "21:22"
+},
+{
+"date": "2021-03-04",
+"ticker": "AVGO",
+"time": "21:18"
+},
+{
+"date": "2021-04-02",
+"ticker": "TSLA",
+"time": "12:38"
+},
+{
+"date": "2021-04-14",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2021-04-14",
+"ticker": "GS",
+"time": "11:33"
+},
+{
+"date": "2021-04-14",
+"ticker": "WFC",
+"time": "11:45"
+},
+{
+"date": "2021-04-15",
+"ticker": "BAC",
+"time": "10:17"
+},
+{
+"date": "2021-04-16",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2021-04-26",
+"ticker": "TSLA",
+"time": "20:53"
+},
+{
+"date": "2021-04-27",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2021-04-27",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2021-04-28",
+"ticker": "META",
+"time": "20:09"
+},
+{
+"date": "2021-04-28",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2021-04-29",
+"ticker": "AMZN",
+"time": "20:31"
+},
+{
+"date": "2021-04-30",
+"ticker": "CVX",
+"time": "10:33"
+},
+{
+"date": "2021-04-30",
+"ticker": "XOM",
+"time": "11:28"
+},
+{
+"date": "2021-05-26",
+"ticker": "NVDA",
+"time": "20:20"
+},
+{
+"date": "2021-06-03",
+"ticker": "AVGO",
+"time": "20:19"
+},
+{
+"date": "2021-07-02",
+"ticker": "TSLA",
+"time": "12:32"
+},
+{
+"date": "2021-07-13",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2021-07-13",
+"ticker": "GS",
+"time": "11:37"
+},
+{
+"date": "2021-07-14",
+"ticker": "BAC",
+"time": "10:48"
+},
+{
+"date": "2021-07-14",
+"ticker": "WFC",
+"time": "11:45"
+},
+{
+"date": "2021-07-14",
+"ticker": "C",
+"time": "12:36"
+},
+{
+"date": "2021-07-15",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2021-07-26",
+"ticker": "TSLA",
+"time": "20:25"
+},
+{
+"date": "2021-07-27",
+"ticker": "AAPL",
+"time": "20:35"
+},
+{
+"date": "2021-07-27",
+"ticker": "GOOGL",
+"time": "20:36"
+},
+{
+"date": "2021-07-27",
+"ticker": "MSFT",
+"time": "20:41"
+},
+{
+"date": "2021-07-28",
+"ticker": "META",
+"time": "20:08"
+},
+{
+"date": "2021-07-29",
+"ticker": "AMZN",
+"time": "20:34"
+},
+{
+"date": "2021-07-30",
+"ticker": "CVX",
+"time": "10:02"
+},
+{
+"date": "2021-07-30",
+"ticker": "XOM",
+"time": "11:28"
+},
+{
+"date": "2021-08-18",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2021-09-02",
+"ticker": "AVGO",
+"time": "20:18"
+},
+{
+"date": "2021-10-04",
+"ticker": "TSLA",
+"time": "10:09"
+},
+{
+"date": "2021-10-13",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2021-10-14",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2021-10-14",
+"ticker": "WFC",
+"time": "10:46"
+},
+{
+"date": "2021-10-14",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2021-10-14",
+"ticker": "C",
+"time": "13:34"
+},
+{
+"date": "2021-10-15",
+"ticker": "GS",
+"time": "12:34"
+},
+{
+"date": "2021-10-20",
+"ticker": "TSLA",
+"time": "21:14"
+},
+{
+"date": "2021-10-25",
+"ticker": "META",
+"time": "20:08"
+},
+{
+"date": "2021-10-26",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2021-10-26",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2021-10-28",
+"ticker": "AMZN",
+"time": "20:07"
+},
+{
+"date": "2021-10-28",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2021-10-29",
+"ticker": "CVX",
+"time": "10:02"
+},
+{
+"date": "2021-10-29",
+"ticker": "XOM",
+"time": "11:30"
+},
+{
+"date": "2021-11-17",
+"ticker": "NVDA",
+"time": "21:20"
+},
+{
+"date": "2021-12-09",
+"ticker": "AVGO",
+"time": "21:26"
+},
+{
+"date": "2022-01-03",
+"ticker": "TSLA",
+"time": "11:06"
+},
+{
+"date": "2022-01-14",
+"ticker": "JPM",
+"time": "11:45"
+},
+{
+"date": "2022-01-14",
+"ticker": "WFC",
+"time": "11:46"
+},
+{
+"date": "2022-01-14",
+"ticker": "C",
+"time": "15:06"
+},
+{
+"date": "2022-01-18",
+"ticker": "GS",
+"time": "12:34"
+},
+{
+"date": "2022-01-19",
+"ticker": "BAC",
+"time": "11:47"
+},
+{
+"date": "2022-01-19",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2022-01-25",
+"ticker": "MSFT",
+"time": "21:03"
+},
+{
+"date": "2022-01-26",
+"ticker": "TSLA",
+"time": "21:26"
+},
+{
+"date": "2022-01-27",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2022-01-28",
+"ticker": "CVX",
+"time": "11:47"
+},
+{
+"date": "2022-02-01",
+"ticker": "XOM",
+"time": "12:25"
+},
+{
+"date": "2022-02-01",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2022-02-02",
+"ticker": "META",
+"time": "21:08"
+},
+{
+"date": "2022-02-03",
+"ticker": "AMZN",
+"time": "21:11"
+},
+{
+"date": "2022-02-16",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2022-03-03",
+"ticker": "AVGO",
+"time": "21:18"
+},
+{
+"date": "2022-04-04",
+"ticker": "TSLA",
+"time": "10:07"
+},
+{
+"date": "2022-04-13",
+"ticker": "JPM",
+"time": "10:46"
+},
+{
+"date": "2022-04-14",
+"ticker": "WFC",
+"time": "10:46"
+},
+{
+"date": "2022-04-14",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2022-04-14",
+"ticker": "GS",
+"time": "11:50"
+},
+{
+"date": "2022-04-14",
+"ticker": "C",
+"time": "13:08"
+},
+{
+"date": "2022-04-18",
+"ticker": "BAC",
+"time": "10:47"
+},
+{
+"date": "2022-04-20",
+"ticker": "TSLA",
+"time": "20:12"
+},
+{
+"date": "2022-04-26",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2022-04-26",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2022-04-27",
+"ticker": "META",
+"time": "20:07"
+},
+{
+"date": "2022-04-28",
+"ticker": "AMZN",
+"time": "20:27"
+},
+{
+"date": "2022-04-28",
+"ticker": "AAPL",
+"time": "20:32"
+},
+{
+"date": "2022-04-29",
+"ticker": "XOM",
+"time": "10:02"
+},
+{
+"date": "2022-04-29",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2022-05-25",
+"ticker": "NVDA",
+"time": "20:22"
+},
+{
+"date": "2022-05-26",
+"ticker": "AVGO",
+"time": "11:28"
+},
+{
+"date": "2022-07-05",
+"ticker": "TSLA",
+"time": "10:16"
+},
+{
+"date": "2022-07-14",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2022-07-14",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2022-07-15",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2022-07-15",
+"ticker": "C",
+"time": "13:01"
+},
+{
+"date": "2022-07-18",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2022-07-18",
+"ticker": "GS",
+"time": "11:31"
+},
+{
+"date": "2022-07-20",
+"ticker": "TSLA",
+"time": "20:43"
+},
+{
+"date": "2022-07-26",
+"ticker": "GOOGL",
+"time": "20:02"
+},
+{
+"date": "2022-07-26",
+"ticker": "MSFT",
+"time": "20:02"
+},
+{
+"date": "2022-07-27",
+"ticker": "META",
+"time": "20:07"
+},
+{
+"date": "2022-07-28",
+"ticker": "AMZN",
+"time": "20:09"
+},
+{
+"date": "2022-07-28",
+"ticker": "AAPL",
+"time": "20:31"
+},
+{
+"date": "2022-07-29",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2022-07-29",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2022-08-08",
+"ticker": "NVDA",
+"time": "13:16"
+},
+{
+"date": "2022-08-24",
+"ticker": "NVDA",
+"time": "20:24"
+},
+{
+"date": "2022-09-01",
+"ticker": "AVGO",
+"time": "20:26"
+},
+{
+"date": "2022-10-03",
+"ticker": "TSLA",
+"time": "10:05"
+},
+{
+"date": "2022-10-14",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2022-10-14",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2022-10-14",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2022-10-14",
+"ticker": "C",
+"time": "12:29"
+},
+{
+"date": "2022-10-17",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2022-10-18",
+"ticker": "GS",
+"time": "11:29"
+},
+{
+"date": "2022-10-19",
+"ticker": "TSLA",
+"time": "21:15"
+},
+{
+"date": "2022-10-25",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2022-10-25",
+"ticker": "MSFT",
+"time": "20:02"
+},
+{
+"date": "2022-10-26",
+"ticker": "META",
+"time": "20:19"
+},
+{
+"date": "2022-10-27",
+"ticker": "AMZN",
+"time": "20:09"
+},
+{
+"date": "2022-10-27",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2022-10-28",
+"ticker": "CVX",
+"time": "10:19"
+},
+{
+"date": "2022-10-28",
+"ticker": "XOM",
+"time": "10:32"
+},
+{
+"date": "2022-11-16",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2022-12-08",
+"ticker": "AVGO",
+"time": "21:21"
+},
+{
+"date": "2023-01-03",
+"ticker": "TSLA",
+"time": "11:08"
+},
+{
+"date": "2023-01-13",
+"ticker": "JPM",
+"time": "11:45"
+},
+{
+"date": "2023-01-13",
+"ticker": "WFC",
+"time": "11:45"
+},
+{
+"date": "2023-01-13",
+"ticker": "BAC",
+"time": "11:46"
+},
+{
+"date": "2023-01-13",
+"ticker": "C",
+"time": "14:55"
+},
+{
+"date": "2023-01-17",
+"ticker": "GS",
+"time": "12:25"
+},
+{
+"date": "2023-01-17",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2023-01-24",
+"ticker": "MSFT",
+"time": "21:28"
+},
+{
+"date": "2023-01-25",
+"ticker": "TSLA",
+"time": "21:41"
+},
+{
+"date": "2023-01-27",
+"ticker": "CVX",
+"time": "11:48"
+},
+{
+"date": "2023-01-31",
+"ticker": "XOM",
+"time": "11:32"
+},
+{
+"date": "2023-02-01",
+"ticker": "META",
+"time": "21:22"
+},
+{
+"date": "2023-02-02",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2023-02-02",
+"ticker": "AMZN",
+"time": "21:08"
+},
+{
+"date": "2023-02-02",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2023-02-22",
+"ticker": "NVDA",
+"time": "21:52"
+},
+{
+"date": "2023-03-02",
+"ticker": "AVGO",
+"time": "21:16"
+},
+{
+"date": "2023-04-03",
+"ticker": "TSLA",
+"time": "11:02"
+},
+{
+"date": "2023-04-14",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2023-04-14",
+"ticker": "JPM",
+"time": "10:48"
+},
+{
+"date": "2023-04-14",
+"ticker": "C",
+"time": "13:30"
+},
+{
+"date": "2023-04-18",
+"ticker": "BAC",
+"time": "10:47"
+},
+{
+"date": "2023-04-18",
+"ticker": "GS",
+"time": "11:30"
+},
+{
+"date": "2023-04-19",
+"ticker": "MS",
+"time": "11:31"
+},
+{
+"date": "2023-04-19",
+"ticker": "TSLA",
+"time": "21:25"
+},
+{
+"date": "2023-04-20",
+"ticker": "GOOGL",
+"time": "20:24"
+},
+{
+"date": "2023-04-25",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2023-04-25",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2023-04-26",
+"ticker": "META",
+"time": "20:18"
+},
+{
+"date": "2023-04-27",
+"ticker": "AMZN",
+"time": "20:10"
+},
+{
+"date": "2023-04-28",
+"ticker": "CVX",
+"time": "10:17"
+},
+{
+"date": "2023-04-28",
+"ticker": "XOM",
+"time": "10:32"
+},
+{
+"date": "2023-05-04",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2023-05-24",
+"ticker": "NVDA",
+"time": "20:22"
+},
+{
+"date": "2023-06-01",
+"ticker": "AVGO",
+"time": "20:17"
+},
+{
+"date": "2023-07-03",
+"ticker": "TSLA",
+"time": "10:05"
+},
+{
+"date": "2023-07-14",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2023-07-14",
+"ticker": "JPM",
+"time": "10:46"
+},
+{
+"date": "2023-07-14",
+"ticker": "C",
+"time": "13:25"
+},
+{
+"date": "2023-07-18",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2023-07-18",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2023-07-19",
+"ticker": "GS",
+"time": "11:33"
+},
+{
+"date": "2023-07-19",
+"ticker": "TSLA",
+"time": "20:46"
+},
+{
+"date": "2023-07-24",
+"ticker": "CVX",
+"time": "10:01"
+},
+{
+"date": "2023-07-25",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2023-07-25",
+"ticker": "MSFT",
+"time": "20:02"
+},
+{
+"date": "2023-07-26",
+"ticker": "META",
+"time": "20:06"
+},
+{
+"date": "2023-07-28",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2023-07-28",
+"ticker": "XOM",
+"time": "10:32"
+},
+{
+"date": "2023-08-03",
+"ticker": "AMZN",
+"time": "20:09"
+},
+{
+"date": "2023-08-03",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2023-08-23",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2023-08-31",
+"ticker": "AVGO",
+"time": "21:18"
+},
+{
+"date": "2023-10-02",
+"ticker": "TSLA",
+"time": "13:05"
+},
+{
+"date": "2023-10-13",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2023-10-13",
+"ticker": "JPM",
+"time": "10:47"
+},
+{
+"date": "2023-10-13",
+"ticker": "C",
+"time": "12:40"
+},
+{
+"date": "2023-10-17",
+"ticker": "BAC",
+"time": "10:48"
+},
+{
+"date": "2023-10-17",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2023-10-18",
+"ticker": "MS",
+"time": "11:30"
+},
+{
+"date": "2023-10-18",
+"ticker": "TSLA",
+"time": "20:15"
+},
+{
+"date": "2023-10-24",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2023-10-24",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2023-10-25",
+"ticker": "META",
+"time": "20:20"
+},
+{
+"date": "2023-10-26",
+"ticker": "AMZN",
+"time": "20:14"
+},
+{
+"date": "2023-10-27",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2023-10-27",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2023-11-02",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2023-11-21",
+"ticker": "NVDA",
+"time": "21:22"
+},
+{
+"date": "2023-12-07",
+"ticker": "AVGO",
+"time": "21:18"
+},
+{
+"date": "2024-01-02",
+"ticker": "CVX",
+"time": "13:00"
+},
+{
+"date": "2024-01-02",
+"ticker": "TSLA",
+"time": "21:29"
+},
+{
+"date": "2024-01-08",
+"ticker": "BAC",
+"time": "13:30"
+},
+{
+"date": "2024-01-10",
+"ticker": "C",
+"time": "21:23"
+},
+{
+"date": "2024-01-12",
+"ticker": "BAC",
+"time": "11:45"
+},
+{
+"date": "2024-01-12",
+"ticker": "WFC",
+"time": "11:45"
+},
+{
+"date": "2024-01-12",
+"ticker": "JPM",
+"time": "11:47"
+},
+{
+"date": "2024-01-12",
+"ticker": "C",
+"time": "15:52"
+},
+{
+"date": "2024-01-16",
+"ticker": "GS",
+"time": "12:34"
+},
+{
+"date": "2024-01-16",
+"ticker": "MS",
+"time": "13:15"
+},
+{
+"date": "2024-01-24",
+"ticker": "TSLA",
+"time": "22:24"
+},
+{
+"date": "2024-01-30",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2024-01-30",
+"ticker": "MSFT",
+"time": "21:03"
+},
+{
+"date": "2024-02-01",
+"ticker": "AMZN",
+"time": "21:06"
+},
+{
+"date": "2024-02-01",
+"ticker": "META",
+"time": "21:10"
+},
+{
+"date": "2024-02-01",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2024-02-02",
+"ticker": "CVX",
+"time": "11:17"
+},
+{
+"date": "2024-02-02",
+"ticker": "XOM",
+"time": "11:31"
+},
+{
+"date": "2024-02-21",
+"ticker": "NVDA",
+"time": "21:22"
+},
+{
+"date": "2024-03-07",
+"ticker": "AVGO",
+"time": "21:18"
+},
+{
+"date": "2024-04-02",
+"ticker": "TSLA",
+"time": "20:47"
+},
+{
+"date": "2024-04-12",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2024-04-12",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2024-04-12",
+"ticker": "C",
+"time": "14:15"
+},
+{
+"date": "2024-04-15",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2024-04-16",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2024-04-16",
+"ticker": "MS",
+"time": "11:35"
+},
+{
+"date": "2024-04-23",
+"ticker": "TSLA",
+"time": "20:09"
+},
+{
+"date": "2024-04-24",
+"ticker": "META",
+"time": "20:07"
+},
+{
+"date": "2024-04-25",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2024-04-25",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2024-04-26",
+"ticker": "CVX",
+"time": "10:15"
+},
+{
+"date": "2024-04-26",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2024-04-30",
+"ticker": "AMZN",
+"time": "20:10"
+},
+{
+"date": "2024-05-02",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2024-05-22",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2024-06-12",
+"ticker": "AVGO",
+"time": "20:19"
+},
+{
+"date": "2024-07-02",
+"ticker": "TSLA",
+"time": "13:24"
+},
+{
+"date": "2024-07-12",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2024-07-12",
+"ticker": "JPM",
+"time": "10:46"
+},
+{
+"date": "2024-07-15",
+"ticker": "GS",
+"time": "11:38"
+},
+{
+"date": "2024-07-16",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2024-07-16",
+"ticker": "MS",
+"time": "11:36"
+},
+{
+"date": "2024-07-23",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2024-07-23",
+"ticker": "TSLA",
+"time": "20:32"
+},
+{
+"date": "2024-07-30",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2024-07-31",
+"ticker": "META",
+"time": "20:11"
+},
+{
+"date": "2024-08-01",
+"ticker": "AMZN",
+"time": "20:06"
+},
+{
+"date": "2024-08-01",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2024-08-02",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2024-08-02",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2024-08-28",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2024-09-05",
+"ticker": "AVGO",
+"time": "20:21"
+},
+{
+"date": "2024-10-02",
+"ticker": "TSLA",
+"time": "13:06"
+},
+{
+"date": "2024-10-11",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2024-10-11",
+"ticker": "JPM",
+"time": "10:46"
+},
+{
+"date": "2024-10-15",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2024-10-15",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2024-10-15",
+"ticker": "C",
+"time": "14:13"
+},
+{
+"date": "2024-10-16",
+"ticker": "MS",
+"time": "11:28"
+},
+{
+"date": "2024-10-23",
+"ticker": "TSLA",
+"time": "20:09"
+},
+{
+"date": "2024-10-29",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2024-10-30",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2024-10-30",
+"ticker": "META",
+"time": "20:08"
+},
+{
+"date": "2024-10-31",
+"ticker": "AMZN",
+"time": "20:13"
+},
+{
+"date": "2024-10-31",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2024-11-01",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2024-11-01",
+"ticker": "XOM",
+"time": "10:32"
+},
+{
+"date": "2024-11-20",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2024-12-12",
+"ticker": "AVGO",
+"time": "21:23"
+},
+{
+"date": "2025-01-02",
+"ticker": "TSLA",
+"time": "14:06"
+},
+{
+"date": "2025-01-15",
+"ticker": "WFC",
+"time": "11:45"
+},
+{
+"date": "2025-01-15",
+"ticker": "JPM",
+"time": "11:46"
+},
+{
+"date": "2025-01-15",
+"ticker": "GS",
+"time": "12:39"
+},
+{
+"date": "2025-01-15",
+"ticker": "C",
+"time": "15:11"
+},
+{
+"date": "2025-01-16",
+"ticker": "BAC",
+"time": "11:44"
+},
+{
+"date": "2025-01-16",
+"ticker": "MS",
+"time": "13:59"
+},
+{
+"date": "2025-01-29",
+"ticker": "MSFT",
+"time": "21:08"
+},
+{
+"date": "2025-01-29",
+"ticker": "TSLA",
+"time": "21:09"
+},
+{
+"date": "2025-01-29",
+"ticker": "META",
+"time": "21:47"
+},
+{
+"date": "2025-01-30",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2025-01-31",
+"ticker": "CVX",
+"time": "11:16"
+},
+{
+"date": "2025-01-31",
+"ticker": "XOM",
+"time": "11:31"
+},
+{
+"date": "2025-02-04",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2025-02-06",
+"ticker": "AMZN",
+"time": "21:09"
+},
+{
+"date": "2025-02-26",
+"ticker": "NVDA",
+"time": "21:21"
+},
+{
+"date": "2025-03-06",
+"ticker": "AVGO",
+"time": "21:19"
+},
+{
+"date": "2025-04-02",
+"ticker": "TSLA",
+"time": "13:05"
+},
+{
+"date": "2025-04-11",
+"ticker": "JPM",
+"time": "10:45"
+},
+{
+"date": "2025-04-11",
+"ticker": "WFC",
+"time": "10:45"
+},
+{
+"date": "2025-04-11",
+"ticker": "MS",
+"time": "11:45"
+},
+{
+"date": "2025-04-14",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2025-04-15",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2025-04-15",
+"ticker": "C",
+"time": "14:10"
+},
+{
+"date": "2025-04-22",
+"ticker": "TSLA",
+"time": "20:10"
+},
+{
+"date": "2025-04-24",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2025-04-30",
+"ticker": "MSFT",
+"time": "20:06"
+},
+{
+"date": "2025-04-30",
+"ticker": "META",
+"time": "20:16"
+},
+{
+"date": "2025-05-01",
+"ticker": "AMZN",
+"time": "20:15"
+},
+{
+"date": "2025-05-01",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2025-05-02",
+"ticker": "CVX",
+"time": "10:26"
+},
+{
+"date": "2025-05-02",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2025-05-28",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2025-06-05",
+"ticker": "AVGO",
+"time": "20:27"
+},
+{
+"date": "2025-07-02",
+"ticker": "TSLA",
+"time": "13:05"
+},
+{
+"date": "2025-07-15",
+"ticker": "JPM",
+"time": "10:30"
+},
+{
+"date": "2025-07-15",
+"ticker": "WFC",
+"time": "10:44"
+},
+{
+"date": "2025-07-15",
+"ticker": "C",
+"time": "14:22"
+},
+{
+"date": "2025-07-16",
+"ticker": "BAC",
+"time": "10:46"
+},
+{
+"date": "2025-07-16",
+"ticker": "GS",
+"time": "11:35"
+},
+{
+"date": "2025-07-16",
+"ticker": "MS",
+"time": "11:59"
+},
+{
+"date": "2025-07-23",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2025-07-23",
+"ticker": "TSLA",
+"time": "20:14"
+},
+{
+"date": "2025-07-30",
+"ticker": "MSFT",
+"time": "20:08"
+},
+{
+"date": "2025-07-30",
+"ticker": "META",
+"time": "20:13"
+},
+{
+"date": "2025-07-31",
+"ticker": "AMZN",
+"time": "20:13"
+},
+{
+"date": "2025-07-31",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2025-08-01",
+"ticker": "CVX",
+"time": "10:17"
+},
+{
+"date": "2025-08-01",
+"ticker": "XOM",
+"time": "10:32"
+},
+{
+"date": "2025-08-27",
+"ticker": "NVDA",
+"time": "20:22"
+},
+{
+"date": "2025-09-04",
+"ticker": "AVGO",
+"time": "20:19"
+},
+{
+"date": "2025-10-02",
+"ticker": "TSLA",
+"time": "13:04"
+},
+{
+"date": "2025-10-14",
+"ticker": "WFC",
+"time": "10:28"
+},
+{
+"date": "2025-10-14",
+"ticker": "JPM",
+"time": "10:30"
+},
+{
+"date": "2025-10-14",
+"ticker": "GS",
+"time": "11:37"
+},
+{
+"date": "2025-10-14",
+"ticker": "C",
+"time": "14:08"
+},
+{
+"date": "2025-10-15",
+"ticker": "BAC",
+"time": "10:50"
+},
+{
+"date": "2025-10-15",
+"ticker": "MS",
+"time": "11:48"
+},
+{
+"date": "2025-10-22",
+"ticker": "TSLA",
+"time": "20:06"
+},
+{
+"date": "2025-10-29",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2025-10-29",
+"ticker": "MSFT",
+"time": "20:07"
+},
+{
+"date": "2025-10-29",
+"ticker": "META",
+"time": "20:08"
+},
+{
+"date": "2025-10-30",
+"ticker": "AMZN",
+"time": "20:13"
+},
+{
+"date": "2025-10-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2025-10-31",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2025-10-31",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2025-11-19",
+"ticker": "NVDA",
+"time": "21:20"
+},
+{
+"date": "2025-12-11",
+"ticker": "AVGO",
+"time": "21:17"
+},
+{
+"date": "2026-01-02",
+"ticker": "TSLA",
+"time": "14:20"
+},
+{
+"date": "2026-01-08",
+"ticker": "GS",
+"time": "21:15"
+},
+{
+"date": "2026-01-13",
+"ticker": "JPM",
+"time": "11:41"
+},
+{
+"date": "2026-01-14",
+"ticker": "WFC",
+"time": "11:28"
+},
+{
+"date": "2026-01-14",
+"ticker": "BAC",
+"time": "11:45"
+},
+{
+"date": "2026-01-14",
+"ticker": "C",
+"time": "15:21"
+},
+{
+"date": "2026-01-15",
+"ticker": "GS",
+"time": "12:42"
+},
+{
+"date": "2026-01-15",
+"ticker": "MS",
+"time": "13:33"
+},
+{
+"date": "2026-01-28",
+"ticker": "META",
+"time": "21:04"
+},
+{
+"date": "2026-01-28",
+"ticker": "MSFT",
+"time": "21:04"
+},
+{
+"date": "2026-01-28",
+"ticker": "TSLA",
+"time": "21:11"
+},
+{
+"date": "2026-01-29",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2026-01-30",
+"ticker": "CVX",
+"time": "11:16"
+},
+{
+"date": "2026-01-30",
+"ticker": "XOM",
+"time": "11:31"
+},
+{
+"date": "2026-02-04",
+"ticker": "GOOGL",
+"time": "21:01"
+},
+{
+"date": "2026-02-05",
+"ticker": "AMZN",
+"time": "21:25"
+},
+{
+"date": "2026-02-25",
+"ticker": "NVDA",
+"time": "21:31"
+},
+{
+"date": "2026-03-04",
+"ticker": "AVGO",
+"time": "21:16"
+},
+{
+"date": "2026-04-02",
+"ticker": "TSLA",
+"time": "13:07"
+},
+{
+"date": "2026-04-09",
+"ticker": "CVX",
+"time": "11:00"
+},
+{
+"date": "2026-04-13",
+"ticker": "GS",
+"time": "11:40"
+},
+{
+"date": "2026-04-14",
+"ticker": "WFC",
+"time": "10:28"
+},
+{
+"date": "2026-04-14",
+"ticker": "JPM",
+"time": "10:32"
+},
+{
+"date": "2026-04-14",
+"ticker": "C",
+"time": "13:42"
+},
+{
+"date": "2026-04-15",
+"ticker": "BAC",
+"time": "10:44"
+},
+{
+"date": "2026-04-15",
+"ticker": "MS",
+"time": "11:57"
+},
+{
+"date": "2026-04-22",
+"ticker": "TSLA",
+"time": "20:10"
+},
+{
+"date": "2026-04-29",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2026-04-29",
+"ticker": "MSFT",
+"time": "20:03"
+},
+{
+"date": "2026-04-29",
+"ticker": "META",
+"time": "20:05"
+},
+{
+"date": "2026-04-29",
+"ticker": "AMZN",
+"time": "20:18"
+},
+{
+"date": "2026-04-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2026-05-01",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2026-05-01",
+"ticker": "XOM",
+"time": "10:31"
+},
+{
+"date": "2026-05-20",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2026-06-03",
+"ticker": "AVGO",
+"time": "20:21"
+},
+{
+"date": "2026-07-02",
+"ticker": "TSLA",
+"time": "13:01"
+},
+{
+"date": "2026-07-14",
+"ticker": "WFC",
+"time": "10:28"
+},
+{
+"date": "2026-07-14",
+"ticker": "JPM",
+"time": "10:30"
+},
+{
+"date": "2026-07-14",
+"ticker": "BAC",
+"time": "10:45"
+},
+{
+"date": "2026-07-14",
+"ticker": "GS",
+"time": "11:30"
+},
+{
+"date": "2026-07-14",
+"ticker": "C",
+"time": "13:39"
+},
+{
+"date": "2026-07-15",
+"ticker": "MS",
+"time": "11:50"
+},
+{
+"date": "2026-07-22",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2026-07-22",
+"ticker": "TSLA",
+"time": "20:35"
+},
+{
+"date": "2026-07-29",
+"ticker": "META",
+"time": "20:03"
+},
+{
+"date": "2026-07-29",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2026-07-30",
+"ticker": "AMZN",
+"time": "20:06"
+},
+{
+"date": "2026-07-30",
+"ticker": "AAPL",
+"time": "20:30"
+},
+{
+"date": "2026-07-31",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2026-08-26",
+"ticker": "NVDA",
+"time": "20:21"
+},
+{
+"date": "2026-09-02",
+"ticker": "AVGO",
+"time": "20:26"
+},
+{
+"date": "2026-10-02",
+"ticker": "TSLA",
+"time": "13:04"
+},
+{
+"date": "2026-10-13",
+"ticker": "WFC",
+"time": "10:28"
+},
+{
+"date": "2026-10-13",
+"ticker": "JPM",
+"time": "10:30"
+},
+{
+"date": "2026-10-13",
+"ticker": "GS",
+"time": "11:32"
+},
+{
+"date": "2026-10-13",
+"ticker": "C",
+"time": "14:09"
+},
+{
+"date": "2026-10-14",
+"ticker": "BAC",
+"time": "10:44"
+},
+{
+"date": "2026-10-14",
+"ticker": "MS",
+"time": "11:39"
+},
+{
+"date": "2026-10-21",
+"ticker": "META",
+"time": "20:03"
+},
+{
+"date": "2026-10-21",
+"ticker": "TSLA",
+"time": "20:41"
+},
+{
+"date": "2026-10-28",
+"ticker": "GOOGL",
+"time": "20:01"
+},
+{
+"date": "2026-10-28",
+"ticker": "MSFT",
+"time": "20:04"
+},
+{
+"date": "2026-10-29",
+"ticker": "AMZN",
+"time": "20:05"
+},
+{
+"date": "2026-10-30",
+"ticker": "CVX",
+"time": "10:16"
+},
+{
+"date": "2026-11-02",
+"ticker": "AAPL",
+"time": "21:30"
+},
+{
+"date": "2026-11-17",
+"ticker": "NVDA",
+"time": "21:20"
+},
+{
+"date": "2026-12-09",
+"ticker": "AVGO",
+"time": "21:17"
+}
+],
+"names": {
+"AAPL": "Apple Inc.",
+"AMZN": "AMAZON COM INC",
+"AVGO": "Broadcom Inc.",
+"BAC": "BANK OF AMERICA CORP /DE/",
+"C": "CITIGROUP INC",
+"CVX": "CHEVRON CORP",
+"GOOGL": "Alphabet Inc.",
+"GS": "GOLDMAN SACHS GROUP INC",
+"JPM": "JPMORGAN CHASE & CO",
+"META": "Meta Platforms, Inc.",
+"MS": "MORGAN STANLEY",
+"MSFT": "MICROSOFT CORP",
+"NVDA": "NVIDIA CORP",
+"TSLA": "Tesla, Inc.",
+"WFC": "WELLS FARGO & COMPANY/MN",
+"XOM": "EXXON MOBIL CORP"
+},
+"source": "SEC EDGAR submissions, 8-K item 2.02"
+}
