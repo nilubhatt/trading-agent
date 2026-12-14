@@ -1,12 +1,8 @@
 {
  "step": "finished",
  "result": {
-  "status": "written",
-  "markdown": "knowledge-base/test-results/history-2026-12-14.md",
-  "json": "knowledge-base/test-results/history-2026-12-14.json",
-  "invariants": 22,
-  "replay": "20/20",
-  "net": -9318.3
+  "status": "already written",
+  "json": "knowledge-base/test-results/history-2026-12-14.json"
  },
- "at": "2026-12-14T08:51:57+00:00"
+ "at": "2026-12-14T11:40:35+00:00"
 }
