@@ -69,6 +69,12 @@ def run_one(days, hyp, skip_macro: bool) -> list[dict]:
         sig = hyp.fn(d)
         if not sig:
             continue
+        if isinstance(sig, list):  # several trades with their own prices: one result for the day
+            g = sum(sd * (pb - pa) / pa * 1e4 for sd, _, _, pa, pb in sig)
+            cost = sum(d.cost_bps(pa) for _, _, _, pa, _ in sig)
+            rows.append({"day": d.day, "side": sig[0][0], "gross": g, "cost": cost, "entry": hhmm(sig[0][1]),
+                         "trades": len(sig)})
+            continue
         side, a, b = sig
         pa, pb = d.open_at(a), d.open_at(b)
         if not pa or not pb:
@@ -78,10 +84,10 @@ def run_one(days, hyp, skip_macro: bool) -> list[dict]:
     return rows
 
 
-def judge(rows: list[dict]) -> dict:
+def judge(rows: list[dict], fixed_dir: bool = False) -> dict:
     g = [r["gross"] for r in rows]
     s = _stats(g)
-    direction = 1 if s["mean"] >= 0 else -1
+    direction = 1 if (fixed_dir or s["mean"] >= 0) else -1
     cost = sum(r["cost"] for r in rows) / len(rows) if rows else 0.0
     h1 = _stats([r["gross"] for r in rows if r["day"] <= FIRST_HALF_END])
     h2 = _stats([r["gross"] for r in rows if r["day"] > FIRST_HALF_END])
@@ -92,7 +98,7 @@ def judge(rows: list[dict]) -> dict:
     counted = [y for y, v in years.items() if len(v) >= 10]
     agree = sum(1 for y in counted if ymeans[y] * direction > 0)
     return {"n": s["n"], "mean_gross_bps": round(s["mean"], 3), "t": round(s["t"], 3), "p": p_value(s["t"]),
-            "cost_bps": round(cost, 3), "net_bps": round(abs(s["mean"]) - cost, 3),
+            "cost_bps": round(cost, 3), "net_bps": round(direction * s["mean"] - cost, 3),
             "direction": "follow" if direction > 0 else "fade",
             "long_share": round(sum(1 for r in rows if r["side"] * direction > 0) / len(rows), 3) if rows else None,
             "half1": {"n": h1["n"], "mean": round(h1["mean"], 3), "t": round(h1["t"], 3)},
@@ -123,7 +129,10 @@ def read_trials(files) -> list[dict]:
     return [json.loads(x) for x in (text or "").splitlines() if x.strip()]
 
 
-def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None = None, log=print) -> dict:
+def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None = None, log=print,
+         only: str | None = None) -> dict:
+    """``only``: comma-separated id prefixes (e.g. "B" for the Brooks rules). Tests not run here
+    still count in the luck check from the trial log."""
     run_id = run_id or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%MZ")
     by_sym = build_days(bars)
     all_days = sorted({d.day for v in by_sym.values() for d in v})
@@ -134,12 +143,15 @@ def scan(bars, files=None, symbols: list[str] | None = None, run_id: str | None 
             d.tags = tags.get(d.day, {})
     symbols = symbols or sorted(by_sym)
     results = []
+    prefixes = tuple(only.split(",")) if only else None
     for vid, h, skip in hy.variants():
+        if prefixes and not vid.startswith(prefixes):
+            continue
         for sym in symbols:
             rows = run_one(by_sym.get(sym, []), h, skip)
             if not rows:
                 continue
-            j = judge(rows)
+            j = judge(rows, h.fixed_dir)
             results.append({"key": f"{vid}|{sym}", "variant": vid, "hypothesis": h.id, "symbol": sym,
                             "skip_macro": skip, "words": h.words, "source": h.source, **j})
         log(f"{vid} done")
@@ -189,7 +201,8 @@ def report(res: dict) -> str:
          f"Design years only: {res['design_years']}. The vault (2025 onward) was not read.",
          f"Tests in this run: {res['tests_this_run']}; tests counted for the luck check: {res['tests_counted']}.",
          "Returns are per trade in basis points, no stops, entered at the open of the bar after the "
-         "signal and closed at 15:55 unless the rule says otherwise; spread is taken off.", ""]
+         "signal and closed at 15:55 unless the rule says otherwise; spread is taken off. Brooks full-form "
+         "tests (ids with f_) use his stop entry, stop and 2x target, and count each day's trades as one result.", ""]
     L += ["## Verdict", ""]
     if cands:
         L.append(f"{len(cands)} test(s) met every rule and go on to become strategies for the lab ladder:")
@@ -227,7 +240,8 @@ def report(res: dict) -> str:
         if r["hypothesis"] in seen:
             continue
         seen.add(r["hypothesis"])
-        L.append(f"- **{r['hypothesis']}**: {r['words']} ({r['source']}). Also run with FOMC, CPI and jobs days skipped (-nomacro).")
+        extra = " Also run with FOMC, CPI and jobs days skipped (-nomacro)." if not r["hypothesis"].startswith("B") else ""
+        L.append(f"- **{r['hypothesis']}**: {r['words']} ({r['source']}).{extra}")
     L.append("")
     L += ["## Event tags available", ""]
     for k, v in res["event_sources"].items():

@@ -278,11 +278,11 @@ def cmd_research(a) -> int:
                     _json.dumps(res, indent=0, default=str), "Event footprints")
         print(cs.report(res, stamp))
         return 0
-    res = rs.scan(bars, files, syms)
+    res = rs.scan(bars, files, syms, only=a.rules or None)
     stamp = res["run"][:10]
-    files.write(f"knowledge-base/research/patterns/scan-{stamp}.md", rs.report(res), "Pattern scan")
-    files.write(f"knowledge-base/research/patterns/scan-{stamp}.json", _json.dumps(res, indent=0, default=str),
-                "Pattern scan")
+    base = f"knowledge-base/research/patterns/scan-{a.name + '-' if a.name else ''}{stamp}"
+    files.write(base + ".md", rs.report(res), "Pattern scan")
+    files.write(base + ".json", _json.dumps(res, indent=0, default=str), "Pattern scan")
     rs.log_trials(files, res)
     print(f"{sum(1 for r in res['results'] if r['candidate'])} candidates of {res['tests_this_run']} tests")
     return 0
@@ -419,6 +419,8 @@ def main(argv=None) -> int:
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
     rs_.add_argument("action", choices=["events", "scan", "cases"])
+    rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
+    rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
     rs_.add_argument("--root", default=str(REPO))
     rs_.add_argument("--only", help="events: comma-separated sources (bls-releases, earnings-8k, insider-purchases, fomc-check)")
     rs_.add_argument("--symbols", help="scan: comma-separated ETFs (default all eight)")

@@ -15,6 +15,14 @@ on:
         type: choice
         options: [both, events, scan, cases]
         default: both
+      rules:
+        description: "Scan only rule ids starting with these prefixes (e.g. B for the Brooks rules); empty = all"
+        type: string
+        default: ""
+      name:
+        description: "Results file name part (e.g. brooks)"
+        type: string
+        default: ""
 
 permissions:
   id-token: write   # OIDC token for AWS (history download)
@@ -83,7 +91,10 @@ jobs:
           ls history/5min/*/ | head -90
       - name: Scan
         if: inputs.action != 'cases'
-        run: PYTHONPATH=src python -u -m trading_agent research scan --root .
+        env:
+          RULES: ${{ inputs.rules }}
+          RNAME: ${{ inputs.name }}
+        run: PYTHONPATH=src python -u -m trading_agent research scan --root . --rules "$RULES" --name "$RNAME"
       - name: Big news events, footprints before the news
         if: inputs.action == 'cases'
         run: PYTHONPATH=src python -u -m trading_agent research cases --root .

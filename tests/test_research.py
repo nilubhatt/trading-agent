@@ -202,7 +202,9 @@ def test_planted_edge_is_found_and_noise_is_not(tmp_path):
     c01b = next(r for r in res["results"] if r["variant"] == "C01b")
     assert c01b["candidate"] and c01b["direction"] == "follow", c01b
     assert not next(r for r in res["results"] if r["variant"] == "C12")["candidate"]  # ends at 14:00
-    noise = rs.scan(_planted(seed=8, edge=0.0), None, ["SPY"], log=lambda *_: None)
+    # (Brooks's stop-entry rules are checked on a proper random walk in test_brooks_rules.py: these
+    # bars have fixed 3 bp wicks, which no real stop order could trade against)
+    noise = rs.scan(_planted(seed=8, edge=0.0), None, ["SPY"], log=lambda *_: None, only="C")
     assert not [r["variant"] for r in noise["results"] if r["candidate"]]
     rs.log_trials(files, res)
     again = rs.scan(_planted(), files, ["SPY"], log=lambda *_: None)

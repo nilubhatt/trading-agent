@@ -49,6 +49,7 @@ class Day:
     v: list
     prior: list = field(default_factory=list)  # completed sessions, oldest first: dicts day/open/high/low/close
     tags: dict = field(default_factory=dict)
+    prev: object = field(default=None, repr=False, compare=False)  # the session before (same ETF)
     _tf: dict = field(default_factory=dict, repr=False)
 
     # -- prices -------------------------------------------------------------------------------
@@ -134,7 +135,8 @@ def build_days(bars, prior_keep: int = 25) -> dict[str, list[Day]]:
         out.setdefault(sym, []).append(Day(sym, d, o, h, l, c, v))
     for sym, days in out.items():
         hist: list[dict] = []
-        for dy in days:
+        for n, dy in enumerate(days):
+            dy.prev = days[n - 1] if n else None
             dy.prior = hist[-prior_keep:]
             hs = [x for x in dy.h if x is not None]
             if hs:

@@ -28,8 +28,10 @@ MACRO = ("fomc", "fomc_unscheduled", "cpi", "jobs")
 class Hypothesis:
     id: str
     words: str
-    fn: Callable[[Day], tuple[int, int, int] | None]
+    fn: Callable[[Day], tuple | list | None]
     source: str = ""
+    fixed_dir: bool = False      # full-form trades with stops and targets: only "follow" counts
+    macro_variant: bool = True   # also run with Fed, CPI and jobs days skipped
 
 
 def _sgn(x: float) -> int:
@@ -327,10 +329,26 @@ def _stage1() -> list[Hypothesis]:
 STAGE1 = _stage1()
 
 
+def _brooks() -> list[Hypothesis]:
+    from . import brooks as bk
+    hs = []
+    for tf in (5, 15, 60):
+        for rid, (words, _) in bk.RULES.items():
+            hs.append(Hypothesis(f"{rid}s_{tf}", f"{words}; {tf}-min bars; scan form (enter next bar, hold to 15:55)",
+                                 bk.scan_form(tf, rid), bk.SOURCE, macro_variant=False))
+            hs.append(Hypothesis(f"{rid}f_{tf}", f"{words}; {tf}-min bars; Brooks's stop entry, stop, 2x target",
+                                 bk.full_form(tf, rid), bk.SOURCE, fixed_dir=True, macro_variant=False))
+    return hs
+
+
+BROOKS = _brooks()
+
+
 def variants() -> list[tuple[str, Hypothesis, bool]]:
     """(variant id, hypothesis, skip macro days). Each variant on each ETF is one counted test."""
     out = []
-    for h in STAGE1:
+    for h in STAGE1 + BROOKS:
         out.append((h.id, h, False))
-        out.append((h.id + "-nomacro", h, True))
+        if h.macro_variant:
+            out.append((h.id + "-nomacro", h, True))
     return out

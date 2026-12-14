@@ -70,3 +70,8 @@ Scheduled and knowable ahead: FOMC (14:00 ET), unscheduled Fed moves, CPI and jo
 - `trials.jsonl`: every test, never deleted.
 - `scan-<date>.md`: results of each scan.
 - `vault-runs.jsonl`: the one vault run per candidate.
+
+## Al Brooks rules (added Dec 14, before their scan)
+The 9 rules in `knowledge-base/courses/brooks-trading-course/rules.md`, coded in `research/brooks.py` as 18 versions (B1, B1b, B2, B3, B4, B4hl, B4ll, B4b, B5, B6e, B6u, B6d, B6x, B7, B7b, B8, B9a, B9b), each on 5, 15 and 60-minute bars and in two forms: scan form (`s`, enter on the next bar, hold to 15:55) and full form (`f`, Brooks's stop entry 1 cent beyond the signal bar, stop beyond its other end, 2x target, early exit on an opposite signal, flat at 15:55). 108 tests per ETF, no event-filter copies. Full-form days with several trades count as one result; only the "follow" way counts for full form. Swing strength k = 2 only (k = 3 left for later, so it isn't counted). Big bar 2.0 x average range only (1.5 not run). Every Brooks test joins the same trial log, so the luck check now covers the earlier 544 tests too.
+
+Our rules close to his: C14 and C09 (inside-day and narrow-range breakouts) vs B7; C07 and C16 (three bars, opening drive) vs B8; C15 is already his failed breakout of the prior day's extreme.
