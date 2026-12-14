@@ -181,6 +181,16 @@ def add_fetched_tags(tags: dict[str, dict], files) -> dict[str, str]:
         notes["insider"] = f"{len(ins.get('daily', {}))} filing days from SEC insider transaction data sets"
     else:
         notes["insider"] = "not fetched yet"
+    att = _read(files, "news-attention.json")
+    if att and att.get("daily"):
+        from . import news
+        nt = news.news_tags(att, days)
+        for d, kinds in nt.items():
+            if d in tags:
+                tags[d].update(kinds)
+        notes["news"] = f"news surges or build-ups on {len(nt)} sessions ({att.get('source', 'GDELT')})"
+    else:
+        notes["news"] = "not fetched yet"
     return notes
 
 

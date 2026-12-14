@@ -362,6 +362,14 @@ def _brooks_more() -> list[Hypothesis]:
 BROOKS_MORE = _brooks_more()
 
 
+def _news() -> list[Hypothesis]:
+    from . import news
+    return [Hypothesis(rid, words, fn, news.SOURCE, macro_variant=False) for rid, (words, fn) in news.RULES.items()]
+
+
+NEWS = _news()
+
+
 def _scalps() -> list[Hypothesis]:
     from . import scalp as sc
     return [Hypothesis(f"{rid}_{round(st * 1e4)}{sc.SUFFIX[ex]}",
@@ -377,7 +385,7 @@ SCALPS = _scalps()
 def variants() -> list[tuple[str, Hypothesis, bool]]:
     """(variant id, hypothesis, skip macro days). Each variant on each ETF is one counted test."""
     out = []
-    for h in STAGE1 + BROOKS + BROOKS_OPEN + BROOKS_MORE + SCALPS:
+    for h in STAGE1 + BROOKS + BROOKS_OPEN + BROOKS_MORE + NEWS + SCALPS:
         out.append((h.id, h, False))
         if h.macro_variant:
             out.append((h.id + "-nomacro", h, True))
