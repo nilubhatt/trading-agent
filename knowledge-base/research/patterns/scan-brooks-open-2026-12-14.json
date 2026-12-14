@@ -1,0 +1,3415 @@
+{
+"run": "2026-12-14T1847Z",
+"stage": 1,
+"design_years": "2016-01-04 to 2024-12-31",
+"design_last_year": 2024,
+"tests_this_run": 72,
+"tests_counted": 1480,
+"event_sources": {
+"cpi": "not fetched yet",
+"jobs": "not fetched yet",
+"earnings": "792 8-K item 2.02 filings from SEC EDGAR",
+"insider": "0 filing days from SEC insider transaction data sets"
+},
+"event_counts": {
+"baker_hughes": 366,
+"earnings_banks": 7,
+"earnings_banks_intraday": 122,
+"earnings_energy": 5,
+"earnings_energy_intraday": 43,
+"earnings_mega_tech": 228,
+"earnings_mega_tech_intraday": 28,
+"eia_gas": 385,
+"fomc": 71,
+"fomc_next_day": 71,
+"fomc_unscheduled": 1,
+"month_end": 107,
+"month_start": 321,
+"opex": 106,
+"quad_witching": 36
+},
+"results": [
+{
+"key": "O1s_5|GLD",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1830,
+"mean_gross_bps": 0.459,
+"t": 0.526,
+"p": 0.5991996689940655,
+"cost_bps": 2.722,
+"net_bps": -2.263,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1057,
+"mean": 0.888,
+"t": 0.761
+},
+"half2": {
+"n": 773,
+"mean": -0.128,
+"t": -0.097
+},
+"years": {
+"2016": 2.03,
+"2017": 3.2,
+"2018": 0.25,
+"2019": 3.72,
+"2020": -4.63,
+"2021": -3.86,
+"2022": 0.71,
+"2023": 3.89,
+"2024": -1.37
+},
+"years_agree": "6/9",
+"q": 0.9063,
+"reasons": [
+"q 0.91 (could be luck)",
+"-2.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|IWM",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1908,
+"mean_gross_bps": 0.015,
+"t": 0.008,
+"p": 0.9932770991506247,
+"cost_bps": 0.672,
+"net_bps": -0.657,
+"direction": "follow",
+"long_share": 0.515,
+"half1": {
+"n": 1069,
+"mean": -1.071,
+"t": -0.455
+},
+"half2": {
+"n": 839,
+"mean": 1.4,
+"t": 0.487
+},
+"years": {
+"2016": -0.12,
+"2017": -0.11,
+"2018": 10.79,
+"2019": -5.07,
+"2020": -11.78,
+"2021": -2.52,
+"2022": 2.03,
+"2023": 3.26,
+"2024": 3.02
+},
+"years_agree": "4/9",
+"q": 0.99704,
+"reasons": [
+"q 1.00 (could be luck)",
+"-0.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|QQQ",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1972,
+"mean_gross_bps": 2.278,
+"t": 1.298,
+"p": 0.19445521166136984,
+"cost_bps": 0.495,
+"net_bps": 1.783,
+"direction": "follow",
+"long_share": 0.55,
+"half1": {
+"n": 1084,
+"mean": -0.272,
+"t": -0.116
+},
+"half2": {
+"n": 888,
+"mean": 5.391,
+"t": 2.046
+},
+"years": {
+"2016": -4.41,
+"2017": -0.53,
+"2018": 8.78,
+"2019": -0.46,
+"2020": -4.99,
+"2021": 3.71,
+"2022": 13.53,
+"2023": 2.15,
+"2024": 2.27
+},
+"years_agree": "5/9",
+"q": 0.62837,
+"reasons": [
+"q 0.63 (could be luck)",
+"1.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|SPY",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 2074,
+"mean_gross_bps": 0.667,
+"t": 0.484,
+"p": 0.6286514782441187,
+"cost_bps": 0.346,
+"net_bps": 0.321,
+"direction": "follow",
+"long_share": 0.547,
+"half1": {
+"n": 1140,
+"mean": -0.644,
+"t": -0.337
+},
+"half2": {
+"n": 934,
+"mean": 2.268,
+"t": 1.142
+},
+"years": {
+"2016": 1.6,
+"2017": -0.72,
+"2018": 7.9,
+"2019": -4.5,
+"2020": -7.72,
+"2021": -3.31,
+"2022": 9.13,
+"2023": 2.42,
+"2024": 0.77
+},
+"years_agree": "5/9",
+"q": 0.91201,
+"reasons": [
+"q 0.91 (could be luck)",
+"0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|UNG",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 2034,
+"mean_gross_bps": -1.769,
+"t": -0.507,
+"p": 0.6119582919477026,
+"cost_bps": 2.153,
+"net_bps": -0.384,
+"direction": "fade",
+"long_share": 0.516,
+"half1": {
+"n": 1128,
+"mean": -2.013,
+"t": -0.558
+},
+"half2": {
+"n": 906,
+"mean": -1.465,
+"t": -0.228
+},
+"years": {
+"2016": 3.54,
+"2017": -20.3,
+"2018": 5.01,
+"2019": -12.44,
+"2020": 13.58,
+"2021": 0.56,
+"2022": -2.11,
+"2023": -21.47,
+"2024": 17.16
+},
+"years_agree": "4/9",
+"q": 0.90751,
+"reasons": [
+"q 0.91 (could be luck)",
+"-0.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|XLE",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1727,
+"mean_gross_bps": -2.585,
+"t": -1.22,
+"p": 0.22238801033907984,
+"cost_bps": 8.28,
+"net_bps": -5.695,
+"direction": "fade",
+"long_share": 0.499,
+"half1": {
+"n": 985,
+"mean": 0.505,
+"t": 0.171
+},
+"half2": {
+"n": 742,
+"mean": -6.688,
+"t": -2.234
+},
+"years": {
+"2016": -8.2,
+"2017": -0.85,
+"2018": 5.72,
+"2019": 0.98,
+"2020": 5.22,
+"2021": -22.69,
+"2022": 0.9,
+"2023": -3.84,
+"2024": -2.48
+},
+"years_agree": "5/9",
+"q": 0.67863,
+"reasons": [
+"q 0.68 (could be luck)",
+"-5.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|XLF",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1766,
+"mean_gross_bps": -1.555,
+"t": -0.92,
+"p": 0.35778459595683504,
+"cost_bps": 3.861,
+"net_bps": -2.306,
+"direction": "fade",
+"long_share": 0.47,
+"half1": {
+"n": 963,
+"mean": -2.265,
+"t": -0.906
+},
+"half2": {
+"n": 803,
+"mean": -0.704,
+"t": -0.319
+},
+"years": {
+"2016": -2.7,
+"2017": -2.73,
+"2018": 4.63,
+"2019": -3.9,
+"2020": -7.34,
+"2021": -6.45,
+"2022": 0.03,
+"2023": 2.02,
+"2024": 1.1
+},
+"years_agree": "5/9",
+"q": 0.81385,
+"reasons": [
+"q 0.81 (could be luck)",
+"-2.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1s_5|XLK",
+"variant": "O1s_5",
+"hypothesis": "O1s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "After 11:00, break of the first 90 minutes' range: its way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1862,
+"mean_gross_bps": 2.065,
+"t": 1.089,
+"p": 0.2759510478699587,
+"cost_bps": 7.203,
+"net_bps": -5.138,
+"direction": "follow",
+"long_share": 0.546,
+"half1": {
+"n": 1014,
+"mean": -0.519,
+"t": -0.206
+},
+"half2": {
+"n": 848,
+"mean": 5.156,
+"t": 1.799
+},
+"years": {
+"2016": -5.71,
+"2017": 0.92,
+"2018": 6.52,
+"2019": -0.37,
+"2020": -3.73,
+"2021": 2.24,
+"2022": 15.52,
+"2023": 2.78,
+"2024": -0.12
+},
+"years_agree": "5/9",
+"q": 0.73987,
+"reasons": [
+"q 0.74 (could be luck)",
+"-5.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|GLD",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1830,
+"mean_gross_bps": 0.45,
+"t": 0.624,
+"p": 0.5323769611059382,
+"cost_bps": 2.722,
+"net_bps": -2.272,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1057,
+"mean": 0.152,
+"t": 0.16
+},
+"half2": {
+"n": 773,
+"mean": 0.858,
+"t": 0.771
+},
+"years": {
+"2016": 0.11,
+"2017": 1.69,
+"2018": 1.15,
+"2019": 2.5,
+"2020": -4.71,
+"2021": -1.14,
+"2022": 2.07,
+"2023": 3.12,
+"2024": -0.61
+},
+"years_agree": "6/9",
+"q": 0.89325,
+"reasons": [
+"q 0.89 (could be luck)",
+"-2.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|IWM",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1908,
+"mean_gross_bps": 0.421,
+"t": 0.26,
+"p": 0.7951232911930917,
+"cost_bps": 0.672,
+"net_bps": -0.251,
+"direction": "follow",
+"long_share": 0.515,
+"half1": {
+"n": 1069,
+"mean": 0.096,
+"t": 0.044
+},
+"half2": {
+"n": 839,
+"mean": 0.835,
+"t": 0.347
+},
+"years": {
+"2016": 1.08,
+"2017": 0.23,
+"2018": 8.45,
+"2019": -3.91,
+"2020": -6.05,
+"2021": 1.65,
+"2022": 2.41,
+"2023": 0.56,
+"2024": -1.39
+},
+"years_agree": "6/9",
+"q": 0.98197,
+"reasons": [
+"q 0.98 (could be luck)",
+"-0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|QQQ",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1972,
+"mean_gross_bps": 2.276,
+"t": 1.505,
+"p": 0.13235285391208382,
+"cost_bps": 0.495,
+"net_bps": 1.781,
+"direction": "follow",
+"long_share": 0.55,
+"half1": {
+"n": 1084,
+"mean": -0.057,
+"t": -0.029
+},
+"half2": {
+"n": 888,
+"mean": 5.124,
+"t": 2.209
+},
+"years": {
+"2016": -4.55,
+"2017": 0.88,
+"2018": 6.29,
+"2019": -0.18,
+"2020": -2.91,
+"2021": 7.76,
+"2022": 14.68,
+"2023": -0.07,
+"2024": -1.71
+},
+"years_agree": "4/9",
+"q": 0.51031,
+"reasons": [
+"q 0.51 (could be luck)",
+"1.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|SPY",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 2074,
+"mean_gross_bps": 0.657,
+"t": 0.573,
+"p": 0.5669677386904388,
+"cost_bps": 0.346,
+"net_bps": 0.311,
+"direction": "follow",
+"long_share": 0.547,
+"half1": {
+"n": 1140,
+"mean": -0.343,
+"t": -0.212
+},
+"half2": {
+"n": 934,
+"mean": 1.877,
+"t": 1.162
+},
+"years": {
+"2016": 1.37,
+"2017": 0.46,
+"2018": 6.19,
+"2019": -4.0,
+"2020": -5.87,
+"2021": 1.8,
+"2022": 8.72,
+"2023": -2.1,
+"2024": -0.64
+},
+"years_agree": "5/9",
+"q": 0.89434,
+"reasons": [
+"q 0.89 (could be luck)",
+"0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|UNG",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 2034,
+"mean_gross_bps": 2.73,
+"t": 0.939,
+"p": 0.347760572338807,
+"cost_bps": 2.153,
+"net_bps": 0.576,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1128,
+"mean": 2.014,
+"t": 0.652
+},
+"half2": {
+"n": 906,
+"mean": 3.621,
+"t": 0.686
+},
+"years": {
+"2016": 15.36,
+"2017": -15.77,
+"2018": 7.48,
+"2019": -9.64,
+"2020": 12.5,
+"2021": 3.24,
+"2022": 22.57,
+"2023": -17.49,
+"2024": 6.83
+},
+"years_agree": "6/9",
+"q": 0.81187,
+"reasons": [
+"q 0.81 (could be luck)",
+"0.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|XLE",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1727,
+"mean_gross_bps": -6.048,
+"t": -2.883,
+"p": 0.003941789981262881,
+"cost_bps": 8.28,
+"net_bps": -14.327,
+"direction": "follow",
+"long_share": 0.501,
+"half1": {
+"n": 985,
+"mean": -3.535,
+"t": -1.225
+},
+"half2": {
+"n": 742,
+"mean": -9.383,
+"t": -3.1
+},
+"years": {
+"2016": -9.2,
+"2017": -8.6,
+"2018": 4.57,
+"2019": -3.38,
+"2020": -1.0,
+"2021": -22.91,
+"2022": -1.14,
+"2023": -7.49,
+"2024": -7.1
+},
+"years_agree": "1/9",
+"q": 0.03514,
+"reasons": [
+"-14.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|XLF",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1766,
+"mean_gross_bps": -5.908,
+"t": -3.861,
+"p": 0.00011273750145248983,
+"cost_bps": 3.861,
+"net_bps": -9.769,
+"direction": "follow",
+"long_share": 0.53,
+"half1": {
+"n": 963,
+"mean": -6.412,
+"t": -2.85
+},
+"half2": {
+"n": 803,
+"mean": -5.302,
+"t": -2.637
+},
+"years": {
+"2016": -7.15,
+"2017": -6.04,
+"2018": -3.04,
+"2019": -7.51,
+"2020": -8.69,
+"2021": -9.04,
+"2022": -5.81,
+"2023": -3.23,
+"2024": -3.39
+},
+"years_agree": "0/9",
+"q": 0.00144,
+"reasons": [
+"-9.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "O1f_5|XLK",
+"variant": "O1f_5",
+"hypothesis": "O1f_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Break of the 18-bar range: stop order, stop at the other end, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1862,
+"mean_gross_bps": -1.137,
+"t": -0.695,
+"p": 0.48727794631912535,
+"cost_bps": 7.203,
+"net_bps": -8.34,
+"direction": "follow",
+"long_share": 0.546,
+"half1": {
+"n": 1014,
+"mean": -4.656,
+"t": -2.182
+},
+"half2": {
+"n": 848,
+"mean": 3.071,
+"t": 1.217
+},
+"years": {
+"2016": -10.74,
+"2017": -4.36,
+"2018": -0.4,
+"2019": -3.48,
+"2020": -4.43,
+"2021": 4.91,
+"2022": 12.63,
+"2023": -2.44,
+"2024": -2.96
+},
+"years_agree": "2/9",
+"q": 0.87841,
+"reasons": [
+"q 0.88 (could be luck)",
+"-8.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 2/9 years"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|GLD",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 167,
+"mean_gross_bps": 1.999,
+"t": 0.622,
+"p": 0.5337753076150445,
+"cost_bps": 2.822,
+"net_bps": -0.823,
+"direction": "follow",
+"long_share": 0.455,
+"half1": {
+"n": 111,
+"mean": -0.137,
+"t": -0.042
+},
+"half2": {
+"n": 56,
+"mean": 6.231,
+"t": 0.885
+},
+"years": {
+"2016": 1.72,
+"2017": -4.91,
+"2018": -5.73,
+"2019": 2.83,
+"2020": 7.98,
+"2021": 20.17,
+"2022": -1.48,
+"2023": 11.83,
+"2024": 1.45
+},
+"years_agree": "5/8",
+"q": 0.89325,
+"reasons": [
+"q 0.89 (could be luck)",
+"-0.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/8 years"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|IWM",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 157,
+"mean_gross_bps": -0.694,
+"t": -0.082,
+"p": 0.9342792510201493,
+"cost_bps": 0.705,
+"net_bps": -0.011,
+"direction": "fade",
+"long_share": 0.548,
+"half1": {
+"n": 97,
+"mean": 1.923,
+"t": 0.256
+},
+"half2": {
+"n": 60,
+"mean": -4.924,
+"t": -0.267
+},
+"years": {
+"2016": 17.15,
+"2017": -5.88,
+"2018": 17.57,
+"2019": -7.9,
+"2020": -20.98,
+"2021": 49.87,
+"2022": 15.01,
+"2023": -26.12,
+"2024": -67.54
+},
+"years_agree": "5/9",
+"q": 0.99609,
+"reasons": [
+"q 1.00 (could be luck)",
+"-0.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|QQQ",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 206,
+"mean_gross_bps": 0.81,
+"t": 0.139,
+"p": 0.8893890882810104,
+"cost_bps": 0.491,
+"net_bps": 0.319,
+"direction": "follow",
+"long_share": 0.442,
+"half1": {
+"n": 108,
+"mean": 6.482,
+"t": 0.944
+},
+"half2": {
+"n": 98,
+"mean": -5.441,
+"t": -0.565
+},
+"years": {
+"2016": 6.2,
+"2017": 5.67,
+"2018": 9.45,
+"2019": -3.32,
+"2020": 10.5,
+"2021": 22.07,
+"2022": -17.52,
+"2023": -9.34,
+"2024": -8.17
+},
+"years_agree": "5/9",
+"q": 0.99593,
+"reasons": [
+"q 1.00 (could be luck)",
+"0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|SPY",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 300,
+"mean_gross_bps": 1.677,
+"t": 0.483,
+"p": 0.6290564686239942,
+"cost_bps": 0.336,
+"net_bps": 1.341,
+"direction": "follow",
+"long_share": 0.453,
+"half1": {
+"n": 156,
+"mean": 4.824,
+"t": 1.226
+},
+"half2": {
+"n": 144,
+"mean": -1.733,
+"t": -0.296
+},
+"years": {
+"2016": 0.2,
+"2017": 5.12,
+"2018": 12.78,
+"2019": 7.77,
+"2020": -0.97,
+"2021": 30.57,
+"2022": -0.98,
+"2023": -13.44,
+"2024": -8.44
+},
+"years_agree": "5/9",
+"q": 0.91201,
+"reasons": [
+"q 0.91 (could be luck)",
+"1.3 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|UNG",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 317,
+"mean_gross_bps": 15.761,
+"t": 2.195,
+"p": 0.028153382039042715,
+"cost_bps": 2.112,
+"net_bps": 13.649,
+"direction": "follow",
+"long_share": 0.479,
+"half1": {
+"n": 168,
+"mean": -0.762,
+"t": -0.097
+},
+"half2": {
+"n": 149,
+"mean": 34.391,
+"t": 2.793
+},
+"years": {
+"2016": 4.49,
+"2017": 0.29,
+"2018": -28.25,
+"2019": 17.22,
+"2020": 0.29,
+"2021": 17.71,
+"2022": 121.77,
+"2023": 26.45,
+"2024": -24.77
+},
+"years_agree": "7/9",
+"q": 0.18275,
+"reasons": [
+"q 0.18 (could be luck)",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|XLE",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 90,
+"mean_gross_bps": 6.186,
+"t": 0.745,
+"p": 0.45644274213841535,
+"cost_bps": 8.357,
+"net_bps": -2.171,
+"direction": "follow",
+"long_share": 0.433,
+"half1": {
+"n": 53,
+"mean": 12.719,
+"t": 1.248
+},
+"half2": {
+"n": 37,
+"mean": -3.173,
+"t": -0.227
+},
+"years": {
+"2016": 16.25,
+"2017": -2.51,
+"2018": 40.95,
+"2019": 0.42,
+"2020": -19.66,
+"2021": 4.32,
+"2022": -25.85,
+"2023": -2.8,
+"2024": 5.68
+},
+"years_agree": "3/4",
+"q": 0.8694,
+"reasons": [
+"only 90 trades",
+"q 0.87 (could be luck)",
+"-2.2 bps a trade after spread",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|XLF",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 103,
+"mean_gross_bps": -3.145,
+"t": -0.397,
+"p": 0.6914010622761125,
+"cost_bps": 3.692,
+"net_bps": -0.547,
+"direction": "fade",
+"long_share": 0.612,
+"half1": {
+"n": 45,
+"mean": -0.756,
+"t": -0.063
+},
+"half2": {
+"n": 58,
+"mean": -4.998,
+"t": -0.47
+},
+"years": {
+"2016": 12.21,
+"2017": -0.27,
+"2018": -5.52,
+"2019": 25.67,
+"2020": -44.22,
+"2021": 9.28,
+"2022": -6.79,
+"2023": 1.79,
+"2024": -17.42
+},
+"years_agree": "3/5",
+"q": 0.93621,
+"reasons": [
+"q 0.94 (could be luck)",
+"-0.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/5 years"
+],
+"candidate": false
+},
+{
+"key": "O2s_5|XLK",
+"variant": "O2s_5",
+"hypothesis": "O2s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "18-bar breakout fails and the other side breaks: that way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 155,
+"mean_gross_bps": 4.0,
+"t": 0.595,
+"p": 0.5520801412398565,
+"cost_bps": 6.826,
+"net_bps": -2.826,
+"direction": "follow",
+"long_share": 0.452,
+"half1": {
+"n": 75,
+"mean": 9.393,
+"t": 1.148
+},
+"half2": {
+"n": 80,
+"mean": -1.057,
+"t": -0.1
+},
+"years": {
+"2016": 15.94,
+"2017": 2.24,
+"2018": 12.71,
+"2019": -0.2,
+"2020": 8.95,
+"2021": 56.09,
+"2022": -20.97,
+"2023": -17.97,
+"2024": 0.52
+},
+"years_agree": "5/8",
+"q": 0.89434,
+"reasons": [
+"q 0.89 (could be luck)",
+"-2.8 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 5/8 years"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|GLD",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 167,
+"mean_gross_bps": 1.487,
+"t": 0.595,
+"p": 0.551649002920102,
+"cost_bps": 2.822,
+"net_bps": -1.335,
+"direction": "follow",
+"long_share": 0.455,
+"half1": {
+"n": 111,
+"mean": -3.681,
+"t": -1.34
+},
+"half2": {
+"n": 56,
+"mean": 11.731,
+"t": 2.426
+},
+"years": {
+"2016": -7.12,
+"2017": -5.51,
+"2018": -1.33,
+"2019": -7.02,
+"2020": 3.05,
+"2021": 8.54,
+"2022": 14.78,
+"2023": -2.5,
+"2024": 18.02
+},
+"years_agree": "4/8",
+"q": 0.89434,
+"reasons": [
+"q 0.89 (could be luck)",
+"-1.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 4/8 years"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|IWM",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 157,
+"mean_gross_bps": 3.711,
+"t": 0.579,
+"p": 0.5622791516568735,
+"cost_bps": 0.705,
+"net_bps": 3.006,
+"direction": "follow",
+"long_share": 0.452,
+"half1": {
+"n": 97,
+"mean": 1.236,
+"t": 0.161
+},
+"half2": {
+"n": 60,
+"mean": 7.712,
+"t": 0.679
+},
+"years": {
+"2016": 7.88,
+"2017": -3.6,
+"2018": 12.58,
+"2019": -11.83,
+"2020": -5.0,
+"2021": 23.6,
+"2022": 20.75,
+"2023": -18.87,
+"2024": -3.82
+},
+"years_agree": "4/9",
+"q": 0.89434,
+"reasons": [
+"q 0.89 (could be luck)",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|QQQ",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 206,
+"mean_gross_bps": -1.99,
+"t": -0.45,
+"p": 0.6530456870404123,
+"cost_bps": 0.491,
+"net_bps": -2.481,
+"direction": "follow",
+"long_share": 0.442,
+"half1": {
+"n": 108,
+"mean": -1.036,
+"t": -0.175
+},
+"half2": {
+"n": 98,
+"mean": -3.041,
+"t": -0.455
+},
+"years": {
+"2016": 4.16,
+"2017": 7.1,
+"2018": -5.78,
+"2019": -9.51,
+"2020": 0.74,
+"2021": 7.44,
+"2022": 5.36,
+"2023": -16.38,
+"2024": -3.41
+},
+"years_agree": "5/9",
+"q": 0.924,
+"reasons": [
+"q 0.92 (could be luck)",
+"-2.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|SPY",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 300,
+"mean_gross_bps": 2.44,
+"t": 0.82,
+"p": 0.4121244533729724,
+"cost_bps": 0.336,
+"net_bps": 2.104,
+"direction": "follow",
+"long_share": 0.453,
+"half1": {
+"n": 156,
+"mean": 0.176,
+"t": 0.04
+},
+"half2": {
+"n": 144,
+"mean": 4.892,
+"t": 1.231
+},
+"years": {
+"2016": 2.13,
+"2017": 4.58,
+"2018": -12.53,
+"2019": 1.04,
+"2020": 6.17,
+"2021": 16.62,
+"2022": 9.39,
+"2023": -0.47,
+"2024": 0.06
+},
+"years_agree": "7/9",
+"q": 0.84597,
+"reasons": [
+"q 0.85 (could be luck)",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|UNG",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 317,
+"mean_gross_bps": 21.84,
+"t": 3.734,
+"p": 0.0001886396191947595,
+"cost_bps": 2.113,
+"net_bps": 19.727,
+"direction": "follow",
+"long_share": 0.479,
+"half1": {
+"n": 168,
+"mean": 11.185,
+"t": 1.768
+},
+"half2": {
+"n": 149,
+"mean": 33.853,
+"t": 3.341
+},
+"years": {
+"2016": 26.86,
+"2017": -2.79,
+"2018": -1.52,
+"2019": 30.91,
+"2020": 4.37,
+"2021": 30.19,
+"2022": 88.61,
+"2023": 35.69,
+"2024": -20.11
+},
+"years_agree": "6/9",
+"q": 0.00233,
+"reasons": [],
+"candidate": true
+},
+{
+"key": "O2f_5|XLE",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 90,
+"mean_gross_bps": -3.526,
+"t": -0.496,
+"p": 0.6197870435707956,
+"cost_bps": 8.356,
+"net_bps": -11.882,
+"direction": "follow",
+"long_share": 0.433,
+"half1": {
+"n": 53,
+"mean": -1.034,
+"t": -0.12
+},
+"half2": {
+"n": 37,
+"mean": -7.095,
+"t": -0.581
+},
+"years": {
+"2016": -6.04,
+"2017": -17.17,
+"2018": 28.97,
+"2019": 12.88,
+"2020": -24.65,
+"2021": -0.35,
+"2022": -34.36,
+"2023": -7.69,
+"2024": 7.34
+},
+"years_agree": "1/4",
+"q": 0.91201,
+"reasons": [
+"only 90 trades",
+"q 0.91 (could be luck)",
+"-11.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/4 years"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|XLF",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 103,
+"mean_gross_bps": -8.822,
+"t": -1.226,
+"p": 0.22016998054497847,
+"cost_bps": 3.692,
+"net_bps": -12.515,
+"direction": "follow",
+"long_share": 0.388,
+"half1": {
+"n": 45,
+"mean": -9.478,
+"t": -0.845
+},
+"half2": {
+"n": 58,
+"mean": -8.314,
+"t": -0.881
+},
+"years": {
+"2016": 3.69,
+"2017": -25.94,
+"2018": -15.78,
+"2019": 14.09,
+"2020": -31.48,
+"2021": 8.52,
+"2022": -14.83,
+"2023": 7.49,
+"2024": -24.33
+},
+"years_agree": "2/5",
+"q": 0.67558,
+"reasons": [
+"q 0.68 (could be luck)",
+"-12.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 2/5 years"
+],
+"candidate": false
+},
+{
+"key": "O2f_5|XLK",
+"variant": "O2f_5",
+"hypothesis": "O2f_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 155,
+"mean_gross_bps": 2.443,
+"t": 0.486,
+"p": 0.6267035533203346,
+"cost_bps": 6.825,
+"net_bps": -4.382,
+"direction": "follow",
+"long_share": 0.452,
+"half1": {
+"n": 75,
+"mean": 0.924,
+"t": 0.131
+},
+"half2": {
+"n": 80,
+"mean": 3.867,
+"t": 0.538
+},
+"years": {
+"2016": -1.19,
+"2017": 1.63,
+"2018": 10.0,
+"2019": -13.2,
+"2020": -0.04,
+"2021": 43.06,
+"2022": -2.07,
+"2023": -11.68,
+"2024": 0.06
+},
+"years_agree": "3/8",
+"q": 0.91201,
+"reasons": [
+"q 0.91 (could be luck)",
+"-4.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/8 years"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|GLD",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 593,
+"mean_gross_bps": 0.223,
+"t": 0.101,
+"p": 0.9198793553404004,
+"cost_bps": 2.598,
+"net_bps": -2.375,
+"direction": "follow",
+"long_share": 0.501,
+"half1": {
+"n": 270,
+"mean": -1.351,
+"t": -0.411
+},
+"half2": {
+"n": 323,
+"mean": 1.539,
+"t": 0.511
+},
+"years": {
+"2016": 0.33,
+"2017": 3.6,
+"2018": 4.84,
+"2019": 3.39,
+"2020": -12.77,
+"2021": 7.87,
+"2022": -2.83,
+"2023": -0.18,
+"2024": 0.16
+},
+"years_agree": "6/9",
+"q": 0.99593,
+"reasons": [
+"q 1.00 (could be luck)",
+"-2.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|IWM",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1123,
+"mean_gross_bps": -4.259,
+"t": -1.389,
+"p": 0.16476120123091617,
+"cost_bps": 0.661,
+"net_bps": 3.598,
+"direction": "fade",
+"long_share": 0.51,
+"half1": {
+"n": 589,
+"mean": -4.143,
+"t": -1.037
+},
+"half2": {
+"n": 534,
+"mean": -4.387,
+"t": -0.932
+},
+"years": {
+"2016": 6.51,
+"2017": -12.65,
+"2018": -3.23,
+"2019": -7.53,
+"2020": -3.24,
+"2021": -10.67,
+"2022": 0.55,
+"2023": 1.89,
+"2024": -9.44
+},
+"years_agree": "6/9",
+"q": 0.58205,
+"reasons": [
+"q 0.58 (could be luck)",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|QQQ",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 989,
+"mean_gross_bps": -2.952,
+"t": -0.957,
+"p": 0.33874311326610085,
+"cost_bps": 0.506,
+"net_bps": 2.446,
+"direction": "fade",
+"long_share": 0.57,
+"half1": {
+"n": 544,
+"mean": 0.017,
+"t": 0.005
+},
+"half2": {
+"n": 445,
+"mean": -6.581,
+"t": -1.315
+},
+"years": {
+"2016": 0.38,
+"2017": -1.72,
+"2018": 0.24,
+"2019": -8.86,
+"2020": 12.27,
+"2021": -8.07,
+"2022": -13.82,
+"2023": -3.47,
+"2024": 0.69
+},
+"years_agree": "5/9",
+"q": 0.81025,
+"reasons": [
+"q 0.81 (could be luck)",
+"weak or reversed in 2016-2020",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|SPY",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 749,
+"mean_gross_bps": 4.177,
+"t": 1.358,
+"p": 0.1743277546172257,
+"cost_bps": 0.349,
+"net_bps": 3.828,
+"direction": "follow",
+"long_share": 0.453,
+"half1": {
+"n": 409,
+"mean": 6.623,
+"t": 1.672
+},
+"half2": {
+"n": 340,
+"mean": 1.234,
+"t": 0.256
+},
+"years": {
+"2016": 3.14,
+"2017": -2.61,
+"2018": 9.61,
+"2019": -6.49,
+"2020": 34.76,
+"2021": -0.45,
+"2022": 4.69,
+"2023": -6.14,
+"2024": 7.1
+},
+"years_agree": "5/9",
+"q": 0.59264,
+"reasons": [
+"q 0.59 (could be luck)",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|UNG",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 445,
+"mean_gross_bps": -7.046,
+"t": -0.822,
+"p": 0.4112260785712655,
+"cost_bps": 2.147,
+"net_bps": 4.899,
+"direction": "fade",
+"long_share": 0.492,
+"half1": {
+"n": 259,
+"mean": 0.191,
+"t": 0.02
+},
+"half2": {
+"n": 186,
+"mean": -17.123,
+"t": -1.091
+},
+"years": {
+"2016": 38.0,
+"2017": -1.98,
+"2018": -9.7,
+"2019": 5.32,
+"2020": -18.35,
+"2021": -14.86,
+"2022": -26.99,
+"2023": -0.78,
+"2024": -23.56
+},
+"years_agree": "7/9",
+"q": 0.84597,
+"reasons": [
+"q 0.85 (could be luck)",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|XLE",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1213,
+"mean_gross_bps": -1.359,
+"t": -0.42,
+"p": 0.6748282935481685,
+"cost_bps": 8.144,
+"net_bps": -6.784,
+"direction": "fade",
+"long_share": 0.518,
+"half1": {
+"n": 640,
+"mean": -3.902,
+"t": -0.855
+},
+"half2": {
+"n": 573,
+"mean": 1.48,
+"t": 0.323
+},
+"years": {
+"2016": 6.06,
+"2017": 5.15,
+"2018": 0.18,
+"2019": -10.95,
+"2020": -20.0,
+"2021": -12.67,
+"2022": 27.2,
+"2023": -3.68,
+"2024": -4.38
+},
+"years_agree": "5/9",
+"q": 0.93023,
+"reasons": [
+"q 0.93 (could be luck)",
+"-6.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|XLF",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1110,
+"mean_gross_bps": 4.849,
+"t": 1.804,
+"p": 0.07124970535961332,
+"cost_bps": 3.794,
+"net_bps": 1.055,
+"direction": "follow",
+"long_share": 0.459,
+"half1": {
+"n": 578,
+"mean": 5.176,
+"t": 1.321
+},
+"half2": {
+"n": 532,
+"mean": 4.493,
+"t": 1.23
+},
+"years": {
+"2016": 12.04,
+"2017": -8.46,
+"2018": -2.68,
+"2019": 6.92,
+"2020": 20.48,
+"2021": 0.8,
+"2022": 15.89,
+"2023": -8.38,
+"2024": 7.71
+},
+"years_agree": "6/9",
+"q": 0.34802,
+"reasons": [
+"q 0.35 (could be luck)",
+"1.1 bps a trade after spread"
+],
+"candidate": false
+},
+{
+"key": "O3s_5|XLK",
+"variant": "O3s_5",
+"hypothesis": "O3s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1049,
+"mean_gross_bps": -5.177,
+"t": -1.729,
+"p": 0.0838307765038439,
+"cost_bps": 7.372,
+"net_bps": -2.196,
+"direction": "fade",
+"long_share": 0.55,
+"half1": {
+"n": 574,
+"mean": 0.402,
+"t": 0.112
+},
+"half2": {
+"n": 475,
+"mean": -11.918,
+"t": -2.392
+},
+"years": {
+"2016": 0.96,
+"2017": -0.91,
+"2018": -10.95,
+"2019": -1.99,
+"2020": 16.47,
+"2021": -9.71,
+"2022": -20.85,
+"2023": -9.85,
+"2024": -6.3
+},
+"years_agree": "7/9",
+"q": 0.38149,
+"reasons": [
+"q 0.38 (could be luck)",
+"-2.2 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|GLD",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 570,
+"mean_gross_bps": 0.366,
+"t": 0.524,
+"p": 0.6000287747097782,
+"cost_bps": 2.6,
+"net_bps": -2.234,
+"direction": "follow",
+"long_share": 0.507,
+"half1": {
+"n": 262,
+"mean": -0.779,
+"t": -0.773
+},
+"half2": {
+"n": 308,
+"mean": 1.341,
+"t": 1.389
+},
+"years": {
+"2016": -1.19,
+"2017": 0.91,
+"2018": -0.36,
+"2019": 1.72,
+"2020": -3.5,
+"2021": 1.06,
+"2022": 0.36,
+"2023": 3.1,
+"2024": 0.64
+},
+"years_agree": "6/9",
+"q": 0.9063,
+"reasons": [
+"q 0.91 (could be luck)",
+"-2.2 bps a trade after spread",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|IWM",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1075,
+"mean_gross_bps": -1.502,
+"t": -1.829,
+"p": 0.06740874277152996,
+"cost_bps": 0.66,
+"net_bps": -2.162,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 560,
+"mean": -1.976,
+"t": -1.749
+},
+"half2": {
+"n": 515,
+"mean": -0.986,
+"t": -0.825
+},
+"years": {
+"2016": -3.23,
+"2017": -1.53,
+"2018": -2.26,
+"2019": -3.78,
+"2020": 0.89,
+"2021": -2.9,
+"2022": 1.15,
+"2023": -4.25,
+"2024": 2.24
+},
+"years_agree": "3/9",
+"q": 0.33366,
+"reasons": [
+"q 0.33 (could be luck)",
+"-2.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|QQQ",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 952,
+"mean_gross_bps": -1.406,
+"t": -1.813,
+"p": 0.06990558484156133,
+"cost_bps": 0.507,
+"net_bps": -1.913,
+"direction": "follow",
+"long_share": 0.434,
+"half1": {
+"n": 527,
+"mean": -0.686,
+"t": -0.637
+},
+"half2": {
+"n": 425,
+"mean": -2.3,
+"t": -2.067
+},
+"years": {
+"2016": -0.91,
+"2017": -1.86,
+"2018": -0.26,
+"2019": -2.16,
+"2020": 2.4,
+"2021": -3.63,
+"2022": -1.83,
+"2023": -0.46,
+"2024": -3.62
+},
+"years_agree": "1/9",
+"q": 0.34258,
+"reasons": [
+"q 0.34 (could be luck)",
+"-1.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|SPY",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 725,
+"mean_gross_bps": -1.146,
+"t": -1.576,
+"p": 0.11513520692184004,
+"cost_bps": 0.348,
+"net_bps": -1.495,
+"direction": "follow",
+"long_share": 0.459,
+"half1": {
+"n": 396,
+"mean": -1.204,
+"t": -1.093
+},
+"half2": {
+"n": 329,
+"mean": -1.077,
+"t": -1.192
+},
+"years": {
+"2016": -1.32,
+"2017": -1.48,
+"2018": 0.87,
+"2019": -2.56,
+"2020": -1.53,
+"2021": -2.22,
+"2022": 0.01,
+"2023": -0.38,
+"2024": -2.05
+},
+"years_agree": "2/9",
+"q": 0.46853,
+"reasons": [
+"q 0.47 (could be luck)",
+"-1.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 2/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|UNG",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 429,
+"mean_gross_bps": -5.5,
+"t": -2.198,
+"p": 0.0279786189890088,
+"cost_bps": 2.158,
+"net_bps": -7.659,
+"direction": "follow",
+"long_share": 0.503,
+"half1": {
+"n": 250,
+"mean": -4.289,
+"t": -1.842
+},
+"half2": {
+"n": 179,
+"mean": -7.192,
+"t": -1.425
+},
+"years": {
+"2016": 1.85,
+"2017": -12.05,
+"2018": -2.17,
+"2019": 3.66,
+"2020": -9.66,
+"2021": -5.69,
+"2022": 3.22,
+"2023": -15.49,
+"2024": -10.41
+},
+"years_agree": "3/9",
+"q": 0.18242,
+"reasons": [
+"q 0.18 (could be luck)",
+"-7.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|XLE",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1124,
+"mean_gross_bps": -6.319,
+"t": -5.773,
+"p": 7.782167558519928e-09,
+"cost_bps": 8.074,
+"net_bps": -14.393,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 579,
+"mean": -7.309,
+"t": -4.913
+},
+"half2": {
+"n": 545,
+"mean": -5.268,
+"t": -3.268
+},
+"years": {
+"2016": -5.11,
+"2017": -2.02,
+"2018": -4.47,
+"2019": -5.95,
+"2020": -20.24,
+"2021": -10.31,
+"2022": -5.81,
+"2023": -0.59,
+"2024": -3.96
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|XLF",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 1031,
+"mean_gross_bps": -2.778,
+"t": -2.652,
+"p": 0.008012041567053018,
+"cost_bps": 3.781,
+"net_bps": -6.558,
+"direction": "follow",
+"long_share": 0.464,
+"half1": {
+"n": 530,
+"mean": -2.89,
+"t": -1.723
+},
+"half2": {
+"n": 501,
+"mean": -2.659,
+"t": -2.168
+},
+"years": {
+"2016": -7.25,
+"2017": -4.48,
+"2018": -2.87,
+"2019": -3.27,
+"2020": 3.86,
+"2021": -4.91,
+"2022": 1.51,
+"2023": -3.3,
+"2024": -4.05
+},
+"years_agree": "2/9",
+"q": 0.06588,
+"reasons": [
+"q 0.07 (could be luck)",
+"-6.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 2/9 years"
+],
+"candidate": false
+},
+{
+"key": "O3f_5|XLK",
+"variant": "O3f_5",
+"hypothesis": "O3f_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Strong first 30 minutes: fade it from 10:00, stop beyond its extreme, target the open; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 982,
+"mean_gross_bps": -2.631,
+"t": -2.887,
+"p": 0.003886042730921286,
+"cost_bps": 7.39,
+"net_bps": -10.02,
+"direction": "follow",
+"long_share": 0.452,
+"half1": {
+"n": 540,
+"mean": -2.364,
+"t": -1.808
+},
+"half2": {
+"n": 442,
+"mean": -2.956,
+"t": -2.375
+},
+"years": {
+"2016": -3.12,
+"2017": -3.48,
+"2018": -5.5,
+"2019": -4.54,
+"2020": 5.77,
+"2021": -3.13,
+"2022": 0.68,
+"2023": -3.14,
+"2024": -6.77
+},
+"years_agree": "2/9",
+"q": 0.03486,
+"reasons": [
+"-10.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 2/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|GLD",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 157,
+"mean_gross_bps": -2.38,
+"t": -0.535,
+"p": 0.5923474824886525,
+"cost_bps": 2.657,
+"net_bps": -0.277,
+"direction": "fade",
+"long_share": 0.439,
+"half1": {
+"n": 86,
+"mean": -0.686,
+"t": -0.126
+},
+"half2": {
+"n": 71,
+"mean": -4.431,
+"t": -0.606
+},
+"years": {
+"2016": 21.71,
+"2017": 0.82,
+"2018": -0.06,
+"2019": -20.35,
+"2020": 4.98,
+"2021": -5.71,
+"2022": -4.68,
+"2023": -0.24,
+"2024": -8.34
+},
+"years_agree": "6/9",
+"q": 0.9063,
+"reasons": [
+"q 0.91 (could be luck)",
+"-0.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|IWM",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 238,
+"mean_gross_bps": 9.177,
+"t": 1.381,
+"p": 0.16737470264154944,
+"cost_bps": 0.67,
+"net_bps": 8.507,
+"direction": "follow",
+"long_share": 0.5,
+"half1": {
+"n": 128,
+"mean": 9.886,
+"t": 1.03
+},
+"half2": {
+"n": 110,
+"mean": 8.352,
+"t": 0.918
+},
+"years": {
+"2016": -9.58,
+"2017": -5.09,
+"2018": 2.42,
+"2019": 10.5,
+"2020": 49.56,
+"2021": 23.68,
+"2022": 17.56,
+"2023": -5.98,
+"2024": 4.35
+},
+"years_agree": "6/9",
+"q": 0.58286,
+"reasons": [
+"q 0.58 (could be luck)",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|QQQ",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 190,
+"mean_gross_bps": 2.303,
+"t": 0.334,
+"p": 0.7384840161297628,
+"cost_bps": 0.53,
+"net_bps": 1.773,
+"direction": "follow",
+"long_share": 0.547,
+"half1": {
+"n": 120,
+"mean": 2.176,
+"t": 0.266
+},
+"half2": {
+"n": 70,
+"mean": 2.521,
+"t": 0.202
+},
+"years": {
+"2016": -10.67,
+"2017": 3.26,
+"2018": 15.58,
+"2019": -1.04,
+"2020": -0.86,
+"2021": 6.92,
+"2022": 47.7,
+"2023": -28.86,
+"2024": -17.63
+},
+"years_agree": "4/9",
+"q": 0.95767,
+"reasons": [
+"q 0.96 (could be luck)",
+"1.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|SPY",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 160,
+"mean_gross_bps": -5.241,
+"t": -0.91,
+"p": 0.36285750351968193,
+"cost_bps": 0.369,
+"net_bps": 4.872,
+"direction": "fade",
+"long_share": 0.444,
+"half1": {
+"n": 98,
+"mean": -0.957,
+"t": -0.128
+},
+"half2": {
+"n": 62,
+"mean": -12.014,
+"t": -1.336
+},
+"years": {
+"2016": -23.65,
+"2017": 6.73,
+"2018": -12.74,
+"2019": 11.89,
+"2020": 21.03,
+"2021": -11.89,
+"2022": -36.37,
+"2023": -3.55,
+"2024": 11.42
+},
+"years_agree": "5/8",
+"q": 0.81569,
+"reasons": [
+"q 0.82 (could be luck)",
+"weak or reversed in 2016-2020",
+"same direction in 5/8 years"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|UNG",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 197,
+"mean_gross_bps": 11.636,
+"t": 0.901,
+"p": 0.3673565216029383,
+"cost_bps": 2.161,
+"net_bps": 9.475,
+"direction": "follow",
+"long_share": 0.492,
+"half1": {
+"n": 123,
+"mean": 2.793,
+"t": 0.229
+},
+"half2": {
+"n": 74,
+"mean": 26.334,
+"t": 0.948
+},
+"years": {
+"2016": -15.25,
+"2017": -11.18,
+"2018": 10.29,
+"2019": -20.49,
+"2020": 38.07,
+"2021": 6.56,
+"2022": 48.47,
+"2023": -43.61,
+"2024": 77.22
+},
+"years_agree": "5/9",
+"q": 0.81763,
+"reasons": [
+"q 0.82 (could be luck)",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|XLE",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 209,
+"mean_gross_bps": -11.984,
+"t": -1.166,
+"p": 0.24348948540401574,
+"cost_bps": 8.573,
+"net_bps": 3.411,
+"direction": "fade",
+"long_share": 0.531,
+"half1": {
+"n": 116,
+"mean": -15.699,
+"t": -0.993
+},
+"half2": {
+"n": 93,
+"mean": -7.351,
+"t": -0.607
+},
+"years": {
+"2016": 18.76,
+"2017": -9.65,
+"2018": -33.34,
+"2019": 15.81,
+"2020": -64.21,
+"2021": -6.96,
+"2022": -13.81,
+"2023": 15.69,
+"2024": -28.08
+},
+"years_agree": "6/9",
+"q": 0.69628,
+"reasons": [
+"q 0.70 (could be luck)",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|XLF",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 210,
+"mean_gross_bps": -10.914,
+"t": -1.461,
+"p": 0.1438849836141196,
+"cost_bps": 3.797,
+"net_bps": 7.117,
+"direction": "fade",
+"long_share": 0.457,
+"half1": {
+"n": 103,
+"mean": -16.15,
+"t": -1.278
+},
+"half2": {
+"n": 107,
+"mean": -5.873,
+"t": -0.716
+},
+"years": {
+"2016": -16.91,
+"2017": -0.06,
+"2018": -40.24,
+"2019": -2.01,
+"2020": -14.32,
+"2021": -14.06,
+"2022": -4.47,
+"2023": 13.16,
+"2024": -16.58
+},
+"years_agree": "8/9",
+"q": 0.5355,
+"reasons": [
+"q 0.54 (could be luck)",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4s_5|XLK",
+"variant": "O4s_5",
+"hypothesis": "O4s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Three strong trend bars in a row in the first 30 minutes: their way, hold to 15:55; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 201,
+"mean_gross_bps": 5.339,
+"t": 0.81,
+"p": 0.41790148808634625,
+"cost_bps": 7.422,
+"net_bps": -2.083,
+"direction": "follow",
+"long_share": 0.532,
+"half1": {
+"n": 114,
+"mean": 10.915,
+"t": 1.337
+},
+"half2": {
+"n": 87,
+"mean": -1.968,
+"t": -0.182
+},
+"years": {
+"2016": 5.11,
+"2017": 7.21,
+"2018": 36.45,
+"2019": 13.91,
+"2020": -8.68,
+"2021": -11.94,
+"2022": -9.39,
+"2023": 22.41,
+"2024": -6.44
+},
+"years_agree": "5/9",
+"q": 0.84697,
+"reasons": [
+"q 0.85 (could be luck)",
+"-2.1 bps a trade after spread",
+"weak or reversed in 2021-2024",
+"same direction in 5/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|GLD",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 157,
+"mean_gross_bps": 1.943,
+"t": 0.511,
+"p": 0.609094027044272,
+"cost_bps": 2.657,
+"net_bps": -0.714,
+"direction": "follow",
+"long_share": 0.561,
+"half1": {
+"n": 86,
+"mean": 5.5,
+"t": 1.08
+},
+"half2": {
+"n": 71,
+"mean": -2.365,
+"t": -0.415
+},
+"years": {
+"2016": 32.38,
+"2017": 2.97,
+"2018": 9.08,
+"2019": -11.4,
+"2020": 5.0,
+"2021": 2.37,
+"2022": -10.73,
+"2023": 0.53,
+"2024": -5.22
+},
+"years_agree": "6/9",
+"q": 0.90751,
+"reasons": [
+"q 0.91 (could be luck)",
+"-0.7 bps a trade after spread",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|IWM",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 238,
+"mean_gross_bps": 6.04,
+"t": 1.013,
+"p": 0.31101033944086426,
+"cost_bps": 0.67,
+"net_bps": 5.37,
+"direction": "follow",
+"long_share": 0.5,
+"half1": {
+"n": 128,
+"mean": 8.579,
+"t": 0.977
+},
+"half2": {
+"n": 110,
+"mean": 3.085,
+"t": 0.39
+},
+"years": {
+"2016": -13.63,
+"2017": -8.05,
+"2018": 2.32,
+"2019": 11.02,
+"2020": 49.23,
+"2021": 22.45,
+"2022": 0.02,
+"2023": -7.31,
+"2024": 1.57
+},
+"years_agree": "6/9",
+"q": 0.7872,
+"reasons": [
+"q 0.79 (could be luck)",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|QQQ",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 190,
+"mean_gross_bps": -0.006,
+"t": -0.001,
+"p": 0.99926215027047,
+"cost_bps": 0.53,
+"net_bps": -0.536,
+"direction": "follow",
+"long_share": 0.547,
+"half1": {
+"n": 120,
+"mean": 1.173,
+"t": 0.161
+},
+"half2": {
+"n": 70,
+"mean": -2.026,
+"t": -0.196
+},
+"years": {
+"2016": -8.43,
+"2017": 4.51,
+"2018": 1.94,
+"2019": 0.87,
+"2020": 7.21,
+"2021": 13.24,
+"2022": 6.99,
+"2023": -23.09,
+"2024": -8.31
+},
+"years_agree": "6/9",
+"q": 0.99926,
+"reasons": [
+"q 1.00 (could be luck)",
+"-0.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|SPY",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 160,
+"mean_gross_bps": -5.062,
+"t": -1.056,
+"p": 0.29101403136006576,
+"cost_bps": 0.369,
+"net_bps": -5.432,
+"direction": "follow",
+"long_share": 0.556,
+"half1": {
+"n": 98,
+"mean": -1.25,
+"t": -0.193
+},
+"half2": {
+"n": 62,
+"mean": -11.088,
+"t": -1.603
+},
+"years": {
+"2016": -18.55,
+"2017": 1.47,
+"2018": -27.93,
+"2019": 12.11,
+"2020": 34.24,
+"2021": -3.15,
+"2022": -38.75,
+"2023": -7.48,
+"2024": 4.78
+},
+"years_agree": "3/8",
+"q": 0.76166,
+"reasons": [
+"q 0.76 (could be luck)",
+"-5.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 3/8 years"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|UNG",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 197,
+"mean_gross_bps": 0.894,
+"t": 0.089,
+"p": 0.9287475099467503,
+"cost_bps": 2.161,
+"net_bps": -1.267,
+"direction": "follow",
+"long_share": 0.492,
+"half1": {
+"n": 123,
+"mean": -2.081,
+"t": -0.211
+},
+"half2": {
+"n": 74,
+"mean": 5.839,
+"t": 0.278
+},
+"years": {
+"2016": -19.18,
+"2017": -5.63,
+"2018": -3.56,
+"2019": -13.32,
+"2020": 21.32,
+"2021": 14.81,
+"2022": 34.25,
+"2023": -76.97,
+"2024": 43.03
+},
+"years_agree": "4/9",
+"q": 0.99609,
+"reasons": [
+"q 1.00 (could be luck)",
+"-1.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|XLE",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 209,
+"mean_gross_bps": -8.189,
+"t": -0.994,
+"p": 0.3202477765353944,
+"cost_bps": 8.573,
+"net_bps": -16.763,
+"direction": "follow",
+"long_share": 0.469,
+"half1": {
+"n": 116,
+"mean": -6.782,
+"t": -0.575
+},
+"half2": {
+"n": 93,
+"mean": -9.945,
+"t": -0.88
+},
+"years": {
+"2016": 17.91,
+"2017": -0.19,
+"2018": 9.56,
+"2019": 10.85,
+"2020": -54.47,
+"2021": -19.14,
+"2022": -6.31,
+"2023": 14.46,
+"2024": -31.45
+},
+"years_agree": "4/9",
+"q": 0.79273,
+"reasons": [
+"q 0.79 (could be luck)",
+"-16.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 4/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|XLF",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 210,
+"mean_gross_bps": -8.489,
+"t": -1.444,
+"p": 0.14883132033225457,
+"cost_bps": 3.797,
+"net_bps": -12.286,
+"direction": "follow",
+"long_share": 0.543,
+"half1": {
+"n": 103,
+"mean": -12.208,
+"t": -1.326
+},
+"half2": {
+"n": 107,
+"mean": -4.909,
+"t": -0.662
+},
+"years": {
+"2016": -18.03,
+"2017": -3.59,
+"2018": -20.25,
+"2019": -6.95,
+"2020": -9.68,
+"2021": -9.97,
+"2022": -7.15,
+"2023": 1.4,
+"2024": -1.47
+},
+"years_agree": "1/9",
+"q": 0.55206,
+"reasons": [
+"q 0.55 (could be luck)",
+"-12.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "O4f_5|XLK",
+"variant": "O4f_5",
+"hypothesis": "O4f_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Three strong trend bars: their way, stop beyond the day's extreme so far, 2x target; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 201,
+"mean_gross_bps": 3.666,
+"t": 0.611,
+"p": 0.5410502586895839,
+"cost_bps": 7.422,
+"net_bps": -3.756,
+"direction": "follow",
+"long_share": 0.532,
+"half1": {
+"n": 114,
+"mean": 7.965,
+"t": 0.995
+},
+"half2": {
+"n": 87,
+"mean": -1.967,
+"t": -0.217
+},
+"years": {
+"2016": 0.33,
+"2017": 5.57,
+"2018": 29.84,
+"2019": 15.36,
+"2020": -11.43,
+"2021": 1.4,
+"2022": -11.98,
+"2023": 19.45,
+"2024": -15.26
+},
+"years_agree": "6/9",
+"q": 0.89434,
+"reasons": [
+"q 0.89 (could be luck)",
+"-3.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|GLD",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "GLD",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 53,
+"mean_gross_bps": -2.653,
+"t": -0.437,
+"p": 0.6624722014442366,
+"cost_bps": 2.56,
+"net_bps": 0.093,
+"direction": "fade",
+"long_share": 0.547,
+"half1": {
+"n": 25,
+"mean": -6.209,
+"t": -0.648
+},
+"half2": {
+"n": 28,
+"mean": 0.522,
+"t": 0.067
+},
+"years": {
+"2016": 23.0,
+"2017": 13.6,
+"2018": -0.23,
+"2019": -20.56,
+"2020": -17.39,
+"2021": 23.79,
+"2022": -6.58,
+"2023": 7.47,
+"2024": -18.85
+},
+"years_agree": "2/2",
+"q": 0.92689,
+"reasons": [
+"only 53 trades",
+"q 0.93 (could be luck)",
+"0.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|IWM",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 61,
+"mean_gross_bps": 0.715,
+"t": 0.05,
+"p": 0.9601328092058693,
+"cost_bps": 0.699,
+"net_bps": 0.017,
+"direction": "follow",
+"long_share": 0.541,
+"half1": {
+"n": 41,
+"mean": -0.525,
+"t": -0.034
+},
+"half2": {
+"n": 20,
+"mean": 3.257,
+"t": 0.107
+},
+"years": {
+"2016": -13.66,
+"2017": 24.52,
+"2018": 12.89,
+"2019": -15.0,
+"2020": -22.59,
+"2021": 36.36,
+"2022": -24.74,
+"2023": 14.34,
+"2024": -45.8
+},
+"years_agree": "1/1",
+"q": 0.99609,
+"reasons": [
+"only 61 trades",
+"q 1.00 (could be luck)",
+"0.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|QQQ",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 75,
+"mean_gross_bps": -16.06,
+"t": -1.055,
+"p": 0.29136711108779473,
+"cost_bps": 0.554,
+"net_bps": 15.506,
+"direction": "fade",
+"long_share": 0.28,
+"half1": {
+"n": 45,
+"mean": -2.53,
+"t": -0.149
+},
+"half2": {
+"n": 30,
+"mean": -36.355,
+"t": -1.29
+},
+"years": {
+"2016": 9.98,
+"2017": 5.04,
+"2018": -6.51,
+"2019": -13.15,
+"2020": -30.69,
+"2021": -24.38,
+"2022": -71.91,
+"2023": 17.56,
+"2024": -15.53
+},
+"years_agree": "2/4",
+"q": 0.76166,
+"reasons": [
+"only 75 trades",
+"q 0.76 (could be luck)",
+"weak or reversed in 2016-2020",
+"same direction in 2/4 years"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|SPY",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 65,
+"mean_gross_bps": -0.93,
+"t": -0.079,
+"p": 0.9370620114964433,
+"cost_bps": 0.348,
+"net_bps": 0.582,
+"direction": "fade",
+"long_share": 0.323,
+"half1": {
+"n": 35,
+"mean": 22.587,
+"t": 1.852
+},
+"half2": {
+"n": 30,
+"mean": -28.367,
+"t": -1.398
+},
+"years": {
+"2016": -4.56,
+"2017": 14.68,
+"2018": 69.48,
+"2019": -2.5,
+"2020": -11.82,
+"2021": 9.91,
+"2022": -64.47,
+"2023": 11.82,
+"2024": -18.18
+},
+"years_agree": "1/2",
+"q": 0.99609,
+"reasons": [
+"only 65 trades",
+"q 1.00 (could be luck)",
+"0.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"same direction in 1/2 years"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|UNG",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "UNG",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 58,
+"mean_gross_bps": 24.311,
+"t": 0.925,
+"p": 0.3547614484738882,
+"cost_bps": 2.815,
+"net_bps": 21.496,
+"direction": "follow",
+"long_share": 0.534,
+"half1": {
+"n": 27,
+"mean": -21.099,
+"t": -1.003
+},
+"half2": {
+"n": 31,
+"mean": 63.862,
+"t": 1.425
+},
+"years": {
+"2016": -39.41,
+"2017": 3.05,
+"2018": -92.85,
+"2019": -12.7,
+"2020": 12.9,
+"2021": 8.26,
+"2022": 77.54,
+"2023": 9.08,
+"2024": 85.48
+},
+"years_agree": "1/1",
+"q": 0.81385,
+"reasons": [
+"only 58 trades",
+"q 0.81 (could be luck)",
+"weak or reversed in 2016-2020"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|XLE",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "XLE",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 75,
+"mean_gross_bps": -11.501,
+"t": -0.808,
+"p": 0.4193321020289212,
+"cost_bps": 8.109,
+"net_bps": 3.392,
+"direction": "fade",
+"long_share": 0.467,
+"half1": {
+"n": 42,
+"mean": -5.402,
+"t": -0.267
+},
+"half2": {
+"n": 33,
+"mean": -19.263,
+"t": -0.966
+},
+"years": {
+"2016": 29.87,
+"2017": -7.66,
+"2018": 84.09,
+"2019": -15.98,
+"2020": -97.68,
+"2021": -98.59,
+"2022": -22.0,
+"2023": -2.57,
+"2024": 10.45
+},
+"years_agree": "1/2",
+"q": 0.84697,
+"reasons": [
+"only 75 trades",
+"q 0.85 (could be luck)",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/2 years"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|XLF",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "XLF",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 67,
+"mean_gross_bps": -2.355,
+"t": -0.213,
+"p": 0.8315534946878133,
+"cost_bps": 3.644,
+"net_bps": -1.289,
+"direction": "fade",
+"long_share": 0.478,
+"half1": {
+"n": 30,
+"mean": -1.295,
+"t": -0.103
+},
+"half2": {
+"n": 37,
+"mean": -3.213,
+"t": -0.184
+},
+"years": {
+"2016": 61.75,
+"2017": -29.51,
+"2018": -6.43,
+"2019": 5.46,
+"2020": -35.27,
+"2021": 0.68,
+"2022": -27.91,
+"2023": 16.95,
+"2024": 10.43
+},
+"years_agree": "2/3",
+"q": 0.98293,
+"reasons": [
+"only 67 trades",
+"q 0.98 (could be luck)",
+"-1.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024"
+],
+"candidate": false
+},
+{
+"key": "O5s_5|XLK",
+"variant": "O5s_5",
+"hypothesis": "O5s_5",
+"symbol": "XLK",
+"skip_macro": false,
+"words": "Four bull (bear) days in a row: buy (sell) an early move against them at 10:00; 5-min bars",
+"source": "Al Brooks, trading the open videos",
+"n": 54,
+"mean_gross_bps": -43.859,
+"t": -2.567,
+"p": 0.01026451780240623,
+"cost_bps": 6.668,
+"net_bps": 37.191,
+"direction": "fade",
+"long_share": 0.278,
+"half1": {
+"n": 22,
+"mean": -65.509,
+"t": -2.333
+},
+"half2": {
+"n": 32,
+"mean": -28.974,
+"t": -1.354
+},
+"years": {
+"2016": -6.34,
+"2017": -10.93,
+"2018": -113.2,
+"2019": -29.75,
+"2020": -278.32,
+"2021": -28.79,
+"2022": -66.93,
+"2023": -11.29,
+"2024": -3.94
+},
+"years_agree": "2/2",
+"q": 0.08167,
+"reasons": [
+"only 54 trades",
+"q 0.08 (could be luck)"
+],
+"candidate": false
+}
+]
+}
