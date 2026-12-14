@@ -1,0 +1,8918 @@
+{
+"run": "2026-12-14T1909Z",
+"stage": 1,
+"design_years": "2016-01-04 to 2024-12-31",
+"design_last_year": 2024,
+"tests_this_run": 189,
+"tests_counted": 1669,
+"event_sources": {
+"cpi": "not fetched yet",
+"jobs": "not fetched yet",
+"earnings": "792 8-K item 2.02 filings from SEC EDGAR",
+"insider": "0 filing days from SEC insider transaction data sets"
+},
+"event_counts": {
+"baker_hughes": 366,
+"earnings_banks": 7,
+"earnings_banks_intraday": 122,
+"earnings_energy": 5,
+"earnings_energy_intraday": 43,
+"earnings_mega_tech": 228,
+"earnings_mega_tech_intraday": 28,
+"eia_gas": 385,
+"fomc": 71,
+"fomc_next_day": 71,
+"fomc_unscheduled": 1,
+"month_end": 107,
+"month_start": 321,
+"opex": 106,
+"quad_witching": 36
+},
+"results": [
+{
+"key": "S0_5|SPY",
+"variant": "S0_5",
+"hypothesis": "S0_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -41.824,
+"t": -46.978,
+"p": 0.0,
+"cost_bps": 10.074,
+"net_bps": -51.897,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -38.153,
+"t": -33.036
+},
+"half2": {
+"n": 1004,
+"mean": -46.423,
+"t": -33.74
+},
+"years": {
+"2016": -36.37,
+"2017": -16.77,
+"2018": -41.33,
+"2019": -36.05,
+"2020": -60.09,
+"2021": -35.92,
+"2022": -74.33,
+"2023": -43.63,
+"2024": -31.89
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-51.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5|QQQ",
+"variant": "S0_5",
+"hypothesis": "S0_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -53.295,
+"t": -59.724,
+"p": 0.0,
+"cost_bps": 15.903,
+"net_bps": -69.198,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -46.632,
+"t": -39.709
+},
+"half2": {
+"n": 1002,
+"mean": -61.607,
+"t": -46.524
+},
+"years": {
+"2016": -36.37,
+"2017": -24.94,
+"2018": -58.87,
+"2019": -45.25,
+"2020": -67.61,
+"2021": -51.61,
+"2022": -87.5,
+"2023": -58.89,
+"2024": -48.58
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-69.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5|IWM",
+"variant": "S0_5",
+"hypothesis": "S0_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -64.905,
+"t": -89.778,
+"p": 0.0,
+"cost_bps": 21.798,
+"net_bps": -86.702,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -58.338,
+"t": -57.703
+},
+"half2": {
+"n": 1000,
+"mean": -73.1,
+"t": -75.83
+},
+"years": {
+"2016": -55.04,
+"2017": -44.77,
+"2018": -61.64,
+"2019": -55.16,
+"2020": -74.98,
+"2021": -73.47,
+"2022": -80.13,
+"2023": -70.13,
+"2024": -68.64
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-86.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10|SPY",
+"variant": "S0_10",
+"hypothesis": "S0_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -28.952,
+"t": -28.626,
+"p": 3.18098470524857e-180,
+"cost_bps": 7.275,
+"net_bps": -36.227,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -25.915,
+"t": -20.3
+},
+"half2": {
+"n": 1004,
+"mean": -32.759,
+"t": -20.276
+},
+"years": {
+"2016": -25.54,
+"2017": -9.38,
+"2018": -23.58,
+"2019": -21.22,
+"2020": -49.67,
+"2021": -20.99,
+"2022": -59.97,
+"2023": -29.92,
+"2024": -20.23
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-36.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10|QQQ",
+"variant": "S0_10",
+"hypothesis": "S0_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -41.414,
+"t": -37.285,
+"p": 2.871464995262282e-304,
+"cost_bps": 11.877,
+"net_bps": -53.29,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -35.599,
+"t": -25.057
+},
+"half2": {
+"n": 1002,
+"mean": -48.668,
+"t": -28.103
+},
+"years": {
+"2016": -29.98,
+"2017": -17.47,
+"2018": -41.06,
+"2019": -28.59,
+"2020": -60.7,
+"2021": -38.34,
+"2022": -82.79,
+"2023": -39.79,
+"2024": -33.88
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-53.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10|IWM",
+"variant": "S0_10",
+"hypothesis": "S0_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -52.984,
+"t": -51.464,
+"p": 0.0,
+"cost_bps": 17.599,
+"net_bps": -70.584,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -45.878,
+"t": -33.14
+},
+"half2": {
+"n": 1000,
+"mean": -61.853,
+"t": -41.4
+},
+"years": {
+"2016": -45.71,
+"2017": -29.17,
+"2018": -45.97,
+"2019": -41.27,
+"2020": -67.1,
+"2021": -65.14,
+"2022": -73.26,
+"2023": -55.57,
+"2024": -53.37
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-70.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20|SPY",
+"variant": "S0_20",
+"hypothesis": "S0_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -16.79,
+"t": -14.68,
+"p": 8.714683569239277e-49,
+"cost_bps": 5.303,
+"net_bps": -22.093,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -14.567,
+"t": -9.99
+},
+"half2": {
+"n": 1004,
+"mean": -19.576,
+"t": -10.79
+},
+"years": {
+"2016": -13.94,
+"2017": -5.15,
+"2018": -8.62,
+"2019": -11.13,
+"2020": -33.85,
+"2021": -13.6,
+"2022": -35.74,
+"2023": -17.66,
+"2024": -11.34
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-22.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20|QQQ",
+"variant": "S0_20",
+"hypothesis": "S0_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -26.018,
+"t": -19.791,
+"p": 3.540906707347025e-87,
+"cost_bps": 9.008,
+"net_bps": -35.027,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -23.454,
+"t": -14.181
+},
+"half2": {
+"n": 1002,
+"mean": -29.217,
+"t": -13.837
+},
+"years": {
+"2016": -18.56,
+"2017": -7.13,
+"2018": -26.81,
+"2019": -14.43,
+"2020": -50.11,
+"2021": -20.07,
+"2022": -62.13,
+"2023": -23.21,
+"2024": -11.63
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-35.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20|IWM",
+"variant": "S0_20",
+"hypothesis": "S0_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -36.046,
+"t": -26.808,
+"p": 2.6128323475174925e-158,
+"cost_bps": 13.405,
+"net_bps": -49.451,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -32.337,
+"t": -18.467
+},
+"half2": {
+"n": 1000,
+"mean": -40.674,
+"t": -19.555
+},
+"years": {
+"2016": -32.12,
+"2017": -17.65,
+"2018": -31.01,
+"2019": -25.5,
+"2020": -55.21,
+"2021": -44.77,
+"2022": -52.63,
+"2023": -30.68,
+"2024": -34.51
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-49.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5t|SPY",
+"variant": "S0_5t",
+"hypothesis": "S0_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -40.589,
+"t": -43.397,
+"p": 0.0,
+"cost_bps": 11.305,
+"net_bps": -51.895,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -37.468,
+"t": -29.892
+},
+"half2": {
+"n": 1004,
+"mean": -44.5,
+"t": -31.88
+},
+"years": {
+"2016": -40.14,
+"2017": -26.54,
+"2018": -40.74,
+"2019": -41.36,
+"2020": -38.55,
+"2021": -36.23,
+"2022": -52.39,
+"2023": -49.79,
+"2024": -39.68
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-51.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5t|QQQ",
+"variant": "S0_5t",
+"hypothesis": "S0_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -41.428,
+"t": -38.95,
+"p": 0.0,
+"cost_bps": 17.611,
+"net_bps": -59.04,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -37.087,
+"t": -26.516
+},
+"half2": {
+"n": 1002,
+"mean": -46.844,
+"t": -28.94
+},
+"years": {
+"2016": -28.22,
+"2017": -33.34,
+"2018": -44.18,
+"2019": -39.68,
+"2020": -40.02,
+"2021": -44.73,
+"2022": -56.29,
+"2023": -47.23,
+"2024": -39.22
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-59.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5t|IWM",
+"variant": "S0_5t",
+"hypothesis": "S0_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -51.402,
+"t": -47.648,
+"p": 0.0,
+"cost_bps": 23.596,
+"net_bps": -74.997,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -48.125,
+"t": -32.99
+},
+"half2": {
+"n": 1000,
+"mean": -55.491,
+"t": -34.825
+},
+"years": {
+"2016": -46.48,
+"2017": -48.07,
+"2018": -56.91,
+"2019": -50.56,
+"2020": -38.73,
+"2021": -56.27,
+"2022": -49.53,
+"2023": -58.62,
+"2024": -57.55
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-75.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10t|SPY",
+"variant": "S0_10t",
+"hypothesis": "S0_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -23.71,
+"t": -21.137,
+"p": 3.6166383888235175e-99,
+"cost_bps": 6.435,
+"net_bps": -30.145,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -21.894,
+"t": -15.38
+},
+"half2": {
+"n": 1004,
+"mean": -25.984,
+"t": -14.528
+},
+"years": {
+"2016": -21.85,
+"2017": -10.66,
+"2018": -24.8,
+"2019": -21.05,
+"2020": -31.04,
+"2021": -17.55,
+"2022": -42.77,
+"2023": -25.12,
+"2024": -18.56
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-30.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10t|QQQ",
+"variant": "S0_10t",
+"hypothesis": "S0_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -26.288,
+"t": -20.353,
+"p": 4.410984323879756e-92,
+"cost_bps": 11.086,
+"net_bps": -37.374,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -23.547,
+"t": -14.521
+},
+"half2": {
+"n": 1002,
+"mean": -29.707,
+"t": -14.297
+},
+"years": {
+"2016": -25.81,
+"2017": -16.88,
+"2018": -27.16,
+"2019": -21.29,
+"2020": -26.58,
+"2021": -24.8,
+"2022": -45.51,
+"2023": -25.93,
+"2024": -22.66
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-37.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10t|IWM",
+"variant": "S0_10t",
+"hypothesis": "S0_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -35.651,
+"t": -25.917,
+"p": 4.295143747832259e-148,
+"cost_bps": 16.421,
+"net_bps": -52.072,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -31.915,
+"t": -17.539
+},
+"half2": {
+"n": 1000,
+"mean": -40.312,
+"t": -19.284
+},
+"years": {
+"2016": -32.8,
+"2017": -26.58,
+"2018": -39.15,
+"2019": -30.6,
+"2020": -30.48,
+"2021": -40.47,
+"2022": -39.38,
+"2023": -41.62,
+"2024": -39.79
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-52.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20t|SPY",
+"variant": "S0_20t",
+"hypothesis": "S0_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -11.822,
+"t": -9.25,
+"p": 2.252936402536717e-20,
+"cost_bps": 2.911,
+"net_bps": -14.734,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -13.677,
+"t": -8.526
+},
+"half2": {
+"n": 1004,
+"mean": -9.499,
+"t": -4.61
+},
+"years": {
+"2016": -13.01,
+"2017": -3.66,
+"2018": -12.14,
+"2019": -12.8,
+"2020": -26.67,
+"2021": -9.39,
+"2022": -18.95,
+"2023": -3.68,
+"2024": -5.94
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20t|QQQ",
+"variant": "S0_20t",
+"hypothesis": "S0_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -12.806,
+"t": -8.157,
+"p": 3.44256680792647e-16,
+"cost_bps": 5.411,
+"net_bps": -18.218,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -11.19,
+"t": -5.615
+},
+"half2": {
+"n": 1002,
+"mean": -14.823,
+"t": -5.92
+},
+"years": {
+"2016": -11.39,
+"2017": -5.64,
+"2018": -8.51,
+"2019": -13.03,
+"2020": -17.33,
+"2021": -7.89,
+"2022": -31.16,
+"2023": -13.86,
+"2024": -6.5
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20t|IWM",
+"variant": "S0_20t",
+"hypothesis": "S0_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -18.164,
+"t": -10.963,
+"p": 5.756418166964202e-28,
+"cost_bps": 8.61,
+"net_bps": -26.773,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -16.49,
+"t": -7.89
+},
+"half2": {
+"n": 1000,
+"mean": -20.252,
+"t": -7.618
+},
+"years": {
+"2016": -18.36,
+"2017": -13.55,
+"2018": -11.72,
+"2019": -20.21,
+"2020": -18.56,
+"2021": -18.34,
+"2022": -13.52,
+"2023": -22.18,
+"2024": -26.99
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-26.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5h|SPY",
+"variant": "S0_5h",
+"hypothesis": "S0_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -32.395,
+"t": -36.161,
+"p": 2.5417396449632466e-286,
+"cost_bps": 8.184,
+"net_bps": -40.579,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -29.769,
+"t": -25.361
+},
+"half2": {
+"n": 1004,
+"mean": -35.684,
+"t": -25.936
+},
+"years": {
+"2016": -27.21,
+"2017": -14.56,
+"2018": -33.14,
+"2019": -27.8,
+"2020": -46.02,
+"2021": -27.87,
+"2022": -52.05,
+"2023": -34.85,
+"2024": -28.02
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-40.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5h|QQQ",
+"variant": "S0_5h",
+"hypothesis": "S0_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -39.697,
+"t": -40.577,
+"p": 0.0,
+"cost_bps": 13.595,
+"net_bps": -53.292,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -34.376,
+"t": -26.997
+},
+"half2": {
+"n": 1002,
+"mean": -46.335,
+"t": -30.999
+},
+"years": {
+"2016": -26.81,
+"2017": -20.06,
+"2018": -44.06,
+"2019": -32.28,
+"2020": -48.59,
+"2021": -38.64,
+"2022": -69.1,
+"2023": -43.41,
+"2024": -34.32
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-53.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_5h|IWM",
+"variant": "S0_5h",
+"hypothesis": "S0_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -49.947,
+"t": -53.893,
+"p": 0.0,
+"cost_bps": 19.441,
+"net_bps": -69.388,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -45.156,
+"t": -37.032
+},
+"half2": {
+"n": 1000,
+"mean": -55.926,
+"t": -39.924
+},
+"years": {
+"2016": -42.95,
+"2017": -32.19,
+"2018": -51.02,
+"2019": -44.35,
+"2020": -55.23,
+"2021": -57.37,
+"2022": -58.34,
+"2023": -55.04,
+"2024": -52.95
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-69.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10h|SPY",
+"variant": "S0_10h",
+"hypothesis": "S0_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -20.761,
+"t": -21.276,
+"p": 1.9033559158646706e-100,
+"cost_bps": 5.119,
+"net_bps": -25.88,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -20.054,
+"t": -16.233
+},
+"half2": {
+"n": 1004,
+"mean": -21.647,
+"t": -13.863
+},
+"years": {
+"2016": -19.7,
+"2017": -7.67,
+"2018": -17.5,
+"2019": -16.19,
+"2020": -39.06,
+"2021": -15.17,
+"2022": -40.07,
+"2023": -19.18,
+"2024": -12.22
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-25.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10h|QQQ",
+"variant": "S0_10h",
+"hypothesis": "S0_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -26.22,
+"t": -23.482,
+"p": 6.249024040946093e-122,
+"cost_bps": 9.099,
+"net_bps": -35.32,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -22.983,
+"t": -16.039
+},
+"half2": {
+"n": 1002,
+"mean": -30.258,
+"t": -17.252
+},
+"years": {
+"2016": -16.6,
+"2017": -13.71,
+"2018": -24.07,
+"2019": -21.24,
+"2020": -39.16,
+"2021": -23.14,
+"2022": -54.27,
+"2023": -22.54,
+"2024": -21.16
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-35.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_10h|IWM",
+"variant": "S0_10h",
+"hypothesis": "S0_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -36.648,
+"t": -32.247,
+"p": 3.8233363297401115e-228,
+"cost_bps": 13.676,
+"net_bps": -50.324,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -32.789,
+"t": -22.383
+},
+"half2": {
+"n": 1000,
+"mean": -41.463,
+"t": -23.379
+},
+"years": {
+"2016": -30.73,
+"2017": -20.69,
+"2018": -35.2,
+"2019": -30.32,
+"2020": -46.92,
+"2021": -43.0,
+"2022": -47.73,
+"2023": -39.75,
+"2024": -35.34
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-50.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20h|SPY",
+"variant": "S0_20h",
+"hypothesis": "S0_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -11.99,
+"t": -11.427,
+"p": 3.080301370208267e-30,
+"cost_bps": 2.86,
+"net_bps": -14.85,
+"direction": "follow",
+"long_share": 0.483,
+"half1": {
+"n": 1258,
+"mean": -12.47,
+"t": -9.101
+},
+"half2": {
+"n": 1004,
+"mean": -11.389,
+"t": -7.005
+},
+"years": {
+"2016": -10.51,
+"2017": -2.53,
+"2018": -10.35,
+"2019": -11.8,
+"2020": -27.06,
+"2021": -8.08,
+"2022": -25.27,
+"2023": -6.33,
+"2024": -5.88
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20h|QQQ",
+"variant": "S0_20h",
+"hypothesis": "S0_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -13.839,
+"t": -11.148,
+"p": 7.312462481554608e-29,
+"cost_bps": 5.417,
+"net_bps": -19.256,
+"direction": "follow",
+"long_share": 0.493,
+"half1": {
+"n": 1250,
+"mean": -12.866,
+"t": -8.278
+},
+"half2": {
+"n": 1002,
+"mean": -15.052,
+"t": -7.502
+},
+"years": {
+"2016": -6.28,
+"2017": -3.97,
+"2018": -17.57,
+"2019": -13.15,
+"2020": -23.3,
+"2021": -9.55,
+"2022": -32.72,
+"2023": -11.76,
+"2024": -6.27
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-19.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S0_20h|IWM",
+"variant": "S0_20h",
+"hypothesis": "S0_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "coin toss on every bar (the baseline); 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -19.59,
+"t": -15.182,
+"p": 4.6304269442533454e-52,
+"cost_bps": 8.556,
+"net_bps": -28.146,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1248,
+"mean": -16.808,
+"t": -10.164
+},
+"half2": {
+"n": 1000,
+"mean": -23.063,
+"t": -11.339
+},
+"years": {
+"2016": -15.35,
+"2017": -11.73,
+"2018": -14.72,
+"2019": -12.39,
+"2020": -29.76,
+"2021": -20.18,
+"2022": -30.41,
+"2023": -20.97,
+"2024": -20.7
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-28.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5|SPY",
+"variant": "S1_5",
+"hypothesis": "S1_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -19.727,
+"t": -31.866,
+"p": 7.818801727916309e-223,
+"cost_bps": 4.728,
+"net_bps": -24.454,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -19.991,
+"t": -24.332
+},
+"half2": {
+"n": 1004,
+"mean": -19.396,
+"t": -20.604
+},
+"years": {
+"2016": -14.85,
+"2017": -11.99,
+"2018": -21.12,
+"2019": -17.43,
+"2020": -34.48,
+"2021": -17.56,
+"2022": -30.52,
+"2023": -14.22,
+"2024": -15.27
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-24.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5|QQQ",
+"variant": "S1_5",
+"hypothesis": "S1_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -25.891,
+"t": -38.584,
+"p": 0.0,
+"cost_bps": 7.57,
+"net_bps": -33.461,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -23.726,
+"t": -26.412
+},
+"half2": {
+"n": 1002,
+"mean": -28.592,
+"t": -28.499
+},
+"years": {
+"2016": -18.84,
+"2017": -14.58,
+"2018": -26.73,
+"2019": -19.15,
+"2020": -39.21,
+"2021": -26.37,
+"2022": -42.94,
+"2023": -19.06,
+"2024": -25.96
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-33.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5|IWM",
+"variant": "S1_5",
+"hypothesis": "S1_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -33.626,
+"t": -48.712,
+"p": 0.0,
+"cost_bps": 11.181,
+"net_bps": -44.806,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -31.691,
+"t": -35.14
+},
+"half2": {
+"n": 1000,
+"mean": -36.04,
+"t": -33.876
+},
+"years": {
+"2016": -27.89,
+"2017": -25.11,
+"2018": -29.55,
+"2019": -26.85,
+"2020": -48.94,
+"2021": -39.64,
+"2022": -40.91,
+"2023": -29.49,
+"2024": -34.04
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-44.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10|SPY",
+"variant": "S1_10",
+"hypothesis": "S1_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -15.114,
+"t": -19.435,
+"p": 3.931107486006764e-84,
+"cost_bps": 4.064,
+"net_bps": -19.179,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -15.817,
+"t": -15.582
+},
+"half2": {
+"n": 1004,
+"mean": -14.234,
+"t": -11.812
+},
+"years": {
+"2016": -10.72,
+"2017": -7.53,
+"2018": -15.5,
+"2019": -13.1,
+"2020": -32.12,
+"2021": -12.23,
+"2022": -26.36,
+"2023": -7.52,
+"2024": -10.79
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-19.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10|QQQ",
+"variant": "S1_10",
+"hypothesis": "S1_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -21.992,
+"t": -24.755,
+"p": 2.7074118316021376e-135,
+"cost_bps": 6.689,
+"net_bps": -28.681,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -19.951,
+"t": -17.363
+},
+"half2": {
+"n": 1002,
+"mean": -24.537,
+"t": -17.7
+},
+"years": {
+"2016": -16.53,
+"2017": -10.94,
+"2018": -21.09,
+"2019": -12.7,
+"2020": -38.32,
+"2021": -23.87,
+"2022": -40.97,
+"2023": -12.18,
+"2024": -21.07
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-28.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10|IWM",
+"variant": "S1_10",
+"hypothesis": "S1_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -29.335,
+"t": -33.037,
+"p": 2.3681422351894645e-239,
+"cost_bps": 9.988,
+"net_bps": -39.323,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -26.491,
+"t": -22.883
+},
+"half2": {
+"n": 1000,
+"mean": -32.884,
+"t": -24.008
+},
+"years": {
+"2016": -23.29,
+"2017": -20.6,
+"2018": -20.48,
+"2019": -20.22,
+"2020": -47.7,
+"2021": -38.57,
+"2022": -36.59,
+"2023": -24.92,
+"2024": -31.35
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-39.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20|SPY",
+"variant": "S1_20",
+"hypothesis": "S1_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -9.348,
+"t": -10.144,
+"p": 3.540145074962409e-24,
+"cost_bps": 3.457,
+"net_bps": -12.805,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -10.63,
+"t": -9.144
+},
+"half2": {
+"n": 1004,
+"mean": -7.74,
+"t": -5.235
+},
+"years": {
+"2016": -8.2,
+"2017": -4.77,
+"2018": -6.28,
+"2019": -7.71,
+"2020": -26.08,
+"2021": -2.95,
+"2022": -14.64,
+"2023": -4.69,
+"2024": -8.68
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20|QQQ",
+"variant": "S1_20",
+"hypothesis": "S1_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -12.876,
+"t": -11.942,
+"p": 7.158017088173984e-33,
+"cost_bps": 5.718,
+"net_bps": -18.594,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -11.904,
+"t": -8.775
+},
+"half2": {
+"n": 1002,
+"mean": -14.087,
+"t": -8.122
+},
+"years": {
+"2016": -7.04,
+"2017": -5.71,
+"2018": -11.55,
+"2019": -6.74,
+"2020": -28.33,
+"2021": -11.93,
+"2022": -25.81,
+"2023": -3.17,
+"2024": -15.37
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20|IWM",
+"variant": "S1_20",
+"hypothesis": "S1_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -21.262,
+"t": -19.169,
+"p": 6.691111498212905e-82,
+"cost_bps": 8.525,
+"net_bps": -29.787,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -20.089,
+"t": -14.098
+},
+"half2": {
+"n": 1000,
+"mean": -22.726,
+"t": -13.005
+},
+"years": {
+"2016": -14.12,
+"2017": -14.96,
+"2018": -11.01,
+"2019": -15.31,
+"2020": -44.85,
+"2021": -29.0,
+"2022": -26.2,
+"2023": -15.23,
+"2024": -20.36
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-29.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5t|SPY",
+"variant": "S1_5t",
+"hypothesis": "S1_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -17.451,
+"t": -29.035,
+"p": 2.3697455822959676e-185,
+"cost_bps": 4.592,
+"net_bps": -22.043,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -18.208,
+"t": -22.725
+},
+"half2": {
+"n": 1004,
+"mean": -16.503,
+"t": -18.169
+},
+"years": {
+"2016": -16.16,
+"2017": -15.35,
+"2018": -17.98,
+"2019": -18.11,
+"2020": -23.41,
+"2021": -15.39,
+"2022": -17.41,
+"2023": -14.53,
+"2024": -18.65
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-22.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5t|QQQ",
+"variant": "S1_5t",
+"hypothesis": "S1_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -18.043,
+"t": -25.759,
+"p": 2.5583513296858403e-146,
+"cost_bps": 7.098,
+"net_bps": -25.14,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -17.278,
+"t": -18.145
+},
+"half2": {
+"n": 1002,
+"mean": -18.997,
+"t": -18.394
+},
+"years": {
+"2016": -14.75,
+"2017": -13.71,
+"2018": -17.05,
+"2019": -17.08,
+"2020": -23.75,
+"2021": -20.85,
+"2022": -22.24,
+"2023": -12.85,
+"2024": -19.97
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-25.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5t|IWM",
+"variant": "S1_5t",
+"hypothesis": "S1_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -24.597,
+"t": -31.644,
+"p": 9.278687168858635e-220,
+"cost_bps": 10.203,
+"net_bps": -34.799,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -24.034,
+"t": -24.202
+},
+"half2": {
+"n": 1000,
+"mean": -25.299,
+"t": -20.534
+},
+"years": {
+"2016": -21.67,
+"2017": -23.63,
+"2018": -24.91,
+"2019": -23.04,
+"2020": -26.92,
+"2021": -27.82,
+"2022": -19.98,
+"2023": -22.42,
+"2024": -30.94
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-34.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10t|SPY",
+"variant": "S1_10t",
+"hypothesis": "S1_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -11.752,
+"t": -15.248,
+"p": 1.6927590025617083e-52,
+"cost_bps": 3.312,
+"net_bps": -15.064,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -12.073,
+"t": -11.952
+},
+"half2": {
+"n": 1004,
+"mean": -11.351,
+"t": -9.544
+},
+"years": {
+"2016": -9.26,
+"2017": -7.86,
+"2018": -11.64,
+"2019": -12.88,
+"2020": -18.67,
+"2021": -10.8,
+"2022": -13.62,
+"2023": -9.47,
+"2024": -11.51
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10t|QQQ",
+"variant": "S1_10t",
+"hypothesis": "S1_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -13.114,
+"t": -14.192,
+"p": 1.0271803852212793e-45,
+"cost_bps": 5.504,
+"net_bps": -18.618,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -12.104,
+"t": -10.041
+},
+"half2": {
+"n": 1002,
+"mean": -14.374,
+"t": -10.038
+},
+"years": {
+"2016": -13.85,
+"2017": -9.51,
+"2018": -8.13,
+"2019": -8.6,
+"2020": -20.34,
+"2021": -16.69,
+"2022": -17.28,
+"2023": -7.45,
+"2024": -16.0
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10t|IWM",
+"variant": "S1_10t",
+"hypothesis": "S1_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -19.245,
+"t": -19.699,
+"p": 2.1980384314934593e-86,
+"cost_bps": 8.252,
+"net_bps": -27.497,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -18.405,
+"t": -14.499
+},
+"half2": {
+"n": 1000,
+"mean": -20.293,
+"t": -13.341
+},
+"years": {
+"2016": -15.97,
+"2017": -20.71,
+"2018": -15.64,
+"2019": -14.11,
+"2020": -25.55,
+"2021": -23.11,
+"2022": -13.01,
+"2023": -17.97,
+"2024": -27.04
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-27.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20t|SPY",
+"variant": "S1_20t",
+"hypothesis": "S1_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -6.129,
+"t": -6.119,
+"p": 9.440274128321826e-10,
+"cost_bps": 1.936,
+"net_bps": -8.065,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -7.451,
+"t": -5.79
+},
+"half2": {
+"n": 1004,
+"mean": -4.473,
+"t": -2.834
+},
+"years": {
+"2016": -6.75,
+"2017": -3.86,
+"2018": -2.56,
+"2019": -7.61,
+"2020": -16.42,
+"2021": -3.74,
+"2022": -6.87,
+"2023": -3.86,
+"2024": -3.43
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20t|QQQ",
+"variant": "S1_20t",
+"hypothesis": "S1_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -5.857,
+"t": -4.724,
+"p": 2.306845846451432e-06,
+"cost_bps": 3.433,
+"net_bps": -9.29,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -6.243,
+"t": -3.969
+},
+"half2": {
+"n": 1002,
+"mean": -5.376,
+"t": -2.717
+},
+"years": {
+"2016": -7.45,
+"2017": -3.6,
+"2018": -3.09,
+"2019": -2.83,
+"2020": -14.16,
+"2021": -5.16,
+"2022": -5.17,
+"2023": -1.37,
+"2024": -9.74
+},
+"years_agree": "0/9",
+"q": 1e-05,
+"reasons": [
+"-9.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20t|IWM",
+"variant": "S1_20t",
+"hypothesis": "S1_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -12.433,
+"t": -9.733,
+"p": 2.1704327303829923e-22,
+"cost_bps": 5.39,
+"net_bps": -17.824,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -12.317,
+"t": -7.465
+},
+"half2": {
+"n": 1000,
+"mean": -12.579,
+"t": -6.282
+},
+"years": {
+"2016": -11.49,
+"2017": -12.94,
+"2018": -2.14,
+"2019": -10.78,
+"2020": -24.11,
+"2021": -15.03,
+"2022": -5.77,
+"2023": -14.04,
+"2024": -15.46
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-17.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5h|SPY",
+"variant": "S1_5h",
+"hypothesis": "S1_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -15.19,
+"t": -25.292,
+"p": 3.905942009401883e-141,
+"cost_bps": 3.843,
+"net_bps": -19.033,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -15.538,
+"t": -19.447
+},
+"half2": {
+"n": 1004,
+"mean": -14.754,
+"t": -16.204
+},
+"years": {
+"2016": -12.22,
+"2017": -9.49,
+"2018": -15.03,
+"2019": -14.85,
+"2020": -26.04,
+"2021": -13.89,
+"2022": -19.99,
+"2023": -12.16,
+"2024": -12.97
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-19.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5h|QQQ",
+"variant": "S1_5h",
+"hypothesis": "S1_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -18.826,
+"t": -27.827,
+"p": 2.0640782844721756e-170,
+"cost_bps": 6.228,
+"net_bps": -25.054,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -17.155,
+"t": -18.827
+},
+"half2": {
+"n": 1002,
+"mean": -20.911,
+"t": -20.775
+},
+"years": {
+"2016": -13.3,
+"2017": -11.83,
+"2018": -18.6,
+"2019": -14.36,
+"2020": -27.59,
+"2021": -21.98,
+"2022": -27.69,
+"2023": -13.45,
+"2024": -20.46
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-25.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_5h|IWM",
+"variant": "S1_5h",
+"hypothesis": "S1_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -25.57,
+"t": -35.571,
+"p": 3.8817456419913447e-277,
+"cost_bps": 9.238,
+"net_bps": -34.809,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -24.823,
+"t": -27.166
+},
+"half2": {
+"n": 1000,
+"mean": -26.503,
+"t": -23.151
+},
+"years": {
+"2016": -21.22,
+"2017": -21.39,
+"2018": -23.3,
+"2019": -20.72,
+"2020": -37.41,
+"2021": -29.73,
+"2022": -25.06,
+"2023": -22.83,
+"2024": -28.34
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-34.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10h|SPY",
+"variant": "S1_10h",
+"hypothesis": "S1_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -10.147,
+"t": -14.054,
+"p": 7.288718145111428e-45,
+"cost_bps": 2.847,
+"net_bps": -12.995,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -10.866,
+"t": -11.287
+},
+"half2": {
+"n": 1004,
+"mean": -9.247,
+"t": -8.473
+},
+"years": {
+"2016": -7.67,
+"2017": -6.13,
+"2018": -9.79,
+"2019": -10.55,
+"2020": -20.13,
+"2021": -7.42,
+"2022": -14.86,
+"2023": -7.32,
+"2024": -7.39
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-13.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10h|QQQ",
+"variant": "S1_10h",
+"hypothesis": "S1_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -13.942,
+"t": -16.412,
+"p": 1.559863666228395e-60,
+"cost_bps": 4.864,
+"net_bps": -18.806,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -12.906,
+"t": -11.72
+},
+"half2": {
+"n": 1002,
+"mean": -15.234,
+"t": -11.495
+},
+"years": {
+"2016": -13.25,
+"2017": -8.32,
+"2018": -10.25,
+"2019": -6.95,
+"2020": -25.62,
+"2021": -16.54,
+"2022": -24.11,
+"2023": -6.07,
+"2024": -14.14
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_10h|IWM",
+"variant": "S1_10h",
+"hypothesis": "S1_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -20.282,
+"t": -23.428,
+"p": 2.222178257988345e-121,
+"cost_bps": 7.406,
+"net_bps": -27.688,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -19.056,
+"t": -17.163
+},
+"half2": {
+"n": 1000,
+"mean": -21.812,
+"t": -15.972
+},
+"years": {
+"2016": -18.36,
+"2017": -16.58,
+"2018": -12.97,
+"2019": -13.74,
+"2020": -33.5,
+"2021": -25.13,
+"2022": -19.9,
+"2023": -18.18,
+"2024": -23.98
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-27.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20h|SPY",
+"variant": "S1_20h",
+"hypothesis": "S1_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2262,
+"mean_gross_bps": -6.273,
+"t": -7.576,
+"p": 3.5716953883797334e-14,
+"cost_bps": 1.921,
+"net_bps": -8.194,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1258,
+"mean": -6.888,
+"t": -6.427
+},
+"half2": {
+"n": 1004,
+"mean": -5.502,
+"t": -4.249
+},
+"years": {
+"2016": -5.4,
+"2017": -5.0,
+"2018": -2.54,
+"2019": -5.9,
+"2020": -15.54,
+"2021": -2.93,
+"2022": -8.52,
+"2023": -5.45,
+"2024": -5.12
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20h|QQQ",
+"variant": "S1_20h",
+"hypothesis": "S1_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2252,
+"mean_gross_bps": -7.027,
+"t": -6.994,
+"p": 2.664517441511694e-12,
+"cost_bps": 3.396,
+"net_bps": -10.423,
+"direction": "follow",
+"long_share": 0.571,
+"half1": {
+"n": 1250,
+"mean": -6.648,
+"t": -5.186
+},
+"half2": {
+"n": 1002,
+"mean": -7.501,
+"t": -4.703
+},
+"years": {
+"2016": -4.89,
+"2017": -3.34,
+"2018": -4.88,
+"2019": -2.28,
+"2020": -17.74,
+"2021": -7.3,
+"2022": -9.98,
+"2023": -2.02,
+"2024": -10.63
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-10.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S1_20h|IWM",
+"variant": "S1_20h",
+"hypothesis": "S1_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "good trend bar with the EMA20 trend, go its way; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2248,
+"mean_gross_bps": -13.078,
+"t": -12.741,
+"p": 3.4958563445407937e-37,
+"cost_bps": 5.339,
+"net_bps": -18.418,
+"direction": "follow",
+"long_share": 0.527,
+"half1": {
+"n": 1248,
+"mean": -12.682,
+"t": -9.657
+},
+"half2": {
+"n": 1000,
+"mean": -13.573,
+"t": -8.353
+},
+"years": {
+"2016": -10.12,
+"2017": -10.9,
+"2018": -5.71,
+"2019": -8.58,
+"2020": -27.96,
+"2021": -15.17,
+"2022": -10.28,
+"2023": -15.25,
+"2024": -13.6
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5|SPY",
+"variant": "S2_5",
+"hypothesis": "S2_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -7.618,
+"t": -19.448,
+"p": 3.00434162086896e-84,
+"cost_bps": 1.952,
+"net_bps": -9.571,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -7.476,
+"t": -14.148
+},
+"half2": {
+"n": 1003,
+"mean": -7.797,
+"t": -13.355
+},
+"years": {
+"2016": -4.12,
+"2017": -5.85,
+"2018": -7.8,
+"2019": -5.93,
+"2020": -13.62,
+"2021": -6.36,
+"2022": -11.52,
+"2023": -5.3,
+"2024": -8.0
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5|QQQ",
+"variant": "S2_5",
+"hypothesis": "S2_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -9.72,
+"t": -23.303,
+"p": 4.088692665978926e-120,
+"cost_bps": 3.055,
+"net_bps": -12.776,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -8.93,
+"t": -16.178
+},
+"half2": {
+"n": 994,
+"mean": -10.71,
+"t": -16.862
+},
+"years": {
+"2016": -5.87,
+"2017": -7.63,
+"2018": -9.66,
+"2019": -7.34,
+"2020": -14.09,
+"2021": -9.94,
+"2022": -15.91,
+"2023": -6.18,
+"2024": -10.76
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5|IWM",
+"variant": "S2_5",
+"hypothesis": "S2_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -12.674,
+"t": -28.422,
+"p": 1.0884278695412351e-177,
+"cost_bps": 4.313,
+"net_bps": -16.987,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -12.567,
+"t": -20.831
+},
+"half2": {
+"n": 997,
+"mean": -12.808,
+"t": -19.343
+},
+"years": {
+"2016": -10.03,
+"2017": -9.91,
+"2018": -13.37,
+"2019": -9.6,
+"2020": -19.91,
+"2021": -15.43,
+"2022": -14.93,
+"2023": -10.62,
+"2024": -10.2
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-17.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10|SPY",
+"variant": "S2_10",
+"hypothesis": "S2_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -6.45,
+"t": -12.785,
+"p": 1.9975644432746052e-37,
+"cost_bps": 1.777,
+"net_bps": -8.226,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -6.289,
+"t": -9.354
+},
+"half2": {
+"n": 1003,
+"mean": -6.651,
+"t": -8.714
+},
+"years": {
+"2016": -2.85,
+"2017": -4.7,
+"2018": -4.98,
+"2019": -4.89,
+"2020": -13.97,
+"2021": -6.49,
+"2022": -10.18,
+"2023": -5.28,
+"2024": -4.64
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10|QQQ",
+"variant": "S2_10",
+"hypothesis": "S2_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -9.506,
+"t": -16.767,
+"p": 4.2367054697211773e-63,
+"cost_bps": 2.831,
+"net_bps": -12.337,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -8.471,
+"t": -11.403
+},
+"half2": {
+"n": 994,
+"mean": -10.801,
+"t": -12.368
+},
+"years": {
+"2016": -6.06,
+"2017": -7.79,
+"2018": -8.18,
+"2019": -6.07,
+"2020": -14.2,
+"2021": -10.64,
+"2022": -16.02,
+"2023": -6.21,
+"2024": -10.28
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10|IWM",
+"variant": "S2_10",
+"hypothesis": "S2_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -11.439,
+"t": -19.047,
+"p": 6.987205668601149e-81,
+"cost_bps": 4.054,
+"net_bps": -15.493,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -11.213,
+"t": -14.092
+},
+"half2": {
+"n": 997,
+"mean": -11.721,
+"t": -12.809
+},
+"years": {
+"2016": -8.68,
+"2017": -7.78,
+"2018": -10.51,
+"2019": -7.73,
+"2020": -21.33,
+"2021": -13.04,
+"2022": -15.58,
+"2023": -8.52,
+"2024": -9.71
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20|SPY",
+"variant": "S2_20",
+"hypothesis": "S2_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -4.767,
+"t": -7.763,
+"p": 8.316039410042453e-15,
+"cost_bps": 1.586,
+"net_bps": -6.353,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -4.379,
+"t": -5.334
+},
+"half2": {
+"n": 1003,
+"mean": -5.254,
+"t": -5.676
+},
+"years": {
+"2016": -0.38,
+"2017": -4.39,
+"2018": -0.56,
+"2019": -2.17,
+"2020": -14.31,
+"2021": -4.43,
+"2022": -7.53,
+"2023": -4.54,
+"2024": -4.52
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-6.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20|QQQ",
+"variant": "S2_20",
+"hypothesis": "S2_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -7.009,
+"t": -9.87,
+"p": 5.616899918086893e-23,
+"cost_bps": 2.558,
+"net_bps": -9.568,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -6.576,
+"t": -7.144
+},
+"half2": {
+"n": 994,
+"mean": -7.552,
+"t": -6.808
+},
+"years": {
+"2016": -2.59,
+"2017": -5.31,
+"2018": -4.64,
+"2019": -5.79,
+"2020": -14.47,
+"2021": -7.51,
+"2022": -9.97,
+"2023": -5.07,
+"2024": -7.63
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20|IWM",
+"variant": "S2_20",
+"hypothesis": "S2_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -8.97,
+"t": -11.691,
+"p": 1.4151755175362162e-31,
+"cost_bps": 3.653,
+"net_bps": -12.623,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -9.014,
+"t": -8.824
+},
+"half2": {
+"n": 997,
+"mean": -8.916,
+"t": -7.67
+},
+"years": {
+"2016": -6.13,
+"2017": -4.06,
+"2018": -6.28,
+"2019": -7.02,
+"2020": -21.52,
+"2021": -11.19,
+"2022": -13.04,
+"2023": -4.89,
+"2024": -6.49
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5t|SPY",
+"variant": "S2_5t",
+"hypothesis": "S2_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -7.111,
+"t": -18.049,
+"p": 7.971213051264508e-73,
+"cost_bps": 1.896,
+"net_bps": -9.008,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -7.308,
+"t": -13.356
+},
+"half2": {
+"n": 1003,
+"mean": -6.865,
+"t": -12.172
+},
+"years": {
+"2016": -4.62,
+"2017": -8.02,
+"2018": -7.95,
+"2019": -6.83,
+"2020": -9.12,
+"2021": -6.65,
+"2022": -6.11,
+"2023": -5.69,
+"2024": -9.0
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5t|QQQ",
+"variant": "S2_5t",
+"hypothesis": "S2_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -6.574,
+"t": -14.581,
+"p": 3.7326852592812843e-48,
+"cost_bps": 2.855,
+"net_bps": -9.429,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -6.708,
+"t": -11.656
+},
+"half2": {
+"n": 994,
+"mean": -6.407,
+"t": -8.951
+},
+"years": {
+"2016": -5.15,
+"2017": -8.06,
+"2018": -7.71,
+"2019": -5.88,
+"2020": -6.74,
+"2021": -6.58,
+"2022": -7.21,
+"2023": -2.68,
+"2024": -9.12
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5t|IWM",
+"variant": "S2_5t",
+"hypothesis": "S2_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -9.079,
+"t": -18.138,
+"p": 1.5875934686580387e-73,
+"cost_bps": 3.955,
+"net_bps": -13.035,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -10.214,
+"t": -15.94
+},
+"half2": {
+"n": 997,
+"mean": -7.661,
+"t": -9.7
+},
+"years": {
+"2016": -8.37,
+"2017": -9.67,
+"2018": -12.09,
+"2019": -7.94,
+"2020": -13.0,
+"2021": -10.85,
+"2022": -3.92,
+"2023": -6.38,
+"2024": -9.45
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-13.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10t|SPY",
+"variant": "S2_10t",
+"hypothesis": "S2_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -5.771,
+"t": -10.996,
+"p": 4.015589116004962e-28,
+"cost_bps": 1.604,
+"net_bps": -7.375,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -5.933,
+"t": -8.458
+},
+"half2": {
+"n": 1003,
+"mean": -5.568,
+"t": -7.036
+},
+"years": {
+"2016": -2.57,
+"2017": -6.25,
+"2018": -5.84,
+"2019": -5.09,
+"2020": -9.9,
+"2021": -6.34,
+"2022": -6.1,
+"2023": -3.52,
+"2024": -6.29
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-7.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10t|QQQ",
+"variant": "S2_10t",
+"hypothesis": "S2_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -5.38,
+"t": -8.634,
+"p": 5.947650276147614e-18,
+"cost_bps": 2.527,
+"net_bps": -7.907,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -5.473,
+"t": -6.987
+},
+"half2": {
+"n": 994,
+"mean": -5.263,
+"t": -5.242
+},
+"years": {
+"2016": -5.45,
+"2017": -7.18,
+"2018": -4.19,
+"2019": -4.04,
+"2020": -6.5,
+"2021": -8.01,
+"2022": -3.64,
+"2023": -2.91,
+"2024": -6.46
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-7.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10t|IWM",
+"variant": "S2_10t",
+"hypothesis": "S2_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -8.606,
+"t": -12.897,
+"p": 4.655835401052923e-38,
+"cost_bps": 3.6,
+"net_bps": -12.206,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -9.471,
+"t": -10.799
+},
+"half2": {
+"n": 997,
+"mean": -7.526,
+"t": -7.34
+},
+"years": {
+"2016": -6.31,
+"2017": -11.28,
+"2018": -8.94,
+"2019": -7.14,
+"2020": -13.67,
+"2021": -8.98,
+"2022": -4.33,
+"2023": -7.83,
+"2024": -8.95
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20t|SPY",
+"variant": "S2_20t",
+"hypothesis": "S2_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -3.718,
+"t": -4.687,
+"p": 2.7784281414687885e-06,
+"cost_bps": 1.156,
+"net_bps": -4.874,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -3.77,
+"t": -3.614
+},
+"half2": {
+"n": 1003,
+"mean": -3.653,
+"t": -2.995
+},
+"years": {
+"2016": -1.88,
+"2017": -2.69,
+"2018": -0.52,
+"2019": -4.51,
+"2020": -9.22,
+"2021": -4.71,
+"2022": -3.75,
+"2023": -2.33,
+"2024": -3.81
+},
+"years_agree": "0/9",
+"q": 2e-05,
+"reasons": [
+"-4.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20t|QQQ",
+"variant": "S2_20t",
+"hypothesis": "S2_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -3.329,
+"t": -3.635,
+"p": 0.000277772487439536,
+"cost_bps": 1.948,
+"net_bps": -5.277,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -3.501,
+"t": -2.992
+},
+"half2": {
+"n": 994,
+"mean": -3.114,
+"t": -2.145
+},
+"years": {
+"2016": -1.92,
+"2017": -4.82,
+"2018": -1.17,
+"2019": -3.57,
+"2020": -6.01,
+"2021": -2.47,
+"2022": -4.22,
+"2023": -0.2,
+"2024": -5.53
+},
+"years_agree": "0/9",
+"q": 0.00149,
+"reasons": [
+"-5.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20t|IWM",
+"variant": "S2_20t",
+"hypothesis": "S2_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -6.402,
+"t": -6.614,
+"p": 3.73801204378735e-11,
+"cost_bps": 2.91,
+"net_bps": -9.312,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -6.567,
+"t": -5.126
+},
+"half2": {
+"n": 997,
+"mean": -6.196,
+"t": -4.196
+},
+"years": {
+"2016": -4.04,
+"2017": -5.92,
+"2018": -4.3,
+"2019": -6.33,
+"2020": -12.22,
+"2021": -9.21,
+"2022": -1.6,
+"2023": -7.44,
+"2024": -6.51
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5h|SPY",
+"variant": "S2_5h",
+"hypothesis": "S2_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -6.57,
+"t": -16.078,
+"p": 3.6643449073914265e-58,
+"cost_bps": 1.735,
+"net_bps": -8.305,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -6.591,
+"t": -11.847
+},
+"half2": {
+"n": 1003,
+"mean": -6.543,
+"t": -10.875
+},
+"years": {
+"2016": -3.0,
+"2017": -5.36,
+"2018": -6.97,
+"2019": -6.08,
+"2020": -11.51,
+"2021": -5.9,
+"2022": -7.91,
+"2023": -4.77,
+"2024": -7.58
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5h|QQQ",
+"variant": "S2_5h",
+"hypothesis": "S2_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -7.242,
+"t": -16.154,
+"p": 1.058457671629933e-58,
+"cost_bps": 2.704,
+"net_bps": -9.947,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -6.672,
+"t": -11.327
+},
+"half2": {
+"n": 994,
+"mean": -7.956,
+"t": -11.544
+},
+"years": {
+"2016": -4.01,
+"2017": -6.83,
+"2018": -7.15,
+"2019": -5.59,
+"2020": -9.75,
+"2021": -8.57,
+"2022": -10.3,
+"2023": -4.24,
+"2024": -8.67
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_5h|IWM",
+"variant": "S2_5h",
+"hypothesis": "S2_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -10.367,
+"t": -21.839,
+"p": 9.831408208410455e-106,
+"cost_bps": 3.834,
+"net_bps": -14.201,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -10.924,
+"t": -17.202
+},
+"half2": {
+"n": 997,
+"mean": -9.67,
+"t": -13.538
+},
+"years": {
+"2016": -8.66,
+"2017": -8.94,
+"2018": -12.36,
+"2019": -8.02,
+"2020": -16.64,
+"2021": -12.29,
+"2022": -8.82,
+"2023": -8.99,
+"2024": -8.54
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10h|SPY",
+"variant": "S2_10h",
+"hypothesis": "S2_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -5.478,
+"t": -10.913,
+"p": 1.0027402199207477e-27,
+"cost_bps": 1.451,
+"net_bps": -6.929,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -5.348,
+"t": -7.922
+},
+"half2": {
+"n": 1003,
+"mean": -5.641,
+"t": -7.511
+},
+"years": {
+"2016": -2.39,
+"2017": -3.49,
+"2018": -4.42,
+"2019": -5.59,
+"2020": -10.8,
+"2021": -5.76,
+"2022": -7.1,
+"2023": -4.7,
+"2024": -4.99
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-6.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10h|QQQ",
+"variant": "S2_10h",
+"hypothesis": "S2_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -6.57,
+"t": -11.417,
+"p": 3.4198784715281536e-30,
+"cost_bps": 2.337,
+"net_bps": -8.907,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -5.92,
+"t": -7.99
+},
+"half2": {
+"n": 994,
+"mean": -7.384,
+"t": -8.163
+},
+"years": {
+"2016": -4.54,
+"2017": -6.54,
+"2018": -5.16,
+"2019": -4.55,
+"2020": -8.78,
+"2021": -7.5,
+"2022": -9.82,
+"2023": -4.27,
+"2024": -7.91
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_10h|IWM",
+"variant": "S2_10h",
+"hypothesis": "S2_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -8.886,
+"t": -14.551,
+"p": 5.789644080225038e-48,
+"cost_bps": 3.4,
+"net_bps": -12.285,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -9.332,
+"t": -11.524
+},
+"half2": {
+"n": 997,
+"mean": -8.328,
+"t": -8.962
+},
+"years": {
+"2016": -6.8,
+"2017": -7.63,
+"2018": -8.31,
+"2019": -6.92,
+"2020": -16.99,
+"2021": -8.93,
+"2022": -9.21,
+"2023": -8.5,
+"2024": -6.66
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20h|SPY",
+"variant": "S2_20h",
+"hypothesis": "S2_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2260,
+"mean_gross_bps": -3.268,
+"t": -5.21,
+"p": 1.8870351179997216e-07,
+"cost_bps": 1.127,
+"net_bps": -4.395,
+"direction": "follow",
+"long_share": 0.551,
+"half1": {
+"n": 1257,
+"mean": -3.011,
+"t": -3.641
+},
+"half2": {
+"n": 1003,
+"mean": -3.59,
+"t": -3.735
+},
+"years": {
+"2016": -1.4,
+"2017": -1.85,
+"2018": -0.84,
+"2019": -1.07,
+"2020": -9.83,
+"2021": -4.98,
+"2022": -5.04,
+"2023": -1.65,
+"2024": -2.67
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-4.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20h|QQQ",
+"variant": "S2_20h",
+"hypothesis": "S2_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2238,
+"mean_gross_bps": -4.381,
+"t": -6.039,
+"p": 1.549992946898979e-09,
+"cost_bps": 1.897,
+"net_bps": -6.278,
+"direction": "follow",
+"long_share": 0.56,
+"half1": {
+"n": 1244,
+"mean": -4.47,
+"t": -4.768
+},
+"half2": {
+"n": 994,
+"mean": -4.271,
+"t": -3.756
+},
+"years": {
+"2016": -0.89,
+"2017": -4.21,
+"2018": -3.13,
+"2019": -5.24,
+"2020": -8.85,
+"2021": -4.66,
+"2022": -5.31,
+"2023": -2.72,
+"2024": -4.37
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-6.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S2_20h|IWM",
+"variant": "S2_20h",
+"hypothesis": "S2_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "pullback to the EMA20, then a bar closing beyond the prior bar, with the trend; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2243,
+"mean_gross_bps": -7.033,
+"t": -9.01,
+"p": 2.0584240055451061e-19,
+"cost_bps": 2.845,
+"net_bps": -9.878,
+"direction": "follow",
+"long_share": 0.522,
+"half1": {
+"n": 1246,
+"mean": -7.657,
+"t": -7.397
+},
+"half2": {
+"n": 997,
+"mean": -6.254,
+"t": -5.265
+},
+"years": {
+"2016": -3.48,
+"2017": -5.65,
+"2018": -4.64,
+"2019": -7.1,
+"2020": -17.38,
+"2021": -8.36,
+"2022": -4.53,
+"2023": -6.28,
+"2024": -5.82
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-9.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5|SPY",
+"variant": "S3_5",
+"hypothesis": "S3_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -17.346,
+"t": -24.373,
+"p": 3.2704252814810837e-131,
+"cost_bps": 4.304,
+"net_bps": -21.649,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -15.541,
+"t": -17.114
+},
+"half2": {
+"n": 996,
+"mean": -19.601,
+"t": -17.411
+},
+"years": {
+"2016": -15.24,
+"2017": -6.03,
+"2018": -21.22,
+"2019": -11.99,
+"2020": -23.1,
+"2021": -13.05,
+"2022": -32.52,
+"2023": -21.85,
+"2024": -11.18
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-21.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5|QQQ",
+"variant": "S3_5",
+"hypothesis": "S3_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -24.414,
+"t": -30.485,
+"p": 4.090510440429155e-204,
+"cost_bps": 7.549,
+"net_bps": -31.963,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -21.594,
+"t": -21.068
+},
+"half2": {
+"n": 995,
+"mean": -27.929,
+"t": -22.194
+},
+"years": {
+"2016": -15.89,
+"2017": -11.44,
+"2018": -29.0,
+"2019": -18.15,
+"2020": -33.38,
+"2021": -24.78,
+"2022": -43.42,
+"2023": -27.65,
+"2024": -16.06
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-32.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5|IWM",
+"variant": "S3_5",
+"hypothesis": "S3_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -29.881,
+"t": -36.608,
+"p": 2.1199516338992562e-293,
+"cost_bps": 11.047,
+"net_bps": -40.928,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -25.659,
+"t": -24.064
+},
+"half2": {
+"n": 997,
+"mean": -35.145,
+"t": -28.254
+},
+"years": {
+"2016": -28.47,
+"2017": -15.78,
+"2018": -31.1,
+"2019": -20.73,
+"2020": -32.17,
+"2021": -37.24,
+"2022": -42.46,
+"2023": -32.33,
+"2024": -28.43
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-40.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10|SPY",
+"variant": "S3_10",
+"hypothesis": "S3_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -12.516,
+"t": -16.63,
+"p": 4.191894672757094e-62,
+"cost_bps": 3.108,
+"net_bps": -15.623,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -11.324,
+"t": -11.774
+},
+"half2": {
+"n": 996,
+"mean": -14.005,
+"t": -11.757
+},
+"years": {
+"2016": -8.39,
+"2017": -3.99,
+"2018": -17.92,
+"2019": -6.25,
+"2020": -19.91,
+"2021": -8.56,
+"2022": -25.26,
+"2023": -14.73,
+"2024": -7.61
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10|QQQ",
+"variant": "S3_10",
+"hypothesis": "S3_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -17.887,
+"t": -20.464,
+"p": 4.547070090453343e-93,
+"cost_bps": 5.613,
+"net_bps": -23.5,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -16.074,
+"t": -14.164
+},
+"half2": {
+"n": 995,
+"mean": -20.146,
+"t": -14.823
+},
+"years": {
+"2016": -11.04,
+"2017": -7.8,
+"2018": -21.31,
+"2019": -11.87,
+"2020": -28.2,
+"2021": -15.89,
+"2022": -32.63,
+"2023": -20.62,
+"2024": -11.62
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-23.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10|IWM",
+"variant": "S3_10",
+"hypothesis": "S3_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -21.86,
+"t": -23.906,
+"p": 2.673625706095485e-126,
+"cost_bps": 8.293,
+"net_bps": -30.154,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -19.029,
+"t": -16.083
+},
+"half2": {
+"n": 997,
+"mean": -25.39,
+"t": -17.845
+},
+"years": {
+"2016": -20.32,
+"2017": -9.22,
+"2018": -24.14,
+"2019": -11.65,
+"2020": -29.76,
+"2021": -25.54,
+"2022": -34.93,
+"2023": -22.91,
+"2024": -18.08
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-30.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20|SPY",
+"variant": "S3_20",
+"hypothesis": "S3_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -8.448,
+"t": -10.841,
+"p": 2.1897366619713524e-27,
+"cost_bps": 2.246,
+"net_bps": -10.695,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -7.501,
+"t": -7.463
+},
+"half2": {
+"n": 996,
+"mean": -9.633,
+"t": -7.879
+},
+"years": {
+"2016": -5.48,
+"2017": -2.55,
+"2018": -11.89,
+"2019": -2.43,
+"2020": -15.0,
+"2021": -5.92,
+"2022": -18.11,
+"2023": -10.18,
+"2024": -4.42
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-10.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20|QQQ",
+"variant": "S3_20",
+"hypothesis": "S3_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -11.664,
+"t": -12.541,
+"p": 4.4481619867538935e-36,
+"cost_bps": 4.066,
+"net_bps": -15.73,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -10.939,
+"t": -9.05
+},
+"half2": {
+"n": 995,
+"mean": -12.567,
+"t": -8.681
+},
+"years": {
+"2016": -5.88,
+"2017": -6.15,
+"2018": -16.57,
+"2019": -7.18,
+"2020": -18.82,
+"2021": -11.64,
+"2022": -20.68,
+"2023": -11.76,
+"2024": -6.29
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20|IWM",
+"variant": "S3_20",
+"hypothesis": "S3_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -13.539,
+"t": -13.588,
+"p": 4.74341028089842e-42,
+"cost_bps": 5.905,
+"net_bps": -19.444,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -12.619,
+"t": -9.894
+},
+"half2": {
+"n": 997,
+"mean": -14.685,
+"t": -9.319
+},
+"years": {
+"2016": -13.08,
+"2017": -4.7,
+"2018": -17.7,
+"2019": -6.27,
+"2020": -21.31,
+"2021": -13.85,
+"2022": -22.39,
+"2023": -15.32,
+"2024": -7.1
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-19.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5t|SPY",
+"variant": "S3_5t",
+"hypothesis": "S3_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -17.455,
+"t": -24.592,
+"p": 1.5454715100381557e-133,
+"cost_bps": 4.823,
+"net_bps": -22.278,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -15.206,
+"t": -16.944
+},
+"half2": {
+"n": 996,
+"mean": -20.267,
+"t": -17.92
+},
+"years": {
+"2016": -19.24,
+"2017": -11.2,
+"2018": -20.5,
+"2019": -14.57,
+"2020": -10.63,
+"2021": -16.77,
+"2022": -25.59,
+"2023": -25.3,
+"2024": -13.55
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-22.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5t|QQQ",
+"variant": "S3_5t",
+"hypothesis": "S3_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -20.049,
+"t": -23.349,
+"p": 1.426407258847262e-120,
+"cost_bps": 8.156,
+"net_bps": -28.205,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -17.479,
+"t": -15.809
+},
+"half2": {
+"n": 995,
+"mean": -23.252,
+"t": -17.307
+},
+"years": {
+"2016": -14.47,
+"2017": -15.59,
+"2018": -23.58,
+"2019": -18.97,
+"2020": -14.85,
+"2021": -22.38,
+"2022": -27.79,
+"2023": -27.07,
+"2024": -15.86
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-28.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5t|IWM",
+"variant": "S3_5t",
+"hypothesis": "S3_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -25.223,
+"t": -27.127,
+"p": 4.788261030701046e-162,
+"cost_bps": 11.466,
+"net_bps": -36.689,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -22.206,
+"t": -17.91
+},
+"half2": {
+"n": 997,
+"mean": -28.985,
+"t": -20.75
+},
+"years": {
+"2016": -26.56,
+"2017": -20.45,
+"2018": -30.97,
+"2019": -21.97,
+"2020": -11.2,
+"2021": -27.94,
+"2022": -28.6,
+"2023": -34.77,
+"2024": -24.64
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-36.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10t|SPY",
+"variant": "S3_10t",
+"hypothesis": "S3_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -12.065,
+"t": -14.511,
+"p": 1.0308685908912528e-47,
+"cost_bps": 2.999,
+"net_bps": -15.064,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -10.16,
+"t": -9.52
+},
+"half2": {
+"n": 996,
+"mean": -14.447,
+"t": -11.043
+},
+"years": {
+"2016": -10.4,
+"2017": -6.83,
+"2018": -16.57,
+"2019": -8.2,
+"2020": -8.83,
+"2021": -9.95,
+"2022": -23.25,
+"2023": -17.19,
+"2024": -7.56
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10t|QQQ",
+"variant": "S3_10t",
+"hypothesis": "S3_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -13.128,
+"t": -13.366,
+"p": 9.517875969285592e-41,
+"cost_bps": 5.358,
+"net_bps": -18.486,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -11.179,
+"t": -8.93
+},
+"half2": {
+"n": 995,
+"mean": -15.557,
+"t": -9.99
+},
+"years": {
+"2016": -7.56,
+"2017": -8.59,
+"2018": -18.22,
+"2019": -9.98,
+"2020": -11.55,
+"2021": -16.42,
+"2022": -20.89,
+"2023": -18.5,
+"2024": -6.51
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10t|IWM",
+"variant": "S3_10t",
+"hypothesis": "S3_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -17.335,
+"t": -16.405,
+"p": 1.750865177714294e-60,
+"cost_bps": 8.031,
+"net_bps": -25.366,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -14.094,
+"t": -10.016
+},
+"half2": {
+"n": 997,
+"mean": -21.375,
+"t": -13.435
+},
+"years": {
+"2016": -18.12,
+"2017": -12.33,
+"2018": -21.97,
+"2019": -11.93,
+"2020": -6.19,
+"2021": -17.5,
+"2022": -24.92,
+"2023": -27.97,
+"2024": -15.11
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-25.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20t|SPY",
+"variant": "S3_20t",
+"hypothesis": "S3_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -7.299,
+"t": -7.698,
+"p": 1.3822422881174291e-14,
+"cost_bps": 1.577,
+"net_bps": -8.877,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -5.898,
+"t": -4.874
+},
+"half2": {
+"n": 996,
+"mean": -9.051,
+"t": -6.02
+},
+"years": {
+"2016": -8.66,
+"2017": -2.67,
+"2018": -10.86,
+"2019": -3.66,
+"2020": -3.68,
+"2021": -6.14,
+"2022": -17.14,
+"2023": -9.05,
+"2024": -3.96
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20t|QQQ",
+"variant": "S3_20t",
+"hypothesis": "S3_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -9.675,
+"t": -8.446,
+"p": 3.015303787868407e-17,
+"cost_bps": 2.925,
+"net_bps": -12.599,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -7.503,
+"t": -5.165
+},
+"half2": {
+"n": 995,
+"mean": -12.381,
+"t": -6.782
+},
+"years": {
+"2016": -3.7,
+"2017": -4.06,
+"2018": -12.12,
+"2019": -7.7,
+"2020": -9.93,
+"2021": -13.8,
+"2022": -19.62,
+"2023": -10.16,
+"2024": -5.99
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20t|IWM",
+"variant": "S3_20t",
+"hypothesis": "S3_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -10.196,
+"t": -8.436,
+"p": 3.28275781588021e-17,
+"cost_bps": 4.455,
+"net_bps": -14.651,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -8.534,
+"t": -5.447
+},
+"half2": {
+"n": 997,
+"mean": -12.267,
+"t": -6.508
+},
+"years": {
+"2016": -10.28,
+"2017": -6.36,
+"2018": -15.93,
+"2019": -6.74,
+"2020": -3.44,
+"2021": -8.33,
+"2022": -16.17,
+"2023": -14.35,
+"2024": -10.24
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5h|SPY",
+"variant": "S3_5h",
+"hypothesis": "S3_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -13.726,
+"t": -20.099,
+"p": 7.53533192166583e-90,
+"cost_bps": 3.677,
+"net_bps": -17.403,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -11.815,
+"t": -13.505
+},
+"half2": {
+"n": 996,
+"mean": -16.115,
+"t": -14.988
+},
+"years": {
+"2016": -13.89,
+"2017": -5.93,
+"2018": -17.85,
+"2019": -10.04,
+"2020": -11.39,
+"2021": -10.97,
+"2022": -24.9,
+"2023": -19.41,
+"2024": -9.35
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-17.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5h|QQQ",
+"variant": "S3_5h",
+"hypothesis": "S3_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -17.877,
+"t": -22.155,
+"p": 9.30683174477951e-109,
+"cost_bps": 6.517,
+"net_bps": -24.393,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -14.884,
+"t": -14.388
+},
+"half2": {
+"n": 995,
+"mean": -21.606,
+"t": -17.085
+},
+"years": {
+"2016": -10.81,
+"2017": -9.74,
+"2018": -22.83,
+"2019": -13.01,
+"2020": -18.02,
+"2021": -18.89,
+"2022": -30.26,
+"2023": -23.84,
+"2024": -13.58
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-24.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_5h|IWM",
+"variant": "S3_5h",
+"hypothesis": "S3_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -22.57,
+"t": -26.688,
+"p": 6.465445182542512e-157,
+"cost_bps": 9.544,
+"net_bps": -32.114,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -19.205,
+"t": -17.316
+},
+"half2": {
+"n": 997,
+"mean": -26.765,
+"t": -20.723
+},
+"years": {
+"2016": -23.12,
+"2017": -13.1,
+"2018": -25.77,
+"2019": -18.8,
+"2020": -15.27,
+"2021": -27.56,
+"2022": -28.85,
+"2023": -27.98,
+"2024": -22.63
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-32.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10h|SPY",
+"variant": "S3_10h",
+"hypothesis": "S3_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -9.739,
+"t": -13.355,
+"p": 1.1120297585503335e-40,
+"cost_bps": 2.463,
+"net_bps": -12.201,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -8.488,
+"t": -9.161
+},
+"half2": {
+"n": 996,
+"mean": -11.302,
+"t": -9.736
+},
+"years": {
+"2016": -8.49,
+"2017": -5.01,
+"2018": -13.89,
+"2019": -5.99,
+"2020": -9.05,
+"2021": -6.73,
+"2022": -18.63,
+"2023": -14.06,
+"2024": -5.93
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10h|QQQ",
+"variant": "S3_10h",
+"hypothesis": "S3_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -12.196,
+"t": -14.358,
+"p": 9.454054490326023e-47,
+"cost_bps": 4.53,
+"net_bps": -16.727,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -10.733,
+"t": -9.884
+},
+"half2": {
+"n": 995,
+"mean": -14.02,
+"t": -10.436
+},
+"years": {
+"2016": -7.04,
+"2017": -7.72,
+"2018": -15.85,
+"2019": -9.08,
+"2020": -13.94,
+"2021": -12.21,
+"2022": -20.15,
+"2023": -15.8,
+"2024": -8.03
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-16.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_10h|IWM",
+"variant": "S3_10h",
+"hypothesis": "S3_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -15.791,
+"t": -17.401,
+"p": 8.124845326112676e-68,
+"cost_bps": 6.834,
+"net_bps": -22.625,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -12.961,
+"t": -11.024
+},
+"half2": {
+"n": 997,
+"mean": -19.319,
+"t": -13.703
+},
+"years": {
+"2016": -15.41,
+"2017": -7.89,
+"2018": -19.65,
+"2019": -9.27,
+"2020": -12.61,
+"2021": -18.46,
+"2022": -23.3,
+"2023": -21.94,
+"2024": -13.54
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-22.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20h|SPY",
+"variant": "S3_20h",
+"hypothesis": "S3_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2241,
+"mean_gross_bps": -6.667,
+"t": -8.693,
+"p": 3.54494299279687e-18,
+"cost_bps": 1.57,
+"net_bps": -8.237,
+"direction": "follow",
+"long_share": 0.47,
+"half1": {
+"n": 1245,
+"mean": -5.921,
+"t": -6.035
+},
+"half2": {
+"n": 996,
+"mean": -7.6,
+"t": -6.26
+},
+"years": {
+"2016": -5.93,
+"2017": -3.7,
+"2018": -9.04,
+"2019": -3.45,
+"2020": -7.45,
+"2021": -4.94,
+"2022": -13.44,
+"2023": -8.8,
+"2024": -3.3
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-8.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20h|QQQ",
+"variant": "S3_20h",
+"hypothesis": "S3_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2235,
+"mean_gross_bps": -8.67,
+"t": -9.307,
+"p": 1.3185416763496794e-20,
+"cost_bps": 2.902,
+"net_bps": -11.572,
+"direction": "follow",
+"long_share": 0.462,
+"half1": {
+"n": 1240,
+"mean": -7.268,
+"t": -6.092
+},
+"half2": {
+"n": 995,
+"mean": -10.417,
+"t": -7.081
+},
+"years": {
+"2016": -3.77,
+"2017": -4.75,
+"2018": -11.42,
+"2019": -6.2,
+"2020": -10.17,
+"2021": -10.9,
+"2022": -16.66,
+"2023": -8.99,
+"2024": -5.17
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-11.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S3_20h|IWM",
+"variant": "S3_20h",
+"hypothesis": "S3_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "stretched 2 bar-ranges from VWAP, fade it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2240,
+"mean_gross_bps": -9.365,
+"t": -9.238,
+"p": 2.5050666599031488e-20,
+"cost_bps": 4.446,
+"net_bps": -13.812,
+"direction": "follow",
+"long_share": 0.497,
+"half1": {
+"n": 1243,
+"mean": -8.4,
+"t": -6.476
+},
+"half2": {
+"n": 997,
+"mean": -10.57,
+"t": -6.59
+},
+"years": {
+"2016": -10.9,
+"2017": -4.47,
+"2018": -14.55,
+"2019": -5.17,
+"2020": -6.93,
+"2021": -6.67,
+"2022": -13.54,
+"2023": -14.82,
+"2024": -7.28
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-13.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5|SPY",
+"variant": "S4_5",
+"hypothesis": "S4_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -22.169,
+"t": -29.937,
+"p": 6.414500929303541e-197,
+"cost_bps": 3.848,
+"net_bps": -26.017,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -22.046,
+"t": -21.647
+},
+"half2": {
+"n": 950,
+"mean": -22.307,
+"t": -20.671
+},
+"years": {
+"2016": -15.5,
+"2017": -4.63,
+"2018": -27.33,
+"2019": -13.7,
+"2020": -40.7,
+"2021": -16.93,
+"2022": -47.06,
+"2023": -12.71,
+"2024": -10.9
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-26.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5|QQQ",
+"variant": "S4_5",
+"hypothesis": "S4_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -31.964,
+"t": -40.518,
+"p": 0.0,
+"cost_bps": 7.241,
+"net_bps": -39.205,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -27.138,
+"t": -26.695
+},
+"half2": {
+"n": 1001,
+"mean": -37.808,
+"t": -31.228
+},
+"years": {
+"2016": -17.26,
+"2017": -9.75,
+"2018": -35.45,
+"2019": -18.82,
+"2020": -52.14,
+"2021": -31.07,
+"2022": -70.81,
+"2023": -23.31,
+"2024": -26.03
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-39.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5|IWM",
+"variant": "S4_5",
+"hypothesis": "S4_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -42.137,
+"t": -54.941,
+"p": 0.0,
+"cost_bps": 11.833,
+"net_bps": -53.97,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -34.88,
+"t": -34.743
+},
+"half2": {
+"n": 1000,
+"mean": -51.187,
+"t": -45.668
+},
+"years": {
+"2016": -29.03,
+"2017": -20.03,
+"2018": -35.51,
+"2019": -30.1,
+"2020": -59.56,
+"2021": -55.5,
+"2022": -66.98,
+"2023": -37.99,
+"2024": -44.14
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-54.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10|SPY",
+"variant": "S4_10",
+"hypothesis": "S4_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -18.217,
+"t": -21.166,
+"p": 1.969856069054203e-99,
+"cost_bps": 3.612,
+"net_bps": -21.83,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -18.789,
+"t": -16.146
+},
+"half2": {
+"n": 950,
+"mean": -17.576,
+"t": -13.758
+},
+"years": {
+"2016": -12.16,
+"2017": -2.93,
+"2018": -21.55,
+"2019": -11.64,
+"2020": -37.85,
+"2021": -15.0,
+"2022": -38.67,
+"2023": -8.55,
+"2024": -6.79
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-21.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10|QQQ",
+"variant": "S4_10",
+"hypothesis": "S4_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -28.231,
+"t": -29.786,
+"p": 5.964994061433532e-195,
+"cost_bps": 6.716,
+"net_bps": -34.947,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -23.214,
+"t": -19.254
+},
+"half2": {
+"n": 1001,
+"mean": -34.305,
+"t": -23.159
+},
+"years": {
+"2016": -13.83,
+"2017": -7.75,
+"2018": -29.44,
+"2019": -13.26,
+"2020": -49.67,
+"2021": -29.07,
+"2022": -63.54,
+"2023": -22.41,
+"2024": -22.2
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-34.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10|IWM",
+"variant": "S4_10",
+"hypothesis": "S4_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -37.976,
+"t": -39.727,
+"p": 0.0,
+"cost_bps": 10.965,
+"net_bps": -48.942,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -30.822,
+"t": -24.907
+},
+"half2": {
+"n": 1000,
+"mean": -46.897,
+"t": -32.431
+},
+"years": {
+"2016": -21.67,
+"2017": -17.35,
+"2018": -31.78,
+"2019": -25.53,
+"2020": -57.62,
+"2021": -51.55,
+"2022": -62.58,
+"2023": -31.81,
+"2024": -41.49
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-48.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20|SPY",
+"variant": "S4_20",
+"hypothesis": "S4_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -12.468,
+"t": -12.407,
+"p": 2.3800134619429765e-35,
+"cost_bps": 3.156,
+"net_bps": -15.624,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -14.152,
+"t": -10.719
+},
+"half2": {
+"n": 950,
+"mean": -10.576,
+"t": -6.902
+},
+"years": {
+"2016": -7.31,
+"2017": -2.76,
+"2018": -14.28,
+"2019": -8.1,
+"2020": -32.22,
+"2021": -9.29,
+"2022": -23.44,
+"2023": -3.72,
+"2024": -5.11
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20|QQQ",
+"variant": "S4_20",
+"hypothesis": "S4_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -19.447,
+"t": -17.448,
+"p": 3.587689447009839e-68,
+"cost_bps": 5.878,
+"net_bps": -25.325,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -16.883,
+"t": -12.292
+},
+"half2": {
+"n": 1001,
+"mean": -22.55,
+"t": -12.43
+},
+"years": {
+"2016": -8.44,
+"2017": -3.82,
+"2018": -19.21,
+"2019": -7.12,
+"2020": -43.95,
+"2021": -18.46,
+"2022": -43.43,
+"2023": -14.46,
+"2024": -13.86
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-25.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20|IWM",
+"variant": "S4_20",
+"hypothesis": "S4_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -28.456,
+"t": -24.715,
+"p": 7.453419535946806e-135,
+"cost_bps": 9.415,
+"net_bps": -37.871,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -23.986,
+"t": -16.543
+},
+"half2": {
+"n": 1000,
+"mean": -34.03,
+"t": -18.534
+},
+"years": {
+"2016": -14.9,
+"2017": -15.14,
+"2018": -20.41,
+"2019": -16.96,
+"2020": -52.33,
+"2021": -43.06,
+"2022": -46.32,
+"2023": -17.26,
+"2024": -29.28
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-37.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5t|SPY",
+"variant": "S4_5t",
+"hypothesis": "S4_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -16.249,
+"t": -22.563,
+"p": 1.002953772184172e-112,
+"cost_bps": 3.674,
+"net_bps": -19.924,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -16.459,
+"t": -16.048
+},
+"half2": {
+"n": 950,
+"mean": -16.014,
+"t": -15.918
+},
+"years": {
+"2016": -13.05,
+"2017": -5.34,
+"2018": -20.04,
+"2019": -12.21,
+"2020": -26.53,
+"2021": -13.25,
+"2022": -28.0,
+"2023": -10.24,
+"2024": -11.8
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-19.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5t|QQQ",
+"variant": "S4_5t",
+"hypothesis": "S4_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -20.339,
+"t": -24.058,
+"p": 6.942163363401449e-128,
+"cost_bps": 6.955,
+"net_bps": -27.293,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -17.09,
+"t": -15.298
+},
+"half2": {
+"n": 1001,
+"mean": -24.272,
+"t": -18.97
+},
+"years": {
+"2016": -11.62,
+"2017": -7.16,
+"2018": -22.13,
+"2019": -15.06,
+"2020": -28.29,
+"2021": -20.03,
+"2022": -43.06,
+"2023": -13.86,
+"2024": -20.1
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-27.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5t|IWM",
+"variant": "S4_5t",
+"hypothesis": "S4_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -27.268,
+"t": -28.293,
+"p": 4.2248635873392174e-176,
+"cost_bps": 11.353,
+"net_bps": -38.621,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -23.054,
+"t": -17.596
+},
+"half2": {
+"n": 1000,
+"mean": -32.523,
+"t": -23.155
+},
+"years": {
+"2016": -18.35,
+"2017": -16.48,
+"2018": -28.71,
+"2019": -21.71,
+"2020": -30.02,
+"2021": -39.5,
+"2022": -37.11,
+"2023": -22.92,
+"2024": -30.43
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-38.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10t|SPY",
+"variant": "S4_10t",
+"hypothesis": "S4_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -14.816,
+"t": -17.038,
+"p": 4.328328046076643e-65,
+"cost_bps": 3.227,
+"net_bps": -18.043,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -15.519,
+"t": -13.346
+},
+"half2": {
+"n": 950,
+"mean": -14.026,
+"t": -10.746
+},
+"years": {
+"2016": -11.72,
+"2017": -4.7,
+"2018": -19.15,
+"2019": -11.02,
+"2020": -25.95,
+"2021": -11.62,
+"2022": -27.64,
+"2023": -8.63,
+"2024": -7.35
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10t|QQQ",
+"variant": "S4_10t",
+"hypothesis": "S4_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -17.022,
+"t": -17.141,
+"p": 7.343877895232486e-66,
+"cost_bps": 6.08,
+"net_bps": -23.102,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -14.484,
+"t": -11.231
+},
+"half2": {
+"n": 1001,
+"mean": -20.095,
+"t": -13.062
+},
+"years": {
+"2016": -9.13,
+"2017": -8.42,
+"2018": -18.43,
+"2019": -9.24,
+"2020": -26.32,
+"2021": -17.67,
+"2022": -35.19,
+"2023": -12.1,
+"2024": -15.4
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-23.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10t|IWM",
+"variant": "S4_10t",
+"hypothesis": "S4_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -22.936,
+"t": -18.543,
+"p": 9.240982443276597e-77,
+"cost_bps": 9.872,
+"net_bps": -32.808,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -20.396,
+"t": -12.476
+},
+"half2": {
+"n": 1000,
+"mean": -26.104,
+"t": -13.847
+},
+"years": {
+"2016": -12.97,
+"2017": -16.64,
+"2018": -25.42,
+"2019": -15.95,
+"2020": -30.97,
+"2021": -28.99,
+"2022": -29.22,
+"2023": -17.35,
+"2024": -28.75
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-32.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20t|SPY",
+"variant": "S4_20t",
+"hypothesis": "S4_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -10.411,
+"t": -8.804,
+"p": 1.3196235709898498e-18,
+"cost_bps": 2.285,
+"net_bps": -12.696,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -11.491,
+"t": -7.422
+},
+"half2": {
+"n": 950,
+"mean": -9.198,
+"t": -5.078
+},
+"years": {
+"2016": -9.24,
+"2017": -3.44,
+"2018": -8.86,
+"2019": -10.79,
+"2020": -21.23,
+"2021": -10.22,
+"2022": -18.35,
+"2023": -4.6,
+"2024": -3.16
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20t|QQQ",
+"variant": "S4_20t",
+"hypothesis": "S4_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -10.508,
+"t": -7.888,
+"p": 3.0626799416452423e-15,
+"cost_bps": 4.297,
+"net_bps": -14.805,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -9.971,
+"t": -5.99
+},
+"half2": {
+"n": 1001,
+"mean": -11.158,
+"t": -5.195
+},
+"years": {
+"2016": -5.51,
+"2017": -3.18,
+"2018": -10.05,
+"2019": -8.56,
+"2020": -21.68,
+"2021": -8.63,
+"2022": -21.93,
+"2023": -6.15,
+"2024": -7.93
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20t|IWM",
+"variant": "S4_20t",
+"hypothesis": "S4_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -16.754,
+"t": -11.071,
+"p": 1.7338820913703557e-28,
+"cost_bps": 6.864,
+"net_bps": -23.618,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -14.16,
+"t": -7.253
+},
+"half2": {
+"n": 1000,
+"mean": -19.988,
+"t": -8.43
+},
+"years": {
+"2016": -6.32,
+"2017": -14.38,
+"2018": -14.43,
+"2019": -13.45,
+"2020": -22.22,
+"2021": -27.25,
+"2022": -19.07,
+"2023": -11.61,
+"2024": -21.9
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-23.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5h|SPY",
+"variant": "S4_5h",
+"hypothesis": "S4_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -17.849,
+"t": -25.793,
+"p": 1.048988549091408e-146,
+"cost_bps": 3.434,
+"net_bps": -21.282,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -18.588,
+"t": -19.539
+},
+"half2": {
+"n": 950,
+"mean": -17.018,
+"t": -16.88
+},
+"years": {
+"2016": -13.04,
+"2017": -4.53,
+"2018": -22.06,
+"2019": -12.62,
+"2020": -33.93,
+"2021": -12.47,
+"2022": -34.36,
+"2023": -10.58,
+"2024": -9.48
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-21.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5h|QQQ",
+"variant": "S4_5h",
+"hypothesis": "S4_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -23.815,
+"t": -30.89,
+"p": 1.6246913849598026e-209,
+"cost_bps": 6.462,
+"net_bps": -30.277,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -20.039,
+"t": -20.318
+},
+"half2": {
+"n": 1001,
+"mean": -28.387,
+"t": -23.637
+},
+"years": {
+"2016": -11.9,
+"2017": -7.51,
+"2018": -26.04,
+"2019": -13.87,
+"2020": -39.21,
+"2021": -24.4,
+"2022": -51.88,
+"2023": -16.15,
+"2024": -21.07
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-30.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_5h|IWM",
+"variant": "S4_5h",
+"hypothesis": "S4_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -32.153,
+"t": -38.776,
+"p": 0.0,
+"cost_bps": 10.515,
+"net_bps": -42.668,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -27.119,
+"t": -24.928
+},
+"half2": {
+"n": 1000,
+"mean": -38.43,
+"t": -30.753
+},
+"years": {
+"2016": -20.55,
+"2017": -15.95,
+"2018": -29.58,
+"2019": -24.48,
+"2020": -44.95,
+"2021": -44.84,
+"2022": -47.86,
+"2023": -26.83,
+"2024": -34.05
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-42.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10h|SPY",
+"variant": "S4_10h",
+"hypothesis": "S4_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -13.635,
+"t": -16.677,
+"p": 1.9122893988843783e-62,
+"cost_bps": 2.974,
+"net_bps": -16.61,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -14.543,
+"t": -13.352
+},
+"half2": {
+"n": 950,
+"mean": -12.617,
+"t": -10.246
+},
+"years": {
+"2016": -9.05,
+"2017": -3.37,
+"2018": -15.16,
+"2019": -10.34,
+"2020": -29.17,
+"2021": -9.43,
+"2022": -27.38,
+"2023": -7.73,
+"2024": -4.94
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-16.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10h|QQQ",
+"variant": "S4_10h",
+"hypothesis": "S4_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -19.008,
+"t": -21.226,
+"p": 5.552876034947237e-100,
+"cost_bps": 5.561,
+"net_bps": -24.569,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -16.442,
+"t": -14.337
+},
+"half2": {
+"n": 1001,
+"mean": -22.115,
+"t": -15.733
+},
+"years": {
+"2016": -8.56,
+"2017": -6.83,
+"2018": -20.7,
+"2019": -8.01,
+"2020": -36.7,
+"2021": -21.09,
+"2022": -37.83,
+"2023": -13.92,
+"2024": -15.6
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-24.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_10h|IWM",
+"variant": "S4_10h",
+"hypothesis": "S4_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -26.654,
+"t": -26.51,
+"p": 7.370092660591051e-155,
+"cost_bps": 8.989,
+"net_bps": -35.643,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -22.823,
+"t": -17.877
+},
+"half2": {
+"n": 1000,
+"mean": -31.431,
+"t": -19.758
+},
+"years": {
+"2016": -15.31,
+"2017": -12.82,
+"2018": -24.95,
+"2019": -17.78,
+"2020": -43.14,
+"2021": -35.01,
+"2022": -42.94,
+"2023": -19.75,
+"2024": -27.91
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-35.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20h|SPY",
+"variant": "S4_20h",
+"hypothesis": "S4_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -9.149,
+"t": -9.676,
+"p": 3.823229587516748e-22,
+"cost_bps": 2.274,
+"net_bps": -11.424,
+"direction": "follow",
+"long_share": 0.484,
+"half1": {
+"n": 1067,
+"mean": -10.2,
+"t": -8.26
+},
+"half2": {
+"n": 950,
+"mean": -7.969,
+"t": -5.491
+},
+"years": {
+"2016": -5.42,
+"2017": -2.91,
+"2018": -8.43,
+"2019": -7.84,
+"2020": -22.46,
+"2021": -6.84,
+"2022": -15.21,
+"2023": -4.44,
+"2024": -4.94
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-11.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20h|QQQ",
+"variant": "S4_20h",
+"hypothesis": "S4_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -11.161,
+"t": -10.326,
+"p": 5.395506382171096e-25,
+"cost_bps": 4.204,
+"net_bps": -15.365,
+"direction": "follow",
+"long_share": 0.487,
+"half1": {
+"n": 1212,
+"mean": -10.249,
+"t": -7.645
+},
+"half2": {
+"n": 1001,
+"mean": -12.265,
+"t": -6.993
+},
+"years": {
+"2016": -5.42,
+"2017": -2.79,
+"2018": -9.37,
+"2019": -5.5,
+"2020": -27.1,
+"2021": -10.86,
+"2022": -21.25,
+"2023": -9.1,
+"2024": -7.86
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S4_20h|IWM",
+"variant": "S4_20h",
+"hypothesis": "S4_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, follow it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -18.15,
+"t": -15.649,
+"p": 3.383132294312989e-55,
+"cost_bps": 6.754,
+"net_bps": -24.903,
+"direction": "follow",
+"long_share": 0.491,
+"half1": {
+"n": 1247,
+"mean": -14.979,
+"t": -10.438
+},
+"half2": {
+"n": 1000,
+"mean": -22.103,
+"t": -11.708
+},
+"years": {
+"2016": -9.04,
+"2017": -11.32,
+"2018": -12.72,
+"2019": -8.36,
+"2020": -33.33,
+"2021": -26.63,
+"2022": -27.15,
+"2023": -14.45,
+"2024": -20.08
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-24.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5|SPY",
+"variant": "S5_5",
+"hypothesis": "S5_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -19.05,
+"t": -26.858,
+"p": 6.871092113720776e-159,
+"cost_bps": 3.955,
+"net_bps": -23.005,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -17.569,
+"t": -18.04
+},
+"half2": {
+"n": 950,
+"mean": -20.714,
+"t": -20.053
+},
+"years": {
+"2016": -13.75,
+"2017": -3.43,
+"2018": -23.35,
+"2019": -11.48,
+"2020": -29.41,
+"2021": -11.67,
+"2022": -42.1,
+"2023": -17.83,
+"2024": -9.6
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-23.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5|QQQ",
+"variant": "S5_5",
+"hypothesis": "S5_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -30.392,
+"t": -39.556,
+"p": 0.0,
+"cost_bps": 7.341,
+"net_bps": -37.733,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -25.248,
+"t": -25.682
+},
+"half2": {
+"n": 1001,
+"mean": -36.622,
+"t": -30.962
+},
+"years": {
+"2016": -17.84,
+"2017": -7.54,
+"2018": -37.38,
+"2019": -19.15,
+"2020": -42.18,
+"2021": -27.87,
+"2022": -66.57,
+"2023": -32.99,
+"2024": -19.16
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-37.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5|IWM",
+"variant": "S5_5",
+"hypothesis": "S5_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -38.537,
+"t": -49.769,
+"p": 0.0,
+"cost_bps": 12.04,
+"net_bps": -50.577,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -31.031,
+"t": -30.615
+},
+"half2": {
+"n": 1000,
+"mean": -47.896,
+"t": -42.45
+},
+"years": {
+"2016": -30.38,
+"2017": -14.88,
+"2018": -32.8,
+"2019": -26.14,
+"2020": -50.8,
+"2021": -44.98,
+"2022": -65.63,
+"2023": -43.7,
+"2024": -37.27
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-50.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10|SPY",
+"variant": "S5_10",
+"hypothesis": "S5_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -16.936,
+"t": -20.057,
+"p": 1.750202550527088e-89,
+"cost_bps": 3.727,
+"net_bps": -20.663,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -15.063,
+"t": -13.223
+},
+"half2": {
+"n": 950,
+"mean": -19.039,
+"t": -15.196
+},
+"years": {
+"2016": -11.6,
+"2017": -3.16,
+"2018": -20.6,
+"2019": -7.9,
+"2020": -26.45,
+"2021": -9.9,
+"2022": -39.09,
+"2023": -15.8,
+"2024": -9.8
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-20.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10|QQQ",
+"variant": "S5_10",
+"hypothesis": "S5_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -28.779,
+"t": -31.168,
+"p": 2.8562670102559503e-213,
+"cost_bps": 6.774,
+"net_bps": -35.553,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -24.808,
+"t": -21.222
+},
+"half2": {
+"n": 1001,
+"mean": -33.587,
+"t": -23.05
+},
+"years": {
+"2016": -22.21,
+"2017": -7.64,
+"2018": -35.51,
+"2019": -17.57,
+"2020": -39.06,
+"2021": -21.52,
+"2022": -66.15,
+"2023": -28.63,
+"2024": -18.16
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-35.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10|IWM",
+"variant": "S5_10",
+"hypothesis": "S5_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -35.385,
+"t": -36.915,
+"p": 2.67610024106775e-298,
+"cost_bps": 11.004,
+"net_bps": -46.39,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -29.208,
+"t": -23.282
+},
+"half2": {
+"n": 1000,
+"mean": -43.089,
+"t": -29.826
+},
+"years": {
+"2016": -29.57,
+"2017": -12.4,
+"2018": -33.0,
+"2019": -22.15,
+"2020": -48.75,
+"2021": -37.0,
+"2022": -65.12,
+"2023": -39.52,
+"2024": -30.73
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-46.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20|SPY",
+"variant": "S5_20",
+"hypothesis": "S5_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -11.419,
+"t": -11.669,
+"p": 1.836549244023169e-31,
+"cost_bps": 3.134,
+"net_bps": -14.553,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -11.03,
+"t": -8.419
+},
+"half2": {
+"n": 950,
+"mean": -11.856,
+"t": -8.08
+},
+"years": {
+"2016": -9.49,
+"2017": -3.11,
+"2018": -15.85,
+"2019": -4.38,
+"2020": -18.57,
+"2021": -4.33,
+"2022": -25.96,
+"2023": -10.42,
+"2024": -5.56
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20|QQQ",
+"variant": "S5_20",
+"hypothesis": "S5_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -21.694,
+"t": -19.481,
+"p": 1.5984679320887186e-84,
+"cost_bps": 5.676,
+"net_bps": -27.37,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -18.175,
+"t": -12.733
+},
+"half2": {
+"n": 1001,
+"mean": -25.955,
+"t": -14.876
+},
+"years": {
+"2016": -15.59,
+"2017": -4.38,
+"2018": -25.39,
+"2019": -10.19,
+"2020": -33.58,
+"2021": -17.61,
+"2022": -55.35,
+"2023": -21.52,
+"2024": -9.44
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-27.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20|IWM",
+"variant": "S5_20",
+"hypothesis": "S5_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -24.671,
+"t": -20.653,
+"p": 9.157451904858303e-95,
+"cost_bps": 9.45,
+"net_bps": -34.122,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -20.51,
+"t": -13.407
+},
+"half2": {
+"n": 1000,
+"mean": -29.86,
+"t": -15.915
+},
+"years": {
+"2016": -21.42,
+"2017": -7.04,
+"2018": -19.68,
+"2019": -14.67,
+"2020": -39.55,
+"2021": -21.56,
+"2022": -52.7,
+"2023": -26.42,
+"2024": -18.8
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-34.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5t|SPY",
+"variant": "S5_5t",
+"hypothesis": "S5_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -9.942,
+"t": -13.997,
+"p": 1.635393509395084e-44,
+"cost_bps": 3.697,
+"net_bps": -13.639,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -8.696,
+"t": -9.103
+},
+"half2": {
+"n": 950,
+"mean": -11.342,
+"t": -10.714
+},
+"years": {
+"2016": -10.53,
+"2017": -5.54,
+"2018": -12.03,
+"2019": -8.07,
+"2020": -6.39,
+"2021": -8.52,
+"2022": -18.03,
+"2023": -11.46,
+"2024": -6.82
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-13.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5t|QQQ",
+"variant": "S5_5t",
+"hypothesis": "S5_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -15.26,
+"t": -17.074,
+"p": 2.2995638708450606e-65,
+"cost_bps": 6.975,
+"net_bps": -22.235,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -11.722,
+"t": -9.82
+},
+"half2": {
+"n": 1001,
+"mean": -19.544,
+"t": -14.634
+},
+"years": {
+"2016": -10.82,
+"2017": -5.7,
+"2018": -19.33,
+"2019": -11.91,
+"2020": -10.26,
+"2021": -16.69,
+"2022": -26.96,
+"2023": -21.91,
+"2024": -12.7
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-22.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5t|IWM",
+"variant": "S5_5t",
+"hypothesis": "S5_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -21.047,
+"t": -20.671,
+"p": 6.303018848134724e-95,
+"cost_bps": 11.421,
+"net_bps": -32.468,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -17.255,
+"t": -13.089
+},
+"half2": {
+"n": 1000,
+"mean": -25.776,
+"t": -16.322
+},
+"years": {
+"2016": -25.78,
+"2017": -12.05,
+"2018": -18.18,
+"2019": -20.81,
+"2020": -9.47,
+"2021": -20.56,
+"2022": -33.66,
+"2023": -28.39,
+"2024": -20.56
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-32.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10t|SPY",
+"variant": "S5_10t",
+"hypothesis": "S5_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -10.84,
+"t": -11.809,
+"p": 3.5174494631297594e-32,
+"cost_bps": 3.279,
+"net_bps": -14.12,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -9.005,
+"t": -7.278
+},
+"half2": {
+"n": 950,
+"mean": -12.902,
+"t": -9.457
+},
+"years": {
+"2016": -9.11,
+"2017": -4.21,
+"2018": -11.8,
+"2019": -9.23,
+"2020": -8.95,
+"2021": -10.06,
+"2022": -23.55,
+"2023": -10.9,
+"2024": -6.35
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10t|QQQ",
+"variant": "S5_10t",
+"hypothesis": "S5_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -12.218,
+"t": -11.022,
+"p": 2.9910488495699914e-28,
+"cost_bps": 6.142,
+"net_bps": -18.36,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -9.673,
+"t": -6.915
+},
+"half2": {
+"n": 1001,
+"mean": -15.299,
+"t": -8.658
+},
+"years": {
+"2016": -11.92,
+"2017": -5.35,
+"2018": -15.0,
+"2019": -11.52,
+"2020": -4.25,
+"2021": -9.88,
+"2022": -24.86,
+"2023": -15.66,
+"2024": -10.87
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10t|IWM",
+"variant": "S5_10t",
+"hypothesis": "S5_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -18.745,
+"t": -15.397,
+"p": 1.723847227948045e-53,
+"cost_bps": 9.923,
+"net_bps": -28.668,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -15.405,
+"t": -9.907
+},
+"half2": {
+"n": 1000,
+"mean": -22.91,
+"t": -11.916
+},
+"years": {
+"2016": -23.9,
+"2017": -11.69,
+"2018": -17.13,
+"2019": -17.34,
+"2020": -6.97,
+"2021": -21.21,
+"2022": -25.73,
+"2023": -24.1,
+"2024": -20.62
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-28.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20t|SPY",
+"variant": "S5_20t",
+"hypothesis": "S5_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -8.072,
+"t": -6.532,
+"p": 6.480799495885943e-11,
+"cost_bps": 2.246,
+"net_bps": -10.318,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -7.758,
+"t": -4.646
+},
+"half2": {
+"n": 950,
+"mean": -8.425,
+"t": -4.59
+},
+"years": {
+"2016": -9.16,
+"2017": -3.25,
+"2018": -12.15,
+"2019": -4.93,
+"2020": -7.63,
+"2021": -10.5,
+"2022": -15.08,
+"2023": -7.87,
+"2024": 0.08
+},
+"years_agree": "1/9",
+"q": 0.0,
+"reasons": [
+"-10.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20t|QQQ",
+"variant": "S5_20t",
+"hypothesis": "S5_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -8.636,
+"t": -5.811,
+"p": 6.208996353032152e-09,
+"cost_bps": 4.182,
+"net_bps": -12.818,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -6.824,
+"t": -3.578
+},
+"half2": {
+"n": 1001,
+"mean": -10.829,
+"t": -4.636
+},
+"years": {
+"2016": -7.19,
+"2017": -3.55,
+"2018": -9.26,
+"2019": -10.49,
+"2020": -3.42,
+"2021": -9.17,
+"2022": -16.36,
+"2023": -10.03,
+"2024": -7.78
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-12.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20t|IWM",
+"variant": "S5_20t",
+"hypothesis": "S5_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -8.3,
+"t": -4.975,
+"p": 6.51489940935299e-07,
+"cost_bps": 6.765,
+"net_bps": -15.066,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -6.854,
+"t": -3.198
+},
+"half2": {
+"n": 1000,
+"mean": -10.104,
+"t": -3.843
+},
+"years": {
+"2016": -15.61,
+"2017": -4.78,
+"2018": -3.62,
+"2019": -10.1,
+"2020": -0.14,
+"2021": -11.43,
+"2022": -11.08,
+"2023": -15.23,
+"2024": -2.71
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5h|SPY",
+"variant": "S5_5h",
+"hypothesis": "S5_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -12.647,
+"t": -18.563,
+"p": 6.432248793264509e-77,
+"cost_bps": 3.469,
+"net_bps": -16.116,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -10.985,
+"t": -11.841
+},
+"half2": {
+"n": 950,
+"mean": -14.514,
+"t": -14.508
+},
+"years": {
+"2016": -8.29,
+"2017": -3.8,
+"2018": -14.53,
+"2019": -8.85,
+"2020": -16.26,
+"2021": -8.95,
+"2022": -26.28,
+"2023": -13.86,
+"2024": -8.01
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-16.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5h|QQQ",
+"variant": "S5_5h",
+"hypothesis": "S5_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -20.007,
+"t": -25.669,
+"p": 2.612941688025189e-145,
+"cost_bps": 6.561,
+"net_bps": -26.569,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -16.084,
+"t": -16.154
+},
+"half2": {
+"n": 1001,
+"mean": -24.757,
+"t": -20.377
+},
+"years": {
+"2016": -11.88,
+"2017": -5.51,
+"2018": -25.83,
+"2019": -14.39,
+"2020": -21.63,
+"2021": -17.51,
+"2022": -42.77,
+"2023": -24.02,
+"2024": -14.81
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-26.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_5h|IWM",
+"variant": "S5_5h",
+"hypothesis": "S5_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -26.691,
+"t": -31.281,
+"p": 8.487076694379448e-215,
+"cost_bps": 10.641,
+"net_bps": -37.333,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -22.256,
+"t": -20.786
+},
+"half2": {
+"n": 1000,
+"mean": -32.222,
+"t": -23.755
+},
+"years": {
+"2016": -25.81,
+"2017": -12.32,
+"2018": -23.89,
+"2019": -20.73,
+"2020": -28.45,
+"2021": -29.78,
+"2022": -42.05,
+"2023": -30.7,
+"2024": -26.37
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-37.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10h|SPY",
+"variant": "S5_10h",
+"hypothesis": "S5_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -11.116,
+"t": -13.404,
+"p": 5.764992239628163e-41,
+"cost_bps": 3.029,
+"net_bps": -14.144,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -9.269,
+"t": -8.455
+},
+"half2": {
+"n": 950,
+"mean": -13.19,
+"t": -10.503
+},
+"years": {
+"2016": -7.7,
+"2017": -3.57,
+"2018": -12.79,
+"2019": -7.29,
+"2020": -12.55,
+"2021": -7.76,
+"2022": -26.86,
+"2023": -9.74,
+"2024": -7.38
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-14.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10h|QQQ",
+"variant": "S5_10h",
+"hypothesis": "S5_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -17.468,
+"t": -18.25,
+"p": 2.0560395579368997e-74,
+"cost_bps": 5.629,
+"net_bps": -23.097,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -15.474,
+"t": -12.906
+},
+"half2": {
+"n": 1001,
+"mean": -19.883,
+"t": -12.938
+},
+"years": {
+"2016": -14.74,
+"2017": -4.72,
+"2018": -23.6,
+"2019": -13.55,
+"2020": -19.58,
+"2021": -9.2,
+"2022": -39.17,
+"2023": -16.89,
+"2024": -14.36
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-23.1 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_10h|IWM",
+"variant": "S5_10h",
+"hypothesis": "S5_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -23.302,
+"t": -22.675,
+"p": 7.871724708615336e-114,
+"cost_bps": 9.038,
+"net_bps": -32.339,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -19.548,
+"t": -15.319
+},
+"half2": {
+"n": 1000,
+"mean": -27.983,
+"t": -16.835
+},
+"years": {
+"2016": -22.03,
+"2017": -8.67,
+"2018": -22.21,
+"2019": -17.3,
+"2020": -27.44,
+"2021": -26.51,
+"2022": -40.76,
+"2023": -25.99,
+"2024": -18.67
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-32.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20h|SPY",
+"variant": "S5_20h",
+"hypothesis": "S5_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2017,
+"mean_gross_bps": -7.123,
+"t": -7.297,
+"p": 2.95106740551924e-13,
+"cost_bps": 2.23,
+"net_bps": -9.353,
+"direction": "follow",
+"long_share": 0.516,
+"half1": {
+"n": 1067,
+"mean": -6.836,
+"t": -5.158
+},
+"half2": {
+"n": 950,
+"mean": -7.445,
+"t": -5.16
+},
+"years": {
+"2016": -8.93,
+"2017": -1.52,
+"2018": -7.41,
+"2019": -4.3,
+"2020": -9.79,
+"2021": -8.66,
+"2022": -18.26,
+"2023": -4.73,
+"2024": 2.46
+},
+"years_agree": "1/9",
+"q": 0.0,
+"reasons": [
+"-9.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20h|QQQ",
+"variant": "S5_20h",
+"hypothesis": "S5_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2213,
+"mean_gross_bps": -11.412,
+"t": -9.942,
+"p": 2.741509530318323e-23,
+"cost_bps": 4.15,
+"net_bps": -15.562,
+"direction": "follow",
+"long_share": 0.513,
+"half1": {
+"n": 1212,
+"mean": -10.745,
+"t": -7.272
+},
+"half2": {
+"n": 1001,
+"mean": -12.22,
+"t": -6.787
+},
+"years": {
+"2016": -11.43,
+"2017": -4.22,
+"2018": -13.55,
+"2019": -9.69,
+"2020": -14.12,
+"2021": -6.27,
+"2022": -27.42,
+"2023": -10.91,
+"2024": -4.36
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-15.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S5_20h|IWM",
+"variant": "S5_20h",
+"hypothesis": "S5_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "a 5-minute bar moved more than 0.1%, fade it; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2247,
+"mean_gross_bps": -11.973,
+"t": -9.622,
+"p": 6.436536745843328e-22,
+"cost_bps": 6.799,
+"net_bps": -18.772,
+"direction": "follow",
+"long_share": 0.509,
+"half1": {
+"n": 1247,
+"mean": -9.894,
+"t": -6.288
+},
+"half2": {
+"n": 1000,
+"mean": -14.566,
+"t": -7.32
+},
+"years": {
+"2016": -12.46,
+"2017": -5.31,
+"2018": -4.9,
+"2019": -11.71,
+"2020": -15.02,
+"2021": -11.89,
+"2022": -27.46,
+"2023": -15.99,
+"2024": -2.96
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-18.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5|SPY",
+"variant": "S6_5",
+"hypothesis": "S6_5",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.979,
+"t": -11.048,
+"p": 2.2349544858246513e-28,
+"cost_bps": 0.46,
+"net_bps": -2.439,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -2.103,
+"t": -8.815
+},
+"half2": {
+"n": 990,
+"mean": -1.823,
+"t": -6.724
+},
+"years": {
+"2016": -0.88,
+"2017": -1.59,
+"2018": -2.35,
+"2019": -2.14,
+"2020": -3.52,
+"2021": -2.06,
+"2022": -2.39,
+"2023": -1.06,
+"2024": -1.79
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5|QQQ",
+"variant": "S6_5",
+"hypothesis": "S6_5",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -2.387,
+"t": -13.631,
+"p": 2.6316344917580594e-42,
+"cost_bps": 0.63,
+"net_bps": -3.016,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -2.356,
+"t": -10.111
+},
+"half2": {
+"n": 978,
+"mean": -2.425,
+"t": -9.136
+},
+"years": {
+"2016": -1.39,
+"2017": -2.48,
+"2018": -3.04,
+"2019": -1.81,
+"2020": -3.04,
+"2021": -2.03,
+"2022": -3.9,
+"2023": -1.14,
+"2024": -2.61
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-3.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5|IWM",
+"variant": "S6_5",
+"hypothesis": "S6_5",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.917,
+"t": -16.179,
+"p": 7.138787657822177e-59,
+"cost_bps": 0.832,
+"net_bps": -3.749,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.653,
+"t": -10.696
+},
+"half2": {
+"n": 966,
+"mean": -3.246,
+"t": -12.426
+},
+"years": {
+"2016": -2.41,
+"2017": -2.2,
+"2018": -3.23,
+"2019": -1.3,
+"2020": -4.05,
+"2021": -3.2,
+"2022": -3.39,
+"2023": -2.07,
+"2024": -4.31
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-3.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10|SPY",
+"variant": "S6_10",
+"hypothesis": "S6_10",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.909,
+"t": -7.626,
+"p": 2.416227569599815e-14,
+"cost_bps": 0.46,
+"net_bps": -2.369,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -2.336,
+"t": -6.953
+},
+"half2": {
+"n": 990,
+"mean": -1.374,
+"t": -3.665
+},
+"years": {
+"2016": -1.71,
+"2017": -0.93,
+"2018": -2.08,
+"2019": -1.98,
+"2020": -4.92,
+"2021": -1.54,
+"2022": -2.4,
+"2023": -0.33,
+"2024": -1.24
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10|QQQ",
+"variant": "S6_10",
+"hypothesis": "S6_10",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -2.247,
+"t": -8.905,
+"p": 5.318753256544746e-19,
+"cost_bps": 0.63,
+"net_bps": -2.877,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -2.546,
+"t": -7.662
+},
+"half2": {
+"n": 978,
+"mean": -1.873,
+"t": -4.842
+},
+"years": {
+"2016": -1.64,
+"2017": -3.14,
+"2018": -2.99,
+"2019": -1.37,
+"2020": -3.54,
+"2021": -1.55,
+"2022": -3.4,
+"2023": -0.15,
+"2024": -2.36
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10|IWM",
+"variant": "S6_10",
+"hypothesis": "S6_10",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.993,
+"t": -11.45,
+"p": 2.3615755084302308e-30,
+"cost_bps": 0.832,
+"net_bps": -3.826,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.928,
+"t": -8.182
+},
+"half2": {
+"n": 966,
+"mean": -3.075,
+"t": -8.046
+},
+"years": {
+"2016": -3.06,
+"2017": -2.15,
+"2018": -2.8,
+"2019": -1.21,
+"2020": -5.32,
+"2021": -2.72,
+"2022": -3.35,
+"2023": -2.18,
+"2024": -4.05
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-3.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20|SPY",
+"variant": "S6_20",
+"hypothesis": "S6_20",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.237,
+"t": -3.73,
+"p": 0.00019112198158426042,
+"cost_bps": 0.459,
+"net_bps": -1.697,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -1.953,
+"t": -4.465
+},
+"half2": {
+"n": 990,
+"mean": -0.34,
+"t": -0.671
+},
+"years": {
+"2016": -1.4,
+"2017": -0.11,
+"2018": -2.02,
+"2019": -1.48,
+"2020": -4.68,
+"2021": -0.93,
+"2022": -0.92,
+"2023": 0.45,
+"2024": 0.04
+},
+"years_agree": "2/9",
+"q": 0.00105,
+"reasons": [
+"-1.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 2/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20|QQQ",
+"variant": "S6_20",
+"hypothesis": "S6_20",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -1.233,
+"t": -3.596,
+"p": 0.00032267286076386175,
+"cost_bps": 0.629,
+"net_bps": -1.862,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -1.71,
+"t": -3.745
+},
+"half2": {
+"n": 978,
+"mean": -0.635,
+"t": -1.226
+},
+"years": {
+"2016": -1.59,
+"2017": -1.63,
+"2018": -1.83,
+"2019": -0.61,
+"2020": -2.83,
+"2021": -1.4,
+"2022": -1.2,
+"2023": 0.91,
+"2024": -0.84
+},
+"years_agree": "1/9",
+"q": 0.00171,
+"reasons": [
+"-1.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20|IWM",
+"variant": "S6_20",
+"hypothesis": "S6_20",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: take the whole position off at +0.1%; at most an hour; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.346,
+"t": -6.412,
+"p": 1.4332580790238648e-10,
+"cost_bps": 0.832,
+"net_bps": -3.178,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.392,
+"t": -4.865
+},
+"half2": {
+"n": 966,
+"mean": -2.288,
+"t": -4.177
+},
+"years": {
+"2016": -3.04,
+"2017": -1.2,
+"2018": -1.58,
+"2019": 0.56,
+"2020": -6.55,
+"2021": -1.83,
+"2022": -2.87,
+"2023": -1.81,
+"2024": -2.63
+},
+"years_agree": "1/9",
+"q": 0.0,
+"reasons": [
+"-3.2 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5t|SPY",
+"variant": "S6_5t",
+"hypothesis": "S6_5t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.822,
+"t": -9.842,
+"p": 7.415507589458052e-23,
+"cost_bps": 0.46,
+"net_bps": -2.282,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -1.884,
+"t": -7.819
+},
+"half2": {
+"n": 990,
+"mean": -1.744,
+"t": -6.058
+},
+"years": {
+"2016": -1.6,
+"2017": -2.05,
+"2018": -1.38,
+"2019": -1.49,
+"2020": -2.88,
+"2021": -1.68,
+"2022": -1.53,
+"2023": -1.52,
+"2024": -2.25
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.3 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5t|QQQ",
+"variant": "S6_5t",
+"hypothesis": "S6_5t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -1.75,
+"t": -7.761,
+"p": 8.429097835368088e-15,
+"cost_bps": 0.63,
+"net_bps": -2.379,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -1.66,
+"t": -5.447
+},
+"half2": {
+"n": 978,
+"mean": -1.862,
+"t": -5.556
+},
+"years": {
+"2016": -0.54,
+"2017": -2.63,
+"2018": -2.09,
+"2019": -2.19,
+"2020": -0.89,
+"2021": -1.85,
+"2022": -2.35,
+"2023": -1.32,
+"2024": -1.93
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5t|IWM",
+"variant": "S6_5t",
+"hypothesis": "S6_5t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.025,
+"t": -8.089,
+"p": 6.03193917687768e-16,
+"cost_bps": 0.832,
+"net_bps": -2.857,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -1.976,
+"t": -6.484
+},
+"half2": {
+"n": 966,
+"mean": -2.085,
+"t": -5.025
+},
+"years": {
+"2016": -2.23,
+"2017": -1.75,
+"2018": -2.72,
+"2019": -0.73,
+"2020": -2.41,
+"2021": -2.02,
+"2022": -1.22,
+"2023": -1.71,
+"2024": -3.41
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10t|SPY",
+"variant": "S6_10t",
+"hypothesis": "S6_10t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -2.114,
+"t": -7.521,
+"p": 5.441954376967903e-14,
+"cost_bps": 0.46,
+"net_bps": -2.574,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -2.264,
+"t": -6.107
+},
+"half2": {
+"n": 990,
+"mean": -1.925,
+"t": -4.472
+},
+"years": {
+"2016": -2.08,
+"2017": -1.73,
+"2018": -1.77,
+"2019": -2.26,
+"2020": -3.45,
+"2021": -1.23,
+"2022": -2.63,
+"2023": -1.7,
+"2024": -2.14
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10t|QQQ",
+"variant": "S6_10t",
+"hypothesis": "S6_10t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -1.822,
+"t": -5.837,
+"p": 5.313189378678725e-09,
+"cost_bps": 0.63,
+"net_bps": -2.452,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -1.849,
+"t": -4.444
+},
+"half2": {
+"n": 978,
+"mean": -1.788,
+"t": -3.787
+},
+"years": {
+"2016": -1.12,
+"2017": -2.75,
+"2018": -2.7,
+"2019": -1.81,
+"2020": -0.91,
+"2021": -1.8,
+"2022": -2.41,
+"2023": -1.09,
+"2024": -1.84
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10t|IWM",
+"variant": "S6_10t",
+"hypothesis": "S6_10t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.182,
+"t": -6.407,
+"p": 1.484035285832228e-10,
+"cost_bps": 0.832,
+"net_bps": -3.014,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.49,
+"t": -5.766
+},
+"half2": {
+"n": 966,
+"mean": -1.796,
+"t": -3.304
+},
+"years": {
+"2016": -2.86,
+"2017": -2.67,
+"2018": -2.79,
+"2019": -0.54,
+"2020": -3.54,
+"2021": -0.74,
+"2022": -1.1,
+"2023": -1.86,
+"2024": -3.54
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-3.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20t|SPY",
+"variant": "S6_20t",
+"hypothesis": "S6_20t",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -2.186,
+"t": -4.48,
+"p": 7.459919156409041e-06,
+"cost_bps": 0.459,
+"net_bps": -2.645,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -2.906,
+"t": -4.563
+},
+"half2": {
+"n": 990,
+"mean": -1.284,
+"t": -1.699
+},
+"years": {
+"2016": -2.06,
+"2017": -0.55,
+"2018": -2.1,
+"2019": -3.93,
+"2020": -5.82,
+"2021": -1.02,
+"2022": -3.65,
+"2023": -0.27,
+"2024": -0.23
+},
+"years_agree": "0/9",
+"q": 4e-05,
+"reasons": [
+"-2.6 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20t|QQQ",
+"variant": "S6_20t",
+"hypothesis": "S6_20t",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -1.141,
+"t": -2.226,
+"p": 0.025993300454796437,
+"cost_bps": 0.629,
+"net_bps": -1.77,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -1.107,
+"t": -1.593
+},
+"half2": {
+"n": 978,
+"mean": -1.183,
+"t": -1.56
+},
+"years": {
+"2016": -0.47,
+"2017": -1.29,
+"2018": -1.5,
+"2019": -1.43,
+"2020": -0.87,
+"2021": 0.41,
+"2022": -1.36,
+"2023": -0.47,
+"2024": -3.26
+},
+"years_agree": "1/9",
+"q": 0.10633,
+"reasons": [
+"q 0.11 (could be luck)",
+"-1.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20t|IWM",
+"variant": "S6_20t",
+"hypothesis": "S6_20t",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: no target: a trailing stop the stop's distance behind the best price, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -1.878,
+"t": -3.593,
+"p": 0.00032715008364300795,
+"cost_bps": 0.832,
+"net_bps": -2.711,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -1.824,
+"t": -2.606
+},
+"half2": {
+"n": 966,
+"mean": -1.947,
+"t": -2.474
+},
+"years": {
+"2016": -3.49,
+"2017": -2.07,
+"2018": -0.83,
+"2019": -0.42,
+"2020": -2.31,
+"2021": -1.43,
+"2022": -2.71,
+"2023": -0.49,
+"2024": -3.13
+},
+"years_agree": "0/9",
+"q": 0.00172,
+"reasons": [
+"-2.7 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5h|SPY",
+"variant": "S6_5h",
+"hypothesis": "S6_5h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.923,
+"t": -9.72,
+"p": 2.465965343314748e-22,
+"cost_bps": 0.46,
+"net_bps": -2.383,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -1.979,
+"t": -7.487
+},
+"half2": {
+"n": 990,
+"mean": -1.853,
+"t": -6.209
+},
+"years": {
+"2016": -0.71,
+"2017": -1.76,
+"2018": -2.13,
+"2019": -2.17,
+"2020": -3.1,
+"2021": -2.06,
+"2022": -2.19,
+"2023": -1.1,
+"2024": -2.05
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5h|QQQ",
+"variant": "S6_5h",
+"hypothesis": "S6_5h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -2.166,
+"t": -10.821,
+"p": 2.7335105786008958e-27,
+"cost_bps": 0.63,
+"net_bps": -2.796,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -2.072,
+"t": -7.651
+},
+"half2": {
+"n": 978,
+"mean": -2.284,
+"t": -7.685
+},
+"years": {
+"2016": -1.03,
+"2017": -2.53,
+"2018": -2.99,
+"2019": -1.9,
+"2020": -1.91,
+"2021": -2.12,
+"2022": -3.39,
+"2023": -1.43,
+"2024": -2.18
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_5h|IWM",
+"variant": "S6_5h",
+"hypothesis": "S6_5h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.05% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.586,
+"t": -12.08,
+"p": 1.3532345723963874e-33,
+"cost_bps": 0.832,
+"net_bps": -3.418,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.509,
+"t": -8.918
+},
+"half2": {
+"n": 966,
+"mean": -2.683,
+"t": -8.145
+},
+"years": {
+"2016": -2.39,
+"2017": -2.38,
+"2018": -3.0,
+"2019": -1.22,
+"2020": -3.5,
+"2021": -2.67,
+"2022": -2.31,
+"2023": -1.75,
+"2024": -3.99
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-3.4 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10h|SPY",
+"variant": "S6_10h",
+"hypothesis": "S6_10h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.999,
+"t": -7.191,
+"p": 6.409179436135363e-13,
+"cost_bps": 0.46,
+"net_bps": -2.459,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -2.328,
+"t": -6.182
+},
+"half2": {
+"n": 990,
+"mean": -1.586,
+"t": -3.854
+},
+"years": {
+"2016": -2.02,
+"2017": -0.65,
+"2018": -2.26,
+"2019": -2.15,
+"2020": -4.5,
+"2021": -1.26,
+"2022": -2.73,
+"2023": -0.61,
+"2024": -1.75
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10h|QQQ",
+"variant": "S6_10h",
+"hypothesis": "S6_10h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -2.134,
+"t": -7.545,
+"p": 4.52252561699501e-14,
+"cost_bps": 0.63,
+"net_bps": -2.763,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -2.263,
+"t": -5.911
+},
+"half2": {
+"n": 978,
+"mean": -1.972,
+"t": -4.701
+},
+"years": {
+"2016": -1.6,
+"2017": -3.03,
+"2018": -2.96,
+"2019": -1.55,
+"2020": -2.17,
+"2021": -1.58,
+"2022": -3.24,
+"2023": -0.82,
+"2024": -2.23
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-2.8 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_10h|IWM",
+"variant": "S6_10h",
+"hypothesis": "S6_10h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.1% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.684,
+"t": -9.058,
+"p": 1.3340296282658126e-19,
+"cost_bps": 0.832,
+"net_bps": -3.516,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.804,
+"t": -7.061
+},
+"half2": {
+"n": 966,
+"mean": -2.533,
+"t": -5.69
+},
+"years": {
+"2016": -3.31,
+"2017": -2.52,
+"2018": -2.6,
+"2019": -1.07,
+"2020": -4.45,
+"2021": -2.19,
+"2022": -2.07,
+"2023": -1.87,
+"2024": -4.02
+},
+"years_agree": "0/9",
+"q": 0.0,
+"reasons": [
+"-3.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 0/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20h|SPY",
+"variant": "S6_20h",
+"hypothesis": "S6_20h",
+"symbol": "SPY",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2232,
+"mean_gross_bps": -1.56,
+"t": -3.893,
+"p": 9.901914419506094e-05,
+"cost_bps": 0.458,
+"net_bps": -2.017,
+"direction": "follow",
+"long_share": 0.538,
+"half1": {
+"n": 1242,
+"mean": -2.612,
+"t": -4.895
+},
+"half2": {
+"n": 990,
+"mean": -0.24,
+"t": -0.397
+},
+"years": {
+"2016": -2.17,
+"2017": -0.96,
+"2018": -2.25,
+"2019": -2.37,
+"2020": -5.24,
+"2021": 0.18,
+"2022": -1.63,
+"2023": 0.8,
+"2024": -0.31
+},
+"years_agree": "2/9",
+"q": 0.00055,
+"reasons": [
+"-2.0 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 2/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20h|QQQ",
+"variant": "S6_20h",
+"hypothesis": "S6_20h",
+"symbol": "QQQ",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2201,
+"mean_gross_bps": -0.847,
+"t": -2.076,
+"p": 0.03790309194935313,
+"cost_bps": 0.629,
+"net_bps": -1.476,
+"direction": "follow",
+"long_share": 0.54,
+"half1": {
+"n": 1223,
+"mean": -1.067,
+"t": -1.889
+},
+"half2": {
+"n": 978,
+"mean": -0.571,
+"t": -0.974
+},
+"years": {
+"2016": -1.5,
+"2017": -0.44,
+"2018": -1.21,
+"2019": -0.46,
+"2020": -1.69,
+"2021": -0.59,
+"2022": -1.46,
+"2023": 0.55,
+"2024": -0.77
+},
+"years_agree": "1/9",
+"q": 0.14377,
+"reasons": [
+"q 0.14 (could be luck)",
+"-1.5 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+},
+{
+"key": "S6_20h|IWM",
+"variant": "S6_20h",
+"hypothesis": "S6_20h",
+"symbol": "IWM",
+"skip_macro": false,
+"words": "close beyond the first 30 minutes' range, its way; 0.2% stop; exit: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55; 5-min bars",
+"source": "Nil's 0.1% scalping goal (Dec 14)",
+"n": 2174,
+"mean_gross_bps": -2.11,
+"t": -5.124,
+"p": 2.992428946581666e-07,
+"cost_bps": 0.832,
+"net_bps": -2.942,
+"direction": "follow",
+"long_share": 0.504,
+"half1": {
+"n": 1208,
+"mean": -2.132,
+"t": -3.828
+},
+"half2": {
+"n": 966,
+"mean": -2.083,
+"t": -3.404
+},
+"years": {
+"2016": -3.09,
+"2017": -1.55,
+"2018": -1.15,
+"2019": 0.53,
+"2020": -5.3,
+"2021": -1.84,
+"2022": -2.35,
+"2023": -1.59,
+"2024": -2.54
+},
+"years_agree": "1/9",
+"q": 0.0,
+"reasons": [
+"-2.9 bps a trade after spread",
+"weak or reversed in 2016-2020",
+"weak or reversed in 2021-2024",
+"same direction in 1/9 years"
+],
+"candidate": false
+}
+]
+}
