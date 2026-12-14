@@ -113,6 +113,22 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
         p = pbo(mat) if len(mat) >= 2 else None
         checks = {"walk_forward": wf_ok, "random": beat >= RANDOM_MIN_BEAT, "deflated_sharpe": dsr >= DSR_MIN,
                   "pbo": p is not None and p < PBO_MAX}
+        # what 50 paper trades should look like if the history holds (Nil: judge paper by 50 trades)
+        nets = [x[4] for x in tr]
+        exp50 = None
+        if len(nets) >= 50:
+            sims = []
+            for _ in range(2000):
+                smp = [rng.choice(nets) for _ in range(50)]
+                w = [x for x in smp if x > 0]
+                lo_ = [x for x in smp if x <= 0]
+                sims.append((len(w) / 50, sum(smp), statistics.fmean(w) if w else 0.0,
+                             statistics.fmean(lo_) if lo_ else 0.0))
+            def q(i, f):
+                v = sorted(x[i] for x in sims)
+                return round(v[int(f * (len(v) - 1))], 3)
+            exp50 = {k: [q(i, 0.1), q(i, 0.5), q(i, 0.9)] for i, k in
+                     enumerate(("win_rate", "net_bps_total", "avg_win_bps", "avg_loss_bps"))}
         avg_hold = statistics.fmean([b - a for _, _, a, b, _ in tr]) * 5 if tr else 0
         out.append({"lead": lead, "words": h.words, "trades": len(tr), "trade_days": len(by_day),
                     "net_bps_total": round(total, 1), "net_bps_per_trade": round(total / len(tr), 2) if tr else 0,
@@ -121,7 +137,7 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
                     "beat_random": round(beat, 3), "random_median_bps": round(statistics.median(rand), 1),
                     "deflated_sharpe": round(dsr, 3), "n_trials": n_trials, "pbo": None if p is None else round(p, 3),
                     "family": fam, "avg_hold_min": round(avg_hold), "first_entry": hhmm(min(a for _, _, a, _, _ in tr)) if tr else None,
-                    "checks": checks, "passed": all(checks.values())})
+                    "expected_50_trades": exp50, "checks": checks, "passed": all(checks.values())})
     return out
 
 
@@ -141,4 +157,17 @@ def report(res: list[dict], stamp: str) -> str:
         L.append(f"- {r['lead']}: {r['words']}. Average hold {r['avg_hold_min']} min. By year (bps): "
                  + ", ".join(f"{y} {v}" for y, v in r["years"].items())
                  + (f". Failed: {', '.join(failed)}." if failed else ". Passed every check."))
+    ps = [r for r in res if r["passed"] and r.get("expected_50_trades")]
+    if ps:
+        L += ["", "## What 50 paper trades should look like (10th / 50th / 90th percentile, from history)", "",
+              "| Lead | Win rate | Net bps over 50 trades | Avg win bps | Avg loss bps |", "|---|---|---|---|---|"]
+        for r in ps:
+            e = r["expected_50_trades"]
+            L.append(f"| {r['lead']} | " + " | ".join(" / ".join(str(x) for x in e[k]) for k in
+                     ("win_rate", "net_bps_total", "avg_win_bps", "avg_loss_bps")) + " |")
+    L += ["", "Next for a passer (Nil, Dec 14): one run on the locked 2025-2026 years; then 3 independent reviewers "
+          "who don't see each other's work until all are done (one rebuilds it from the written rules alone and must "
+          "get the same trades, one re-tests it with harsher costs, shuffled order and other years and ETFs, one hunts "
+          "for look-ahead, leaks and overfitting); then shadow and paper for at least 50 trades, compared with the "
+          "ranges above, before any talk of real money."]
     return "\n".join(L) + "\n"

@@ -24,6 +24,7 @@ def test_ladder_on_a_random_walk_fails_and_reports(tmp_path):
     for r in res:
         assert r["trades"] > 20 and set(r["checks"]) == {"walk_forward", "random", "deflated_sharpe", "pbo"}
         assert not r["passed"]
+        assert r["expected_50_trades"] is None or len(r["expected_50_trades"]["win_rate"]) == 3
     md = rl.report(res, "2026-12-14")
     assert "B4s_60|SPY" in md and "Beat random" in md
 
