@@ -97,6 +97,16 @@ def validate_day(files, day: str, bars=None, who: str = "validator", long_check=
         outcome["pulled_back"] = shadow.check_live_rows(files, current_params(files), day)
     except Exception as e:  # never let the watch break the review
         outcome["errors"].append(f"live-row watch failed: {e}")
+    from . import reconcile
+    trusted, why = reconcile.trustworthy(files, day)
+    if not trusted:
+        # Today's records don't match Alpaca's, so they can't be evidence for any change.
+        for i, p in enumerate((proposals or {}).get("proposals", [])):
+            outcome["results"].append({"index": i, "scope": p["scope"], "path": p["path"],
+                                       "proposed": p["proposed_value_json"], "hypothesis": p["hypothesis"],
+                                       "status": "held", "stage": "reconciliation", "reason": why})
+        outcome.update(status=f"reconciliation: {why}; every change held tonight")
+        return _finish(files, day, outcome, analysis)
     if not decision_loop.replay_ok(files, day):
         # Today's decisions could not be reproduced from the logged inputs, so nothing learned from
         # them can be trusted to test a change. Hold everything until the mismatch is explained.
@@ -258,6 +268,25 @@ def _trade_reviews(files, day: str, analysis: dict | None) -> list[dict]:
     return out
 
 
+def _execution_learning(files, day: str) -> dict | None:
+    """The learning expert's answer, keeping only items whose citations are real report items."""
+    from . import reconcile
+    raw, err = _read_json(files, f"review/inbox/{day}/learning.json", "learner")
+    if raw is None:
+        return None if err.endswith("missing") else {"error": err}
+    rep = reconcile.load(files, day) or {}
+    ids = {i["id"] for i in rep.get("items", [])}
+    out: dict = {"lessons": [], "fixes_needed": [], "dropped": 0}
+    for key, field in (("lessons", "lesson"), ("fixes_needed", "problem")):
+        for item in raw.get(key, [])[:5]:
+            cites = [str(c) for c in item.get("cites", [])]
+            if cites and all(c in ids for c in cites):
+                out[key].append({field: str(item[field])[:400], "cites": cites})
+            else:
+                out["dropped"] += 1
+    return out
+
+
 def _finish(files, day: str, outcome: dict, analysis: dict | None) -> dict:
     reviews = _trade_reviews(files, day, analysis)
     if reviews:
@@ -269,6 +298,13 @@ def _finish(files, day: str, outcome: dict, analysis: dict | None) -> dict:
                      f"- What worked: {r['what_worked']}", f"- What went wrong: {r['what_went_wrong']}",
                      f"- Lesson: {r['lesson']}", ""]
         files.write(f"knowledge-base/trade-reviews/{day}.md", "\n".join(body), f"Trade reviews {day}")
+    learned = _execution_learning(files, day)
+    if learned:
+        outcome["execution_learning"] = learned
+        if learned["lessons"]:
+            files.append("knowledge-base/lessons.md", "".join(
+                f"- {day} (execution, {', '.join(l['cites'])}): {l['lesson']}\n" for l in learned["lessons"]),
+                f"Execution lessons {day}")
     if analysis and analysis.get("lessons"):
         outcome["lessons"] = [str(l)[:400] for l in analysis["lessons"][:3]]
         files.append("knowledge-base/lessons.md",
@@ -277,6 +313,6 @@ def _finish(files, day: str, outcome: dict, analysis: dict | None) -> dict:
                 f"Review outcome {day}")
     inbox = f"review/inbox/{day}"
     inputs = {name: files.read(f"{inbox}/{name}") or "" for name in
-              ("facts.json", "analysis.json", "proposals.json", "critiques.json")}
+              ("facts.json", "learning.json", "analysis.json", "proposals.json", "critiques.json")}
     audit.record(files, day, "validator", who="validator (plain code)", inputs=inputs, output=outcome)
     return outcome

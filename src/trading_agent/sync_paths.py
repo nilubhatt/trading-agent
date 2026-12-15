@@ -22,9 +22,12 @@ AWS_OWNED = [
     "knowledge-base/lessons.md",
     "review/outcomes/",
     "review/discipline/",
+    "review/reconcile/",
+    "knowledge-base/reconciliation/",
     "control/",
     "review/inbox/*/facts.json",
     "review/inbox/*/packet.md",
+    "review/inbox/*/learning-packet.md",
     "audit/",
     "reports/",
     "config/params.json",
@@ -43,9 +46,11 @@ REPO_OWNED = [
 # The review agents' answers are written once per day: in the repo by the channel version, or in
 # S3 by the API version. They travel both ways so each side always has them.
 AGENT_ANSWERS = [
+    "review/inbox/*/learning.json",
     "review/inbox/*/analysis.json",
     "review/inbox/*/proposals.json",
     "review/inbox/*/critiques.json",
+    "audit/*/learner.json",
     "audit/*/analyst.json",
     "audit/*/strategist.json",
     "audit/*/critic.json",

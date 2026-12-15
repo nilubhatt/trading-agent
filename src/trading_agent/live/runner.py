@@ -36,6 +36,7 @@ from ..knowledge import journal
 from ..models import EnterAction, ExitAction, MoveStopAction, Side
 from ..risk_gate import RiskGate
 from ..storage import FileStore
+from . import actions as action_ledger
 from .broker import Broker
 from .state import StateStore
 
@@ -63,6 +64,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
         previous = getattr(state.get("engine"), "open_trades", None) or {}
         state = _start_session(state, broker, files, day, acct.last_equity, now)
         state["previous_open"] = {s: _trade_note(t) for s, t in previous.items()}
+    broker = action_ledger.wrap(broker, state)  # every order sent, changed or cancelled is written down
     if not state.get("leftovers_checked"):  # flat by the close: anything still open is a leftover
         try:
             close_leftovers(broker, state, files, day, known=set(state["engine"].open_trades)
@@ -117,6 +119,7 @@ def desk_tick(broker: Broker, store: StateStore, files: FileStore, now: datetime
     now = now or clock.timestamp
     if not clock.is_open or state.get("day") != session_day(now) or state.get("finalized"):
         return {"status": "desk orders wait for the session's first tick"}
+    broker = action_ledger.wrap(broker, state, "desk")
     engine: Engine = state["engine"]
     orders: dict = state["orders"]
     _sync_fills(engine, broker, orders, state)
@@ -472,10 +475,17 @@ def close_leftovers(broker: Broker, state: dict, files: FileStore, day: str, kno
     for sym, qty in sorted(broker.positions().items()):
         if not qty or sym in known:
             continue
+        basis = None
+        try:  # the broker's own average entry price, in case the engine has no record of the trade
+            basis = next((float(p["avg_entry_price"]) for p in broker.positions_detail()
+                          if p.get("symbol") == sym and p.get("avg_entry_price")), None)
+        except Exception:  # noqa: BLE001
+            pass
         left = cancel_all_for(broker, sym)
         qty_now = broker.positions().get(sym, 0)
         rec = {"symbol": sym, "qty": qty, "found_at": datetime.now(timezone.utc).isoformat(),
-               "previous": (previous or {}).get(sym), "cancelled_orders_still_open": left}
+               "previous": (previous or {}).get(sym), "broker_avg_entry_price": basis,
+               "cancelled_orders_still_open": left}
         if qty_now == 0:
             rec["closed"] = "the cancelled orders or a queued close had already flattened it"
         elif left:
@@ -509,10 +519,10 @@ def _settle_carryover(broker: Broker, files: FileStore, day: str, state: dict) -
                 st = broker.order(r["close_order"])
                 if st.status == "filled":
                     r["fill_price"] = st.filled_avg_price
-                    prev = r.get("previous") or {}
-                    if prev.get("entry_price") and st.filled_avg_price:
+                    entry = (r.get("previous") or {}).get("entry_price") or r.get("broker_avg_entry_price")
+                    if entry and st.filled_avg_price:
                         sign = 1 if r["qty"] > 0 else -1
-                        r["pnl_before_costs"] = round((st.filled_avg_price - prev["entry_price"]) * abs(r["qty"]) * sign, 2)
+                        r["pnl_before_costs"] = round((st.filled_avg_price - entry) * abs(r["qty"]) * sign, 2)
             except Exception as e:  # noqa: BLE001
                 r["fill_error"] = f"{type(e).__name__}: {e}"
         line = (f"{r['symbol']} {r['qty']:+d} left open from an earlier session: "
@@ -554,6 +564,7 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
     state = store.load()
     if not state or state.get("finalized"):
         return {"status": "nothing to do"}
+    broker = action_ledger.wrap(broker, state, "end of day")
     engine: Engine = state["engine"]
     orders = state["orders"]
     _sync_fills(engine, broker, orders, state)
@@ -600,6 +611,15 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
                       log=state.get("log", [])[-50:], alerts=state.get("alerts", []),
                       tradingview=_tradingview_day(files, day), movement=engine.movement_summary(),
                       desk=_desk_day(files, day))
+    files.write(f"data/actions/{day}.json", json.dumps(state.get("actions", []), indent=1, default=str),
+                f"Orders sent {day}")
+    from ..review import reconcile
+    try:  # the reconciler: plain code, facts only, compares the system's records with Alpaca's
+        rec = reconcile.run(files, day, getattr(broker, "_broker", broker), engine.closed, state.get("log", []))
+        _log(state, f"reconciliation {rec['status']}: {rec['counts']}")
+    except Exception as e:  # noqa: BLE001  the day is still recorded; the report says it failed
+        reconcile.write_failed(files, day, f"{type(e).__name__}: {e}")
+        _log(state, f"ERROR reconciliation failed: {type(e).__name__}: {e}")
     state["finalized"] = True
     store.save(state)
     out = {"status": "finalized", "day": day, "trades": len(engine.closed)}

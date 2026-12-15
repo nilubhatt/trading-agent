@@ -1,6 +1,8 @@
 """Runs the nightly review in a fixed order and logs every step. No step can skip another.
 
     end of day  -> prepare(): facts table + packet            (plain code)
+    reconciler  -> every order and fill vs Alpaca's records    (plain code, at end of day; facts only)
+    learner     -> lessons from the reconciliation report only (AI; cites report items; no strategy)
     agents      -> analyst -> strategist -> critic             (AI, each separately; propose only)
     validator   -> validate_day(): rules, evidence, critic veto, backtest with held-back days,
                    sign accepted settings                       (plain code)
@@ -20,7 +22,7 @@ from typing import Callable
 from . import audit, discipline, roles
 from .experiment import load_recent_bars
 from .facts import build_facts
-from .packet import build_packet
+from .packet import build_learner_packet, build_packet
 from .validator import WINDOW_DAYS, current_params
 
 AgentCall = Callable[[str, str, dict], tuple[str, str]]  # (role, prompt, schema) -> (answer text, who)
@@ -45,6 +47,7 @@ def prepare(files, day: str, bars=None) -> dict:
     packet = build_packet(files, day, params, facts)
     files.write(f"{inbox(day)}/facts.json", json.dumps(facts, indent=1) + "\n", f"Review facts {day}")
     files.write(f"{inbox(day)}/packet.md", packet, f"Review packet {day}")
+    files.write(f"{inbox(day)}/learning-packet.md", build_learner_packet(files, day), f"Learning packet {day}")
     audit.record(files, day, "prepare", who="prepare (plain code)", inputs={}, output={
         "live_sessions": facts["live_sessions"], "backtest_sessions": facts["backtest_sessions"],
         "metrics": len(facts["metrics"]), "trades": len(facts["trades"]), "params_version": params.get("version")})
@@ -57,6 +60,19 @@ def run_agents(files, day: str, call: AgentCall) -> dict:
     if not packet:
         raise RuntimeError(f"no packet for {day}; run prepare first")
     answers: dict[str, dict] = {}
+    # The learning expert first, on its own packet (the reconciliation report). Its failure never
+    # stops the strategy review.
+    lpacket = files.read(f"{inbox(day)}/learning-packet.md")
+    if lpacket:
+        try:
+            prompt = roles.prompt_for("learner", lpacket)
+            text, who = call("learner", prompt, roles.ROLES["learner"]["schema"])
+            value = roles.parse("learner", text)
+            files.write(f"{inbox(day)}/learning.json", json.dumps(value, indent=1) + "\n", f"Review {day}: learner")
+            audit.record(files, day, "learner", who=who, inputs={"prompt": prompt}, output=value)
+            answers["learner"] = value
+        except Exception as e:  # noqa: BLE001
+            audit.record(files, day, "learner", who="learner", inputs={}, output={"error": f"{type(e).__name__}: {e}"})
     for role in ("analyst", "strategist", "critic"):
         prompt = roles.prompt_for(role, packet, analysis=answers.get("analyst"), proposals=answers.get("strategist"))
         text, who = call(role, prompt, roles.ROLES[role]["schema"])
@@ -75,6 +91,7 @@ def check_agent_file(files, day: str, role: str, who: str) -> dict:
     if text is None:
         raise FileNotFoundError(path)
     value = roles.parse(role, text)
-    audit.record(files, day, role, who=who, inputs={"packet": files.read(f"{inbox(day)}/packet.md") or ""},
+    pk = "learning-packet.md" if role == "learner" else "packet.md"
+    audit.record(files, day, role, who=who, inputs={"packet": files.read(f"{inbox(day)}/{pk}") or ""},
                  output=value)
     return value

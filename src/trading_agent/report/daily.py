@@ -91,6 +91,10 @@ def build(files: FileStore, day: str) -> dict:
     from .. import decision_loop
     lines += ["", "Decision log and replay check (are today's decisions reproducible from the data?):",
               *decision_loop.report_lines(files, day)]
+    lines += ["", "Reconciliation (every order and fill checked against Alpaca's own records; facts only):",
+              *reconciliation_lines(files, day)]
+    lines += ["", "Learning from execution (the learning expert reads only the reconciliation):",
+              *learning_lines(outcome)]
     lines += ["", "Tonight's review (agents propose, plain-code checks decide):", *decisions.review_lines(outcome)]
     lines += ["", "Discipline:"]
     try:
@@ -110,6 +114,39 @@ def build(files: FileStore, day: str) -> dict:
     body_html = "<pre style='font-family:system-ui, sans-serif; white-space:pre-wrap'>" + html.escape(text) + "</pre>"
     subject = f"Trading agent {day}: ${net:,.0f} today, ${mtd:,.0f} this month"
     return {"subject": subject, "text": text, "html": body_html}
+
+
+def reconciliation_lines(files: FileStore, day: str) -> list[str]:
+    from ..review import reconcile
+    rep = reconcile.load(files, day)
+    if rep is None:
+        return ["- No reconciliation for this day."]
+    if rep.get("status") == "failed":
+        return [f"- The reconciliation could not run: {rep.get('error', '')}"]
+    c = rep.get("counts", {})
+    out = [f"- Status: {rep['status'].upper()}. Orders sent or changed: {c.get('actions', 0)} "
+           f"({c.get('refused', 0)} refused); Alpaca fills: {c.get('broker_fills', 0)}; "
+           f"recorded trades: {c.get('recorded_trades', 0)}."]
+    for i in rep.get("items", [])[:25]:
+        out.append(f"- {i['id']} {'MISMATCH: ' if i['severity'] == 'mismatch' else ''}{i['text']}")
+    if len(rep.get("items", [])) > 25:
+        out.append(f"- ... {len(rep['items']) - 25} more in knowledge-base/reconciliation/{day}.md")
+    if rep["status"] == "mismatch":
+        out.append("- Because the records don't match, no strategy change can go live tonight.")
+    return out
+
+
+def learning_lines(outcome: dict | None) -> list[str]:
+    learned = (outcome or {}).get("execution_learning")
+    if not learned:
+        return ["- Nothing tonight."]
+    if learned.get("error"):
+        return [f"- The learning expert's answer could not be read: {learned['error']}"]
+    out = [f"- Lesson ({', '.join(l['cites'])}): {l['lesson']}" for l in learned.get("lessons", [])]
+    out += [f"- Code fix needed ({', '.join(f['cites'])}): {f['problem']}" for f in learned.get("fixes_needed", [])]
+    if learned.get("dropped"):
+        out.append(f"- {learned['dropped']} item(s) dropped because they cited nothing in the reconciliation.")
+    return out or ["- Nothing to learn tonight."]
 
 
 def save(files: FileStore, day: str, report: dict) -> str:

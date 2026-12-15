@@ -109,7 +109,7 @@ def cmd_review(a) -> int:
             print("--role is required for prompt")
             return 1
         box = orchestrator.inbox(a.day)
-        packet = files.read(f"{box}/packet.md")
+        packet = files.read(f"{box}/{'learning-packet.md' if a.role == 'learner' else 'packet.md'}")
         if not packet:
             print(f"no packet for {a.day}")
             return 1
@@ -395,7 +395,7 @@ def main(argv=None) -> int:
                         "prompt: print one agent's full input (in-channel version); "
                         "check: check one in-channel agent file; validate: plain-code validator")
     r.add_argument("--day", default=date.today().isoformat())
-    r.add_argument("--role", choices=["analyst", "strategist", "critic"])
+    r.add_argument("--role", choices=["learner", "analyst", "strategist", "critic"])
     r.add_argument("--who", default="in-channel subagent")
     where(r)
     r.set_defaults(fn=cmd_review)
