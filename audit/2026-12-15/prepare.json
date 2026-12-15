@@ -1,0 +1,18 @@
+{
+ "step": "prepare",
+ "who": "prepare (plain code)",
+ "at": "2026-12-15T21:10:15+00:00",
+ "inputs": {},
+ "output_sha256": "959637d851e36d9f5c656a802333fb9c86f2689f8fd010c84bc488b4722aa3fe",
+ "note": "",
+ "output": {
+  "live_sessions": [
+   "2026-12-14",
+   "2026-12-15"
+  ],
+  "backtest_sessions": 2,
+  "metrics": 168,
+  "trades": 9,
+  "params_version": 1
+ }
+}

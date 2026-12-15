@@ -1,0 +1,1156 @@
+{
+ "signals_not_taken": [
+  {
+   "ts": "2026-12-15T14:45:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.22 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6648,
+    "movement": "moving at 119% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.003,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 338.22
+   }
+  },
+  {
+   "ts": "2026-12-15T14:50:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.52 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6982,
+    "movement": "moving at 167% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0033,
+    "trades_today": 3,
+    "open_positions": 1,
+    "price": 338.5225
+   }
+  },
+  {
+   "ts": "2026-12-15T14:55:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.43 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6891,
+    "movement": "moving at 152% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0025,
+    "trades_today": 5,
+    "open_positions": 2,
+    "price": 338.43
+   }
+  },
+  {
+   "ts": "2026-12-15T15:05:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.55 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6731,
+    "movement": "moving at 132% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0024,
+    "trades_today": 6,
+    "open_positions": 1,
+    "price": 338.5548
+   }
+  },
+  {
+   "ts": "2026-12-15T15:10:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.56 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6692,
+    "movement": "moving at 124% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0009,
+    "trades_today": 7,
+    "open_positions": 2,
+    "price": 338.565
+   }
+  },
+  {
+   "ts": "2026-12-15T15:15:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.24 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6621,
+    "movement": "moving at 118% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0019,
+    "trades_today": 7,
+    "open_positions": 2,
+    "price": 338.24
+   }
+  },
+  {
+   "ts": "2026-12-15T15:20:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.42 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6684,
+    "movement": "moving at 113% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0022,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.42
+   }
+  },
+  {
+   "ts": "2026-12-15T15:40:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.23 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6865,
+    "movement": "moving at 96% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0017,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.225
+   }
+  },
+  {
+   "ts": "2026-12-15T15:45:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.37 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6572,
+    "movement": "moving at 93% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0022,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.37
+   }
+  },
+  {
+   "ts": "2026-12-15T15:50:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 339.02 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6736,
+    "movement": "moving at 91% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.002,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 339.02
+   }
+  },
+  {
+   "ts": "2026-12-15T15:55:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.69 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.6393,
+    "movement": "moving at 88% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0009,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.69
+   }
+  },
+  {
+   "ts": "2026-12-15T16:00:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.56 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.5852,
+    "movement": "moving at 86% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0008,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.56
+   }
+  },
+  {
+   "ts": "2026-12-15T16:05:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.49 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.5786,
+    "movement": "moving at 83% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0011,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.49
+   }
+  },
+  {
+   "ts": "2026-12-15T16:10:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.46 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.5579,
+    "movement": "moving at 81% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0004,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.46
+   }
+  },
+  {
+   "ts": "2026-12-15T16:15:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 339.24 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.559,
+    "movement": "moving at 80% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0015,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 339.24
+   }
+  },
+  {
+   "ts": "2026-12-15T16:20:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.97 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.5522,
+    "movement": "moving at 78% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0018,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.9699
+   }
+  },
+  {
+   "ts": "2026-12-15T16:25:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 338.57 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.5372,
+    "movement": "moving at 76% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0018,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 338.57
+   }
+  },
+  {
+   "ts": "2026-12-15T17:50:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.25 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3734,
+    "movement": "moving at 85% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0021,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.25
+   }
+  },
+  {
+   "ts": "2026-12-15T17:55:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.65 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3855,
+    "movement": "moving at 91% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0029,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.65
+   }
+  },
+  {
+   "ts": "2026-12-15T18:00:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 341.00 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3891,
+    "movement": "moving at 105% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0038,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 341
+   }
+  },
+  {
+   "ts": "2026-12-15T18:05:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 341.12 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3941,
+    "movement": "moving at 104% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0041,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 341.1194
+   }
+  },
+  {
+   "ts": "2026-12-15T18:10:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 341.02 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3852,
+    "movement": "moving at 102% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0041,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 341.02
+   }
+  },
+  {
+   "ts": "2026-12-15T18:15:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.85 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3995,
+    "movement": "moving at 101% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0033,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.85
+   }
+  },
+  {
+   "ts": "2026-12-15T18:20:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.88 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.406,
+    "movement": "moving at 100% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0032,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.88
+   }
+  },
+  {
+   "ts": "2026-12-15T18:25:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.41 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4153,
+    "movement": "moving at 99% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0028,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.41
+   }
+  },
+  {
+   "ts": "2026-12-15T18:30:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.45 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4212,
+    "movement": "moving at 98% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0028,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.45
+   }
+  },
+  {
+   "ts": "2026-12-15T18:35:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.32 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4105,
+    "movement": "moving at 97% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0028,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.32
+   }
+  },
+  {
+   "ts": "2026-12-15T18:40:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.38 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4112,
+    "movement": "moving at 96% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0029,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.38
+   }
+  },
+  {
+   "ts": "2026-12-15T18:45:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.55 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.403,
+    "movement": "moving at 95% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0031,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.55
+   }
+  },
+  {
+   "ts": "2026-12-15T18:50:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.52 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4098,
+    "movement": "moving at 94% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0029,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.52
+   }
+  },
+  {
+   "ts": "2026-12-15T18:55:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.54 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4108,
+    "movement": "moving at 93% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0031,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.54
+   }
+  },
+  {
+   "ts": "2026-12-15T19:00:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 339.98 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.4044,
+    "movement": "moving at 93% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0024,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 339.975
+   }
+  },
+  {
+   "ts": "2026-12-15T19:05:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.18 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3894,
+    "movement": "moving at 92% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0029,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.1801
+   }
+  },
+  {
+   "ts": "2026-12-15T19:10:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.30 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.358,
+    "movement": "moving at 91% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0031,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.2999
+   }
+  },
+  {
+   "ts": "2026-12-15T19:15:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.32 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.353,
+    "movement": "moving at 90% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0033,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.32
+   }
+  },
+  {
+   "ts": "2026-12-15T19:20:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.33 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3408,
+    "movement": "moving at 89% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0032,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.335
+   }
+  },
+  {
+   "ts": "2026-12-15T19:25:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.10 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3257,
+    "movement": "moving at 89% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0029,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.1009
+   }
+  },
+  {
+   "ts": "2026-12-15T19:30:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.16 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3215,
+    "movement": "moving at 88% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.003,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.16
+   }
+  },
+  {
+   "ts": "2026-12-15T19:35:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.40 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3236,
+    "movement": "moving at 87% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0032,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.4
+   }
+  },
+  {
+   "ts": "2026-12-15T19:40:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.30 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3168,
+    "movement": "moving at 87% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0032,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.3
+   }
+  },
+  {
+   "ts": "2026-12-15T19:45:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.21 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3153,
+    "movement": "moving at 86% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0031,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.212
+   }
+  },
+  {
+   "ts": "2026-12-15T19:50:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.02 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.32,
+    "movement": "moving at 85% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0029,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.025
+   }
+  },
+  {
+   "ts": "2026-12-15T19:55:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.29 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3211,
+    "movement": "moving at 85% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0037,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.29
+   }
+  },
+  {
+   "ts": "2026-12-15T20:00:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.82 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3596,
+    "movement": "moving at 84% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0038,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.82
+   }
+  },
+  {
+   "ts": "2026-12-15T20:05:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.75 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3533,
+    "movement": "moving at 83% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0037,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.75
+   }
+  },
+  {
+   "ts": "2026-12-15T20:10:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.30 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.339,
+    "movement": "moving at 83% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0033,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.3
+   }
+  },
+  {
+   "ts": "2026-12-15T20:15:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 340.29 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.329,
+    "movement": "moving at 82% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0032,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 340.29
+   }
+  },
+  {
+   "ts": "2026-12-15T20:20:00+00:00",
+   "symbol": "GLD",
+   "strategy": "orb_placeholder",
+   "why": "against the multi-day down trend",
+   "side": "long",
+   "signal": "close 339.94 above opening range high 338.15",
+   "inputs": {
+    "atr": 0.3461,
+    "movement": "moving at 82% of normal pace",
+    "trend": "down",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.45,
+     "volatility": "normal",
+     "premarket_volume": 451059
+    },
+    "day_pnl_pct": -0.0026,
+    "trades_today": 7,
+    "open_positions": 1,
+    "price": 339.935
+   }
+  }
+ ]
+}

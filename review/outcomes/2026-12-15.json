@@ -1,0 +1,71 @@
+{
+ "day": "2026-12-15",
+ "results": [],
+ "accepted": [],
+ "errors": [],
+ "pulled_back": [],
+ "status": "no change accepted; settings unchanged",
+ "trade_reviews": [
+  {
+   "trade": "2026-12-15#1",
+   "result": "loss",
+   "what_drove_it": "IWM short on a close of 260.29 below the opening range low of 260.44. Price was below VWAP (261.01), the trend was down, the trend regime was active, pace was 146% of normal and the morning bias was flat.",
+   "what_worked": "The signal met the rules and the VWAP filter agreed. The loss of -43.75 stayed under the $100 budget.",
+   "what_went_wrong": "The fill came in above the signal close, nearer the stop, so recorded initial risk was only 40.76 against a 91.21 budget. The trade was stopped about a minute after the fill (r -1.07, best open 0). It fired on the same bar as the SPY and QQQ shorts.",
+   "lesson": "A fill that eats most of the stop distance turns a 1.5 ATR setup into a noise stop."
+  },
+  {
+   "trade": "2026-12-15#2",
+   "result": "loss",
+   "what_drove_it": "SPY short on a close of 698.75 below the opening range low of 699.63. Price was below VWAP (700.36), the trend was down, pace was 148%, and the morning bias was up after a 0.62% gap.",
+   "what_worked": "The rules were followed and the loss of -61.83 stayed inside budget.",
+   "what_went_wrong": "The fill came in above the signal close, closer to the stop (initial risk 65.46 vs 90.43 budget), and the trade was stopped about a minute later (r -0.94, best open 0). It was a correlated duplicate of the IWM and QQQ shorts.",
+   "lesson": "Same as IWM: fill drift toward the stop."
+  },
+  {
+   "trade": "2026-12-15#3",
+   "result": "win",
+   "what_drove_it": "QQQ short on a close of 635.42 below the opening range low of 635.76. Price was below VWAP (637.10), the trend was down, pace was 141%, and the bias was up after a 0.86% gap.",
+   "what_worked": "Fill slippage was smaller than on SPY and IWM (initial risk 82.79), the stop held, and the setup-invalid exit banked +26.66 (r 0.32).",
+   "what_went_wrong": "Little in the decision itself. The win was small and part of the same correlated bet. The record shows best_unrealized_usd 0 despite a profitable exit, which looks like a data gap.",
+   "lesson": "none"
+  },
+  {
+   "trade": "2026-12-15#4",
+   "result": "loss",
+   "what_drove_it": "XLE long on a close of 58.33 above the opening range high of 58.17. Price was above VWAP (58.02) and pace was 408% of normal, but the daily trend was down and the bias was down after a -0.86% gap; the sector trend filter is off.",
+   "what_worked": "The setup-invalid exit closed the trade at r -0.74 rather than a full stop.",
+   "what_went_wrong": "The long ran against both the trend and the bias and reached only 9.63 open profit. Spread of 6.42 was a noticeable part of the -62.21 loss. An orphan XLE short from the prior session was open in the same symbol, so the account-level effect is unclear.",
+   "lesson": "Note counter-trend breakouts separately as more data comes in; one trade proves nothing."
+  },
+  {
+   "trade": "2026-12-15#5",
+   "result": "loss",
+   "what_drove_it": "UNG long at half size on a close of 11.08 above the opening range high of 11.05. Price was above VWAP (10.99), the trend was up (the trend filter allows UNG long only), pace was 203% and the bias was up.",
+   "what_worked": "Every filter agreed, entry slippage was negligible (0.005), and the loss of -40.44 was within the half-size budget (r -0.93). This was a sound decision that lost.",
+   "what_went_wrong": "The breakout failed within about seven minutes (best open 4.1). Spread was 4.14 of the loss.",
+   "lesson": "none"
+  },
+  {
+   "trade": "2026-12-15#6",
+   "result": "win",
+   "what_drove_it": "XLK short on a close of 153.82 below the opening range low of 153.90. Price was below VWAP (154.20), the trend was down, pace was 177% and the bias was up.",
+   "what_worked": "The trade reached 141.83 open profit, breakeven triggered, and the stop moved once so the winner did not turn into a loser.",
+   "what_went_wrong": "The fill came in well below the signal close, which pushed initial risk to 122.86, above the ~$100 budget. The breakeven stop filled above its level, so net was only +1.71 (r 0.01), less than the 3.78 spread.",
+   "lesson": "Breakeven protection does not guarantee the $10 buffer after costs and stop slippage."
+  },
+  {
+   "trade": "2026-12-15#7",
+   "result": "win",
+   "what_drove_it": "XLF short on a close of 53.23 below the opening range low of 53.41. Price was below VWAP (53.46), the trend was down, pace was 166% and the bias was up.",
+   "what_worked": "Initial risk of 99.84 was on budget. The trail moved 10 times, the trade held to the close for +169.93 (r 1.7, best open 189.6), and the exits let the winner run as designed.",
+   "what_went_wrong": "Stop updates failed with 'order is not open' from 16:50 to 17:50, so protection may not have been live for part of the trade. An orphan XLF short from the prior session sat in the same symbol. The good result came partly despite these execution problems.",
+   "lesson": "none"
+  }
+ ],
+ "lessons": [
+  "2026-12-15: Simultaneous opening-range signals on SPY, QQQ and IWM are one correlated bet, not three; on Dec 15 the three index shorts at 14:50 gave two stop-outs within a minute.",
+  "2026-12-15: When the entry fill drifts toward the stop, the real stop gets much tighter than intended (IWM initial risk 40.76 vs budget 91.21) and noise takes it out; compare initial_risk_usd with risk_usd when reviewing losers.",
+  "2026-12-15: A breakeven stop can still net almost nothing after spread and stop-fill slippage: XLK reached 141.83 open profit and closed at +1.71 with 3.78 spread paid."
+ ]
+}
