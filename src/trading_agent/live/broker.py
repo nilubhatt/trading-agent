@@ -48,6 +48,7 @@ class OrderStatus:
     filled_avg_price: float | None
     filled_at: datetime | None
     stop_leg_id: str | None = None
+    replaced_by: str | None = None  # Alpaca gives a replaced order a new id; this is it
 
 
 class Broker(Protocol):
@@ -56,7 +57,8 @@ class Broker(Protocol):
     def positions(self) -> dict[str, int]: ...  # symbol -> signed qty
     def submit_entry(self, symbol: str, side: Side, qty: int, stop_price: float, client_id: str) -> str: ...
     def order(self, order_id: str) -> OrderStatus: ...
-    def replace_stop(self, stop_order_id: str, stop_price: float) -> None: ...
+    def replace_stop(self, stop_order_id: str, stop_price: float) -> str: ...  # returns the new id
+    def open_order_ids(self, symbol: str) -> list[str]: ...
     def cancel(self, order_id: str) -> None: ...
     def close_position(self, symbol: str) -> str: ...
     def bars(self, symbols: list[str], start: datetime, end: datetime, timeframe: str = "1Min") -> list[Bar]: ...
@@ -133,10 +135,19 @@ class AlpacaPaperBroker:
             filled_avg_price=float(o["filled_avg_price"]) if o.get("filled_avg_price") else None,
             filled_at=_ts(o.get("filled_at")),
             stop_leg_id=legs[0]["id"] if legs else None,
+            replaced_by=o.get("replaced_by"),
         )
 
-    def replace_stop(self, stop_order_id: str, stop_price: float) -> None:
-        self._api("PATCH", f"/v2/orders/{stop_order_id}", {"stop_price": f"{stop_price:.2f}"})
+    def replace_stop(self, stop_order_id: str, stop_price: float) -> str:
+        """Move a stop. Alpaca replaces the order and gives the new one a new id, which is returned:
+        the old id is dead from then on (amending or cancelling it fails)."""
+        o = self._api("PATCH", f"/v2/orders/{stop_order_id}", {"stop_price": f"{stop_price:.2f}"}) or {}
+        return o.get("id") or stop_order_id
+
+    def open_order_ids(self, symbol: str) -> list[str]:
+        """Ids of every open order for one symbol, stop legs included (they hold the shares)."""
+        q = urllib.parse.urlencode({"status": "open", "symbols": symbol, "nested": "false", "limit": "100"})
+        return [o["id"] for o in self._api("GET", f"/v2/orders?{q}") or [] if o.get("symbol") == symbol]
 
     def cancel(self, order_id: str) -> None:
         try:

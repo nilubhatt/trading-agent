@@ -12,6 +12,8 @@
 # EDT), and whenever the channel review routine dispatches it.
 name: sync with AWS
 
+# Dec 15: no scheduled run of any workflow in this repo had ever started, so this edit re-registers
+# the schedule. Each run is listed under Actions with the event "schedule".
 on:
   schedule:
     - cron: "30 20 * * 1-5"   # after the close (16:30 EDT)

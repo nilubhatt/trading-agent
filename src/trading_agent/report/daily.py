@@ -118,12 +118,12 @@ def save(files: FileStore, day: str, report: dict) -> str:
     return path
 
 
-def send_ses(report: dict, to_addr: str | None = None, from_addr: str | None = None) -> None:
+def send_ses(report: dict, to_addr: str | None = None, from_addr: str | None = None) -> dict:
     import boto3
 
     to_addr = to_addr or os.environ["REPORT_TO"]
     from_addr = from_addr or os.environ.get("REPORT_FROM", to_addr)
-    boto3.client("ses").send_email(
+    return boto3.client("ses").send_email(
         Source=from_addr, Destination={"ToAddresses": [to_addr]},
         Message={"Subject": {"Data": report["subject"]},
                  "Body": {"Text": {"Data": report["text"]}, "Html": {"Data": report["html"]}}},

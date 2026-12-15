@@ -196,8 +196,26 @@ def validate_handler(event, context):
     rep = daily.build(files, day)
     daily.save(files, day, rep)
     if os.environ.get("REVIEW_MODE") == "api" and os.environ.get("REPORT_TO"):
-        daily.send_ses(rep)
+        send_report(files, day, rep)
     return json.loads(json.dumps({"day": day, "status": outcome.get("status")}, default=str))
+
+
+def send_report(files, day: str, rep: dict, sender=None) -> dict:
+    """Email the evening report and record what happened in reports/<day>.email.json (synced to
+    the repo), so a report that never arrives shows why instead of failing silently (Dec 14)."""
+    from datetime import datetime, timezone
+    from .report import daily
+    rec = {"day": day, "at": datetime.now(timezone.utc).isoformat(), "subject": rep.get("subject")}
+    try:
+        resp = (sender or daily.send_ses)(rep)
+        rec["sent"] = True
+        if isinstance(resp, dict) and resp.get("MessageId"):
+            rec["message_id"] = resp["MessageId"]
+    except Exception as e:  # noqa: BLE001  the report is saved either way
+        rec["sent"] = False
+        rec["error"] = f"{type(e).__name__}: {str(e)[:300]}"
+    files.write(f"reports/{day}.email.json", json.dumps(rec, indent=1), f"Report email {day}")
+    return rec
 
 
 def history_handler(event, context):

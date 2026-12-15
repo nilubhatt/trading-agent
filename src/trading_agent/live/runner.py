@@ -21,6 +21,7 @@ Two plain-code checks sit between the engine and the broker:
 from __future__ import annotations
 
 import json
+import time
 import uuid
 from datetime import datetime, timedelta, timezone
 
@@ -59,7 +60,16 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     day = session_day(now)
 
     if state.get("day") != day:
+        previous = getattr(state.get("engine"), "open_trades", None) or {}
         state = _start_session(state, broker, files, day, acct.last_equity, now)
+        state["previous_open"] = {s: _trade_note(t) for s, t in previous.items()}
+    if not state.get("leftovers_checked"):  # flat by the close: anything still open is a leftover
+        try:
+            close_leftovers(broker, state, files, day, known=set(state["engine"].open_trades)
+                            | set(state["engine"].pending), previous=state.get("previous_open"))
+            state["leftovers_checked"] = True
+        except Exception as e:  # noqa: BLE001  try again next minute
+            _log(state, f"ERROR checking for positions left open: {type(e).__name__}: {e}")
 
     engine: Engine = state["engine"]
     orders: dict = state["orders"]  # symbol -> {"entry": id, "stop": id, "exit": id, "exit_reason": str}
@@ -88,6 +98,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     if five:
         state["last_bar_end"] = max(b.ts for b in five) + timedelta(minutes=BAR_MINUTES)
 
+    actions = retry_exits(engine, orders) + actions  # an exit the broker refused last time goes again
     _execute(actions, engine, broker, orders, state, now)
     tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars, paused)
     desk = _desk(engine, broker, orders, state, files, day, now, acct.equity, {}, paused)
@@ -316,8 +327,8 @@ def _sync_fills(engine: Engine, broker: Broker, orders: dict, state: dict) -> No
                 orders.pop(sym, None)
             continue
         if positions.get(sym, 0) == 0 and o.get("stop"):
-            st = broker.order(o["stop"])
-            if st.status == "filled":
+            st = _live_stop(broker, o)
+            if st is not None and st.status == "filled":
                 t = engine.open_trades[sym]
                 reason = "trailing stop (gain locked)" if t.locked_in else "stop loss"
                 engine.on_exit_fill(sym, st.filled_avg_price, st.filled_at, reason)
@@ -347,9 +358,9 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
                 orders[a.symbol] = {"entry": oid}
                 _log(state, f"enter {a.side.value} {a.qty} {a.symbol} stop {a.stop_price} ({a.reason})")
             elif isinstance(a, MoveStopAction):
-                stop_id = orders.get(a.symbol, {}).get("stop")
-                if stop_id:
-                    broker.replace_stop(stop_id, a.stop_price)
+                o = orders.get(a.symbol, {})
+                if o.get("stop"):
+                    _move_stop(broker, o, a.stop_price)
                     _log(state, f"stop {a.symbol} -> {a.stop_price}")
             elif isinstance(a, ExitAction):
                 o = orders.setdefault(a.symbol, {})
@@ -359,15 +370,166 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
                     continue
                 if o.get("exit"):
                     continue
-                if o.get("stop"):
-                    broker.cancel(o["stop"])
+                o["exit_failed"] = a.reason  # cleared once the close is accepted; retried each tick
+                left = cancel_all_for(broker, a.symbol, o)
+                if left:
+                    raise RuntimeError(f"open orders still holding the shares after cancelling: {left}")
                 o["exit"] = broker.close_position(a.symbol)
                 o["exit_reason"] = a.reason
+                o.pop("exit_failed", None)
                 _log(state, f"exit {a.symbol}: {a.reason}")
         except Exception as e:  # keep going; the broker-side stop still protects the position
             _log(state, f"ERROR {type(a).__name__} {a.symbol}: {e}")
             results[-1] = (False, f"broker error: {e}")
     return results
+
+
+# -- order handling (Dec 15 fix) -------------------------------------------------------------------
+# Alpaca gives a replaced order a NEW id; the old one is dead (amending or cancelling it fails with
+# "order already replaced"). On Dec 14 the runner kept the old stop id, so every later stop move
+# failed, the flat-by-close cancelled the dead id, the live stop still held the shares, and Alpaca
+# refused the close. The runner now keeps the new id after each move, follows the replaced chain
+# when it meets an old id, and before any close cancels every open order for the symbol and checks
+# they are gone.
+
+CANCEL_WAIT_SECONDS = 3.0
+
+
+def _follow(broker: Broker, order_id: str):
+    """The order at the end of a chain of replacements (or the order itself)."""
+    st = broker.order(order_id)
+    for _ in range(20):
+        nxt = getattr(st, "replaced_by", None)
+        if st.status != "replaced" or not nxt:
+            break
+        st = broker.order(nxt)
+    return st
+
+
+def _live_stop(broker: Broker, o: dict):
+    if not o.get("stop"):
+        return None
+    st = _follow(broker, o["stop"])
+    o["stop"] = st.id
+    return st
+
+
+def _move_stop(broker: Broker, o: dict, price: float) -> None:
+    try:
+        new = broker.replace_stop(o["stop"], price)
+    except RuntimeError as e:
+        if "replaced" not in str(e):
+            raise
+        st = _live_stop(broker, o)  # someone moved it under an id we did not hold: use the live one
+        new = broker.replace_stop(st.id, price)
+    if new:
+        o["stop"] = new
+
+
+def cancel_all_for(broker: Broker, symbol: str, o: dict | None = None) -> list[str]:
+    """Cancel every open order for one symbol and wait until Alpaca shows none. Returns the ids
+    still open after the wait (empty means the shares are free to close)."""
+    lister = getattr(broker, "open_order_ids", None)
+    if lister is None:  # a broker without order listing (old test fakes): cancel the known stop
+        if o and o.get("stop"):
+            broker.cancel(o["stop"])
+        return []
+    deadline = time.monotonic() + CANCEL_WAIT_SECONDS
+    while True:
+        ids = lister(symbol)
+        if not ids:
+            return []
+        for oid in ids:
+            try:
+                broker.cancel(oid)
+            except RuntimeError as e:  # already filled, cancelled or replaced: the next list shows it
+                if "422" not in str(e):
+                    raise
+        if time.monotonic() > deadline:
+            return lister(symbol)
+        time.sleep(0.25)
+
+
+def retry_exits(engine: Engine, orders: dict) -> list:
+    """Exits the broker refused on an earlier tick, to send again."""
+    return [ExitAction(sym, o["exit_failed"]) for sym, o in orders.items()
+            if o.get("exit_failed") and not o.get("exit") and sym in engine.open_trades]
+
+
+def _trade_note(t) -> dict:
+    return {"side": getattr(getattr(t, "side", None), "value", None), "qty": getattr(t, "qty", None),
+            "entry_price": getattr(t, "entry_price", None), "strategy": getattr(t, "strategy", None),
+            "entry_ts": t.entry_ts.isoformat() if getattr(t, "entry_ts", None) else None}
+
+
+def close_leftovers(broker: Broker, state: dict, files: FileStore, day: str, known: set[str],
+                    previous: dict | None = None) -> list[str]:
+    """Close any position the engine does not know about (every trade is flat by the close, the
+    trading desk's too, so a position at the start of a session was left open by mistake). Open
+    orders for it are cancelled first, so a close queued after hours is not doubled. Each one is
+    written to data/carryover/<day>.json and raised as an alert for the evening report."""
+    found = []
+    for sym, qty in sorted(broker.positions().items()):
+        if not qty or sym in known:
+            continue
+        left = cancel_all_for(broker, sym)
+        qty_now = broker.positions().get(sym, 0)
+        rec = {"symbol": sym, "qty": qty, "found_at": datetime.now(timezone.utc).isoformat(),
+               "previous": (previous or {}).get(sym), "cancelled_orders_still_open": left}
+        if qty_now == 0:
+            rec["closed"] = "the cancelled orders or a queued close had already flattened it"
+        elif left:
+            rec["error"] = "open orders still hold the shares"
+        else:
+            try:
+                rec["close_order"] = broker.close_position(sym)
+            except Exception as e:  # noqa: BLE001
+                rec["error"] = f"{type(e).__name__}: {e}"
+        found.append(sym)
+        msg = (f"ALERT: {sym} {qty:+d} shares were left open from an earlier session; "
+               + ("closed at the open" if "error" not in rec else f"could NOT close: {rec['error']}"))
+        state.setdefault("alerts", []).append(msg)
+        _log(state, msg)
+        _record_carryover(files, day, rec)
+    return found
+
+
+def _settle_carryover(broker: Broker, files: FileStore, day: str, state: dict) -> None:
+    """After the close: add the fill price and the P&L of each leftover position closed today."""
+    path = f"data/carryover/{day}.json"
+    try:
+        recs = json.loads(files.read(path) or "[]")
+    except Exception:  # noqa: BLE001
+        return
+    if not recs:
+        return
+    for r in recs:
+        if r.get("close_order") and r.get("fill_price") is None:
+            try:
+                st = broker.order(r["close_order"])
+                if st.status == "filled":
+                    r["fill_price"] = st.filled_avg_price
+                    prev = r.get("previous") or {}
+                    if prev.get("entry_price") and st.filled_avg_price:
+                        sign = 1 if r["qty"] > 0 else -1
+                        r["pnl_before_costs"] = round((st.filled_avg_price - prev["entry_price"]) * abs(r["qty"]) * sign, 2)
+            except Exception as e:  # noqa: BLE001
+                r["fill_error"] = f"{type(e).__name__}: {e}"
+        line = (f"{r['symbol']} {r['qty']:+d} left open from an earlier session: "
+                + (f"closed at {r['fill_price']}" if r.get("fill_price") else r.get("closed") or r.get("error") or "close sent")
+                + (f", P&L before costs ${r['pnl_before_costs']:,.2f}" if r.get("pnl_before_costs") is not None else ""))
+        _log(state, line)
+    files.write(path, json.dumps(recs, indent=1, default=str), f"Positions left open, settled {day}")
+
+
+def _record_carryover(files: FileStore, day: str, rec: dict) -> None:
+    path = f"data/carryover/{day}.json"
+    try:
+        old = json.loads(files.read(path) or "[]")
+    except Exception:  # noqa: BLE001
+        old = []
+    old.append(rec)
+    files.write(path, json.dumps(old, indent=1, default=str), f"Positions left open, found {day}")
 
 
 def _tradingview_day(files: FileStore, day: str) -> list[str]:
@@ -400,6 +562,7 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
         _execute(engine.flatten_all("end of day safety flatten"), engine, broker, orders, state)
 
     day = state["day"]
+    _settle_carryover(broker, files, day, state)
     acct = broker.account()
     day_bars = sorted({(b.ts, b.symbol): b for b in state["today_bars"]}.values(), key=lambda b: (b.ts, b.symbol))
     files.write(f"data/bars/1min/{day}.csv", bars_to_csv(day_bars), f"Bars for {day}")
