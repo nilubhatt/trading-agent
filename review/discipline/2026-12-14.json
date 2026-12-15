@@ -1,0 +1,62 @@
+{
+ "day": "2026-12-14",
+ "revenge_sizing": {
+  "flag": false,
+  "trades_today": 2,
+  "risk_per_trade_today": 60.14,
+  "status": "not enough history yet (0 of 3 sessions)"
+ },
+ "strong_morning": {
+  "morning_net": -43.69,
+  "morning_trades": 2,
+  "afternoon_trades": 0,
+  "afternoon_net": 0,
+  "strong_morning": false,
+  "flag": false,
+  "history_strong_mornings_afternoon": {
+   "trades": 0,
+   "net": 0
+  },
+  "status": "no strong morning today"
+ },
+ "spike_entries": {
+  "today": {
+   "spike_entries": 0,
+   "spike_net": 0,
+   "trades": []
+  },
+  "window": {
+   "spike_trades": 0,
+   "spike_net": 0,
+   "normal_trades": 2,
+   "normal_net": -43.69
+  },
+  "flag": false,
+  "status": "no spike entries"
+ },
+ "cutting_winners": {
+  "winners": 0,
+  "captured": 0,
+  "further_run_after_exit": 0,
+  "exited_early": 0,
+  "detail": [],
+  "flag": false,
+  "status": "no winners to check"
+ },
+ "overrides": {
+  "count": 0,
+  "actions": []
+ },
+ "sat_out": {
+  "symbols": [],
+  "all": false,
+  "flag": false
+ },
+ "change_gate": {
+  "min_live_trades": 20,
+  "min_sessions_since_change": 5,
+  "drift_run": 3,
+  "drift_range_fraction": 0.5
+ },
+ "flags": []
+}

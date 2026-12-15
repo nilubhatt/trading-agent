@@ -1,0 +1,18 @@
+{
+ "equity": 99999.88,
+ "high": 100000.0,
+ "realized": 0.0,
+ "positions": {
+  "GLD": {
+   "side": "short",
+   "qty": 6,
+   "entry": 335.44,
+   "day": "2026-12-14",
+   "stop": 343.3725,
+   "risk_incl_gap": 96.7
+  }
+ },
+ "stopped": false,
+ "started": "2026-12-14",
+ "last_day": "2026-12-14"
+}

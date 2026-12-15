@@ -1,0 +1,43 @@
+{
+ "groups": [
+  {
+   "group": "equity_index",
+   "observations": "One live trade (2026-12-14#1, SPY long, orb_placeholder), a loss of -26.84 net. It exited on 'setup no longer valid' (price closed back inside the opening range) at -0.32R and never showed an open profit (best_unrealized_usd 0.0). Spread paid was only 0.7, so costs do not explain the loss; it was price action. Against the benchmark, the group's buy-and-hold lost -2032.4 (SPY -642.36, QQQ -680.74, IWM -709.3) on a broadly down day, so sitting mostly flat lost far less than holding. QQQ and IWM did not trade. The morning bias for this group was 'up' and the day closed down for all three ETFs. The backtest of current settings shows 0 trades for this group, while live took one. With one session and one backtest session, that gap cannot be interpreted yet.",
+   "concerns": "A single trade is pure noise and says nothing about the placeholder ORB's edge. The SPY entry was taken against a recorded 'down' trend. The group has trend_filter off, so this is how the settings were configured, not a rule breach. Note it for later when more trades exist."
+  },
+  {
+   "group": "sectors",
+   "observations": "The Facts table shows 0 trades, 0 net P&L and 0 spread for XLK, XLF and XLE. Buy-and-hold for the group was -2213.45 (XLK -882.42, XLF -738.26, XLE -592.77), so a flat book beat the benchmark by not participating in a down day. The morning bias was 'mixed'.",
+   "concerns": "The trade journal contradicts the Facts. It shows open XLE and XLF positions with stop moves, repeated Alpaca 422 'order already replaced' errors on stop updates, failed 15:55 flatten attempts (403, quantity held for orders), and an 'end of day safety flatten' after the close with a 'positions open after close' warning. Those positions do not appear in the trades table or the sector facts. So the sector numbers here may be incomplete, and the flat-by-close rule was not met on time for these positions. This is flagged for the humans; it is not something the analyst can resolve."
+  },
+  {
+   "group": "commodities",
+   "observations": "One live trade (2026-12-14#2, UNG long at half risk, orb_placeholder), a loss of -16.85 net at -0.47R. It exited on 'setup no longer valid' and never showed an open profit. Spread paid was 5.53, roughly a third of the loss, so costs are a material part of this result on a low-priced, volatile ETF. Group buy-and-hold was +495.06, made up of UNG +949.95 and GLD -454.89. The group therefore trailed its benchmark, driven by UNG rallying strongly after the trade was already closed. The morning bias was 'down, high volatility'. UNG's gap was down, but the day ended up strongly for UNG and down for GLD, so the bias was half right at best.",
+   "concerns": "One trade is noise. The journal also shows a GLD position with repeated 422 stop-update errors, a failed 15:55 flatten (403, quantity held for orders) and a late safety flatten after the close. GLD does not appear in the trades table or the commodities facts, so the group's P&L may be incomplete. Separately, the spread on UNG is a known structural cost that a small-move exit makes very visible."
+  }
+ ],
+ "account_observations": "The Facts show 2 trades, both losses, from the placeholder orb_placeholder strategy. Net P&L was -43.69, with 6.23 of spread paid and both exits on 'setup no longer valid'. SPY buy-and-hold was -642.36 on the day, so the account lost far less than the portfolio benchmark, mainly because it was barely exposed on a down day. That is not evidence of skill. The backtest of current settings over 1 session produced 0 trades versus 2 live, which is too little to read anything into. The morning bias has a 1-day record (14% of 7 day calls right) and was missing many sources this morning, so it carries no weight yet. The biggest issue today is operational, not strategic. The journal shows GLD, XLE and XLF positions that are absent from the Facts and trades table. Their stop updates repeatedly failed with 'order already replaced', the 15:55 flatten failed because shares were held by open stop orders, and they were only closed by a safety flatten after the close. The reported account P&L may therefore not reflect everything that happened, and the flat-by-close rule was breached in practice. The discipline audit has no findings and not enough history. Nothing here supports a settings change: 2 trades from 1 session is far below any evidence bar.",
+ "lessons": [
+  "2026-12-14: Two trades in one session from a placeholder strategy are noise; outperforming SPY buy-and-hold on a down day came from being mostly flat, not from edge.",
+  "2026-12-14: On UNG, round-trip spread was about a third of a small losing trade; on low-priced volatile ETFs, costs dominate quick exits.",
+  "2026-12-14: Check the journal against the Facts before judging a group. Positions in GLD, XLE and XLF appeared in the journal (with failed stop updates and a late flatten) but not in the trade facts."
+ ],
+ "trade_reviews": [
+  {
+   "trade": "2026-12-14#1",
+   "result": "loss",
+   "what_drove_it": "Opening-range breakout long on SPY: a 5-minute close of 711.14 above the range high of 710.93, clearing the 0.1 ATR buffer (ATR 0.8432). Price was above VWAP 709.6432, so the VWAP filter passed. Movement was 227% of normal pace, so the sit-out did not apply, and the regime was 'trend'. The morning bias was up. The recorded trend was 'down', but the equity group has trend_filter off.",
+   "what_worked": "Rules were followed: valid signal, VWAP filter respected, size within the risk budget (initial_risk_usd 84.08). The exit_on_reentry rule cut the trade quickly at -0.32R instead of letting it run to the full stop. Spread was small at 0.7, and slippage versus estimate was slightly favourable (-0.15).",
+   "what_went_wrong": "The breakout failed immediately: best open profit was 0.0, and price closed back inside the range for -26.84. The long was taken against a recorded 'down' trend on a day when SPY buy-and-hold ended -642.36, and the 'up' morning bias was wrong about the day.",
+   "lesson": "none (one trade; a valid setup that failed and was cut small is acceptable behaviour)"
+  },
+  {
+   "trade": "2026-12-14#2",
+   "result": "loss",
+   "what_drove_it": "Opening-range breakout long on UNG at half risk (risk_usd 49.97): a close of 10.93 above the range high of 10.91. Price was above VWAP 10.873, the recorded trend was 'up' (which passes the commodities trend filter), and movement was 148% of normal pace. The morning bias was down with high volatility, after a -3.37% gap.",
+   "what_worked": "Filters (VWAP, trend) and half-risk sizing were applied as configured. The exit on range re-entry limited the loss to -0.47R. The decision was consistent with the rules even though the morning bias pointed the other way.",
+   "what_went_wrong": "There was no follow-through (best open profit 0.0), and the trade exited on re-entry for -16.85. Round-trip spread of 5.53 made up a large share of the loss. The entry filled right at the range high (10.91), leaving very little room before a re-entry exit. UNG went on to a strong day (buy-and-hold +949.95) after the trade was closed.",
+   "lesson": "On UNG, spread is a large share of any small outcome; judge UNG trades net of costs and only over many trades."
+  }
+ ]
+}

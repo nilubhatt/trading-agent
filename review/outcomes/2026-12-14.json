@@ -1,0 +1,31 @@
+{
+ "day": "2026-12-14",
+ "results": [],
+ "accepted": [],
+ "errors": [],
+ "pulled_back": [],
+ "status": "no change accepted; settings unchanged",
+ "trade_reviews": [
+  {
+   "trade": "2026-12-14#1",
+   "result": "loss",
+   "what_drove_it": "Opening-range breakout long on SPY: a 5-minute close of 711.14 above the range high of 710.93, clearing the 0.1 ATR buffer (ATR 0.8432). Price was above VWAP 709.6432, so the VWAP filter passed. Movement was 227% of normal pace, so the sit-out did not apply, and the regime was 'trend'. The morning bias was up. The recorded trend was 'down', but the equity group has trend_filter off.",
+   "what_worked": "Rules were followed: valid signal, VWAP filter respected, size within the risk budget (initial_risk_usd 84.08). The exit_on_reentry rule cut the trade quickly at -0.32R instead of letting it run to the full stop. Spread was small at 0.7, and slippage versus estimate was slightly favourable (-0.15).",
+   "what_went_wrong": "The breakout failed immediately: best open profit was 0.0, and price closed back inside the range for -26.84. The long was taken against a recorded 'down' trend on a day when SPY buy-and-hold ended -642.36, and the 'up' morning bias was wrong about the day.",
+   "lesson": "none (one trade; a valid setup that failed and was cut small is acceptable behaviour)"
+  },
+  {
+   "trade": "2026-12-14#2",
+   "result": "loss",
+   "what_drove_it": "Opening-range breakout long on UNG at half risk (risk_usd 49.97): a close of 10.93 above the range high of 10.91. Price was above VWAP 10.873, the recorded trend was 'up' (which passes the commodities trend filter), and movement was 148% of normal pace. The morning bias was down with high volatility, after a -3.37% gap.",
+   "what_worked": "Filters (VWAP, trend) and half-risk sizing were applied as configured. The exit on range re-entry limited the loss to -0.47R. The decision was consistent with the rules even though the morning bias pointed the other way.",
+   "what_went_wrong": "There was no follow-through (best open profit 0.0), and the trade exited on re-entry for -16.85. Round-trip spread of 5.53 made up a large share of the loss. The entry filled right at the range high (10.91), leaving very little room before a re-entry exit. UNG went on to a strong day (buy-and-hold +949.95) after the trade was closed.",
+   "lesson": "On UNG, spread is a large share of any small outcome; judge UNG trades net of costs and only over many trades."
+  }
+ ],
+ "lessons": [
+  "2026-12-14: Two trades in one session from a placeholder strategy are noise; outperforming SPY buy-and-hold on a down day came from being mostly flat, not from edge.",
+  "2026-12-14: On UNG, round-trip spread was about a third of a small losing trade; on low-priced volatile ETFs, costs dominate quick exits.",
+  "2026-12-14: Check the journal against the Facts before judging a group. Positions in GLD, XLE and XLF appeared in the journal (with failed stop updates and a late flatten) but not in the trade facts."
+ ]
+}

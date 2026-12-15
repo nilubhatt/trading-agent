@@ -1,0 +1,7 @@
+{"day": "2026-12-14", "symbol": "SPY", "call": "up", "open_move_pct": 0.57, "day_move_pct": -1.28, "open_hit": true, "day_hit": false}
+{"day": "2026-12-14", "symbol": "QQQ", "call": "up", "open_move_pct": 1.0, "day_move_pct": -1.36, "open_hit": true, "day_hit": false}
+{"day": "2026-12-14", "symbol": "IWM", "call": "up", "open_move_pct": 0.58, "day_move_pct": -1.42, "open_hit": true, "day_hit": false}
+{"day": "2026-12-14", "symbol": "XLF", "call": "up", "open_move_pct": 0.2, "day_move_pct": -1.48, "open_hit": true, "day_hit": false}
+{"day": "2026-12-14", "symbol": "XLE", "call": "up", "open_move_pct": 0.32, "day_move_pct": -1.19, "open_hit": true, "day_hit": false}
+{"day": "2026-12-14", "symbol": "UNG", "call": "down", "open_move_pct": -3.33, "day_move_pct": 1.9, "open_hit": true, "day_hit": false}
+{"day": "2026-12-14", "symbol": "GLD", "call": "down", "open_move_pct": -1.03, "day_move_pct": -0.91, "open_hit": true, "day_hit": true}

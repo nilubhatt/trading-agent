@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-14",
+ "equity": 99999.88,
+ "day_pnl": -0.12,
+ "closed": [],
+ "open": {
+  "GLD": {
+   "side": "short",
+   "qty": 6,
+   "entry": 335.44,
+   "day": "2026-12-14",
+   "stop": 343.3725,
+   "risk_incl_gap": 96.7
+  }
+ },
+ "entries_allowed": true,
+ "stopped": false,
+ "high_conviction": {
+  "GLD": "down"
+ }
+}

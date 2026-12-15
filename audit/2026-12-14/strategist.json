@@ -1,0 +1,17 @@
+{
+ "step": "strategist",
+ "who": "strategist agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-14T21:31:20+00:00",
+ "inputs": {
+  "prompt": {
+   "sha256": "3e551b4cb3d260a8b636f19a1b4440d8beef81b8a579ee7f200531942ec69702",
+   "chars": 50949
+  }
+ },
+ "output_sha256": "9463f1c24b86af50ef1351c7eaae35926a01c2ee4f1f41d0c59147ab334c3907",
+ "note": "",
+ "output": {
+  "proposals": [],
+  "notes": "No proposals tonight. The evidence is far too thin for any change. There is one live session (2026-12-14) with 2 trades in the Facts: live.1d.account.trades 2, live.1d.group.equity_index.trades 1, live.1d.group.commodities.trades 1, live.1d.group.sectors.trades 0. The backtest covers 1 session with 0 trades. The discipline auditor holds back any change with fewer than 20 live trades in scope, trade evidence only from today, or fewer than 5 sessions since the last change. Every scope fails at least the first two, and the settings were only set on 2026-12-13.\n\nBy group:\n- equity_index: 2026-12-14#1 lost -26.84 at -0.32R. It was a failed breakout cut by exit_on_reentry, which is acceptable behaviour. Turning trend_filter on (the entry was against a 'down' trend) is not a tunable path for me, and one trade would not justify it anyway.\n- commodities: 2026-12-14#2 lost -16.85, of which 5.53 was spread. That fits the known UNG cost structure, but it is one trade, and UNG already trades at half risk.\n- sectors: no trades in the Facts. On a down day (bt.group.sectors.buy_and_hold -2213.45), being flat is fine.\n\nFlag for humans (operational, not a settings issue): the journal shows GLD, XLE and XLF positions that do not appear in the Facts or the trades table. Their stop updates kept failing with Alpaca 422 'order already replaced'. The 15:55 flatten failed with 403 because the shares were held by stop orders. The positions were only closed by a safety flatten after the close. So the flat-by-close guardrail was breached in practice, and group P&L for sectors and commodities may be incomplete. This needs a code and order-handling fix by Nil, not a parameter change. Until the trade records are reconciled with the journal, Facts for those groups should be treated as unreliable.\n\nThe morning bias has a 1-day record and was missing most of its sources, so I gave it no weight."
+ }
+}
