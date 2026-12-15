@@ -1,0 +1,50 @@
+[
+ {
+  "symbol": "GLD",
+  "qty": -105,
+  "found_at": "2026-12-15T14:30:49.151989+00:00",
+  "previous": {
+   "side": "short",
+   "qty": 105,
+   "entry_price": 337.13619,
+   "strategy": "orb_placeholder",
+   "entry_ts": "2026-12-14T15:00:51.345063+00:00"
+  },
+  "cancelled_orders_still_open": [
+   "ee18d278-6461-4b21-aadd-63dcd88ec328"
+  ],
+  "error": "open orders still hold the shares"
+ },
+ {
+  "symbol": "XLE",
+  "qty": -354,
+  "found_at": "2026-12-15T14:30:52.942792+00:00",
+  "previous": {
+   "side": "short",
+   "qty": 354,
+   "entry_price": 58.89,
+   "strategy": "orb_placeholder",
+   "entry_ts": "2026-12-14T15:25:41.875794+00:00"
+  },
+  "cancelled_orders_still_open": [
+   "8686f547-6623-48d6-bb79-cdf7d77c12fd"
+  ],
+  "error": "open orders still hold the shares"
+ },
+ {
+  "symbol": "XLF",
+  "qty": -430,
+  "found_at": "2026-12-15T14:30:56.374370+00:00",
+  "previous": {
+   "side": "short",
+   "qty": 523,
+   "entry_price": 54.3,
+   "strategy": "orb_placeholder",
+   "entry_ts": "2026-12-14T15:35:43.813172+00:00"
+  },
+  "cancelled_orders_still_open": [
+   "a0bd4052-8e3b-4b3e-bcf7-35ef8a7a439d"
+  ],
+  "error": "open orders still hold the shares"
+ }
+]
