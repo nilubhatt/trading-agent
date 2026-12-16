@@ -1,0 +1,32 @@
+# Brooks Trading Course paid lessons: notes per lesson
+
+Read only, from Nil's own course membership, through his signed-in browser. Nothing in his account was changed.
+
+**Method:** each lesson's English subtitles are read off the player at 4x speed, plus the slides, then written as paraphrased records in our own words. No full transcripts are kept here (the course text belongs to Al Brooks); a record holds at most one short quote under 15 words.
+
+**Order:** the lessons marked High priority in [members-area-index.md](../members-area-index.md), a few at a time over the coming days.
+
+**Files:** `<lesson>.jsonl` (records) and `<lesson>.md` (summary, candidate rules, conflicts).
+
+## Record format (training-ready, one JSON object per line)
+| field | meaning |
+|---|---|
+| id | `bl-<lesson>-<nnn>`, stable |
+| source | "Brooks Trading Course, lesson <n> (<title>)" |
+| url | the lesson page |
+| lesson | lesson number |
+| topic | short subject |
+| time | span of the video, mm:ss-mm:ss |
+| date_read | date we read it |
+| author_role | al-brooks |
+| kind | concept, rule, example, definition, warning, probability |
+| text | what Al teaches in that span, paraphrased |
+| rule | a testable if-then form for 5-minute bars (rules and probabilities only); our translation, not Al's words |
+| quote | optional, under 15 words |
+| tags | concept tags |
+| tested | false until the research loop tests it |
+
+## Progress
+| Lesson | Title | Records | Gaps |
+|---|---|---|---|
+| [23A](23A.md) | Final Flags | 48 | captions at 15:58-16:02 and 18:39-18:41 partly caught |
