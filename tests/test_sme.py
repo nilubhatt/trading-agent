@@ -100,7 +100,7 @@ def test_sources_cover_all_prior_knowledge_but_not_own_output_or_settings(tmp_pa
 
 def test_full_run_writes_only_under_sme_and_ranks_from_the_catalog(tmp_path):
     f = _store(tmp_path)
-    before = {p: p.read_text() for p in tmp_path.rglob("*") if p.is_file() and "/sme/" not in str(p)}
+    before = {p: p.read_text() for p in tmp_path.rglob("*") if p.is_file() and "/sme/" not in str(p) and "/dataset/" not in str(p)}
     senior = {"ranked": [{"rank": 1, "title": "Failed breakout second entry", "setup_ids":
                           ["courses-brooks-second-entry-01"], "instruments": ["SPY"], "why": "w",
                           "testable_rules": "r", "falsified_if": "f"}],
@@ -112,8 +112,8 @@ def test_full_run_writes_only_under_sme_and_ranks_from_the_catalog(tmp_path):
     out = sme.run(f, agents, budget_s=60)
     assert out["analyst"]["failed"] == [] and len(out["analyst"]["cataloged"]) == 3
     assert out["senior"]["status"] == "ranked"
-    after = {p: p.read_text() for p in tmp_path.rglob("*") if p.is_file() and "/sme/" not in str(p)}
-    assert after == before  # nothing outside knowledge-base/sme/ changed
+    after = {p: p.read_text() for p in tmp_path.rglob("*") if p.is_file() and "/sme/" not in str(p) and "/dataset/" not in str(p)}
+    assert after == before  # nothing outside knowledge-base/sme/ and dataset/ changed
 
     cat = json.loads(f.read("knowledge-base/sme/catalog/courses-brooks-second-entry.json"))
     assert cat["dropped_unquoted"] == 1 and [i["name"] for i in cat["items"]] == ["Second entry short"]

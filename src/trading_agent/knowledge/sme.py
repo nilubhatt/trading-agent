@@ -367,7 +367,13 @@ def run_senior(files, call: AgentCall, force: bool = False) -> dict:
 def run(files, call: AgentCall, budget_s: float = 780.0) -> dict:
     a = run_analyst(files, call, budget_s=budget_s)
     s = run_senior(files, call) if a["left"] == 0 and not a["failed"] else {"status": "waiting: sources left"}
-    return {"analyst": a, "senior": s}
+    from . import dataset  # plain code: training records rebuilt from what the experts and the system wrote
+
+    try:
+        d = dataset.build(files)
+    except Exception as e:  # noqa: BLE001  the dataset never blocks the experts
+        d = {"error": f"{type(e).__name__}: {e}"}
+    return {"analyst": a, "senior": s, "dataset": d}
 
 
 # ---------- pages -----------------------------------------------------------------------------------

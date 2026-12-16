@@ -1,4 +1,4 @@
-# Training-ready knowledge (proposal, Dec 16)
+# Training-ready knowledge (built Dec 16; was a proposal, Dec 16)
 
 Nil, Dec 16: "later we are going to use a local model to train on this so that we can be live the
 whole time without depending on any other model. Create our own repository of knowledge the way
@@ -25,3 +25,9 @@ newer record replaces an older one.
 
 Paid course text stays only as short quotes inside this private repo; the full lessons are never
 copied into the dataset.
+
+## Status (Dec 16)
+Built on Nil's "Let's get it done and then test". Code: src/trading_agent/knowledge/dataset.py, tests in
+tests/test_dataset.py. Rebuilt by plain code after each evening expert run (no model writes a record).
+`python -m trading_agent sme dataset` rebuilds it by hand. Files only change when their content does,
+and manifest.json's dataset_version goes up by one each time.

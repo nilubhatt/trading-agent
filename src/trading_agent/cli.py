@@ -274,6 +274,9 @@ def cmd_sme(a) -> int:
         out = sme.run_analyst(files, call, budget_s=a.budget)
     elif a.action == "senior":
         out = sme.run_senior(files, call, force=a.force)
+    elif a.action == "dataset":
+        from .knowledge import dataset
+        out = dataset.build(files)
     else:
         out = sme.run(files, call, budget_s=a.budget)
     print(_json.dumps(out, indent=1, default=str))
@@ -515,7 +518,7 @@ def main(argv=None) -> int:
     rs_.set_defaults(fn=cmd_research)
 
     sm = sub.add_parser("sme", help="knowledge analyst + senior trading expert (never trades)")
-    sm.add_argument("action", choices=["status", "analyst", "senior", "all"])
+    sm.add_argument("action", choices=["status", "analyst", "senior", "all", "dataset"])
     sm.add_argument("--s3", action="store_true", help="use the AWS bucket instead of this checkout")
     sm.add_argument("--bucket")
     sm.add_argument("--repo", default=str(REPO))

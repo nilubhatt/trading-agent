@@ -295,7 +295,7 @@ Resources:
             ScheduleExpressionTimezone: America/New_York
 
   # ---------- knowledge SMEs (API version only): Claude key only; reads the knowledge base and
-  # writes only knowledge-base/sme/. No Alpaca, no signing key, no settings ----------
+  # writes only knowledge-base/sme/ and knowledge-base/dataset/. No Alpaca, no signing key, no settings ----------
   KnowledgeFunction:
     Type: AWS::Serverless::Function
     Condition: ApiReview
@@ -310,10 +310,15 @@ Resources:
         - Statement:
             - Effect: Allow
               Action: s3:GetObject
-              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/*"
+              Resource:
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/*"
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/data/trades/*"
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/review/reconcile/*"
             - Effect: Allow
               Action: s3:PutObject
-              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/sme/*"
+              Resource:
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/sme/*"
+                - !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/dataset/*"
             - Effect: Allow
               Action: s3:ListBucket   # so a missing file reads as missing, not as access denied
               Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
