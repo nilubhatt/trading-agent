@@ -1,0 +1,79 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  Phone signing for the trading agent. One role, trading-agent-sign-github, that only the
+  GitHub job running in the "sign-settings" environment can assume. GitHub holds that job until
+  Nil approves it (required reviewer), so nothing signs without his press. The role can read the
+  signing key and write the signed settings and the override log, nothing else. The deploy roles
+  in trading-agent-deploy-access stay without any SSM access.
+
+Parameters:
+  GitHubRepo:
+    Type: String
+    Default: nilubhatt/trading-agent
+  GitHubRepoWithIds:
+    Type: String
+    Default: nilubhatt@5972273/trading-agent@1494581691
+    Description: The same repo as GitHub names it in its sign-in token (owner@ownerId/name@repoId).
+  Environment:
+    Type: String
+    Default: sign-settings
+  StateBucket:
+    Type: String
+    Default: trading-agent-489642051562-state
+  SigningKeyName:
+    Type: String
+    Default: /trading-app/params-signing-key
+
+Resources:
+  GitHubSignRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: trading-agent-sign-github
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: OnlyTheApprovedSigningJob
+            Effect: Allow
+            Principal:
+              Federated: !Sub "arn:aws:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com"
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                "token.actions.githubusercontent.com:aud": sts.amazonaws.com
+                "token.actions.githubusercontent.com:sub":
+                  - !Sub "repo:${GitHubRepo}:environment:${Environment}"
+                  - !Sub "repo:${GitHubRepoWithIds}:environment:${Environment}"
+      Policies:
+        - PolicyName: sign-settings-only
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: ReadTheSigningKey
+                Effect: Allow
+                Action: ssm:GetParameter
+                Resource: !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${SigningKeyName}"
+              - Sid: DecryptTheKeyThroughSsmOnly
+                Effect: Allow
+                Action: kms:Decrypt
+                Resource: "*"
+                Condition:
+                  StringEquals:
+                    "kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"
+              - Sid: ReadAndWriteTheSignedSettings
+                Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:PutObject
+                Resource:
+                  - !Sub "arn:aws:s3:::${StateBucket}/repo/config/params.json"
+                  - !Sub "arn:aws:s3:::${StateBucket}/repo/config/params.sig"
+                  - !Sub "arn:aws:s3:::${StateBucket}/repo/data/overrides/*"
+              - Sid: TellMissingFromDenied  # S3 answers 'not found' only with ListBucket
+                Effect: Allow
+                Action: s3:ListBucket
+                Resource: !Sub "arn:aws:s3:::${StateBucket}"
+
+Outputs:
+  GitHubSignRoleArn:
+    Value: !GetAtt GitHubSignRole.Arn
