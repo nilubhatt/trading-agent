@@ -239,19 +239,32 @@ himself on Dec 16, so the report-now email uses the existing sender.)
 Today every model call goes through one class (`review/reviewers/api.py`, `ClaudeApiAgents`) with
 one model for all roles (`REVIEW_MODEL`, default Claude Opus 5.5), and one Anthropic key.
 
-**New: one model settings file, `control/models.json`**, with a default and an override per role:
+**New: one model settings file, `control/models.json`**, built on **named model profiles**
+(Nil Dec 16 17:55Z: "Within Fireworks also I should be able to mention different models"). A
+profile is a name you choose plus a provider, a model name and which stored key it uses. You keep
+as many profiles as you like, including several Fireworks models side by side, and give each role
+a profile, with one profile as the default:
 
 ```json
 {
-  "default": {"provider": "anthropic", "model": "claude-opus-5-5"},
-  "roles": {
-    "report_summary": {"provider": "anthropic", "model": "claude-haiku-5-5"},
-    "desk_chat":      {"provider": "openai",    "model": "<the model you pick>"}
-  }
+  "profiles": {
+    "opus":        {"provider": "anthropic", "model": "claude-opus-5-5",  "key": "anthropic"},
+    "sonnet":      {"provider": "anthropic", "model": "claude-sonnet-5-5", "key": "anthropic"},
+    "haiku":       {"provider": "anthropic", "model": "claude-haiku-5-5", "key": "anthropic"},
+    "fw-big":      {"provider": "fireworks", "model": "accounts/fireworks/models/<a model>", "key": "fireworks"},
+    "fw-fast":     {"provider": "fireworks", "model": "accounts/fireworks/models/<another>", "key": "fireworks"}
+  },
+  "default": "opus",
+  "roles": {"report_summary": "haiku", "desk_chat": "sonnet", "overnight_read": "sonnet"}
 }
 ```
 
-A role with no entry uses the default. Each provider's key sits in SSM under
+Adding another Fireworks (or OpenAI, or Anthropic) model is adding a profile with its model name on
+the desk: no code change and no deploy. A profile must pass the one-call test (below) before any
+role can use it. The same idea as a platform admin's model list: profiles are managed in one place,
+roles point at them, and keys stay in the secrets store.
+
+A role with no entry uses the default profile. Each provider's key sits in SSM under
 `/trading-app/llm/<provider>-key`; you add them yourself, never in chat, code or the repo. The
 existing Anthropic key keeps working as the `anthropic` key.
 
@@ -372,8 +385,10 @@ decision log.
 
 A **Settings** tab on the desk holds all of this, in one place:
 
-- **Models**: default provider and model, and the override per role (4.8), with each role's spend
-  today and a "test" button that makes one tiny call.
+- **Model profiles**: add, rename, test or retire a profile (provider, model name, which key);
+  a Fireworks profile can pick from Fireworks' model list. A profile in use by a role can't be
+  retired until the role moves.
+- **Roles**: the default profile and the profile per role (4.8), with each role's spend today.
 - **Providers**: Anthropic, OpenAI, Firefly AI, Parallel, each with key status: *set*, *missing* or
   *last test failed*, and the SSM path to add it at. The desk never shows, accepts or stores a key
   value; you add keys in AWS yourself.
