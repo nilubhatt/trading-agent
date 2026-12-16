@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+ "hash": "dcf32caabb9d6e70",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:07:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nison gives no entry, stop or exit rules for any setup; all numeric thresholds, bar counts, ATR multiples and 5-min adaptations come from the note-writer's 'Codable' proposals, not the book. Examples are daily futures charts (soybeans, crude, sugar, copper, DM, bonds, coffee), and the exhibits survived extraction only as captions. No backtest or win-rate results are reported, apart from the copper overbought outcomes (2 of 4 sideways, 2 of 4 sell-off). The overbought threshold was read off the chart and is market-specific. The fry pan shape, 'hammer-like' lines, judging which candle voids another, and how many MA tests are allowed are all undefined. Strategy ideas (EMA 20/65/VWAP comparison, confluence uplift, overlay P&L, candle-then-cross vs bare cross) are untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "MA lags; candles give early reversal signals",
+   "timeframe": "any",
+   "context": "MA is a lagging trend-following tool. It works best in trending markets. Candles often warn earlier, so the two complement each other.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on the MA alone for early turns",
+   "quote": "It works best in trending markets and identifies a trend only after it has turned (p. 215).",
+   "id": "books-nison-candlesticks-ch13-moving-averages-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MA length trade-off",
+   "timeframe": "any",
+   "context": "Short MAs track price closely but whipsaw more. Long MAs are smoother but react late. Nison: no MA is optimal for long; his favourite is the 65-day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Shorter MAs hug price but whipsaw more. Longer MAs smooth more but react late.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Combination with candles matters more than MA length",
+   "timeframe": "any",
+   "context": "Length choice is preference, not optimisation.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He stresses that no MA is optimal for long and that what matters is how the MA is combined with candles (p. 218).",
+   "id": "books-nison-candlesticks-ch13-moving-averages-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't trade against overbought/oversold readings",
+   "timeframe": "any",
+   "context": "Overbought readings are for longs to get defensive. Oversold readings are for shorts to protect themselves.",
+   "entry": "Do not short just because overbought; do not buy just because oversold",
+   "stop": "",
+   "exit": "Use the extreme reading to protect existing positions",
+   "avoid": "New counter-trend entries at extremes",
+   "quote": "Overbought readings are for longs to get defensive. Likewise, oversold readings are for shorts to protect themselves, not for new longs (pp. 221-222).",
+   "id": "books-nison-candlesticks-ch13-moving-averages-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MA trend filter",
+   "timeframe": "daily (Nison); notes propose 5-min EMA(65)",
+   "context": "Price above the 65-day MA = intermediate-term uptrend; above the 40-week MA = longer-term uptrend. Favour candle signals in the trend direction. Notes propose close > EMA(65) on 5-min bars, optionally also price above the daily 20- or 65-day SMA.",
+   "entry": "Notes: longs only when the filter agrees",
+   "stop": "Nison gives none",
+   "exit": "Nison gives none",
+   "avoid": "",
+   "quote": "Price above the 65-day MA = intermediate-term uptrend.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MA support touch + bullish candle",
+   "timeframe": "daily (Nison); notes propose 5-min",
+   "context": "Uptrend. Notes define it as EMA(65) slope > 0 over the last 10 bars and price above the EMA on ≥70% of the last 30 bars. Bar low ≤ EMA + 0.2 ATR(14) and close ≥ EMA − 0.1 ATR.",
+   "entry": "Hammer, bullish engulfing, harami or tweezers bottom (two lows within 0.05 ATR inside 5 bars) at the MA; enter at the bar close (notes)",
+   "stop": "min(pattern low, EMA) − 0.15 ATR (notes)",
+   "exit": "Trail below the prior 3-bar low, or exit on a 5-min close below the EMA (notes)",
+   "avoid": "Hammer-like lines that don't fully qualify; unclear uptrend",
+   "quote": "The 65-day MA held as support three times, each with a bullish candle: a bullish engulfing pattern, then a hammer plus harami, then a hammer-like line (soybeans, Exh. 13.1, p. 218).",
+   "id": "books-nison-candlesticks-ch13-moving-averages-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broken MA as resistance + bearish candle (confluence)",
+   "timeframe": "daily (Nison); notes propose 5-min",
+   "context": "Price closed below EMA(65) at least 6 bars ago and stayed below. Bonus confluence: EMA within 0.25 ATR of the 50% retracement of the last down swing.",
+   "entry": "Rally high within 0.2 ATR of the EMA (or pokes above but closes below) and forms a dark cloud cover, bearish engulfing or shooting star (notes)",
+   "stop": "max(pattern high, EMA) + 0.15 ATR (notes)",
+   "exit": "Not given",
+   "avoid": "Unclear how many tests the MA can take before it stops working",
+   "quote": "On April 2-3 a **dark-cloud cover** failed right at the MA, and that dark cloud was also within 7 ticks of a 50% retracement of the prior decline. Three factors lined up.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Close-minus-5MA overbought exit overlay",
+   "timeframe": "daily (Nison); notes propose 5-min",
+   "context": "Notes' oscillator: ext = (close − SMA5)/ATR(14). Overbought = ext at or above its 95th percentile of the last 20 sessions, or 1.5; calibrate per symbol. Copper result: 4 overbought peaks with candle confirmation, 2 resolved sideways and 2 by a sell-off.",
+   "entry": "Block new counter-trend entries when ext is extreme against the entry",
+   "stop": "Tighten the trail to the bar low",
+   "exit": "Exit long or tighten when overbought plus harami, doji (body ≤ 0.1 range) or shooting star; mirror for shorts",
+   "avoid": "Shorting merely because overbought",
+   "quote": "Overbought conditions resolved either sideways (2 of the 4) or by a sell-off (2 of the 4).",
+   "id": "books-nison-candlesticks-ch13-moving-averages-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Golden/dead cross confirmed by an earlier candle",
+   "timeframe": "daily (Nison); notes propose 5-min",
+   "context": "Short MA crosses the long MA (Nison: 3/9; chart: 13/40). Notes propose EMA 9/21. Examples: fry pan bottom plus upside window, and an inverted hammer a few days before the cross.",
+   "entry": "At the cross bar close, if a bullish reversal candle formed within the prior 6 bars at the swing low (notes)",
+   "stop": "Below the swing low containing the candle (notes)",
+   "exit": "5-min close below the short EMA, or a dead cross (notes)",
+   "avoid": "Cancel if an opposite pattern appears first; the bare crossover whipsaws",
+   "quote": "Candles may give the earlier warning, and the cross gives the confirmation.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MA-difference momentum divergence + bearish candle",
+   "timeframe": "daily (Nison); notes propose 5-min",
+   "context": "Notes: diff = EMA5 − EMA20. Price makes a higher high vs the swing high within 30 bars while the diff peak is ≥10% lower. Variant: in a downtrend, a rally fails to lift diff above 0 (continuation short).",
+   "entry": "Dark cloud cover, bearish engulfing or shooting star at the higher high",
+   "stop": "Pattern high + 0.1 ATR (notes)",
+   "exit": "Not given",
+   "avoid": "Swing selection is discretionary",
+   "quote": "If prices advance while the difference **narrows**, short-term momentum is fading.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MACD cross + candle reversal",
+   "timeframe": "daily (Nison); notes propose 5-min",
+   "context": "MACD(12,26,9). Bonds: two bearish engulfing patterns each corroborated by bearish MACD crossovers. Notes suggest also testing 6,13,5 on 5-min bars.",
+   "entry": "Bearish engulfing plus a MACD cross below the signal line within 3 bars of each other; bullish = morning star or bullish engulfing plus a bullish cross",
+   "stop": "Beyond the pattern extreme",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "two **bearish engulfing** patterns were each corroborated by bearish MACD crossovers.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Opposite pattern voids the signal",
+   "timeframe": "5-min (notes)",
+   "context": "From coffee: a first morning star was voided by a dark cloud cover.",
+   "entry": "Cancel if an opposite pattern forms before entry",
+   "stop": "",
+   "exit": "Exit if an opposite pattern forms within 3 bars after entry",
+   "avoid": "",
+   "quote": "if an opposite pattern (dark cloud or bearish engulfing) forms before entry, or within 3 bars after entry, cancel or exit.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MACD signal-line terminology",
+   "timeframe": "any",
+   "context": "Nison calls the faster line the signal line. Trading logic is the same: fast line crossing slow line.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Modern usage calls the slower 9-EMA the signal line.",
+   "id": "books-nison-candlesticks-ch13-moving-averages-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch13-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+ "hash": "ff1f0b39d575cc93",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:09:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source reports no test results. All examples are futures (crude, bonds, cotton, cocoa, silver, sugar, soybeans), none are ETFs, and the exhibit charts were lost. Nison gives no entry, stop or exit rules for the wave-target, Market Profile or volatility patterns. All numeric thresholds (3 x ATR swings, ± 0.3 x ATR zone, 0.2 x ATR stop buffer, 20-day volume average, tranche sizes, ATR percentiles, the 0.5 x ATR gap-hammer rule) are the note author's untested proposals, not Nison's. Several terms are left undefined: 'quick rejection', profile-day typing, the choice among Fibonacci ratios, and wedge geometry. The text says 'rising wedge' once where 'falling wedge' is meant. Options and hedging construction do not apply to share trading.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Elliott wave structure",
+   "timeframe": "any, intraday included",
+   "context": "Five waves with the trend (1, 3, 5 impulse; 2, 4 corrective), then a three-wave correction.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Elliott's model: five waves with the trend (1, 3 and 5 are impulse waves; 2 and 4 are corrections), then a three-wave correction. It applies on any timeframe, intraday included (p. 253).",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fibonacci wave targets and overlap rule",
+   "timeframe": "any",
+   "context": "Wave 3 is about 1.618 x wave 1. Wave 4 retraces 38.2% or 50% of wave 3. Wave 5 is projected from wave 3. Wave 4 must not overlap the end of wave 1.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A count where wave 4 overlaps the wave-1 end",
+   "quote": "wave 3 ≈ 1.618 × wave 1; wave 4 retraces 38.2% or 50% of wave 3; wave 5 is projected from wave 3 with a Fibonacci ratio. Wave 4 should not overlap the end of wave 1.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Waves worth trading",
+   "timeframe": "any",
+   "context": "Wave 3 is usually the strongest. The end of wave 5 is the time to reverse positions.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The waves worth trading are **3** (usually the strongest) and the end of **5** (time to reverse positions)",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wave counts are subjective",
+   "timeframe": "any",
+   "context": "A wave count is not reliable until the wave is complete. The notes call wave labelling discretionary and too subjective to automate fully.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Wave counts are subjective until the wave is complete.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candle reversal at Elliott/Fib wave target (Nison)",
+   "timeframe": "daily or intraday",
+   "context": "Price at a projected wave target. Nison's examples are crude, bonds and cocoa futures.",
+   "entry": "Wait for a candle reversal signal near the target, on the daily or the intraday chart. For wave 4, wait for failure below the wave-1 extreme.",
+   "stop": "None given",
+   "exit": "Signals the end of the wave: reverse or take profits. No specifics given.",
+   "avoid": "",
+   "quote": "Project the wave target, then wait for a candle reversal signal there.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bond wave-5 target example",
+   "timeframe": "daily",
+   "context": "Bonds: the wave-5 target was 88.08 and the actual low was 88.07. The low formed a tweezers bottom of two doji, confirmed by volume.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the wave-5 target was 88.08 and the actual low 88.07",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Swing-projection profit-taking (notes' codable version)",
+   "timeframe": "5m",
+   "context": "Trend trade in progress. Impulse leg W1 is a zigzag swing of at least 3 x ATR; W2 is the pullback.",
+   "entry": "Not an entry. Use it to manage an existing trend trade.",
+   "stop": "",
+   "exit": "Target T3 = W2_end ± 1.618 x |W1|. A counter reversal candle within T3 ± 0.3 x ATR triggers profit-taking or a tighter trail (ideas list: trail to the prior bar's extreme).",
+   "avoid": "Cancel the count if a corrective bounce reaches the W1 extreme.",
+   "quote": "Project `T3 = W2_end ± 1.618 × |W1|`. Watch the zone `T3 ± 0.3 × ATR` for a counter reversal candle (hammer/shooting star, engulfing, piercing/dark cloud).",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Market Profile value area definition",
+   "timeframe": "30-min periods, daily profile",
+   "context": "The value area is about 70% of the day's volume. Brief trade at a price is rejection; prolonged trade with volume is acceptance. The initial balance is the first hour's range.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The **value area** is where ~70% of the day's volume traded. Brief trade at a price is rejection; prolonged trade with volume is acceptance.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade with the initiating side",
+   "timeframe": "intraday",
+   "context": "Defined relative to the prior day's value area. Buying above it or selling below it is initiating. Initiating selling below the prior value area on expanding volume is bearish.",
+   "entry": "In the direction of the initiating side",
+   "stop": "",
+   "exit": "",
+   "avoid": "When price is quickly rejected (not defined)",
+   "quote": "**Trade in the direction of the initiating side unless price is quickly rejected.** Initiating selling below the prior value area on expanding volume is bearish.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Shrinking value areas signal fading momentum",
+   "timeframe": "daily",
+   "context": "Widening value areas are like lengthening real bodies (healthy trend). Shrinking value areas are like stalled patterns. In the cotton example, rising prices with shrinking value areas preceded a shooting star top.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Shrinking value areas ~ advance-block/stalled patterns (fading momentum).",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Hanging man needs confirmation",
+   "timeframe": "daily",
+   "context": "In the bond example, a light-volume hanging man was discounted. The top was confirmed only when a later session opened below the prior value area with initiating selling and higher volume.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Acting on a hanging man before confirmation",
+   "quote": "Lesson: a hanging man is bearish only after what follows confirms it.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Prior-day value-area short after bearish daily candle (notes' codable version)",
+   "timeframe": "5m entries; profile built from 1m bars",
+   "context": "Prior day ended with a daily hanging man, shooting star or doji near a multi-day high. First-hour volume is above its 20-day average. VAH/VAL = the 70% volume band around the POC. The mirror setup applies for longs.",
+   "entry": "Today opens below the prior VAL, or falls back below it within the first 30 minutes. Short the first 5m bearish candle (engulfing, shooting star) that fails to reclaim VAL.",
+   "stop": "Above VAL + 0.2 x ATR(5m), or above the session high",
+   "exit": "Target the prior-day POC/VAL extension, then trail. Flat by the close.",
+   "avoid": "",
+   "quote": "Today opens below the prior VAL, or falls back below it within the first 30 minutes.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Value-area stall flag",
+   "timeframe": "daily",
+   "context": "Track the developing value-area width each day. Narrowing for 3 or more days while price rises flags a stall.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Value areas narrowing over 3+ days while price rises = \"stall\" flag.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Truce pattern after strong trend implies volatility contraction",
+   "timeframe": "daily",
+   "context": "After a strong trend has pushed volatility high, a harami or counterattack lines suggests a range. After a quiet low-volatility range, a reversal pattern (especially a confluence) suggests a new trend and rising volatility.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a \"truce\" pattern (harami, counterattack lines, others from Ch. 6) suggests a move into a range, so sell volatility or exit long-volatility trades.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candles and volatility type",
+   "timeframe": "short-term",
+   "context": "Candles seem to work better with historic than with implied volatility. The volatility shifts they signal are short-term.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candles seem to work better with historic than implied volatility, and the shifts are short-term.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Volatility-regime risk settings (notes' codable version)",
+   "timeframe": "5m",
+   "context": "Contraction case: harami or counterattack after a run with ATR(14) > 1.5 x its 50-bar median. Expansion case: reversal pattern breaking out of a range with ATR at a 20th-percentile low.",
+   "entry": "",
+   "stop": "Expansion case: stop at the pattern extreme. Share count = 100 / stop distance.",
+   "exit": "Contraction: tighten trailing stops and prefer mean-reversion targets. Expansion: wider trail, e.g. 1.5 ATR.",
+   "avoid": "",
+   "quote": "Contraction case: after a harami or counterattack following a run where `ATR(14)` > 1.5 × its 50-bar median, expect lower volatility.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Use counter-trend signals to exit, not to enter",
+   "timeframe": "any",
+   "context": "Top picking is risky. Nison prefers using a counter-trend signal to exit with-trend positions. The notes add: if counter-trend entries are tested, use half risk ($50) and a hard stop at the pattern extreme.",
+   "entry": "",
+   "stop": "Pattern extreme, if counter-trend entries are tested",
+   "exit": "Close with-trend positions on a counter-trend candle signal",
+   "avoid": "Full-size counter-trend entries",
+   "quote": "Ideally use a counter-trend signal to exit with-trend positions (p. 273).",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Engulfing counts without a new high",
+   "timeframe": "any",
+   "context": "Candles signal earlier than the Western reversal session, which needs a new high and then a close below the prior close.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bearish engulfing whose black candle makes **no new high** still counts in candlesticks",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-18",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gap-down hammer needs confirmation",
+   "timeframe": "daily (Nison); 5m (notes)",
+   "context": "A hammer that gapped under prior lows was not bullish until confirmed. In Nison's example, a bullish engulfing covering two black bodies confirmed it. Notes' intraday version: the hammer low undercuts the prior swing low by more than 0.5 x ATR.",
+   "entry": "Only after a confirmation bar: a white bar closing above the hammer high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on the hammer bar itself",
+   "quote": "a hammer whose low undercuts the prior swing low by more than `0.5 × ATR` requires a confirmation bar (white bar closing above the hammer high) before entry.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-19",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Confluence pyramiding (notes' codable version)",
+   "timeframe": "5m",
+   "context": "Based on Nison's hedge scaling: start partial on the first candle signal, add on confirmations, reduce on an opposite candle.",
+   "entry": "Tranche 1 ($40 risk) on the first reversal candle. Tranche 2 ($30) on a confirming engulfing or a close above the signal high. Tranche 3 ($30) when MOM(10) crosses 0.",
+   "stop": "One shared stop below the pattern low, so total risk never exceeds $100",
+   "exit": "Scale out half on an opposite harami cross or engulfing",
+   "avoid": "",
+   "quote": "tranche 1 ($40 risk) on the first reversal candle; tranche 2 ($30) on a confirming engulfing or a close above the signal high; tranche 3 ($30) on an oscillator confirmation (e.g. MOM(10) crossing 0).",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-20",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wedge target",
+   "timeframe": "daily",
+   "context": "Crude example: a falling wedge broke upward as momentum crossed above zero, with momentum showing positive divergence. The target is the wedge's start. Wedge geometry is discretionary.",
+   "entry": "Add on the wedge break",
+   "stop": "",
+   "exit": "Target = start of the wedge",
+   "avoid": "",
+   "quote": "Wedge target = the wedge's start ($19-20).",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-21",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "More confirming signals raise reliability",
+   "timeframe": "any",
+   "context": "Candles give the early warning; Western tools (momentum, wedge breakout) confirm.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Lesson: candles give the early warning, Western tools confirm, and more confirming signals raise reliability.",
+   "id": "books-nison-candlesticks-ch16-19-elliott-profile-options-hedging-22",
+   "source": "knowledge-base/books/nison-candlesticks/ch16-19-elliott-profile-options-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

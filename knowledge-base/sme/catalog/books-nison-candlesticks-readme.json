@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/README.md",
+ "hash": "74ae52f0f12c7f00",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:01:17+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is an index README; concrete shape rules, stop distances, targets, and confirmation details are in chapter files not provided. Targets for spring/upthrust, stops for engulfing/gap/three methods are referenced but not specified. No test results reported. Chart exhibits missing from extraction.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trend first",
+   "timeframe": "5-minute intraday",
+   "context": "Trade direction of bigger trend",
+   "entry": "Open new trades only with the bigger trend",
+   "stop": "",
+   "exit": "Counter-trend signal is a reason to exit",
+   "avoid": "Entering on counter-trend signals",
+   "quote": "Open new trades only with the bigger trend; a counter-trend signal is a\n   reason to exit, not to enter.",
+   "id": "books-nison-candlesticks-readme-01",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Location over shape",
+   "timeframe": "5-minute intraday",
+   "context": "Pattern at support/resistance: prior day high/low, opening range, VWAP, broken level, retracement; 2+ independent levels better",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Patterns in the middle of nowhere",
+   "quote": "A pattern at support/resistance (prior day high/low,\n   opening range, VWAP, a broken level, a retracement) is far more reliable than one in the\n   middle of nowhere.",
+   "id": "books-nison-candlesticks-readme-02",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Confirmation for weaker signals",
+   "timeframe": "5-minute",
+   "context": "Weaker candle signals",
+   "entry": "Wait for next bar to close in the signal's direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Wait for confirmation** on weaker signals (the next bar closing in the signal's direction).",
+   "id": "books-nison-candlesticks-readme-03",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Technical stops set at entry",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "Beyond the pattern's extreme or the level, set at entry",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stops at a technical point, set at entry** (beyond the pattern's extreme or the level).",
+   "id": "books-nison-candlesticks-readme-04",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gaps rare on 5-minute bars",
+   "timeframe": "5-minute",
+   "context": "Gap-based patterns (stars, windows) need relaxed rules intraday; overnight gap at open is the one real window",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Gaps are rare between 5-minute bars,** so gap-based patterns (stars, windows) need relaxed\n   rules intraday; the overnight gap at the open is the one real window.",
+   "id": "books-nison-candlesticks-readme-05",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Doji unreliable on very short bars",
+   "timeframe": "5, 15, 30 minutes",
+   "context": "Nison warns some patterns unreliable on very short bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming doji work on very short bars; test 5, 15 and 30 minutes",
+   "quote": "Nison warns doji and some patterns are unreliable on very short bars: test 5, 15 and 30 minutes.",
+   "id": "books-nison-candlesticks-readme-06",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Spring/upthrust",
+   "timeframe": "5-minute",
+   "context": "Tested level",
+   "entry": "False break of tested level that closes back inside with hammer or shooting star",
+   "stop": "At the poke's extreme",
+   "exit": "Clear target (not specified here)",
+   "avoid": "",
+   "quote": "Spring/upthrust: false break of a tested level that closes back inside with a hammer or shooting star | 11, 20 | clear stop at the poke's extreme, clear target",
+   "id": "books-nison-candlesticks-readme-07",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broken-level retest (change of polarity)",
+   "timeframe": "5-minute",
+   "context": "Level previously broken",
+   "entry": "Retest of broken level with a reversal candle",
+   "stop": "Just beyond the level",
+   "exit": "",
+   "avoid": "Chasing the breakout",
+   "quote": "Broken-level retest (change of polarity) with a reversal candle | 11, 20 | don't chase the breakout; stop just beyond the level",
+   "id": "books-nison-candlesticks-readme-08",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend-filtered engulfing, piercing, dark-cloud cover",
+   "timeframe": "5-minute",
+   "context": "With the trend",
+   "entry": "Engulfing, piercing or dark-cloud pattern in trend direction",
+   "stop": "Nison gives the stop (details in ch04/14/20)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trend-filtered engulfing, piercing and dark-cloud cover | 4, 14, 20 | no gap needed; Nison gives the stop",
+   "id": "books-nison-candlesticks-readme-09",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Overnight gap as support/resistance",
+   "timeframe": "intraday",
+   "context": "Overnight gap (window) at open",
+   "entry": "On the pullback to the gap",
+   "stop": "Explicit invalidation (details in ch07)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Overnight gap (window) as support/resistance on the pullback | 7 | explicit entry and invalidation",
+   "id": "books-nison-candlesticks-readme-10",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rising/falling three methods (intraday flag)",
+   "timeframe": "5-minute",
+   "context": "Continuation in trend",
+   "entry": "",
+   "stop": "Clean stop (details in ch07)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rising/falling three methods (intraday flag) | 7 | natural on 5-minute bars, clean stop",
+   "id": "books-nison-candlesticks-readme-11",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confluence score",
+   "timeframe": "intraday",
+   "context": "Candle signal inside a cluster of levels",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candle signal inside a cluster of levels (confluence score) | 10, 12, 13 | Nison's central idea",
+   "id": "books-nison-candlesticks-readme-12",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Harami/doji/stalled patterns for exits",
+   "timeframe": "5-minute",
+   "context": "Open position",
+   "entry": "Not for entries",
+   "stop": "Tighten trailing stops",
+   "exit": "",
+   "avoid": "Using them to enter",
+   "quote": "Harami, doji and stalled patterns to tighten trailing stops, not to enter",
+   "id": "books-nison-candlesticks-readme-13",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Write-up and per-instrument testing",
+   "timeframe": "",
+   "context": "Before any code",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming SPY results transfer to UNG or GLD",
+   "quote": "must\nbe tested per instrument (an idea that works on SPY may not on UNG or GLD).",
+   "id": "books-nison-candlesticks-readme-14",
+   "source": "knowledge-base/books/nison-candlesticks/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

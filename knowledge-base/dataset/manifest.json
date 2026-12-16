@@ -1,0 +1,19 @@
+{
+ "schema_version": 1,
+ "counts": {
+  "rules.jsonl": 309,
+  "rulings.jsonl": 0,
+  "trades.jsonl": 17,
+  "tests.jsonl": 3479,
+  "qa.jsonl": 444
+ },
+ "hashes": {
+  "rules.jsonl": "ace9f66020400cfe",
+  "rulings.jsonl": "e3b0c44298fc1c14",
+  "trades.jsonl": "9d383f783de45402",
+  "tests.jsonl": "202eab570489d0c8",
+  "qa.jsonl": "bc669bcbcfa1ea95"
+ },
+ "built_at": "2026-12-16T23:10:45+00:00",
+ "dataset_version": 1
+}

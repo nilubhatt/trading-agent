@@ -1,0 +1,346 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+ "hash": "4efd11eaad410927",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:06:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nearly all exhibit charts missing; Exhibit 11.10 caption conflicts with text (resistance vs support); 11.11 labels garbled. Nison gives no explicit stops/targets for short trendline setups, broken-trendline setups, or polarity retests. All numeric intraday parameters (k=3 pivots, 0.1 ATR tolerances, 24-bar range, 4 ATR width, 36-bar retest window, beachhead m=2-3, trailing rules, time stops) are the notes' proposals, not Nison, and untested; no test results reported. Line drawing, 'significant' volume, and beachhead definition on 5-min bars are discretionary/vague.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trendline definition and strength",
+   "timeframe": "any",
+   "context": "Support line needs 2+ reaction lows; resistance line needs 2+ reaction highs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A trendline needs at least two reaction lows (support) or highs (resistance). Its strength grows with the number of successful tests, the volume at each test and how long it has been in force",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Candle signal at the line triggers the trade",
+   "timeframe": "any",
+   "context": "Level test alone is not a trade; a reversal candle at the line is",
+   "entry": "E.g. hammer on 3rd touch of rising support, morning star at prior low, bearish engulfing/shooting star at resistance",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "is what turns a level test into a trade. Examples: a hammer on the third touch of an up-sloping support line, a morning star at a prior low, a bearish engulfing or shooting star at a resistance line",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Major trend decides use of signal",
+   "timeframe": "any",
+   "context": "Candle signal at a line",
+   "entry": "Enter only when signal agrees with major trend",
+   "stop": "",
+   "exit": "Counter-trend signal = protect or cover existing position",
+   "avoid": "Entering against the major trend",
+   "quote": "With the trend, it is an entry. Against the trend, it is only a reason to protect or cover the existing position",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Up-sloping support line + bullish candle (third touch)",
+   "timeframe": "Nison: daily; notes propose 5-min pivots k=3",
+   "context": "Major uptrend; line through 2+ rising reaction lows; longer-lived line matters more",
+   "entry": "Buy on hammer (or other bullish candle) on the third test of the line",
+   "stop": "Under the hammer's low or under the support line (notes: take the lower minus buffer)",
+   "exit": "Close below line (puncture) warns uptrend stalled; notes: trailing stop",
+   "avoid": "Counter-trend use; first warning in failed example was a harami",
+   "quote": "A third test of the line that is also a bullish candle (hammer) is a buy (Exhibit 11.5 crude, p. 187).",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Down-sloping resistance line + bearish candle",
+   "timeframe": "Nison example on 60-minute yen chart",
+   "context": "Downtrend; line through 2+ falling reaction highs; repeated candle signals at line add weight",
+   "entry": "Short failed rally at line with bearish candle (shooting star, dark cloud, bearish engulfing, long-legged doji w/ confirmation)",
+   "stop": "Not explicit in Nison; notes by symmetry: above candle high or line",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Hourly traders would then watch for failed rallies at the line, \"especially\" with a bearish candle confirming.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Up-sloping resistance (channel top) = defensive for longs",
+   "timeframe": "any",
+   "context": "Bull channel, major trend up; bearish candle at line",
+   "entry": "Not a short entry (notes: counter-trend short only as test variant)",
+   "stop": "Raise stops (notes: trail to signal bar low minus buffer)",
+   "exit": "Take some profit / half off",
+   "avoid": "Treating failure as more than tentative early sign of downtrend",
+   "quote": "When the market approaches it, longs should get defensive: take some profit, raise stops, sell calls.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Down-sloping support (channel bottom) = defensive for shorts",
+   "timeframe": "any",
+   "context": "Bear channel, major trend down; bullish candle (e.g. piercing) at line",
+   "entry": "Do not buy",
+   "stop": "Lower stops on shorts",
+   "exit": "Cover or protect shorts",
+   "avoid": "Buying against major downtrend",
+   "quote": "He says it was time to cover shorts or protect (lower stops, sell puts), but \"not time to buy\" because the major trend was down.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candle at broken trendline",
+   "timeframe": "any",
+   "context": "Top reversal candle forms as uptrend support line breaks; not developed in detail by Nison",
+   "entry": "Notes: short next open after close below line with bearish reversal candle on bar t or t-1; or short retest of broken line with bearish candle",
+   "stop": "Notes: above candle high, or line + buffer on retest",
+   "exit": "None given",
+   "avoid": "",
+   "quote": "a gravestone doji coincided with the break of an uptrend support line, marking \"the end of the battle for the bulls\"",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Markets trendless much of the time",
+   "timeframe": "any",
+   "context": "Justifies range (lateral) setups",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "markets are trendless \"as much as 70%\" of the time",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Upthrust (false break above range)",
+   "timeframe": "Nison daily/weekly; notes propose 24 five-min bar range or PDH",
+   "context": "Lateral range; notes: R-S <= 4 ATR, 2+ touches each edge",
+   "entry": "Short once price returns under old highs, ideally with shooting star/hanging man/bearish engulfing on poke bar or next",
+   "stop": "Above the upthrust high (+buffer)",
+   "exit": "Target lower end of the congestion band (notes: S+0.1*(R-S), half at midpoint; time stop 24 bars; flat by close)",
+   "avoid": "Closes above resistance for several bars (beachhead = real breakout)",
+   "quote": "price pushes above the range's resistance but can't hold, and returns below the old highs (p. 194). If the upthrust coincides with a bearish candle it is an appealing short.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Upthrust example CRB",
+   "timeframe": "daily",
+   "context": "Small overshoot (~25 ticks) with shooting star",
+   "entry": "Short after failed poke",
+   "stop": "Above May 10 high",
+   "exit": "Range low ~245",
+   "avoid": "",
+   "quote": "May 10 exceeded the May 1 high by about 25 ticks, failed, and was a shooting star. Short with stop above May 10's high, target ~245, the range low.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "False breaks give clear stop and target",
+   "timeframe": "any",
+   "context": "Upthrust/spring",
+   "entry": "",
+   "stop": "False extreme",
+   "exit": "Other side of range",
+   "avoid": "",
+   "quote": "He calls this especially effective because target and stop are so clear (p. 194).",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Spring (false break below range)",
+   "timeframe": "Nison incl. 60-minute soybeans; notes: 5-min, or PDL",
+   "context": "Lateral range; small brief pierce of range support",
+   "entry": "Buy when price pushes back above old lows, with hammer/bullish engulfing/piercing/tweezers bottom",
+   "stop": "Under the low of the spring day/episode (+buffer)",
+   "exit": "Retest of the range's upper band (notes: R-0.1*(R-S))",
+   "avoid": "",
+   "quote": "Price pierces a prior low (range support) and springs back above it; \"new lows could not hold\" (p. 194).",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scouting party vs beachhead",
+   "timeframe": "Nison: closes for a few days; notes: 2-3 five-min closes (untested)",
+   "context": "Separates false breaks from true breakouts",
+   "entry": "Before beachhead reversal = upthrust/spring logic; after beachhead pullback = polarity logic",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating intraday pokes without closes beyond level as breakouts",
+   "quote": "Intraday pokes without a close beyond the level are failures that send price back across the range",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Change of polarity retest with candle",
+   "timeframe": "All time frames incl. 60-min; notes: 5-min",
+   "context": "Level with 2+ tests broken (notes: 2 consecutive 5-min closes beyond by 0.1 ATR); retest within 36 bars",
+   "entry": "Opposite-direction candle at converted level (doji after tall white, dark cloud, hammers); notes: enter on break of signal bar within 3 bars",
+   "stop": "Notes: max(high[t], L) + max(2 ticks, 0.1 ATR) for shorts; mirror for longs",
+   "exit": "Exit if level fails; notes: trail 2-bar high after +1R or 2-ATR chandelier, flat by close",
+   "avoid": "",
+   "quote": "old support, once broken, becomes resistance; old resistance, once broken, becomes support (p. 201). Strength is proportional to (1) how many times the old level was tested and (2) the volume/open interest on those tests.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Polarity on 60-minute chart",
+   "timeframe": "60-minute",
+   "context": "Swiss franc example",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$.72 resistance in early-mid July converted to support immediately after the July 23 break",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Polarity psychology: own entry price",
+   "timeframe": "any",
+   "context": "Trapped buyers at broken support sell rallies back to entry",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the most important price to a trader is their own entry.",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confluence of techniques",
+   "timeframe": "any",
+   "context": "OJ: next support projected from 50% retracement + prior resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Selling stopped at $1.66. This is polarity plus the rule of multiple techniques",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-18",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Stops set at entry, non-negotiable",
+   "timeframe": "any",
+   "context": "Exit if market contradicts or fails to confirm",
+   "entry": "",
+   "stop": "Placed at entry beyond signal extreme or tested line",
+   "exit": "",
+   "avoid": "Hoping / staying wrong",
+   "quote": "Stops are non-negotiable. Set them when you enter; \"lose your opinion, not your money\"",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-19",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Notes' sizing and stop-distance filters",
+   "timeframe": "5-minute",
+   "context": "Analyst's proposal, not Nison",
+   "entry": "Size = floor(100/(entry-stop)); skip if stop > 1.5 ATR or < 3 ticks",
+   "stop": "",
+   "exit": "Fail-to-confirm: exit if not +0.5R within 12 bars",
+   "avoid": "",
+   "quote": "Position size = `floor(100 / (entry - stop))`. Skip the trade if the stop distance exceeds `max_stop_atr = 1.5*ATR`",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-20",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar-chart patterns work on candles",
+   "timeframe": "60-minute example",
+   "context": "H&S neckline; notes mark out of scope",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "anything drawn on a bar chart, such as a head-and-shoulders neckline, works on candles too",
+   "id": "books-nison-candlesticks-ch11-trendlines-support-resistance-21",
+   "source": "knowledge-base/books/nison-candlesticks/ch11-trendlines-support-resistance.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

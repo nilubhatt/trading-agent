@@ -1,0 +1,351 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+ "hash": "7fa64b88efd35596",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:03:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all strategy ideas untested. Nison gives no entry/stop/exit rules; those are the note author's drafts with default parameters (k_long 0.9, penetration 0.5, us_ratio 2.0, etc.). 'Long', 'small', 'sharply into', trend and resistance are undefined in the book. All exhibits/diagrams missing (shooting star shadow ratio unknown). Stops for opening-gap and doji-confirmation ideas not specified.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Star definition",
+   "timeframe": "any",
+   "context": "Small real body after a long real body",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A **star** is a small real body whose body gaps away from (does not overlap) the long real body before it; its colour does not matter.",
+   "id": "books-nison-candlesticks-ch05-stars-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Three-candle star key test is penetration depth",
+   "timeframe": "any",
+   "context": "Morning/evening stars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "For three-candle stars, the **key test is how deep the third candle's body pushes into the first candle's body**; the second gap (star to third candle) is ideal but rare and not needed",
+   "id": "books-nison-candlesticks-ch05-stars-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Doji star needs next-session confirmation",
+   "timeframe": "any",
+   "context": "Doji star in a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Next candle continuing old trend with a gap cancels it",
+   "quote": "A doji star is a stronger warning than a small-body star, but needs the **next session to confirm**; a following candle that continues in the old trend direction with a gap cancels it",
+   "id": "books-nison-candlesticks-ch05-stars-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Judge stars in context",
+   "timeframe": "any",
+   "context": "After a real trend, at support/resistance, or edge of congestion band",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shooting-star shape mid-range",
+   "quote": "Nison repeatedly says to judge stars in **context**: after a real trend, at resistance/support, or at the edge of a congestion band. A shooting-star shape mid-range means little",
+   "id": "books-nison-candlesticks-ch05-stars-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Looser gap rules for equities / 5-min bars",
+   "timeframe": "5m",
+   "context": "Bars open near prior close; use body_gap_tol = 0.05*ATR overlap tolerance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Equities need looser gap rules** because stocks often open at or near the prior close (p. 67-68). This is directly relevant to 5-minute bars, where each bar opens at about the prior bar's close.",
+   "id": "books-nison-candlesticks-ch05-stars-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bare star is an arming condition, not a trade",
+   "timeframe": "5m",
+   "context": "uptrend(t-1), white long_body[t-1], small_body[t], bodyBot[t] >= bodyTop[t-1] - body_gap_tol; mirror for down",
+   "entry": "No trade on bare star; arm morning/evening star",
+   "stop": "Can tighten trailing stops on open positions",
+   "exit": "",
+   "avoid": "",
+   "quote": "Use it to arm a morning/evening star or to tighten trailing stops on open positions.",
+   "id": "books-nison-candlesticks-ch05-stars-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Morning star (codable draft)",
+   "timeframe": "5m",
+   "context": "downtrend(t-2) (6 bars fall >=1.5 ATR, C<EMA20); black long body t-2; star body <=0.35*body[t-2] near/below C[t-2]; white t closes >= C[t-2]+0.5*body[t-2]; optional vol[t]>vol[t-2], near support",
+   "entry": "Next bar open, or stop-buy above H[t]",
+   "stop": "Below min(L[t-2..t]) - 0.1*ATR",
+   "exit": "Trailing stop (e.g. highest_high - 2*ATR) or opposite candle signal; flat by close",
+   "avoid": "Against a major downtrend (cover shorts, don't buy)",
+   "quote": "Entry: next bar open, or stop-buy above `H[t]`. Stop: below `min(L[t-2..t]) - 0.1*ATR`. Exit: trailing stop (e.g. chandelier `highest_high - 2*ATR`) or opposite candle signal; flat by close.",
+   "id": "books-nison-candlesticks-ch05-stars-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Morning/evening star strength factors",
+   "timeframe": "any",
+   "context": "Gaps around star, deep candle-3 penetration, light volume candle 1 and heavy candle 3",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "(3) light volume on candle 1 and heavy volume on candle 3 (p. 63-64).",
+   "id": "books-nison-candlesticks-ch05-stars-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Morning star against major downtrend",
+   "timeframe": "any",
+   "context": "Major downtrend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying on it; use only to cover shorts",
+   "quote": "Exhibit 7.9 warns that against a major downtrend a morning star is a reason to cover shorts, not to buy (p. 124-125).",
+   "id": "books-nison-candlesticks-ch05-stars-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Evening star (codable draft)",
+   "timeframe": "5m",
+   "context": "uptrend(t-2); white long body t-2; small star with bodyBot[t-1] >= C[t-2]-body_gap_tol; black t closes <= C[t-2]-0.5*body[t-2]; optional within 0.25*ATR of resistance",
+   "entry": "Next open or stop-sell below L[t]",
+   "stop": "Above max(H[t-2..t]) + 0.1*ATR",
+   "exit": "Trailing exit",
+   "avoid": "",
+   "quote": "Entry: next open or stop-sell below `L[t]`. Stop: above `max(H[t-2..t]) + 0.1*ATR`. Trailing exit.",
+   "id": "books-nison-candlesticks-ch05-stars-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Morning doji star",
+   "timeframe": "5m",
+   "context": "As morning star but t-1 is doji (body<=0.1*range) with range>=0.3*ATR",
+   "entry": "As morning star; wait confirmation",
+   "stop": "Below min(L[t-2..t])",
+   "exit": "",
+   "avoid": "Invalidate if bar t is black and opens/closes below doji body",
+   "quote": "Invalidate if bar `t` is black and opens/closes below `bodyBot[t-1]`. Stop below `min(L[t-2..t])`.",
+   "id": "books-nison-candlesticks-ch05-stars-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Evening doji star",
+   "timeframe": "5m",
+   "context": "Mirror of morning doji star in uptrend",
+   "entry": "After confirming bar",
+   "stop": "Above max(H[t-2..t])",
+   "exit": "",
+   "avoid": "Discard if bar t white with O[t] > doji bodyTop",
+   "quote": "Negation rule: if bar `t` is white with `O[t] > bodyTop[t-1]`, discard. Stop above `max(H[t-2..t])`.",
+   "id": "books-nison-candlesticks-ch05-stars-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Abandoned baby rare intraday",
+   "timeframe": "5m",
+   "context": "Only realistic via overnight gap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Standalone strategy on it",
+   "quote": "Treat as a rare high-conviction case of the doji star rule; do not build a standalone strategy on it.",
+   "id": "books-nison-candlesticks-ch05-stars-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Shooting star (codable draft)",
+   "timeframe": "5m",
+   "context": "uptrend or new 12-bar high; upper shadow >=2x body; lower <=0.25*range; body<=0.35*range; range>=0.8*ATR; H within 0.2*ATR of resistance",
+   "entry": "Stop-sell below L[t] on next bar; cancel after 2 bars",
+   "stop": "H[t] + 0.05*ATR",
+   "exit": "Trailing exit",
+   "avoid": "Mid-range (just a spinning top)",
+   "quote": "Entry: stop-sell below `L[t]` on the next bar (acts as confirmation); cancel after 2 bars. Stop: `H[t] + 0.05*ATR`. Trailing exit.",
+   "id": "books-nison-candlesticks-ch05-stars-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Shooting star usually minor",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Usually not a major reversal signal\" like the evening star",
+   "id": "books-nison-candlesticks-ch05-stars-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Inverted hammer with confirmation",
+   "timeframe": "5m",
+   "context": "downtrend(t-1); shooting-star shape at t-1; bar t white with C[t] > bodyTop[t-1]+0.1*ATR (first bar of day: O[t] > bodyTop[t-1])",
+   "entry": "At C[t] or stop-buy above H[t-1]",
+   "stop": "Below min(L[t-1], L[t])",
+   "exit": "Trailing exit",
+   "avoid": "Without confirmation",
+   "quote": "Entry: at `C[t]` or stop-buy above `H[t-1]`. Stop: below `min(L[t-1], L[t])`. Trailing exit.",
+   "id": "books-nison-candlesticks-ch05-stars-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sizing and session timing for drafts",
+   "timeframe": "5m",
+   "context": "All codable drafts",
+   "entry": "No new entries after 15:30 ET",
+   "stop": "|entry-stop| >= 0.25*ATR",
+   "exit": "Flat by 15:55 ET",
+   "avoid": "",
+   "quote": "Risk: `shares = floor(100 / |entry - stop|)`, with `|entry - stop| >= 0.25*ATR` enforced. No new entries after 15:30 ET; flat by 15:55 ET.",
+   "id": "books-nison-candlesticks-ch05-stars-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: morning/evening star at a level (untested)",
+   "timeframe": "5m",
+   "context": "Within 0.25*ATR of prior day low, OR low, or VWAP-2SD; penetration>=0.5, vol[t]>vol[t-2]",
+   "entry": "Per star rules",
+   "stop": "Beyond pattern extreme",
+   "exit": "Trail at 2 ATR",
+   "avoid": "",
+   "quote": "take morning stars only within `0.25*ATR` of the prior day's low, the opening-range low or VWAP minus 2 standard deviations (mirror for evening stars at highs).",
+   "id": "books-nison-candlesticks-ch05-stars-18",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: shooting-star failure at tested high (untested)",
+   "timeframe": "5m",
+   "context": "2nd+ test of session high (within 0.15*ATR)",
+   "entry": "Break of shooting star low, short",
+   "stop": "Above the shadow",
+   "exit": "",
+   "avoid": "",
+   "quote": "On the 2nd+ test, a shooting star followed by a break of its low triggers a short; stop above the shadow.",
+   "id": "books-nison-candlesticks-ch05-stars-19",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: doji-star confirmation vs negation (untested)",
+   "timeframe": "5m",
+   "context": "Doji star in a trend",
+   "entry": "Reversal if t+1 closes past candle 1 midpoint; with-trend if t+1 continues past doji body",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "enter only if bar `t+1` closes past the midpoint of candle 1 in the reversal direction; if bar `t+1` instead continues the old trend past the doji body, enter **with** the trend",
+   "id": "books-nison-candlesticks-ch05-stars-20",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: opening-gap star (untested)",
+   "timeframe": "5m",
+   "context": "Prior session ended in long-candle trend; first bar small body/doji gapped beyond prior close",
+   "entry": "Break of first bar's range in reversal direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "if the prior session ended in a long candle trend and the first 5-minute bar is a small body/doji gapped beyond the prior close, trade the break of that bar's range in the reversal direction.",
+   "id": "books-nison-candlesticks-ch05-stars-21",
+   "source": "knowledge-base/books/nison-candlesticks/ch05-stars.md",
+   "instruments": [
+    "UNG",
+    "XLE"
+   ]
+  }
+ ]
+}

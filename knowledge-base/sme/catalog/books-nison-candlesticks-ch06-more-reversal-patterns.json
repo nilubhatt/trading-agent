@@ -1,0 +1,350 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+ "hash": "cd944a00ee609698",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:04:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; all strategy ideas are untested proposals. All pattern diagrams are missing, so mat hold, three mountains/rivers, dumpling/fry pan, towers and unique three river bottom shapes are uncertain (unique three river caption conflicts with the text). Nison gives no stops or exits for harami cross, three black crows, counterattack, towers or dumpling tops. The numeric thresholds in the 'codable' drafts are the note-writers' own, not Nison's. 'Unusually long', 'small', 'nearby', 'sharply' and 'high price area' stay subjective. Profit targets are not specified anywhere.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Relative strength of chapter 6 patterns",
+   "timeframe": "any",
+   "context": "Harami, tweezers, belt holds, upside-gap two crows and counterattack lines are usually weaker than engulfing, stars or piercing/dark-cloud patterns",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Three black crows, three mountains/rivers, dumpling tops, fry-pan bottoms and towers are presented as",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversal often means sideways",
+   "timeframe": "any",
+   "context": "A 'reversal' signal often means the trend stops and goes sideways, not that it turns the other way",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not read a harami as a call for a move the other way",
+   "quote": "The harami in particular tends to lead to a lull or congestion band",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Real bodies over shadows",
+   "timeframe": "any",
+   "context": "Real bodies matter more than shadows when judging patterns",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "(harami judged on bodies; Exhibit 6.6)",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak signals need confluence",
+   "timeframe": "any",
+   "context": "Tweezers and similar weak signals count only with another candle signal or at the end of an extended move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Standalone tweezers",
+   "quote": "Weak two-candle signals such as tweezers become useful only when",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Harami as exit signal",
+   "timeframe": "5-minute (Nison example: 30-minute)",
+   "context": "Long mother body, then a baby body inside it (default baby body <= 0.35x mother), after a trend in the mother's direction",
+   "entry": "",
+   "stop": "For longs, move the trailing stop to the baby bar's low",
+   "exit": "Close or tighten positions in the prior trend direction",
+   "avoid": "",
+   "quote": "use it to exit positions in the prior trend; intraday traders could have used a 30-minute bond harami to",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Harami breakout (harami-3 rule)",
+   "timeframe": "5-minute",
+   "context": "Harami after a rally with no clear trend; wait for the indecision to resolve",
+   "entry": "After a bearish harami: long only on a close above the max high of the two bars. After a bullish harami: short only on a close below the min low",
+   "stop": "Other side of the mother candle",
+   "exit": "Not specified",
+   "avoid": "Entering before the close beyond the harami",
+   "quote": "after a bearish harami, go long only on a close above `max(H[t-1], H[t])`; after a bullish harami, short only on a close below `min(L[t-1], L[t])`. Stop on the other side of the mother candle.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bearish harami cross",
+   "timeframe": "5-minute",
+   "context": "Very long white candle, then a doji inside its body (doji range >= 0.2*ATR). Most effective at tops; described as a major reversal",
+   "entry": "Short on a break below the doji's low within 3 bars",
+   "stop": "Above the higher high of the two bars + 0.05*ATR",
+   "exit": "Not specified; open longs exit or tighten",
+   "avoid": "",
+   "quote": "For the bearish case: short on a break below `L[t]` within 3 bars; stop above `max(H[t-1], H[t]) + 0.05*ATR`.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tweezers top with a second signal",
+   "timeframe": "5-minute",
+   "context": "Highs within 0.05*ATR of each other, 1-3 bars apart, after an uptrend, plus a bearish pattern at bar t (harami, shooting star, engulfing, dark cloud)",
+   "entry": "Break below the low of bar t",
+   "stop": "Above the higher tweezer high + 0.05*ATR (no close above the tweezers top)",
+   "exit": "Not specified",
+   "avoid": "Standalone tweezers; tolerance must scale with price",
+   "quote": "Entry: break below `L[t]`. Stop: `max(H[t-k], H[t]) + 0.05*ATR` (his \"no close above the tweezers top\").",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Tweezers false positives intraday",
+   "timeframe": "5-minute",
+   "context": "Equal highs are common in quiet 5-minute periods",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tweezers without a trend/extension filter and a second signal",
+   "quote": "On 5-minute bars, exact equal highs are common in quiet periods, so require the trend/extension filter and a second signal; otherwise false positives dominate.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bullish belt hold",
+   "timeframe": "5-minute",
+   "context": "White bar, body >= 1.2*ATR, opens at its low, near the 2-hour low or after a downtrend; no other bullish belt hold in the last 24 bars. First bar of the day is the most natural candidate",
+   "entry": "Next bar open or a limit at 50% of the body",
+   "stop": "5-minute close below the belt hold's low (bearish mirror: close above its high)",
+   "exit": "Trailing exit",
+   "avoid": "Small or poorly located belt holds; they are very common in trends",
+   "quote": "Stop: close (on a 5-minute closing basis) below `L[t]`, per Nison.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Upside-gap two crows",
+   "timeframe": "5-minute, mainly opening bars",
+   "context": "Uptrend, long white bar, black bar gapping above it, then a second black bar engulfing the first crow. Rare; very low frequency intraday",
+   "entry": "Break below the third bar's low on the next bar",
+   "stop": "Close above the third bar's high",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Entry: break below `L[t]` on bar `t+1` (his 4th-session test). Stop: close above `H[t]`.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Mat-hold (intraday version)",
+   "timeframe": "5-minute",
+   "context": "Long white bar, then 2-4 small bars with lower highs staying above its lower body + 30% of the body (notes' own assumption)",
+   "entry": "White bar closing above the max high of the pullback bars",
+   "stop": "Below the pullback low",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "trigger when a white bar closes above `max(H)` of the pullback bars. Stop below the pullback low.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Three black crows",
+   "timeframe": "5-minute",
+   "context": "Three black bars with lower closes, each closing near its low, each opening within the prior body, body >= 0.5*ATR, after an uptrend or a new session high within 6 bars",
+   "entry": "Next open, or a 1-bar bounce failing below the middle crow's close",
+   "stop": "Above the middle crow's high or the max high of the three",
+   "exit": "Trailing exit",
+   "avoid": "Total drop > 3*ATR (too late)",
+   "quote": "Over-extension guard (ours): skip if total drop `C[t-3] - C[t] > 3*ATR` (entry too late).",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening counterattack / gap reclaim",
+   "timeframe": "Daily candle + 5-minute intraday",
+   "context": "Prior day a long candle (>= 1.0 daily ATR); today gaps >= 0.3 daily ATR in the same direction, then price recovers to the prior close",
+   "entry": "On the reclaim of the prior close (within the first 60 minutes, per strategy idea)",
+   "stop": "Beyond the day's extreme so far",
+   "exit": "Trail",
+   "avoid": "Between consecutive intraday bars; only valid at the open",
+   "quote": "Entry on the reclaim of `prev_close`; stop below the day's low so far; trail. This is essentially a gap-fill reversal setup.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Three mountain / three Buddha top",
+   "timeframe": "5- or 15-minute pivots, session or last 2 days",
+   "context": "Three pivot highs (k=3), equal tests within 0.3*ATR or three pushes; a bearish candle signal at the third peak",
+   "entry": "Close below the lowest trough between peaks (neckline)",
+   "stop": "Above the third peak + 0.1*ATR",
+   "exit": "Trailing exit",
+   "avoid": "",
+   "quote": "Entry: close below the lowest trough between the peaks (neckline). Stop: above `P3 + 0.1*ATR`. Trailing exit.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Three river bottom",
+   "timeframe": "5-minute pivots",
+   "context": "Three tests of a low, ideally with bullish candles at each trough",
+   "entry": "White bar closing above the highs between the three lows",
+   "stop": "Below the lowest trough (or the third trough for tighter risk)",
+   "exit": "Not specified; breakout level later used as a pullback-buy zone",
+   "avoid": "",
+   "quote": "buy on that white close above the trough peaks; the breakout level later acted as support",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Dumpling top / fry pan bottom",
+   "timeframe": "5-minute, 12-24 bar window",
+   "context": "Rounding of small bodies (median body <= 0.35*ATR), quadratic fit R2 >= 0.6",
+   "entry": "A bar breaking the rounding's range with body >= 1.0*ATR and a near-gap, or the next day's opening gap",
+   "stop": "Beyond the rounding extreme",
+   "exit": "Trailing exit",
+   "avoid": "",
+   "quote": "a bar that breaks the rounding's range with `body >= 1.0*ATR` and a near-gap",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tower bottom",
+   "timeframe": "5-minute",
+   "context": "Black bar(s) with body >= 1.2*ATR, then a 2-8 bar lull of small bodies near the low",
+   "entry": "White bar with body >= 1.2*ATR closing above the lull's high; enter on that close or next open",
+   "stop": "Below the lull's low",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "then a white bar with `body >= 1.2*ATR` closing above the lull's high. Entry on that close or next open; stop below the lull's low.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-18",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Unique three river bottom not coded",
+   "timeframe": "any",
+   "context": "Definition incomplete and pattern very rare",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade it until another source fixes the shape",
+   "quote": "definition too thin without the diagram, and it is very rare",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-19",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Position sizing convention",
+   "timeframe": "5-minute",
+   "context": "Risk $100 per trade",
+   "entry": "",
+   "stop": "Minimum stop distance 0.25*ATR",
+   "exit": "Flat by 15:55 ET",
+   "avoid": "",
+   "quote": "Risk sized to $100: `shares = floor(100/|entry-stop|)`, minimum stop distance `0.25*ATR`. Flat by 15:55 ET.",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-20",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Harami trailing-stop tightener (untested idea)",
+   "timeframe": "5-minute",
+   "context": "Open trend trade with >= 1.5 ATR favourable move; harami forms against it",
+   "entry": "",
+   "stop": "Move to the baby candle's far extreme",
+   "exit": "Compare against a fixed 2-ATR trail",
+   "avoid": "",
+   "quote": "Backtest exit-only versus a fixed 2-ATR trail on SPY/QQQ/IWM",
+   "id": "books-nison-candlesticks-ch06-more-reversal-patterns-21",
+   "source": "knowledge-base/books/nison-candlesticks/ch06-more-reversal-patterns.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

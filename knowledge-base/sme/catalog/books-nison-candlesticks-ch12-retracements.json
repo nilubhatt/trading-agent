@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+ "hash": "1fb68e7be7d44f08",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:06:54+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nison gives no entry, stop or exit rules; all such parameters (ATR multiples, zones, n_wait=3, swing_k) are the note-writer's proposed adaptations, untested. No test results or win rates are reported. Charts came through only as fragments, so bar shapes could not be checked. The source does not say when 38% vs 62% applies, how near counts as 'near', or how to pick minor vs major swings. Near-miss patterns are accepted subjectively. Strategy ideas (confluence score, near-miss study, swing escalation) are untested proposals.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Common retracement levels",
+   "timeframe": "any",
+   "context": "After a leg, markets usually give back part before trend resumes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The levels most traders watch are **38%, 50% and 62%** of the prior leg.",
+   "id": "books-nison-candlesticks-ch12-retracements-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Level says where, candle says whether",
+   "timeframe": "any",
+   "context": "Compute retracement of last swing",
+   "entry": "Act only after a candle reversal signal at or near the level",
+   "stop": "",
+   "exit": "",
+   "avoid": "Acting on the level alone",
+   "quote": "compute the retracement level of the last swing, then **wait for a candle reversal signal at or near that level** before acting.",
+   "id": "books-nison-candlesticks-ch12-retracements-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "'Near' is loose in examples",
+   "timeframe": "daily/weekly",
+   "context": "Gold topped within $5 of $464 (~1%); crude within 10 ticks of 50%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Near\" is loose in his examples. Gold topped within $5 of a $464 level (~1%). Crude topped within 10 ticks of a 50% bounce.",
+   "id": "books-nison-candlesticks-ch12-retracements-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "50% retracement resistance + bearish candle",
+   "timeframe": "5-min (adapted from Nison daily/weekly)",
+   "context": "Downtrend; rally retraces to L50 = B + 0.5×(A−B) of last decline A→B; zigzag swing_k = 1.5×ATR(14)",
+   "entry": "Bar high enters zone L50 ± 0.25×ATR and bearish engulfing (body-based), dark-cloud, shooting star or harami after long white bar closes within 3 bars; short at signal close or next open. Hanging man only with lower next close",
+   "stop": "max(pattern high, zone top) + 0.1×ATR; shares = floor(100/(stop−entry))",
+   "exit": "First target swing low B, then trail highest high of last 3 bars or 1.0×ATR; flat 15:55 ET",
+   "avoid": "Hanging man without weaker following bar; Nison gives no entry/stop/exit himself",
+   "quote": "In a downtrend, measure the last decline from swing high A to swing low B. Resistance is B + 0.5 × (A − B). When a rally reaches that area, look for a bearish candle indicator to confirm the resistance.",
+   "id": "books-nison-candlesticks-ch12-retracements-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "50% retracement support + bullish candle",
+   "timeframe": "5-min (adapted from Nison daily)",
+   "context": "Pullback after rally A→B to L50 = A + 0.5×(B − A); market still in overall uptrend",
+   "entry": "Hammer (lower shadow ≥2×body, upper ≤0.25×range), bullish engulfing, piercing or bullish harami in zone ± 0.25×ATR; low may pierce level if close back above",
+   "stop": "min(pattern low, zone bottom) − 0.1×ATR",
+   "exit": "Target prior swing high B; early exit on hanging man with lower next close or bearish engulfing, or trail",
+   "avoid": "",
+   "quote": "After a rally from low A to high B, support is A + 0.5 × (B − A), and you look for a bullish candle signal there.",
+   "id": "books-nison-candlesticks-ch12-retracements-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Crude hammer below 50% example",
+   "timeframe": "daily",
+   "context": "Oct 1990 crude",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a daily hammer formed with its low at $28.30, below the $29.05 level, and the market then rallied more than $5 (p. 214).",
+   "id": "books-nison-candlesticks-ch12-retracements-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fibonacci level + change of polarity + harami",
+   "timeframe": "5-min (adapted from Nison daily)",
+   "context": "L38/L50/L62 within 0.2×ATR of prior-session pivot, opening-range high/low or flipped intraday swing",
+   "entry": "Harami (prior body ≥1.2×ATR or ≥1.5× 20-bar avg body; current body inside and ≤0.5× prior) at confluence; enter on next bar close if it holds above harami low",
+   "stop": "Below min(harami low, L62) − 0.1×ATR",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "a 61.8% retracement of rally A-B fell at $5.97. That was also old resistance from Jan-Feb at $5.95, which had now become support. On the pullback, two sessions formed a **harami** right at that level",
+   "id": "books-nison-candlesticks-ch12-retracements-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Escalate to larger swing's 50%",
+   "timeframe": "5-min (adapted)",
+   "context": "Price decisively broke major resistance or built a base",
+   "entry": "Watch major-swing L50 (swing_k = 4×ATR or session high/low) for bearish/bullish candle",
+   "stop": "",
+   "exit": "",
+   "avoid": "Minor-swing levels once price closes beyond minor L50 by >0.5×ATR and broke prior session high/low or trendline",
+   "quote": "If price has already decisively broken a major resistance or built a base (e.g. broke a two-year trendline and made a double bottom), don't expect the small swing's 50% to hold. Instead use the 50% of the entire larger move",
+   "id": "books-nison-candlesticks-ch12-retracements-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Same signal on two timeframes at retracement",
+   "timeframe": "5-min + 30-min",
+   "context": "At retracement zone",
+   "entry": "5-min hammer whose bar completes a 30-min hammer (or 30-min lower shadow ≥2×body); alt: 5-min hammer within first 30-min bar",
+   "stop": "Below the 30-min low",
+   "exit": "5-min hanging man confirmed by lower close, or trail",
+   "avoid": "Observation only, no sample size",
+   "quote": "At crude's 50% retracement, the daily candle was a hammer *and* the first hourly bar of that day was also a hammer. He calls this rare and significant.",
+   "id": "books-nison-candlesticks-ch12-retracements-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Polarity confluence adds weight",
+   "timeframe": "any",
+   "context": "Retracement coincides with old support/resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Retracement levels coinciding with old support/resistance (change of polarity) add weight (soybeans, p. 214).",
+   "id": "books-nison-candlesticks-ch12-retracements-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch12-retracements.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

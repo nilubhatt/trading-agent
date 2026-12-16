@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+ "hash": "3e54b7fcad63c711",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:05:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nison gives no entry, stop or exit rules in this chapter. All numeric thresholds, stops and intraday adaptations are the note-writer's drafts, not Nison's. The exhibit charts (9.1-9.3) are missing, so the numbered examples can't be verified. The source examples are daily futures charts (wheat, crude, bonds), not ETFs or intraday bars. No backtest or test results are reported. 'Lack of upside movement', 'well into' the body, and partially filled windows are all left vague. Pattern definitions are in Ch. 4-7 and confluence scoring is in Ch. 10, neither of which is included.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Candle interpretation is subjective",
+   "timeframe": "any",
+   "context": "Pattern thresholds are judgment calls. Example: a hammer-like line with a lower shadow only 1.5x the body is ignored by purists, acted on by others, or waited on for one more session.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "no concrete rules, just general guidelines",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Judge signals by the next session; patterns stack",
+   "timeframe": "daily (source charts)",
+   "context": "A signal is confirmed or not by the following session. Patterns often overlap, e.g. a hanging man that is also part of a tweezers top and a bearish engulfing.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "patterns often stack (a hanging man that is also part of a tweezers top and bearish engulfing)",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Confirmed inverted hammer (bullish reversal)",
+   "timeframe": "daily per Nison; notes' draft uses 5-min",
+   "context": "After a decline (draft: close[t] < EMA20 and a drop >= 2 ATR over 12 bars). Bar t: upper shadow >= 2x body, lower shadow <= 0.1x range, body <= 0.35x range. Stronger as part of a morning star or tweezers bottom.",
+   "entry": "Bar t+1 opens >= close[t] and closes white (strict version: close[t+1] > high[t]); go long at the t+2 open. Draft rule, not Nison's.",
+   "stop": "min(low[t], low[t+1]) - buffer (draft)",
+   "exit": "Not given",
+   "avoid": "Weaker if the rally runs into an open window's resistance (the 9.2 #17 rally failed there).",
+   "quote": "confirmed the next session by a higher opening and white candlestick",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Confirmation-gated hanging man short",
+   "timeframe": "daily per Nison; notes' draft uses 5-min",
+   "context": "After a rally or near the session high. Bar t: lower shadow >= 2x body, upper shadow <= 0.1x range, body <= 0.35x range, range >= 0.8 ATR. Stronger with a tweezers top, bearish engulfing or stalled pattern, or after a doji.",
+   "entry": "Short on confirmation: bar t+1 closes below close[t] and makes no new high (draft reading of 'lack of upside movement').",
+   "stop": "high[t] + buffer",
+   "exit": "Trailing exit (draft)",
+   "avoid": "Void if the next bar opens above the hanging man's high (gap up).",
+   "quote": "It is **not** confirmed if the next session gaps higher on the open (9.1 #12, p. 167).",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Doji then hanging man is bearish",
+   "timeframe": "daily",
+   "context": "Nison's reading of 9.3 #4-5.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A doji followed by a hanging man is \"not a healthy combination\" (9.3 #4-5)",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bearish engulfing without a new high",
+   "timeframe": "daily per Nison; draft intraday",
+   "context": "Often follows a harami (indecision). Bar t-1 white. Bar t black, with open >= close[t-1] and close <= open[t-1]. No new high is required.",
+   "entry": "Not given by Nison (short implied by the draft)",
+   "stop": "max(high[t-1], high[t]) + buffer (draft)",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "a black candle engulfs the prior real body, even though the black day made no new high",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candles can flag reversals Western bar charts miss",
+   "timeframe": "daily",
+   "context": "A bearish engulfing pattern with no new high is not a Western 'reversal day'.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candles can flag a reversal that Western bar analysis misses.",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Piercing pattern variant (opens below prior close)",
+   "timeframe": "daily per Nison; draft 5-min",
+   "context": "After a decline. Bar t-1 black with body >= 0.6x range. Stronger on a successful retest of a prior low, or when the white day is a belt-hold.",
+   "entry": "Bar t: open <= close[t-1], close above the midpoint of bar t-1's body, close < open[t-1]. Long implied by the draft.",
+   "stop": "min(low[t-1], low[t]) - buffer (draft)",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "His variant (9.1 #11, p. 167) opens only below the prior *close*, then rallies well into the black body.",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Windows (gaps) act as later support/resistance",
+   "timeframe": "daily per Nison; intraday draft",
+   "context": "A down-gap window is later resistance; a candle top at the window strengthens it. Once price pushes through, the resistance is overcome.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A later rally failed at an open window (9.2 #17).",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening-gap window fade (strategy idea, untested)",
+   "timeframe": "5-min intraday",
+   "context": "Gap-down day where first-bar high < prior-day low. Resistance zone = [first-bar high, prior-day low]. Mirror for gap-ups.",
+   "entry": "Price rallies into the zone and prints a bearish 1-2 bar pattern (shooting star, bearish engulfing, tweezers top within 0.05 ATR); go short.",
+   "stop": "Close above the prior-day low plus a buffer",
+   "exit": "Target or trail toward a retest of the session low",
+   "avoid": "A close above the zone invalidates it (window filled). Partially filled windows are unresolved.",
+   "quote": "On a gap-down day, when price rallies into the gap zone (prior day low to today's first-bar high) and prints a bearish 1-2 bar candle pattern",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stacked signals and retests are strongest",
+   "timeframe": "daily",
+   "context": "Examples: a harami then a hammer ('added proof'); a morning star that retests the prior week's lows; a three Buddha top. Imperfect variants are accepted by judgment.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the strongest readings combine signals",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Proposed threshold sensitivity study (not yet run)",
+   "timeframe": "5-min and 15-min",
+   "context": "Sweep shadow_mult over {1.5, 2, 3} and doji_frac over {0.05, 0.1, 0.15} for hammer, hanging man and inverted hammer, per ETF. Compare forward returns with and without next-bar confirmation. No results reported.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "sweep `shadow_mult` in {1.5, 2, 3} and `doji_frac` in {0.05, 0.1, 0.15} on 5- and 15-minute bars per ETF",
+   "id": "books-nison-candlesticks-ch09-putting-it-together-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch09-putting-it-together.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+ "hash": "719dfe1035199272",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:10:42+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Glossary gives shape definitions only: no entry timing, stops, exits, targets or test results for any pattern (stops deferred to Ch. 11/Ch. 20 notes). Numeric thresholds in section E and the notation are the knowledge base's own draft parameters, not Nison's, and untested. Visual drawings lost in extraction. Many patterns (rounding tops, tower, three Buddha, tri-star) lack quantitative definitions. Nothing instrument-specific.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Ideal patterns are rare; glossary needs judgment",
+   "timeframe": "any",
+   "context": "Applies to all candle patterns listed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating textbook shape rules as mechanical certainties",
+   "quote": "Nison warns that ideal patterns rarely occur and that the glossary is a guidepost needing judgment (p. 289).",
+   "id": "books-nison-candlesticks-glossary-01",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Long / small body draft defaults",
+   "timeframe": "5-min (code defaults)",
+   "context": "Long body: >= 1.0 x ATR(14) or >= 1.5 x 20-bar average body. Small body: <= 0.3 x range or <= 0.5 x average body",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "For code, a draft default is body ≥ 1.0 × ATR(14), or ≥ 1.5 × the 20-bar average body. \"Small\" means body ≤ 0.3 × range, or ≤ 0.5 × the average body.",
+   "id": "books-nison-candlesticks-glossary-02",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend context definition for code",
+   "timeframe": "5-min",
+   "context": "Uptrend: close > EMA(20), EMA(20) rising over 5 bars, bar within 3 bars of a 20-bar high; downtrend mirror. Reversal patterns require an existing trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reading reversal patterns with no prior trend",
+   "quote": "Trend context: up if `close > EMA(20)` and EMA(20) is rising over 5 bars, and the bar is within 3 bars of a 20-bar high. Down is the mirror.",
+   "id": "books-nison-candlesticks-glossary-03",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hammer (bullish reversal)",
+   "timeframe": "any (5-min defaults given)",
+   "context": "After a decline",
+   "entry": "Small body in top 1/3 of range, lower shadow >= 2x body, upper shadow <= 0.25 x range; entry timing not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Same shape after a rally is a hanging man",
+   "quote": "After a decline: small body (either colour) at top of range, lower shadow ≥ 2× body, little/no upper shadow",
+   "id": "books-nison-candlesticks-glossary-04",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hanging man (bearish reversal)",
+   "timeframe": "any",
+   "context": "After a rally",
+   "entry": "Hammer shape, lower shadow 2-3x body; act only after bearish confirmation next bar (lower close or weaker open)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Acting without next-session confirmation",
+   "quote": "Same shape as hammer but after a rally. Lower shadow 2-3× body. Needs bearish confirmation next session (lower close or weaker open)",
+   "id": "books-nison-candlesticks-glossary-05",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Shooting star / inverted hammer",
+   "timeframe": "any",
+   "context": "Shooting star after a rally (bearish); inverted hammer after a decline (bullish)",
+   "entry": "Small body near low, upper shadow >= 2x body, lower shadow <= 0.25 x range; inverted hammer needs next bar W with higher close or open",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Inverted hammer without confirmation",
+   "quote": "Shooting-star shape after a decline. Needs confirmation next session (W with a higher close or higher open)",
+   "id": "books-nison-candlesticks-glossary-06",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Engulfing (5-min adaptation)",
+   "timeframe": "5-min",
+   "context": "Bullish in downtrend, bearish in uptrend",
+   "entry": "Current body covers prior body, opposite colours, current body >= 1.2 x prior body; tolerance 0.02 x ATR; gap requirement relaxed",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "with opposite colours and the current body ≥ 1.2 × the prior body. The open-beyond-prior-close condition is relaxed because 5-min bars rarely gap. Tolerance: 0.02 × ATR.",
+   "id": "books-nison-candlesticks-glossary-07",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Piercing / dark-cloud cover (5-min)",
+   "timeframe": "5-min",
+   "context": "Piercing in downtrend after long B; dark cloud in uptrend after long W",
+   "entry": "Open <= prior close (piercing) or >= prior close (dark cloud); close beyond prior body midpoint but not beyond prior open",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "The current bar's open is ≤ the prior close (≥ for dark cloud), a relaxation of Nison's \"beyond the prior low/high\". The close is beyond the prior body midpoint but not beyond the prior open.",
+   "id": "books-nison-candlesticks-glossary-08",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Morning / evening star (5-min)",
+   "timeframe": "5-min",
+   "context": "Morning star after long B; evening star after long W",
+   "entry": "Small-body star lying entirely beyond prior body's close; third bar closes beyond first body's midpoint. Doji-star version is stronger",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "define the star as a small body whose body lies entirely beyond the prior body's close (above for an evening star, below for a morning star). The third bar closes beyond the first body's midpoint.",
+   "id": "books-nison-candlesticks-glossary-09",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Harami / harami cross",
+   "timeframe": "any",
+   "context": "Prior body long; signals trend pause; cross is important reversal after tall W (top) or tall B (bottom)",
+   "entry": "Current body inside prior body and <= 0.5 x prior body; cross if current bar is doji",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Harami: prior body long; current body inside the prior body and ≤ 0.5 × prior body. Harami cross when the current bar is a doji.",
+   "id": "books-nison-candlesticks-glossary-10",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Doji definition and top warning",
+   "timeframe": "any",
+   "context": "Doji body <= 0.1 x range (test 0.05-0.15); doji after long W is a top warning",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Open = close, or nearly. One of the most important single lines. A doji after a long W is a top warning",
+   "id": "books-nison-candlesticks-glossary-11",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Window (gap) continuation",
+   "timeframe": "5-min (mostly at session open)",
+   "context": "Up window: low > prior high; down: high < prior low; opening gap vs prior close also counts",
+   "entry": "Expect pullback to the window; it acts as support (up) or resistance (down)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Expect a pullback to the window, which then acts as support (up-window) or resistance (down-window). \"The market goes to the window\"",
+   "id": "books-nison-candlesticks-glossary-12",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exhaustion after three gaps / 8-10 new records",
+   "timeframe": "any",
+   "context": "After 3 windows, or ~8-10 higher highs (lower lows) without meaningful correction",
+   "entry": "Act on the next opposing candle signal",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "After about 8-10 higher highs (lower lows) without a meaningful correction, the move is likely done. Act on the next opposing candle signal",
+   "id": "books-nison-candlesticks-glossary-13",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High/low-price gapping play",
+   "timeframe": "any",
+   "context": "After a sharp advance (decline), small bodies consolidate near highs (lows)",
+   "entry": "Buy a gap above the consolidation; sell a gap below",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "After a sharp advance, small bodies consolidate near the highs. A gap above the consolidation = buy",
+   "id": "books-nison-candlesticks-glossary-14",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rising / falling three methods",
+   "timeframe": "any",
+   "context": "Continuation",
+   "entry": "Tall W, three small bodies within its range, then strong W closing at new high (falling: mirror with B at new low)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Tall W; three small (usually B) bodies within its range; a strong W closing at a new high",
+   "id": "books-nison-candlesticks-glossary-15",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "On-neck / in-neck lines",
+   "timeframe": "any",
+   "context": "Downtrend; after a B, small W closes near B's low (on-neck) or slightly into B body (in-neck)",
+   "entry": "Bearish: decline resumes when the W's low breaks",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "In a downtrend, after a B, a small W closes near the B's **low**. Decline resumes when the W's low breaks",
+   "id": "books-nison-candlesticks-glossary-16",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Advance block / stalled pattern warnings",
+   "timeframe": "any",
+   "context": "Three white soldiers where the last two weaken = bearish warning; soldiers best after stable prices at a low area",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating weakening soldiers as bullish",
+   "quote": "Three white soldiers where the last two weaken (smaller bodies and/or tall upper shadows)",
+   "id": "books-nison-candlesticks-glossary-17",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Change of polarity",
+   "timeframe": "any",
+   "context": "Old support becomes resistance and vice versa",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "old support becomes resistance and vice versa (Ch. 11, p. 201).",
+   "id": "books-nison-candlesticks-glossary-18",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Spring / upthrust",
+   "timeframe": "any",
+   "context": "Horizontal range",
+   "entry": "Spring: break below support that springs back above (bullish). Upthrust: break above resistance that fails back below (bearish)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "a break below a horizontal range's support that springs back above it (bullish). **Upthrust:** a break above resistance that fails back below it (bearish)",
+   "id": "books-nison-candlesticks-glossary-19",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Time filter for breaks",
+   "timeframe": "any",
+   "context": "Break confirmation",
+   "entry": "Price must hold beyond level for a set time (e.g. two closes)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "price must hold beyond a level for a set time (e.g. two closes) before the break counts.",
+   "id": "books-nison-candlesticks-glossary-20",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trend change, not necessarily reversal",
+   "timeframe": "any",
+   "context": "Reversal patterns indicate prior trend should change; price may go sideways",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a full reversal",
+   "quote": "The prior trend should change, but price need not reverse, and may go sideways.",
+   "id": "books-nison-candlesticks-glossary-21",
+   "source": "knowledge-base/books/nison-candlesticks/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

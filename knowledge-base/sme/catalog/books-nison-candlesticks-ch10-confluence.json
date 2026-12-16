@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+ "hash": "85f47a3cad52f98f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:05:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all intraday parameters (0.15 ATR, 6-bar window, score thresholds, trailing exits) are the note-writer's proposals, not Nison's, and are untested. Nison gives no explicit entry/stop/exit in Ch.10; 'same price area' and buffer sizes are vague. Exhibit charts are missing. Pattern definitions are deferred to Ch.4-8 notes. Sugar retracement '32%' is likely 38%. Elliott counts and retracement anchors are discretionary.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Rule of Multiple Techniques",
+   "timeframe": "any",
+   "context": "Several independent technical indicators clustering at the same price area",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the more technical indicators that cluster at the same price area, the better the odds of an accurate forecast",
+   "id": "books-nison-candlesticks-ch10-confluence-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Candles confirming Western signals",
+   "timeframe": "any",
+   "context": "Candle signal landing on a Western level, e.g. bullish belt-hold on long-term support",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candles alone are useful. They become much more significant when they **confirm a Western technical signal** (or vice versa).",
+   "id": "books-nison-candlesticks-ch10-confluence-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Invalidation price for every forecast",
+   "timeframe": "any",
+   "context": "Set the invalidation just beyond the zone; gold example: a close above $433 reverses the bearish view",
+   "entry": "",
+   "stop": "Close beyond the zone edge",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every forecast comes with an **invalidation price** where he admits he is wrong. In the gold example, a close above $433 would have reversed his bearish view (p. 174).",
+   "id": "books-nison-candlesticks-ch10-confluence-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Market is never wrong / trend follower",
+   "timeframe": "any",
+   "context": "Don't impose an opinion; wait for the trend to turn before acting on a view",
+   "entry": "Act only after the trend turns",
+   "stop": "",
+   "exit": "",
+   "avoid": "Predicting trend turns",
+   "quote": "don't impose an opinion; be a trend follower, not a trend predictor; wait for the trend to turn before acting on a view.",
+   "id": "books-nison-candlesticks-ch10-confluence-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Discipline rules",
+   "timeframe": "any",
+   "context": "Nison's p.176 notes",
+   "entry": "",
+   "stop": "Stops always",
+   "exit": "Exit if the market does not behave as expected (if...then)",
+   "avoid": "Trading in the belief that the market is wrong",
+   "quote": "\"if...then\" (stay only if the market behaves as expected, otherwise exit); stops always; intraday technicals matter; pace trades to market conditions; the more indicators the better; never trade believing the market is wrong.",
+   "id": "books-nison-candlesticks-ch10-confluence-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gold 1989 confluence example",
+   "timeframe": "weekly",
+   "context": "4 inputs gave projected resistance at $425-433: 50% retracement $430, double-bottom measured move $425, late-1988 high $433, Elliott limit $425",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "projected resistance at $425-433 while gold was near $380.",
+   "id": "books-nison-candlesticks-ch10-confluence-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sugar 1990 confluence resistance",
+   "timeframe": "daily",
+   "context": "4 inputs at $.1515-.1520: old support, 65-day MA, $.15 psychological level, retracement $.1514; rally high was $.1505. Retracement labeled 32% but math matches 38%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The rally high was $.1505.",
+   "id": "books-nison-candlesticks-ch10-confluence-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Price-level confluence zone (notes' coded version)",
+   "timeframe": "5m",
+   "context": "Level set: PDH/PDL/PDC, 30-min ORH/ORL, pivots k=3 from last 2 sessions, VWAP, 65-period MA, retracements, round numbers, windows, polarity levels. Merge within 0.15*ATR14_5m; score = distinct source types; confluent if score>=2 (test 3)",
+   "entry": "React to zone with candle signal (see candle-at-level idea)",
+   "stop": "5m close beyond zone edge by 0.1*ATR cancels setup",
+   "exit": "",
+   "avoid": "Optionally counter-trend signals vs higher-TF trend (15m EMA50 slope or price vs daily open); use them as exits only",
+   "quote": "Score = number of *distinct source types* in the zone (two pivots count once).",
+   "id": "books-nison-candlesticks-ch10-confluence-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Candlestick confluence = important turning point",
+   "timeframe": "any",
+   "context": "Several candle lines/patterns at the same price area; one candle can carry several roles",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "When several candle lines or patterns cluster at the same price area, that area becomes an important turning point (p. 177).",
+   "id": "books-nison-candlesticks-ch10-confluence-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Confluence zones flip polarity later",
+   "timeframe": "daily",
+   "context": "Copper $1.12 top with 4 bearish signals in 3 sessions later held as support after upside break",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A candle-confluence zone keeps its importance later, often with polarity flipped. Copper's $1.12 top (Exhibit 10.7) later held as support (pp. 181-183).",
+   "id": "books-nison-candlesticks-ch10-confluence-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candlestick confluence cluster short (mirror long)",
+   "timeframe": "5m",
+   "context": "S_bear>=2 (test 3): distinct bearish pattern types completed in last 6 bars with highs within 0.15*ATR of cluster high Z; one bar can count for several types",
+   "entry": "Close below lowest low of cluster bars or below last signal bar's low",
+   "stop": "Z + buffer (cluster high)",
+   "exit": "Trailing exit",
+   "avoid": "Require Ch.8 range filters and at least one non-doji pattern on 5m",
+   "quote": "Signal when `S_bear >= 2` (test 3). Trigger short on a close below the lowest low of the cluster's bars, or below the last signal bar's low. Stop = `Z + buffer` (cluster high).",
+   "id": "books-nison-candlesticks-ch10-confluence-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Candle signal against polarity level is weaker",
+   "timeframe": "any",
+   "context": "Doji after long white candle failed in copper because it sat on converted support",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bearish signals forming on just-converted support",
+   "quote": "it failed in 10.7 because it sat on converted support. That shows a candle signal *against* a polarity level is weaker.",
+   "id": "books-nison-candlesticks-ch10-confluence-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tweezers top/bottom detector",
+   "timeframe": "5m",
+   "context": "Matching highs (lows), not necessarily consecutive; used as a component of confluence, not standalone",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using it as standalone signal",
+   "quote": "Tweezers top at t: there exists j in `[t-tw_lb, t-1]` with `abs(high[t]-high[j]) <= tw_tol`, and `high[t]`, `high[j]` both ≥ every high between them. Defaults `tw_lb = 12` bars, `tw_tol = max(2 ticks, 0.05*ATR)`.",
+   "id": "books-nison-candlesticks-ch10-confluence-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candle signal at a confluent level",
+   "timeframe": "5m",
+   "context": "Resistance zone with >=2 distinct sources; bar high inside zone +/-0.1ATR after approach from below; bearish candle signal completes that bar or next",
+   "entry": "Break of signal bar's low within 3 bars, else cancel",
+   "stop": "max(signal high, zone_hi) + 0.1ATR; size $100/risk",
+   "exit": "Trail behind 2-bar highs after +1R, or 2-ATR chandelier; flat by 15:55",
+   "avoid": "",
+   "quote": "Entry: a break of the signal bar's low within 3 bars, otherwise cancel. Stop: `max(signal high, zone_hi) + 0.1ATR`. Size $100/risk. Exit: trail behind 2-bar highs once at +1R, or a 2-ATR chandelier; flat by 15:55.",
+   "id": "books-nison-candlesticks-ch10-confluence-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Confluence zone polarity retest",
+   "timeframe": "5m",
+   "context": "Morning cluster extreme with score>=2 stored as level; later two consecutive 5m closes beyond it",
+   "entry": "Long on pullback holding old resistance with bullish candle",
+   "stop": "Below the level minus a buffer",
+   "exit": "Trailing exit",
+   "avoid": "",
+   "quote": "If price later closes beyond it (two consecutive 5-minute closes, per Nison's \"beachhead\" idea in Ch. 11), go long on a pullback that holds the old resistance with a bullish candle.",
+   "id": "books-nison-candlesticks-ch10-confluence-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch10-confluence.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

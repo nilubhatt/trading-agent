@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+ "hash": "557959b3a74f0ac6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:08:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; all strategies are untested ideas. Nison gives no stops for any pattern and entries only for the double top. The numeric thresholds (rvol ratios, ATR tolerances, bar counts) come from the note author, not Nison. What counts as 'relatively light' volume and 'tall' vs 'short' bodies is discretionary. Examples are from daily and hourly futures in 1990-91 (tick volume), not ETFs. The OI material does not apply. The volume panels of the charts were lost in extraction.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Volume confirms or undermines trend",
+   "timeframe": "any",
+   "context": "Trend in progress",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting a trend while its volume declines",
+   "quote": "Rising volume with a trend argues for continuation. Declining volume as a trend proceeds argues against it (p. 241).",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Light-volume test of support/high",
+   "timeframe": "any",
+   "context": "Price retesting support or a prior high",
+   "entry": "Light volume at support = bullish; light volume at prior high = bearish",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A light-volume test of support is bullish. A light-volume test of a prior high is bearish",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Intraday volume must be time-of-day normalised",
+   "timeframe": "1-min/5-min",
+   "context": "Volume is heavy at the open and close and light at midday",
+   "entry": "Use rvol = volume / average volume at the same time of day over 20 sessions",
+   "stop": "",
+   "exit": "",
+   "avoid": "Comparing raw volume across times of day",
+   "quote": "Intraday volume does, however, have a strong time-of-day pattern (heavy at the open and close, light at midday), so it must be normalised by time of day.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No open interest for ETFs",
+   "timeframe": "any",
+   "context": "The OI section of the chapter is not applicable to ETF shares",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "OI-based rules",
+   "quote": "Open interest does not exist for ETF shares.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Light-volume retest of high -> double top (short)",
+   "timeframe": "5-min",
+   "context": "Swing high H1; retest at least 6 bars later within 0.15 ATR of H1, or up to 0.3 ATR above it; retest rvol <= 0.7x the rvol at H1; bearish candle at the retest (doji, harami, shooting star, hanging man, bearish engulfing)",
+   "entry": "Strict: close below the intervening low. Aggressive: at the candle close",
+   "stop": "Above max(H1, retest high) + 0.1 ATR (note's proposal; Nison gives no stop)",
+   "exit": "Target 1 = L - (H - L) measured move, then trail",
+   "avoid": "",
+   "quote": "Light volume at the old high raised the odds of a double top.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Doji tweezers bottom on shrinking volume (long)",
+   "timeframe": "5-min",
+   "context": "After a decline: close < EMA20 and a 20-bar low made within the last 10 bars. Two doji (|C-O| <= 0.1 x range), 2-6 bars apart, lows within 0.1 ATR; second doji rvol <= 0.6x the first",
+   "entry": "Next bar closing above the higher of the two doji highs",
+   "stop": "Below the tweezers low - 0.1 ATR",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "Light volume on the support test is bullish.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High-volume bullish engulfing + light-volume retest (long)",
+   "timeframe": "5-min",
+   "context": "Stage 1: bullish engulfing with rvol >= 2.0 or the highest rvol in 60 bars. Stage 2: within 30 bars, a retest within 0.25 ATR of the engulfing low with a hammer or bullish candle at rvol <= 0.8",
+   "entry": "At the stage-2 candle close",
+   "stop": "Below min(engulfing low, retest low) - 0.1 ATR",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "A later light-volume retest of those lows by a hammer-like candle confirmed a solid base.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "OBV accumulation range + spring hammer (long)",
+   "timeframe": "5-min (OBV from 1-min)",
+   "context": "Long black bar (body >= 1.5 ATR), then a harami, then a range of >= 8 bars with height <= 2 ATR; OBV slope over the range > 0",
+   "entry": "A bar undercuts the range low, then closes back inside as a hammer; enter at the close",
+   "stop": "Below the hammer low",
+   "exit": "Range high, then trail",
+   "avoid": "Falling OBV in a range at high prices = distribution",
+   "quote": "In a sideways range, rising OBV means accumulation (bullish, especially at low prices) and falling OBV means distribution (bearish, especially at high prices).",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "OBV definition",
+   "timeframe": "any",
+   "context": "OBV should move with the price trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "OBV adds the day's volume on up closes and subtracts it on down closes; unchanged days are ignored",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Drying-up lows (long; mirror for highs)",
+   "timeframe": "5-min",
+   "context": ">= 3 tests of a low within 0.15 ATR, each >= 3 bars apart, with strictly decreasing rvol; last test forms a hammer (a marginal new low is allowed)",
+   "entry": "Long at the hammer close",
+   "stop": "Below the hammer low",
+   "exit": "High between the tests (retest of the range high), then trail",
+   "avoid": "",
+   "quote": "three successive tests of the low on declining tick volume (324, then 262, then 249 trades); the third made a marginal new low and became an hourly hammer.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rally health by volume and body size",
+   "timeframe": "5-min",
+   "context": "Last 5 bars: rising rvol and rising white body size = healthy; falling rvol with average body < 0.3 ATR = weak",
+   "entry": "Avoid new longs in a weak rally",
+   "stop": "Tighten stops when weak",
+   "exit": "",
+   "avoid": "New longs in rallies on falling volume with small bodies",
+   "quote": "Rallies on falling volume with small bodies are weak. Rallies on rising volume with growing bodies are strong.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Multi-body engulfing is stronger",
+   "timeframe": "5-min",
+   "context": "A white body covers the bodies of the prior two black bars",
+   "entry": "Test a higher weight or larger size",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Multi-body engulfing: a white body covering the bodies of the previous **two** black bars counts as stronger.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Volume-confirmed engulfing (idea)",
+   "timeframe": "5-min",
+   "context": "Body-based bullish or bearish engulfing with rvol >= 1.5 (test 1.2, 1.5 and 2.0)",
+   "entry": "On the engulfing bar",
+   "stop": "Beyond the two-bar extreme",
+   "exit": "Trail 1 ATR",
+   "avoid": "",
+   "quote": "Stop beyond the two-bar extreme. Trail 1 ATR. Compare with no volume filter.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rally-health stop overlay (idea)",
+   "timeframe": "5-min",
+   "context": "While long, the last 5 bars show falling rvol and shrinking white bodies",
+   "entry": "",
+   "stop": "Tighten the trailing stop to the prior bar's low",
+   "exit": "",
+   "avoid": "",
+   "quote": "tighten the trailing stop to the prior bar's low. Measure the effect on giveback.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trapped longs sell rallies (inferred analogue, not Nison)",
+   "timeframe": "5-min",
+   "context": "Sharp break below a heavy-volume range; possible resistance at the prior range's volume-weighted price",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting the first rally back into the broken range to hold",
+   "quote": "after a sharp break below a range where heavy volume traded, expect selling on the first rally back into that range.",
+   "id": "books-nison-candlesticks-ch15-volume-open-interest-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch15-volume-open-interest.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "knowledge-base/books/README.md",
+ "hash": "14d8878b7130b175",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:01:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This source is only an index page. It contains no setups, rules, entries, stops, exits or test results. The actual content is in nison-candlesticks/README.md, which is a separate source. The Al Brooks material has not been provided yet.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Books folder index: status of book notes",
+   "timeframe": "",
+   "context": "Index of the books knowledge base. Al Brooks price action books are not yet available. Nison candlestick notes exist in a separate folder.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Al Brooks price action books | Waiting on files from Nil |",
+   "id": "books-readme-01",
+   "source": "knowledge-base/books/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Nison candlestick book read",
+   "timeframe": "",
+   "context": "Steve Nison, Japanese Candlestick Charting Techniques, was read Dec 13, 2026. Its notes are in nison-candlesticks/README.md.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "[Steve Nison, Japanese Candlestick Charting Techniques](nison-candlesticks/README.md): read Dec 13, 2026.",
+   "id": "books-readme-02",
+   "source": "knowledge-base/books/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+ "hash": "15bb8dc689e6731f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:05:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all strategy ideas are untested hypotheses. Nison gives no entry/stop/exit for shorts; all coded parameters are the note-writer's defaults. Most exhibit charts (8.4-8.21) missing; 8.17 absent. 'Extended', 'important junction', 'very long shadow', 'significant' top remain discretionary. Exit for downtrend-doji long, long-legged doji and rickshaw not specified. Ch. 11 level logic referenced but not included.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Doji definition",
+   "timeframe": "any",
+   "context": "Open and close equal or nearly equal; a trend-change warning",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A doji is a session whose open and close are equal or nearly equal; Nison treats it as a distinct trend-change warning",
+   "id": "books-nison-candlesticks-ch08-doji-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Doji more reliable at tops than bottoms",
+   "timeframe": "any",
+   "context": "In an uptrend indecision can end the move; in a downtrend the market can keep falling",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bottom doji without extra confirmation",
+   "quote": "Doji are far more reliable at **tops** than at bottoms.",
+   "id": "books-nison-candlesticks-ch08-doji-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Doji matter only where rare; sub-30-minute warning",
+   "timeframe": "under 30 minutes (5-min bars affected)",
+   "context": "Charts under 30 min produce too many doji, except very active markets like S&P futures",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji on charts full of doji or under 30 minutes",
+   "quote": "Nison warns that charts under 30 minutes produce too many doji or near-doji to be meaningful, except in very active markets such as bond and S&P futures (p. 150). This bears directly on our 5-minute bars.",
+   "id": "books-nison-candlesticks-ch08-doji-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confirmation trade-off",
+   "timeframe": "any",
+   "context": "Next candle(s) confirming raises odds; waiting reduces risk but also the remaining move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "waiting means less risk but a smaller remaining move (p. 152).",
+   "id": "books-nison-candlesticks-ch08-doji-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Near-doji treated as doji at junctions",
+   "timeframe": "any",
+   "context": "Near-doji counts at important junction, mature move, or other signals; means little if many recent bodies are small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Near-doji when many recent bodies are small",
+   "quote": "His reasoning is that heeding a false warning is cheaper than ignoring a real one (p. 150).",
+   "id": "books-nison-candlesticks-ch08-doji-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Doji in middle of trading band unimportant",
+   "timeframe": "any",
+   "context": "Weaker on doji-full charts, under 30 min, mid-band, and in downtrends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji mid-range of a trading band",
+   "quote": "in the middle of a trading band (the Oct 31 doji on Exhibit 8.5 was \"unimportant\" for this reason, p. 151)",
+   "id": "books-nison-candlesticks-ch08-doji-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Generic doji filter (coded)",
+   "timeframe": "5-min; compare 15/30-min built from 1-min",
+   "context": "Rarity: doji rate over last 50 bars <=10%, per symbol; range >= 0.6*ATR(14); skip first bar of session",
+   "entry": "is_doji = range>0 and body <= 0.10*range (test 0.05-0.15); up to 0.15 at junction (e.g. |close-EMA20|>=2*ATR)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tiny dead lunchtime bars without range filter; first session bar",
+   "quote": "On 5-minute bars, open==close happens all the time in quiet lunchtime bars. Without this filter the signal is noise.",
+   "id": "books-nison-candlesticks-ch08-doji-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Doji after long white candle at top (short)",
+   "timeframe": "5-min (also 15-min)",
+   "context": "Uptrend: close[t-1]>EMA20 and close[t-1]-min(low,12)>=2*ATR, or new session high; bar t-1 long white (body>=1.5x 20-bar mean body, body>=0.6*range); bar t filtered doji, gapped or inside",
+   "entry": "Confirmation bar t+1 black and close < low[t] (strict) or < doji midpoint (loose); short next open or stop order at low[t]-tick",
+   "stop": "max(high[t],high[t+1]) + 0.1*ATR or 2 ticks; size floor(100/(entry-stop))",
+   "exit": "Chandelier trail lowest low since entry + 2*ATR, or prior-bar high after 1R; flat by close",
+   "avoid": "Next candle white and higher (not confirmed); Nison prefers protecting longs over shorting in a strong uptrend",
+   "quote": "Confirmation bar t+1 (recommended; the default variant): `close[t+1] < open[t+1]` and `close[t+1] < low[t]` (strict) or `< (high[t]+low[t])/2` (loose).",
+   "id": "books-nison-candlesticks-ch08-doji-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Protect longs on top doji in strong uptrend",
+   "timeframe": "any",
+   "context": "Doji after strong uptrend",
+   "entry": "",
+   "stop": "Tighten trailing stop on existing long to below low[t]",
+   "exit": "Partial profits / raise stops",
+   "avoid": "Shorting against a strong uptrend",
+   "quote": "longs should protect themselves: take partial profits, raise stops, or sell calls. The strong uptrend argued *against* going short (p. 153).",
+   "id": "books-nison-candlesticks-ch08-doji-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Downtrend doji long only with confirmation",
+   "timeframe": "5-min",
+   "context": "Doji after decline is candidate only",
+   "entry": "(a) white bar t+1 with close[t+1]>high[t], or (b) low[t] within 0.1*ATR of prior pivot low (k=3, last 60 bars) double-bottom",
+   "stop": "min(low[t],low[t+1]) - buffer",
+   "exit": "",
+   "avoid": "Standalone long; unconfirmed downtrend doji is no-trade (don't cover shorts on it)",
+   "quote": "A downtrend doji should *not* be a standalone long trigger.",
+   "id": "books-nison-candlesticks-ch08-doji-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Long-legged doji at top (short)",
+   "timeframe": "5-min",
+   "context": "Uptrend and/or high[t] within 0.15*ATR of resistance; is_doji (frac<=0.15), range>=1.5*ATR, max shadow>=0.4*range or both>=0.3*range",
+   "entry": "Short when close[t+1] < body low[t] (or < low[t] strict), or retest of body",
+   "stop": "high[t] + buffer",
+   "exit": "",
+   "avoid": "Wide ranges mean wide stops and few shares",
+   "quote": "Trigger short when `close[t+1] < low_of_body[t]` (or `< low[t]` for strict). Stop = `high[t] + buffer`. Wide ranges mean wide stops and few shares at $100 risk.",
+   "id": "books-nison-candlesticks-ch08-doji-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rickshaw man",
+   "timeframe": "5-min",
+   "context": "Long-legged doji with body center within 0.15*range of range center",
+   "entry": "Same as long-legged doji",
+   "stop": "high[t] + buffer",
+   "exit": "",
+   "avoid": "",
+   "quote": "Long-legged doji definition plus `abs((open+close)/2 - (high+low)/2) <= center_tol * range`, default `center_tol = 0.15`. Same trigger and stop.",
+   "id": "books-nison-candlesticks-ch08-doji-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High-wave cluster exhaustion",
+   "timeframe": "5-min",
+   "context": ">=2 high-wave or long-legged bars in last 4 after trend >= trend_atr ATR; high-wave: body<=0.3*range, shadow>=0.35*range, range>=1.2*ATR",
+   "entry": "Preferably tighten trailing stops; as entry, break of cluster low after uptrend",
+   "stop": "Above cluster high",
+   "exit": "",
+   "avoid": "",
+   "quote": "Use it as a \"trend exhaustion\" flag that tightens trailing stops, rather than as a direct entry.",
+   "id": "books-nison-candlesticks-ch08-doji-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gravestone doji (short)",
+   "timeframe": "5-min",
+   "context": "After uptrend; new 24-bar high or within 0.15*ATR of resistance; doji frac 0.1, lower shadow<=0.1*range, upper>=0.7*range, range>=1.0*ATR",
+   "entry": "Prefer break of low[t]; or next bar open",
+   "stop": "high[t]+buffer (wide); untested alternative low[t]+0.5*range",
+   "exit": "Trailing stop; flat by close",
+   "avoid": "Bottom variant not coded",
+   "quote": "Stop: `high[t] + buffer`. That is wide by construction, so prefer the break-of-low entry.",
+   "id": "books-nison-candlesticks-ch08-doji-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Gravestone strength",
+   "timeframe": "any",
+   "context": "Longer upper shadow and higher price level more bearish; ideally new high for move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the longer the upper shadow and the higher the price level, the more bearish (p. 159).",
+   "id": "books-nison-candlesticks-ch08-doji-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Doji extremes as intraday S/R",
+   "timeframe": "5-min, rest of session (optionally next)",
+   "context": "Filtered doji at pivot (k=2): R=high[t], zone [body top, high]; S=low[t], zone [low, body bottom]; merge within 0.1*ATR",
+   "entry": "Bearish candle at R: short (bullish at S: long), per Ch. 11 logic",
+   "stop": "R + buffer (0.1 ATR beyond level)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Feed them to the Ch. 11 level-test logic: a bearish candle at R means short, with stop `R + buffer`. Merge two doji extremes within `0.1*ATR` into one stronger level.",
+   "id": "books-nison-candlesticks-ch08-doji-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tri-star",
+   "timeframe": "prefer 15/30-min",
+   "context": "Three doji (body<=0.15*range) after trend>=trend_atr ATR; middle gapped or highest high",
+   "entry": "Break of three-bar low (top) or high (bottom)",
+   "stop": "Beyond three-bar extreme",
+   "exit": "",
+   "avoid": "5-min lunchtime dead air; very rare",
+   "quote": "On 5-minute bars, three doji in a row are more often lunchtime dead air than a reversal, so the range filter is essential and it may be better tested on 15/30-minute bars.",
+   "id": "books-nison-candlesticks-ch08-doji-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Top/bottom asymmetry test idea",
+   "timeframe": "5-min",
+   "context": "Measure forward 6- and 12-bar returns per ETF for unconfirmed doji after up vs down moves",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Measure the forward 6- and 12-bar return distribution per ETF.",
+   "id": "books-nison-candlesticks-ch08-doji-18",
+   "source": "knowledge-base/books/nison-candlesticks/ch08-doji.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

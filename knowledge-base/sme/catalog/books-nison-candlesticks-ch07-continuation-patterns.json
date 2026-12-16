@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+ "hash": "daac277c3366b475",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:04:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Pattern diagrams missing; tasuki, gapping plays, side-by-side white lines and separating lines rely on them. Nison gives few stops/exits; stops, ATR thresholds, codable drafts and strategy ideas are the note-writers' own, untested. No test results reported. Strict windows are rare between 5-min bars, so overnight/relaxed substitutes (not Nison's definition) are needed. 'Meaningful correction', 'low price area', 'very extended' and 'selling pressure continues' are vague.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Windows as support/resistance and continuation",
+   "timeframe": "any (daily in source)",
+   "context": "Gap between one session's range and the next",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "markets move in the direction of the window, **corrections tend to go back to the window**, and the window acts as **support/resistance**",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Window trend invalidation",
+   "timeframe": "any",
+   "context": "Existing window",
+   "entry": "",
+   "stop": "Trend voided only when window is closed and pressure continues after",
+   "exit": "",
+   "avoid": "",
+   "quote": "A trend is voided only when the window is closed **and** pressure continues afterwards (p. 119-120).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Window pullback buy (rising window; mirror for falling)",
+   "timeframe": "daily in source; notes suggest overnight window on 5-min bars",
+   "context": "Uptrend with a rising window",
+   "entry": "Buy on pullbacks into the window zone",
+   "stop": "Vacate longs if selling continues after the window closes",
+   "exit": "Not specified by Nison; notes suggest trailing",
+   "avoid": "",
+   "quote": "In an uptrend, use pullbacks to the window as a **buying zone**; vacate longs, and even consider shorts, if selling continues after the window closes.",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Windows from congestion or new highs",
+   "timeframe": "any",
+   "context": "Window out of congestion zone or at new highs; old resistance plus window = dual support",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Windows out of a congestion zone or at new highs deserve special attention; old resistance plus a window gives \"dual\" support (p. 122).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rallies into falling window fail",
+   "timeframe": "any",
+   "context": "Falling window overhead",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rallies into a falling window's resistance tend to fail repeatedly (p. 123-127).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Three-day rising window saying",
+   "timeframe": "daily",
+   "context": "Rising window not closed within three days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Japanese saying: if a rising window is not closed within three days the market will rally (p. 113).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Exhaustion counts",
+   "timeframe": "any",
+   "context": "8-10 record highs/lows without real correction, or three windows in one direction",
+   "entry": "",
+   "stop": "",
+   "exit": "Caution on trend side; turn likely especially with reversal candle",
+   "avoid": "",
+   "quote": "after about **eight to ten record highs/lows** without a real correction, or after **three windows** in one direction, a turn is likely, especially if a reversal candle appears (p. 128-129).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend first",
+   "timeframe": "any",
+   "context": "Bullish pattern in major downtrend",
+   "entry": "Do not buy; cover shorts",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying bullish patterns against a major downtrend",
+   "quote": "a bullish pattern against a major downtrend is a reason to cover shorts, not to buy (p. 124-125).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait for completion/confirmation",
+   "timeframe": "any",
+   "context": "All patterns",
+   "entry": "Only after pattern complete or confirmed",
+   "stop": "",
+   "exit": "",
+   "avoid": "Anticipating completion (copper 60-min falling three methods failed)",
+   "quote": "**wait until a pattern is complete (or confirmed) before acting** (p. 142-143)",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Upside/downside-gap tasuki",
+   "timeframe": "daily; 5-min with window substitute",
+   "context": "Uptrend; white candle gaps up, black candle opens within white body and closes under it; bodies about equal; rare",
+   "entry": "Buy at close of the black candle",
+   "stop": "Bullish view void if window closes and selling continues",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "**buy at the close of the black candle**. If the market closes the window and selling continues, the bullish view is void (p. 129).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High-price / low-price gapping play",
+   "timeframe": "daily in source; notes propose 5-min",
+   "context": "Sharp 1-2 session thrust, then small real bodies near highs (lows), max 11 sessions",
+   "entry": "Buy (sell) when the window opens from the consolidation",
+   "stop": "Not given by Nison; notes: below consolidation low",
+   "exit": "Not given",
+   "avoid": "No window, no signal",
+   "quote": "For a gapping play the consolidation should last **no more than 11 sessions** (p. 132).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gapping side-by-side white lines (upgap)",
+   "timeframe": "daily; literal match rare intraday",
+   "context": "Uptrend; white candle gaps up, then similar white with about same open",
+   "entry": "Close above the higher of the two white candles",
+   "stop": "Notes: below window's lower edge",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "upgap: a **close above the higher of the two white candles** (p. 134).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rising three methods (mirror: falling three methods)",
+   "timeframe": "daily and 60-min examples; notes propose 5-min",
+   "context": "Long white candle, ~3 falling small bodies within its range incl. shadows, final strong white opening above prior close and closing above first candle's close",
+   "entry": "On completed pattern; if close only equals first close, wait for next-session new high close",
+   "stop": "Not given by Nison; notes: below lows of small bars",
+   "exit": "Not given",
+   "avoid": "Acting before completion",
+   "quote": "a final strong white candle that **opens above the prior close** and **closes above the first candle's close** (p. 135-136)",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Three methods volume",
+   "timeframe": "any",
+   "context": "Stronger with higher volume on long candles than small candles",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "higher volume on the white (long) sessions than on the small candles (p. 137)",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Three advancing white soldiers",
+   "timeframe": "daily; notes propose 5-min",
+   "context": "Three whites, higher closes, each opening within/near prior body, closing near high; best at low price area after stable prices",
+   "entry": "Not specified by Nison",
+   "stop": "Not specified",
+   "exit": "",
+   "avoid": "Very extended/overbought candles",
+   "quote": "Most meaningful when appearing **at a low price area after a period of stable prices** (p. 143).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Advance block and stalled pattern: exit longs, don't short",
+   "timeframe": "any",
+   "context": "Soldier-like group with shrinking bodies/long upper shadows, or small white on shoulder after two long whites",
+   "entry": "",
+   "stop": "",
+   "exit": "Liquidate, protect or take profits on longs",
+   "avoid": "Shorting on these patterns",
+   "quote": "Advance block and stalled patterns are for **protecting or exiting longs, not for shorting** (p. 144).",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Separating lines",
+   "timeframe": "daily; intraday only at session open",
+   "context": "In a rise, black candle then next session gaps up to open at black's open and closes higher, ideally bullish belt hold; mirror bearish",
+   "entry": "None given by Nison",
+   "stop": "None given",
+   "exit": "None given",
+   "avoid": "",
+   "quote": "Between consecutive 5-minute bars, bar `t` cannot open at bar `t-1`'s open after a long body.",
+   "id": "books-nison-candlesticks-ch07-continuation-patterns-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch07-continuation-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

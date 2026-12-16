@@ -1,0 +1,289 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+ "hash": "1657b1785e6a58bf",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:10:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only five anecdotal 1990 futures trades (no ETFs, no intraday stock data). No statistics, win rates or position sizing. Two outcomes are not quantified. Nison explicitly gives no rule set, so all ATR thresholds, bar counts and codable rules are the KB authors' extraction and untested. Exhibit charts were lost. The protective-stop theory sits in Ch. 11, outside this source. 'Major trend' for intraday trades and 'intermediate resistance' are undefined. Window/gap rules need intraday substitutes.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Western analysis sets trade; candles set timing",
+   "timeframe": "daily and intraday",
+   "context": "All five trades: trend, level, stop and target come from Western tools (neckline, trendlines, S/R, polarity, windows, springs, stochastics).",
+   "entry": "Candle signal decides when to act at the Western level",
+   "stop": "Set from Western technical level",
+   "exit": "Candles also decide when to change your mind",
+   "avoid": "Using candles alone",
+   "quote": "In every trade, **Western analysis sets the trend, the level, the stop and the target. Candles decide *when*** to act, and when to change your mind.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade only with the major trend",
+   "timeframe": "daily trend filter for intraday trades",
+   "context": "Bullish candles in a major bear market are not buys. Counter-trend signals mean exit or stand aside. KB proposal: daily (close vs 20-day SMA) plus 5-min close vs EMA(65) and its slope.",
+   "entry": "Only in the major trend direction, confirmed by other signals",
+   "stop": "",
+   "exit": "Opposite-direction patterns only trigger exits or stop tightening",
+   "avoid": "Buying a hammer in a bear market",
+   "quote": "He refused to buy a bullish hammer in a bear market (p. 284).",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Short the retest of broken support after a stall candle (Trade 1, soybeans)",
+   "timeframe": "daily (Nison); 5-min (KB adaptation)",
+   "context": "Support broken, e.g. a 5-min close below S by >=0.2 ATR. Price rallies back to within 0.25 ATR of S within 30 bars.",
+   "entry": "After a strong white bar, wait for the next small body (<=0.5x prior body, black or doji, harami/stall). Short on its close or on a break of its low.",
+   "stop": "S + 0.25 ATR or above the rally high, whichever is higher (Nison: above the neckline)",
+   "exit": "Target next support, skip if RR<2. Cover early when an opposing cluster scores >=2. Nison covered at 1.9R vs a 4.6R target.",
+   "avoid": "Shorting into the long white bar (body >=0.7 ATR)",
+   "quote": "The next session's **small black real body** after the strong white candle was that hint, implying the white candle's strength wouldn't continue (a harami-like stall).",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Polarity resistance + failure at down window short (Trade 2, coffee)",
+   "timeframe": "daily (Nison); 5-min (KB adaptation)",
+   "context": "Downtrend. Support broken by a long black bar (KB: body >=1.2 ATR). A bounce returns to old support (within 0.3 ATR), then a down window/gap forms.",
+   "entry": "Short on close when the next bar(s) fail to close above the window's upper edge. Simpler variant: a bearish candle below S on the rally to S.",
+   "stop": "Above window-bar high + 0.05 ATR (Nison: 1.6c risk)",
+   "exit": "Next support, min 2R (Nison target ~2.1R)",
+   "avoid": "Shorting the breakdown bar, while RSI(14)<30, or while a harami pause forms",
+   "quote": "The bounce stopped near $0.92 (old support now resistance: change of polarity).",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Windows are rare on intraday bars",
+   "timeframe": "5-min",
+   "context": "Window-based rules need substitutes intraday: an opening down-gap, or a bar whose high is below the prior low after a 1-min gap.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "These are rare intraday, so substitute a down-gap at the session open, or a bar whose high is below the prior bar's low after a 1-min gap.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Back-to-back bearish engulfing at end of a bounce in a downtrend (Trade 3, crude hourly)",
+   "timeframe": "60-min (Nison); 5-min (KB)",
+   "context": "Major trend down (KB: 5-min close<EMA(65) with EMA falling, or daily down). Bounce >=1.5 ATR off a swing low, often starting from a hammer that is not bought.",
+   "entry": "Short on the second bearish engulfing within 4 bars, whose close is below the first's (looser variant: a single engulfing)",
+   "stop": "max(pattern highs, nearest gap top) + 0.1 ATR; if no gap, the bounce high",
+   "exit": "Target the bounce origin (hammer low), then trail by the 3-bar high",
+   "avoid": "Bullish reversal entries in the downtrend",
+   "quote": "A few days later **back-to-back bearish engulfing patterns** appeared on the hourly chart, and he recommended a short.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hammer + spring at support with confirmation (Trade 4, corn)",
+   "timeframe": "daily (Nison); 5-min (KB)",
+   "context": "Support S with >=2 touches. Hammer bar: low<S by <=0.75 ATR, close>=S, lower shadow >=2x body, upper shadow <=0.25 range.",
+   "entry": "If close-S<0.15 ATR (tenuous hold), require the next bar to open >= hammer close and trade above the hammer high. Otherwise enter at the hammer close.",
+   "stop": "min(S, hammer low) - 0.05 ATR (Nison: below the support line)",
+   "exit": "Nearest resistance/falling trendline, >=2R, then trail (Nison ~2.75R)",
+   "avoid": "Entering a marginal hold without confirmation",
+   "quote": "Because support held \"so tenuously\", he needed **confirmation the next day**.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hammer + harami + spring buy with breakeven move (Trade 5, crude daily, loser)",
+   "timeframe": "daily (Nison); 5-min (KB)",
+   "context": "Hammer whose body is inside a prior tall body (>=1.0 ATR) and whose low undercut support then closed above it.",
+   "entry": "Next bar open",
+   "stop": "Hammer low - 0.05 ATR; proportionally tight when the target is close (Nison 28c vs 62c target)",
+   "exit": "Nearest swing high, RR>=2. If price reaches intermediate resistance R1 then closes below R1-0.25 ATR, move the stop to entry.",
+   "avoid": "",
+   "quote": "After that failure he **moved the stop to breakeven**.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Break of hammer low is bearish",
+   "timeframe": "daily",
+   "context": "In Trade 5, after the hammer low broke, price fell hard. KB idea (not Nison, untested): short a close below the hammer low.",
+   "entry": "",
+   "stop": "KB idea: at the failed high",
+   "exit": "",
+   "avoid": "",
+   "quote": "Once price broke the hammer low, it \"fell in earnest\", vindicating the hammer low as the right invalidation point.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't chase a long candle",
+   "timeframe": "5-min (KB)",
+   "context": "KB: block entries on a bar with body >=1.0 ATR in the trade direction, or with RSI(14) beyond 70/30. Re-arm after a body <=0.5x the long body or a pullback >=0.5 ATR.",
+   "entry": "After a pause/harami and a retest of the level",
+   "stop": "Beyond the retested level",
+   "exit": "",
+   "avoid": "Entering on the long candle itself",
+   "quote": "He waited for a small body (stall/harami) and a retest of resistance (pp. 281, 283).",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Confirm marginal signals",
+   "timeframe": "5-min (KB)",
+   "context": "Marginal = level held by <0.15 ATR; hanging man, inverted hammer or doji; or signal bar undercut the prior swing by >0.5 ATR.",
+   "entry": "Confirmation bar closing beyond the signal bar's extreme within 2 bars; otherwise enter at the signal close",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Corn: the hammer held support only \"tenuously\", so he waited for the next day's higher open (p. 285).",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop just past the invalidating feature, set at entry",
+   "timeframe": "any",
+   "context": "KB: stop = feature extreme +/- 0.05-0.15 ATR (default 0.1). Size = floor(100/|entry-stop|).",
+   "entry": "",
+   "stop": "Beyond the pattern extreme or the broken/retested level",
+   "exit": "",
+   "avoid": "Stop >2 ATR (skip trade). Stop <0.25 ATR (widen to 0.25 ATR).",
+   "quote": "In every case the stop sits just past the technical feature whose violation means the setup failed, and it is set at entry.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets from structure; minimum reward:risk",
+   "timeframe": "any",
+   "context": "Targets: prior S/R, bounce origin, trendline, swing high. KB adds session/prior-day H/L/C and VWAP band.",
+   "entry": "Only if RR >=2.0",
+   "stop": "Proportionally tight when the target is close",
+   "exit": "KB: 50% off at target, trail rest by 3-bar extreme or 1.0 ATR",
+   "avoid": "",
+   "quote": "He made the stop \"proportionally tight\" when the target was close (p. 286).",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early exit on an opposing candle/indicator cluster",
+   "timeframe": "5-min (KB)",
+   "context": "Score +1 each for: opposing reversal pattern, spring/upthrust against the position, oscillator divergence, opposing belt hold.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit when the score is >=2 within 3 bars",
+   "avoid": "",
+   "quote": "Exit when the score is ≥ 2 within 3 bars.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Each market has its own personality",
+   "timeframe": "any",
+   "context": "KB: build a pattern x symbol x time-of-day table. Enable a pattern only if out-of-sample expectancy >0 with >=100 occurrences. UNG and GLD are expected to differ from the index ETFs.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Study your market to find the patterns and variations that occur most and work best.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reported trade results",
+   "timeframe": "daily/hourly futures 1990",
+   "context": "Five trades. RR at entry 2.1-4.6. Soybeans +15c (~1.9R). One trade a breakeven scratch. Crude hourly outcome not stated; coffee only 'backed off'.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reward-to-risk in the four trades with full numbers ran roughly 2.1:1 to 4.6:1.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No position sizing given by Nison",
+   "timeframe": "",
+   "context": "Risk is managed only through stop placement. $100 risk sizing, the 15:55 flat time and daily loss stops are KB additions.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Risk is managed purely through stop placement.",
+   "id": "books-nison-candlesticks-ch20-how-nison-uses-candles-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch20-how-nison-uses-candles.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

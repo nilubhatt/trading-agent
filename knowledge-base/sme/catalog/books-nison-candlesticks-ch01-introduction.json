@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+ "hash": "7fe7e1e92990c305",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:01:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; strategy ideas are untested proposals. 'High-price area'/'low-price area' undefined. No stops, sizing or specific pattern definitions beyond dark-cloud open rule. Hourly-confirmation idea is daily/hourly and long-side only; 'prevailing trend' undefined. Pp. 8-11 general, not codable.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Candles complement Western tools",
+   "timeframe": "any",
+   "context": "Candles use same OHLC data as bars; MAs, trendlines, retracements, S/R still apply",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nison's claim is that candles add signals bar charts don't show, not that they replace other tools (pp. 4-5).",
+   "id": "books-nison-candlesticks-ch01-introduction-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Patterns are guidelines; prefer stricter definition",
+   "timeframe": "any",
+   "context": "Real examples rarely match ideal drawings; when sources disagreed Nison chose the stricter definition",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Where his Japanese sources disagreed, he picked the stricter definition, the one that made the forecast more likely to be right.",
+   "id": "books-nison-candlesticks-ch01-introduction-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Dark-cloud cover strict open",
+   "timeframe": "any",
+   "context": "Dark-cloud cover definition",
+   "entry": "Second candle must open above prior candle's high, not just prior close",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "for the dark-cloud cover he requires an open above the prior **high**, not just above the prior close (p. 6).",
+   "id": "books-nison-candlesticks-ch01-introduction-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Surpassed means a close beyond",
+   "timeframe": "any",
+   "context": "Closes count more than intraday pokes; high/low-price area left vague",
+   "entry": "Treat a level as surpassed only on a close above it",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He reads \"surpassed\" as \"a close above\". Closes count more to him than intraday pokes (pp. 6-7).",
+   "id": "books-nison-candlesticks-ch01-introduction-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Signals only complete at candle close",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A candle isn't complete until its close, so signals arrive at the close.",
+   "id": "books-nison-candlesticks-ch01-introduction-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No price targets from candles",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "Use support/resistance, retracements or swing objectives for targets",
+   "avoid": "",
+   "quote": "Candles give **no price targets**. Use support/resistance, retracements or swing objectives for those.",
+   "id": "books-nison-candlesticks-ch01-introduction-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Context required; patterns fail",
+   "timeframe": "any",
+   "context": "Read patterns with preceding action and other technical evidence",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Patterns must be read in the context of the preceding action and other technical evidence.",
+   "id": "books-nison-candlesticks-ch01-introduction-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Early entry on forming daily pattern with hourly confirmation",
+   "timeframe": "daily + hourly",
+   "context": "Daily pattern forming and prevailing trend up",
+   "entry": "Act before daily close if hourly chart also shows bullish candle signal",
+   "stop": "",
+   "exit": "",
+   "avoid": "Prevailing trend not up",
+   "quote": "when a daily pattern is forming, he may act before the daily close if the **hourly** chart also shows a bullish candle signal *and* the prevailing trend is up (p. 7).",
+   "id": "books-nison-candlesticks-ch01-introduction-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Opposing-pattern exit",
+   "timeframe": "any",
+   "context": "Candle-based trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold until an opposing candle pattern appears",
+   "avoid": "",
+   "quote": "some Japanese practitioners hold a candle-based trade until an opposing candle pattern tells them to get out (p. 8).",
+   "id": "books-nison-candlesticks-ch01-introduction-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: opposite-signal exit benchmark (untested)",
+   "timeframe": "5-minute",
+   "context": "Strategy idea from notes, not tested",
+   "entry": "Any Ch.4 reversal pattern, e.g. long on hammer",
+   "stop": "~$100 risk per trade",
+   "exit": "First opposing pattern (bearish engulfing, dark-cloud cover, confirmed hanging man) or session close; compare vs ATR trailing stop",
+   "avoid": "",
+   "quote": "Exit on the first opposing pattern (for example, long from a hammer, exit on a bearish engulfing, dark-cloud cover or confirmed hanging man) or at the session close.",
+   "id": "books-nison-candlesticks-ch01-introduction-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: higher-timeframe agreement filter (untested)",
+   "timeframe": "5-minute with 30/60-minute",
+   "context": "Forming 30/60-min candle shows same-direction pattern or same-colour body, and HTF close above/below 20-bar EMA agrees",
+   "entry": "Take 5-min pattern signal only when filter passes",
+   "stop": "",
+   "exit": "",
+   "avoid": "HTF disagreement",
+   "quote": "Take a 5-minute pattern signal only if the 30- or 60-minute candle that is still forming (built from the same 1-minute bars) also shows a same-direction pattern, or at least a same-colour body, *and* the higher-timeframe trend agrees",
+   "id": "books-nison-candlesticks-ch01-introduction-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: strict vs loose definitions test (untested)",
+   "timeframe": "5-minute",
+   "context": "Strict e.g. shadow ratio 2.0, penetration 50%; loose 1.5, 30%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "run a \"Nison strict\" parameter set and a \"loose\" one (for example, shadow ratio 2.0 vs 1.5, penetration 50% vs 30%).",
+   "id": "books-nison-candlesticks-ch01-introduction-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Idea: close confirmation vs intrabar trigger (untested)",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "Compare close of confirmation bar vs stop order through pattern extreme next bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "compare entering on the *close* of a confirmation bar with entering on a stop order through the pattern's extreme during the next bar.",
+   "id": "books-nison-candlesticks-ch01-introduction-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch01-introduction.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

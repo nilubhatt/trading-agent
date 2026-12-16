@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+ "hash": "26885c30c21b32e6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:02:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; all intraday thresholds (EMA20, k=6, 0.15*ATR, pen values, 24-bar window, 15% in-neck) are the note author's assumptions, not Nison's. Nison gives no explicit entry/exit for most patterns except the dark-cloud stop and 'sell under the white candle's low' for on-neck/in-neck/thrusting. Exhibit drawings and market examples were unreadable, so on-neck, in-neck and thrusting tolerances are uncertain. 'Strong', 'sharply lower', 'major resistance', 'protracted' are undefined. Strategy ideas are untested proposals.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Reversal means trend change, not necessarily reversal",
+   "timeframe": "any",
+   "context": "After any top or bottom signal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming price will reverse direction after a reversal pattern",
+   "quote": "After a top signal, prices may go sideways, resume the uptrend, or turn down.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "New positions only with the major trend; counter-trend signals are exits",
+   "timeframe": "5m signals; major_trend on 30/60m bars or VWAP",
+   "context": "major_trend = sign of close - EMA20 on 30- or 60-minute bars, or price above/below session VWAP",
+   "entry": "Only in the major_trend direction",
+   "stop": "",
+   "exit": "A counter-trend pattern (e.g. a top pattern in an uptrend) is used to exit longs, not to go short",
+   "avoid": "Opening trades against major_trend",
+   "quote": "Per Nison, open new positions only with `major_trend`; otherwise use the signal only to exit an existing position.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "A pattern needs a prior trend to reverse",
+   "timeframe": "5m",
+   "context": "prior_down(t): close[t-1] < EMA20[t-1] and close[t-1] < close[t-7] (k=6, ~30 min); optionally low[t] is the lowest low of the last 10 bars. prior_up is the mirror.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Patterns with no prior decline/rally, e.g. a bullish engulfing outside a downtrend 'did not warrant action'",
+   "quote": "A hammer shape with no prior decline isn't a hammer (p. 34).",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Context overrides shape; support/resistance adds reliability",
+   "timeframe": "any",
+   "context": "Pattern at a support/resistance level",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A hammer the day after a shaven long black candle that also breaks old support: wait for confirmation",
+   "quote": "Patterns that coincide with support/resistance are much more reliable (pp. 46-47).",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Definitions are guidelines; near-misses accepted",
+   "timeframe": "any",
+   "context": "Nison accepted a lower shadow under 2x the body, an engulfing body that missed by 8 ticks, and a dark-cloud cover opening at rather than above the prior high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The definitions are guidelines. He accepts near-misses: a lower shadow under 2x the body, a body that missed engulfing by 8 ticks",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candles work intraday",
+   "timeframe": "intraday (hourly example)",
+   "context": "Nison shows an hourly hammer",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Intraday candles work the same way (an hourly hammer example, pp. 32-34).",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Position sizing and too-tight-stop skip",
+   "timeframe": "5m",
+   "context": "$100 risk per trade",
+   "entry": "shares = floor(100 / |entry - stop|)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip if |entry - stop| < max(0.15*ATR, $0.02) or if the position exceeds the buying-power cap",
+   "quote": "Skip the trade if `|entry - stop| < max(0.15 * ATR, $0.02)` (stop too tight to survive noise)",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Session timing",
+   "timeframe": "5m",
+   "context": "Intraday session",
+   "entry": "No new entries after ~15:30 ET",
+   "stop": "",
+   "exit": "Flatten by 15:55 ET",
+   "avoid": "Real-gap rules apply only to the session's first bar",
+   "quote": "no new entries after ~15:30 ET; flatten by 15:55 ET.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hammer (bullish reversal, 1 bar)",
+   "timeframe": "5m",
+   "context": "prior_down(t) and low[t] = lowest low of last 10 bars; long only when major_trend is up or flat, otherwise use only to cover shorts. Shape: lower >= 2.0*body (test 1.5), upper <= 0.10*range, body <= 0.35*range, body in top 40% of range, range >= 0.75*ATR",
+   "entry": "Confirmation bar t+1 white with close[t+1] > close[t] (stricter: > high[t]); enter at its close, or buy-stop at high[t]+1 tick valid 2 bars",
+   "stop": "low[t] - max(1 tick, 0.1*ATR)",
+   "exit": "Trailing stop (lowest low of last 3 bars or 2*ATR chandelier) plus session-close flatten",
+   "avoid": "Prior bar a shaven long black candle or hammer broke support without confirmation; opening-bar hammers (prefer after first 15 min or analyze separately)",
+   "quote": "Stop: `low[t] - max(1 tick, 0.1 * ATR)`. Exit: trailing stop (for example, the lowest low of the last 3 bars, or 2 * ATR chandelier), plus the session-close flatten.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hanging man (bearish reversal, 1 bar)",
+   "timeframe": "5m",
+   "context": "Hammer shape after prior_up(t) with high[t] >= highest high of last 10 bars; short only if major_trend down, otherwise exit longs",
+   "entry": "Confirmation: bar t+1 black and close[t+1] below the hanging man's body (or at least close[t+1] < close[t]); enter short at confirmation close",
+   "stop": "high[t] + max(1 tick, 0.1*ATR) (note author's choice; Nison gives none)",
+   "exit": "Trail with highest high of last 3 bars or 2*ATR",
+   "avoid": "Unconfirmed hanging men, which failed in Nison's examples",
+   "quote": "Entry short at the confirmation close, only if `major_trend` is down (a rally within a downtrend); otherwise exit longs only.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Unconfirmed hanging men failed in examples",
+   "timeframe": "daily (Nison examples)",
+   "context": "Hanging man with next bar opening higher or no black follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Unconfirmed hanging men (the next bar opened higher, or no black follow-through) failed in his examples (Exhibits 4.14, 4.15).",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bullish engulfing (2 bars)",
+   "timeframe": "5m",
+   "context": "prior_down(t-1); bar t-1 black (or doji), bar t white with open[t] <= close[t-1], close[t] >= open[t-1], body[t] > body[t-1]. Filters to test: body[t] >= avg_body, body[t-1] <= 0.5*avg_body, RVOL >= 1.5, engulfs 2+ bodies, 12-bar decline >= 2*ATR",
+   "entry": "Close of bar t, or buy-stop above high[t] on bar t+1",
+   "stop": "min(low[t-1], low[t]) - 1 tick",
+   "exit": "Alternative: exit on a black bar closing below the pattern low; trailing exit",
+   "avoid": "No prior downtrend; doji exception widens false positives (test separately)",
+   "quote": "Stop: `min(low[t-1], low[t]) - 1 tick`. Alternative per Nison: exit on a black bar closing below the pattern low.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bearish engulfing (2 bars)",
+   "timeframe": "5m",
+   "context": "prior_up(t-1); bar t-1 white (or doji), bar t black, open[t] >= close[t-1], close[t] <= open[t-1] (near-miss tolerance 0.05*body[t-1], test 0), body[t] > body[t-1]; same quality filters",
+   "entry": "Short only with down major_trend",
+   "stop": "max(high[t-1], high[t]) + 1 tick",
+   "exit": "Invalidation: long white candle closing above pattern highs; otherwise exit longs only",
+   "avoid": "Shorting when major_trend is not down",
+   "quote": "Stop: `max(high[t-1], high[t]) + 1 tick`. Short only with a down `major_trend`; otherwise exit longs.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Dark-cloud cover (bearish, 2 bars, relaxed gap)",
+   "timeframe": "5m",
+   "context": "prior_up(t-1); bar t-1 white, body >= 0.6*range and >= avg_body; bar t black, high[t] > high[t-1], open[t] >= close[t-1], close below t-1 body by pen=0.5 (test 0.3, 0.7), close[t] > open[t-1], close within bottom 25% of range. Short only with down/flat major_trend",
+   "entry": "Short at close of bar t (or break of low[t] within 2 bars when pen < 0.5)",
+   "stop": "high[t] + 1 tick (Nison's stop at day 2's new high)",
+   "exit": "Trailing exit",
+   "avoid": "Penetration under 50% without further confirmation; uptrend (exit longs only)",
+   "quote": "Stop: `high[t] + 1 tick` (Nison's stop). Trailing exit.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Piercing pattern (bullish, 2 bars, relaxed gap)",
+   "timeframe": "5m",
+   "context": "prior_down(t-1); bar t-1 black, body >= 0.6*range and >= avg_body; bar t white, low[t] < low[t-1], open[t] <= close[t-1], close above midpoint of t-1 body, close[t] < open[t-1], body[t] >= 0.6*range[t]",
+   "entry": "Long at close of bar t",
+   "stop": "low[t] - 1 tick",
+   "exit": "Alternative: long black bar closing below pattern low; trailing exit",
+   "avoid": "Penetration under 50% (that is on-neck/in-neck/thrusting, bearish)",
+   "quote": "Entry long at the close of bar t. Stop: `low[t] - 1 tick`.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "On-neck / in-neck (bearish continuation)",
+   "timeframe": "5m",
+   "context": "Long black bar with prior_down, then small white bar (body <= 0.5*avg_body) with low[t] < low[t-1], closing near low[t-1] (on-neck) or slightly into the black body, up to 0.15*body (in-neck, assumed)",
+   "entry": "Sell-stop at low[t] - 1 tick, valid 3 bars",
+   "stop": "high[t] + 1 tick, or open[t-1] for wider stop",
+   "exit": "",
+   "avoid": "Without the new-low rule the shape degenerates into a small white bar after a black bar",
+   "quote": "Entry: sell-stop at `low[t] - 1 tick`, valid for 3 bars.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Thrusting pattern (trend-dependent continuation)",
+   "timeframe": "5m",
+   "context": "Long black bar, then white bar body >= 0.6*avg_body, low[t] < low[t-1], close between 15% and 50% into the black body",
+   "entry": "Bearish case (major_trend down): sell-stop below low[t]. Bullish case (major_trend up, or second thrusting within 24 bars): buy-stop above high[t]",
+   "stop": "Bearish: above high[t]; bullish: below low[t]",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bullish case: `major_trend` up (a pullback inside an uptrend), or a second thrusting pattern within N = 24 bars; buy-stop above `high[t]`, stop below `low[t]`.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-17",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strategy idea: dark-cloud/piercing as failed breakout at key levels",
+   "timeframe": "5m",
+   "context": "Bar t takes out prior-day high/low, 30-min opening-range high/low, or session high/low",
+   "entry": "Bar t closes back through the midpoint of bar t-1's body",
+   "stop": "Just beyond bar t's extreme",
+   "exit": "",
+   "avoid": "",
+   "quote": "Require bar t to take out a reference level (prior-day high/low, the 30-minute opening-range high/low, or the session high/low) and close back through the midpoint of bar t-1's body.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-18",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Intraday lacks real gaps; edge may be weaker",
+   "timeframe": "5m",
+   "context": "Gap confirmations (hanging man, dark-cloud, piercing) rarely exist between 5-minute bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The best confirmation (a real gap) mostly doesn't exist intraday, so the edge may be weaker on 5-minute bars than on dailies.",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-19",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Volume filters weaker at open/close",
+   "timeframe": "5m",
+   "context": "Program flow dominates ETF volume at open and close; opening-bar ranges are outsized",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on RVOL confirmation at open/close",
+   "quote": "Volume confirmation is weaker on ETFs at times dominated by program flow (open and close).",
+   "id": "books-nison-candlesticks-ch04-reversal-patterns-20",
+   "source": "knowledge-base/books/nison-candlesticks/ch04-reversal-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

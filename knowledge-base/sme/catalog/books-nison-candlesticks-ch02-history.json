@@ -1,0 +1,101 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch02-history.md",
+ "hash": "3f2c6f28782b8284",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:01:44+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chapter is historical narrative only; no trading rules, patterns, stops, exits or test results. Strategy ideas are the note-writer's loose inspirations, not Nison's rules, and are untested; the leader-confirmation idea does not define which reversal patterns or any stop/exit.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Historical origin of candlesticks",
+   "timeframe": "n/a",
+   "context": "Japanese rice trade, Tokugawa era; Dojima Rice Exchange called the first futures market",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candlestick analysis grew out of Japan's rice trade in the Tokugawa era (1600s-1700s).",
+   "id": "books-nison-candlesticks-ch02-history-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch02-history.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Candlesticks read crowd psychology, not fundamentals",
+   "timeframe": "any",
+   "context": "Basis of the candlestick method",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the method rests on reading **crowd psychology from price action**, not on fundamentals.",
+   "id": "books-nison-candlesticks-ch02-history-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch02-history.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading likened to battle",
+   "timeframe": "any",
+   "context": "Military terminology; trading needs strategy, psychology, strategic withdrawals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nison likens trading to battle: strategy, psychology, strategic withdrawals (p. 14).",
+   "id": "books-nison-candlesticks-ch02-history-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch02-history.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Backtest each pattern per instrument and time of day",
+   "timeframe": "5m (by time of day)",
+   "context": "Note-writer's idea loosely inspired by Homma studying past prices; not a rule from Nison",
+   "entry": "Trade a pattern live only where backtest shows edge on that ETF/time of day",
+   "stop": "",
+   "exit": "",
+   "avoid": "Patterns whose edge does not hold on a given ETF",
+   "quote": "Before trading any pattern live, backtest it separately on each of our ETFs (SPY, QQQ, IWM, XLK, XLF, XLE, UNG, GLD) and by time of day. Keep a pattern only where its edge holds.",
+   "id": "books-nison-candlesticks-ch02-history-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch02-history.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Leader confirmation for sector reversal patterns (untested idea)",
+   "timeframe": "5m",
+   "context": "Hypothesis to test; loosely inspired by Homma's information relay; no results reported",
+   "entry": "Reversal pattern on XLK/XLF/XLE with same-direction pattern on SPY or QQQ in same or previous 5m bar",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Test whether a reversal pattern on a sector ETF (XLK, XLF, XLE) works better when SPY or QQQ printed a same-direction pattern in the same or the previous 5-minute bar.",
+   "id": "books-nison-candlesticks-ch02-history-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch02-history.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE",
+    "SPY",
+    "QQQ"
+   ]
+  }
+ ]
+}

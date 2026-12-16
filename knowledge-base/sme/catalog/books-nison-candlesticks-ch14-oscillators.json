@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+ "hash": "c349fb42159ed2ce",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:08:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nison gives no entry, stop or exit rules. All bar counts, ATR multiples, thresholds and percentile bands are the note-writer's proposals and are untested. No test results are reported. The chart exhibits were lost in extraction. The RSI formula as printed is garbled, and the stochastic N ('Nineteen') is likely an OCR error. 'Major trend' and 'imperfect pattern' tolerance are left discretionary. The momentum bands were market-specific (heating oil), with no rule for setting them. The strategy ideas (trend-routed divergence, candle vs oscillator timing, overbought/oversold exit overlay, imperfect-pattern rescue) are proposals to test, not results.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Candles and oscillators complement each other",
+   "timeframe": "any",
+   "context": "Candles are subjective and oscillators are objective, so each covers the other's weaknesses.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candle patterns are subjective, while oscillators are mathematical and objective. Each covers the other's weaknesses",
+   "id": "books-nison-candlesticks-ch14-oscillators-01",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Divergence definition",
+   "timeframe": "any",
+   "context": "A new price high without a new oscillator high is bearish. A new price low without a new oscillator low is bullish.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a new price high without a new oscillator high is bearish (negative divergence); a new low without a new oscillator low is bullish (positive divergence).",
+   "id": "books-nison-candlesticks-ch14-oscillators-02",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overbought/oversold fails after breakouts",
+   "timeframe": "any",
+   "context": "Overbought/oversold readings are mainly useful in sideways markets. After a breakout from a congestion band the oscillator can stay overbought while price keeps rising.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading overbought readings after a breakout from a range.",
+   "quote": "After a breakout from a congestion band the oscillator can stay overbought while price keeps rising.",
+   "id": "books-nison-candlesticks-ch14-oscillators-03",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Momentum should expand with the trend",
+   "timeframe": "any",
+   "context": "Velocity should increase as a trend develops. Flattening is an early warning. Momentum tends to peak before price.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "velocity should increase as a trend develops. Flattening is an early warning.",
+   "id": "books-nison-candlesticks-ch14-oscillators-04",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Oscillator trend-direction rule",
+   "timeframe": "any (note suggests 5-min EMA(65) slope or daily prior close vs 20-day SMA as the trend)",
+   "context": "Act on oscillator signals in the direction of the dominant trend.",
+   "entry": "Bullish signal: buy only if the major trend is up. Bearish signal: short only if the prevailing trend is down.",
+   "stop": "",
+   "exit": "A counter-trend signal is used only to cover shorts (bullish signal) or liquidate longs (bearish signal).",
+   "avoid": "Opening positions on counter-trend signals.",
+   "quote": "Don't short on a bearish signal unless the prevailing trend is down. Otherwise use it to **liquidate longs**.",
+   "id": "books-nison-candlesticks-ch14-oscillators-05",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Candles signal earlier; oscillators filter candles",
+   "timeframe": "any",
+   "context": "Candles often signal before oscillator-only rules such as the RSI two-step. Oscillators filter misleading candle signals such as doji.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candles often give the signal **earlier** than oscillator-only rules",
+   "id": "books-nison-candlesticks-ch14-oscillators-06",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak pattern trusted with strong oscillator agreement",
+   "timeframe": "any",
+   "context": "A variation pattern (e.g. a morning star whose third candle did not push well into the first body) became credible through a stochastic divergence plus a bullish cross.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A weak or \"variation\" pattern can still be trusted when oscillators strongly agree",
+   "id": "books-nison-candlesticks-ch14-oscillators-07",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Candles unreliable with tiny bodies and overnight gaps",
+   "timeframe": "intraday",
+   "context": "Candles work poorly where many sessions are tiny bodies or doji and where overnight gaps distort the open. The note suggests building signals from regular-session bars and treating the overnight gap separately.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sessions dominated by doji or tiny bodies; opens distorted by gaps.",
+   "quote": "Candles work poorly where many sessions are tiny bodies or doji and where overnight gaps distort the open",
+   "id": "books-nison-candlesticks-ch14-oscillators-08",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "RSI parameters and zones",
+   "timeframe": "any",
+   "context": "RSI uses closes only. 9 and 14 periods are popular. Overbought is >70 (or 80), oversold <30 (or 20). Divergences mean more inside the OB/OS zones.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "9 and 14 periods are popular. Overbought is above 70 (or 80), oversold below 30 (or 20). Divergences mean more when they occur in the OB/OS zones",
+   "id": "books-nison-candlesticks-ch14-oscillators-09",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "RSI positive divergence + bullish engulfing",
+   "timeframe": "5-min (note's proposal)",
+   "context": "Lower swing low than the prior one (within 40 bars, swings ≥5 bars apart). RSI(14) at the new low ≥ prior-low RSI + 5. Prior-low RSI ≤30 (≤35 on 5-min). Nison's example: copper, RSI 28 at the first low, 39 at the second.",
+   "entry": "Close of a bullish engulfing on the current or next bar. Long only if the trend filter allows; otherwise cover shorts.",
+   "stop": "Below the new swing low − 0.1×ATR(14) (note's proposal)",
+   "exit": "Trail 1.0×ATR, or exit on a bearish candle with RSI >70 (note's proposal)",
+   "avoid": "Opening a long against a down trend.",
+   "quote": "the current bar or the next bar is a bullish engulfing (white body covers the prior black body).",
+   "id": "books-nison-candlesticks-ch14-oscillators-10",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "RSI negative divergence + bearish candles",
+   "timeframe": "5-min (note's proposal)",
+   "context": "Higher swing high with RSI ≥5 points lower; prior-high RSI ≥70 (or 65). Trigger: doji (|C−O| ≤0.1×range), shooting star, harami after a long white bar, or hanging man followed by a lower close.",
+   "entry": "Short on the trigger, only if the trend is down or flat; otherwise exit longs.",
+   "stop": "Above the swing high + 0.1×ATR",
+   "exit": "Not given",
+   "avoid": "Shorting in an up trend; relying on doji without RSI confirmation.",
+   "quote": "Short only if the trend is down or flat. Otherwise exit longs.",
+   "id": "books-nison-candlesticks-ch14-oscillators-11",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Doji can mislead without a filter",
+   "timeframe": "any",
+   "context": "Nison uses RSI to filter doji signals.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Acting on doji alone.",
+   "quote": "He uses RSI to filter doji, which \"can sometimes mislead you\".",
+   "id": "books-nison-candlesticks-ch14-oscillators-12",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Piercing/engulfing at an RSI divergence low vs the RSI two-step",
+   "timeframe": "5-min (note's proposal)",
+   "context": "Positive RSI divergence; optionally an RSI uptrend line holding. Piercing: prior black body ≥1.0×ATR; white bar opens ≤ prior close and closes above the prior body's midpoint but below the prior open. In Nison's example the candle signalled several days before step 2.",
+   "entry": "Test three timings: (a) candle close; (b) RSI crosses above its peak between the two lows; (c) candle entry, add on (b).",
+   "stop": "Below the low",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "The bullish engulfing plus divergence gave the signal several days before step 2.",
+   "id": "books-nison-candlesticks-ch14-oscillators-13",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Stochastic divergence + %K/%D cross + candle",
+   "timeframe": "5-min, Stoch(14,3,3) slow (note's proposal)",
+   "context": "Within 5 bars: a bullish candle at a swing low; a lower low with a higher slow %K; %D ≤25 at either low; slow %K crosses above %D. Short is the mirror with %D ≥75 and doji-after-long-white, dark cloud, bearish engulfing or shooting star.",
+   "entry": "Close of the cross bar",
+   "stop": "Below the swing low − 0.1×ATR (above the high for shorts)",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "Strict buy rule: %D ≤ 25 (oversold), plus a positive divergence, plus slow %K crossing above %D.",
+   "id": "books-nison-candlesticks-ch14-oscillators-14",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Momentum divergence doji + zero cross",
+   "timeframe": "5-min, MOM(10) (note's proposal)",
+   "context": "At a higher price high, a doji or long-legged doji (body ≤0.1×range, both shadows ≥0.3×range) with MOM below its prior swing-high value. This is a warning: tighten long stops.",
+   "entry": "Short only when MOM later closes below 0 while price is below the doji's low.",
+   "stop": "Above the doji high",
+   "exit": "Not given",
+   "avoid": "Shorting on the doji alone before the zero cross.",
+   "quote": "Short entry: only when MOM subsequently closes below 0 while price is below the doji's low. Stop above the doji high.",
+   "id": "books-nison-candlesticks-ch14-oscillators-15",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Momentum extreme + reversal candle",
+   "timeframe": "5-min, z = MOM(10)/ATR(14) (note's proposal)",
+   "context": "Per-symbol bands: z_hi = 90th and z_lo = 10th percentile over 20 sessions (Nison's bands were market-specific and asymmetric). Expect a pause or pullback, not necessarily a reversal.",
+   "entry": "z ≥ z_hi with evening star, harami cross or shooting star: exit longs, or short if the trend is down. z ≤ z_lo with a hammer: cover shorts, or go long if the trend is up.",
+   "stop": "Beyond the pattern extreme",
+   "exit": "Counter-trend target: 20-bar SMA",
+   "avoid": "Expecting a full reversal at the extremes.",
+   "quote": "At such extremes he expects \"sideways action or rallies\" rather than further extension",
+   "id": "books-nison-candlesticks-ch14-oscillators-16",
+   "source": "knowledge-base/books/nison-candlesticks/ch14-oscillators.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}
