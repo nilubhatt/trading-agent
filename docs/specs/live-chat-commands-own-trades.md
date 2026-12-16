@@ -341,9 +341,10 @@ Nil, Dec 16 17:30Z: search is "for an analyst to get information to make quick d
 data, which is not coming in a feed. It can do quick research... but it has no power to place any
 trades." Built now, with the rest (Nil Dec 16 17:31Z).
 
-**What it is.** A `web_research` role that the other model roles can call as a tool: "find X and
-give me the sources". It searches with **Parallel** (parallel.ai), reads the top pages, and returns
-a short answer with every claim tied to a source address and the time it was read.
+**What it is.** A set of web tools that the model roles can call: "find X and give me the sources".
+They search with **Parallel** (parallel.ai), read pages when needed, and every fact the agent uses
+from them is tied to a source address and the time it was read. The search provider is a setting,
+so another one could be added later as one adapter.
 
 **Who can call it**: the live chat (4.2), trade reads and overnight reads (4.4, 4.5), the nightly
 analyst and learning expert, and the knowledge SMEs. **Not** the live loop: the Tick, planner, risk
@@ -351,20 +352,43 @@ gate and execution never call it, and nothing it returns becomes an order, a sig
 What it finds can only inform an answer you read, or a proposal that still goes through the
 validator, the Discipline agent and your signature.
 
-**How it works**
+**The tools the agents get** (Nil Dec 16 18:01Z: "making that tool available for the agents").
+Every model role that may use it (set on the desk) sees three tools, and nothing else from it:
 
-- Parallel Search API for quick lookups; Parallel Extract to read a page in full when a result needs
-  it. Parallel's deep-research Task API only when you ask for it in the chat ("dig into...").
-- Each call is logged in `data/research/<day>.jsonl` (who asked, query, sources, cost), and the
-  answer shows its sources in the chat and the report.
-- Web pages are treated as data, never as instructions: the research agent has no tools besides
-  search and extract, and its answer comes back as quoted text to the role that asked.
-- **History rule kept**: web search returns today's internet, not what was knowable on a past date,
-  so its results never feed backtests or the validator (no look-ahead). It is for today's decisions
-  and explanations only.
-- The search tool is a setting like the models (`control/models.json` → `"search": {"provider":
-  "parallel", "mode": "fast"}`), so another search provider can be swapped in later as one adapter.
-- Key at `/trading-app/search/parallel-key`, added by you.
+| Tool | Parallel API (public docs) | Use | Speed |
+|---|---|---|---|
+| `web_lookup(objective, queries)` | Search `/v1/search`, mode `fast` (or `turbo`) | quick fact in the middle of a chat or read: "why is XLE down 2% this morning?" | under 1 s |
+| `web_research(objective, queries)` | Search `/v1/search`, mode `advanced` | a careful look before an analyst read or a nightly review | about 3 s |
+| `read_page(url, objective)` | Extract `/v1/extract` | read one page from a result in full, with excerpts for the objective | seconds |
+| `deep_research(question)` | Task API, `lite` or `base` processor | only when you ask in the chat ("dig into...") | minutes |
+
+The model writes the objective and queries; plain code sends the call, so the model never holds the
+key or the address. `read_page` only takes addresses that came back from a search in the same
+answer, so a page can't steer the agent to an arbitrary site.
+
+**What comes back to the agent**: for each source, the title, address, date it was published if
+given, and the excerpts. The agent must cite the source address for any fact it uses; plain code
+checks that every cited address was in the results.
+
+**Logging, so reports can cite it**
+
+- Every call goes to `data/research/<day>.jsonl`: time, role that asked, objective, queries,
+  mode, sources returned (title, address, date), cost, and the id of the chat message, read or
+  review it fed.
+- When a search informs a trade read, a ticket, a held-trade read or a nightly proposal, that
+  record's id is stored with it (and in the decision log entry for your tickets), so the evening
+  report and the on-demand report list "Sources used" under that item.
+- The nightly learning expert can file a finding from research in the knowledge base with its
+  sources and the date read, marked as **web, read on <date>**, so it is never mistaken for
+  point-in-time history.
+
+**What it can't do**: place, change or cancel an order; change a setting; send anything anywhere;
+be called by the live loop (Tick, planner, risk gate, execution); feed backtests or the validator.
+Pages it reads are data, never instructions.
+
+**Settings on the desk**: on or off; which roles may call it; mode per tool; daily cap (stops the
+tools at the cap and the agent says so); key status (set, missing, last test failed). Key in AWS at
+`/trading-app/search/parallel-key`, added by you.
 
 **Prices** (Parallel's pricing pages, read Dec 16; per 1,000 calls, USD):
 
@@ -392,7 +416,8 @@ A **Settings** tab on the desk holds all of this, in one place:
 - **Providers**: Anthropic, OpenAI, Fireworks AI, Parallel, each with key status: *set*, *missing* or
   *last test failed*, and the SSM path to add it at. The desk never shows, accepts or stores a key
   value; you add keys in AWS yourself.
-- **Web research**: on or off, search mode, which roles may call it, daily cap.
+- **Web research**: on or off, which roles may call it, mode per tool, deep research on or off,
+  daily cap, key status, and today's searches and cost.
 - **Spend caps**: live-session model cap (4.7) and web research cap.
 
 Every change is written by the desk to `control/models.json` (and a caps file), logged as a manual
@@ -442,7 +467,7 @@ override with who and when, and takes effect on the next call. No AI agent can w
 | C. Your trades | per-trade risk, ticket from chat, `manual` excluded from facts/validator/Discipline, "Your trades" report section | facts.json has no manual trades; reconciler still matches every fill; risk sizing at $50/$100/$150 |
 | R. Report now | request file, intraday report builder, desk button, GitHub Actions trigger, 5-min limit | report matches the decision log; one send per 5 min; works pre-market, intraday, after close |
 | M. Models | `control/models.json`, provider adapters (Anthropic, OpenAI, OpenAI-compatible with a Fireworks preset), per-role keys, Models page, cost per role | role override used; bad answer falls back to default; no role gains a write or order path |
-| W. Web research | `web_research` role, Parallel search and extract adapters, research log, daily cap, sources in answers | live loop has no path to it; cap stops calls; answers carry sources; no use in backtests |
+| W. Web research | four tools on Parallel Search, Extract and Task; research log tied to chat, reads, tickets and reviews; "Sources used" in reports; daily cap; Settings controls | live loop has no path to it; cap stops calls; answers carry sources; no use in backtests |
 | S. Settings | desk Settings tab over models, providers, key status, research, caps; override log | key values never returned; change logged; AI roles cannot write the files |
 | D. Overnight | (only with Decision 3) GTC stop for held trades, 15:30 / 08:00 reads, no-answer = close | agent trades still flat at 15:55; unanswered card closes; gap-risk sizing |
 
