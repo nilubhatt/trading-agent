@@ -110,3 +110,13 @@ enter at the next bar's open and hold to 15:55; full form = his stop entry, stop
   (above) the day's open. Scan form only.
 Same bar as the other stage-1 rules: at least 100 trades, Benjamini-Hochberg q <= 0.05 over every
 trial, at least 2 bps net of the spread, both halves and 2 in 3 years the same sign.
+
+
+## Dec 16 2026: how the loop works now
+- Every rule must show no edge on a pure random walk (ladder check `no_edge_on_random_walk`), and
+  fills at or past their own stop are no trade (the climax-range review found the old engine scored
+  them as wins).
+- Rules are tested in context (knowledge-base/rules/strategies-in-context.md, Nil's direction): a
+  context card written before the test, context knowable before the trade, all checks on the
+  in-context trades, every context tried counted as a trial, and the selector's mix tested as one.
+- Independent reviewers run before the locked years, not after.
