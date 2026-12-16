@@ -35,3 +35,4 @@ Read only, from Nil's own course membership, through his signed-in browser. Noth
 | [13C](13C.md) | Always In (part 3): scalping and swing trading | 35 | 1-3 s lines near 03:28, 06:38, 08:04 |
 | [14A](14A.md) | Trends (part 1): what a trend is; higher lows and lower highs | 49 | none missing; early cut-offs near 01:09 and 02:15 re-read |
 | [14B](14B.md) | Trends (part 2): when not clear, a trading range; breakout is strongest; 80% rule | 48 | possible few-word gap at 21:12-21:17; tail 27:13-28:37 re-read |
+| [14C](14C.md) | Trends (part 3): types of trends; traps; every channel is a flag (75%) | 46 | none missing; silent transitions only, read to 24:59 |
