@@ -294,6 +294,46 @@ Resources:
             ScheduleExpression: "cron(30 16 ? * MON-FRI *)"
             ScheduleExpressionTimezone: America/New_York
 
+  # ---------- knowledge SMEs (API version only): Claude key only; reads the knowledge base and
+  # writes only knowledge-base/sme/. No Alpaca, no signing key, no settings ----------
+  KnowledgeFunction:
+    Type: AWS::Serverless::Function
+    Condition: ApiReview
+    Properties:
+      Handler: trading_agent.aws_handlers.knowledge_handler
+      Timeout: 900
+      MemorySize: 1024
+      Environment:
+        Variables:
+          ANTHROPIC_KEY_PARAM: !Ref AnthropicKeyParam
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: s3:GetObject
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/*"
+            - Effect: Allow
+              Action: s3:PutObject
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state/repo/knowledge-base/sme/*"
+            - Effect: Allow
+              Action: s3:ListBucket   # so a missing file reads as missing, not as access denied
+              Resource: !Sub "arn:aws:s3:::trading-agent-${AWS::AccountId}-state"
+            - Effect: Allow
+              Action: ssm:GetParameter
+              Resource: !Sub "arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter${AnthropicKeyParam}"
+            - Effect: Allow
+              Action: kms:Decrypt
+              Resource: "*"
+              Condition:
+                StringEquals: {"kms:ViaService": !Sub "ssm.${AWS::Region}.amazonaws.com"}
+      Events:
+        Evenings:
+          Type: ScheduleV2
+          Properties:
+            # every 20 minutes 6 PM-11:40 PM ET; each run picks up where the last stopped and does
+            # nothing when no source has changed
+            ScheduleExpression: "cron(0/20 18-23 ? * * *)"
+            ScheduleExpressionTimezone: America/New_York
+
   # ---------- validator: signing key only. Runs no AI and cannot trade ----------
   ValidateFunction:
     Type: AWS::Serverless::Function

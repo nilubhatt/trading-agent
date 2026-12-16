@@ -24,6 +24,7 @@ AWS_OWNED = [
     "review/discipline/",
     "review/reconcile/",
     "knowledge-base/reconciliation/",
+    "knowledge-base/sme/",
     "control/",
     "review/inbox/*/facts.json",
     "review/inbox/*/packet.md",

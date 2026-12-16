@@ -252,6 +252,34 @@ def cmd_discipline(a) -> int:
     return 0
 
 
+def cmd_sme(a) -> int:
+    """Knowledge SMEs: the analyst catalogs the knowledge base, the senior expert ranks what to test.
+    Uses the Claude API (key from the environment only). Never trades, never touches settings."""
+    import json as _json
+    from .knowledge import sme
+    from .review.reviewers.api import ClaudeApiAgents
+
+    files = _store(a)
+    analyst, senior = ClaudeApiAgents(effort="medium"), ClaudeApiAgents(effort="high")
+
+    def call(role, prompt, schema):
+        return (senior if role == "kb_senior" else analyst)(role, prompt, schema)
+
+    if a.action == "status":
+        idx = sme._load_index(files)
+        print(_json.dumps({"sources": len(sme.list_sources(files)), "pending": len(sme.pending_sources(files, idx)),
+                           "cataloged": len(idx.get("sources", {})), "senior": idx.get("senior", {})}, indent=1))
+        return 0
+    if a.action == "analyst":
+        out = sme.run_analyst(files, call, budget_s=a.budget)
+    elif a.action == "senior":
+        out = sme.run_senior(files, call, force=a.force)
+    else:
+        out = sme.run(files, call, budget_s=a.budget)
+    print(_json.dumps(out, indent=1, default=str))
+    return 0
+
+
 def cmd_research(a) -> int:
     """Our own strategy research: fetch public event sources, or scan the design years for
     patterns (GitHub Actions "pattern research"). Never trades, never reads the vault."""
@@ -485,6 +513,15 @@ def main(argv=None) -> int:
     rs_.add_argument("--ordinary", action="store_true",
                      help="scan: judge rules on ordinary sessions only (big-news sessions reported apart)")
     rs_.set_defaults(fn=cmd_research)
+
+    sm = sub.add_parser("sme", help="knowledge analyst + senior trading expert (never trades)")
+    sm.add_argument("action", choices=["status", "analyst", "senior", "all"])
+    sm.add_argument("--s3", action="store_true", help="use the AWS bucket instead of this checkout")
+    sm.add_argument("--bucket")
+    sm.add_argument("--repo", default=str(REPO))
+    sm.add_argument("--budget", type=float, default=780.0, help="analyst: seconds before stopping (resumes later)")
+    sm.add_argument("--force", action="store_true", help="senior: rank even if sources are pending or unchanged")
+    sm.set_defaults(fn=cmd_sme)
 
     a = ap.parse_args(argv)
     return a.fn(a)
