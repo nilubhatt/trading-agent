@@ -229,6 +229,22 @@ def history_handler(event, context):
     return json.loads(json.dumps(history_run.run(_files(), AlpacaPaperBroker(), budget_s=budget), default=str))
 
 
+def knowledge_handler(event, context):
+    """Knowledge SMEs (never trades): the analyst catalogs new or changed knowledge-base sources,
+    then the senior trading expert re-ranks what to test. Writes only knowledge-base/sme/."""
+    _load_secrets()
+    from .knowledge import sme
+    from .review.reviewers.api import ClaudeApiAgents
+
+    analyst, senior = ClaudeApiAgents(effort="medium"), ClaudeApiAgents(effort="high")
+
+    def call(role, prompt, schema):
+        return (senior if role == "kb_senior" else analyst)(role, prompt, schema)
+
+    budget = max(60.0, context.get_remaining_time_in_millis() / 1000 - 300) if context else 600.0
+    return json.loads(json.dumps(sme.run(_files(), call, budget_s=budget), default=str))
+
+
 def tradingview_webhook_handler(event, context):
     """Public HTTPS endpoint (Lambda function URL) for TradingView alerts. Checks the sender's
     address and the passphrase, records the request and queues valid alerts. The minute runner
