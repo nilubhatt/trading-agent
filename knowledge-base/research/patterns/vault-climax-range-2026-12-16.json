@@ -1,0 +1,117 @@
+[
+ {
+  "lead": "Q60f_5|SPY",
+  "sessions": 490,
+  "first_day": "2025-01-02",
+  "last_day": "2026-12-15",
+  "trades": 107,
+  "net_bps_total": 1110.6,
+  "net_bps_per_trade": 10.38,
+  "win_rate": 0.664,
+  "years": {
+   "2025": 495.5,
+   "2026": 615.1
+  },
+  "beat_random": 1.0,
+  "random_median_bps": -25.0,
+  "checks": {
+   "made_money": true,
+   "random": true
+  },
+  "passed": true,
+  "design_net_bps_per_trade": 6.54,
+  "design_trades_per_year": 38.9
+ },
+ {
+  "lead": "Q60f_5|QQQ",
+  "sessions": 490,
+  "first_day": "2025-01-02",
+  "last_day": "2026-12-15",
+  "trades": 168,
+  "net_bps_total": 2191.5,
+  "net_bps_per_trade": 13.04,
+  "win_rate": 0.661,
+  "years": {
+   "2025": 710.6,
+   "2026": 1481.0
+  },
+  "beat_random": 1.0,
+  "random_median_bps": 0.4,
+  "checks": {
+   "made_money": true,
+   "random": true
+  },
+  "passed": true,
+  "design_net_bps_per_trade": 8.82,
+  "design_trades_per_year": 59.1
+ },
+ {
+  "lead": "Q60f_5|IWM",
+  "sessions": 488,
+  "first_day": "2025-01-02",
+  "last_day": "2026-12-15",
+  "trades": 178,
+  "net_bps_total": 2942.5,
+  "net_bps_per_trade": 16.53,
+  "win_rate": 0.713,
+  "years": {
+   "2025": 1075.2,
+   "2026": 1867.2
+  },
+  "beat_random": 1.0,
+  "random_median_bps": -47.8,
+  "checks": {
+   "made_money": true,
+   "random": true
+  },
+  "passed": true,
+  "design_net_bps_per_trade": 10.5,
+  "design_trades_per_year": 71.8
+ },
+ {
+  "lead": "Q60f_5|GLD",
+  "sessions": 488,
+  "first_day": "2025-01-02",
+  "last_day": "2026-12-15",
+  "trades": 185,
+  "net_bps_total": 1569.6,
+  "net_bps_per_trade": 8.48,
+  "win_rate": 0.622,
+  "years": {
+   "2025": 465.6,
+   "2026": 1104.0
+  },
+  "beat_random": 1.0,
+  "random_median_bps": -201.2,
+  "checks": {
+   "made_money": true,
+   "random": true
+  },
+  "passed": true,
+  "design_net_bps_per_trade": 4.56,
+  "design_trades_per_year": 82.6
+ },
+ {
+  "lead": "Q60f_5|UNG",
+  "sessions": 487,
+  "first_day": "2025-01-02",
+  "last_day": "2026-12-15",
+  "trades": 90,
+  "net_bps_total": 104.6,
+  "net_bps_per_trade": 1.16,
+  "win_rate": 0.5,
+  "years": {
+   "2025": 128.8,
+   "2026": -24.2
+  },
+  "beat_random": 1.0,
+  "random_median_bps": -712.1,
+  "checks": {
+   "made_money": true,
+   "random": true
+  },
+  "passed": true,
+  "design_net_bps_per_trade": 19.52,
+  "design_trades_per_year": 64.2
+ }
+]
