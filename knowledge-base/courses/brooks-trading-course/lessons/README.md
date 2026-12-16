@@ -39,3 +39,4 @@ Read only, from Nil's own course membership, through his signed-in browser. Noth
 | [14D](14D.md) | Trends (part 4): Trend From The Open; trending trading ranges; broad channels and stairs | 50 | recap tail 31:01-31:28 not captured (summary only); read to 31:28 |
 | [14E](14E.md) | Trends (part 5): tight channels; broad vs tight; small pullback trends and body gaps | 54 | none missing; silent 32:37-32:52; recap tail re-read after rewind; read to 32:52 |
 | [15A](15A.md) | Breakouts (part 1): what a breakout is; 80% rule, most breakouts fail; reversal is a breakout; TR = BLSHS | 51 | none missing; silent transitions only; recap tail re-read after rewind; read to 30:24 |
+| [15B](15B.md) | Breakouts (part 2): need follow-through; trends try to reverse, fade unconfirmed reversals; breakouts can begin small; managing strong breakouts | 49 | none missing; silent transitions only; recap tail re-read after rewind; read to 26:33; scratch paraphrased from 07:30 |
