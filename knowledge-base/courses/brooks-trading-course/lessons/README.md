@@ -31,3 +31,4 @@ Read only, from Nil's own course membership, through his signed-in browser. Noth
 |---|---|---|---|
 | [23A](23A.md) | Final Flags | 48 | captions at 15:58-16:02 and 18:39-18:41 partly caught |
 | [13A](13A.md) | Always In | 54 | a few seconds of slide transitions |
+| [13B](13B.md) | Always In (part 2) | 49 | short caption gaps near 05:39, 07:35, 09:12-11:08 |
