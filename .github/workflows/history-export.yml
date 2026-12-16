@@ -1,0 +1,53 @@
+# Copies price history from the state bucket into a private, short-lived workflow artifact, so the
+# independent reviewers (who work outside AWS) can rebuild and stress-test a lead on the same bars.
+# Read-only on AWS; never trades, never writes settings, commits nothing.
+name: history export
+
+on:
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "Comma-separated ETFs, e.g. SPY,QQQ,IWM,GLD,UNG"
+        type: string
+        default: "SPY,QQQ,IWM,GLD,UNG"
+      minute:
+        description: "Also copy 1-minute bars where they exist"
+        type: boolean
+        default: true
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  export:
+    if: github.ref == 'refs/heads/main' && vars.AWS_SYNC_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+      - name: Download
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          SYMS: ${{ inputs.symbols }}
+          MINUTE: ${{ inputs.minute }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          for s in $(echo "$SYMS" | tr ',' ' '); do
+            case "$s" in *[!A-Z]*|"") echo "bad symbol"; exit 1;; esac
+            aws s3 cp "s3://$BUCKET/repo/history/5min/$s/" "history/5min/$s/" --recursive --no-progress --only-show-errors
+            if [ "$MINUTE" = "true" ]; then
+              aws s3 cp "s3://$BUCKET/repo/history/1min/$s/" "history/1min/$s/" --recursive --no-progress --only-show-errors || true
+            fi
+          done
+          du -sh history/*
+          find history -name '*.csv' | sort | head -200
+      - uses: actions/upload-artifact@v4
+        with:
+          name: price-history
+          path: history/
+          retention-days: 7
+          compression-level: 9
