@@ -14,6 +14,8 @@ Asked for by Nil (trading-build channel, Dec 16 15:42-15:45Z).
    the best entry, target and stop from our chart reading". The analyst gives feedback from the
    current chart and news; he decides whether it goes in.
 4. **Overnight holds of his own trades**, his decision each time, after a chat on chart and news.
+5. **Report on demand** (Dec 16 17:11Z, his words): "one agent should be able to give me the report
+   and the rationales at anytime of the day when asked.. just mail it to me".
 
 His answers (Dec 16 15:45Z, his words): "Yes, keep my trades out of the agent track record.
 Holding overnight will be my decision. Risk-taking will be default unless I specify a different
@@ -173,7 +175,44 @@ Only if you approve Decision 3. Flow each day:
 
 The agent's own trades are never held overnight; `FLATTEN_BY_ET` stays for them.
 
-### 4.6 Safety and cost controls
+### 4.6 Report on demand, emailed
+
+Today the detailed report is built once, after the close (`report/daily.py`, EndOfDay), from the
+day's finished files. The new **report-now** job builds the same report for the day so far, at any
+hour, and emails it to the same Gmail the evening report goes to.
+
+**How you ask** (any of these):
+
+- the desk: an **Email me the report** button on the Reports tab;
+- the desk chat: "send me the report" (the analyst shows a card, you tap **Send**);
+- this channel in Duet, from your phone: you say "send me the report" and I start a GitHub Actions
+  run that drops a request file into the bucket (the sync role can already write there); the live
+  runner picks it up within a minute. No AWS sign-in needed.
+
+**What's in it** (same rule as the evening report, `knowledge-base/rules/evening-report-detail.md`:
+which data points drove which decision):
+
+- account now: equity, day P&L vs the 1% stop, drawdown vs the 10% halt, pause and sit-out state;
+- the agent's open trades: entry inputs, stop now and every stop move, open P&L, what would close it;
+- closed trades so far, each with its entry data, sizing, exit and P&L;
+- signals not taken, with the reason and the numbers behind it (from the decision log);
+- the morning bias and how it is tracking; commands and manual overrides so far;
+- your own trades in their own section (kept out of the agent's numbers);
+- before the open: the plan for the day instead (bias, calendar, which ETFs are moving enough);
+  after the close: the full evening report once it exists.
+
+**Rationales come from the log, not from a model.** Every "why" in the report is the plain-code
+reason and the numbers the decision log recorded at the time, so it can't be made up afterwards.
+Optionally the analyst adds a short summary at the top, marked as the analyst's read (Decision 7).
+
+**Limits**: at most one report every 5 minutes; requests from anyone other than your signed-in
+desk session or this channel's GitHub run are ignored. Each request and send is logged in
+`data/report-requests/<day>.jsonl`.
+
+The same report is always on the desk Reports tab as well. (Spam: Nil fixed the Gmail filing
+himself on Dec 16, so the report-now email uses the existing sender.)
+
+### 4.7 Safety and cost controls
 
 - Chat input accepted only from the signed-in, allow-listed desk session.
 - Model: Claude Opus 5.5 (the review's model). Daily chat spend cap (default **$5/day**), shown in the
@@ -204,7 +243,10 @@ The agent's own trades are never held overnight; `FLATTEN_BY_ET` stays for them.
    lot of bars and news), so a busy day is about $1-5. Keep Opus 5.5 with a $5/day cap, or use Sonnet
    5.5 at about half the cost?
 6. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
-   record, (d) overnight. Each paper-tested and shown to you before the next.
+   record, (d) overnight. Each paper-tested and shown to you before the next. The report on demand
+   needs no model and no new risk, so it can come first if you like.
+7. **Analyst summary on top of the on-demand report?** Plain report costs nothing to run; adding a
+   few lines from the analyst costs roughly $0.10-0.50 a report on Opus 5.5.
 
 ## 6. Build plan (after sign-off; tests first, as with the decision loop)
 
@@ -213,6 +255,7 @@ The agent's own trades are never held overnight; `FLATTEN_BY_ET` stays for them.
 | A. Chat | `DeskChatFunction`, read tools, Chat panel, chat log, spend cap | tools return the decision-log rows; no write or order path exists; cap stops calls |
 | B. Commands | `control/commands/`, sit-out, tighten, flatten-all, time limit, override kinds | gate refuses a loosening; sit-out blocks only agent entries in that ETF; replay without overrides |
 | C. Your trades | per-trade risk, ticket from chat, `manual` excluded from facts/validator/Discipline, "Your trades" report section | facts.json has no manual trades; reconciler still matches every fill; risk sizing at $50/$100/$150 |
+| R. Report now | request file, intraday report builder, desk button, GitHub Actions trigger, 5-min limit | report matches the decision log; one send per 5 min; works pre-market, intraday, after close |
 | D. Overnight | (only with Decision 3) GTC stop for held trades, 15:30 / 08:00 reads, no-answer = close | agent trades still flat at 15:55; unanswered card closes; gap-risk sizing |
 
 Each phase: branch, tests, your yes, deploy from GitHub Actions after the close, sip kept.
