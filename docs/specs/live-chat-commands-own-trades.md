@@ -306,7 +306,8 @@ which stored key it uses. The key itself still goes into AWS by you, not through
 *Which service.* A web search (Dec 16, at Nil's ask) found no multi-model text service named
 "Firefly AI" (Adobe Firefly makes images). The likely match is **Fireworks AI**, which serves many
 models through an OpenAI-style API: base address `https://api.fireworks.ai/inference/v1`, a Bearer
-key, model names like `accounts/fireworks/models/<name>`. Name still to confirm with Nil.
+key, model names like `accounts/fireworks/models/<name>`. **Confirmed by Nil, Dec 16 17:52Z: "Yes,
+Fireworks".**
 
 *How it is built either way.* A generic **OpenAI-compatible provider**: on the desk you set its
 base address, which stored key it uses, and the model name. Fireworks ships as a preset with that
@@ -411,8 +412,8 @@ override with who and when, and takes effect on the next call. No AI agent can w
    `advanced` for analyst reads, Extract when needed, deep research only when you ask, and a $2/day
    cap (my suggestion); or Search only, no Extract or deep research; or wait. You'd sign up and add
    the key yourself.
-7. **Firefly AI (first build).** Is it Fireworks AI (fireworks.ai)? Built as a generic
-   OpenAI-compatible provider with Fireworks as a preset, so this only sets the preset's name.
+7. **Firefly AI (first build).** *Settled Dec 16 17:52Z: it is Fireworks AI.* Built as a generic
+   OpenAI-compatible provider with Fireworks as the preset.
 8. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
    record, (d) overnight. Each paper-tested and shown to you before the next. The report on demand
    needs no model and no new risk, so it can come first if you like.
