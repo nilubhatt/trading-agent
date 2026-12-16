@@ -389,7 +389,7 @@ A **Settings** tab on the desk holds all of this, in one place:
   a Fireworks profile can pick from Fireworks' model list. A profile in use by a role can't be
   retired until the role moves.
 - **Roles**: the default profile and the profile per role (4.8), with each role's spend today.
-- **Providers**: Anthropic, OpenAI, Firefly AI, Parallel, each with key status: *set*, *missing* or
+- **Providers**: Anthropic, OpenAI, Fireworks AI, Parallel, each with key status: *set*, *missing* or
   *last test failed*, and the SSM path to add it at. The desk never shows, accepts or stores a key
   value; you add keys in AWS yourself.
 - **Web research**: on or off, search mode, which roles may call it, daily cap.
