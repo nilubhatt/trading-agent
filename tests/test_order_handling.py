@@ -275,3 +275,74 @@ def test_the_report_email_result_is_recorded_either_way():
     rec = aws_handlers.send_report(files, "2026-12-14", {"subject": "s"}, sender=boom)
     assert rec["sent"] is False and "not verified" in rec["error"]
     assert "reports/2026-12-14.email.json" in files.files
+
+
+# ---- Dec 16 fix: Tuesday's leftover shorts stayed open all day ------------------------------------
+def _stuck_cancel(broker, symbol, times):
+    """An order for ``symbol`` whose cancel does not clear for ``times`` tries (pending_cancel)."""
+    oid = broker._id()
+    broker.orders[oid] = dict(symbol=symbol, status="accepted", qty=1, px=None, stop=1.0, leg=None, replaced_by=None)
+    real_cancel = broker.cancel
+    left = {"n": times}
+
+    def cancel(o):
+        if o == oid and left["n"] > 0:
+            left["n"] -= 1
+            return  # Alpaca accepted the cancel but the order is still open
+        real_cancel(o)
+    broker.cancel = cancel
+    return oid
+
+
+def test_a_leftover_that_cannot_close_at_first_is_retried_until_flat(monkeypatch):
+    monkeypatch.setattr(runner, "CANCEL_WAIT_SECONDS", 0.0)
+    monkeypatch.setattr(runner.time, "sleep", lambda s: None)
+    broker = AlpacaLike()
+    broker.pos = {"GLD": -105}
+    _stuck_cancel(broker, "GLD", times=2)
+    state, files = {"log": [], "alerts": []}, _MemFiles()
+    assert runner.close_leftovers(broker, state, files, "2026-12-16", known=set()) == ["GLD"]
+    assert broker.positions() == {"GLD": -105} and runner.unresolved_leftovers(state) == ["GLD"]
+    runner.close_leftovers(broker, state, files, "2026-12-16", known=set())  # next minute: still stuck
+    runner.close_leftovers(broker, state, files, "2026-12-16", known=set())  # cancel clears, close sent
+    assert broker.positions() == {} and broker.closes == 1
+    runner.close_leftovers(broker, state, files, "2026-12-16", known=set())
+    assert runner.unresolved_leftovers(state) == []
+    import json as _j
+    recs = _j.loads(files.files["data/carryover/2026-12-16.json"])
+    assert len(recs) == 1 and recs[0]["close_order"] and recs[0]["closed_at"] and "error" not in recs[0]
+    assert any("now flat" in a for a in state["alerts"])
+
+
+def test_no_new_entry_in_a_symbol_whose_leftover_is_still_open():
+    engine, broker, state, orders = _setup(symbol="SPY", side=Side.LONG, qty=10, stop=99.0, px=100.0)
+    state["leftovers"] = {"XLE": {"qty": -354, "tries": 3, "closed": False}}
+    engine.pending["XLE"] = EnterAction("XLE", Side.SHORT, 100, 60.0, "orb_placeholder", "t")
+    res = runner._execute([EnterAction("XLE", Side.SHORT, 100, 60.0, "orb_placeholder", "t")],
+                          engine, broker, orders, state, T0)
+    assert res == [(False, "a position left open from an earlier session is not closed yet")]
+    assert "XLE" not in broker.pos and "XLE" not in orders and "XLE" not in engine.pending
+    state["leftovers"]["XLE"]["closed"] = True
+    engine.pending["XLE"] = EnterAction("XLE", Side.SHORT, 100, 60.0, "orb_placeholder", "t")
+    engine.last_price["XLE"] = 59.0
+    res = runner._execute([EnterAction("XLE", Side.SHORT, 100, 60.0, "orb_placeholder", "t")],
+                          engine, broker, orders, state, T0)
+    assert "a position left open" not in res[0][1]
+
+
+def test_a_stop_that_is_no_longer_open_closes_the_trade_next_tick():
+    engine, broker, state, orders = _setup()
+    broker.orders[orders["GLD"]["stop"]]["status"] = "canceled"  # gone, trade still open
+    runner._execute([MoveStopAction("GLD", 336.5, "trail")], engine, broker, orders, state, T0)
+    assert orders["GLD"]["exit_failed"] == "stop order no longer open"
+    runner._execute(runner.retry_exits(engine, orders), engine, broker, orders, state, T0 + timedelta(minutes=1))
+    assert broker.positions() == {}
+
+
+def test_a_stop_that_already_filled_is_left_to_the_fill_sync():
+    engine, broker, state, orders = _setup()
+    broker.fire_stop("GLD")
+    runner._execute([MoveStopAction("GLD", 336.5, "trail")], engine, broker, orders, state, T0)
+    assert not _errors(state) and "exit_failed" not in orders["GLD"]
+    runner._sync_fills(engine, broker, orders, state)
+    assert "GLD" not in engine.open_trades

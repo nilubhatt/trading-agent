@@ -30,3 +30,12 @@ in the repo is lost at the next sync. That happened to the fill-buffer entry on 
 - Desk API: GET /api/reports (days, newest first) and GET /api/report?day= (the same Markdown the email carries, plus the email send record). Read-only; the desk already reads repo/*.
 - Desk page: new "Evening reports" view (tab "Reports"), in the Full desk layout and a new "Reports" layout. Rendered with textContent only.
 - Email sender left as is (Nil didn't ask to change it).
+
+## 2026-12-16: leftover positions are closed until flat (Nil: "Yes, fix and deploy")
+- Tue Dec 15: Monday's GLD/XLE/XLF shorts were found at the open, but a cancel had not cleared
+  after 3 seconds, the close was refused once and never tried again, and new XLE/XLF trades then
+  overlapped the leftovers.
+- Now: each leftover is retried every minute until Alpaca shows it flat (cancel wait 5 s); no new
+  entry in that symbol until then; a stop that is no longer open closes its trade instead of
+  leaving it unprotected; after the close the runner reads Alpaca's real positions and raises an
+  alert if any remain. Incident: knowledge-base/incidents/2026-12-14-stop-orders.md.
