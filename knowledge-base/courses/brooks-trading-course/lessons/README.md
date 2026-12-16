@@ -36,3 +36,4 @@ Read only, from Nil's own course membership, through his signed-in browser. Noth
 | [14A](14A.md) | Trends (part 1): what a trend is; higher lows and lower highs | 49 | none missing; early cut-offs near 01:09 and 02:15 re-read |
 | [14B](14B.md) | Trends (part 2): when not clear, a trading range; breakout is strongest; 80% rule | 48 | possible few-word gap at 21:12-21:17; tail 27:13-28:37 re-read |
 | [14C](14C.md) | Trends (part 3): types of trends; traps; every channel is a flag (75%) | 46 | none missing; silent transitions only, read to 24:59 |
+| [14D](14D.md) | Trends (part 4): Trend From The Open; trending trading ranges; broad channels and stairs | 50 | recap tail 31:01-31:28 not captured (summary only); read to 31:28 |
