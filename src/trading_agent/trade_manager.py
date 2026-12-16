@@ -13,6 +13,8 @@
    - ``tighter``: whichever of swing and ATR protects more profit.
 4. Giveback cap: once the trade has been up ``giveback_from_usd``, it never gives back more than
    ``max_giveback_pct`` of its best open profit.
+5. Give-back lock (Dec 16): once the trade has been up ``lock_from_r`` x its risk budget, the stop
+   keeps at least ``lock_keep_pct`` of the best open profit.
 
 There is no profit target or cap: $100 is a minimum aim, and a trade stays open while the stop
 holds, until the strategy says the setup is gone or the 15:55 ET flatten. Stops only move in the
@@ -85,6 +87,10 @@ def update_stop(trade: OpenTrade, high: float, low: float, atr: float, risk: dic
         candidates.append(trail_level(trade, recent, atr, risk))
     if peak_profit >= risk["giveback_from_usd"]:
         keep = peak_profit * (1 - risk["max_giveback_pct"])
+        candidates.append(trade.entry_price + sign * keep / trade.qty)
+    lock_from = float(risk.get("lock_from_r") or 0.0) * float(risk.get("risk_per_trade_usd") or 0.0)
+    if lock_from > 0 and peak_profit >= lock_from:
+        keep = peak_profit * float(risk.get("lock_keep_pct", 0.5))
         candidates.append(trade.entry_price + sign * keep / trade.qty)
     if not candidates:
         return None

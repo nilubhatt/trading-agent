@@ -39,3 +39,19 @@ in the repo is lost at the next sync. That happened to the fill-buffer entry on 
   entry in that symbol until then; a stop that is no longer open closes its trade instead of
   leaving it unprotected; after the close the runner reads Alpaca's real positions and raises an
   alert if any remain. Incident: knowledge-base/incidents/2026-12-14-stop-orders.md.
+
+## 2026-12-16: five lessons live for Dec 17 (Nil's override of the discipline hold)
+
+- Nil: "I think those changes are good enough to go now.. why waste tomorrows session.. all 5 are
+  signed off by me" (Dec 16 22:24 UTC). Hold was 17 trades over 3 sessions vs 20 over 5.
+- One index bet per direction; profit lock past 1R keeps 50%; fill using over 40% of the stop room
+  closes next bar; skip trades whose costs exceed 10% of the risk budget; no entries 30 min before
+  to 10 min after scheduled releases. Rule page: rules/lessons-dec-16.md.
+- Past-data run results version 4 adds a profit lock on vs off comparison.
+
+## 2026-12-16: phone sign button
+
+- GitHub Actions "sign settings" (workflow_dispatch, main only) runs sign-params behind the GitHub
+  environment `sign-settings`, which needs Nil's approval before it runs. Its AWS role
+  (infra/sign-access.yaml, stack trading-agent-sign-access) can read only the signing key and write
+  only the signed settings. Agents never start or approve it. Steps: INSTALL.md.

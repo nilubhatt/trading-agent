@@ -64,6 +64,13 @@ WEEKLY_EVENTS = [  # (weekday Mon=0, time ET, name, groups, impact)
     (3, "10:30", "EIA natural gas storage report", ["commodities"], "high"),
     (4, "13:00", "Baker Hughes rig count", ["commodities", "sectors"], "medium"),
 ]
+# The ETFs each weekly release moves (for the no-entry window around it). Calendar events
+# (FOMC, CPI, jobs) move every ETF in their groups.
+WEEKLY_EVENT_SYMBOLS = {
+    "EIA weekly oil inventories": ["XLE"],
+    "EIA natural gas storage report": ["UNG"],
+    "Baker Hughes rig count": ["UNG", "XLE"],
+}
 FLAT_PCT = 0.15          # |score| below this (percent) reads as flat
 HIGH_GAP_PCT = {"UNG": 2.0}
 DEFAULT_HIGH_GAP_PCT = 1.0
@@ -89,7 +96,7 @@ def events_for(day: str, files) -> list[dict]:
     for wd, t, name, groups, impact in WEEKLY_EVENTS:
         if d.weekday() == wd:
             out.append({"time": t, "name": name + " (usual day; holiday weeks can shift it)",
-                        "groups": groups, "impact": impact})
+                        "groups": groups, "impact": impact, "symbols": WEEKLY_EVENT_SYMBOLS.get(name, [])})
     return sorted(out, key=lambda e: e["time"])
 
 

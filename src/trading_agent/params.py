@@ -101,8 +101,13 @@ EXIT_PARAM_SPACE: dict[str, ParamSpec] = {
     # Nil's design has no profit cap ($100 is a minimum aim, Dec 12 2026). A fixed target is only
     # for past-data tests unless he signs it in himself: human-only, like the sit-out settings.
     "target_r": ParamSpec(0.0, 0.0, 5.0, help="Close on a bar that ends this many times the risk budget in profit (0 = no target). Human-only."),
+    # Give-back lock (Nil signed off Dec 16, lesson: winners gave back most of their open profit).
+    # Once a trade has been up this many times its risk budget, the stop keeps at least
+    # lock_keep_pct of the best open profit. 0 turns it off. Human-only.
+    "lock_from_r": ParamSpec(1.0, 0.0, 3.0, help="Open profit, in risk budgets, after which the stop keeps part of the best profit (0 = off). Human-only."),
+    "lock_keep_pct": ParamSpec(0.5, 0.2, 0.9, help="Share of the best open profit the give-back lock keeps. Human-only."),
 }
-HUMAN_ONLY_EXITS = ("target_r",)
+HUMAN_ONLY_EXITS = ("target_r", "lock_from_r", "lock_keep_pct")
 
 # Per group or symbol: a more volatile instrument risks less per trade. Effective risk per trade
 # = account risk_per_trade_usd x risk_scale. UNG (natural gas) starts at half size.

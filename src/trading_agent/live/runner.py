@@ -274,6 +274,7 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     events = premarket.events_for(day, files)
     bias = premarket.load(files, day) or {}
     engine.set_morning(bias.get("symbols", {}), trends, premarket.high_impact_groups(events))
+    engine.set_events(events)  # Dec 16 lesson: no new entries around scheduled releases
     # Replay check: keep a copy of the engine as it stands after the morning setup, and journal
     # every call into it from here on. After the close the copy is fed the same calls (replay.py).
     import pickle

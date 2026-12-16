@@ -39,6 +39,16 @@ def _fingerprint(r) -> str:
     return hashlib.sha256(blob.encode()).hexdigest()[:16]
 
 
+def _lessons_off(monkeypatch):
+    """The Dec 16 lessons (Nil signed them off) change decisions on purpose; with them off,
+    every other decision must still match the locked fingerprints."""
+    import trading_agent.engine as E
+    monkeypatch.setattr(E, "INDEX_CLUSTER", ())
+    monkeypatch.setattr(E, "MAX_FILL_DRIFT", 99.0)
+    monkeypatch.setattr(E, "MAX_COST_SHARE", 99.0)
+    monkeypatch.setattr(E.Engine, "_news_block", lambda self, sym, when: None)
+
+
 def _repo_params():
     return P.merged(json.loads((REPO / "config/params.json").read_text()))
 
@@ -50,8 +60,12 @@ def test_behavior_lock_default_rulebook_trades_exactly_as_before(seed, monkeypat
     import trading_agent.sizing as sizing
     monkeypatch.setattr(sizing, "ENTRY_SLIP_ATR", 0.0)
     monkeypatch.setattr(sizing, "ENTRY_SLIP_MIN_USD", 0.0)
+    _lessons_off(monkeypatch)
     bars = synthetic.generate(list(UNIVERSE), date(2026, 1, 5), 60, seed=seed)
-    r = run_backtest(bars, _repo_params())
+    p = _repo_params()
+    for g in p["groups"].values():
+        g["exits"]["lock_from_r"] = 0.0
+    r = run_backtest(bars, p)
     n, net, sha = LOCK[seed]
     assert (len(r.trades), round(sum(t.net_pnl for t in r.trades), 2), _fingerprint(r)) == (n, net, sha)
 

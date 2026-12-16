@@ -93,6 +93,8 @@ class OpenTrade:
     context: dict = field(default_factory=dict)
     #: Every stop move: when, from, to, the price and best price at the time.
     stop_moves: list = field(default_factory=list)
+    #: Set when the engine decides to close the trade at the next bar (e.g. fill too close to the stop).
+    close_reason: str | None = None
 
     def unrealized(self, price: float) -> float:
         return (price - self.entry_price) * self.qty * self.side.sign

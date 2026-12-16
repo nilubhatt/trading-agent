@@ -37,11 +37,27 @@ from .models import (
     Action, Bar, ClosedTrade, EnterAction, ExitAction, MoveStopAction, OpenTrade, Side, Signal,
 )
 from .sizing import entry_slip_per_share, risk_usd, shares_for_risk
+from .universe import round_trip_cost_per_share
 from . import sit_out
 from .strategies import BarContext, registry
 from .params import resolve
 from .trade_manager import update_stop
 from .universe import UNIVERSE, costs_for, group_of, sell_fees
+
+# -- Lessons Nil signed off on Dec 16 (live from Dec 17). Fixed in code: the nightly review
+# cannot loosen them. See knowledge-base/rules/lessons-dec-16.md.
+# 1. SPY, QQQ and IWM move together: one index bet per direction at a time.
+INDEX_CLUSTER = ("SPY", "QQQ", "IWM")
+# 3. A fill that already used this share of the stop room (price moved toward the stop before
+#    the fill) leaves a stop too tight to survive noise: the trade is closed at the next bar.
+MAX_FILL_DRIFT = 0.40
+# 4. Skip a trade whose round-trip costs (spread, stop slippage, fees) would eat more than this
+#    share of its risk budget.
+MAX_COST_SHARE = 0.10
+# 5. No new entries in an ETF from this long before a scheduled release that moves it to this
+#    long after.
+NEWS_BEFORE_MIN = 30
+NEWS_AFTER_MIN = 10
 
 PRIOR_DAYS_KEPT = 10  # sessions of daily open/high/low/close kept for strategies (live seeds ~14)
 
@@ -161,6 +177,7 @@ class Engine:
         self.exit_context: dict[str, dict] = {}   # symbol -> the inputs behind an exit the engine asked for
         self.day: str | None = None
         self.trades_today = 0
+        self.news_windows: dict[str, list[tuple[int, int, str]]] = {}  # symbol -> (from_min, to_min, name), ET minutes
 
         # Rule tables (rulebook.py): which strategies may trade, decided by a signed table lookup.
         # The built-in default allows every enabled strategy at full size (unchanged behavior).
@@ -195,6 +212,9 @@ class Engine:
         self.morning = {}
         self.regime = {}
         self.movement = {}
+        from .premarket import events_for  # weekly releases are known from the date alone
+        self.news_windows = {}
+        self._add_events(events_for(day, None))
         for s in self.symbols:
             self.ranges[s].start_day()
             self._close_prior_day(s)
@@ -327,6 +347,14 @@ class Engine:
             if against:
                 self._reject(sig, bar.ts, against, inputs)
                 continue
+            news = self._news_block(sym, bar_end)
+            if news:
+                self._reject(sig, bar.ts, news, inputs)
+                continue
+            cluster = self._cluster_block(sym, sig.side)
+            if cluster:
+                self._reject(sig, bar.ts, cluster, inputs)
+                continue
             if decision is not None and (decision.size_mult != 1.0 or decision.row_id != "default"):
                 inputs = {**inputs, "rule": {"row": decision.row_id, "size_mult": decision.size_mult,
                                              "rulebook": self.rulebook_hash,
@@ -368,6 +396,49 @@ class Engine:
             "trades_today": self.trades_today,
             "open_positions": len(self.open_trades) + len(self.pending),
         }
+
+    # -- scheduled releases (lesson 5) ------------------------------------------------------------
+    @_journaled
+    def set_events(self, events: list[dict]) -> None:
+        """Today's scheduled releases from the calendar (FOMC, CPI, jobs, weekly EIA): no new entries
+        in the ETFs a release moves from NEWS_BEFORE_MIN before it to NEWS_AFTER_MIN after."""
+        self.news_windows = {}
+        self._add_events(events)
+
+    def _add_events(self, events: list[dict]) -> None:
+        for e in events or []:
+            try:
+                h, m = str(e.get("time", "")).split(":")
+                at = int(h) * 60 + int(m)
+            except ValueError:
+                continue
+            syms = e.get("symbols") or [s for s in UNIVERSE if group_of(s) in (e.get("groups") or [])]
+            for sym in syms:
+                w = (at - NEWS_BEFORE_MIN, at + NEWS_AFTER_MIN, str(e.get("name", "release")))
+                lst = self.__dict__.setdefault("news_windows", {}).setdefault(sym, [])
+                if w not in lst:
+                    lst.append(w)
+
+    def _news_block(self, sym: str, when: datetime) -> str | None:
+        t = et_time(when)
+        now = t.hour * 60 + t.minute
+        for lo, hi, name in getattr(self, "news_windows", {}).get(sym, ()):
+            if lo <= now <= hi:
+                return f"no new entries around {name} ({NEWS_BEFORE_MIN} min before to {NEWS_AFTER_MIN} min after)"
+        return None
+
+    def _cluster_block(self, sym: str, side: Side) -> str | None:
+        if sym not in INDEX_CLUSTER:
+            return None
+        for other in INDEX_CLUSTER:
+            if other == sym:
+                continue
+            t = self.open_trades.get(other)
+            p = self.pending.get(other)
+            held = (t is not None and t.side is side) or (p is not None and p.side is side)
+            if held:
+                return f"{other} already carries the index bet this way (SPY, QQQ and IWM move together)"
+        return None
 
     # -- morning bias and multi-day trend (inputs that can only make us pickier) ------------------
     @_journaled
@@ -460,6 +531,11 @@ class Engine:
     def _manage_open_trade(self, trade: OpenTrade, bar: Bar, ctx: BarContext, end_t) -> list[Action]:
         if end_t >= guardrails.FLATTEN_BY_ET:
             return [ExitAction(trade.symbol, "flat by the close")]
+        why = getattr(trade, "close_reason", None)
+        if why:
+            self.exit_context[trade.symbol] = {"why": why, "bar_close": bar.close,
+                                               "at": (bar.ts + self.bar).isoformat()}
+            return [ExitAction(trade.symbol, "fill too close to the stop")]
         strat = self._strategy(trade)
         if strat is not None and not strat.setup_valid(trade, ctx):
             self.exit_context[trade.symbol] = {
@@ -505,6 +581,10 @@ class Engine:
                               budget, self.account["max_notional_per_trade"], slip=slip)
         if qty <= 0:
             return self._reject(sig, ts, "size rounds to zero shares", inputs)
+        trip_cost = round_trip_cost_per_share(sig.symbol, est_entry, stop_exit=True) * qty
+        if trip_cost > MAX_COST_SHARE * budget:
+            return self._reject(sig, ts, f"round-trip costs ${trip_cost:.2f} are over {MAX_COST_SHARE:.0%} "
+                                         f"of the ${budget:.0f} risk budget", inputs)
         new_risk = risk_usd(sig.symbol, est_entry, sig.stop_price, qty)
         open_risk = self.open_risk_usd()
         ok, why = self.guard.can_open(equity, open_risk, new_risk)
@@ -632,6 +712,14 @@ class Engine:
         if ctx:
             ctx["fill"] = {"price": price, "qty": qty, "at": ts.isoformat(),
                            "vs_estimate": round((price - ctx["sizing"]["est_entry"]) * side.sign, 4)}
+        planned = abs((ctx.get("sizing") or {}).get("stop_distance") or 0.0)
+        if planned > 0:
+            used = 1.0 - (price - action.stop_price) * side.sign / planned  # share of the stop room gone
+            if used > MAX_FILL_DRIFT:
+                trade.close_reason = (f"fill used {used:.0%} of the stop room (over {MAX_FILL_DRIFT:.0%}); "
+                                      "stop too tight to hold")
+                if ctx:
+                    ctx["fill"]["stop_room_used"] = round(used, 3)
         trade.context = ctx
         self.open_trades[symbol] = trade
         self.trades_today += 1

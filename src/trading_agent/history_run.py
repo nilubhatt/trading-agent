@@ -28,7 +28,7 @@ from .review import ladder
 from .universe import GROUPS, UNIVERSE
 
 RESULTS_DIR = "knowledge-base/test-results"
-RESULTS_VERSION = 3  # bump when the results gain a part, so the next run redoes them
+RESULTS_VERSION = 4  # bump when the results gain a part, so the next run redoes them
 
 
 def invariants(res, params: dict) -> list[str]:
@@ -147,6 +147,15 @@ def _news_counts(files, budget_s: float) -> dict:
         return {"status": "error", "error": type(e).__name__}
 
 
+def _lock_off(params: dict) -> dict:
+    """The live settings with the Dec 16 profit lock switched off (for the comparison only)."""
+    import copy
+    p = copy.deepcopy(params)
+    for g in (p.get("groups") or {}).values():
+        g.setdefault("exits", {})["lock_from_r"] = 0.0
+    return p
+
+
 def _run(files, broker, today: date | None = None, first_year: int = history.FIRST_YEAR, budget_s: float = 780,
         random_runs: int = 100, sample_days: int = 20, backfill_budget_s: float | None = None) -> dict:
     """One AWS run has 15 minutes and the whole job takes longer, so it goes in steps saved to a
@@ -210,6 +219,20 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
                     "days": ys["portfolio"]["days"], "daily_loss_stops": ys["guard"]["daily_loss_stops"],
                     "drawdown_halt_on": ys["guard"]["drawdown_halt_on"],
                     "groups": {g: v["net"] for g, v in ys["groups"].items()}}
+        save()
+        did += 1
+    # Dec 16 lesson 2 (give-back): the same years with the profit lock off, to compare
+    off = work.setdefault("fresh_years_lock_off", {})
+    p_off = _lock_off(params)
+    for y in years:
+        if y in off:
+            continue
+        if did and left() < 60:
+            return {"status": "in progress", "step": "profit lock comparison", "done": len(off), "of": len(years)}
+        yr = run_backtest([b for b in bars if session_day(b.ts)[:4] == y], p_off, rulebook=rb)
+        ys = perf.summarize(yr, syms)
+        off[y] = {"net": ys["portfolio"]["net"], "max_drawdown_usd": ys["portfolio"]["max_drawdown_usd"],
+                  "trades": ys["trades"]["count"], "win_rate": ys["trades"]["win_rate"]}
         save()
         did += 1
     # sample sessions, a few at a time
@@ -277,6 +300,23 @@ def _run(files, broker, today: date | None = None, first_year: int = history.FIR
                      f"{v['trades']} | {perf._pct(v['win_rate'])} | {v['flat_days']} of {v['days']} | "
                      f"{v['daily_loss_stops']} | {str(v['drawdown_halt_on'])[:10] if v['drawdown_halt_on'] else 'no'} | "
                      f"{perf._m(v['max_drawdown_usd'])} |")
+    off = work.get("fresh_years_lock_off", {})
+    if off:
+        on_net = sum(v["net"] for y, v in fresh.items() if y in off)
+        off_net = sum(v["net"] for y, v in off.items())
+        better = sum(1 for y, v in off.items() if y in fresh and fresh[y]["net"] > v["net"])
+        extra += ["", "## Profit lock (Dec 16 lesson): on vs off", "",
+                  "With the lock on, once the best open profit reaches 1x the risk budget the stop keeps half of it. "
+                  "Same years, same settings otherwise, each year a fresh account.", "",
+                  f"Total net with the lock: {perf._m(on_net)}; without: {perf._m(off_net)}. "
+                  f"The lock did better in {better} of {len(off)} years.", "",
+                  "| Year | Net, lock on | Net, lock off | Largest drop, on | Largest drop, off | Win rate, on | Win rate, off |",
+                  "|---|---|---|---|---|---|---|"]
+        for y, v in sorted(off.items()):
+            f = fresh.get(y, {})
+            extra.append(f"| {y} | {perf._m(f.get('net'))} | {perf._m(v['net'])} | {perf._m(f.get('max_drawdown_usd'))} | "
+                         f"{perf._m(v['max_drawdown_usd'])} | {perf._pct(f.get('win_rate'))} | {perf._pct(v['win_rate'])} |")
+        data["fresh_years_lock_off"] = off
     extra += ["", "## Invariants (checked on every trade)", "",
              ("- All held: every trade risked no more than the per-trade budget, closed the same day, and no trade "
               "started after a daily stop or the drawdown halt." if not inv else
