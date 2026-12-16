@@ -1,0 +1,95 @@
+{
+ "step": "learner",
+ "who": "learner agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T21:30:57+00:00",
+ "inputs": {
+  "prompt": {
+   "sha256": "3de47dd28c0c71f7fd53ab157ec7c97f962ecd01fe7418b7d75578b8be0d9783",
+   "chars": 16808
+  }
+ },
+ "output_sha256": "575fe69410816cea0547d400cfe1e19bfc72ce09576272e31af042b9efa49d48",
+ "note": "",
+ "output": {
+  "lessons": [
+   {
+    "lesson": "2026-12-16: A leftover short can outlive more than one session. GLD -105 from Dec 14 could not be closed at the Dec 15 open because open orders still held the shares. It was only closed at the Dec 16 session start, at 333.942381. A safety close is not done until the broker confirms the position is flat.",
+    "cites": [
+     "R27",
+     "R37",
+     "R1"
+    ]
+   },
+   {
+    "lesson": "2026-12-16: The GLD leftover's P&L before costs ($335.35) is an execution outcome from an unmanaged position. It is not evidence for or against any strategy and stays out of strategy statistics.",
+    "cites": [
+     "R1"
+    ]
+   },
+   {
+    "lesson": "2026-12-16: When Alpaca answers a stop change with 422 'order is not open', sending the same change to the same order id again cannot work. On Dec 15 the XLF stop move hit order d9ec77ac seven times between 16:50 and 17:50 UTC. Why that order was no longer open is not stated in the report.",
+    "cites": [
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R36"
+    ]
+   },
+   {
+    "lesson": "2026-12-16: When positions carry over from an earlier session, the reconciler skips the equity comparison. Tonight's $519.79 equity change was therefore not checked against recorded P&L. A matching share and P&L table does not by itself prove the account matches.",
+    "cites": [
+     "R2"
+    ]
+   }
+  ],
+  "fixes_needed": [
+   {
+    "problem": "On Dec 15, MoveStopAction for XLF kept sending a PATCH to order d9ec77ac after Alpaca answered 'order is not open', seven times in about an hour. The Dec 16 fix ('close a trade whose stop is no longer open') may cover this. A person should confirm it does, and that the system re-checks the order's state instead of retrying the same id.",
+    "cites": [
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R36"
+    ]
+   },
+   {
+    "problem": "The report status says 'clean' while its items include an unmanaged position, a skipped equity check, and many system errors. The status logic should not call such a day clean.",
+    "cites": [
+     "R1",
+     "R2",
+     "R26",
+     "R27",
+     "R28",
+     "R29",
+     "R37"
+    ]
+   },
+   {
+    "problem": "The XLE (-354) and XLF (-430) leftovers flagged at the Dec 15 open could not be closed then. Tonight's report has no item showing either was closed; only GLD has a closing item. A person should check their current state at Alpaca. XLF was also reported as 523 shares on Dec 14 and -430 on Dec 15; the report does not explain the difference.",
+    "cites": [
+     "R25",
+     "R28",
+     "R29",
+     "R1",
+     "R37"
+    ]
+   },
+   {
+    "problem": "Tonight's report for 2026-12-16 lists system errors timestamped Dec 14 and Dec 15. A person should check whether the reconciler reads log lines outside the report date, so that old errors are not repeated or counted twice in later reports.",
+    "cites": [
+     "R3",
+     "R26",
+     "R30",
+     "R36"
+    ]
+   }
+  ],
+  "notes": "The Dec 14 errors match the known incident: 422 'order already replaced' on stop moves, and 403 'insufficient qty available' on exits while stops held the shares. That incident is recorded as fixed in commit b760774, so it adds no new lesson. No orders were refused today and no unsent orders were found. The share and P&L table matches for all 8 symbols. The report does not say whether GLD's table P&L includes the leftover close."
+ }
+}

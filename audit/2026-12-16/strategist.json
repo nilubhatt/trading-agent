@@ -1,0 +1,17 @@
+{
+ "step": "strategist",
+ "who": "strategist agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T21:32:10+00:00",
+ "inputs": {
+  "prompt": {
+   "sha256": "080f00ef1b6bc42ae199102629bf120612e523af666ebf3f91fae3f8833806c6",
+   "chars": 157932
+  }
+ },
+ "output_sha256": "c8df8759039e69c04b3f2e68be612a4022fb1509ec83882283cb8edf40dd68cf",
+ "note": "",
+ "output": {
+  "proposals": [],
+  "notes": "No changes proposed tonight. Every possible scope is below the discipline auditor's evidence bar, so any proposal would be held back before testing.\n\nSample size and timing:\n- The account has 17 trades (live.3d.account.trades), under the 20-trade minimum.\n- Each group is further below it: equity_index 7, sectors 6, commodities 4.\n- Only 3 sessions have run since the v1 settings of 2026-12-13, so the 5-sessions-since-last-change rule also blocks every scope.\n- The backtest of current settings produced 0 trades (bt.account.trades = 0), so it gives no baseline to compare a change against.\n- The only live strategy is orb_placeholder, a pipeline-test placeholder. Tuning it would fit noise.\n\nPatterns to watch, not act on yet:\n\n1. equity_index.\n- live.3d.group.equity_index.net_pnl is -285.37, profit_factor 0.13, with 4 of 7 exits on stop_loss.\n- The three index shorts fired together at 14:50 on both 2026-12-15 and 2026-12-16. SPY and QQQ stopped out in the same minute both days (2026-12-15#1/#2; 2026-12-16#2/#3).\n- This behaves as one correlated bet. Candidate future tests, once 20+ group trades and 5 sessions exist: a group or symbol risk_scale below 1.0, or account.max_concurrent_positions.\n- For context, every equity_index buy-and-hold was negative over the period: SPY -711.61, QQQ -75.59, IWM -1179.02.\n\n2. Give-back after breakeven.\n- Today's 4 winners took $214 while price ran a further $415 after the exits.\n- Trades showing this: 2026-12-16#1 (best 135.52, closed 17.7), #6 (163.71 to 72.54), #7 (121.24 to 36.82), #8 (144.16 to 84.10), and 2026-12-15#6 (closed +1.71).\n- A wider trail would mean chasing bigger wins, which the instructions rank below cutting losses and costs. Revisit with more sessions.\n\n3. Costs on UNG and XLE.\n- UNG is 0 for 3: net -82.42 with 14.65 spread paid.\n- XLE is 0 for 2: net -81.57 with 11.8 spread paid.\n- Costs are a large share of these small losses, but 2-3 trades per symbol is noise.\n- symbols.UNG.sizing.risk_scale is already 0.5.\n\nOther notes:\n- Sectors are positive (net_pnl 210.99, profit_factor 3.59), but almost all of it comes from XLF's 2 trades.\n- The morning bias scored 38% on the day over 21 calls and was ignored as a basis for any change.\n- No re-proposals arise: the change log shows no rejected changes."
+ }
+}
