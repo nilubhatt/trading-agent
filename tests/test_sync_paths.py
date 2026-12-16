@@ -17,10 +17,11 @@ def test_repo_never_overwrites_what_aws_owns():
     for path in ["config/params.json", "config/params.sig", "data/trades/2026-12-14.json",
                  "knowledge-base/changelog.md", "knowledge-base/journal/2026-12-14.md",
                  "review/outcomes/2026-12-14.json", "audit/2026-12-14/validator.json",
-                 "src/trading_agent/guardrails.py", ".git/config"]:
+                 "src/trading_agent/__pycache__/cli.cpython-312.pyc", ".git/config"]:
         assert not _would_sync(up, path), path
+    # the code goes up (Nil runs sign-params from CloudShell, Dec 16) but never comes back down
     for path in ["knowledge-base/strategies/x/README.md", "review/inbox/2026-12-14/critiques.json",
-                 "audit/2026-12-14/critic.json"]:
+                 "audit/2026-12-14/critic.json", "src/trading_agent/guardrails.py"]:
         assert _would_sync(up, path), path
 
 

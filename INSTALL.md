@@ -125,6 +125,16 @@ Do these in order. Steps marked *you* need your own sign-in or click.
    cd ~/ta && PYTHONPATH=src python3 -m trading_agent sign-params --s3 --who nil --params config/params.json
    ```
 
+   **Signing later, from CloudShell, with no GitHub access (Dec 16):** the evening sync copies the
+   code to the bucket, so CloudShell can fetch it. Don't pass `--params`, so it starts from the
+   settings that are signed now:
+
+   ```
+   rm -rf ~/ta/src && aws s3 sync s3://trading-agent-489642051562-state/repo/src ~/ta/src --exclude "*__pycache__*"
+   python3 -c "import boto3" 2>/dev/null || pip3 install --user boto3
+   cd ~/ta && PYTHONPATH=src python3 -m trading_agent sign-params --s3 --bucket trading-agent-489642051562-state --who nil --enable <path> --disable <path>
+   ```
+
 9. Check it is armed (section "Is it armed?" below).
 
 ## Check how it's doing

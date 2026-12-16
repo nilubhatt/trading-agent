@@ -45,6 +45,9 @@ REPO_OWNED = [
     "infra/deploy-access.yaml",
     # One-time setup for the phone sign button (INSTALL.md, "Sign settings from your phone").
     "infra/sign-access.yaml",
+    # The code, so Nil can run the human-only commands (sign-params) from AWS CloudShell
+    # without GitHub access. Nothing in AWS runs it from here; Lambdas use the deployed package.
+    "src/",
 ]
 
 # The review agents' answers are written once per day: in the repo by the channel version, or in
@@ -78,6 +81,7 @@ def repo_to_s3_args() -> list[str]:
         args += ["--exclude", p + "*" if p.endswith("/") else p]
     for p in AGENT_ANSWERS:  # last filter wins
         args += ["--include", p]
+    args += ["--exclude", "*__pycache__*"]
     return args
 
 
