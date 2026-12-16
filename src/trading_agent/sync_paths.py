@@ -43,6 +43,8 @@ REPO_OWNED = [
     # One-time setup for phone deploys: in S3 so CloudFormation's quick-create link can read it
     # (INSTALL.md, "Deploy from your phone"). Only the sync role and Nil can write it.
     "infra/deploy-access.yaml",
+    # One-time setup for the phone sign button (INSTALL.md, "Sign settings from your phone").
+    "infra/sign-access.yaml",
 ]
 
 # The review agents' answers are written once per day: in the repo by the channel version, or in
