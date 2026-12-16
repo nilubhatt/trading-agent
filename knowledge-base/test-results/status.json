@@ -1,4 +1,19 @@
 {
- "step": "started",
- "at": "2026-12-16T06:00:35+00:00"
+ "step": "finished",
+ "result": {
+  "status": "already written",
+  "json": "knowledge-base/test-results/history-2026-12-16.json",
+  "congress_trades": {
+   "status": "no key yet"
+  },
+  "news_counts": {
+   "days": 3589,
+   "refused": 4
+  },
+  "minute_bars": {
+   "stored": 0,
+   "remaining": 0
+  }
+ },
+ "at": "2026-12-16T09:09:12+00:00"
 }
