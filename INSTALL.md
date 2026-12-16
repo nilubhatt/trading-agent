@@ -429,19 +429,10 @@ next trading day. If it says the 10% drawdown halt fired, only a person can clea
 **Something else.** The Lambda logs (Check how it's doing > Live) usually name the problem. The
 design is in docs/ARCHITECTURE.md and the longer setup notes are in docs/SETUP.md.
 
-## Sign settings from your phone (human only)
+## Sign settings from your phone: not set up (Dec 16)
 
-The "sign settings" workflow signs new live settings as Nil. GitHub holds every run until Nil
-approves it, and only an approved run can reach the signing key.
-
-One-time setup:
-1. GitHub: repo Settings > Environments > New environment, name it `sign-settings`. Tick
-   "Required reviewers" and add `nilubhatt`. Under "Deployment branches and tags" pick
-   "Selected branches" and add `main`. Save.
-2. AWS console (us-east-2): CloudFormation > Create stack > With new resources. Amazon S3 URL:
-   `https://trading-agent-489642051562-state.s3.us-east-2.amazonaws.com/repo/infra/sign-access.yaml`.
-   Stack name `trading-agent-sign-access`, keep the defaults, tick the IAM acknowledgement, Submit.
-
-Each time: Actions > "sign settings" > Run workflow. Put the strategy paths in "Turn on" and
-"Turn off" (comma lists), run it, then open the run and press "Review deployments" > Approve.
-The last step prints what is live in each group.
+Nil's GitHub plan has no "Required reviewers" for private repos, so a phone sign button would
+run without his approval. It was removed on Dec 16 and he signs from his laptop with
+`sign-params` as before. Do NOT create the `trading-agent-sign-access` stack from
+infra/sign-access.yaml unless the repo moves to a plan with Required reviewers and the
+workflow is rebuilt behind that approval.

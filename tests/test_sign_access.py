@@ -29,23 +29,16 @@ def _tag(loader, suffix, node):
 _CfnLoader.add_multi_constructor("!", _tag)
 
 
-def _workflow():
-    return yaml.safe_load((ROOT / ".github/workflows/sign-params.yml").read_text())
-
-
 def _sign_role():
     doc = yaml.load((ROOT / "infra/sign-access.yaml").read_text(), Loader=_CfnLoader)
     return doc["Resources"]["GitHubSignRole"]["Properties"]
 
 
-def test_workflow_runs_only_by_hand_on_main_in_the_approval_environment():
-    wf = _workflow()
-    triggers = wf.get(True) or wf.get("on")  # PyYAML reads "on" as True
-    assert list(triggers) == ["workflow_dispatch"]
-    job = wf["jobs"]["sign"]
-    assert job["environment"] == "sign-settings"
-    assert "refs/heads/main" in job["if"]
-    assert "--who nil" in (ROOT / ".github/workflows/sign-params.yml").read_text()
+def test_no_workflow_can_sign_settings():
+    """Nil's plan has no Required reviewers on private repos, so no workflow may sign (Dec 16)."""
+    for wf in (ROOT / ".github/workflows").glob("*.yml"):
+        text = wf.read_text()
+        assert "sign-params" not in text and "sign-rulebook" not in text, wf.name
 
 
 def test_sign_role_trusts_only_the_environment():

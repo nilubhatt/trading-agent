@@ -55,3 +55,7 @@ in the repo is lost at the next sync. That happened to the fill-buffer entry on 
   environment `sign-settings`, which needs Nil's approval before it runs. Its AWS role
   (infra/sign-access.yaml, stack trading-agent-sign-access) can read only the signing key and write
   only the signed settings. Agents never start or approve it. Steps: INSTALL.md.
+
+- Dec 16 23:05Z: removed. Nil's GitHub plan has no Required reviewers on private repos, so the
+  workflow would run without his approval. He signs from his laptop. A test now fails if any
+  workflow runs sign-params or sign-rulebook. Don't create the trading-agent-sign-access stack.
