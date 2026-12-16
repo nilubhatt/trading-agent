@@ -15,7 +15,12 @@ Asked for by Nil (trading-build channel, Dec 16 15:42-15:45Z).
    current chart and news; he decides whether it goes in.
 4. **Overnight holds of his own trades**, his decision each time, after a chat on chart and news.
 5. **Report on demand** (Dec 16 17:11Z, his words): "one agent should be able to give me the report
-   and the rationales at anytime of the day when asked.. just mail it to me".
+   and the rationales at anytime of the day when asked.. just mail it to me". With an analyst
+   summary on top (his "sure", 17:14Z).
+6. **Any model, any provider, per agent** (Dec 16 17:14Z, his words): "the agent is fungable with
+   whatever model and API keys I pick... different models available for me to configure for
+   different agents.. the on-demand agent can even be haiku or sonnet or gpt 5.. for different roles
+   I should be able to override the default".
 
 His answers (Dec 16 15:45Z, his words): "Yes, keep my trades out of the agent track record.
 Holding overnight will be my decision. Risk-taking will be default unless I specify a different
@@ -69,9 +74,8 @@ Gaps this spec fills:
 ### 4.1 Where it lives
 
 A **Chat** panel in the trading desk (web and the installed Pixel app), next to the order ticket.
-Same Google sign-in and allow-list as the desk. One new Lambda, `DeskChatFunction`, holds the Claude
-key (the same SSM parameter the Review Lambda reads, stack
-parameter default `/trading-app/anthropic-key`); the desk Lambda itself still holds no trading call and no model key.
+Same Google sign-in and allow-list as the desk. One new Lambda, `DeskChatFunction`, reads the model
+key of whichever provider the chat role is set to (4.8); the desk Lambda itself still holds no trading call and no model key.
 
 Each chat message from the analyst can carry one of three cards you act on:
 
@@ -203,7 +207,8 @@ which data points drove which decision):
 
 **Rationales come from the log, not from a model.** Every "why" in the report is the plain-code
 reason and the numbers the decision log recorded at the time, so it can't be made up afterwards.
-Optionally the analyst adds a short summary at the top, marked as the analyst's read (Decision 7).
+The analyst adds a short summary at the top, marked as the analyst's read (Nil said yes, Dec 16).
+Its model is set like every other role (4.8).
 
 **Limits**: at most one report every 5 minutes; requests from anyone other than your signed-in
 desk session or this channel's GitHub run are ignored. Each request and send is logged in
@@ -215,11 +220,75 @@ himself on Dec 16, so the report-now email uses the existing sender.)
 ### 4.7 Safety and cost controls
 
 - Chat input accepted only from the signed-in, allow-listed desk session.
-- Model: Claude Opus 5.5 (the review's model). Daily chat spend cap (default **$5/day**), shown in the
-  panel; at the cap the chat stops answering, commands and tickets still work by tap.
+- Model: whatever `desk_chat` is set to (4.8). Daily model spend cap across all live-session roles
+  (default **$5/day**), shown in the panel; at the cap the chat stops answering, commands and tickets
+  still work by tap.
 - Rate: at most one model call at a time per session.
 - Every ticket and command is re-checked by plain code when tapped (current price, side of stop,
   halts, pause), so a stale chat answer cannot send a bad order.
+
+### 4.8 Models: a default plus a per-role override, any provider
+
+Today every model call goes through one class (`review/reviewers/api.py`, `ClaudeApiAgents`) with
+one model for all roles (`REVIEW_MODEL`, default Claude Opus 5.5), and one Anthropic key.
+
+**New: one model settings file, `control/models.json`**, with a default and an override per role:
+
+```json
+{
+  "default": {"provider": "anthropic", "model": "claude-opus-5-5"},
+  "roles": {
+    "report_summary": {"provider": "anthropic", "model": "claude-haiku-5-5"},
+    "desk_chat":      {"provider": "openai",    "model": "<the model you pick>"}
+  }
+}
+```
+
+A role with no entry uses the default. Each provider's key sits in SSM under
+`/trading-app/llm/<provider>-key`; you add them yourself, never in chat, code or the repo. The
+existing Anthropic key keeps working as the `anthropic` key.
+
+**Roles it covers** (every agent that uses a model, today and in this spec):
+
+| Role | Job | Today |
+|---|---|---|
+| `analyst`, `strategist`, `critic` | nightly review (propose, never trade) | Opus 5.5 |
+| `learner` | learning expert, reads the reconciler's facts | Opus 5.5 |
+| `kb_analyst`, `kb_senior` | knowledge SMEs (deploying after today's close) | Opus 5.5 |
+| `desk_chat` | live analyst chat and trade reads (4.2, 4.4) | new |
+| `overnight_read` | 15:30 and 08:00 reads on your held trades (4.5) | new |
+| `report_summary` | summary on top of the on-demand report (4.6) | new |
+
+Plain-code parts (risk gate, guardrails, execution, validator, reconciler, Discipline auditor,
+decision log) use no model and are not in the list.
+
+**How it works**
+
+- One small adapter per provider behind the same call: role, prompt, answer schema in; JSON
+  answer out. First Anthropic and OpenAI; others (and later a local model you train, per your Dec 16
+  goal) are one more adapter each.
+- Every answer is still checked by plain code against its role's schema, and for proposals against
+  the facts table. A model that returns a bad answer is retried once on the default model, then the
+  step is skipped and logged. Switching models can make an agent better or worse; it can never let
+  it do more.
+- Every output records the provider and model that wrote it (the report already shows
+  `claude-api:<model>`). Knowledge-base and training-dataset records keep that tag, so you can
+  later compare models or filter what a local model trains on.
+- The evening report shows the day's cost per role and provider.
+- **How you change it**: a Models page on the desk (pick provider and model per role, test the
+  key with one tiny call), or the CLI. Each change is logged as a manual override. No AI agent, the
+  nightly review included, can write `control/models.json`.
+- Each Lambda reads only the keys of the providers its roles use.
+
+**What does not change, whichever provider or model you pick**: no model sits in the agent's live
+decisions; no model places, changes or cancels an order; no model gets past the risk gate, the 1%
+daily stop or the 10% halt; the chat still has no order tool and only fills tickets you tap.
+
+**Worth knowing**: each provider sees what its role is sent (decision logs, trades, packets). Costs
+differ a lot between models (Opus 5.5 is $4 in / $20 out per million tokens, Sonnet 5.5 $2 / $10,
+Haiku 5.5 $0.10 / $0.50, from Anthropic's price table); other providers set their own prices.
+A cheaper model for the critic or the SMEs weakens a check, so the desk marks those two as
+"keep strong" without stopping you.
 
 ## 5. Decisions for Nil
 
@@ -239,14 +308,13 @@ himself on Dec 16, so the report-now email uses the existing sender.)
    $Y (e.g. a 2% gap costs at most $300, UNG 6%), or no cap beyond your stop?
 4. **Confirmation**: every trade ticket needs your **Place** tap, and risk-reducing commands (pause,
    sit out, flatten, tighten) go on one tap. OK, or do you want flatten-all to ask twice?
-5. **Model and spend**: Opus 5.5 costs roughly $0.05-0.20 per chat message (more when it reads a
-   lot of bars and news), so a busy day is about $1-5. Keep Opus 5.5 with a $5/day cap, or use Sonnet
-   5.5 at about half the cost?
+5. **Starting models and spend cap.** My suggestion: default Opus 5.5 (as today); `report_summary`
+   on Haiku 5.5 (about a cent a report); `desk_chat` and `overnight_read` on Sonnet 5.5 (roughly
+   $0.03-0.10 a message); critic and senior expert stay on Opus 5.5; $5/day cap on live-session
+   chat. You can change any of these later on the Models page. OK, or different picks?
 6. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
    record, (d) overnight. Each paper-tested and shown to you before the next. The report on demand
    needs no model and no new risk, so it can come first if you like.
-7. **Analyst summary on top of the on-demand report?** Plain report costs nothing to run; adding a
-   few lines from the analyst costs roughly $0.10-0.50 a report on Opus 5.5.
 
 ## 6. Build plan (after sign-off; tests first, as with the decision loop)
 
@@ -256,6 +324,7 @@ himself on Dec 16, so the report-now email uses the existing sender.)
 | B. Commands | `control/commands/`, sit-out, tighten, flatten-all, time limit, override kinds | gate refuses a loosening; sit-out blocks only agent entries in that ETF; replay without overrides |
 | C. Your trades | per-trade risk, ticket from chat, `manual` excluded from facts/validator/Discipline, "Your trades" report section | facts.json has no manual trades; reconciler still matches every fill; risk sizing at $50/$100/$150 |
 | R. Report now | request file, intraday report builder, desk button, GitHub Actions trigger, 5-min limit | report matches the decision log; one send per 5 min; works pre-market, intraday, after close |
+| M. Models | `control/models.json`, provider adapters (Anthropic, OpenAI), per-role keys, Models page, cost per role | role override used; bad answer falls back to default; no role gains a write or order path |
 | D. Overnight | (only with Decision 3) GTC stop for held trades, 15:30 / 08:00 reads, no-answer = close | agent trades still flat at 15:55; unanswered card closes; gap-risk sizing |
 
 Each phase: branch, tests, your yes, deploy from GitHub Actions after the close, sip kept.
