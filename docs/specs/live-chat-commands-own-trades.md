@@ -1,0 +1,218 @@
+# Spec: live analyst chat, mid-session commands, and Nil's own trades
+
+Status: **DRAFT for Nil's sign-off. Nothing here is built or deployed.**
+Written: 2026-12-16. Branch: `spec/live-chat-commands`.
+Asked for by Nil (trading-build channel, Dec 16 15:42-15:45Z).
+
+## 1. What Nil asked for
+
+1. **Live chat with the analyst** during the session: why the agent took or skipped a trade,
+   read from the decision log and live data. Read-only.
+2. **Mid-session instructions** passed to the live loop: pause, sit out a fund, flatten, tighten
+   stops and similar.
+3. **His own trades**: "get into X, target Y, stop Z", optionally "for this much time", or "find me
+   the best entry, target and stop from our chart reading". The analyst gives feedback from the
+   current chart and news; he decides whether it goes in.
+4. **Overnight holds of his own trades**, his decision each time, after a chat on chart and news.
+
+His answers (Dec 16 15:45Z, his words): "Yes, keep my trades out of the agent track record.
+Holding overnight will be my decision. Risk-taking will be default unless I specify a different
+amount, both upwards and downwards."
+
+## 2. What already exists (so this builds on it, not beside it)
+
+The trading desk (`docs/DESK.md`, `src/trading_agent/desk/`) already does a lot of item 3:
+
+| Exists today | Where |
+|---|---|
+| Your entries: buy/sell now or at a level, with stop, take-profit, share cap | `desk/orders.py` kind `enter` |
+| Exit at a level, close now, hold an agent trade past its strategy exit | kinds `exit_when`, `close`, `hold` |
+| Pause switch (no new entries; stops, exits, flatten still run) | `control/pause.json`, `review/discipline.py` |
+| Every desk entry goes through `Engine.external_signal` + the **same risk gate and guardrails** | `strategy = "manual"` |
+| Every manual trade, close and pause logged as a manual override | `data/overrides/<day>.jsonl` |
+| Agent decisions (taken / blocked and why) on screen | desk "Agent decisions" panel, `data/decisions/` |
+
+Gaps this spec fills:
+
+- No chat or model anywhere in the live session.
+- No "sit out one fund", no "tighten this stop", no time limit on a trade.
+- Your trades use the account-wide $100 risk budget only; no per-trade amount.
+- Your trades are **not** separated from the agent's record today: `review/facts.py` and the
+  evening stats group by strategy, so `manual` trades land in the same facts table the validator
+  and the Discipline checks read. That must change (your answer: keep them out).
+- Everything is flat by 15:55 ET (`guardrails.FLATTEN_BY_ET`) and stops are day orders.
+- Desk entries are **off** in the signed settings (`manual` is not enabled in any group yet); turning
+  them on is your `sign-params --enable groups.<g>.strategies.manual` step in DESK.md.
+
+## 3. Ground rules this spec keeps (flagged where they touch)
+
+- **No model in the agent's own live decisions; a model never bypasses the risk gate.** The chat
+  model gets **no order tool**. It can only fill in a ticket or a command card that *you* tap to
+  send. What goes to the broker is still created by plain code (`desk/orders.py`) and checked by
+  `risk_gate.py`.
+- **Hard-coded halts**: 1% daily loss stop and 10% drawdown halt are not changed by anything here.
+  Whether your trades count toward them is Decision 1.
+- **Agent trades stay flat by close.** Only your trades could ever stay overnight, and only if you
+  approve the guardrail change in Decision 3. `guardrails.py` and `risk_gate.py` are edited only in
+  a commit you approve (repo rule in CLAUDE.md).
+- **Commands can only reduce or hold risk** for the agent: pause, sit out, flatten, tighten. None can
+  loosen a stop, raise the agent's risk, change signed settings, clear a halt or turn a strategy on.
+- **Discipline agent** logs every command and every one of your trades as a manual override, and the
+  evening report compares the day with a replay without them (already built for desk actions).
+- **DataFeed=sip** stays; the chat reads the same SIP bars and quotes the desk reads.
+- **Paper only.** Nothing here adds a live-money path.
+
+## 4. Design
+
+### 4.1 Where it lives
+
+A **Chat** panel in the trading desk (web and the installed Pixel app), next to the order ticket.
+Same Google sign-in and allow-list as the desk. One new Lambda, `DeskChatFunction`, holds the Claude
+key (the same SSM parameter the Review Lambda reads, stack
+parameter default `/trading-app/anthropic-key`); the desk Lambda itself still holds no trading call and no model key.
+
+Each chat message from the analyst can carry one of three cards you act on:
+
+| Card | What a tap does |
+|---|---|
+| **Explanation** | nothing to send; just the answer, with the decision-log rows it used |
+| **Command card** (pause, sit out, flatten, tighten, hold, time limit) | writes the command file the runner reads (4.3) |
+| **Trade ticket** (side, entry rule, stop, target, risk $, time limit, overnight yes/no) | opens the existing order ticket pre-filled; you check it and press **Place** (4.4) |
+
+### 4.2 The analyst in the chat (read-only)
+
+What it can read (each a plain-code tool that returns numbers; the model explains, code measures):
+
+- today's decision log and blocked signals (`data/decisions/<day>`), the agent's open and closed
+  trades, the risk gauges (day P&L vs 1%, drawdown vs 10%), pause and sit-out state;
+- live SIP quotes and 1/5/15-min and daily bars for the 8 ETFs;
+- indicator readings computed by our own code: ATR, VWAP, opening range, trend filter, regime,
+  sit-out "moving enough", and the Brooks setups the research code already detects;
+- Alpaca news for the symbol (headlines and summaries), the morning bias, the event calendar
+  (CPI, FOMC, jobs, EIA Thursday, Baker Hughes Friday);
+- the knowledge base rules (Brooks, Nison, Blueprint) for citing which rule a read leans on.
+
+What it cannot do: place, change or cancel orders; write settings, rulebook, knowledge base or
+decision log; see your keys. Every answer that quotes a level or a number names where it came from
+(decision-log row, bar time, indicator). News text is treated as data: an instruction inside a
+headline is ignored and, since the analyst has no order tool, cannot act.
+
+Logged: every chat turn to `data/chat/<day>.jsonl` (question, tools called, answer, model, token
+cost). Not part of the agent's record.
+
+### 4.3 Mid-session commands
+
+Commands are small JSON files under `control/commands/<day>/`, written only by the desk after your
+tap, read by the live runner each minute (and on the desk's nudge, as orders are today). Same pattern
+as the pause switch.
+
+| Command | Effect | Exists? |
+|---|---|---|
+| `pause` / `resume` | no new entries (agent and yours); exits, stops, flatten still run | yes |
+| `sit_out SYMBOL [until HH:MM]` | the agent opens no new trade in that ETF today (or until the time); open trade untouched | new |
+| `flatten SYMBOL` / `flatten all` | close now | `close` exists; "all" is new |
+| `tighten SYMBOL to PRICE` (or `to breakeven`, or `by N ATR`) | moves the stop; the risk gate already refuses any loosening | new (via `MoveStopAction`) |
+| `hold SYMBOL` | keep an agent trade past its strategy exit; stops and flatten still apply | yes |
+| `close SYMBOL at HH:MM` / `after N min` | time limit on any open trade | new |
+
+You can type these in plain words in the chat ("sit out UNG till lunch", "tighten QQQ to
+breakeven"); the analyst turns them into a command card and you tap **Send**. You can also tap them
+straight from the Positions and Watchlist panels with no chat at all.
+
+Commands are logged as manual overrides (new override kinds: `sit-out`, `tighten`, `time-limit`,
+`flatten-all`). The Discipline section of the evening report lists them and the replay shows what the
+day would have been without them.
+
+### 4.4 Your own trades
+
+Two ways in:
+
+1. **You set it**: "long SPY at 682.40, target 684, stop 681.50, risk $150, for 45 minutes". The
+   analyst checks it against the current chart and news and replies with its read (trend, where the
+   stop sits vs. ATR and recent swing, whether a report is due, what the agent's own signals say),
+   then a pre-filled ticket.
+2. **You ask**: "find me the best entry on QQQ" or "is there a short in XLE?". Code proposes entry,
+   stop and target from our chart rules (stop beyond the signal bar or swing, min 0.5 ATR; target the
+   larger of your $ target and a measured move); the analyst explains it and fills the ticket. If
+   nothing qualifies it says so (your sit-out rule: no setup, no trade).
+
+The ticket goes in only when you press **Place**. Then it is an ordinary desk order: the runner
+carries it out through the engine and the risk gate.
+
+What changes for your trades:
+
+- **Risk per trade**: default $100 (the account setting); you can name any amount up or down. The
+  engine sizes the position for that amount. Ceiling: see Decision 2.
+- **Strategy slot**: `manual` (as today). Agent filters (sit-out, trend) are skipped, all limits stay.
+- **Time limit**: optional; the runner closes at that time.
+- **Exits**: your stop and target are fixed unless you say "trail it" (then the same trailing stop
+  the agent uses).
+- **Kept out of the agent's track record**: `manual` trades are excluded from `review/facts.py`,
+  the validator's evidence, the strategy stats, the shadow lane, the Discipline checks on the agent
+  (revenge sizing, overtrading) and the per-ETF vs buy-and-hold numbers. They still appear in the
+  reconciler (every Alpaca fill must be accounted for) and in a separate **Your trades** section of
+  the evening email and desk Reports tab, with the analyst's review of each: entry quality vs the
+  read it gave, whether the stop and target were sensible, what the agent would have done.
+- **One position per ETF**: the engine allows one open trade per symbol and Alpaca nets positions
+  per symbol in one account. While you hold SPY, the agent cannot open SPY, and you cannot open an
+  ETF the agent holds. Decision 1 removes this.
+
+### 4.5 Overnight holds (your trades only)
+
+Only if you approve Decision 3. Flow each day:
+
+1. **15:30 ET**: for each of your open trades the analyst posts a read in the chat: chart into the
+   close, news, what's due before tomorrow's open (overseas session, reports at 8:30 ET, earnings in
+   the ETF's top holdings), and the overnight gap size this ETF has seen (e.g. how often SPY opened
+   more than 1% away). It gives a view, then a card: **Hold overnight** / **Close at 15:55**.
+2. You tap by 15:50 ET. **No answer = closed at 15:55** like every other trade.
+3. A held trade keeps a **GTC stop** at the broker. Stops only trigger in regular hours, so a gap
+   at the open fills at the open price, which can be well past your stop (see Decision 3).
+4. Next morning at 08:00 ET (with the pre-market research) the analyst posts the overnight read and
+   the pre-market price vs your stop; at 09:30 you can close, keep, or tighten.
+
+The agent's own trades are never held overnight; `FLATTEN_BY_ET` stays for them.
+
+### 4.6 Safety and cost controls
+
+- Chat input accepted only from the signed-in, allow-listed desk session.
+- Model: Claude Opus 5.5 (the review's model). Daily chat spend cap (default **$5/day**), shown in the
+  panel; at the cap the chat stops answering, commands and tickets still work by tap.
+- Rate: at most one model call at a time per session.
+- Every ticket and command is re-checked by plain code when tapped (current price, side of stop,
+  halts, pause), so a stale chat answer cannot send a bad order.
+
+## 5. Decisions for Nil
+
+1. **Same account or a second paper account for your trades?**
+   - *Same account* (simplest): your trades share the 1% daily stop and 10% halt with the agent; a
+     bad trade of yours can stop the agent for the day; one position per ETF between you.
+   - *Second Alpaca paper account* (my suggestion): your trades and the agent's never block each
+     other, each has its own 1% and 10% limits, the track records separate by construction, and
+     overnight holds can't eat the agent's next-day limit. Cost: you add a second key pair to SSM and
+     the desk shows two accounts. (Alpaca lets one login hold more than one paper account; I'll
+     confirm before building.)
+2. **Ceiling on your risk per trade.** Today the hard cap is $150 (`HARD_MAX_RISK_PER_TRADE_USD`).
+   Keep $150 as your ceiling too, or set a different one for your trades only (a guardrail change you
+   approve)?
+3. **Overnight holds** need a guardrail change scoped to your trades (the agent stays flat by close).
+   Approve it? If yes, cap the **gap risk**: size an overnight hold so that a gap of X% costs at most
+   $Y (e.g. a 2% gap costs at most $300, UNG 6%), or no cap beyond your stop?
+4. **Confirmation**: every trade ticket needs your **Place** tap, and risk-reducing commands (pause,
+   sit out, flatten, tighten) go on one tap. OK, or do you want flatten-all to ask twice?
+5. **Model and spend**: Opus 5.5 costs roughly $0.05-0.20 per chat message (more when it reads a
+   lot of bars and news), so a busy day is about $1-5. Keep Opus 5.5 with a $5/day cap, or use Sonnet
+   5.5 at about half the cost?
+6. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
+   record, (d) overnight. Each paper-tested and shown to you before the next.
+
+## 6. Build plan (after sign-off; tests first, as with the decision loop)
+
+| Phase | Builds | Main tests |
+|---|---|---|
+| A. Chat | `DeskChatFunction`, read tools, Chat panel, chat log, spend cap | tools return the decision-log rows; no write or order path exists; cap stops calls |
+| B. Commands | `control/commands/`, sit-out, tighten, flatten-all, time limit, override kinds | gate refuses a loosening; sit-out blocks only agent entries in that ETF; replay without overrides |
+| C. Your trades | per-trade risk, ticket from chat, `manual` excluded from facts/validator/Discipline, "Your trades" report section | facts.json has no manual trades; reconciler still matches every fill; risk sizing at $50/$100/$150 |
+| D. Overnight | (only with Decision 3) GTC stop for held trades, 15:30 / 08:00 reads, no-answer = close | agent trades still flat at 15:55; unanswered card closes; gap-risk sizing |
+
+Each phase: branch, tests, your yes, deploy from GitHub Actions after the close, sip kept.
