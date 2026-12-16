@@ -48,6 +48,17 @@ def family(vid: str) -> list[str]:
     return out
 
 
+def _filtered(sym_days, sym, ordinary, nomacro, fl_all):
+    """One ETF's design sessions, with the same filters as the lead (big-news or macro days out)."""
+    days = [d for d in sym_days if d.complete()]
+    if nomacro:
+        days = [d for d in days if not any(k in d.tags for k in hy.MACRO)]
+    if ordinary:
+        fl = (fl_all or {}).get(sym, {})
+        days = [d for d in days if d.day not in fl]
+    return days
+
+
 def _trades(days, h, way: int = 1):
     """(day, side, entry slot, exit slot, net bps) for every trade of the lead."""
     out = []
@@ -90,8 +101,12 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
     for lead in leads:
         parts = lead.split("|")
         vid, sym = parts[0], parts[1]
-        # a third part "fade" tests the scan's fade way (the rule's own way turned round)
-        way = -1 if len(parts) > 2 and parts[2] == "fade" else 1
+        # extra parts: "fade" tests the scan's fade way (the rule's own way turned round); "wide" runs
+        # PBO across every version of the rule that was tried, on every ETF (Nil Dec 16: "Compare all
+        # versions"), instead of only the lead's own forms on its own ETF. The PBO threshold is unchanged.
+        flags = set(parts[2:])
+        way = -1 if "fade" in flags else 1
+        wide = "wide" in flags
         ordinary = vid.endswith("~ord")
         vid = vid.removesuffix("~ord")
         nomacro = vid.endswith("-nomacro")
@@ -136,10 +151,21 @@ def check(bars, files, leads: list[str], runs: int = RANDOM_RUNS, seed: int = 1)
         dsr = deflated_sharpe(series, n_trials)
         fam = [v for v in family(vid) if v in hyps]
         mat = []
-        for v in fam:
-            rows = run_one(days, hyps[v], False)
-            m = {r["day"]: way * r["gross"] - r["cost"] for r in rows}
-            mat.append([m.get(d.day, 0.0) for d in days])
+        if wide:
+            tried = {t.get("key") for t in trials}
+            combos = [(v, s) for v in fam for s in sorted(by_sym) if f"{v}|{s}" in tried]
+            sdays = {s: _filtered(by_sym[s], s, ordinary, nomacro, fl_all) for s in {s for _, s in combos}}
+            day_list = sorted({d.day for v in sdays.values() for d in v})
+            for v, s in combos:
+                rows = run_one(sdays[s], hyps[v], False)
+                m = {r["day"]: way * r["gross"] - r["cost"] for r in rows}
+                mat.append([m.get(day, 0.0) for day in day_list])
+            fam = [f"{v}|{s}" for v, s in combos]
+        else:
+            for v in fam:
+                rows = run_one(days, hyps[v], False)
+                m = {r["day"]: way * r["gross"] - r["cost"] for r in rows}
+                mat.append([m.get(d.day, 0.0) for d in days])
         p = pbo(mat) if len(mat) >= 2 else None
         checks = {"walk_forward": wf_ok, "random": beat >= RANDOM_MIN_BEAT, "deflated_sharpe": dsr >= DSR_MIN,
                   "pbo": p is not None and p < PBO_MAX}

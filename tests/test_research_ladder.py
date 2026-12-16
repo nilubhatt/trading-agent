@@ -36,3 +36,20 @@ def test_ladder_refuses_vault_days(tmp_path):
     late = [b.__class__(b.ts + timedelta(days=3650), *[getattr(b, k) for k in ("symbol", "open", "high", "low", "close", "volume")]) for b in bars]
     with pytest.raises(Exception):
         rl.check(late, LocalFileStore(tmp_path), ["B4s_60|SPY"], runs=5)
+
+
+def test_wide_pbo_spans_every_tried_version_on_every_etf(tmp_path):
+    """Nil Dec 16 "Compare all versions": with "|wide", PBO compares every version of the rule that
+    the trial log shows was tried, on every ETF loaded, not only the lead's forms on its own ETF."""
+    import json
+    from trading_agent.research.scan import TRIALS
+    from trading_agent.storage import LocalFileStore
+    files = LocalFileStore(tmp_path)
+    spy = _walk(120, 5)
+    qqq = [b.__class__(b.ts, "QQQ", *[getattr(b, k) for k in ("open", "high", "low", "close", "volume")]) for b in _walk(120, 6)]
+    tried = ["O2s_5|SPY", "O2f_5|SPY", "O2s_5|QQQ", "O2f_5|QQQ"]
+    files.write(TRIALS, "\n".join(json.dumps({"key": k, "stage": 1, "n": 50}) for k in tried) + "\n", "trials")
+    narrow, wide = rl.check(spy + qqq, files, ["O2f_5|SPY", "O2f_5|SPY|wide"], runs=5)
+    assert set(narrow["family"]) == {"O2s_5", "O2f_5"}
+    assert set(wide["family"]) == set(tried)
+    assert wide["trades"] == narrow["trades"] and wide["pbo"] is not None
