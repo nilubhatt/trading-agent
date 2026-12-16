@@ -301,12 +301,25 @@ A cheaper model for the critic or the SMEs weakens a check, so the desk marks th
 are getting built now... Currently it is wired to Opus, Haiku, and Sonnet by default but from my
 trading desk I can anytime change it to a Firefly model and provide those keys"). Defaults ship on
 Opus, Sonnet and Haiku; on the desk you can switch any role to a Firefly model at any time and pick
-which stored key it uses. The key itself still goes into AWS by you, not through the desk. Nil says Cipher uses it and it offers several models.
-Before building its adapter I need from Nil its API docs or base address and how a key is issued.
-If it speaks the OpenAI chat format (many model gateways do), it is the OpenAI adapter pointed at
-another base address, with its own key at `/trading-app/llm/firefly-key`. Its model list fills the
-Models page dropdown. Worth checking on Nil's side: if the account is Cipher's, whether personal
-use and sending trading data through it are allowed.
+which stored key it uses. The key itself still goes into AWS by you, not through the desk.
+
+*Which service.* A web search (Dec 16, at Nil's ask) found no multi-model text service named
+"Firefly AI" (Adobe Firefly makes images). The likely match is **Fireworks AI**, which serves many
+models through an OpenAI-style API: base address `https://api.fireworks.ai/inference/v1`, a Bearer
+key, model names like `accounts/fireworks/models/<name>`. Name still to confirm with Nil.
+
+*How it is built either way.* A generic **OpenAI-compatible provider**: on the desk you set its
+base address, which stored key it uses, and the model name. Fireworks ships as a preset with that
+base address filled in. If the service turns out to be a different one with the same style of API,
+it is a new preset, not new code. Before a role switches to it, the desk's "test" makes one call
+with the role's answer schema; Fireworks' own compatibility page does not say whether every model
+honours a JSON schema, so a model that fails the schema check is refused for that role and the
+role stays on its current model. Key at `/trading-app/llm/fireworks-key` (or another name you
+choose), added by you.
+
+*Nothing from Cipher* (Nil Dec 16 17:34Z, his words): "nothing of Cipher's code is copied as it is
+and neither the code nor the keys or any data goes." This build uses only the provider's public
+API and keys Nil adds himself.
 
 ### 4.9 Web research agent (Parallel) — first build
 
@@ -398,8 +411,8 @@ override with who and when, and takes effect on the next call. No AI agent can w
    `advanced` for analyst reads, Extract when needed, deep research only when you ask, and a $2/day
    cap (my suggestion); or Search only, no Extract or deep research; or wait. You'd sign up and add
    the key yourself.
-7. **Firefly AI (first build).** Its API docs or base address and how the key is issued, so I can spec the
-   adapter exactly.
+7. **Firefly AI (first build).** Is it Fireworks AI (fireworks.ai)? Built as a generic
+   OpenAI-compatible provider with Fireworks as a preset, so this only sets the preset's name.
 8. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
    record, (d) overnight. Each paper-tested and shown to you before the next. The report on demand
    needs no model and no new risk, so it can come first if you like.
@@ -412,7 +425,7 @@ override with who and when, and takes effect on the next call. No AI agent can w
 | B. Commands | `control/commands/`, sit-out, tighten, flatten-all, time limit, override kinds | gate refuses a loosening; sit-out blocks only agent entries in that ETF; replay without overrides |
 | C. Your trades | per-trade risk, ticket from chat, `manual` excluded from facts/validator/Discipline, "Your trades" report section | facts.json has no manual trades; reconciler still matches every fill; risk sizing at $50/$100/$150 |
 | R. Report now | request file, intraday report builder, desk button, GitHub Actions trigger, 5-min limit | report matches the decision log; one send per 5 min; works pre-market, intraday, after close |
-| M. Models | `control/models.json`, provider adapters (Anthropic, OpenAI, Firefly AI), per-role keys, Models page, cost per role | role override used; bad answer falls back to default; no role gains a write or order path |
+| M. Models | `control/models.json`, provider adapters (Anthropic, OpenAI, OpenAI-compatible with a Fireworks preset), per-role keys, Models page, cost per role | role override used; bad answer falls back to default; no role gains a write or order path |
 | W. Web research | `web_research` role, Parallel search and extract adapters, research log, daily cap, sources in answers | live loop has no path to it; cap stops calls; answers carry sources; no use in backtests |
 | S. Settings | desk Settings tab over models, providers, key status, research, caps; override log | key values never returned; change logged; AI roles cannot write the files |
 | D. Overnight | (only with Decision 3) GTC stop for held trades, 15:30 / 08:00 reads, no-answer = close | agent trades still flat at 15:55; unanswered card closes; gap-risk sizing |
