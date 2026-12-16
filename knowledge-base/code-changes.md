@@ -24,3 +24,9 @@ in the repo is lost at the next sync. That happened to the fill-buffer entry on 
   an alert in the journal and a record in data/carryover/<day>.json, priced after the close.
 - The evening email's result (sent, or the error) is written to reports/<day>.email.json.
 - Tests: tests/test_order_handling.py replays Monday's sequence on a fake that keeps Alpaca's rules.
+
+## 2026-12-16 Evening reports on the trading desk
+- Nil, Dec 16: "Yep to trading desk". Tuesday's email landed in Gmail Spam, so each report is now also on the desk.
+- Desk API: GET /api/reports (days, newest first) and GET /api/report?day= (the same Markdown the email carries, plus the email send record). Read-only; the desk already reads repo/*.
+- Desk page: new "Evening reports" view (tab "Reports"), in the Full desk layout and a new "Reports" layout. Rendered with textContent only.
+- Email sender left as is (Nil didn't ask to change it).

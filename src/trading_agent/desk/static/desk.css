@@ -112,3 +112,10 @@ tr.sel td { background: #0f1d30; }
   input, select, .btn { min-height: 34px; }
   .btn.small { min-height: 28px; }
 }
+
+.report { font-size: 13px; line-height: 1.45; overflow: auto; }
+.report h3 { font-size: 15px; margin: 14px 0 6px; }
+.report h4 { font-size: 13px; margin: 10px 0 4px; color: var(--muted); }
+.report p { margin: 4px 0; white-space: pre-wrap; }
+.report ul { margin: 4px 0 4px 18px; padding: 0; }
+.report table { margin: 6px 0; }

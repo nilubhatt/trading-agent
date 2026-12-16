@@ -192,3 +192,22 @@ def test_the_desk_broker_is_read_only():
     for name in ("submit_entry", "close_position", "cancel", "replace_stop", "_broker_anything"):
         with pytest.raises(AttributeError):
             getattr(ro, name)
+
+
+def test_evening_reports_can_be_read_on_the_desk(ran, monkeypatch):
+    """Nil, Dec 16: "Yep to trading desk" — each evening report is on the desk, not only in email."""
+    files, _ = ran
+    files.write("reports/2026-12-14.md", "# Report Dec 14\n- SPY long: -$27\n")
+    files.write("reports/2026-12-15.md", "# Report Dec 15\n**Net:** -$10\n")
+    files.write("reports/2026-12-15.email.json", json.dumps({"sent": True, "at": "2026-12-15T21:32:00+00:00"}))
+    files.write("reports/notes.txt", "not a report")
+    d = _desk(ran)
+    assert d.handle(_ev("GET", "/api/reports"))["statusCode"] == 401  # needs a session
+    tok = _sign_in(d, monkeypatch)
+    days = _j(d.handle(_ev("GET", "/api/reports", token=tok)))["days"]
+    assert days[:2] == ["2026-12-15", "2026-12-14"] and "notes" not in " ".join(days)
+    r = _j(d.handle(_ev("GET", "/api/report", token=tok, query={"day": "2026-12-15"})))
+    assert r["text"].startswith("# Report Dec 15") and r["email"]["sent"] is True
+    assert _j(d.handle(_ev("GET", "/api/report", token=tok, query={"day": "2026-12-14"})))["email"] is None
+    assert d.handle(_ev("GET", "/api/report", token=tok, query={"day": "../../x"}))["statusCode"] == 400
+    assert d.handle(_ev("GET", "/api/report", token=tok, query={"day": "2020-01-01"}))["statusCode"] == 404

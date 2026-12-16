@@ -82,6 +82,8 @@ function demoData(path) {
     return { symbol: s, tf: q.get("tf"), bars };
   }
   if (path.startsWith("/api/trade")) return { symbol: "QQQ", side: "short", qty: 40, net_pnl: 112.4, entry_reason: "demo", exit_reason: "trailing stop", decision: { rule: "demo" } };
+  if (path.startsWith("/api/reports")) return { days: ["demo"] };
+  if (path.startsWith("/api/report")) return { day: "demo", email: { sent: true }, text: "# Evening report (demo)\n\n**Net:** +$42 after costs.\n\n## Trades\n- SPY long: +$60\n- UNG short: -$18\n" };
   if (path.startsWith("/api/decisions")) return { decisions: [{ t: new Date(now).toISOString(), s: "SPY", rule: "demo record" }] };
   const iso = (m) => new Date(now - m * 60000).toISOString(), quotes = {}, symbols = {};
   for (const s of SYMBOLS) {
@@ -647,12 +649,65 @@ VIEWS.log = {
   },
 };
 
+VIEWS.reports = {
+  title: "Evening reports", tab: "Reports",
+  mount(body) {
+    this.days = h("select", { onchange: (e) => this.load(e.target.value) });
+    this.out = h("div", { class: "report" }, h("p", { class: "muted" }, "Loading…"));
+    body.append(h("div", { class: "chart-tools" }, this.days, h("button", { class: "btn small ghost", onclick: () => this.list() }, "Refresh")), this.out);
+    this.list();
+  },
+  update() {},
+  async list() {
+    try {
+      const d = await api("/api/reports");
+      const days = d.days || [];
+      this.days.replaceChildren(...days.map((x) => h("option", { value: x }, x)));
+      if (days.length) this.load(days[0]); else this.out.replaceChildren(h("p", { class: "muted" }, "No evening report yet."));
+    } catch (e) { this.out.replaceChildren(h("p", { class: "warn" }, e.message)); }
+  },
+  async load(day) {
+    try {
+      const r = await api("/api/report?day=" + encodeURIComponent(day));
+      const sent = r.email ? (r.email.sent ? "Emailed " + fmtTime(r.email.at, undefined, false) + " ET" : "Email not sent" + (r.email.error ? ": " + short(r.email.error, 120) : "")) : "";
+      this.out.replaceChildren(...(sent ? [h("p", { class: "muted" }, sent)] : []), ...renderReport(r.text || ""));
+    } catch (e) { this.out.replaceChildren(h("p", { class: "warn" }, e.message)); }
+  },
+};
+// A small Markdown reader for the report: headings, bullets, tables and **bold**, built with
+// textContent only, so nothing in a report can run as code.
+function inline(text) {
+  return String(text).split("**").map((part, i) => (i % 2 ? h("b", null, part) : part));
+}
+function renderReport(md) {
+  const out = []; let list = null, table = null;
+  const flush = () => { list = null; table = null; };
+  for (const raw of md.split("\n")) {
+    const line = raw.replace(/\s+$/, "");
+    const hm = line.match(/^(#{1,4})\s+(.*)$/);
+    if (hm) { flush(); out.push(h(hm[1].length <= 2 ? "h3" : "h4", null, inline(hm[2]))); continue; }
+    const lm = line.match(/^\s*[-*]\s+(.*)$/);
+    if (lm) { table = null; if (!list) { list = h("ul"); out.push(list); } list.append(h("li", null, inline(lm[1]))); continue; }
+    if (/^\s*\|/.test(line)) {
+      list = null;
+      const cells = line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      if (cells.every((c) => /^:?-{2,}:?$/.test(c))) continue;
+      if (!table) { table = h("tbody"); out.push(h("table", null, table)); }
+      table.append(h("tr", null, cells.map((c) => h("td", null, inline(c))))); continue;
+    }
+    flush();
+    if (line.trim()) out.push(h("p", null, inline(line)));
+  }
+  return out.length ? out : [h("p", { class: "muted" }, "This report is empty.")];
+}
+
 // ---------- layout ---------------------------------------------------------------------------------
 const LAYOUTS = {
-  "Full desk": [["watch", 3, 3], ["chart", 6, 3], ["ticket", 3, 3], ["blotter", 6, 2], ["risk", 3, 2], ["trades", 3, 2], ["decisions", 6, 2], ["log", 6, 2]],
+  "Full desk": [["watch", 3, 3], ["chart", 6, 3], ["ticket", 3, 3], ["blotter", 6, 2], ["risk", 3, 2], ["trades", 3, 2], ["decisions", 6, 2], ["log", 6, 2], ["reports", 12, 3]],
   "Trading": [["chart", 8, 4], ["ticket", 4, 4], ["blotter", 8, 2], ["risk", 4, 2]],
   "Charts wall": [["charts", 12, 6]],
   "Agent watch": [["decisions", 7, 4], ["watch", 5, 2], ["risk", 5, 2], ["trades", 7, 2], ["log", 5, 2]],
+  "Reports": [["reports", 8, 6], ["trades", 4, 3], ["risk", 4, 3]],
 };
 
 function selectSymbol(sym, broadcast) {

@@ -206,6 +206,10 @@ class Desk:
                 return t
             if path == "/api/history":
                 return self.history(q.get("day") or "")
+            if path == "/api/reports":
+                return {"days": self.report_days()}
+            if path == "/api/report":
+                return self.report(q.get("day") or "")
             if path == "/api/orders":
                 return {"orders": self._orders(day)}
         if method == "POST":
@@ -259,6 +263,22 @@ class Desk:
         trades = json.loads(self.files.read(f"data/trades/{day}.json") or "[]")
         return {"day": day, "trades": trades, "orders": [_public(r) for r in orders.day_records(self.files, day)],
                 "overrides": discipline.overrides(self.files, day)}
+
+    def report_days(self, limit: int = 60) -> list[str]:
+        """Days with an evening report (reports/<day>.md), newest first."""
+        days = {m.group(1) for p in self.files.list("reports")
+                if (m := re.fullmatch(r"reports/(\d{4}-\d{2}-\d{2})\.md", p))}
+        return sorted(days, reverse=True)[:limit]
+
+    def report(self, day: str) -> dict:
+        """One evening report, the same text the email carries, so it doesn't depend on email."""
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+            raise _Http(400, "day must look like 2026-12-14")
+        text = self.files.read(f"reports/{day}.md")
+        if text is None:
+            raise _Http(404, "no report for that day yet")
+        sent = json.loads(self.files.read(f"reports/{day}.email.json") or "null")
+        return {"day": day, "text": text, "email": sent}
 
     def bars(self, symbol: str, tf: str, now: datetime) -> dict:
         symbol = symbol.upper()
