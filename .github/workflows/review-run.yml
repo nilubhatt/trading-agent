@@ -1,0 +1,104 @@
+# Runs one independent reviewer's script on the stored price history, inside GitHub, so the bars
+# never leave AWS/GitHub. The script (reviews/<reviewer>/run.py) gets the CSVs and no credentials:
+# AWS keys are blanked and the job token is read-only. A second job copies only the reviewer's small
+# result files (md, json, csv) into knowledge-base/research/reviews/<reviewer>/. Never trades, never
+# writes settings, never touches the vault log.
+name: review run
+
+on:
+  workflow_dispatch:
+    inputs:
+      reviewer:
+        description: "Folder under reviews/ (lower-case letters, digits, dashes)"
+        type: string
+      symbols:
+        description: "Comma-separated ETFs"
+        type: string
+        default: "SPY,QQQ,IWM,GLD,UNG"
+
+concurrency:
+  group: review-run-${{ inputs.reviewer }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: github.ref == 'refs/heads/main' && vars.AWS_SYNC_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Check the reviewer name
+        env:
+          R: ${{ inputs.reviewer }}
+        run: case "$R" in ""|*[!a-z0-9-]*) echo "bad reviewer name"; exit 1;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+      - name: Download the price history (5-minute, and 1-minute where it exists)
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          SYMS: ${{ inputs.symbols }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          for s in $(echo "$SYMS" | tr ',' ' '); do
+            case "$s" in *[!A-Z]*|"") echo "bad symbol"; exit 1;; esac
+            aws s3 cp "s3://$BUCKET/repo/history/5min/$s/" "$RUNNER_TEMP/history/5min/$s/" --recursive --no-progress --only-show-errors
+            aws s3 cp "s3://$BUCKET/repo/history/1min/$s/" "$RUNNER_TEMP/history/1min/$s/" --recursive --no-progress --only-show-errors || true
+          done
+          du -sh "$RUNNER_TEMP"/history/*
+      - name: Run the reviewer's script (no credentials)
+        env:
+          R: ${{ inputs.reviewer }}
+          AWS_ACCESS_KEY_ID: ""
+          AWS_SECRET_ACCESS_KEY: ""
+          AWS_SESSION_TOKEN: ""
+          ACTIONS_ID_TOKEN_REQUEST_TOKEN: ""
+          ACTIONS_ID_TOKEN_REQUEST_URL: ""
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          python -I "reviews/$R/run.py" --data "$RUNNER_TEMP/history" --out "$RUNNER_TEMP/out" 2>&1 | tail -c 200000
+          ls -la "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review-out
+          path: ${{ runner.temp }}/out/
+          retention-days: 3
+
+  commit:
+    needs: run
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: review-out
+          path: ${{ runner.temp }}/out
+      - name: Commit only small md, json and csv result files
+        env:
+          R: ${{ inputs.reviewer }}
+        run: |
+          D="knowledge-base/research/reviews/$R"
+          mkdir -p "$D"
+          find "$RUNNER_TEMP/out" -maxdepth 1 -type f \( -name '*.md' -o -name '*.json' -o -name '*.csv' \) -size -5M -exec cp {} "$D/" \;
+          git config user.name "trading-agent research"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$D"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Review run $R $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1
