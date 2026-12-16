@@ -35,3 +35,4 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 15 | Al Brooks: 2019 Market Outlook | 13:55 | Read ([notes](videos/2019-market-outlook.md)) |
 
 Also shared separately: "Trading Price Action Trends" audiobook, chapters 1–12 (4:59:45, a third-party reading of Part 1 of Brooks's book, not the Brooks Trading Course channel). Read ([notes](videos/trading-price-action-trends-audiobook-ch1-12.md)).
+- **members-forum/**: 457 paraphrased Q&A records from the members forum (349 staff answers), one JSONL file per lesson, training-ready, untested.
