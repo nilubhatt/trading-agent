@@ -7,6 +7,7 @@ not play in our browser, so the charts were not seen; each page says so.
 
 - [rules.md](rules.md): every setup, exit, filter and measurement from all the notes, merged into exact, testable rules, with conflicts and a suggested test order (not tested yet).
 - `videos/`: one page per video.
+- [members-area-index.md](members-area-index.md): all 209 lessons in Nil's paid course (about 110 hours) with lengths and our priority, read Dec 16 2026. The lessons are videos only, so their content isn't in the KB yet.
 
 ## Video index
 | # | Video | Length | Status |
