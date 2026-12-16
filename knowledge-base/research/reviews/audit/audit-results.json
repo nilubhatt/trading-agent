@@ -1,0 +1,5868 @@
+{
+ "note": "design years 2016-2024 only; no 2025+ file opened",
+ "etfs": {
+  "SPY": {
+   "sessions": 2264,
+   "first": "2016-01-04",
+   "last": "2024-12-31",
+   "effective_tick_factor_by_year": {
+    "2016": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2017": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2018": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2019": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2020": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2021": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2022": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2023": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2024": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "variants": {
+    "base (lab rules)": {
+     "n": 350,
+     "net_per_trade": 6.54,
+     "win": 0.614,
+     "t": 6.07,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 1.95,
+       "total": 74.2
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.87,
+       "total": 31.5
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 8.34,
+       "total": 267.0
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.66,
+       "total": 135.7
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 9.7,
+       "total": 349.2
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.44,
+       "total": 387.0
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 17.19,
+       "total": 601.8
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 7.67,
+       "total": 237.8
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 5.25,
+       "total": 204.9
+      }
+     }
+    },
+    "target capped at target": {
+     "n": 350,
+     "net_per_trade": 6.2,
+     "win": 0.609,
+     "t": 5.79,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 1.51,
+       "total": 57.5
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.8,
+       "total": 28.7
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 8.29,
+       "total": 265.4
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.57,
+       "total": 131.0
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 9.31,
+       "total": 335.2
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.33,
+       "total": 381.0
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 17.01,
+       "total": 595.5
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 6.18,
+       "total": 191.7
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 4.71,
+       "total": 183.7
+      }
+     }
+    },
+    "lab stop slippage bps added": {
+     "n": 350,
+     "net_per_trade": 4.71,
+     "win": 0.503,
+     "t": 4.36,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 0.08,
+       "total": 3.2
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": -0.93,
+       "total": -33.5
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 6.5,
+       "total": 208.0
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 0.78,
+       "total": 39.7
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 7.89,
+       "total": 284.2
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 5.64,
+       "total": 293.0
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 15.34,
+       "total": 536.8
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 5.83,
+       "total": 180.8
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 3.48,
+       "total": 135.9
+      }
+     }
+    },
+    "+1 cent on entry": {
+     "n": 346,
+     "net_per_trade": 6.28,
+     "win": 0.601,
+     "t": 5.77,
+     "years": {
+      "2016": {
+       "n": 36,
+       "net_per_trade": 1.73,
+       "total": 62.1
+      },
+      "2017": {
+       "n": 35,
+       "net_per_trade": 0.43,
+       "total": 15.1
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 7.93,
+       "total": 253.8
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.29,
+       "total": 116.6
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 9.36,
+       "total": 337.1
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.19,
+       "total": 373.9
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 16.93,
+       "total": 592.7
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 7.43,
+       "total": 230.2
+      },
+      "2024": {
+       "n": 38,
+       "net_per_trade": 5.04,
+       "total": 191.6
+      }
+     }
+    },
+    "+2 cents on entry": {
+     "n": 341,
+     "net_per_trade": 6.03,
+     "win": 0.587,
+     "t": 5.45,
+     "years": {
+      "2016": {
+       "n": 37,
+       "net_per_trade": 1.09,
+       "total": 40.5
+      },
+      "2017": {
+       "n": 34,
+       "net_per_trade": -0.01,
+       "total": -0.4
+      },
+      "2018": {
+       "n": 30,
+       "net_per_trade": 8.02,
+       "total": 240.6
+      },
+      "2019": {
+       "n": 48,
+       "net_per_trade": 2.03,
+       "total": 97.6
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 9.03,
+       "total": 325.1
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 6.94,
+       "total": 360.8
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 16.67,
+       "total": 583.6
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 7.18,
+       "total": 222.7
+      },
+      "2024": {
+       "n": 38,
+       "net_per_trade": 4.85,
+       "total": 184.4
+      }
+     }
+    },
+    "+3 cents on entry": {
+     "n": 334,
+     "net_per_trade": 5.99,
+     "win": 0.572,
+     "t": 5.35,
+     "years": {
+      "2016": {
+       "n": 34,
+       "net_per_trade": 1.65,
+       "total": 56.0
+      },
+      "2017": {
+       "n": 34,
+       "net_per_trade": -0.58,
+       "total": -19.6
+      },
+      "2018": {
+       "n": 29,
+       "net_per_trade": 8.2,
+       "total": 237.9
+      },
+      "2019": {
+       "n": 49,
+       "net_per_trade": 1.59,
+       "total": 78.0
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 8.7,
+       "total": 313.0
+      },
+      "2021": {
+       "n": 48,
+       "net_per_trade": 7.68,
+       "total": 368.4
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 16.41,
+       "total": 574.5
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 6.94,
+       "total": 215.1
+      },
+      "2024": {
+       "n": 38,
+       "net_per_trade": 4.67,
+       "total": 177.3
+      }
+     }
+    },
+    "double spread": {
+     "n": 350,
+     "net_per_trade": 6.2,
+     "win": 0.6,
+     "t": 5.75,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 1.4,
+       "total": 53.1
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.41,
+       "total": 14.6
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 7.93,
+       "total": 253.8
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.29,
+       "total": 116.6
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 9.36,
+       "total": 337.1
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.19,
+       "total": 373.9
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 16.93,
+       "total": 592.7
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 7.43,
+       "total": 230.2
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 5.07,
+       "total": 197.6
+      }
+     }
+    },
+    "real ticks (cents x adjustment factor)": {
+     "n": 350,
+     "net_per_trade": 6.54,
+     "win": 0.614,
+     "t": 6.07,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 1.95,
+       "total": 74.2
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.87,
+       "total": 31.5
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 8.34,
+       "total": 267.0
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.66,
+       "total": 135.7
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 9.7,
+       "total": 349.2
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.44,
+       "total": 387.0
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 17.19,
+       "total": 601.8
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 7.67,
+       "total": 237.8
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 5.25,
+       "total": 204.9
+      }
+     }
+    },
+    "real ticks + lab stop slippage + capped target": {
+     "n": 350,
+     "net_per_trade": 4.37,
+     "win": 0.491,
+     "t": 4.07,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": -0.36,
+       "total": -13.5
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": -1.01,
+       "total": -36.3
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 6.45,
+       "total": 206.4
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 0.69,
+       "total": 35.0
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 7.5,
+       "total": 270.2
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 5.52,
+       "total": 287.0
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 15.16,
+       "total": 530.5
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 4.35,
+       "total": 134.7
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 2.94,
+       "total": 114.7
+      }
+     }
+    },
+    "no cent frictions (tick, slip, spread = 0)": {
+     "n": 380,
+     "net_per_trade": 7.54,
+     "win": 0.637,
+     "t": 7.47,
+     "years": {
+      "2016": {
+       "n": 41,
+       "net_per_trade": 4.71,
+       "total": 193.0
+      },
+      "2017": {
+       "n": 41,
+       "net_per_trade": 2.88,
+       "total": 118.0
+      },
+      "2018": {
+       "n": 36,
+       "net_per_trade": 9.33,
+       "total": 335.8
+      },
+      "2019": {
+       "n": 59,
+       "net_per_trade": 4.22,
+       "total": 248.9
+      },
+      "2020": {
+       "n": 38,
+       "net_per_trade": 10.34,
+       "total": 392.9
+      },
+      "2021": {
+       "n": 53,
+       "net_per_trade": 8.42,
+       "total": 446.2
+      },
+      "2022": {
+       "n": 37,
+       "net_per_trade": 16.94,
+       "total": 626.8
+      },
+      "2023": {
+       "n": 34,
+       "net_per_trade": 7.56,
+       "total": 257.1
+      },
+      "2024": {
+       "n": 41,
+       "net_per_trade": 6.03,
+       "total": 247.4
+      }
+     }
+    },
+    "FIX: skip trades whose stop is on the profit side": {
+     "n": 185,
+     "net_per_trade": -1.51,
+     "win": 0.314,
+     "t": -1.49,
+     "years": {
+      "2016": {
+       "n": 21,
+       "net_per_trade": -4.51,
+       "total": -94.7
+      },
+      "2017": {
+       "n": 22,
+       "net_per_trade": -3.96,
+       "total": -87.0
+      },
+      "2018": {
+       "n": 13,
+       "net_per_trade": 0.41,
+       "total": 5.4
+      },
+      "2019": {
+       "n": 24,
+       "net_per_trade": -2.08,
+       "total": -49.9
+      },
+      "2020": {
+       "n": 24,
+       "net_per_trade": 3.31,
+       "total": 79.5
+      },
+      "2021": {
+       "n": 28,
+       "net_per_trade": -2.55,
+       "total": -71.4
+      },
+      "2022": {
+       "n": 15,
+       "net_per_trade": -4.32,
+       "total": -64.8
+      },
+      "2023": {
+       "n": 14,
+       "net_per_trade": 3.07,
+       "total": 42.9
+      },
+      "2024": {
+       "n": 24,
+       "net_per_trade": -1.63,
+       "total": -39.0
+      }
+     }
+    },
+    "FIX + capped target": {
+     "n": 185,
+     "net_per_trade": -2.15,
+     "win": 0.303,
+     "t": -2.25,
+     "years": {
+      "2016": {
+       "n": 21,
+       "net_per_trade": -5.31,
+       "total": -111.4
+      },
+      "2017": {
+       "n": 22,
+       "net_per_trade": -4.08,
+       "total": -89.8
+      },
+      "2018": {
+       "n": 13,
+       "net_per_trade": 0.29,
+       "total": 3.8
+      },
+      "2019": {
+       "n": 24,
+       "net_per_trade": -2.28,
+       "total": -54.6
+      },
+      "2020": {
+       "n": 24,
+       "net_per_trade": 2.73,
+       "total": 65.5
+      },
+      "2021": {
+       "n": 28,
+       "net_per_trade": -2.77,
+       "total": -77.5
+      },
+      "2022": {
+       "n": 15,
+       "net_per_trade": -4.74,
+       "total": -71.1
+      },
+      "2023": {
+       "n": 14,
+       "net_per_trade": -0.23,
+       "total": -3.2
+      },
+      "2024": {
+       "n": 24,
+       "net_per_trade": -2.51,
+       "total": -60.2
+      }
+     }
+    },
+    "FIX + real ticks + lab stop slippage + capped target": {
+     "n": 185,
+     "net_per_trade": -3.84,
+     "win": 0.276,
+     "t": -3.92,
+     "years": {
+      "2016": {
+       "n": 21,
+       "net_per_trade": -7.07,
+       "total": -148.4
+      },
+      "2017": {
+       "n": 22,
+       "net_per_trade": -5.76,
+       "total": -126.8
+      },
+      "2018": {
+       "n": 13,
+       "net_per_trade": -1.32,
+       "total": -17.2
+      },
+      "2019": {
+       "n": 24,
+       "net_per_trade": -4.03,
+       "total": -96.6
+      },
+      "2020": {
+       "n": 24,
+       "net_per_trade": 1.02,
+       "total": 24.5
+      },
+      "2021": {
+       "n": 28,
+       "net_per_trade": -4.41,
+       "total": -123.5
+      },
+      "2022": {
+       "n": 15,
+       "net_per_trade": -6.41,
+       "total": -96.1
+      },
+      "2023": {
+       "n": 14,
+       "net_per_trade": -1.87,
+       "total": -26.2
+      },
+      "2024": {
+       "n": 24,
+       "net_per_trade": -4.13,
+       "total": -99.2
+      }
+     }
+    }
+   },
+   "reproduction": {
+    "lab_trades": 350,
+    "lab_net_per_trade": 6.54,
+    "ours_trades": 350,
+    "ours_net_per_trade": 6.54,
+    "match": true
+   },
+   "where_the_money_comes_from": {
+    "stop_entry_bar": {
+     "n": 257,
+     "pct": 73.4,
+     "net_total": 2060.8,
+     "share_of_total_net_pct": 90.0
+    },
+    "stop_later": {
+     "n": 34,
+     "pct": 9.7,
+     "net_total": -392.3,
+     "share_of_total_net_pct": -17.1
+    },
+    "target": {
+     "n": 39,
+     "pct": 11.1,
+     "net_total": 434.7,
+     "share_of_total_net_pct": 19.0
+    },
+    "target_beyond": {
+     "n": 19,
+     "pct": 5.4,
+     "net_total": 189.7,
+     "share_of_total_net_pct": 8.3
+    },
+    "close_1555": {
+     "n": 1,
+     "pct": 0.3,
+     "net_total": -3.8,
+     "share_of_total_net_pct": -0.2
+    },
+    "wrong_side_stop": {
+     "n": 165,
+     "pct": 47.1,
+     "net_total": 2568.2,
+     "share_of_total_net_pct": 112.2,
+     "net_per_trade": 15.57,
+     "win": 0.952,
+     "rest_net_per_trade": -1.51,
+     "by_year": {
+      "2016": 17,
+      "2017": 14,
+      "2018": 19,
+      "2019": 27,
+      "2020": 12,
+      "2021": 24,
+      "2022": 20,
+      "2023": 17,
+      "2024": 15
+     }
+    },
+    "beyond_target_bonus_bps_total": 119.6,
+    "beyond_target_bonus_share_of_net_pct": 5.2,
+    "entry_filled_at_bar_open_pct": 0.0,
+    "open_pair": {
+     "n": 80,
+     "pct": 22.9,
+     "net_per_trade": 6.01,
+     "rest_net_per_trade": 6.7
+    },
+    "exit_in_entry_bar_or_next_pct": 89.7
+   },
+   "volatility_terciles": {
+    "low": {
+     "n": 116,
+     "r20_bps_median": 6.18,
+     "net_per_trade": 0.8,
+     "gross_per_trade": 1.16
+    },
+    "mid": {
+     "n": 116,
+     "r20_bps_median": 9.91,
+     "net_per_trade": 4.91,
+     "gross_per_trade": 5.24
+    },
+    "high": {
+     "n": 118,
+     "r20_bps_median": 19.36,
+     "net_per_trade": 13.79,
+     "gross_per_trade": 14.12
+    }
+   },
+   "by_year_context": {
+    "2016": {
+     "trades": 38,
+     "sessions": 252,
+     "median_adj_price": 179.29,
+     "fixed_cents_friction_bps": 1.66,
+     "median_r20_bps_at_signal": 9.49,
+     "net_per_trade": 1.95,
+     "gross_per_trade": 2.51
+    },
+    "2017": {
+     "trades": 36,
+     "sessions": 251,
+     "median_adj_price": 211.57,
+     "fixed_cents_friction_bps": 1.4,
+     "median_r20_bps_at_signal": 5.79,
+     "net_per_trade": 0.87,
+     "gross_per_trade": 1.34
+    },
+    "2018": {
+     "trades": 32,
+     "sessions": 251,
+     "median_adj_price": 241.9,
+     "fixed_cents_friction_bps": 1.24,
+     "median_r20_bps_at_signal": 9.68,
+     "net_per_trade": 8.34,
+     "gross_per_trade": 8.76
+    },
+    "2019": {
+     "trades": 51,
+     "sessions": 252,
+     "median_adj_price": 261.94,
+     "fixed_cents_friction_bps": 1.13,
+     "median_r20_bps_at_signal": 9.13,
+     "net_per_trade": 2.66,
+     "gross_per_trade": 3.04
+    },
+    "2020": {
+     "trades": 36,
+     "sessions": 253,
+     "median_adj_price": 298.5,
+     "fixed_cents_friction_bps": 1.0,
+     "median_r20_bps_at_signal": 15.54,
+     "net_per_trade": 9.7,
+     "gross_per_trade": 10.03
+    },
+    "2021": {
+     "trades": 52,
+     "sessions": 252,
+     "median_adj_price": 401.12,
+     "fixed_cents_friction_bps": 0.76,
+     "median_r20_bps_at_signal": 9.12,
+     "net_per_trade": 7.44,
+     "gross_per_trade": 7.7
+    },
+    "2022": {
+     "trades": 35,
+     "sessions": 251,
+     "median_adj_price": 381.62,
+     "fixed_cents_friction_bps": 0.78,
+     "median_r20_bps_at_signal": 19.78,
+     "net_per_trade": 17.19,
+     "gross_per_trade": 17.46
+    },
+    "2023": {
+     "trades": 31,
+     "sessions": 250,
+     "median_adj_price": 411.86,
+     "fixed_cents_friction_bps": 0.73,
+     "median_r20_bps_at_signal": 11.38,
+     "net_per_trade": 7.67,
+     "gross_per_trade": 7.92
+    },
+    "2024": {
+     "trades": 39,
+     "sessions": 252,
+     "median_adj_price": 528.09,
+     "fixed_cents_friction_bps": 0.56,
+     "median_r20_bps_at_signal": 8.94,
+     "net_per_trade": 5.25,
+     "gross_per_trade": 5.44
+    }
+   },
+   "day_completeness_filter": {
+    "2016": {
+     "sessions": 252,
+     "78_bars": 250,
+     "75_to_77": 2,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2017": {
+     "sessions": 251,
+     "78_bars": 249,
+     "75_to_77": 2,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2018": {
+     "sessions": 251,
+     "78_bars": 249,
+     "75_to_77": 2,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2019": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 2,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2020": {
+     "sessions": 253,
+     "78_bars": 247,
+     "75_to_77": 6,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2021": {
+     "sessions": 252,
+     "78_bars": 252,
+     "75_to_77": 0,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2022": {
+     "sessions": 251,
+     "78_bars": 250,
+     "75_to_77": 1,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2023": {
+     "sessions": 250,
+     "78_bars": 248,
+     "75_to_77": 1,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2024": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 3,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    }
+   },
+   "minute": {
+    "rows": 881934,
+    "days_with_minutes": 2264,
+    "bars_5min_vs_1min": {
+     "2016": {
+      "bars": 19654,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2017": {
+      "bars": 19575,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2018": {
+      "bars": 19574,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2019": {
+      "bars": 19640,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2020": {
+      "bars": 19722,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2021": {
+      "bars": 19656,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2022": {
+      "bars": 19575,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2023": {
+      "bars": 19492,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2024": {
+      "bars": 19652,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     }
+    },
+    "lab_replay": {
+     "trades": 350,
+     "dropped": {},
+     "n": 350,
+     "net_per_trade": 6.95,
+     "win": 0.646,
+     "t": 6.61,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 2.08,
+       "total": 78.9
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.8,
+       "total": 28.7
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 8.34,
+       "total": 267.0
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.57,
+       "total": 131.0
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 10.38,
+       "total": 373.8
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.98,
+       "total": 414.8
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 20.09,
+       "total": 703.3
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 6.81,
+       "total": 211.2
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 5.76,
+       "total": 224.8
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 185,
+      "net_per_trade": -0.73
+     },
+     "same_trades_5min_net_per_trade": 6.54
+    },
+    "lab_replay_minutes_rescaled_to_5min": {
+     "trades": 350,
+     "dropped": {},
+     "n": 350,
+     "net_per_trade": 6.95,
+     "win": 0.646,
+     "t": 6.61,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 2.08,
+       "total": 78.9
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.8,
+       "total": 28.7
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 8.34,
+       "total": 267.0
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.57,
+       "total": 131.0
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 10.38,
+       "total": 373.8
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.98,
+       "total": 414.8
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 20.09,
+       "total": 703.3
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 6.81,
+       "total": 211.2
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 5.76,
+       "total": 224.8
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 185,
+      "net_per_trade": -0.73
+     },
+     "same_trades_5min_net_per_trade": 6.54
+    },
+    "replay_rescaled_target_capped": {
+     "trades": 350,
+     "dropped": {},
+     "n": 350,
+     "net_per_trade": 6.9,
+     "win": 0.643,
+     "t": 6.55,
+     "years": {
+      "2016": {
+       "n": 38,
+       "net_per_trade": 2.0,
+       "total": 75.8
+      },
+      "2017": {
+       "n": 36,
+       "net_per_trade": 0.8,
+       "total": 28.7
+      },
+      "2018": {
+       "n": 32,
+       "net_per_trade": 8.29,
+       "total": 265.4
+      },
+      "2019": {
+       "n": 51,
+       "net_per_trade": 2.57,
+       "total": 131.0
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": 10.38,
+       "total": 373.8
+      },
+      "2021": {
+       "n": 52,
+       "net_per_trade": 7.91,
+       "total": 411.3
+      },
+      "2022": {
+       "n": 35,
+       "net_per_trade": 19.96,
+       "total": 698.7
+      },
+      "2023": {
+       "n": 31,
+       "net_per_trade": 6.79,
+       "total": 210.6
+      },
+      "2024": {
+       "n": 39,
+       "net_per_trade": 5.59,
+       "total": 217.9
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 185,
+      "net_per_trade": -0.84
+     },
+     "same_trades_5min_net_per_trade": 6.54
+    },
+    "lab_reported": {
+     "trades": 350,
+     "net_per_trade": 7.0
+    }
+   }
+  },
+  "QQQ": {
+   "sessions": 2264,
+   "first": "2016-01-04",
+   "last": "2024-12-31",
+   "effective_tick_factor_by_year": {
+    "2016": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2017": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2018": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2019": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2020": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2021": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2022": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2023": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2024": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "variants": {
+    "base (lab rules)": {
+     "n": 532,
+     "net_per_trade": 8.82,
+     "win": 0.581,
+     "t": 7.98,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 5.56,
+       "total": 233.4
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 0.51,
+       "total": 34.8
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.81,
+       "total": 367.9
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 5.34,
+       "total": 336.3
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 3.35,
+       "total": 160.6
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 11.88,
+       "total": 855.1
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 25.87,
+       "total": 1629.6
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 12.75,
+       "total": 803.0
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 4.56,
+       "total": 269.0
+      }
+     }
+    },
+    "target capped at target": {
+     "n": 532,
+     "net_per_trade": 7.96,
+     "win": 0.577,
+     "t": 7.3,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 5.16,
+       "total": 216.6
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 0.4,
+       "total": 26.9
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.35,
+       "total": 342.7
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 5.1,
+       "total": 321.1
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 2.76,
+       "total": 132.6
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 11.24,
+       "total": 809.3
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 23.51,
+       "total": 1481.4
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 10.85,
+       "total": 683.6
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 3.75,
+       "total": 221.3
+      }
+     }
+    },
+    "lab stop slippage bps added": {
+     "n": 532,
+     "net_per_trade": 7.0,
+     "win": 0.521,
+     "t": 6.32,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 3.72,
+       "total": 156.4
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": -1.37,
+       "total": -93.2
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 5.07,
+       "total": 273.9
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 3.56,
+       "total": 224.3
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 1.55,
+       "total": 74.6
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 10.1,
+       "total": 727.1
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 24.06,
+       "total": 1515.6
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 10.92,
+       "total": 688.0
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 2.66,
+       "total": 157.0
+      }
+     }
+    },
+    "+1 cent on entry": {
+     "n": 518,
+     "net_per_trade": 8.68,
+     "win": 0.573,
+     "t": 7.67,
+     "years": {
+      "2016": {
+       "n": 37,
+       "net_per_trade": 6.08,
+       "total": 225.1
+      },
+      "2017": {
+       "n": 65,
+       "net_per_trade": -0.09,
+       "total": -5.9
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 6.34,
+       "total": 335.8
+      },
+      "2019": {
+       "n": 62,
+       "net_per_trade": 4.82,
+       "total": 298.7
+      },
+      "2020": {
+       "n": 46,
+       "net_per_trade": 3.05,
+       "total": 140.3
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 11.59,
+       "total": 834.3
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 25.53,
+       "total": 1608.3
+      },
+      "2023": {
+       "n": 61,
+       "net_per_trade": 13.13,
+       "total": 801.1
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 4.35,
+       "total": 256.4
+      }
+     }
+    },
+    "+2 cents on entry": {
+     "n": 513,
+     "net_per_trade": 8.26,
+     "win": 0.554,
+     "t": 7.24,
+     "years": {
+      "2016": {
+       "n": 37,
+       "net_per_trade": 4.93,
+       "total": 182.4
+      },
+      "2017": {
+       "n": 62,
+       "net_per_trade": -0.48,
+       "total": -29.7
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 5.7,
+       "total": 302.0
+      },
+      "2019": {
+       "n": 60,
+       "net_per_trade": 4.44,
+       "total": 266.1
+      },
+      "2020": {
+       "n": 46,
+       "net_per_trade": 2.63,
+       "total": 120.9
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 11.3,
+       "total": 813.6
+      },
+      "2022": {
+       "n": 62,
+       "net_per_trade": 25.1,
+       "total": 1556.2
+      },
+      "2023": {
+       "n": 62,
+       "net_per_trade": 12.61,
+       "total": 782.1
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 4.13,
+       "total": 243.8
+      }
+     }
+    },
+    "+3 cents on entry": {
+     "n": 502,
+     "net_per_trade": 7.98,
+     "win": 0.544,
+     "t": 6.84,
+     "years": {
+      "2016": {
+       "n": 36,
+       "net_per_trade": 4.12,
+       "total": 148.4
+      },
+      "2017": {
+       "n": 60,
+       "net_per_trade": -1.09,
+       "total": -65.6
+      },
+      "2018": {
+       "n": 50,
+       "net_per_trade": 5.12,
+       "total": 255.8
+      },
+      "2019": {
+       "n": 58,
+       "net_per_trade": 3.97,
+       "total": 230.2
+      },
+      "2020": {
+       "n": 47,
+       "net_per_trade": 2.14,
+       "total": 100.5
+      },
+      "2021": {
+       "n": 71,
+       "net_per_trade": 11.14,
+       "total": 791.1
+      },
+      "2022": {
+       "n": 62,
+       "net_per_trade": 24.76,
+       "total": 1535.2
+      },
+      "2023": {
+       "n": 60,
+       "net_per_trade": 12.96,
+       "total": 777.7
+      },
+      "2024": {
+       "n": 58,
+       "net_per_trade": 3.99,
+       "total": 231.5
+      }
+     }
+    },
+    "double spread": {
+     "n": 532,
+     "net_per_trade": 8.34,
+     "win": 0.57,
+     "t": 7.54,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 4.6,
+       "total": 193.3
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": -0.25,
+       "total": -17.2
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.2,
+       "total": 334.6
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 4.78,
+       "total": 301.4
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 2.93,
+       "total": 140.8
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 11.58,
+       "total": 834.0
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 25.53,
+       "total": 1608.3
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 12.45,
+       "total": 784.3
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 4.35,
+       "total": 256.4
+      }
+     }
+    },
+    "real ticks (cents x adjustment factor)": {
+     "n": 534,
+     "net_per_trade": 8.68,
+     "win": 0.579,
+     "t": 7.86,
+     "years": {
+      "2016": {
+       "n": 44,
+       "net_per_trade": 4.05,
+       "total": 178.1
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 0.51,
+       "total": 34.8
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.81,
+       "total": 367.9
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 5.34,
+       "total": 336.3
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 3.35,
+       "total": 160.6
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 11.88,
+       "total": 855.1
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 25.87,
+       "total": 1629.6
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 12.75,
+       "total": 803.0
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 4.56,
+       "total": 269.0
+      }
+     }
+    },
+    "real ticks + lab stop slippage + capped target": {
+     "n": 534,
+     "net_per_trade": 6.01,
+     "win": 0.502,
+     "t": 5.51,
+     "years": {
+      "2016": {
+       "n": 44,
+       "net_per_trade": 1.8,
+       "total": 79.3
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": -1.49,
+       "total": -101.1
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 4.61,
+       "total": 248.7
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 3.32,
+       "total": 209.1
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 0.97,
+       "total": 46.6
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 9.46,
+       "total": 681.3
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 21.71,
+       "total": 1367.4
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 9.03,
+       "total": 568.6
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 1.85,
+       "total": 109.3
+      }
+     }
+    },
+    "no cent frictions (tick, slip, spread = 0)": {
+     "n": 568,
+     "net_per_trade": 10.57,
+     "win": 0.636,
+     "t": 9.98,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 8.22,
+       "total": 394.7
+      },
+      "2017": {
+       "n": 79,
+       "net_per_trade": 4.0,
+       "total": 316.3
+      },
+      "2018": {
+       "n": 60,
+       "net_per_trade": 8.6,
+       "total": 516.2
+      },
+      "2019": {
+       "n": 70,
+       "net_per_trade": 7.74,
+       "total": 542.1
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 4.87,
+       "total": 233.6
+      },
+      "2021": {
+       "n": 74,
+       "net_per_trade": 12.68,
+       "total": 938.0
+      },
+      "2022": {
+       "n": 65,
+       "net_per_trade": 26.6,
+       "total": 1729.1
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 14.13,
+       "total": 890.0
+      },
+      "2024": {
+       "n": 61,
+       "net_per_trade": 7.23,
+       "total": 441.2
+      }
+     }
+    },
+    "FIX: skip trades whose stop is on the profit side": {
+     "n": 305,
+     "net_per_trade": -1.51,
+     "win": 0.315,
+     "t": -1.49,
+     "years": {
+      "2016": {
+       "n": 23,
+       "net_per_trade": -3.65,
+       "total": -84.0
+      },
+      "2017": {
+       "n": 40,
+       "net_per_trade": -5.83,
+       "total": -233.2
+      },
+      "2018": {
+       "n": 30,
+       "net_per_trade": 0.41,
+       "total": 12.3
+      },
+      "2019": {
+       "n": 39,
+       "net_per_trade": -1.16,
+       "total": -45.2
+      },
+      "2020": {
+       "n": 31,
+       "net_per_trade": -4.4,
+       "total": -136.3
+      },
+      "2021": {
+       "n": 42,
+       "net_per_trade": -2.59,
+       "total": -108.7
+      },
+      "2022": {
+       "n": 31,
+       "net_per_trade": 6.75,
+       "total": 209.4
+      },
+      "2023": {
+       "n": 32,
+       "net_per_trade": 1.92,
+       "total": 61.3
+      },
+      "2024": {
+       "n": 37,
+       "net_per_trade": -3.66,
+       "total": -135.5
+      }
+     }
+    },
+    "FIX + capped target": {
+     "n": 305,
+     "net_per_trade": -3.0,
+     "win": 0.308,
+     "t": -3.31,
+     "years": {
+      "2016": {
+       "n": 23,
+       "net_per_trade": -4.38,
+       "total": -100.8
+      },
+      "2017": {
+       "n": 40,
+       "net_per_trade": -6.03,
+       "total": -241.1
+      },
+      "2018": {
+       "n": 30,
+       "net_per_trade": -0.43,
+       "total": -12.9
+      },
+      "2019": {
+       "n": 39,
+       "net_per_trade": -1.55,
+       "total": -60.4
+      },
+      "2020": {
+       "n": 31,
+       "net_per_trade": -5.3,
+       "total": -164.3
+      },
+      "2021": {
+       "n": 42,
+       "net_per_trade": -3.68,
+       "total": -154.4
+      },
+      "2022": {
+       "n": 31,
+       "net_per_trade": 1.97,
+       "total": 61.2
+      },
+      "2023": {
+       "n": 32,
+       "net_per_trade": -1.81,
+       "total": -58.1
+      },
+      "2024": {
+       "n": 37,
+       "net_per_trade": -4.95,
+       "total": -183.3
+      }
+     }
+    },
+    "FIX + real ticks + lab stop slippage + capped target": {
+     "n": 305,
+     "net_per_trade": -4.85,
+     "win": 0.266,
+     "t": -5.25,
+     "years": {
+      "2016": {
+       "n": 24,
+       "net_per_trade": -8.17,
+       "total": -196.1
+      },
+      "2017": {
+       "n": 39,
+       "net_per_trade": -7.93,
+       "total": -309.5
+      },
+      "2018": {
+       "n": 30,
+       "net_per_trade": -1.96,
+       "total": -58.9
+      },
+      "2019": {
+       "n": 39,
+       "net_per_trade": -3.19,
+       "total": -124.4
+      },
+      "2020": {
+       "n": 31,
+       "net_per_trade": -6.98,
+       "total": -216.3
+      },
+      "2021": {
+       "n": 42,
+       "net_per_trade": -5.3,
+       "total": -222.4
+      },
+      "2022": {
+       "n": 31,
+       "net_per_trade": 0.36,
+       "total": 11.2
+      },
+      "2023": {
+       "n": 32,
+       "net_per_trade": -3.47,
+       "total": -111.1
+      },
+      "2024": {
+       "n": 37,
+       "net_per_trade": -6.79,
+       "total": -251.3
+      }
+     }
+    }
+   },
+   "reproduction": {
+    "lab_trades": 532,
+    "lab_net_per_trade": 8.82,
+    "ours_trades": 532,
+    "ours_net_per_trade": 8.82,
+    "match": true
+   },
+   "where_the_money_comes_from": {
+    "stop_entry_bar": {
+     "n": 381,
+     "pct": 71.6,
+     "net_total": 3859.2,
+     "share_of_total_net_pct": 82.3
+    },
+    "stop_later": {
+     "n": 53,
+     "pct": 10.0,
+     "net_total": -656.1,
+     "share_of_total_net_pct": -14.0
+    },
+    "target": {
+     "n": 54,
+     "pct": 10.2,
+     "net_total": 831.9,
+     "share_of_total_net_pct": 17.7
+    },
+    "target_beyond": {
+     "n": 44,
+     "pct": 8.3,
+     "net_total": 654.8,
+     "share_of_total_net_pct": 14.0
+    },
+    "close_1555": {
+     "n": 0,
+     "pct": 0.0,
+     "net_total": 0,
+     "share_of_total_net_pct": 0.0
+    },
+    "wrong_side_stop": {
+     "n": 227,
+     "pct": 42.7,
+     "net_total": 5149.7,
+     "share_of_total_net_pct": 109.8,
+     "net_per_trade": 22.69,
+     "win": 0.938,
+     "rest_net_per_trade": -1.51,
+     "by_year": {
+      "2016": 19,
+      "2017": 28,
+      "2018": 24,
+      "2019": 24,
+      "2020": 17,
+      "2021": 30,
+      "2022": 32,
+      "2023": 31,
+      "2024": 22
+     }
+    },
+    "beyond_target_bonus_bps_total": 454.2,
+    "beyond_target_bonus_share_of_net_pct": 9.7,
+    "entry_filled_at_bar_open_pct": 0.4,
+    "open_pair": {
+     "n": 92,
+     "pct": 17.3,
+     "net_per_trade": 7.77,
+     "rest_net_per_trade": 9.03
+    },
+    "exit_in_entry_bar_or_next_pct": 90.6
+   },
+   "volatility_terciles": {
+    "low": {
+     "n": 177,
+     "r20_bps_median": 9.17,
+     "net_per_trade": 0.76,
+     "gross_per_trade": 1.35
+    },
+    "mid": {
+     "n": 177,
+     "r20_bps_median": 13.91,
+     "net_per_trade": 5.64,
+     "gross_per_trade": 6.09
+    },
+    "high": {
+     "n": 178,
+     "r20_bps_median": 24.67,
+     "net_per_trade": 19.98,
+     "gross_per_trade": 20.38
+    }
+   },
+   "by_year_context": {
+    "2016": {
+     "trades": 42,
+     "sessions": 252,
+     "median_adj_price": 102.54,
+     "fixed_cents_friction_bps": 2.87,
+     "median_r20_bps_at_signal": 11.84,
+     "net_per_trade": 5.56,
+     "gross_per_trade": 6.51
+    },
+    "2017": {
+     "trades": 68,
+     "sessions": 251,
+     "median_adj_price": 132.38,
+     "fixed_cents_friction_bps": 2.29,
+     "median_r20_bps_at_signal": 8.93,
+     "net_per_trade": 0.51,
+     "gross_per_trade": 1.28
+    },
+    "2018": {
+     "trades": 54,
+     "sessions": 251,
+     "median_adj_price": 160.16,
+     "fixed_cents_friction_bps": 1.85,
+     "median_r20_bps_at_signal": 12.6,
+     "net_per_trade": 6.81,
+     "gross_per_trade": 7.43
+    },
+    "2019": {
+     "trades": 63,
+     "sessions": 252,
+     "median_adj_price": 178.48,
+     "fixed_cents_friction_bps": 1.66,
+     "median_r20_bps_at_signal": 11.18,
+     "net_per_trade": 5.34,
+     "gross_per_trade": 5.89
+    },
+    "2020": {
+     "trades": 48,
+     "sessions": 253,
+     "median_adj_price": 242.59,
+     "fixed_cents_friction_bps": 1.24,
+     "median_r20_bps_at_signal": 18.51,
+     "net_per_trade": 3.35,
+     "gross_per_trade": 3.76
+    },
+    "2021": {
+     "trades": 72,
+     "sessions": 252,
+     "median_adj_price": 343.38,
+     "fixed_cents_friction_bps": 0.88,
+     "median_r20_bps_at_signal": 14.16,
+     "net_per_trade": 11.88,
+     "gross_per_trade": 12.17
+    },
+    "2022": {
+     "trades": 63,
+     "sessions": 251,
+     "median_adj_price": 293.22,
+     "fixed_cents_friction_bps": 1.01,
+     "median_r20_bps_at_signal": 27.6,
+     "net_per_trade": 25.87,
+     "gross_per_trade": 26.21
+    },
+    "2023": {
+     "trades": 63,
+     "sessions": 250,
+     "median_adj_price": 352.0,
+     "fixed_cents_friction_bps": 0.89,
+     "median_r20_bps_at_signal": 16.59,
+     "net_per_trade": 12.75,
+     "gross_per_trade": 13.04
+    },
+    "2024": {
+     "trades": 59,
+     "sessions": 252,
+     "median_adj_price": 457.46,
+     "fixed_cents_friction_bps": 0.64,
+     "median_r20_bps_at_signal": 13.54,
+     "net_per_trade": 4.56,
+     "gross_per_trade": 4.77
+    }
+   },
+   "day_completeness_filter": {
+    "2016": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 1,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2017": {
+     "sessions": 251,
+     "78_bars": 249,
+     "75_to_77": 1,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": -5.5
+    },
+    "2018": {
+     "sessions": 251,
+     "78_bars": 248,
+     "75_to_77": 1,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 2,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2019": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 2,
+     "trades_on_dropped_days": 2,
+     "net_total_on_dropped_days": -7.1
+    },
+    "2020": {
+     "sessions": 253,
+     "78_bars": 247,
+     "75_to_77": 5,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 4.0
+    },
+    "2021": {
+     "sessions": 252,
+     "78_bars": 252,
+     "75_to_77": 0,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2022": {
+     "sessions": 251,
+     "78_bars": 250,
+     "75_to_77": 0,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2023": {
+     "sessions": 250,
+     "78_bars": 248,
+     "75_to_77": 0,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": -4.4
+    },
+    "2024": {
+     "sessions": 252,
+     "78_bars": 250,
+     "75_to_77": 2,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    }
+   },
+   "minute": {
+    "rows": 881233,
+    "days_with_minutes": 2264,
+    "bars_5min_vs_1min": {
+     "2016": {
+      "bars": 19629,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2017": {
+      "bars": 19565,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2018": {
+      "bars": 19565,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2019": {
+      "bars": 19627,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2020": {
+      "bars": 19720,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2021": {
+      "bars": 19656,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2022": {
+      "bars": 19573,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2023": {
+      "bars": 19490,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     },
+     "2024": {
+      "bars": 19652,
+      "median_scale_5min_over_1min": 1.0,
+      "min_scale": 1.0,
+      "max_scale": 1.0,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 0.0,
+      "pct_5min_high_above_minutes": 0.0,
+      "pct_5min_low_below_minutes": 0.0,
+      "pct_open_mismatch": 0.0
+     }
+    },
+    "lab_replay": {
+     "trades": 532,
+     "dropped": {},
+     "n": 532,
+     "net_per_trade": 9.13,
+     "win": 0.628,
+     "t": 8.55,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 5.94,
+       "total": 249.5
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 1.89,
+       "total": 128.6
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.75,
+       "total": 364.3
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 5.56,
+       "total": 350.6
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 4.56,
+       "total": 219.0
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 12.61,
+       "total": 908.1
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 24.97,
+       "total": 1573.0
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 11.59,
+       "total": 730.4
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 5.67,
+       "total": 334.6
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 305,
+      "net_per_trade": -0.96
+     },
+     "same_trades_5min_net_per_trade": 8.82
+    },
+    "lab_replay_minutes_rescaled_to_5min": {
+     "trades": 532,
+     "dropped": {},
+     "n": 532,
+     "net_per_trade": 9.13,
+     "win": 0.628,
+     "t": 8.55,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 5.94,
+       "total": 249.5
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 1.89,
+       "total": 128.6
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.75,
+       "total": 364.3
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 5.56,
+       "total": 350.6
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 4.56,
+       "total": 219.0
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 12.61,
+       "total": 908.1
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 24.97,
+       "total": 1573.0
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 11.59,
+       "total": 730.4
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 5.67,
+       "total": 334.6
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 305,
+      "net_per_trade": -0.96
+     },
+     "same_trades_5min_net_per_trade": 8.82
+    },
+    "replay_rescaled_target_capped": {
+     "trades": 532,
+     "dropped": {},
+     "n": 532,
+     "net_per_trade": 9.01,
+     "win": 0.624,
+     "t": 8.44,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 5.73,
+       "total": 240.8
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 1.88,
+       "total": 127.5
+      },
+      "2018": {
+       "n": 54,
+       "net_per_trade": 6.71,
+       "total": 362.3
+      },
+      "2019": {
+       "n": 63,
+       "net_per_trade": 5.56,
+       "total": 350.0
+      },
+      "2020": {
+       "n": 48,
+       "net_per_trade": 4.38,
+       "total": 210.2
+      },
+      "2021": {
+       "n": 72,
+       "net_per_trade": 12.6,
+       "total": 907.4
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 24.48,
+       "total": 1542.2
+      },
+      "2023": {
+       "n": 63,
+       "net_per_trade": 11.45,
+       "total": 721.5
+      },
+      "2024": {
+       "n": 59,
+       "net_per_trade": 5.64,
+       "total": 332.5
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 305,
+      "net_per_trade": -1.16
+     },
+     "same_trades_5min_net_per_trade": 8.82
+    },
+    "lab_reported": {
+     "trades": 532,
+     "net_per_trade": 9.1
+    }
+   }
+  },
+  "IWM": {
+   "sessions": 2264,
+   "first": "2016-01-04",
+   "last": "2024-12-31",
+   "effective_tick_factor_by_year": {
+    "2016": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2017": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2018": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2019": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2020": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2021": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2022": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2023": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2024": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "variants": {
+    "base (lab rules)": {
+     "n": 646,
+     "net_per_trade": 10.5,
+     "win": 0.619,
+     "t": 9.19,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 7.25,
+       "total": 347.8
+      },
+      "2017": {
+       "n": 71,
+       "net_per_trade": 8.78,
+       "total": 623.2
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 7.86,
+       "total": 416.5
+      },
+      "2019": {
+       "n": 74,
+       "net_per_trade": 11.0,
+       "total": 814.2
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 11.01,
+       "total": 726.4
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 12.02,
+       "total": 913.4
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 17.11,
+       "total": 1078.0
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 10.66,
+       "total": 1055.8
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 8.4,
+       "total": 806.0
+      }
+     }
+    },
+    "target capped at target": {
+     "n": 646,
+     "net_per_trade": 9.82,
+     "win": 0.615,
+     "t": 8.62,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 6.84,
+       "total": 328.1
+      },
+      "2017": {
+       "n": 71,
+       "net_per_trade": 8.02,
+       "total": 569.8
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 7.07,
+       "total": 374.7
+      },
+      "2019": {
+       "n": 74,
+       "net_per_trade": 9.79,
+       "total": 724.5
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 10.85,
+       "total": 715.9
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 11.45,
+       "total": 869.9
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 16.16,
+       "total": 1018.2
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 9.95,
+       "total": 985.2
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 7.87,
+       "total": 755.5
+      }
+     }
+    },
+    "lab stop slippage bps added": {
+     "n": 646,
+     "net_per_trade": 7.78,
+     "win": 0.562,
+     "t": 6.8,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 4.5,
+       "total": 215.8
+      },
+      "2017": {
+       "n": 71,
+       "net_per_trade": 6.22,
+       "total": 441.7
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 5.17,
+       "total": 274.0
+      },
+      "2019": {
+       "n": 74,
+       "net_per_trade": 8.27,
+       "total": 611.7
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 8.26,
+       "total": 544.9
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 9.31,
+       "total": 707.9
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 14.37,
+       "total": 905.5
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 7.94,
+       "total": 785.8
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 5.62,
+       "total": 539.0
+      }
+     }
+    },
+    "+1 cent on entry": {
+     "n": 631,
+     "net_per_trade": 10.19,
+     "win": 0.615,
+     "t": 8.75,
+     "years": {
+      "2016": {
+       "n": 45,
+       "net_per_trade": 7.35,
+       "total": 331.0
+      },
+      "2017": {
+       "n": 69,
+       "net_per_trade": 8.25,
+       "total": 569.4
+      },
+      "2018": {
+       "n": 52,
+       "net_per_trade": 7.59,
+       "total": 394.6
+      },
+      "2019": {
+       "n": 72,
+       "net_per_trade": 10.52,
+       "total": 757.2
+      },
+      "2020": {
+       "n": 65,
+       "net_per_trade": 10.46,
+       "total": 680.0
+      },
+      "2021": {
+       "n": 75,
+       "net_per_trade": 11.71,
+       "total": 878.1
+      },
+      "2022": {
+       "n": 62,
+       "net_per_trade": 16.81,
+       "total": 1042.5
+      },
+      "2023": {
+       "n": 96,
+       "net_per_trade": 10.56,
+       "total": 1014.1
+      },
+      "2024": {
+       "n": 95,
+       "net_per_trade": 8.01,
+       "total": 760.6
+      }
+     }
+    },
+    "+2 cents on entry": {
+     "n": 631,
+     "net_per_trade": 9.5,
+     "win": 0.591,
+     "t": 8.16,
+     "years": {
+      "2016": {
+       "n": 45,
+       "net_per_trade": 6.34,
+       "total": 285.1
+      },
+      "2017": {
+       "n": 68,
+       "net_per_trade": 7.34,
+       "total": 499.1
+      },
+      "2018": {
+       "n": 52,
+       "net_per_trade": 6.89,
+       "total": 358.4
+      },
+      "2019": {
+       "n": 71,
+       "net_per_trade": 9.99,
+       "total": 709.3
+      },
+      "2020": {
+       "n": 65,
+       "net_per_trade": 9.57,
+       "total": 622.0
+      },
+      "2021": {
+       "n": 75,
+       "net_per_trade": 11.23,
+       "total": 842.3
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 15.96,
+       "total": 1005.6
+      },
+      "2023": {
+       "n": 96,
+       "net_per_trade": 9.98,
+       "total": 958.5
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 7.43,
+       "total": 713.3
+      }
+     }
+    },
+    "+3 cents on entry": {
+     "n": 621,
+     "net_per_trade": 9.25,
+     "win": 0.586,
+     "t": 7.88,
+     "years": {
+      "2016": {
+       "n": 42,
+       "net_per_trade": 6.52,
+       "total": 273.8
+      },
+      "2017": {
+       "n": 66,
+       "net_per_trade": 6.96,
+       "total": 459.0
+      },
+      "2018": {
+       "n": 51,
+       "net_per_trade": 6.64,
+       "total": 338.9
+      },
+      "2019": {
+       "n": 71,
+       "net_per_trade": 9.29,
+       "total": 659.3
+      },
+      "2020": {
+       "n": 64,
+       "net_per_trade": 9.74,
+       "total": 623.6
+      },
+      "2021": {
+       "n": 73,
+       "net_per_trade": 11.28,
+       "total": 823.5
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 15.39,
+       "total": 969.9
+      },
+      "2023": {
+       "n": 95,
+       "net_per_trade": 9.78,
+       "total": 929.3
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 6.95,
+       "total": 666.9
+      }
+     }
+    },
+    "double spread": {
+     "n": 646,
+     "net_per_trade": 9.85,
+     "win": 0.607,
+     "t": 8.63,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 6.26,
+       "total": 300.5
+      },
+      "2017": {
+       "n": 71,
+       "net_per_trade": 7.99,
+       "total": 567.0
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 7.16,
+       "total": 379.6
+      },
+      "2019": {
+       "n": 74,
+       "net_per_trade": 10.3,
+       "total": 762.1
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 10.29,
+       "total": 678.9
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 11.54,
+       "total": 877.1
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 16.54,
+       "total": 1042.3
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 10.09,
+       "total": 998.9
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 7.91,
+       "total": 759.6
+      }
+     }
+    },
+    "real ticks (cents x adjustment factor)": {
+     "n": 651,
+     "net_per_trade": 10.5,
+     "win": 0.624,
+     "t": 9.25,
+     "years": {
+      "2016": {
+       "n": 50,
+       "net_per_trade": 8.07,
+       "total": 403.4
+      },
+      "2017": {
+       "n": 74,
+       "net_per_trade": 8.43,
+       "total": 624.0
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 7.86,
+       "total": 416.5
+      },
+      "2019": {
+       "n": 74,
+       "net_per_trade": 11.0,
+       "total": 814.2
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 11.01,
+       "total": 726.4
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 12.02,
+       "total": 913.4
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 17.11,
+       "total": 1078.0
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 10.66,
+       "total": 1055.8
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 8.4,
+       "total": 806.0
+      }
+     }
+    },
+    "real ticks + lab stop slippage + capped target": {
+     "n": 651,
+     "net_per_trade": 7.11,
+     "win": 0.547,
+     "t": 6.28,
+     "years": {
+      "2016": {
+       "n": 50,
+       "net_per_trade": 4.91,
+       "total": 245.7
+      },
+      "2017": {
+       "n": 74,
+       "net_per_trade": 5.18,
+       "total": 383.1
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": 4.38,
+       "total": 232.2
+      },
+      "2019": {
+       "n": 74,
+       "net_per_trade": 7.05,
+       "total": 522.0
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 8.1,
+       "total": 534.4
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 8.74,
+       "total": 664.4
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 13.42,
+       "total": 845.7
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 7.22,
+       "total": 715.2
+      },
+      "2024": {
+       "n": 96,
+       "net_per_trade": 5.09,
+       "total": 488.5
+      }
+     }
+    },
+    "no cent frictions (tick, slip, spread = 0)": {
+     "n": 702,
+     "net_per_trade": 13.54,
+     "win": 0.685,
+     "t": 12.35,
+     "years": {
+      "2016": {
+       "n": 57,
+       "net_per_trade": 12.06,
+       "total": 687.7
+      },
+      "2017": {
+       "n": 82,
+       "net_per_trade": 11.34,
+       "total": 929.5
+      },
+      "2018": {
+       "n": 58,
+       "net_per_trade": 10.76,
+       "total": 624.2
+      },
+      "2019": {
+       "n": 79,
+       "net_per_trade": 14.16,
+       "total": 1118.9
+      },
+      "2020": {
+       "n": 71,
+       "net_per_trade": 13.58,
+       "total": 964.3
+      },
+      "2021": {
+       "n": 81,
+       "net_per_trade": 14.21,
+       "total": 1150.8
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 21.88,
+       "total": 1487.7
+      },
+      "2023": {
+       "n": 104,
+       "net_per_trade": 13.79,
+       "total": 1434.3
+      },
+      "2024": {
+       "n": 102,
+       "net_per_trade": 10.88,
+       "total": 1109.7
+      }
+     }
+    },
+    "FIX: skip trades whose stop is on the profit side": {
+     "n": 348,
+     "net_per_trade": -3.33,
+     "win": 0.342,
+     "t": -3.11,
+     "years": {
+      "2016": {
+       "n": 25,
+       "net_per_trade": -4.96,
+       "total": -123.9
+      },
+      "2017": {
+       "n": 37,
+       "net_per_trade": 0.32,
+       "total": 12.0
+      },
+      "2018": {
+       "n": 24,
+       "net_per_trade": -0.25,
+       "total": -5.9
+      },
+      "2019": {
+       "n": 40,
+       "net_per_trade": -0.89,
+       "total": -35.6
+      },
+      "2020": {
+       "n": 39,
+       "net_per_trade": 1.11,
+       "total": 43.2
+      },
+      "2021": {
+       "n": 46,
+       "net_per_trade": -3.77,
+       "total": -173.3
+      },
+      "2022": {
+       "n": 32,
+       "net_per_trade": -6.95,
+       "total": -222.5
+      },
+      "2023": {
+       "n": 52,
+       "net_per_trade": -5.65,
+       "total": -293.8
+      },
+      "2024": {
+       "n": 53,
+       "net_per_trade": -6.8,
+       "total": -360.3
+      }
+     }
+    },
+    "FIX + capped target": {
+     "n": 348,
+     "net_per_trade": -4.6,
+     "win": 0.333,
+     "t": -4.55,
+     "years": {
+      "2016": {
+       "n": 25,
+       "net_per_trade": -5.75,
+       "total": -143.6
+      },
+      "2017": {
+       "n": 37,
+       "net_per_trade": -1.12,
+       "total": -41.4
+      },
+      "2018": {
+       "n": 24,
+       "net_per_trade": -1.99,
+       "total": -47.7
+      },
+      "2019": {
+       "n": 40,
+       "net_per_trade": -3.13,
+       "total": -125.4
+      },
+      "2020": {
+       "n": 39,
+       "net_per_trade": 0.84,
+       "total": 32.6
+      },
+      "2021": {
+       "n": 46,
+       "net_per_trade": -4.71,
+       "total": -216.7
+      },
+      "2022": {
+       "n": 32,
+       "net_per_trade": -8.82,
+       "total": -282.3
+      },
+      "2023": {
+       "n": 52,
+       "net_per_trade": -7.01,
+       "total": -364.4
+      },
+      "2024": {
+       "n": 53,
+       "net_per_trade": -7.75,
+       "total": -410.9
+      }
+     }
+    },
+    "FIX + real ticks + lab stop slippage + capped target": {
+     "n": 349,
+     "net_per_trade": -7.05,
+     "win": 0.298,
+     "t": -6.84,
+     "years": {
+      "2016": {
+       "n": 24,
+       "net_per_trade": -8.4,
+       "total": -201.7
+      },
+      "2017": {
+       "n": 39,
+       "net_per_trade": -3.22,
+       "total": -125.5
+      },
+      "2018": {
+       "n": 24,
+       "net_per_trade": -4.3,
+       "total": -103.2
+      },
+      "2019": {
+       "n": 40,
+       "net_per_trade": -5.65,
+       "total": -225.9
+      },
+      "2020": {
+       "n": 39,
+       "net_per_trade": -1.74,
+       "total": -67.9
+      },
+      "2021": {
+       "n": 46,
+       "net_per_trade": -7.22,
+       "total": -332.2
+      },
+      "2022": {
+       "n": 32,
+       "net_per_trade": -11.31,
+       "total": -361.8
+      },
+      "2023": {
+       "n": 52,
+       "net_per_trade": -9.49,
+       "total": -493.4
+      },
+      "2024": {
+       "n": 53,
+       "net_per_trade": -10.36,
+       "total": -548.9
+      }
+     }
+    }
+   },
+   "reproduction": {
+    "lab_trades": 646,
+    "lab_net_per_trade": 10.5,
+    "ours_trades": 646,
+    "ours_net_per_trade": 10.5,
+    "match": true
+   },
+   "where_the_money_comes_from": {
+    "stop_entry_bar": {
+     "n": 465,
+     "pct": 72.0,
+     "net_total": 6136.8,
+     "share_of_total_net_pct": 90.5
+    },
+    "stop_later": {
+     "n": 59,
+     "pct": 9.1,
+     "net_total": -1190.3,
+     "share_of_total_net_pct": -17.6
+    },
+    "target": {
+     "n": 74,
+     "pct": 11.5,
+     "net_total": 1077.7,
+     "share_of_total_net_pct": 15.9
+    },
+    "target_beyond": {
+     "n": 48,
+     "pct": 7.4,
+     "net_total": 757.1,
+     "share_of_total_net_pct": 11.2
+    },
+    "close_1555": {
+     "n": 0,
+     "pct": 0.0,
+     "net_total": 0,
+     "share_of_total_net_pct": 0.0
+    },
+    "wrong_side_stop": {
+     "n": 298,
+     "pct": 46.1,
+     "net_total": 7941.6,
+     "share_of_total_net_pct": 117.1,
+     "net_per_trade": 26.65,
+     "win": 0.943,
+     "rest_net_per_trade": -3.33,
+     "by_year": {
+      "2016": 23,
+      "2017": 34,
+      "2018": 29,
+      "2019": 34,
+      "2020": 27,
+      "2021": 30,
+      "2022": 31,
+      "2023": 47,
+      "2024": 43
+     }
+    },
+    "beyond_target_bonus_bps_total": 439.6,
+    "beyond_target_bonus_share_of_net_pct": 6.5,
+    "entry_filled_at_bar_open_pct": 1.1,
+    "open_pair": {
+     "n": 83,
+     "pct": 12.8,
+     "net_per_trade": 11.13,
+     "rest_net_per_trade": 10.4
+    },
+    "exit_in_entry_bar_or_next_pct": 92.1
+   },
+   "volatility_terciles": {
+    "low": {
+     "n": 215,
+     "r20_bps_median": 11.88,
+     "net_per_trade": 5.67,
+     "gross_per_trade": 6.36
+    },
+    "mid": {
+     "n": 215,
+     "r20_bps_median": 17.28,
+     "net_per_trade": 8.53,
+     "gross_per_trade": 9.15
+    },
+    "high": {
+     "n": 216,
+     "r20_bps_median": 25.34,
+     "net_per_trade": 17.26,
+     "gross_per_trade": 17.87
+    }
+   },
+   "by_year_context": {
+    "2016": {
+     "trades": 48,
+     "sessions": 252,
+     "median_adj_price": 102.1,
+     "fixed_cents_friction_bps": 2.96,
+     "median_r20_bps_at_signal": 14.88,
+     "net_per_trade": 7.25,
+     "gross_per_trade": 8.23
+    },
+    "2017": {
+     "trades": 71,
+     "sessions": 251,
+     "median_adj_price": 124.26,
+     "fixed_cents_friction_bps": 2.37,
+     "median_r20_bps_at_signal": 11.88,
+     "net_per_trade": 8.78,
+     "gross_per_trade": 9.57
+    },
+    "2018": {
+     "trades": 53,
+     "sessions": 251,
+     "median_adj_price": 141.65,
+     "fixed_cents_friction_bps": 2.09,
+     "median_r20_bps_at_signal": 13.05,
+     "net_per_trade": 7.86,
+     "gross_per_trade": 8.55
+    },
+    "2019": {
+     "trades": 74,
+     "sessions": 252,
+     "median_adj_price": 140.99,
+     "fixed_cents_friction_bps": 2.11,
+     "median_r20_bps_at_signal": 13.58,
+     "net_per_trade": 11.0,
+     "gross_per_trade": 11.71
+    },
+    "2020": {
+     "trades": 66,
+     "sessions": 253,
+     "median_adj_price": 142.17,
+     "fixed_cents_friction_bps": 2.16,
+     "median_r20_bps_at_signal": 23.6,
+     "net_per_trade": 11.01,
+     "gross_per_trade": 11.73
+    },
+    "2021": {
+     "trades": 76,
+     "sessions": 252,
+     "median_adj_price": 208.56,
+     "fixed_cents_friction_bps": 1.43,
+     "median_r20_bps_at_signal": 20.49,
+     "net_per_trade": 12.02,
+     "gross_per_trade": 12.49
+    },
+    "2022": {
+     "trades": 63,
+     "sessions": 251,
+     "median_adj_price": 175.46,
+     "fixed_cents_friction_bps": 1.7,
+     "median_r20_bps_at_signal": 25.49,
+     "net_per_trade": 17.11,
+     "gross_per_trade": 17.68
+    },
+    "2023": {
+     "trades": 99,
+     "sessions": 250,
+     "median_adj_price": 175.88,
+     "fixed_cents_friction_bps": 1.72,
+     "median_r20_bps_at_signal": 19.16,
+     "net_per_trade": 10.66,
+     "gross_per_trade": 11.24
+    },
+    "2024": {
+     "trades": 96,
+     "sessions": 252,
+     "median_adj_price": 201.39,
+     "fixed_cents_friction_bps": 1.45,
+     "median_r20_bps_at_signal": 17.93,
+     "net_per_trade": 8.4,
+     "gross_per_trade": 8.88
+    }
+   },
+   "day_completeness_filter": {
+    "2016": {
+     "sessions": 252,
+     "78_bars": 250,
+     "75_to_77": 1,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2017": {
+     "sessions": 251,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 2.6
+    },
+    "2018": {
+     "sessions": 251,
+     "78_bars": 248,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 2,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 9.4
+    },
+    "2019": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 2,
+     "trades_on_dropped_days": 2,
+     "net_total_on_dropped_days": 29.5
+    },
+    "2020": {
+     "sessions": 253,
+     "78_bars": 247,
+     "75_to_77": 4,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2021": {
+     "sessions": 252,
+     "78_bars": 251,
+     "75_to_77": 1,
+     "under_75_dropped": 0,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2022": {
+     "sessions": 251,
+     "78_bars": 250,
+     "75_to_77": 0,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2023": {
+     "sessions": 250,
+     "78_bars": 248,
+     "75_to_77": 0,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 37.4
+    },
+    "2024": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 1,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 2,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 3.4
+    }
+   },
+   "minute": {
+    "rows": 880766,
+    "days_with_minutes": 2264,
+    "bars_5min_vs_1min": {
+     "2016": {
+      "bars": 19640,
+      "median_scale_5min_over_1min": 1.004057,
+      "min_scale": 1.004016,
+      "max_scale": 1.004103,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 12.281,
+      "pct_5min_low_below_minutes": 15.932,
+      "pct_open_mismatch": 26.517
+     },
+     "2017": {
+      "bars": 19537,
+      "median_scale_5min_over_1min": 1.004058,
+      "min_scale": 1.004015,
+      "max_scale": 1.004095,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 12.54,
+      "pct_5min_low_below_minutes": 15.12,
+      "pct_open_mismatch": 25.828
+     },
+     "2018": {
+      "bars": 19532,
+      "median_scale_5min_over_1min": 1.004057,
+      "min_scale": 1.004027,
+      "max_scale": 1.004089,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 15.226,
+      "pct_5min_low_below_minutes": 13.803,
+      "pct_open_mismatch": 26.408
+     },
+     "2019": {
+      "bars": 19602,
+      "median_scale_5min_over_1min": 1.004057,
+      "min_scale": 1.004021,
+      "max_scale": 1.004088,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 13.718,
+      "pct_5min_low_below_minutes": 14.254,
+      "pct_open_mismatch": 26.059
+     },
+     "2020": {
+      "bars": 19701,
+      "median_scale_5min_over_1min": 1.004056,
+      "min_scale": 1.004031,
+      "max_scale": 1.00408,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 15.045,
+      "pct_5min_low_below_minutes": 12.984,
+      "pct_open_mismatch": 26.349
+     },
+     "2021": {
+      "bars": 19655,
+      "median_scale_5min_over_1min": 1.004057,
+      "min_scale": 1.004038,
+      "max_scale": 1.004073,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 14.841,
+      "pct_5min_low_below_minutes": 12.699,
+      "pct_open_mismatch": 26.146
+     },
+     "2022": {
+      "bars": 19563,
+      "median_scale_5min_over_1min": 1.004057,
+      "min_scale": 1.00404,
+      "max_scale": 1.004076,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 13.285,
+      "pct_5min_low_below_minutes": 13.75,
+      "pct_open_mismatch": 25.012
+     },
+     "2023": {
+      "bars": 19474,
+      "median_scale_5min_over_1min": 1.004055,
+      "min_scale": 1.004037,
+      "max_scale": 1.00408,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 14.722,
+      "pct_5min_low_below_minutes": 12.298,
+      "pct_open_mismatch": 24.581
+     },
+     "2024": {
+      "bars": 19639,
+      "median_scale_5min_over_1min": 1.004057,
+      "min_scale": 1.004039,
+      "max_scale": 1.004076,
+      "pct_bars_no_minutes": 0.0,
+      "pct_close_mismatch_gt_2bp": 100.0,
+      "pct_5min_high_above_minutes": 13.697,
+      "pct_5min_low_below_minutes": 13.31,
+      "pct_open_mismatch": 24.899
+     }
+    },
+    "lab_replay": {
+     "trades": 337,
+     "dropped": {
+      "no_entry_in_minutes": 309
+     },
+     "n": 337,
+     "net_per_trade": 4.94,
+     "win": 0.552,
+     "t": 4.0,
+     "years": {
+      "2016": {
+       "n": 24,
+       "net_per_trade": -0.86,
+       "total": -20.6
+      },
+      "2017": {
+       "n": 33,
+       "net_per_trade": -0.18,
+       "total": -6.0
+      },
+      "2018": {
+       "n": 20,
+       "net_per_trade": 1.12,
+       "total": 22.4
+      },
+      "2019": {
+       "n": 45,
+       "net_per_trade": 4.0,
+       "total": 180.2
+      },
+      "2020": {
+       "n": 37,
+       "net_per_trade": 5.93,
+       "total": 219.4
+      },
+      "2021": {
+       "n": 37,
+       "net_per_trade": 8.25,
+       "total": 305.1
+      },
+      "2022": {
+       "n": 38,
+       "net_per_trade": 14.78,
+       "total": 561.8
+      },
+      "2023": {
+       "n": 48,
+       "net_per_trade": 4.18,
+       "total": 200.7
+      },
+      "2024": {
+       "n": 55,
+       "net_per_trade": 3.69,
+       "total": 203.2
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 175,
+      "net_per_trade": 0.38
+     },
+     "same_trades_5min_net_per_trade": 11.84
+    },
+    "lab_replay_minutes_rescaled_to_5min": {
+     "trades": 635,
+     "dropped": {
+      "no_entry_in_minutes": 11
+     },
+     "n": 635,
+     "net_per_trade": 11.09,
+     "win": 0.66,
+     "t": 9.96,
+     "years": {
+      "2016": {
+       "n": 47,
+       "net_per_trade": 7.92,
+       "total": 372.4
+      },
+      "2017": {
+       "n": 70,
+       "net_per_trade": 8.16,
+       "total": 571.5
+      },
+      "2018": {
+       "n": 51,
+       "net_per_trade": 7.09,
+       "total": 361.8
+      },
+      "2019": {
+       "n": 71,
+       "net_per_trade": 10.74,
+       "total": 762.5
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 12.45,
+       "total": 821.8
+      },
+      "2021": {
+       "n": 74,
+       "net_per_trade": 11.53,
+       "total": 853.5
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 19.17,
+       "total": 1207.7
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 12.94,
+       "total": 1281.1
+      },
+      "2024": {
+       "n": 94,
+       "net_per_trade": 8.6,
+       "total": 808.6
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 346,
+      "net_per_trade": -1.73
+     },
+     "same_trades_5min_net_per_trade": 10.2
+    },
+    "replay_rescaled_target_capped": {
+     "trades": 635,
+     "dropped": {
+      "no_entry_in_minutes": 11
+     },
+     "n": 635,
+     "net_per_trade": 10.91,
+     "win": 0.657,
+     "t": 9.79,
+     "years": {
+      "2016": {
+       "n": 47,
+       "net_per_trade": 7.85,
+       "total": 368.8
+      },
+      "2017": {
+       "n": 70,
+       "net_per_trade": 8.05,
+       "total": 563.6
+      },
+      "2018": {
+       "n": 51,
+       "net_per_trade": 6.83,
+       "total": 348.3
+      },
+      "2019": {
+       "n": 71,
+       "net_per_trade": 10.61,
+       "total": 753.3
+      },
+      "2020": {
+       "n": 66,
+       "net_per_trade": 12.38,
+       "total": 817.2
+      },
+      "2021": {
+       "n": 74,
+       "net_per_trade": 11.43,
+       "total": 845.7
+      },
+      "2022": {
+       "n": 63,
+       "net_per_trade": 18.97,
+       "total": 1195.3
+      },
+      "2023": {
+       "n": 99,
+       "net_per_trade": 12.55,
+       "total": 1242.0
+      },
+      "2024": {
+       "n": 94,
+       "net_per_trade": 8.42,
+       "total": 791.9
+      }
+     },
+     "without_wrong_side_stops": {
+      "n": 346,
+      "net_per_trade": -2.06
+     },
+     "same_trades_5min_net_per_trade": 10.2
+    },
+    "lab_reported": {
+     "trades": 337,
+     "net_per_trade": 4.9
+    }
+   }
+  },
+  "GLD": {
+   "sessions": 2264,
+   "first": "2016-01-04",
+   "last": "2024-12-31",
+   "effective_tick_factor_by_year": {
+    "2016": {
+     "median": 0.05,
+     "min": 0.05,
+     "max": 0.05
+    },
+    "2017": {
+     "median": 0.05,
+     "min": 0.05,
+     "max": 0.05
+    },
+    "2018": {
+     "median": 0.06,
+     "min": 0.05,
+     "max": 0.07
+    },
+    "2019": {
+     "median": 0.05,
+     "min": 0.04,
+     "max": 0.06
+    },
+    "2020": {
+     "median": 0.05,
+     "min": 0.045,
+     "max": 0.06
+    },
+    "2021": {
+     "median": 0.05,
+     "min": 0.05,
+     "max": 0.06
+    },
+    "2022": {
+     "median": 0.05,
+     "min": 0.05,
+     "max": 0.06
+    },
+    "2023": {
+     "median": 0.05,
+     "min": 0.04,
+     "max": 0.05
+    },
+    "2024": {
+     "median": 0.05,
+     "min": 0.05,
+     "max": 0.06
+    }
+   },
+   "variants": {
+    "base (lab rules)": {
+     "n": 743,
+     "net_per_trade": 4.56,
+     "win": 0.55,
+     "t": 7.21,
+     "years": {
+      "2016": {
+       "n": 53,
+       "net_per_trade": 3.8,
+       "total": 201.5
+      },
+      "2017": {
+       "n": 50,
+       "net_per_trade": -0.46,
+       "total": -23.2
+      },
+      "2018": {
+       "n": 56,
+       "net_per_trade": -0.12,
+       "total": -7.0
+      },
+      "2019": {
+       "n": 94,
+       "net_per_trade": 3.12,
+       "total": 293.0
+      },
+      "2020": {
+       "n": 74,
+       "net_per_trade": 8.03,
+       "total": 594.0
+      },
+      "2021": {
+       "n": 115,
+       "net_per_trade": 2.96,
+       "total": 340.5
+      },
+      "2022": {
+       "n": 88,
+       "net_per_trade": 6.38,
+       "total": 561.5
+      },
+      "2023": {
+       "n": 104,
+       "net_per_trade": 8.52,
+       "total": 885.7
+      },
+      "2024": {
+       "n": 109,
+       "net_per_trade": 4.98,
+       "total": 542.5
+      }
+     }
+    },
+    "target capped at target": {
+     "n": 743,
+     "net_per_trade": 4.2,
+     "win": 0.522,
+     "t": 6.66,
+     "years": {
+      "2016": {
+       "n": 53,
+       "net_per_trade": 3.6,
+       "total": 190.9
+      },
+      "2017": {
+       "n": 50,
+       "net_per_trade": -1.14,
+       "total": -57.1
+      },
+      "2018": {
+       "n": 56,
+       "net_per_trade": -0.34,
+       "total": -18.9
+      },
+      "2019": {
+       "n": 94,
+       "net_per_trade": 2.93,
+       "total": 275.5
+      },
+      "2020": {
+       "n": 74,
+       "net_per_trade": 7.67,
+       "total": 567.7
+      },
+      "2021": {
+       "n": 115,
+       "net_per_trade": 2.73,
+       "total": 313.6
+      },
+      "2022": {
+       "n": 88,
+       "net_per_trade": 6.09,
+       "total": 536.4
+      },
+      "2023": {
+       "n": 104,
+       "net_per_trade": 8.02,
+       "total": 834.2
+      },
+      "2024": {
+       "n": 109,
+       "net_per_trade": 4.42,
+       "total": 481.7
+      }
+     }
+    },
+    "lab stop slippage bps added": {
+     "n": 743,
+     "net_per_trade": 1.84,
+     "win": 0.452,
+     "t": 2.91,
+     "years": {
+      "2016": {
+       "n": 53,
+       "net_per_trade": 1.06,
+       "total": 56.0
+      },
+      "2017": {
+       "n": 50,
+       "net_per_trade": -3.13,
+       "total": -156.7
+      },
+      "2018": {
+       "n": 56,
+       "net_per_trade": -2.8,
+       "total": -157.0
+      },
+      "2019": {
+       "n": 94,
+       "net_per_trade": 0.32,
+       "total": 30.5
+      },
+      "2020": {
+       "n": 74,
+       "net_per_trade": 5.39,
+       "total": 399.0
+      },
+      "2021": {
+       "n": 115,
+       "net_per_trade": 0.29,
+       "total": 33.0
+      },
+      "2022": {
+       "n": 88,
+       "net_per_trade": 3.62,
+       "total": 318.5
+      },
+      "2023": {
+       "n": 104,
+       "net_per_trade": 5.72,
+       "total": 594.7
+      },
+      "2024": {
+       "n": 109,
+       "net_per_trade": 2.28,
+       "total": 248.5
+      }
+     }
+    },
+    "+1 cent on entry": {
+     "n": 718,
+     "net_per_trade": 4.2,
+     "win": 0.542,
+     "t": 6.46,
+     "years": {
+      "2016": {
+       "n": 51,
+       "net_per_trade": 3.4,
+       "total": 173.5
+      },
+      "2017": {
+       "n": 48,
+       "net_per_trade": -1.66,
+       "total": -79.5
+      },
+      "2018": {
+       "n": 53,
+       "net_per_trade": -0.52,
+       "total": -27.8
+      },
+      "2019": {
+       "n": 87,
+       "net_per_trade": 2.92,
+       "total": 254.0
+      },
+      "2020": {
+       "n": 72,
+       "net_per_trade": 7.68,
+       "total": 553.0
+      },
+      "2021": {
+       "n": 110,
+       "net_per_trade": 2.68,
+       "total": 294.4
+      },
+      "2022": {
+       "n": 87,
+       "net_per_trade": 5.88,
+       "total": 511.8
+      },
+      "2023": {
+       "n": 102,
+       "net_per_trade": 8.26,
+       "total": 842.3
+      },
+      "2024": {
+       "n": 108,
+       "net_per_trade": 4.56,
+       "total": 492.6
+      }
+     }
+    },
+    "+2 cents on entry": {
+     "n": 695,
+     "net_per_trade": 3.87,
+     "win": 0.521,
+     "t": 5.8,
+     "years": {
+      "2016": {
+       "n": 51,
+       "net_per_trade": 2.76,
+       "total": 140.8
+      },
+      "2017": {
+       "n": 46,
+       "net_per_trade": -2.14,
+       "total": -98.2
+      },
+      "2018": {
+       "n": 49,
+       "net_per_trade": -1.17,
+       "total": -57.6
+      },
+      "2019": {
+       "n": 80,
+       "net_per_trade": 3.03,
+       "total": 242.5
+      },
+      "2020": {
+       "n": 71,
+       "net_per_trade": 7.41,
+       "total": 526.1
+      },
+      "2021": {
+       "n": 112,
+       "net_per_trade": 1.95,
+       "total": 218.0
+      },
+      "2022": {
+       "n": 85,
+       "net_per_trade": 5.55,
+       "total": 471.9
+      },
+      "2023": {
+       "n": 98,
+       "net_per_trade": 8.08,
+       "total": 791.9
+      },
+      "2024": {
+       "n": 103,
+       "net_per_trade": 4.41,
+       "total": 454.2
+      }
+     }
+    },
+    "+3 cents on entry": {
+     "n": 682,
+     "net_per_trade": 3.42,
+     "win": 0.499,
+     "t": 5.05,
+     "years": {
+      "2016": {
+       "n": 51,
+       "net_per_trade": 1.92,
+       "total": 98.0
+      },
+      "2017": {
+       "n": 43,
+       "net_per_trade": -2.64,
+       "total": -113.4
+      },
+      "2018": {
+       "n": 43,
+       "net_per_trade": -1.31,
+       "total": -56.3
+      },
+      "2019": {
+       "n": 80,
+       "net_per_trade": 2.33,
+       "total": 186.1
+      },
+      "2020": {
+       "n": 71,
+       "net_per_trade": 6.8,
+       "total": 483.1
+      },
+      "2021": {
+       "n": 110,
+       "net_per_trade": 1.4,
+       "total": 154.1
+      },
+      "2022": {
+       "n": 83,
+       "net_per_trade": 5.07,
+       "total": 420.5
+      },
+      "2023": {
+       "n": 97,
+       "net_per_trade": 7.82,
+       "total": 758.7
+      },
+      "2024": {
+       "n": 104,
+       "net_per_trade": 3.89,
+       "total": 404.3
+      }
+     }
+    },
+    "double spread": {
+     "n": 743,
+     "net_per_trade": 1.98,
+     "win": 0.445,
+     "t": 3.13,
+     "years": {
+      "2016": {
+       "n": 53,
+       "net_per_trade": 0.44,
+       "total": 23.4
+      },
+      "2017": {
+       "n": 50,
+       "net_per_trade": -3.81,
+       "total": -190.3
+      },
+      "2018": {
+       "n": 56,
+       "net_per_trade": -3.46,
+       "total": -193.5
+      },
+      "2019": {
+       "n": 94,
+       "net_per_trade": 0.05,
+       "total": 4.4
+      },
+      "2020": {
+       "n": 74,
+       "net_per_trade": 5.6,
+       "total": 414.7
+      },
+      "2021": {
+       "n": 115,
+       "net_per_trade": 0.58,
+       "total": 66.9
+      },
+      "2022": {
+       "n": 88,
+       "net_per_trade": 4.0,
+       "total": 351.7
+      },
+      "2023": {
+       "n": 104,
+       "net_per_trade": 6.29,
+       "total": 654.7
+      },
+      "2024": {
+       "n": 109,
+       "net_per_trade": 3.15,
+       "total": 342.9
+      }
+     }
+    },
+    "real ticks (cents x adjustment factor)": {
+     "n": 805,
+     "net_per_trade": 8.71,
+     "win": 0.732,
+     "t": 14.55,
+     "years": {
+      "2016": {
+       "n": 63,
+       "net_per_trade": 8.39,
+       "total": 528.5
+      },
+      "2017": {
+       "n": 53,
+       "net_per_trade": 5.4,
+       "total": 286.1
+      },
+      "2018": {
+       "n": 69,
+       "net_per_trade": 5.58,
+       "total": 384.9
+      },
+      "2019": {
+       "n": 99,
+       "net_per_trade": 8.46,
+       "total": 837.1
+      },
+      "2020": {
+       "n": 79,
+       "net_per_trade": 11.53,
+       "total": 910.5
+      },
+      "2021": {
+       "n": 126,
+       "net_per_trade": 7.04,
+       "total": 886.5
+      },
+      "2022": {
+       "n": 92,
+       "net_per_trade": 9.94,
+       "total": 914.3
+      },
+      "2023": {
+       "n": 110,
+       "net_per_trade": 12.31,
+       "total": 1353.7
+      },
+      "2024": {
+       "n": 114,
+       "net_per_trade": 7.95,
+       "total": 906.1
+      }
+     }
+    },
+    "real ticks + lab stop slippage + capped target": {
+     "n": 805,
+     "net_per_trade": 5.6,
+     "win": 0.6,
+     "t": 9.36,
+     "years": {
+      "2016": {
+       "n": 63,
+       "net_per_trade": 5.51,
+       "total": 347.3
+      },
+      "2017": {
+       "n": 53,
+       "net_per_trade": 2.04,
+       "total": 108.2
+      },
+      "2018": {
+       "n": 69,
+       "net_per_trade": 2.41,
+       "total": 166.0
+      },
+      "2019": {
+       "n": 99,
+       "net_per_trade": 5.48,
+       "total": 542.9
+      },
+      "2020": {
+       "n": 79,
+       "net_per_trade": 8.45,
+       "total": 667.7
+      },
+      "2021": {
+       "n": 126,
+       "net_per_trade": 4.05,
+       "total": 510.4
+      },
+      "2022": {
+       "n": 92,
+       "net_per_trade": 6.89,
+       "total": 634.1
+      },
+      "2023": {
+       "n": 110,
+       "net_per_trade": 9.03,
+       "total": 993.2
+      },
+      "2024": {
+       "n": 114,
+       "net_per_trade": 4.72,
+       "total": 537.7
+      }
+     }
+    },
+    "no cent frictions (tick, slip, spread = 0)": {
+     "n": 841,
+     "net_per_trade": 8.72,
+     "win": 0.73,
+     "t": 14.96,
+     "years": {
+      "2016": {
+       "n": 67,
+       "net_per_trade": 8.94,
+       "total": 598.9
+      },
+      "2017": {
+       "n": 56,
+       "net_per_trade": 5.45,
+       "total": 305.0
+      },
+      "2018": {
+       "n": 79,
+       "net_per_trade": 5.45,
+       "total": 430.8
+      },
+      "2019": {
+       "n": 104,
+       "net_per_trade": 8.6,
+       "total": 894.1
+      },
+      "2020": {
+       "n": 82,
+       "net_per_trade": 11.35,
+       "total": 930.7
+      },
+      "2021": {
+       "n": 133,
+       "net_per_trade": 6.61,
+       "total": 879.1
+      },
+      "2022": {
+       "n": 90,
+       "net_per_trade": 10.64,
+       "total": 958.0
+      },
+      "2023": {
+       "n": 115,
+       "net_per_trade": 11.83,
+       "total": 1360.7
+      },
+      "2024": {
+       "n": 115,
+       "net_per_trade": 8.47,
+       "total": 973.6
+      }
+     }
+    },
+    "FIX: skip trades whose stop is on the profit side": {
+     "n": 375,
+     "net_per_trade": -3.75,
+     "win": 0.285,
+     "t": -7.72,
+     "years": {
+      "2016": {
+       "n": 25,
+       "net_per_trade": -5.66,
+       "total": -141.6
+      },
+      "2017": {
+       "n": 32,
+       "net_per_trade": -5.0,
+       "total": -160.1
+      },
+      "2018": {
+       "n": 30,
+       "net_per_trade": -4.6,
+       "total": -138.0
+      },
+      "2019": {
+       "n": 45,
+       "net_per_trade": -4.0,
+       "total": -180.1
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": -1.04,
+       "total": -37.3
+      },
+      "2021": {
+       "n": 64,
+       "net_per_trade": -3.89,
+       "total": -248.9
+      },
+      "2022": {
+       "n": 47,
+       "net_per_trade": -2.91,
+       "total": -137.0
+      },
+      "2023": {
+       "n": 39,
+       "net_per_trade": -3.6,
+       "total": -140.3
+      },
+      "2024": {
+       "n": 57,
+       "net_per_trade": -3.93,
+       "total": -224.0
+      }
+     }
+    },
+    "FIX + capped target": {
+     "n": 375,
+     "net_per_trade": -4.46,
+     "win": 0.229,
+     "t": -9.98,
+     "years": {
+      "2016": {
+       "n": 25,
+       "net_per_trade": -6.09,
+       "total": -152.2
+      },
+      "2017": {
+       "n": 32,
+       "net_per_trade": -6.06,
+       "total": -194.0
+      },
+      "2018": {
+       "n": 30,
+       "net_per_trade": -5.0,
+       "total": -150.0
+      },
+      "2019": {
+       "n": 45,
+       "net_per_trade": -4.39,
+       "total": -197.7
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": -1.77,
+       "total": -63.7
+      },
+      "2021": {
+       "n": 64,
+       "net_per_trade": -4.31,
+       "total": -275.8
+      },
+      "2022": {
+       "n": 47,
+       "net_per_trade": -3.45,
+       "total": -162.1
+      },
+      "2023": {
+       "n": 39,
+       "net_per_trade": -4.92,
+       "total": -191.7
+      },
+      "2024": {
+       "n": 57,
+       "net_per_trade": -5.0,
+       "total": -284.9
+      }
+     }
+    },
+    "FIX + real ticks + lab stop slippage + capped target": {
+     "n": 370,
+     "net_per_trade": -2.89,
+     "win": 0.346,
+     "t": -6.17,
+     "years": {
+      "2016": {
+       "n": 28,
+       "net_per_trade": -3.6,
+       "total": -100.9
+      },
+      "2017": {
+       "n": 29,
+       "net_per_trade": -3.67,
+       "total": -106.5
+      },
+      "2018": {
+       "n": 34,
+       "net_per_trade": -1.86,
+       "total": -63.1
+      },
+      "2019": {
+       "n": 39,
+       "net_per_trade": -1.21,
+       "total": -47.1
+      },
+      "2020": {
+       "n": 36,
+       "net_per_trade": -0.57,
+       "total": -20.5
+      },
+      "2021": {
+       "n": 67,
+       "net_per_trade": -3.15,
+       "total": -211.0
+      },
+      "2022": {
+       "n": 42,
+       "net_per_trade": -2.79,
+       "total": -117.3
+      },
+      "2023": {
+       "n": 37,
+       "net_per_trade": -4.21,
+       "total": -155.9
+      },
+      "2024": {
+       "n": 58,
+       "net_per_trade": -4.24,
+       "total": -245.8
+      }
+     }
+    }
+   },
+   "reproduction": {
+    "lab_trades": 743,
+    "lab_net_per_trade": 4.56,
+    "ours_trades": 743,
+    "ours_net_per_trade": 4.56,
+    "match": true
+   },
+   "where_the_money_comes_from": {
+    "stop_entry_bar": {
+     "n": 550,
+     "pct": 74.0,
+     "net_total": 3392.6,
+     "share_of_total_net_pct": 100.1
+    },
+    "stop_later": {
+     "n": 55,
+     "pct": 7.4,
+     "net_total": -738.1,
+     "share_of_total_net_pct": -21.8
+    },
+    "target": {
+     "n": 78,
+     "pct": 10.5,
+     "net_total": 448.3,
+     "share_of_total_net_pct": 13.2
+    },
+    "target_beyond": {
+     "n": 57,
+     "pct": 7.7,
+     "net_total": 305.1,
+     "share_of_total_net_pct": 9.0
+    },
+    "close_1555": {
+     "n": 3,
+     "pct": 0.4,
+     "net_total": -19.3,
+     "share_of_total_net_pct": -0.6
+    },
+    "wrong_side_stop": {
+     "n": 368,
+     "pct": 49.5,
+     "net_total": 4795.9,
+     "share_of_total_net_pct": 141.5,
+     "net_per_trade": 13.03,
+     "win": 0.821,
+     "rest_net_per_trade": -3.75,
+     "by_year": {
+      "2016": 28,
+      "2017": 18,
+      "2018": 26,
+      "2019": 49,
+      "2020": 38,
+      "2021": 51,
+      "2022": 41,
+      "2023": 65,
+      "2024": 52
+     }
+    },
+    "beyond_target_bonus_bps_total": 264.7,
+    "beyond_target_bonus_share_of_net_pct": 7.8,
+    "entry_filled_at_bar_open_pct": 1.6,
+    "open_pair": {
+     "n": 56,
+     "pct": 7.5,
+     "net_per_trade": 2.83,
+     "rest_net_per_trade": 4.7
+    },
+    "exit_in_entry_bar_or_next_pct": 90.7
+   },
+   "volatility_terciles": {
+    "low": {
+     "n": 247,
+     "r20_bps_median": 6.02,
+     "net_per_trade": -0.77,
+     "gross_per_trade": 2.03
+    },
+    "mid": {
+     "n": 247,
+     "r20_bps_median": 8.73,
+     "net_per_trade": 3.32,
+     "gross_per_trade": 5.84
+    },
+    "high": {
+     "n": 249,
+     "r20_bps_median": 12.54,
+     "net_per_trade": 11.08,
+     "gross_per_trade": 13.49
+    }
+   },
+   "by_year_context": {
+    "2016": {
+     "trades": 53,
+     "sessions": 252,
+     "median_adj_price": 120.03,
+     "fixed_cents_friction_bps": 5.04,
+     "median_r20_bps_at_signal": 9.21,
+     "net_per_trade": 3.8,
+     "gross_per_trade": 7.16
+    },
+    "2017": {
+     "trades": 50,
+     "sessions": 251,
+     "median_adj_price": 119.82,
+     "fixed_cents_friction_bps": 5.01,
+     "median_r20_bps_at_signal": 7.23,
+     "net_per_trade": -0.46,
+     "gross_per_trade": 2.88
+    },
+    "2018": {
+     "trades": 56,
+     "sessions": 251,
+     "median_adj_price": 119.69,
+     "fixed_cents_friction_bps": 5.0,
+     "median_r20_bps_at_signal": 5.99,
+     "net_per_trade": -0.12,
+     "gross_per_trade": 3.21
+    },
+    "2019": {
+     "trades": 94,
+     "sessions": 252,
+     "median_adj_price": 132.91,
+     "fixed_cents_friction_bps": 4.61,
+     "median_r20_bps_at_signal": 6.73,
+     "net_per_trade": 3.12,
+     "gross_per_trade": 6.19
+    },
+    "2020": {
+     "trades": 74,
+     "sessions": 253,
+     "median_adj_price": 166.95,
+     "fixed_cents_friction_bps": 3.64,
+     "median_r20_bps_at_signal": 11.62,
+     "net_per_trade": 8.03,
+     "gross_per_trade": 10.45
+    },
+    "2021": {
+     "trades": 115,
+     "sessions": 252,
+     "median_adj_price": 167.71,
+     "fixed_cents_friction_bps": 3.57,
+     "median_r20_bps_at_signal": 9.11,
+     "net_per_trade": 2.96,
+     "gross_per_trade": 5.34
+    },
+    "2022": {
+     "trades": 88,
+     "sessions": 251,
+     "median_adj_price": 168.19,
+     "fixed_cents_friction_bps": 3.58,
+     "median_r20_bps_at_signal": 10.71,
+     "net_per_trade": 6.38,
+     "gross_per_trade": 8.77
+    },
+    "2023": {
+     "trades": 104,
+     "sessions": 250,
+     "median_adj_price": 180.52,
+     "fixed_cents_friction_bps": 3.33,
+     "median_r20_bps_at_signal": 8.38,
+     "net_per_trade": 8.52,
+     "gross_per_trade": 10.74
+    },
+    "2024": {
+     "trades": 109,
+     "sessions": 252,
+     "median_adj_price": 220.57,
+     "fixed_cents_friction_bps": 2.75,
+     "median_r20_bps_at_signal": 8.6,
+     "net_per_trade": 4.98,
+     "gross_per_trade": 6.81
+    }
+   },
+   "day_completeness_filter": {
+    "2016": {
+     "sessions": 252,
+     "78_bars": 250,
+     "75_to_77": 1,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2017": {
+     "sessions": 251,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2018": {
+     "sessions": 251,
+     "78_bars": 248,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": -5.8
+    },
+    "2019": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2020": {
+     "sessions": 253,
+     "78_bars": 247,
+     "75_to_77": 4,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 15.3
+    },
+    "2021": {
+     "sessions": 252,
+     "78_bars": 251,
+     "75_to_77": 0,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": -3.6
+    },
+    "2022": {
+     "sessions": 251,
+     "78_bars": 250,
+     "75_to_77": 0,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2023": {
+     "sessions": 250,
+     "78_bars": 248,
+     "75_to_77": 0,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 2,
+     "net_total_on_dropped_days": 11.5
+    },
+    "2024": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 2,
+     "trades_on_dropped_days": 1,
+     "net_total_on_dropped_days": 0.6
+    }
+   }
+  },
+  "UNG": {
+   "sessions": 2264,
+   "first": "2016-01-04",
+   "last": "2024-12-31",
+   "effective_tick_factor_by_year": {
+    "2016": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2017": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2018": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2019": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2020": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2021": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2022": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2023": {
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "2024": {
+     "median": 0.05,
+     "min": 0.04,
+     "max": 1.0
+    }
+   },
+   "variants": {
+    "base (lab rules)": {
+     "n": 578,
+     "net_per_trade": 19.52,
+     "win": 0.623,
+     "t": 8.3,
+     "years": {
+      "2016": {
+       "n": 49,
+       "net_per_trade": 20.02,
+       "total": 980.7
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 15.44,
+       "total": 694.8
+      },
+      "2018": {
+       "n": 93,
+       "net_per_trade": 16.26,
+       "total": 1511.8
+      },
+      "2019": {
+       "n": 86,
+       "net_per_trade": 17.0,
+       "total": 1462.3
+      },
+      "2020": {
+       "n": 76,
+       "net_per_trade": 14.6,
+       "total": 1110.0
+      },
+      "2021": {
+       "n": 70,
+       "net_per_trade": 14.16,
+       "total": 991.3
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 41.73,
+       "total": 2837.9
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 21.8,
+       "total": 719.5
+      },
+      "2024": {
+       "n": 58,
+       "net_per_trade": 16.85,
+       "total": 977.2
+      }
+     }
+    },
+    "target capped at target": {
+     "n": 578,
+     "net_per_trade": 17.94,
+     "win": 0.614,
+     "t": 7.69,
+     "years": {
+      "2016": {
+       "n": 49,
+       "net_per_trade": 15.37,
+       "total": 753.3
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 14.7,
+       "total": 661.5
+      },
+      "2018": {
+       "n": 93,
+       "net_per_trade": 14.64,
+       "total": 1361.1
+      },
+      "2019": {
+       "n": 86,
+       "net_per_trade": 15.86,
+       "total": 1364.3
+      },
+      "2020": {
+       "n": 76,
+       "net_per_trade": 12.22,
+       "total": 928.3
+      },
+      "2021": {
+       "n": 70,
+       "net_per_trade": 13.07,
+       "total": 915.2
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 41.55,
+       "total": 2825.2
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 21.8,
+       "total": 719.5
+      },
+      "2024": {
+       "n": 58,
+       "net_per_trade": 14.46,
+       "total": 838.7
+      }
+     }
+    },
+    "lab stop slippage bps added": {
+     "n": 578,
+     "net_per_trade": 10.44,
+     "win": 0.517,
+     "t": 4.43,
+     "years": {
+      "2016": {
+       "n": 49,
+       "net_per_trade": 10.73,
+       "total": 525.7
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 6.66,
+       "total": 299.8
+      },
+      "2018": {
+       "n": 93,
+       "net_per_trade": 7.44,
+       "total": 691.8
+      },
+      "2019": {
+       "n": 86,
+       "net_per_trade": 7.93,
+       "total": 682.3
+      },
+      "2020": {
+       "n": 76,
+       "net_per_trade": 5.39,
+       "total": 410.0
+      },
+      "2021": {
+       "n": 70,
+       "net_per_trade": 5.02,
+       "total": 351.3
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 32.4,
+       "total": 2202.9
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 12.86,
+       "total": 424.5
+      },
+      "2024": {
+       "n": 58,
+       "net_per_trade": 7.71,
+       "total": 447.2
+      }
+     }
+    },
+    "+1 cent on entry": {
+     "n": 555,
+     "net_per_trade": 18.7,
+     "win": 0.616,
+     "t": 7.67,
+     "years": {
+      "2016": {
+       "n": 49,
+       "net_per_trade": 19.44,
+       "total": 952.3
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 14.72,
+       "total": 662.2
+      },
+      "2018": {
+       "n": 89,
+       "net_per_trade": 15.96,
+       "total": 1420.2
+      },
+      "2019": {
+       "n": 83,
+       "net_per_trade": 16.73,
+       "total": 1388.3
+      },
+      "2020": {
+       "n": 70,
+       "net_per_trade": 15.33,
+       "total": 1072.9
+      },
+      "2021": {
+       "n": 66,
+       "net_per_trade": 13.15,
+       "total": 868.0
+      },
+      "2022": {
+       "n": 67,
+       "net_per_trade": 42.08,
+       "total": 2819.0
+      },
+      "2023": {
+       "n": 32,
+       "net_per_trade": 19.24,
+       "total": 615.6
+      },
+      "2024": {
+       "n": 54,
+       "net_per_trade": 10.77,
+       "total": 581.8
+      }
+     }
+    },
+    "+2 cents on entry": {
+     "n": 553,
+     "net_per_trade": 17.06,
+     "win": 0.599,
+     "t": 7.0,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 18.38,
+       "total": 882.4
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 13.99,
+       "total": 629.6
+      },
+      "2018": {
+       "n": 91,
+       "net_per_trade": 14.73,
+       "total": 1340.4
+      },
+      "2019": {
+       "n": 83,
+       "net_per_trade": 14.92,
+       "total": 1238.7
+      },
+      "2020": {
+       "n": 72,
+       "net_per_trade": 13.23,
+       "total": 952.9
+      },
+      "2021": {
+       "n": 65,
+       "net_per_trade": 11.04,
+       "total": 717.8
+      },
+      "2022": {
+       "n": 67,
+       "net_per_trade": 40.99,
+       "total": 2746.1
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 15.08,
+       "total": 497.6
+      },
+      "2024": {
+       "n": 49,
+       "net_per_trade": 8.71,
+       "total": 426.9
+      }
+     }
+    },
+    "+3 cents on entry": {
+     "n": 544,
+     "net_per_trade": 16.03,
+     "win": 0.581,
+     "t": 6.51,
+     "years": {
+      "2016": {
+       "n": 48,
+       "net_per_trade": 17.79,
+       "total": 854.1
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 13.24,
+       "total": 596.0
+      },
+      "2018": {
+       "n": 90,
+       "net_per_trade": 14.04,
+       "total": 1263.3
+      },
+      "2019": {
+       "n": 83,
+       "net_per_trade": 13.81,
+       "total": 1146.0
+      },
+      "2020": {
+       "n": 71,
+       "net_per_trade": 11.49,
+       "total": 816.1
+      },
+      "2021": {
+       "n": 62,
+       "net_per_trade": 10.01,
+       "total": 620.7
+      },
+      "2022": {
+       "n": 67,
+       "net_per_trade": 39.86,
+       "total": 2670.4
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 11.72,
+       "total": 386.7
+      },
+      "2024": {
+       "n": 45,
+       "net_per_trade": 8.13,
+       "total": 365.7
+      }
+     }
+    },
+    "double spread": {
+     "n": 578,
+     "net_per_trade": 17.57,
+     "win": 0.595,
+     "t": 7.46,
+     "years": {
+      "2016": {
+       "n": 49,
+       "net_per_trade": 19.21,
+       "total": 941.3
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 14.53,
+       "total": 654.0
+      },
+      "2018": {
+       "n": 93,
+       "net_per_trade": 15.23,
+       "total": 1416.4
+      },
+      "2019": {
+       "n": 86,
+       "net_per_trade": 15.83,
+       "total": 1361.5
+      },
+      "2020": {
+       "n": 76,
+       "net_per_trade": 12.62,
+       "total": 959.2
+      },
+      "2021": {
+       "n": 70,
+       "net_per_trade": 12.12,
+       "total": 848.5
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 40.58,
+       "total": 2759.6
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 18.44,
+       "total": 608.7
+      },
+      "2024": {
+       "n": 58,
+       "net_per_trade": 10.45,
+       "total": 605.9
+      }
+     }
+    },
+    "real ticks (cents x adjustment factor)": {
+     "n": 605,
+     "net_per_trade": 21.87,
+     "win": 0.653,
+     "t": 9.58,
+     "years": {
+      "2016": {
+       "n": 50,
+       "net_per_trade": 19.59,
+       "total": 979.7
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 15.44,
+       "total": 694.8
+      },
+      "2018": {
+       "n": 96,
+       "net_per_trade": 15.98,
+       "total": 1534.0
+      },
+      "2019": {
+       "n": 91,
+       "net_per_trade": 16.72,
+       "total": 1521.8
+      },
+      "2020": {
+       "n": 76,
+       "net_per_trade": 14.6,
+       "total": 1110.0
+      },
+      "2021": {
+       "n": 70,
+       "net_per_trade": 14.16,
+       "total": 991.3
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 41.73,
+       "total": 2837.9
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 21.8,
+       "total": 719.5
+      },
+      "2024": {
+       "n": 76,
+       "net_per_trade": 37.41,
+       "total": 2843.0
+      }
+     }
+    },
+    "real ticks + lab stop slippage + capped target": {
+     "n": 605,
+     "net_per_trade": 11.11,
+     "win": 0.512,
+     "t": 4.91,
+     "years": {
+      "2016": {
+       "n": 50,
+       "net_per_trade": 5.85,
+       "total": 292.3
+      },
+      "2017": {
+       "n": 45,
+       "net_per_trade": 5.92,
+       "total": 266.5
+      },
+      "2018": {
+       "n": 96,
+       "net_per_trade": 5.59,
+       "total": 536.4
+      },
+      "2019": {
+       "n": 91,
+       "net_per_trade": 6.44,
+       "total": 586.0
+      },
+      "2020": {
+       "n": 76,
+       "net_per_trade": 3.0,
+       "total": 228.3
+      },
+      "2021": {
+       "n": 70,
+       "net_per_trade": 3.93,
+       "total": 275.2
+      },
+      "2022": {
+       "n": 68,
+       "net_per_trade": 32.21,
+       "total": 2190.2
+      },
+      "2023": {
+       "n": 33,
+       "net_per_trade": 12.86,
+       "total": 424.5
+      },
+      "2024": {
+       "n": 76,
+       "net_per_trade": 25.29,
+       "total": 1921.8
+      }
+     }
+    },
+    "no cent frictions (tick, slip, spread = 0)": {
+     "n": 703,
+     "net_per_trade": 25.09,
+     "win": 0.68,
+     "t": 11.9,
+     "years": {
+      "2016": {
+       "n": 62,
+       "net_per_trade": 20.67,
+       "total": 1281.3
+      },
+      "2017": {
+       "n": 51,
+       "net_per_trade": 13.38,
+       "total": 682.5
+      },
+      "2018": {
+       "n": 115,
+       "net_per_trade": 17.5,
+       "total": 2012.8
+      },
+      "2019": {
+       "n": 105,
+       "net_per_trade": 17.76,
+       "total": 1864.5
+      },
+      "2020": {
+       "n": 86,
+       "net_per_trade": 24.73,
+       "total": 2126.8
+      },
+      "2021": {
+       "n": 76,
+       "net_per_trade": 23.72,
+       "total": 1802.5
+      },
+      "2022": {
+       "n": 75,
+       "net_per_trade": 46.52,
+       "total": 3489.3
+      },
+      "2023": {
+       "n": 47,
+       "net_per_trade": 23.78,
+       "total": 1117.8
+      },
+      "2024": {
+       "n": 86,
+       "net_per_trade": 37.9,
+       "total": 3259.3
+      }
+     }
+    },
+    "FIX: skip trades whose stop is on the profit side": {
+     "n": 294,
+     "net_per_trade": -5.76,
+     "win": 0.35,
+     "t": -3.23,
+     "years": {
+      "2016": {
+       "n": 28,
+       "net_per_trade": -3.95,
+       "total": -110.5
+      },
+      "2017": {
+       "n": 24,
+       "net_per_trade": -0.78,
+       "total": -18.8
+      },
+      "2018": {
+       "n": 46,
+       "net_per_trade": 1.69,
+       "total": 77.6
+      },
+      "2019": {
+       "n": 37,
+       "net_per_trade": -0.01,
+       "total": -0.5
+      },
+      "2020": {
+       "n": 37,
+       "net_per_trade": -12.28,
+       "total": -454.3
+      },
+      "2021": {
+       "n": 39,
+       "net_per_trade": -5.58,
+       "total": -217.5
+      },
+      "2022": {
+       "n": 31,
+       "net_per_trade": -11.0,
+       "total": -341.0
+      },
+      "2023": {
+       "n": 19,
+       "net_per_trade": -3.07,
+       "total": -58.3
+      },
+      "2024": {
+       "n": 33,
+       "net_per_trade": -17.3,
+       "total": -570.8
+      }
+     }
+    },
+    "FIX + capped target": {
+     "n": 294,
+     "net_per_trade": -8.89,
+     "win": 0.333,
+     "t": -5.89,
+     "years": {
+      "2016": {
+       "n": 28,
+       "net_per_trade": -12.07,
+       "total": -338.0
+      },
+      "2017": {
+       "n": 24,
+       "net_per_trade": -2.17,
+       "total": -52.1
+      },
+      "2018": {
+       "n": 46,
+       "net_per_trade": -1.59,
+       "total": -73.1
+      },
+      "2019": {
+       "n": 37,
+       "net_per_trade": -2.66,
+       "total": -98.6
+      },
+      "2020": {
+       "n": 37,
+       "net_per_trade": -17.19,
+       "total": -635.9
+      },
+      "2021": {
+       "n": 39,
+       "net_per_trade": -7.53,
+       "total": -293.6
+      },
+      "2022": {
+       "n": 31,
+       "net_per_trade": -11.41,
+       "total": -353.6
+      },
+      "2023": {
+       "n": 19,
+       "net_per_trade": -3.07,
+       "total": -58.3
+      },
+      "2024": {
+       "n": 33,
+       "net_per_trade": -21.49,
+       "total": -709.2
+      }
+     }
+    },
+    "FIX + real ticks + lab stop slippage + capped target": {
+     "n": 303,
+     "net_per_trade": -14.65,
+     "win": 0.284,
+     "t": -9.41,
+     "years": {
+      "2016": {
+       "n": 29,
+       "net_per_trade": -20.31,
+       "total": -589.0
+      },
+      "2017": {
+       "n": 24,
+       "net_per_trade": -9.88,
+       "total": -237.1
+      },
+      "2018": {
+       "n": 47,
+       "net_per_trade": -9.13,
+       "total": -429.2
+      },
+      "2019": {
+       "n": 41,
+       "net_per_trade": -10.58,
+       "total": -434.0
+      },
+      "2020": {
+       "n": 37,
+       "net_per_trade": -25.57,
+       "total": -945.9
+      },
+      "2021": {
+       "n": 39,
+       "net_per_trade": -15.99,
+       "total": -623.6
+      },
+      "2022": {
+       "n": 31,
+       "net_per_trade": -19.96,
+       "total": -618.6
+      },
+      "2023": {
+       "n": 19,
+       "net_per_trade": -11.22,
+       "total": -213.3
+      },
+      "2024": {
+       "n": 36,
+       "net_per_trade": -9.71,
+       "total": -349.7
+      }
+     }
+    }
+   },
+   "reproduction": {
+    "lab_trades": 578,
+    "lab_net_per_trade": 19.52,
+    "ours_trades": 578,
+    "ours_net_per_trade": 19.52,
+    "match": true
+   },
+   "where_the_money_comes_from": {
+    "stop_entry_bar": {
+     "n": 404,
+     "pct": 69.9,
+     "net_total": 10825.7,
+     "share_of_total_net_pct": 95.9
+    },
+    "stop_later": {
+     "n": 68,
+     "pct": 11.8,
+     "net_total": -2129.5,
+     "share_of_total_net_pct": -18.9
+    },
+    "target": {
+     "n": 58,
+     "pct": 10.0,
+     "net_total": 1258.2,
+     "share_of_total_net_pct": 11.1
+    },
+    "target_beyond": {
+     "n": 45,
+     "pct": 7.8,
+     "net_total": 1302.3,
+     "share_of_total_net_pct": 11.5
+    },
+    "close_1555": {
+     "n": 3,
+     "pct": 0.5,
+     "net_total": 28.8,
+     "share_of_total_net_pct": 0.3
+    },
+    "wrong_side_stop": {
+     "n": 284,
+     "pct": 49.1,
+     "net_total": 12979.5,
+     "share_of_total_net_pct": 115.0,
+     "net_per_trade": 45.7,
+     "win": 0.905,
+     "rest_net_per_trade": -5.76,
+     "by_year": {
+      "2016": 21,
+      "2017": 21,
+      "2018": 47,
+      "2019": 49,
+      "2020": 39,
+      "2021": 31,
+      "2022": 37,
+      "2023": 14,
+      "2024": 25
+     }
+    },
+    "beyond_target_bonus_bps_total": 918.3,
+    "beyond_target_bonus_share_of_net_pct": 8.1,
+    "entry_filled_at_bar_open_pct": 14.9,
+    "open_pair": {
+     "n": 9,
+     "pct": 1.6,
+     "net_per_trade": 15.54,
+     "rest_net_per_trade": 19.59
+    },
+    "exit_in_entry_bar_or_next_pct": 88.4
+   },
+   "volatility_terciles": {
+    "low": {
+     "n": 192,
+     "r20_bps_median": 16.04,
+     "net_per_trade": 8.33,
+     "gross_per_trade": 9.67
+    },
+    "mid": {
+     "n": 192,
+     "r20_bps_median": 28.59,
+     "net_per_trade": 16.8,
+     "gross_per_trade": 18.96
+    },
+    "high": {
+     "n": 194,
+     "r20_bps_median": 48.29,
+     "net_per_trade": 33.31,
+     "gross_per_trade": 35.66
+    }
+   },
+   "by_year_context": {
+    "2016": {
+     "trades": 49,
+     "sessions": 252,
+     "median_adj_price": 126.16,
+     "fixed_cents_friction_bps": 2.42,
+     "median_r20_bps_at_signal": 29.14,
+     "net_per_trade": 20.02,
+     "gross_per_trade": 20.82
+    },
+    "2017": {
+     "trades": 45,
+     "sessions": 251,
+     "median_adj_price": 107.36,
+     "fixed_cents_friction_bps": 2.72,
+     "median_r20_bps_at_signal": 25.8,
+     "net_per_trade": 15.44,
+     "gross_per_trade": 16.35
+    },
+    "2018": {
+     "trades": 93,
+     "sessions": 251,
+     "median_adj_price": 94.68,
+     "fixed_cents_friction_bps": 3.08,
+     "median_r20_bps_at_signal": 13.64,
+     "net_per_trade": 16.26,
+     "gross_per_trade": 17.28
+    },
+    "2019": {
+     "trades": 86,
+     "sessions": 252,
+     "median_adj_price": 84.42,
+     "fixed_cents_friction_bps": 3.52,
+     "median_r20_bps_at_signal": 19.64,
+     "net_per_trade": 17.0,
+     "gross_per_trade": 18.18
+    },
+    "2020": {
+     "trades": 76,
+     "sessions": 253,
+     "median_adj_price": 49.54,
+     "fixed_cents_friction_bps": 5.95,
+     "median_r20_bps_at_signal": 34.31,
+     "net_per_trade": 14.6,
+     "gross_per_trade": 16.59
+    },
+    "2021": {
+     "trades": 70,
+     "sessions": 252,
+     "median_adj_price": 49.32,
+     "fixed_cents_friction_bps": 6.12,
+     "median_r20_bps_at_signal": 24.59,
+     "net_per_trade": 14.16,
+     "gross_per_trade": 16.2
+    },
+    "2022": {
+     "trades": 68,
+     "sessions": 251,
+     "median_adj_price": 88.4,
+     "fixed_cents_friction_bps": 3.45,
+     "median_r20_bps_at_signal": 53.7,
+     "net_per_trade": 41.73,
+     "gross_per_trade": 42.88
+    },
+    "2023": {
+     "trades": 33,
+     "sessions": 250,
+     "median_adj_price": 27.97,
+     "fixed_cents_friction_bps": 10.07,
+     "median_r20_bps_at_signal": 46.39,
+     "net_per_trade": 21.8,
+     "gross_per_trade": 25.16
+    },
+    "2024": {
+     "trades": 58,
+     "sessions": 252,
+     "median_adj_price": 15.18,
+     "fixed_cents_friction_bps": 19.2,
+     "median_r20_bps_at_signal": 37.42,
+     "net_per_trade": 16.85,
+     "gross_per_trade": 23.25
+    }
+   },
+   "day_completeness_filter": {
+    "2016": {
+     "sessions": 252,
+     "78_bars": 243,
+     "75_to_77": 8,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2017": {
+     "sessions": 251,
+     "78_bars": 236,
+     "75_to_77": 13,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2018": {
+     "sessions": 251,
+     "78_bars": 221,
+     "75_to_77": 27,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2019": {
+     "sessions": 252,
+     "78_bars": 235,
+     "75_to_77": 14,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2020": {
+     "sessions": 253,
+     "78_bars": 247,
+     "75_to_77": 4,
+     "under_75_dropped": 2,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2021": {
+     "sessions": 252,
+     "78_bars": 232,
+     "75_to_77": 19,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2022": {
+     "sessions": 251,
+     "78_bars": 250,
+     "75_to_77": 0,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2023": {
+     "sessions": 250,
+     "78_bars": 248,
+     "75_to_77": 1,
+     "under_75_dropped": 1,
+     "under_75_with_bars_to_14_55": 1,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    },
+    "2024": {
+     "sessions": 252,
+     "78_bars": 249,
+     "75_to_77": 0,
+     "under_75_dropped": 3,
+     "under_75_with_bars_to_14_55": 0,
+     "trades_on_dropped_days": 0,
+     "net_total_on_dropped_days": 0
+    }
+   }
+  }
+ }
+}
