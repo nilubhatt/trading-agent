@@ -1,0 +1,427 @@
+[
+ {
+  "lead": "Q60f_5|SPY|wide",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 350,
+  "trade_days": 350,
+  "net_bps_total": 2289.2,
+  "net_bps_per_trade": 6.54,
+  "usd_per_year_100k": 2544,
+  "years": {
+   "2016": 74.2,
+   "2017": 31.5,
+   "2018": 267.0,
+   "2019": 135.7,
+   "2020": 349.2,
+   "2021": 387.0,
+   "2022": 601.8,
+   "2023": 237.8,
+   "2024": 204.9
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -107.4,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3479,
+  "pbo": 0.049,
+  "family": [
+   "Q60s_5|GLD",
+   "Q60s_5|IWM",
+   "Q60s_5|QQQ",
+   "Q60s_5|SPY",
+   "Q60s_5|UNG",
+   "Q60s_5|XLE",
+   "Q60s_5|XLF",
+   "Q60s_5|XLK",
+   "Q60f_5|GLD",
+   "Q60f_5|IWM",
+   "Q60f_5|QQQ",
+   "Q60f_5|SPY",
+   "Q60f_5|UNG",
+   "Q60f_5|XLE",
+   "Q60f_5|XLF",
+   "Q60f_5|XLK",
+   "Q60r_5|GLD",
+   "Q60r_5|IWM",
+   "Q60r_5|QQQ",
+   "Q60r_5|SPY",
+   "Q60r_5|UNG",
+   "Q60r_5|XLE",
+   "Q60r_5|XLF",
+   "Q60r_5|XLK"
+  ],
+  "avg_hold_min": 4,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.52,
+    0.62,
+    0.7
+   ],
+   "net_bps_total": [
+    145.099,
+    315.967,
+    517.325
+   ],
+   "avg_win_bps": [
+    9.924,
+    14.525,
+    19.938
+   ],
+   "avg_loss_bps": [
+    -8.484,
+    -6.62,
+    -5.077
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": true
+  },
+  "passed": true,
+  "ordinary_only": false,
+  "flagged": null
+ },
+ {
+  "lead": "Q60f_5|QQQ|wide",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 532,
+  "trade_days": 532,
+  "net_bps_total": 4689.8,
+  "net_bps_per_trade": 8.82,
+  "usd_per_year_100k": 5211,
+  "years": {
+   "2016": 233.4,
+   "2017": 34.8,
+   "2018": 367.9,
+   "2019": 336.3,
+   "2020": 160.6,
+   "2021": 855.1,
+   "2022": 1629.6,
+   "2023": 803.0,
+   "2024": 269.0
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -287.0,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3479,
+  "pbo": 0.049,
+  "family": [
+   "Q60s_5|GLD",
+   "Q60s_5|IWM",
+   "Q60s_5|QQQ",
+   "Q60s_5|SPY",
+   "Q60s_5|UNG",
+   "Q60s_5|XLE",
+   "Q60s_5|XLF",
+   "Q60s_5|XLK",
+   "Q60f_5|GLD",
+   "Q60f_5|IWM",
+   "Q60f_5|QQQ",
+   "Q60f_5|SPY",
+   "Q60f_5|UNG",
+   "Q60f_5|XLE",
+   "Q60f_5|XLF",
+   "Q60f_5|XLK",
+   "Q60r_5|GLD",
+   "Q60r_5|IWM",
+   "Q60r_5|QQQ",
+   "Q60r_5|SPY",
+   "Q60r_5|UNG",
+   "Q60r_5|XLE",
+   "Q60r_5|XLF",
+   "Q60r_5|XLK"
+  ],
+  "avg_hold_min": 3,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.5,
+    0.58,
+    0.66
+   ],
+   "net_bps_total": [
+    218.993,
+    427.097,
+    671.507
+   ],
+   "avg_win_bps": [
+    15.692,
+    21.032,
+    28.448
+   ],
+   "avg_loss_bps": [
+    -10.688,
+    -8.659,
+    -6.838
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": true
+  },
+  "passed": true,
+  "ordinary_only": false,
+  "flagged": null
+ },
+ {
+  "lead": "Q60f_5|IWM|wide",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 646,
+  "trade_days": 646,
+  "net_bps_total": 6781.3,
+  "net_bps_per_trade": 10.5,
+  "usd_per_year_100k": 7535,
+  "years": {
+   "2016": 347.8,
+   "2017": 623.2,
+   "2018": 416.5,
+   "2019": 814.2,
+   "2020": 726.4,
+   "2021": 913.4,
+   "2022": 1078.0,
+   "2023": 1055.8,
+   "2024": 806.0
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -482.8,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3479,
+  "pbo": 0.049,
+  "family": [
+   "Q60s_5|GLD",
+   "Q60s_5|IWM",
+   "Q60s_5|QQQ",
+   "Q60s_5|SPY",
+   "Q60s_5|UNG",
+   "Q60s_5|XLE",
+   "Q60s_5|XLF",
+   "Q60s_5|XLK",
+   "Q60f_5|GLD",
+   "Q60f_5|IWM",
+   "Q60f_5|QQQ",
+   "Q60f_5|SPY",
+   "Q60f_5|UNG",
+   "Q60f_5|XLE",
+   "Q60f_5|XLF",
+   "Q60f_5|XLK",
+   "Q60r_5|GLD",
+   "Q60r_5|IWM",
+   "Q60r_5|QQQ",
+   "Q60r_5|SPY",
+   "Q60r_5|UNG",
+   "Q60r_5|XLE",
+   "Q60r_5|XLF",
+   "Q60r_5|XLK"
+  ],
+  "avg_hold_min": 3,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.54,
+    0.62,
+    0.7
+   ],
+   "net_bps_total": [
+    263.824,
+    504.79,
+    799.574
+   ],
+   "avg_win_bps": [
+    18.112,
+    23.702,
+    31.332
+   ],
+   "avg_loss_bps": [
+    -15.127,
+    -12.128,
+    -9.515
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": true
+  },
+  "passed": true,
+  "ordinary_only": false,
+  "flagged": null
+ },
+ {
+  "lead": "Q60f_5|GLD|wide",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 743,
+  "trade_days": 743,
+  "net_bps_total": 3388.6,
+  "net_bps_per_trade": 4.56,
+  "usd_per_year_100k": 3765,
+  "years": {
+   "2016": 201.5,
+   "2017": -23.2,
+   "2018": -7.0,
+   "2019": 293.0,
+   "2020": 594.0,
+   "2021": 340.5,
+   "2022": 561.5,
+   "2023": 885.7,
+   "2024": 542.5
+  },
+  "years_up": "7/9",
+  "beat_random": 1.0,
+  "random_median_bps": -1977.3,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3479,
+  "pbo": 0.049,
+  "family": [
+   "Q60s_5|GLD",
+   "Q60s_5|IWM",
+   "Q60s_5|QQQ",
+   "Q60s_5|SPY",
+   "Q60s_5|UNG",
+   "Q60s_5|XLE",
+   "Q60s_5|XLF",
+   "Q60s_5|XLK",
+   "Q60f_5|GLD",
+   "Q60f_5|IWM",
+   "Q60f_5|QQQ",
+   "Q60f_5|SPY",
+   "Q60f_5|UNG",
+   "Q60f_5|XLE",
+   "Q60f_5|XLF",
+   "Q60f_5|XLK",
+   "Q60r_5|GLD",
+   "Q60r_5|IWM",
+   "Q60r_5|QQQ",
+   "Q60r_5|SPY",
+   "Q60r_5|UNG",
+   "Q60r_5|XLE",
+   "Q60r_5|XLF",
+   "Q60r_5|XLK"
+  ],
+  "avg_hold_min": 4,
+  "first_entry": "09:45",
+  "expected_50_trades": {
+   "win_rate": [
+    0.46,
+    0.54,
+    0.64
+   ],
+   "net_bps_total": [
+    76.188,
+    221.547,
+    388.455
+   ],
+   "avg_win_bps": [
+    9.753,
+    13.527,
+    18.356
+   ],
+   "avg_loss_bps": [
+    -8.444,
+    -6.8,
+    -5.419
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": true
+  },
+  "passed": true,
+  "ordinary_only": false,
+  "flagged": null
+ },
+ {
+  "lead": "Q60f_5|UNG|wide",
+  "words": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+  "trades": 578,
+  "trade_days": 578,
+  "net_bps_total": 11285.4,
+  "net_bps_per_trade": 19.52,
+  "usd_per_year_100k": 12539,
+  "years": {
+   "2016": 980.7,
+   "2017": 694.8,
+   "2018": 1511.8,
+   "2019": 1462.3,
+   "2020": 1110.0,
+   "2021": 991.3,
+   "2022": 2837.9,
+   "2023": 719.5,
+   "2024": 977.2
+  },
+  "years_up": "9/9",
+  "beat_random": 1.0,
+  "random_median_bps": -1252.7,
+  "deflated_sharpe": 1.0,
+  "n_trials": 3479,
+  "pbo": 0.049,
+  "family": [
+   "Q60s_5|GLD",
+   "Q60s_5|IWM",
+   "Q60s_5|QQQ",
+   "Q60s_5|SPY",
+   "Q60s_5|UNG",
+   "Q60s_5|XLE",
+   "Q60s_5|XLF",
+   "Q60s_5|XLK",
+   "Q60f_5|GLD",
+   "Q60f_5|IWM",
+   "Q60f_5|QQQ",
+   "Q60f_5|SPY",
+   "Q60f_5|UNG",
+   "Q60f_5|XLE",
+   "Q60f_5|XLF",
+   "Q60f_5|XLK",
+   "Q60r_5|GLD",
+   "Q60r_5|IWM",
+   "Q60r_5|QQQ",
+   "Q60r_5|SPY",
+   "Q60r_5|UNG",
+   "Q60r_5|XLE",
+   "Q60r_5|XLF",
+   "Q60r_5|XLK"
+  ],
+  "avg_hold_min": 3,
+  "first_entry": "09:50",
+  "expected_50_trades": {
+   "win_rate": [
+    0.52,
+    0.62,
+    0.7
+   ],
+   "net_bps_total": [
+    480.345,
+    925.224,
+    1484.394
+   ],
+   "avg_win_bps": [
+    31.208,
+    41.789,
+    57.664
+   ],
+   "avg_loss_bps": [
+    -25.197,
+    -19.761,
+    -14.918
+   ]
+  },
+  "checks": {
+   "walk_forward": true,
+   "random": true,
+   "deflated_sharpe": true,
+   "pbo": true
+  },
+  "passed": true,
+  "ordinary_only": false,
+  "flagged": null
+ }
+]
