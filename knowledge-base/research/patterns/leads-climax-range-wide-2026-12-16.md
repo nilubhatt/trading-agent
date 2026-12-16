@@ -1,3 +1,5 @@
+> **Invalid (Dec 16 review):** engine bug, see knowledge-base/research/reviews/climax-range-review-2026-12-16.md.
+
 # Full checks for the stage-1 leads (2026-12-16)
 
 Design years 2016-2024 only; the vault was not read. Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2. $ a year assumes a $100k position on every trade.

@@ -1,3 +1,5 @@
+> **Invalid (Dec 16 review):** these results come from an engine bug that booked fills past their own stop as sure wins. With the bug fixed the rule loses on every ETF. See knowledge-base/research/reviews/climax-range-review-2026-12-16.md.
+
 # One-time vault run (2026-12-16)
 
 Sessions from 2025-01-01 on, never used in design. Each lead ran once, exactly as written. Pass (fixed beforehand): made money after costs and beat 95% of 200 random-entry runs.

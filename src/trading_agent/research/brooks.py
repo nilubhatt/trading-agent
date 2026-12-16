@@ -506,7 +506,10 @@ def full_form(tf: int, rule: str):
             _, _, fl, s = min(fills, key=lambda x: (x[0], x[1]))
             t0, side, entry, stop = fl
             risk = abs(entry - stop)
-            if risk <= 0:
+            if (entry - stop) * side <= 0:
+                # the protective stop is at or past the entry (a fill beyond the stop): no real
+                # bracket order can be placed like that, so there is no trade (found by the
+                # independent reviewers Dec 16: such fills were booked as sure wins)
                 busy_until = t0
                 continue
             target = entry + side * 2 * risk

@@ -579,6 +579,8 @@ def manage_m1(d: Day, slot0: int, side: int, trig: float, stop: float, target: f
             if entry is None:
                 if (side > 0 and h >= trig) or (side < 0 and lo <= trig):
                     entry = max(trig + SLIP, o) if side > 0 else min(trig - SLIP, o)
+                    if (entry - stop) * side <= 0:
+                        return False   # stop at or past the entry: no trade
                     if (side > 0 and lo <= stop) or (side < 0 and h >= stop):
                         return slot0, t, entry, stop - SLIP if side > 0 else stop + SLIP
                 continue
@@ -604,8 +606,8 @@ def full(setup):
                     fills.append((fl[0], s.i, fl, kind, val, s))
         for _, _, fl, kind, val, sg in sorted(fills, key=lambda x: (x[0], x[1])):   # the first order to fill
             t0, side, entry, stop = fl
-            if abs(entry - stop) <= 0:
-                continue
+            if (entry - stop) * side <= 0:
+                continue   # stop at or past the entry: no real order like that, no trade (reviewers, Dec 16)
             if kind == "pct20" and _target(kind, side, entry, stop, val) is None:
                 continue   # Q75: skip when the risk is bigger than the 0.20% target
             if kind in ("open", "ext", "mm") and _target(kind, side, entry, stop, val) is None:
@@ -613,6 +615,8 @@ def full(setup):
             if MINUTE["on"] and kind != "trail":
                 trig = sg.trig if (side > 0 or sg.side < 0) else sg.stop
                 m = manage_m1(d, t0, side, trig, stop, _target(kind, side, entry, stop, val))
+                if m is False:
+                    break         # the minute fill is past the stop: no trade today
                 if m is None:
                     return None   # no usable minute data: leave the day out of the comparison
                 t0, x, entry, px = m
