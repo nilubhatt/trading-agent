@@ -93,6 +93,7 @@ def build_packet(files, day: str, params: dict, facts: dict, recent_days: int = 
             state = "on" if cfg.get("enabled") else "off"
             s.append(f"### Strategy {name} ({state}, approval: {json.dumps(cfg.get('approval'))})")
             s.append(_tail(files.read(f"knowledge-base/strategies/{name}/README.md"), 3000))
+    s += reconciliation_status(files, day)
     s += [
         "## Lessons so far", _tail(files.read("knowledge-base/lessons.md"), 6000),
         "## Recent changes (change log)", _tail(files.read("knowledge-base/changelog.md"), 6000),
@@ -106,3 +107,26 @@ def build_packet(files, day: str, params: dict, facts: dict, recent_days: int = 
     for j in recent:
         s.append(_tail(files.read(j), 6000))
     return "\n\n".join(s) + "\n"
+
+
+def build_learner_packet(files, day: str) -> str:
+    """The learning expert's whole input: tonight's reconciliation report, incident notes and the
+    latest lessons. Nothing from the strategy packet, so the two reviews stay separate."""
+    s = [f"# Learning packet for {day}", "",
+         "## Tonight's reconciliation report (written by plain code; cite items by id)",
+         files.read(f"knowledge-base/reconciliation/{day}.md") or "_(no reconciliation report tonight)_",
+         "## Past incidents"]
+    for path in sorted(files.list("knowledge-base/incidents"))[-5:]:
+        s.append(_tail(files.read(path), 4000))
+    s += ["## Lessons so far", _tail(files.read("knowledge-base/lessons.md"), 4000)]
+    return "\n\n".join(s) + "\n"
+
+
+def reconciliation_status(files, day: str) -> list[str]:
+    """One short section for the strategy packet: is today's record trustworthy? No details."""
+    from . import reconcile
+    ok, why = reconcile.trustworthy(files, day)
+    return ["## Reconciliation status",
+            f"- {why}. " + ("Today's trades can be used as evidence." if ok else
+                            "Today's trades are NOT reliable evidence; every change is held tonight."),
+            "- Positions left over from an earlier session are not strategy trades and are not in the facts."]

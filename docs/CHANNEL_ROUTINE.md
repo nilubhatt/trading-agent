@@ -15,7 +15,11 @@ The routine needs the GitHub repo connected and the `AWS_SYNC_ROLE_ARN` variable
 >    until the run's status is completed.
 > 2. Pull main. If `review/inbox/<today>/packet.md` is missing (holiday, or the end-of-day job
 >    did not run), stop and say so.
-> 3. Run the three roles as **three separate subagents**, in order, each given only its own input:
+> 3. Run the four roles as **four separate subagents**, in order, each given only its own input:
+>    - Learning expert: give it the output of `python -m trading_agent review prompt --role learner --day <today>`
+>      (the reconciliation report only). Save its JSON answer as `review/inbox/<today>/learning.json`, then run
+>      `python -m trading_agent review check --role learner --day <today> --who "channel learner"`.
+>      If it fails, skip it and carry on; the strategy review doesn't depend on it.
 >    - Analyst: give it the output of `python -m trading_agent review prompt --role analyst --day <today>`.
 >      Save its JSON answer as `review/inbox/<today>/analysis.json`, then run
 >      `python -m trading_agent review check --role analyst --day <today> --who "channel analyst"`.

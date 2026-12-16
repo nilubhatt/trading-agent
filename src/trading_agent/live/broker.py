@@ -16,7 +16,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Protocol
 
 from ..guardrails import ALPACA_PAPER_URL
@@ -211,6 +211,46 @@ class AlpacaPaperBroker:
         keep = ("symbol", "qty", "side", "avg_entry_price", "current_price", "market_value",
                 "unrealized_pl", "unrealized_plpc", "unrealized_intraday_pl", "change_today")
         return [{k: p.get(k) for k in keep} for p in self._api("GET", "/v2/positions") or []]
+
+    def orders_for_day(self, day: str) -> list[dict]:
+        """Every order Alpaca has for the session day (ET), oldest first, with their legs.
+        Read-only; the reconciler compares these with what the system says it sent."""
+        from ..clock import ET
+        start = datetime.fromisoformat(f"{day}T00:00:00").replace(tzinfo=ET)
+        keep = ("id", "client_order_id", "symbol", "side", "type", "order_class", "qty", "filled_qty",
+                "filled_avg_price", "status", "stop_price", "limit_price", "submitted_at", "filled_at",
+                "canceled_at", "replaced_at", "replaced_by", "replaces")
+        out: list[dict] = []
+        after = (start - timedelta(seconds=1)).isoformat()
+        until = (start + timedelta(days=1)).isoformat()
+        for _ in range(10):  # pages of 500
+            q = urllib.parse.urlencode({"status": "all", "after": after, "until": until, "nested": "true",
+                                        "direction": "asc", "limit": "500"})
+            page = self._api("GET", f"/v2/orders?{q}") or []
+            for o in page:
+                out.append({k: o.get(k) for k in keep})
+                for leg in o.get("legs") or []:
+                    out.append({**{k: leg.get(k) for k in keep}, "parent": o.get("id")})
+            if len(page) < 500:
+                break
+            after = page[-1].get("submitted_at") or until
+        return out
+
+    def fills_for_day(self, day: str) -> list[dict]:
+        """Alpaca's own fill records for the day (account activities), oldest first. Read-only."""
+        keep = ("id", "order_id", "symbol", "side", "qty", "price", "transaction_time", "type")
+        out: list[dict] = []
+        token = None
+        for _ in range(20):
+            q = {"date": day, "direction": "asc", "page_size": "100"}
+            if token:
+                q["page_token"] = token
+            page = self._api("GET", f"/v2/account/activities/FILL?{urllib.parse.urlencode(q)}") or []
+            out += [{k: a.get(k) for k in keep} for a in page]
+            if len(page) < 100:
+                break
+            token = page[-1].get("id")
+        return out
 
     def open_orders(self) -> list[dict]:
         keep = ("id", "client_order_id", "symbol", "side", "type", "qty", "filled_qty", "status",
