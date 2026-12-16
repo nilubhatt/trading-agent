@@ -1,0 +1,223 @@
+[
+ {
+  "ts": "2026-12-16T14:30:46+00:00",
+  "action": "close_position",
+  "source": "runner",
+  "symbol": "GLD",
+  "result_id": "32b95984-1008-40c0-ac67-081e230a7426"
+ },
+ {
+  "ts": "2026-12-16T14:50:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "IWM",
+  "side": "short",
+  "qty": 162,
+  "stop_price": 256.77,
+  "client_id": "ta-IWM-1d305745b9",
+  "result_id": "df41506f-2533-4c2c-b172-b66b1382d05d"
+ },
+ {
+  "ts": "2026-12-16T14:50:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "QQQ",
+  "side": "short",
+  "qty": 34,
+  "stop_price": 634.58,
+  "client_id": "ta-QQQ-d0ee4abac0",
+  "result_id": "6a275c2b-d4a2-4370-b494-29a96e170e89"
+ },
+ {
+  "ts": "2026-12-16T14:50:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "SPY",
+  "side": "short",
+  "qty": 67,
+  "stop_price": 690.68,
+  "client_id": "ta-SPY-067dc70130",
+  "result_id": "6c6a4644-51aa-4348-9044-66ccaabce417"
+ },
+ {
+  "ts": "2026-12-16T15:00:41+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "48ca5456-5cd6-4549-b7b4-ef490ad47d5e",
+  "stop_price": 256.31,
+  "result_id": "615e2ef4-128f-4b9d-b67b-0f9675f65907"
+ },
+ {
+  "ts": "2026-12-16T15:05:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "GLD",
+  "side": "short",
+  "qty": 90,
+  "stop_price": 333.67,
+  "client_id": "ta-GLD-f20b59881e",
+  "result_id": "dfbb8ad5-2bf0-4554-aecd-a12b4d73bdb9"
+ },
+ {
+  "ts": "2026-12-16T15:10:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLE",
+  "side": "short",
+  "qty": 269,
+  "stop_price": 57.12,
+  "client_id": "ta-XLE-ca5cc1a0c7",
+  "result_id": "d90b3aac-380e-45ea-b91e-4bb1f3107813"
+ },
+ {
+  "ts": "2026-12-16T15:15:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "UNG",
+  "side": "short",
+  "qty": 498,
+  "stop_price": 11.02,
+  "client_id": "ta-UNG-08d7169161",
+  "result_id": "6f38d14d-19b7-4ec0-ac2b-4a67cf7b419b"
+ },
+ {
+  "ts": "2026-12-16T15:30:41+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "5aa2686b-f787-4bd7-a993-6843849ccdda"
+ },
+ {
+  "ts": "2026-12-16T15:30:42+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "5aa2686b-f787-4bd7-a993-6843849ccdda"
+ },
+ {
+  "ts": "2026-12-16T15:30:43+00:00",
+  "action": "close_position",
+  "source": "runner",
+  "symbol": "UNG",
+  "result_id": "313b4806-2a54-480f-bb28-d3323471047b"
+ },
+ {
+  "ts": "2026-12-16T15:30:43+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "e4bf7f19-40ea-489c-ba3e-4be33cb8ae9a"
+ },
+ {
+  "ts": "2026-12-16T15:30:44+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "e4bf7f19-40ea-489c-ba3e-4be33cb8ae9a"
+ },
+ {
+  "ts": "2026-12-16T15:30:45+00:00",
+  "action": "close_position",
+  "source": "runner",
+  "symbol": "XLE",
+  "result_id": "9fc1ec6c-f083-434d-bfb3-31ae440faece"
+ },
+ {
+  "ts": "2026-12-16T15:35:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLF",
+  "side": "long",
+  "qty": 424,
+  "stop_price": 52.68,
+  "client_id": "ta-XLF-df82525aca",
+  "result_id": "f366d66d-4c31-4f74-b723-5fd362a7bcbd"
+ },
+ {
+  "ts": "2026-12-16T15:35:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLK",
+  "side": "short",
+  "qty": 90,
+  "stop_price": 155.33,
+  "client_id": "ta-XLK-7fbddebd60",
+  "result_id": "c8fe32d4-3797-4a0d-8b8d-c0c49c1e5126"
+ },
+ {
+  "ts": "2026-12-16T16:00:41+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "9ee601ee-cf0e-49ca-8cf6-dcbeb8d393ac",
+  "stop_price": 332.52,
+  "result_id": "c3b1ffd8-22a3-4f5a-be58-54b2ba0e4e51"
+ },
+ {
+  "ts": "2026-12-16T16:05:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "c3b1ffd8-22a3-4f5a-be58-54b2ba0e4e51",
+  "stop_price": 332.39,
+  "result_id": "e67fc2e1-2a02-46b7-9dfc-6f0002517cc5"
+ },
+ {
+  "ts": "2026-12-16T16:10:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "e67fc2e1-2a02-46b7-9dfc-6f0002517cc5",
+  "stop_price": 332.21,
+  "result_id": "a2e9dc77-d9fb-41ba-8ce5-31ed43c5af23"
+ },
+ {
+  "ts": "2026-12-16T16:15:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "c66ae39b-8ba1-47e1-8f1e-0a9ecbd4b05d",
+  "stop_price": 154.11,
+  "result_id": "30d8b488-86ae-4abe-95ca-7db560dd3658"
+ },
+ {
+  "ts": "2026-12-16T16:20:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "30d8b488-86ae-4abe-95ca-7db560dd3658",
+  "stop_price": 153.82,
+  "result_id": "4d04b1ac-6b84-4cfa-ba74-9775612e512e"
+ },
+ {
+  "ts": "2026-12-16T17:15:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "d8044896-703f-4c2a-84f0-5ba6219df9d5",
+  "stop_price": 53.01,
+  "result_id": "ea154d90-6128-47c7-872a-f9d6d375be52"
+ },
+ {
+  "ts": "2026-12-16T17:20:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "ea154d90-6128-47c7-872a-f9d6d375be52",
+  "stop_price": 53.06,
+  "result_id": "8cfd4e32-5c4b-4f30-bf74-7bccc243b2d9"
+ },
+ {
+  "ts": "2026-12-16T17:25:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "8cfd4e32-5c4b-4f30-bf74-7bccc243b2d9",
+  "stop_price": 53.07,
+  "result_id": "b444ca77-bf85-406a-8919-23f2c6ec58d6"
+ },
+ {
+  "ts": "2026-12-16T17:40:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "b444ca77-bf85-406a-8919-23f2c6ec58d6",
+  "stop_price": 53.08,
+  "result_id": "bc3de69a-74e3-46a5-81fd-9bade6d93756"
+ },
+ {
+  "ts": "2026-12-16T17:55:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "bc3de69a-74e3-46a5-81fd-9bade6d93756",
+  "stop_price": 53.11,
+  "result_id": "ac8fcf59-27c9-49d8-a17f-4f9d3231caa5"
+ }
+]

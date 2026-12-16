@@ -1,0 +1,49 @@
+{
+ "actions": 21,
+ "day": "2026-12-16",
+ "feature_set_version": 1,
+ "lag_s": {
+  "max": 40.6,
+  "p50": 40.4,
+  "p95": 40.5
+ },
+ "params_version": 1,
+ "records": 615,
+ "rows": {
+  "GLD": {
+   "(open trade)": 13,
+   "default": 64
+  },
+  "IWM": {
+   "(open trade)": 2,
+   "default": 75
+  },
+  "QQQ": {
+   "(open trade)": 3,
+   "default": 74
+  },
+  "SPY": {
+   "(open trade)": 3,
+   "default": 74
+  },
+  "UNG": {
+   "(open trade)": 3,
+   "default": 73
+  },
+  "XLE": {
+   "(open trade)": 4,
+   "default": 73
+  },
+  "XLF": {
+   "(open trade)": 28,
+   "default": 49
+  },
+  "XLK": {
+   "(open trade)": 9,
+   "default": 68
+  }
+ },
+ "rulebook": "b699bd793d1c9ef5",
+ "rulebook_version": 0,
+ "signals": 8
+}

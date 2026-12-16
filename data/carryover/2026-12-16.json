@@ -1,0 +1,14 @@
+[
+ {
+  "symbol": "GLD",
+  "qty": -105,
+  "found_at": "2026-12-16T14:30:45.148113+00:00",
+  "previous": null,
+  "broker_avg_entry_price": 337.13619,
+  "close_order": "32b95984-1008-40c0-ac67-081e230a7426",
+  "tries": 1,
+  "closed_at": "2026-12-16T14:36:40.641060+00:00",
+  "fill_price": 333.942381,
+  "pnl_before_costs": 335.35
+ }
+]
