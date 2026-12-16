@@ -37,3 +37,4 @@ Read only, from Nil's own course membership, through his signed-in browser. Noth
 | [14B](14B.md) | Trends (part 2): when not clear, a trading range; breakout is strongest; 80% rule | 48 | possible few-word gap at 21:12-21:17; tail 27:13-28:37 re-read |
 | [14C](14C.md) | Trends (part 3): types of trends; traps; every channel is a flag (75%) | 46 | none missing; silent transitions only, read to 24:59 |
 | [14D](14D.md) | Trends (part 4): Trend From The Open; trending trading ranges; broad channels and stairs | 50 | recap tail 31:01-31:28 not captured (summary only); read to 31:28 |
+| [14E](14E.md) | Trends (part 5): tight channels; broad vs tight; small pullback trends and body gaps | 54 | none missing; silent 32:37-32:52; recap tail re-read after rewind; read to 32:52 |
