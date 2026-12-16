@@ -33,3 +33,4 @@ Read only, from Nil's own course membership, through his signed-in browser. Noth
 | [13A](13A.md) | Always In | 54 | a few seconds of slide transitions |
 | [13B](13B.md) | Always In (part 2) | 49 | short caption gaps near 05:39, 07:35, 09:12-11:08 |
 | [13C](13C.md) | Always In (part 3): scalping and swing trading | 35 | 1-3 s lines near 03:28, 06:38, 08:04 |
+| [14A](14A.md) | Trends (part 1): what a trend is; higher lows and lower highs | 49 | none missing; early cut-offs near 01:09 and 02:15 re-read |
