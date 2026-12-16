@@ -1,0 +1,161 @@
+{
+ "day": "2026-12-16",
+ "results": [],
+ "accepted": [],
+ "errors": [],
+ "pulled_back": [],
+ "status": "no change accepted; settings unchanged",
+ "trade_reviews": [
+  {
+   "trade": "2026-12-16#1",
+   "result": "win",
+   "what_drove_it": "IWM short on close 256.26 below opening range low 256.61, below VWAP 256.8781, trend down, regime trend, moving at 128% of normal pace. The morning bias said up with a 0.39% gap; the bias has a 38% day record and is not a reason to skip.",
+   "what_worked": "Entry rules were followed. The fill at 256.4265 was slightly better than the signal close (slippage -0.1715). The trade reached best unrealized 135.52, which triggered breakeven (1 stop move), and the gain was locked at +17.7 (0.28R).",
+   "what_went_wrong": "Most of the open profit was given back. From a best of 135.52 the breakeven stop filled two minutes after it was set, leaving 17.7. Initial risk 63.49 was below the 91.28 budget, so the position was smaller than intended.",
+   "lesson": "Same as Dec 15 XLK: breakeven protects against a loss but can leave little of a good move; keep tracking."
+  },
+  {
+   "trade": "2026-12-16#2",
+   "result": "loss",
+   "what_drove_it": "QQQ short on close 632.03 below opening range low 633.40, below VWAP 634.5915, trend down, 144% pace. It was taken at the same 14:50 bar as the SPY and IWM shorts. The morning bias said up with high volatility and a 1.43% gap.",
+   "what_worked": "The loss was held to about the budget (-98.86, -1.02R, initial risk 97.01) by the hard stop. The rules were applied as written.",
+   "what_went_wrong": "Best unrealized was only 40.12 before price reversed through the stop at 634.69. It was stopped in the same minute as SPY, so it behaved as part of one correlated index bet. The entry was 0.225 worse than estimated.",
+   "lesson": "A reasonable rule-based entry that lost; the issue is correlation with SPY, not this trade's decision."
+  },
+  {
+   "trade": "2026-12-16#3",
+   "result": "loss",
+   "what_drove_it": "SPY short on close 689.40 below opening range low 690.81, below VWAP 691.2821, trend down, 121% pace. It was part of the 14:50 three-index cluster; the bias said up.",
+   "what_worked": "The fill was close to estimate (slippage 0.045). The stop capped the loss near budget (-98.45, -1.04R, initial risk 94.4).",
+   "what_went_wrong": "It reached best unrealized 68.34, short of the 100 breakeven trigger, then reversed to the stop at 690.80 in the same minute as QQQ. SPY is now 0 for 3 over three sessions (net -187.12).",
+   "lesson": "none"
+  },
+  {
+   "trade": "2026-12-16#4",
+   "result": "loss",
+   "what_drove_it": "XLE short on close 56.82 below opening range low 56.91, below VWAP 57.0014, trend down, 198% of normal pace on an EIA inventories day. The bias said up with a 0.84% gap.",
+   "what_worked": "The setup-no-longer-valid exit cut the loss early at -19.36 (-0.22R), well under the 89.14 initial risk.",
+   "what_went_wrong": "The trade entered 20 minutes before the 10:30 ET EIA release and exited at the release minute when price closed back inside the range. Best unrealized was only 18.83. Spread of 5.38 was a large part of the small loss.",
+   "lesson": "Scheduled energy events can flip an XLE breakout quickly; note entry timing relative to EIA."
+  },
+  {
+   "trade": "2026-12-16#5",
+   "result": "loss",
+   "what_drove_it": "UNG short (half size) on close 10.96 below opening range low 10.98, at VWAP 11.0. Regime was range, trend none, at 89% of normal pace, the slowest of today's entries. The bias said up with a 2.4% gap.",
+   "what_worked": "The quick invalidation exit kept the loss to -25.13 (-0.59R), under the 42.57 initial risk.",
+   "what_went_wrong": "It never went into profit (best unrealized -0.0). Spread of 4.98 was about a fifth of the loss. A range regime with a breakout signal barely clearing the range was a weak context, though the rules allowed it.",
+   "lesson": "Consistent with the Dec 14 lesson: UNG quick exits are cost-dominated."
+  },
+  {
+   "trade": "2026-12-16#6",
+   "result": "win",
+   "what_drove_it": "GLD short on close 332.77 below opening range low 332.96, below VWAP 333.6247, regime range, 94% pace, in a commodities group with the trend filter on. The morning bias said down with a -1.8% gap.",
+   "what_worked": "The fill was better than estimate (slippage -0.289). The trade ran to best unrealized 163.71, the trail moved 3 times, and it locked +72.54 (1.12R), the best R of the day.",
+   "what_went_wrong": "It gave back more than half of the peak open profit before the trailing stop filled. Initial risk was 64.89 against a 90.89 budget, so it was smaller than planned.",
+   "lesson": "none"
+  },
+  {
+   "trade": "2026-12-16#7",
+   "result": "win",
+   "what_drove_it": "XLK short on close 154.39 below opening range low 154.98, below VWAP 155.044, trend down, 126% pace, entered at 15:35 UTC. The bias said up with a 2.14% gap.",
+   "what_worked": "Breakeven and the trail engaged (2 stop moves) after best unrealized 121.24 and locked +36.82 (0.37R).",
+   "what_went_wrong": "Most of the peak open profit was given back. Entry slippage was 0.1029 against the estimate.",
+   "lesson": "none"
+  },
+  {
+   "trade": "2026-12-16#8",
+   "result": "win",
+   "what_drove_it": "XLF long on close 52.87 above opening range high 52.75, above VWAP 52.6688, 114% pace. The trend label was 'down', but the trend filter is off for sectors. The bias was flat.",
+   "what_worked": "This was the steadiest trade of the day: 5 stop moves, best unrealized 144.16, exit +84.10 (0.79R). XLF is now 2 for 2 over three sessions (net 254.03).",
+   "what_went_wrong": "It gave back about 60 of the peak, which is normal swing-trail behaviour. It also went long against the trend label; it won, but one trade says nothing about trading against that label.",
+   "lesson": "none"
+  }
+ ],
+ "execution_learning": {
+  "lessons": [
+   {
+    "lesson": "2026-12-16: A leftover short can outlive more than one session. GLD -105 from Dec 14 could not be closed at the Dec 15 open because open orders still held the shares. It was only closed at the Dec 16 session start, at 333.942381. A safety close is not done until the broker confirms the position is flat.",
+    "cites": [
+     "R27",
+     "R37",
+     "R1"
+    ]
+   },
+   {
+    "lesson": "2026-12-16: The GLD leftover's P&L before costs ($335.35) is an execution outcome from an unmanaged position. It is not evidence for or against any strategy and stays out of strategy statistics.",
+    "cites": [
+     "R1"
+    ]
+   },
+   {
+    "lesson": "2026-12-16: When Alpaca answers a stop change with 422 'order is not open', sending the same change to the same order id again cannot work. On Dec 15 the XLF stop move hit order d9ec77ac seven times between 16:50 and 17:50 UTC. Why that order was no longer open is not stated in the report.",
+    "cites": [
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R36"
+    ]
+   },
+   {
+    "lesson": "2026-12-16: When positions carry over from an earlier session, the reconciler skips the equity comparison. Tonight's $519.79 equity change was therefore not checked against recorded P&L. A matching share and P&L table does not by itself prove the account matches.",
+    "cites": [
+     "R2"
+    ]
+   }
+  ],
+  "fixes_needed": [
+   {
+    "problem": "On Dec 15, MoveStopAction for XLF kept sending a PATCH to order d9ec77ac after Alpaca answered 'order is not open', seven times in about an hour. The Dec 16 fix ('close a trade whose stop is no longer open') may cover this. A person should confirm it does, and that the system re-checks the order's state instead of retrying the same id.",
+    "cites": [
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R36"
+    ]
+   },
+   {
+    "problem": "The report status says 'clean' while its items include an unmanaged position, a skipped equity check, and many system errors. The status logic should not call such a day clean.",
+    "cites": [
+     "R1",
+     "R2",
+     "R26",
+     "R27",
+     "R28",
+     "R29",
+     "R37"
+    ]
+   },
+   {
+    "problem": "The XLE (-354) and XLF (-430) leftovers flagged at the Dec 15 open could not be closed then. Tonight's report has no item showing either was closed; only GLD has a closing item. A person should check their current state at Alpaca. XLF was also reported as 523 shares on Dec 14 and -430 on Dec 15; the report does not explain the difference.",
+    "cites": [
+     "R25",
+     "R28",
+     "R29",
+     "R1",
+     "R37"
+    ]
+   },
+   {
+    "problem": "Tonight's report for 2026-12-16 lists system errors timestamped Dec 14 and Dec 15. A person should check whether the reconciler reads log lines outside the report date, so that old errors are not repeated or counted twice in later reports.",
+    "cites": [
+     "R3",
+     "R26",
+     "R30",
+     "R36"
+    ]
+   }
+  ],
+  "dropped": 0
+ },
+ "lessons": [
+  "2026-12-16: The 14:50 index cluster repeated: SPY, QQQ and IWM shorted together and SPY+QQQ stopped in the same minute (15:06), as on Dec 15. Count simultaneous index signals as one bet when reading the win rate.",
+  "2026-12-16: All four winners today exited far below their best open profit after the breakeven/trail engaged: IWM 135.52 to 17.7, GLD 163.71 to 72.54, XLK 121.24 to 36.82, XLF 144.16 to 84.10. Track this give-back pattern across sessions before drawing any conclusion.",
+  "2026-12-16: An XLE entry 20 minutes before the 10:30 ET EIA release was exited at the release minute. Note scheduled-event timing when reviewing energy trades."
+ ]
+}
