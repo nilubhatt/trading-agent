@@ -69,7 +69,8 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
         try:
             close_leftovers(broker, state, files, day, known=set(state["engine"].open_trades)
                             | set(state["engine"].pending), previous=state.get("previous_open"))
-            state["leftovers_checked"] = True
+            # done only once every leftover is flat at Alpaca; until then, try again each minute
+            state["leftovers_checked"] = not unresolved_leftovers(state)
         except Exception as e:  # noqa: BLE001  try again next minute
             _log(state, f"ERROR checking for positions left open: {type(e).__name__}: {e}")
 
@@ -345,7 +346,16 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
     gate: RiskGate = state["gate"]
     now = now or datetime.now(timezone.utc)
     results: list[tuple[bool, str]] = []
+    blocked = set(unresolved_leftovers(state))
     for a in actions:
+        if isinstance(a, EnterAction) and a.symbol in blocked:
+            # Dec 15: new XLE/XLF trades overlapped Monday's unclosed shorts, so neither was tracked
+            engine.on_entry_cancelled(a.symbol)
+            why = "a position left open from an earlier session is not closed yet"
+            engine.rejections.append({"ts": now.isoformat(), "symbol": a.symbol, "strategy": a.strategy, "why": why})
+            _log(state, f"entry {a.symbol} held back: {why}")
+            results.append((False, why))
+            continue
         decision = gate.check(a, ts=now, price=engine.last_price.get(a.symbol, 0.0), engine=engine)
         if not decision.allowed:
             if isinstance(a, EnterAction):
@@ -395,7 +405,7 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
 # when it meets an old id, and before any close cancels every open order for the symbol and checks
 # they are gone.
 
-CANCEL_WAIT_SECONDS = 3.0
+CANCEL_WAIT_SECONDS = 5.0  # Dec 15: 3 s was not enough; a stuck one is retried next minute anyway (tick limit 55 s)
 
 
 def _follow(broker: Broker, order_id: str):
@@ -417,14 +427,24 @@ def _live_stop(broker: Broker, o: dict):
     return st
 
 
+OPEN_ORDER_STATUSES = ("new", "accepted", "held", "pending_new", "pending_replace", "partially_filled",
+                       "accepted_for_bidding", "calculated")
+
+
 def _move_stop(broker: Broker, o: dict, price: float) -> None:
     try:
         new = broker.replace_stop(o["stop"], price)
     except RuntimeError as e:
-        if "replaced" not in str(e):
+        if "422" not in str(e) and "replaced" not in str(e):
             raise
-        st = _live_stop(broker, o)  # someone moved it under an id we did not hold: use the live one
-        new = broker.replace_stop(st.id, price)
+        st = _live_stop(broker, o)  # moved under an id we did not hold, or no longer open: look it up
+        if st is not None and st.status in OPEN_ORDER_STATUSES:
+            new = broker.replace_stop(st.id, price)
+        elif st is not None and st.status == "filled":
+            return  # the stop already closed the trade; the fill sync records it next tick
+        else:  # Dec 15 (XLF): the stop is gone but the trade is open. Close it rather than run unprotected.
+            o["exit_failed"] = "stop order no longer open"
+            raise RuntimeError(f"stop for this trade is {getattr(st, 'status', 'missing')}; closing the trade") from e
     if new:
         o["stop"] = new
 
@@ -465,15 +485,25 @@ def _trade_note(t) -> dict:
             "entry_ts": t.entry_ts.isoformat() if getattr(t, "entry_ts", None) else None}
 
 
+def unresolved_leftovers(state: dict) -> list[str]:
+    """Symbols with a position left from an earlier session that is not flat yet."""
+    return sorted(sym for sym, lo in (state.get("leftovers") or {}).items() if not lo.get("closed"))
+
+
 def close_leftovers(broker: Broker, state: dict, files: FileStore, day: str, known: set[str],
                     previous: dict | None = None) -> list[str]:
     """Close any position the engine does not know about (every trade is flat by the close, the
     trading desk's too, so a position at the start of a session was left open by mistake). Open
     orders for it are cancelled first, so a close queued after hours is not doubled. Each one is
-    written to data/carryover/<day>.json and raised as an alert for the evening report."""
+    written to data/carryover/<day>.json and raised as an alert for the evening report.
+
+    Runs every minute until each leftover is flat at Alpaca (Dec 15: one failed try left three
+    shorts open all day). New entries in that symbol wait until then (see ``_execute``).
+    Returns the symbols found on this call."""
+    left = state.setdefault("leftovers", {})
     found = []
     for sym, qty in sorted(broker.positions().items()):
-        if not qty or sym in known:
+        if not qty or sym in known or sym in left:
             continue
         basis = None
         try:  # the broker's own average entry price, in case the engine has no record of the trade
@@ -481,27 +511,74 @@ def close_leftovers(broker: Broker, state: dict, files: FileStore, day: str, kno
                           if p.get("symbol") == sym and p.get("avg_entry_price")), None)
         except Exception:  # noqa: BLE001
             pass
-        left = cancel_all_for(broker, sym)
-        qty_now = broker.positions().get(sym, 0)
-        rec = {"symbol": sym, "qty": qty, "found_at": datetime.now(timezone.utc).isoformat(),
-               "previous": (previous or {}).get(sym), "broker_avg_entry_price": basis,
-               "cancelled_orders_still_open": left}
-        if qty_now == 0:
-            rec["closed"] = "the cancelled orders or a queued close had already flattened it"
-        elif left:
-            rec["error"] = "open orders still hold the shares"
-        else:
-            try:
-                rec["close_order"] = broker.close_position(sym)
-            except Exception as e:  # noqa: BLE001
-                rec["error"] = f"{type(e).__name__}: {e}"
-        found.append(sym)
-        msg = (f"ALERT: {sym} {qty:+d} shares were left open from an earlier session; "
-               + ("closed at the open" if "error" not in rec else f"could NOT close: {rec['error']}"))
+        left[sym] = {"qty": qty, "tries": 0, "closed": False}
+        _record_carryover(files, day, {"symbol": sym, "qty": qty, "found_at": datetime.now(timezone.utc).isoformat(),
+                                       "previous": (previous or {}).get(sym), "broker_avg_entry_price": basis})
+        msg = f"ALERT: {sym} {qty:+d} shares were left open from an earlier session; closing them"
         state.setdefault("alerts", []).append(msg)
         _log(state, msg)
-        _record_carryover(files, day, rec)
+        found.append(sym)
+
+    for sym in unresolved_leftovers(state):
+        lo = left[sym]
+        if broker.positions().get(sym, 0) == 0:
+            _leftover_closed(state, files, day, sym, lo)
+            continue
+        if lo.get("close_order"):
+            try:
+                st = broker.order(lo["close_order"])
+            except Exception:  # noqa: BLE001
+                st = None
+            if st is not None and st.status in OPEN_ORDER_STATUSES:
+                continue  # the close is working; check again next minute
+        lo["tries"] += 1
+        still = cancel_all_for(broker, sym)
+        if broker.positions().get(sym, 0) == 0:
+            _leftover_closed(state, files, day, sym, lo)
+            continue
+        if still:
+            lo["error"] = f"open orders still hold the shares: {still}"
+        else:
+            try:
+                lo["close_order"] = broker.close_position(sym)
+                lo.pop("error", None)
+                _update_carryover(files, day, sym, close_order=lo["close_order"], tries=lo["tries"])
+                _log(state, f"leftover {sym}: close sent (try {lo['tries']})")
+                continue
+            except Exception as e:  # noqa: BLE001
+                lo["error"] = f"{type(e).__name__}: {e}"
+        if lo["tries"] == 1 or lo["tries"] % 10 == 0:  # don't fill the log with the same line each minute
+            _log(state, f"leftover {sym}: could not close yet (try {lo['tries']}): {lo['error']}; trying again")
+        _update_carryover(files, day, sym, error=lo["error"], tries=lo["tries"])
     return found
+
+
+def _leftover_closed(state: dict, files: FileStore, day: str, sym: str, lo: dict) -> None:
+    lo["closed"] = True
+    lo.pop("error", None)
+    at = datetime.now(timezone.utc).isoformat()
+    _update_carryover(files, day, sym, closed_at=at, tries=lo["tries"], error=None,
+                      closed=None if lo.get("close_order") else "flat without our close (a queued or cancelled order)")
+    msg = f"{sym}: the position left open from an earlier session is now flat"
+    state.setdefault("alerts", []).append(msg)
+    _log(state, msg)
+
+
+def _update_carryover(files: FileStore, day: str, sym: str, **fields) -> None:
+    path = f"data/carryover/{day}.json"
+    try:
+        recs = json.loads(files.read(path) or "[]")
+    except Exception:  # noqa: BLE001
+        return
+    for r in reversed(recs):
+        if r.get("symbol") == sym:
+            for k, v in fields.items():
+                if v is None:
+                    r.pop(k, None)
+                else:
+                    r[k] = v
+            break
+    files.write(path, json.dumps(recs, indent=1, default=str), f"Positions left open, {day}")
 
 
 def _settle_carryover(broker: Broker, files: FileStore, day: str, state: dict) -> None:
@@ -574,6 +651,24 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
 
     day = state["day"]
     _settle_carryover(broker, files, day, state)
+    for sym in unresolved_leftovers(state):
+        lo = state["leftovers"][sym]
+        msg = f"ALERT: {sym} {lo['qty']:+d} left from an earlier session was NOT closed today: {lo.get('error', '?')}"
+        state.setdefault("alerts", []).append(msg)
+        _log(state, msg)
+    try:  # Dec 15: what Alpaca really holds after the close (should be nothing)
+        real = {s: q for s, q in broker.positions().items() if q}
+        state["eod_positions"] = real
+        if real:
+            msg = f"ALERT: Alpaca still shows positions after the close: {real}; the next session closes them at the open"
+            state.setdefault("alerts", []).append(msg)
+            _log(state, msg)
+        else:
+            _log(state, "end-of-day check: Alpaca shows no open positions")
+    except Exception as e:  # noqa: BLE001
+        msg = f"ALERT: could not read Alpaca's positions after the close ({type(e).__name__}: {e})"
+        state.setdefault("alerts", []).append(msg)
+        _log(state, msg)
     acct = broker.account()
     day_bars = sorted({(b.ts, b.symbol): b for b in state["today_bars"]}.values(), key=lambda b: (b.ts, b.symbol))
     files.write(f"data/bars/1min/{day}.csv", bars_to_csv(day_bars), f"Bars for {day}")

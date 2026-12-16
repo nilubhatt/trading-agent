@@ -47,3 +47,11 @@ Status: fixed in commit b760774 (deployed Dec 15 before the open). Read before e
 | XLF | short | 523 | 54.30 | open, close likely queued for Dec 15 open |
 
 Their exit price and P&L are filled in by the Dec 15 reconciliation (data/carryover/).
+
+## Follow-up, Dec 15 (day 2) and the Dec 16 fix
+- At the first tick on Dec 15 the three shorts were found, but one order per symbol was still
+  open 3 seconds after its cancel, so the close was not sent, and the runner never tried again.
+- New XLE and XLF trades that day overlapped the leftover shorts, so neither was tracked cleanly.
+- Fix (Dec 16): retry every minute until flat; block new entries in that symbol until then;
+  close a trade whose stop is no longer open; check Alpaca's real positions after the close.
+- Lesson: a one-time safety step must keep retrying until the broker confirms the result.

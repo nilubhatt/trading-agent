@@ -7,6 +7,8 @@ not play in our browser, so the charts were not seen; each page says so.
 
 - [rules.md](rules.md): every setup, exit, filter and measurement from all the notes, merged into exact, testable rules, with conflicts and a suggested test order (not tested yet).
 - `videos/`: one page per video.
+- [site/](site/README.md): Brooks's public site text, read Dec 16 2026: How To Trade Manual (12 of 25 chapters), all 113 Ask Al Q&As, 26 articles, a glossary, and 30 recent daily reports. About 100 more candidate rules, untested.
+- [members-area-index.md](members-area-index.md): all 209 lessons in Nil's paid course (about 110 hours) with lengths and our priority, read Dec 16 2026. The lessons are videos only, so their content isn't in the KB yet.
 
 ## Video index
 | # | Video | Length | Status |
@@ -33,3 +35,5 @@ Playlist Nil shared (compiled by another YouTube user, 15 videos; 13 are Al Broo
 | 15 | Al Brooks: 2019 Market Outlook | 13:55 | Read ([notes](videos/2019-market-outlook.md)) |
 
 Also shared separately: "Trading Price Action Trends" audiobook, chapters 1–12 (4:59:45, a third-party reading of Part 1 of Brooks's book, not the Brooks Trading Course channel). Read ([notes](videos/trading-price-action-trends-audiobook-ch1-12.md)).
+- **members-forum/**: 457 paraphrased Q&A records from the members forum (349 staff answers), one JSONL file per lesson, training-ready, untested.
+- **lessons/**: notes from the paid lessons, read from their subtitles (one page and one records file per lesson).  See lessons/README.md.

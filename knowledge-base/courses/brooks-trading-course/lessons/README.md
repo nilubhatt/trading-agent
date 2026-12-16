@@ -1,0 +1,42 @@
+# Brooks Trading Course paid lessons: notes per lesson
+
+Read only, from Nil's own course membership, through his signed-in browser. Nothing in his account was changed.
+
+**Method:** each lesson's English subtitles are read off the player at 4x speed, plus the slides, then written as paraphrased records in our own words. No full transcripts are kept here (the course text belongs to Al Brooks); a record holds at most one short quote under 15 words.
+
+**Order:** the lessons marked High priority in [members-area-index.md](../members-area-index.md), a few at a time over the coming days.
+
+**Files:** `<lesson>.jsonl` (records) and `<lesson>.md` (summary, candidate rules, conflicts).
+
+## Record format (training-ready, one JSON object per line)
+| field | meaning |
+|---|---|
+| id | `bl-<lesson>-<nnn>`, stable |
+| source | "Brooks Trading Course, lesson <n> (<title>)" |
+| url | the lesson page |
+| lesson | lesson number |
+| topic | short subject |
+| time | span of the video, mm:ss-mm:ss |
+| date_read | date we read it |
+| author_role | al-brooks |
+| kind | concept, rule, example, definition, warning, probability |
+| text | what Al teaches in that span, paraphrased |
+| rule | a testable if-then form for 5-minute bars (rules and probabilities only); our translation, not Al's words |
+| quote | optional, under 15 words |
+| tags | concept tags |
+| tested | false until the research loop tests it |
+
+## Progress
+| Lesson | Title | Records | Gaps |
+|---|---|---|---|
+| [23A](23A.md) | Final Flags | 48 | captions at 15:58-16:02 and 18:39-18:41 partly caught |
+| [13A](13A.md) | Always In | 54 | a few seconds of slide transitions |
+| [13B](13B.md) | Always In (part 2) | 49 | short caption gaps near 05:39, 07:35, 09:12-11:08 |
+| [13C](13C.md) | Always In (part 3): scalping and swing trading | 35 | 1-3 s lines near 03:28, 06:38, 08:04 |
+| [14A](14A.md) | Trends (part 1): what a trend is; higher lows and lower highs | 49 | none missing; early cut-offs near 01:09 and 02:15 re-read |
+| [14B](14B.md) | Trends (part 2): when not clear, a trading range; breakout is strongest; 80% rule | 48 | possible few-word gap at 21:12-21:17; tail 27:13-28:37 re-read |
+| [14C](14C.md) | Trends (part 3): types of trends; traps; every channel is a flag (75%) | 46 | none missing; silent transitions only, read to 24:59 |
+| [14D](14D.md) | Trends (part 4): Trend From The Open; trending trading ranges; broad channels and stairs | 50 | recap tail 31:01-31:28 not captured (summary only); read to 31:28 |
+| [14E](14E.md) | Trends (part 5): tight channels; broad vs tight; small pullback trends and body gaps | 54 | none missing; silent 32:37-32:52; recap tail re-read after rewind; read to 32:52 |
+| [15A](15A.md) | Breakouts (part 1): what a breakout is; 80% rule, most breakouts fail; reversal is a breakout; TR = BLSHS | 51 | none missing; silent transitions only; recap tail re-read after rewind; read to 30:24 |
+| [15B](15B.md) | Breakouts (part 2): need follow-through; trends try to reverse, fade unconfirmed reversals; breakouts can begin small; managing strong breakouts | 49 | none missing; silent transitions only; recap tail re-read after rewind; read to 26:33; scratch paraphrased from 07:30 |
