@@ -1,0 +1,80 @@
+# The ONE run on the locked years (2025 onward) for leads that passed every design-year check
+# (research/final_exam.py). Pass rules are fixed beforehand in a vault-plan page committed before
+# this runs. Each lead is logged as used before any result is computed, and a lead already in the
+# vault log is refused, so the locked years are looked at once per lead. Never trades, never
+# writes or signs settings.
+name: vault run
+
+on:
+  workflow_dispatch:
+    inputs:
+      leads:
+        description: "Leads exactly as they passed, e.g. Q60f_5|SPY,Q60f_5|QQQ"
+        type: string
+      name:
+        description: "Results file name part (e.g. climax-range)"
+        type: string
+        default: ""
+      design:
+        description: "The ladder results json the leads passed on (path in the repo), to compare against"
+        type: string
+        default: ""
+
+permissions:
+  id-token: write
+  contents: write
+
+concurrency:
+  group: vault-run
+  cancel-in-progress: false
+
+jobs:
+  vault:
+    if: github.ref == 'refs/heads/main' && vars.AWS_SYNC_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Unit tests and behaviour fingerprints first
+        run: |
+          pip install -q pytest
+          python -m pytest -q
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          aws-region: us-east-2
+      - name: Download the lead ETFs from 2024 (look-back) through the vault
+        env:
+          ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
+          LEADS: ${{ inputs.leads }}
+        run: |
+          BUCKET="trading-agent-$(echo "$ROLE" | cut -d: -f5)-state"
+          SYMS=$(echo "$LEADS" | tr ',' '\n' | cut -d'|' -f2 | sort -u)
+          for s in $SYMS; do
+            case "$s" in *[!A-Z]*|"") echo "bad symbol"; exit 1;; esac
+            for y in 2024 2025 2026; do
+              aws s3 cp "s3://$BUCKET/repo/history/5min/$s/$y.csv" "history/5min/$s/$y.csv" --no-progress --only-show-errors || echo "missing $s/$y"
+            done
+          done
+          ls -la history/5min/*/
+      - name: The one vault run
+        env:
+          LEADS: ${{ inputs.leads }}
+          RNAME: ${{ inputs.name }}
+          DESIGN: ${{ inputs.design }}
+        run: PYTHONPATH=src python -u -m trading_agent research vault --root . --rules "$LEADS" --name "$RNAME" ${DESIGN:+--design "$DESIGN"}
+      - name: Commit the results and the vault log (always, so a lead is never run twice)
+        if: always()
+        run: |
+          git config user.name "trading-agent research"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge-base/research/patterns/
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Vault run $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1

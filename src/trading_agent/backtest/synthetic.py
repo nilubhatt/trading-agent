@@ -28,7 +28,8 @@ def trading_days(start: date, n: int) -> list[date]:
     return days
 
 
-def generate(symbols, start: date, n_days: int, bar_minutes: int = 5, seed: int = 7) -> list[Bar]:
+def generate(symbols, start: date, n_days: int, bar_minutes: int = 5, seed: int = 7, trend: bool = True) -> list[Bar]:
+    """trend=False gives a pure random walk (no daily drift): no rule can have an edge on it."""
     rng = random.Random(seed)
     bars: list[Bar] = []
     price = {s: START_PRICES.get(s, 100.0) for s in symbols}
@@ -37,7 +38,7 @@ def generate(symbols, start: date, n_days: int, bar_minutes: int = 5, seed: int 
         open_dt = datetime.combine(d, time(9, 30), tzinfo=ET)
         for s in symbols:
             vol = DAILY_VOL.get(s, 0.015) / (n_bars ** 0.5)
-            drift = rng.gauss(0, DAILY_VOL.get(s, 0.015) * 0.4) / n_bars
+            drift = rng.gauss(0, DAILY_VOL.get(s, 0.015) * 0.4) / n_bars if trend else 0.0
             p = price[s] * (1 + rng.gauss(0, DAILY_VOL.get(s, 0.015) * 0.3))  # overnight gap
             for i in range(n_bars):
                 boost = 2.0 if i < 6 else (1.3 if i > n_bars - 6 else 1.0)

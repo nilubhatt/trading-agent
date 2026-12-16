@@ -285,7 +285,8 @@ def cmd_sme(a) -> int:
 
 def cmd_research(a) -> int:
     """Our own strategy research: fetch public event sources, or scan the design years for
-    patterns (GitHub Actions "pattern research"). Never trades, never reads the vault."""
+    patterns (GitHub Actions "pattern research"). Never trades. Only the "vault" action (its own
+    workflow, vault-run.yml) reads the locked years, once per lead."""
     import json as _json
     from .research import scan as rs
     from .research import sources, vault
@@ -296,6 +297,27 @@ def cmd_research(a) -> int:
         return 0
     from . import history
     from .universe import GROUPS
+    if a.action == "vault":
+        # the ONE run on the locked years for leads that passed every design check (own workflow,
+        # vault-run.yml); each lead is logged before any result, and a second run is refused
+        from .research import final_exam as fe
+        leads = [x for x in a.rules.split(",") if x]
+        vault.check_unused(files, leads)
+        vsyms = sorted({x.split("|")[1] for x in leads})
+        bars = [b for b in history.load(files, vsyms, vault.DESIGN_LAST_YEAR, None)
+                if b.ts.date().isoformat() >= f"{vault.DESIGN_LAST_YEAR}-10-01"]
+        print(f"{len(bars)} bars loaded (look-back from Oct {vault.DESIGN_LAST_YEAR}, trades only from {vault.VAULT_START})")
+        design = {}
+        if a.design:
+            design = {r["lead"].removesuffix("|wide"): r for r in _json.loads(files.read(a.design) or "[]")}
+        stamp = date.today().isoformat()
+        res = fe.run(bars, files, leads, design=design)
+        md = fe.report(res, stamp)
+        base = f"knowledge-base/research/patterns/vault-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(base + ".md", md, "Vault run")
+        files.write(base + ".json", _json.dumps(res, indent=1), "Vault run")
+        print(md)
+        return 0
     syms = a.symbols.split(",") if a.symbols else sorted({s for g in GROUPS.values() for s in g})
     if a.action in ("scalp", "minute") and not a.symbols:
         syms = ["SPY", "QQQ", "IWM"]
@@ -506,7 +528,8 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault"])
+    rs_.add_argument("--design", help="vault: the ladder results json the leads passed on, to compare against")
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
     rs_.add_argument("--root", default=str(REPO))

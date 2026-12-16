@@ -1,0 +1,10 @@
+{"at": "2026-12-16T18:32:53+00:00", "candidate": "Q60f_5|SPY", "status": "started"}
+{"at": "2026-12-16T18:32:53+00:00", "candidate": "Q60f_5|QQQ", "status": "started"}
+{"at": "2026-12-16T18:32:53+00:00", "candidate": "Q60f_5|IWM", "status": "started"}
+{"at": "2026-12-16T18:32:53+00:00", "candidate": "Q60f_5|GLD", "status": "started"}
+{"at": "2026-12-16T18:32:53+00:00", "candidate": "Q60f_5|UNG", "status": "started"}
+{"at": "2026-12-16T18:32:54+00:00", "beat_random": 1.0, "candidate": "Q60f_5|SPY", "net_bps_total": 1110.6, "passed": true, "status": "result", "trades": 107}
+{"at": "2026-12-16T18:32:54+00:00", "beat_random": 1.0, "candidate": "Q60f_5|QQQ", "net_bps_total": 2191.5, "passed": true, "status": "result", "trades": 168}
+{"at": "2026-12-16T18:32:54+00:00", "beat_random": 1.0, "candidate": "Q60f_5|IWM", "net_bps_total": 2942.5, "passed": true, "status": "result", "trades": 178}
+{"at": "2026-12-16T18:32:54+00:00", "beat_random": 1.0, "candidate": "Q60f_5|GLD", "net_bps_total": 1569.6, "passed": true, "status": "result", "trades": 185}
+{"at": "2026-12-16T18:32:54+00:00", "beat_random": 1.0, "candidate": "Q60f_5|UNG", "net_bps_total": 104.6, "passed": true, "status": "result", "trades": 90}

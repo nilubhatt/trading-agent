@@ -75,3 +75,21 @@ def test_equal_trades_give_no_t_value():
     x = 14.80000000000001
     assert _stats([x, 14.8])["t"] == 0.0
     assert abs(_stats([10.0, 12.0, 11.0])["t"]) > 5
+
+
+def test_full_form_exits_stay_inside_the_traded_range():
+    """Reviewers' find (Dec 16): a fill already past its own protective stop was booked at the stop,
+    a price the bar never traded (a sure win on random walks). Every entry and exit price must be one
+    the market could have given, within a cent or two of the bar's range."""
+    days = _days(n=400, seed=21)[25:]
+    seen = 0
+    for h in hy.BROOKS_MORE:
+        if not h.id.startswith(("Q60f", "Q60r", "Q61f", "Q53f", "Q65f", "Q50f", "Q90f", "Q20f")):
+            continue
+        for d in days:
+            for side, a, x, entry, px in h.fn(d) or []:
+                seen += 1
+                assert d.l[a] - 0.02 <= entry <= d.h[a] + 0.02, (h.id, d.day)
+                if x < EXIT_SLOT:
+                    assert d.l[x] - 0.02 <= px <= d.h[x] + 0.02, (h.id, d.day, side, entry, px)
+    assert seen > 50
