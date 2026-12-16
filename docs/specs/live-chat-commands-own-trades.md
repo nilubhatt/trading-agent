@@ -2,7 +2,7 @@
 
 Status: **DRAFT for Nil's sign-off. Nothing here is built or deployed.**
 Written: 2026-12-16. Branch: `spec/live-chat-commands`.
-Asked for by Nil (trading-build channel, Dec 16 15:42-15:45Z).
+Asked for by Nil (trading-build channel, Dec 16 15:42-17:29Z).
 
 ## 1. What Nil asked for
 
@@ -21,6 +21,13 @@ Asked for by Nil (trading-build channel, Dec 16 15:42-15:45Z).
    whatever model and API keys I pick... different models available for me to configure for
    different agents.. the on-demand agent can even be haiku or sonnet or gpt 5.. for different roles
    I should be able to override the default".
+7. **Firefly AI as a provider** (Dec 16 17:29Z, his words): "I want to try out Firefly AI that we
+   are using in Cipher. They can give me different models."
+8. **A web research agent** (same message): "there should be a web search agent that the analysts
+   can call for doing quick research or live research on the web, on anything they need before
+   making a decision", using **Parallel** as the search tool.
+9. **All of this configured in the trading desk** (same message): "all of this configuration should
+   be available in my trading desk UI".
 
 His answers (Dec 16 15:45Z, his words): "Yes, keep my trades out of the agent track record.
 Holding overnight will be my decision. Risk-taking will be default unless I specify a different
@@ -265,7 +272,7 @@ decision log) use no model and are not in the list.
 **How it works**
 
 - One small adapter per provider behind the same call: role, prompt, answer schema in; JSON
-  answer out. First Anthropic and OpenAI; others (and later a local model you train, per your Dec 16
+  answer out. First Anthropic, OpenAI and **Firefly AI** (below); others (and later a local model you train, per your Dec 16
   goal) are one more adapter each.
 - Every answer is still checked by plain code against its role's schema, and for proposals against
   the facts table. A model that returns a bad answer is retried once on the default model, then the
@@ -290,6 +297,70 @@ Haiku 5.5 $0.10 / $0.50, from Anthropic's price table); other providers set thei
 A cheaper model for the critic or the SMEs weakens a check, so the desk marks those two as
 "keep strong" without stopping you.
 
+**Firefly AI** (asked for Dec 16 17:29Z). Nil says Cipher uses it and it offers several models.
+Before building its adapter I need from Nil its API docs or base address and how a key is issued.
+If it speaks the OpenAI chat format (many model gateways do), it is the OpenAI adapter pointed at
+another base address, with its own key at `/trading-app/llm/firefly-key`. Its model list fills the
+Models page dropdown. Worth checking on Nil's side: if the account is Cipher's, whether personal
+use and sending trading data through it are allowed.
+
+### 4.9 Web research agent (Parallel)
+
+**What it is.** A `web_research` role that the other model roles can call as a tool: "find X and
+give me the sources". It searches with **Parallel** (parallel.ai), reads the top pages, and returns
+a short answer with every claim tied to a source address and the time it was read.
+
+**Who can call it**: the live chat (4.2), trade reads and overnight reads (4.4, 4.5), the nightly
+analyst and learning expert, and the knowledge SMEs. **Not** the live loop: the Tick, planner, risk
+gate and execution never call it, and nothing it returns becomes an order, a signal or a setting.
+What it finds can only inform an answer you read, or a proposal that still goes through the
+validator, the Discipline agent and your signature.
+
+**How it works**
+
+- Parallel Search API for quick lookups; Parallel Extract to read a page in full when a result needs
+  it. Parallel's deep-research Task API only when you ask for it in the chat ("dig into...").
+- Each call is logged in `data/research/<day>.jsonl` (who asked, query, sources, cost), and the
+  answer shows its sources in the chat and the report.
+- Web pages are treated as data, never as instructions: the research agent has no tools besides
+  search and extract, and its answer comes back as quoted text to the role that asked.
+- **History rule kept**: web search returns today's internet, not what was knowable on a past date,
+  so its results never feed backtests or the validator (no look-ahead). It is for today's decisions
+  and explanations only.
+- The search tool is a setting like the models (`control/models.json` → `"search": {"provider":
+  "parallel", "mode": "fast"}`), so another search provider can be swapped in later as one adapter.
+- Key at `/trading-app/search/parallel-key`, added by you.
+
+**Prices** (Parallel's pricing pages, read Dec 16; per 1,000 calls, USD):
+
+| Parallel product | Price | Use here |
+|---|---|---|
+| Search, `fast` / `turbo` (10 results) | $1 | quick lookups in chat |
+| Search, `basic` / `advanced` (10 results) | $5 | default for analyst reads |
+| Extra results or page excerpts | $1 | when needed |
+| Extract (read a full page) | $1 per 1,000 pages | when a result needs reading |
+| Task API (deep research) | $5 (lite), $10 (base), $25 (core), $100 (pro), up to $2,400 | only when you ask |
+
+Their Build plan gives $5 of free use a month with a card on file, plus signup credits. At, say,
+100 searches and 50 page reads a day, that is about $0.20-0.60 a day before the free amount. A daily
+cap (suggested $2/day) stops searches at the limit; the chat says so and still answers from the
+decision log.
+
+### 4.10 Settings in the trading desk
+
+A **Settings** tab on the desk holds all of this, in one place:
+
+- **Models**: default provider and model, and the override per role (4.8), with each role's spend
+  today and a "test" button that makes one tiny call.
+- **Providers**: Anthropic, OpenAI, Firefly AI, Parallel, each with key status: *set*, *missing* or
+  *last test failed*, and the SSM path to add it at. The desk never shows, accepts or stores a key
+  value; you add keys in AWS yourself.
+- **Web research**: on or off, search mode, which roles may call it, daily cap.
+- **Spend caps**: live-session model cap (4.7) and web research cap.
+
+Every change is written by the desk to `control/models.json` (and a caps file), logged as a manual
+override with who and when, and takes effect on the next call. No AI agent can write these files.
+
 ## 5. Decisions for Nil
 
 1. **Same account or a second paper account for your trades?**
@@ -312,7 +383,14 @@ A cheaper model for the critic or the SMEs weakens a check, so the desk marks th
    on Haiku 5.5 (about a cent a report); `desk_chat` and `overnight_read` on Sonnet 5.5 (roughly
    $0.03-0.10 a message); critic and senior expert stay on Opus 5.5; $5/day cap on live-session
    chat. You can change any of these later on the Models page. OK, or different picks?
-6. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
+6. **Parallel for web research.** It is a paid source, so your yes first. Options: sign up on
+   their Build plan (card on file, $5 free use a month) with Search `fast` for the chat and
+   `advanced` for analyst reads, Extract when needed, deep research only when you ask, and a $2/day
+   cap (my suggestion); or Search only, no Extract or deep research; or wait. You'd sign up and add
+   the key yourself.
+7. **Firefly AI.** Its API docs or base address and how the key is issued, so I can spec the
+   adapter exactly.
+8. **Build order**: (a) analyst chat, (b) commands, (c) your trades with tickets and the separate
    record, (d) overnight. Each paper-tested and shown to you before the next. The report on demand
    needs no model and no new risk, so it can come first if you like.
 
@@ -324,7 +402,9 @@ A cheaper model for the critic or the SMEs weakens a check, so the desk marks th
 | B. Commands | `control/commands/`, sit-out, tighten, flatten-all, time limit, override kinds | gate refuses a loosening; sit-out blocks only agent entries in that ETF; replay without overrides |
 | C. Your trades | per-trade risk, ticket from chat, `manual` excluded from facts/validator/Discipline, "Your trades" report section | facts.json has no manual trades; reconciler still matches every fill; risk sizing at $50/$100/$150 |
 | R. Report now | request file, intraday report builder, desk button, GitHub Actions trigger, 5-min limit | report matches the decision log; one send per 5 min; works pre-market, intraday, after close |
-| M. Models | `control/models.json`, provider adapters (Anthropic, OpenAI), per-role keys, Models page, cost per role | role override used; bad answer falls back to default; no role gains a write or order path |
+| M. Models | `control/models.json`, provider adapters (Anthropic, OpenAI, Firefly AI), per-role keys, Models page, cost per role | role override used; bad answer falls back to default; no role gains a write or order path |
+| W. Web research | `web_research` role, Parallel search and extract adapters, research log, daily cap, sources in answers | live loop has no path to it; cap stops calls; answers carry sources; no use in backtests |
+| S. Settings | desk Settings tab over models, providers, key status, research, caps; override log | key values never returned; change logged; AI roles cannot write the files |
 | D. Overnight | (only with Decision 3) GTC stop for held trades, 15:30 / 08:00 reads, no-answer = close | agent trades still flat at 15:55; unanswered card closes; gap-risk sizing |
 
 Each phase: branch, tests, your yes, deploy from GitHub Actions after the close, sip kept.
