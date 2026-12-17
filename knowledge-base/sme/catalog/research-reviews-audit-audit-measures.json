@@ -1,0 +1,261 @@
+{
+ "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+ "hash": "8ab716cac1fcdd5c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:50:06+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not describe the Q60f_5 signal, entry, stop or target rules, nor why stops end up on the profit side (likely a fill-modeling artifact, but this is not stated). The meaning of GLD's 0.05 tick factor is not explained. XLK, XLF and XLE are not covered. The 1-min vs 5-min check is shown only for SPY, QQQ and IWM. Only design years 2016-2024 are covered, with no out-of-sample period.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Q60f_5 base (lab rules) reproduction, 2016-2024",
+   "timeframe": "5-minute",
+   "context": "Design years 2016-2024. Lab results reproduced exactly. Base net bps a trade: SPY 6.54 (350 trades), QQQ 8.82 (532), IWM 10.5 (646), GLD 4.56 (743), UNG 19.52 (578).",
+   "entry": "Signal rules not given in source",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "",
+   "quote": "| SPY | 350, 6.54 | 350, 6.54 (match) | base (lab rules) | 350 | 6.54 | 0.614 | 6.07 |",
+   "id": "research-reviews-audit-audit-measures-01",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Whole edge comes from trades whose stop is on the profit side of entry",
+   "timeframe": "5-minute",
+   "context": "Profit-side-stop trades make up 42.7-49.5% of trades but 109.8-141.5% of all net bps, with win rates 0.82-0.95. The other trades lose: SPY -1.51, QQQ -1.51, IWM -3.33, GLD -3.75, UNG -5.76 bps a trade.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trust results that rely on stops placed on the profit side of the entry",
+   "quote": "SPY: STOP ON THE PROFIT SIDE OF THE ENTRY: 165 trades (47.1%), 15.57 bps a trade, win 0.952, 112.2% of all net bps; the other trades -1.51 bps a trade.",
+   "id": "research-reviews-audit-audit-measures-02",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "FIX (skip profit-side-stop trades) turns every ETF negative",
+   "timeframe": "5-minute",
+   "context": "Net bps a trade after FIX: SPY -1.51 (t -1.49), QQQ -1.51, IWM -3.33, GLD -3.75 (t -7.72), UNG -5.76.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "FIX: skip trades whose stop is on the profit side | 185 | -1.51 | 0.314 | -1.49 |",
+   "id": "research-reviews-audit-audit-measures-03",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "FIX plus harsher fills is worse still",
+   "timeframe": "5-minute",
+   "context": "FIX + real ticks + lab stop slippage + capped target: SPY -3.84, QQQ -4.85, IWM -7.05, GLD -2.89, UNG -14.65 bps a trade.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "FIX + real ticks + lab stop slippage + capped target | 305 | -4.85 | 0.266 | -5.25 |",
+   "id": "research-reviews-audit-audit-measures-04",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exits that stop out on the entry bar carry the net",
+   "timeframe": "5-minute",
+   "context": "stop_entry_bar exits are about 70-74% of trades and 82-100% of net. stop_later exits are -14% to -22% of net. Target exits are 10-11.5% of trades.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY: exits stop_entry_bar 73.4% (90.0% of net); stop_later 9.7% (-17.1% of net)",
+   "id": "research-reviews-audit-audit-measures-05",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Base net rises with volatility at the signal (20-bar avg range)",
+   "timeframe": "5-minute",
+   "context": "Low/mid/high 20-bar average range terciles under base rules, which include the profit-side-stop artifact. SPY 0.8/4.91/13.79. QQQ 0.76/5.64/19.98. GLD -0.77/3.32/11.08.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Low-volatility signals were near zero or negative net",
+   "quote": "By volatility at the signal (20-bar average range in bps): low 6.18 bps -> net 0.8; mid 9.91 bps -> net 4.91; high 19.36 bps -> net 13.79",
+   "id": "research-reviews-audit-audit-measures-06",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sensitivity to entry slippage and wider spread (before FIX)",
+   "timeframe": "5-minute",
+   "context": "+3 cents on entry: SPY 6.54->5.99. Lab stop slippage: GLD 4.56->1.84, UNG 19.52->10.44. Double spread: GLD 1.98.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "GLD was most cost-sensitive",
+   "quote": "double spread | 743 | 1.98 | 0.445 | 3.13 |",
+   "id": "research-reviews-audit-audit-measures-07",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined harsh fills still positive before FIX",
+   "timeframe": "5-minute",
+   "context": "Real ticks + lab stop slippage + capped target, before FIX: SPY 4.37, QQQ 6.01, IWM 7.11, GLD 5.6, UNG 11.11 bps.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "real ticks + lab stop slippage + capped target | 350 | 4.37 | 0.491 | 4.07 |",
+   "id": "research-reviews-audit-audit-measures-08",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fixed-cent friction in bps grows as price falls",
+   "timeframe": "daily/yearly",
+   "context": "SPY friction was 1.66 bps at $179 (2016) and 0.56 bps at $528 (2024). UNG friction was 19.2 bps at $15.18 (2024).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Low-priced instruments (UNG 2023-24) carry high cent friction",
+   "quote": "| UNG | 2024 | 58 | 15.18 | 19.2 | 37.42 | 23.25 | 16.85 |",
+   "id": "research-reviews-audit-audit-measures-09",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Effective tick factor: GLD about 0.05 all years, UNG 2024 shifts",
+   "timeframe": "data",
+   "context": "SPY, QQQ and IWM are 1.0 in all years. GLD is about 0.05 every year. UNG 2024 is 0.05 (range 0.04-1.0), linked to a reverse split adjustment. With real ticks, GLD base net became 8.71.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A factor of 4 means the data's prices are 4x the traded prices (a 1-for-4 reverse split adjusted back): the lab's $0.01 ticks and $0.005 half-spread are then a quarter of the real ones.",
+   "id": "research-reviews-audit-audit-measures-10",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75-of-78-bars session filter has little effect",
+   "timeframe": "5-minute",
+   "context": "0-3 sessions a year are dropped (<75 bars), with 0-2 trades affected. UNG has many 75-77-bar sessions (up to 27 in 2018).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| UNG | 2018 | 251 | 221 | 27 | 3 | 0 | 0 | 0 |",
+   "id": "research-reviews-audit-audit-measures-11",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "IWM 5-min and 1-min files differ in price scale",
+   "timeframe": "5-minute vs 1-minute",
+   "context": "5m/1m price scale is about 1.004, 100% of closes mismatch by more than 2 bp. A raw 1-min replay dropped 309 trades (net 4.94). Rescaled replay gives 635 trades, net 11.09.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Check price scale before mixing 1-min and 5-min data",
+   "quote": "lab_replay: 337 trades, net 4.94 bps a trade (same trades on 5-min: 11.84), win 0.552, dropped {'no_entry_in_minutes': 309}",
+   "id": "research-reviews-audit-audit-measures-12",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "1-min replay confirms: without profit-side stops near zero or negative",
+   "timeframe": "1-minute",
+   "context": "SPY 1-min replay: 6.95 bps overall but -0.73 without profit-side stops (185 trades). QQQ -0.96. IWM rescaled -1.73.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "without profit-side stops {'n': 185, 'net_per_trade': -0.73}",
+   "id": "research-reviews-audit-audit-measures-13",
+   "source": "knowledge-base/research/reviews/audit/audit-measures.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

@@ -457,10 +457,10 @@
    "at": "2026-12-16T23:45:45+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
-   "hash": "d6bcc9d0aba1ab7a",
-   "items": 20,
+   "hash": "fb1707673a413bd6",
+   "items": 26,
    "dropped": 0,
-   "at": "2026-12-16T23:46:22+00:00"
+   "at": "2026-12-17T01:43:14+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
    "hash": "2ee0e9c0f68f5fd8",
@@ -1619,6 +1619,186 @@
    "items": 10,
    "dropped": 0,
    "at": "2026-12-17T01:29:25+00:00"
+  },
+  "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md": {
+   "hash": "78bc70eb820ac24c",
+   "items": 11,
+   "dropped": 1,
+   "at": "2026-12-17T01:29:41+00:00"
+  },
+  "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md": {
+   "hash": "2f04230157d8f116",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:29:57+00:00"
+  },
+  "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md": {
+   "hash": "9690b409efd39ca5",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T01:30:09+00:00"
+  },
+  "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md": {
+   "hash": "b3dd555db06cd165",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T01:30:25+00:00"
+  },
+  "knowledge-base/research/patterns/leads-round5-2026-12-14.md": {
+   "hash": "ebe05a169ef925f7",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T01:30:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/18F.md": {
+   "hash": "838e4378aa09fd16",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-17T01:41:19+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/21A.md": {
+   "hash": "b4adbd34c8bcd9ca",
+   "items": 21,
+   "dropped": 0,
+   "at": "2026-12-17T01:41:56+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/21B.md": {
+   "hash": "4a897e3444fab0a2",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-17T01:42:16+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/21C.md": {
+   "hash": "e413eac846a1851e",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:42:32+00:00"
+  },
+  "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md": {
+   "hash": "9d348c5be9e3935a",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:43:28+00:00"
+  },
+  "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md": {
+   "hash": "9ef80e8b77529b65",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T01:43:38+00:00"
+  },
+  "knowledge-base/research/patterns/scalp-facts-2026-12-14.md": {
+   "hash": "d529599c0e7c5b79",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T01:44:08+00:00"
+  },
+  "knowledge-base/research/patterns/scalp-facts-2026-12-16.md": {
+   "hash": "cbe7d1c53dfa954c",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-17T01:44:41+00:00"
+  },
+  "knowledge-base/research/patterns/scan-2026-12-14.md": {
+   "hash": "f984217daa62aa41",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-17T01:45:05+00:00"
+  },
+  "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md": {
+   "hash": "d329e7a1486d63d4",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:45:32+00:00"
+  },
+  "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md": {
+   "hash": "a243a846abbd0dc2",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:45:57+00:00"
+  },
+  "knowledge-base/research/patterns/scan-Q-2026-12-14.md": {
+   "hash": "4a339c3b06519dc2",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T01:46:22+00:00"
+  },
+  "knowledge-base/research/patterns/scan-Q3-2026-12-14.md": {
+   "hash": "3f98c9ecb0fe1581",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T01:46:42+00:00"
+  },
+  "knowledge-base/research/patterns/scan-brooks-2026-12-14.md": {
+   "hash": "5a91f48fd2d92108",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:47:11+00:00"
+  },
+  "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md": {
+   "hash": "49102ab11421f2ef",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T01:47:26+00:00"
+  },
+  "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md": {
+   "hash": "d4828be1c2b2d339",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:47:53+00:00"
+  },
+  "knowledge-base/research/patterns/scan-round5-2026-12-14.md": {
+   "hash": "d5feae8b1fa3ebbb",
+   "items": 7,
+   "dropped": 1,
+   "at": "2026-12-17T01:48:11+00:00"
+  },
+  "knowledge-base/research/patterns/scan-scalp-2026-12-14.md": {
+   "hash": "2af12e0cda813ad2",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:48:29+00:00"
+  },
+  "knowledge-base/research/patterns/scan-scalp-2026-12-16.md": {
+   "hash": "f82fa1b31f69edf5",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T01:48:50+00:00"
+  },
+  "knowledge-base/research/patterns/vault-climax-range-2026-12-16.md": {
+   "hash": "79bc0466832963f1",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T01:48:57+00:00"
+  },
+  "knowledge-base/research/patterns/vault-plan-climax-range.md": {
+   "hash": "a78b58706f153e5d",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T01:49:06+00:00"
+  },
+  "knowledge-base/research/reviews/audit-report-2026-12-16.md": {
+   "hash": "74c114503d3f533f",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-17T01:49:28+00:00"
+  },
+  "knowledge-base/research/reviews/audit/audit-measures.md": {
+   "hash": "8ab716cac1fcdd5c",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:50:06+00:00"
+  },
+  "knowledge-base/research/reviews/climax-range-review-2026-12-16.md": {
+   "hash": "5cf21010103e619c",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T01:50:22+00:00"
+  },
+  "knowledge-base/research/reviews/climax-range-spec.md": {
+   "hash": "c507a8fcf7fe75b9",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T01:50:37+00:00"
   }
  },
  "senior": {}

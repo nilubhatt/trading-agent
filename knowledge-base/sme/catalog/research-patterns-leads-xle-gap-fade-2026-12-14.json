@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+ "hash": "9d348c5be9e3935a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:43:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stop or exit rule given beyond average hold times; unclear whether exit is at close. Name says 'fade' but description says 'gap's way' (continuation) - direction ambiguous. ATR period and gap measurement not defined. Big-news session definition not given. $ a year assumes $100k position per trade, not $100 risk sizing. All four variants failed deflated Sharpe and PBO.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Validation thresholds for leads",
+   "timeframe": "2016-2024 design years",
+   "context": "Stage-1 lead full checks; 2025-2026 vault not read",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2.",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "XLE large-gap continuation (C04l, 60-min entry) - FAILED",
+   "timeframe": "intraday, first 60-min bar then hold ~325 min",
+   "context": "Gap of 0.5 ATR or more; trade in gap's direction",
+   "entry": "After the first 60-min bar closes, in the gap's direction",
+   "stop": "Not specified",
+   "exit": "Not specified; average hold 325 min",
+   "avoid": "Big-news sessions (184 excluded; they lost -4738.8 bps over 78 trades)",
+   "quote": "Large gap (0.5 ATR or more): gap's way, entered after the first 60-min bar. Average hold 325 min.",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "C04l_60 XLE test result",
+   "timeframe": "2016-2024",
+   "context": "365 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| C04l_60~ord|XLE|fade | 365 | 13.34 | $5,412 | 7/9 | 100% | 0.162 | 0.564 | no |",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "XLE large-gap continuation (C04l, 15-min entry) - FAILED",
+   "timeframe": "intraday, first 15-min bar then hold ~370 min",
+   "context": "Gap of 0.5 ATR or more; trade in gap's direction",
+   "entry": "After the first 15-min bar, in the gap's direction",
+   "stop": "Not specified",
+   "exit": "Not specified; average hold 370 min",
+   "avoid": "Big-news sessions (78 trades lost -5737.5 bps)",
+   "quote": "Large gap (0.5 ATR or more): gap's way, entered after the first 15-min bar. Average hold 370 min.",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "C04l_15 XLE test result",
+   "timeframe": "2016-2024",
+   "context": "365 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| C04l_15~ord|XLE|fade | 365 | 12.02 | $4,875 | 7/9 | 100% | 0.067 | 0.564 | no |",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No-macro variants also failed",
+   "timeframe": "2016-2024",
+   "context": "Macro days removed; 355 trades; best 14.92 bps/trade, 8/9 years up, still failed deflated Sharpe and PBO",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| C04l_60-nomacro~ord|XLE|fade | 355 | 14.92 | $5,884 | 8/9 | 100% | 0.246 | 0.484 | no |",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Gap-way XLE loses heavily on big-news/crash days",
+   "timeframe": "intraday",
+   "context": "Covid crash March 2020, 2018-12-26, large SPY opening gaps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Big-news sessions, SPY gap opens of -1.5% to -2.4%",
+   "quote": "Big-news sessions left out (184), shown apart: 78 trades, -4738.8 bps in total. Worst: 2020-03-18 -756.6 bps (Covid crash and lockdowns)",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Large year-to-year variance",
+   "timeframe": "yearly",
+   "context": "2019 and 2021 losing years; 2022 dominates",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "2019 -1020.1, 2020 520.0, 2021 -106.4, 2022 2341.0",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Path for a passing lead",
+   "timeframe": "",
+   "context": "Nil, Dec 14",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No real-money talk before 50+ shadow/paper trades",
+   "quote": "one run on the locked 2025-2026 years; then 3 independent reviewers who don't see each other's work until all are done",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Paper at least 50 trades before real money",
+   "timeframe": "",
+   "context": "After reviewers",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-xle-gap-fade-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/leads-xle-gap-fade-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

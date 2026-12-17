@@ -1,0 +1,305 @@
+{
+ "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+ "hash": "74c114503d3f533f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:49:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is an audit, not a strategy description; full Q60 entry/target logic (2×R20, 40% body, 2/3 close parameters) is only mentioned, not explained. No real-data results reported; all quantitative bug impacts are synthetic. XLE/XLF/XLK dropped with no numbers given. Target placement not specified.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Climax-range fade: stop on wrong side of entry booked as profit",
+   "timeframe": "5-minute and 1-minute",
+   "context": "q60 puts protective stop at pair end ±1c; bull signal bar only needs its low within 0.25×R20 of pair low, so whole bar can sit below pair low",
+   "entry": "Buy stop at signal high +1c can end up below the protective sell stop at pair low −1c",
+   "stop": "",
+   "exit": "Engine books exit at stop −1c (above entry) in entry bar; a real broker would treat it as a market sell = scratch minus costs",
+   "avoid": "Skip trades whose stop is not beyond the entry, or score them as immediate scratch",
+   "quote": "Every such trade is a win of (stop − entry) with no price ever needing to\n  get there. A real broker would treat a sell stop above the market as a market sell: a scratch minus\n  costs.",
+   "id": "research-reviews-audit-report-2026-12-16-01",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Synthetic random-walk test shows fake edge from finding 1",
+   "timeframe": "5-minute",
+   "context": "Pure random walk, no edge by construction, run through lab engine",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The lab's unmodified engine shows +47 / +23 / +17 / +14 / +17 bps a trade for SPY / QQQ / IWM / GLD / UNG.",
+   "id": "research-reviews-audit-report-2026-12-16-02",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit-side-stop trades carry all the net",
+   "timeframe": "5-minute",
+   "context": "Synthetic data",
+   "entry": "",
+   "stop": "",
+   "exit": "Without them, residual is −7 to +7 bps (noise)",
+   "avoid": "",
+   "quote": "38-52% of trades have the stop on the profit side. They win 67-100% of the time and carry 82-124% of\n    all net bps.",
+   "id": "research-reviews-audit-report-2026-12-16-03",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scan form of Q60 has no edge",
+   "timeframe": "5-minute",
+   "context": "Same signal, enter at next open, hold",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The scan form Q60s (same signal, enter at the next open, hold) has no edge: t = −0.3 to 1.1.",
+   "id": "research-reviews-audit-report-2026-12-16-04",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG reverse split understates cent costs in adjusted data",
+   "timeframe": "any",
+   "context": "Split-adjusted pre-split prices make fixed $0.01 tick/slippage/spread a fraction of a real cent",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Backtests of UNG on adjusted prices with fixed-cent costs",
+   "quote": "At a real $8, the true 1-cent spread is about 12.5 bps a round trip,\n  against about 3 bps charged, and every cent of slippage is understated the same way.",
+   "id": "research-reviews-audit-report-2026-12-16-05",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Lab stop slippage cost model per ETF",
+   "timeframe": "any",
+   "context": "Q60 entries are stop orders but only half-spread was charged",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "`universe.py:45-52` has `stop_slippage_bps`: UNG 5,\n  IWM/GLD 1.5, SPY/QQQ 1. Q60 charges only the half-spread, although its entries are stop orders.",
+   "id": "research-reviews-audit-report-2026-12-16-06",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "UNG",
+    "IWM",
+    "GLD",
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "UNG design vs vault result",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "UNG made 19.5 bps a trade in design years and 1.2 in the vault, where prices\n  are close to the real ones.",
+   "id": "research-reviews-audit-report-2026-12-16-07",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overfitting gates loosened after failure",
+   "timeframe": "any",
+   "context": "Lead failed PBO 0.36-0.96 on own forms; wide PBO added later gave 0.049 for all leads; free parameters never varied",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Neither PBO ever varies the free numbers: 2×R20, 0.25×R20, bars +2..+24, 40% body, 2/3 close,\n    adjacent bars, first pair only.",
+   "id": "research-reviews-audit-report-2026-12-16-08",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Random-entry benchmark is weak",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "random direction and random time give a mean of about −cost, so beating 95%\n  of runs is close to just \"made money\".",
+   "id": "research-reviews-audit-report-2026-12-16-09",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "IWM failed 1-minute check",
+   "timeframe": "1-minute",
+   "context": "Possible 5m/1m price-scale mismatch from dividend re-adjustment",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "IWM lost 309 of 646 trades in the minute replay",
+   "id": "research-reviews-audit-report-2026-12-16-10",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Adjusted history changes with each dividend",
+   "timeframe": "any",
+   "context": "Files downloaded on different days have different price bases",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "That is false for\n  `adjustment=\"all\"`, because each new dividend rescales all history.",
+   "id": "research-reviews-audit-report-2026-12-16-11",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Target fill optimism",
+   "timeframe": "5-minute",
+   "context": "Target not checked in entry bar; exit at max(target, next open)",
+   "entry": "",
+   "stop": "",
+   "exit": "A resting limit would fill at target",
+   "avoid": "",
+   "quote": "When the entry bar runs through the target, a resting limit order would\n  fill at the target, but the backtest takes the better next open.",
+   "id": "research-reviews-audit-report-2026-12-16-12",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spreads widen on climax bars",
+   "timeframe": "5-minute",
+   "context": "No latency, queue or spread widening modeled",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "There is no latency, queue or spread widening, although climax bars are exactly when IWM and UNG spreads\n  widen. GLD's $0.02 half-spread is generous.",
+   "id": "research-reviews-audit-report-2026-12-16-13",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "IWM",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Future-dependent day filter",
+   "timeframe": "5-minute",
+   "context": "75-of-78-bars filter uses bars after the trade; mostly removes half-days and gaps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 75-of-78-bars day filter",
+   "id": "research-reviews-audit-report-2026-12-16-14",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Clean vault cannot catch engine bugs",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "But the vault tests overfitting, not the engine.",
+   "id": "research-reviews-audit-report-2026-12-16-15",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fixed-cent friction falls as price rises",
+   "timeframe": "any",
+   "context": "Prices roughly tripled since 2016",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY and GLD prices roughly tripled since 2016, so the rule's 3-4 fixed cents a round\n   trip cost fewer bps.",
+   "id": "research-reviews-audit-report-2026-12-16-16",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Do not promote climax-range fade before fix",
+   "timeframe": "any",
+   "context": "Fix changes the rule and needs a fresh vault",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shadow/paper trading this lead until FIX rows are seen",
+   "quote": "Do not move this lead to shadow or paper until `run.py`'s FIX rows are seen.",
+   "id": "research-reviews-audit-report-2026-12-16-17",
+   "source": "knowledge-base/research/reviews/audit-report-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  }
+ ]
+}

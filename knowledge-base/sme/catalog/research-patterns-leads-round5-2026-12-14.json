@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+ "hash": "ebe05a169ef925f7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:30:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stops or position sizing given for any lead; 'tight channel' and 'growing bars' not defined precisely; 'late' for climax bar not defined (time of day unspecified); fade direction of IWM lead label vs description ambiguous; no lead passed.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Q61s_5 UNG late climax fade - failed full checks",
+   "timeframe": "5-min",
+   "context": "Late climax bar = biggest bar in a 30-bar run; design years 2016-2024",
+   "entry": "Fade the climax bar at its close",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55; avg hold 285 min",
+   "avoid": "Not passed: failed deflated Sharpe (0.094 vs 0.95 needed)",
+   "quote": "Q61s_5|UNG|fade | 1312 | 10.45 | $15,236 | 8/9 | 100% | 0.094 | 0.183 | no",
+   "id": "research-patterns-leads-round5-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q61s_5 UNG yearly results",
+   "timeframe": "5-min",
+   "context": "8/9 years up; only 2017 negative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "By year (bps): 2016 3076.9, 2017 -620.2, 2018 978.5, 2019 1143.3, 2020 2603.9, 2021 1359.8, 2022 1858.4, 2023 1350.0, 2024 1961.8. Failed: deflated_sharpe.",
+   "id": "research-patterns-leads-round5-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q61s_5~ord UNG fade, big-news sessions excluded",
+   "timeframe": "5-min",
+   "context": "180 big-news sessions excluded; 1200 trades, 10.55 bps/trade, $14,062/yr, PBO 0.168",
+   "entry": "Fade late climax bar at its close",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55; avg hold 284 min",
+   "avoid": "Failed deflated Sharpe (0.088)",
+   "quote": "Q61s_5~ord|UNG|fade | 1200 | 10.55 | $14,062 | 8/9 | 100% | 0.088 | 0.168 | no",
+   "id": "research-patterns-leads-round5-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG climax fade on big-news days",
+   "timeframe": "5-min",
+   "context": "Big-news sessions: 112 trades, +1057.1 bps total but worst days up to -775.9 bps (Covid, large SPY gaps of ~1.5%+, prior range 4.8x normal)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Big-news sessions such as SPY gap opens of +/-1.5% or more",
+   "quote": "Worst: 2020-04-16 -775.9 bps (Covid crash and lockdowns); 2020-09-04 -505.3 bps (SPY's prior session range was 4.8x normal); 2020-11-05 -453.2 bps (SPY opened +1.7% from its prior close)",
+   "id": "research-patterns-leads-round5-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q65s_5 IWM tight channel breakout-with-3-bars - failed",
+   "timeframe": "5-min",
+   "context": "Tight channel followed by 3 growing bars in the opposite direction; 185 trades, 15.95 bps/trade, 6/9 years up",
+   "entry": "Enter in direction of the 3 growing bars at the third bar's close",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55; avg hold 223 min",
+   "avoid": "Not passed: failed walk-forward and deflated Sharpe (0.185)",
+   "quote": "Tight channel then 3 growing bars the other way: that way at the third close; hold to 15:55; 5-min bars. Average hold 223 min.",
+   "id": "research-patterns-leads-round5-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q65s_5~ord IWM, big-news excluded - failed",
+   "timeframe": "5-min",
+   "context": "173 trades, 13.63 bps/trade, $2,619/yr; losing years 2017, 2019, 2023",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed walk_forward, deflated_sharpe, pbo (0.255)",
+   "quote": "Q65s_5~ord|IWM|fade | 173 | 13.63 | $2,619 | 6/9 | 100% | 0.132 | 0.255 | no",
+   "id": "research-patterns-leads-round5-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass thresholds for leads",
+   "timeframe": "any",
+   "context": "Design years 2016-2024; $/yr assumes $100k position per trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reject leads failing any threshold",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2.",
+   "id": "research-patterns-leads-round5-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Process after a lead passes",
+   "timeframe": "any",
+   "context": "Nil, Dec 14",
+   "entry": "One run on locked 2025-2026, then 3 independent reviewers, then shadow/paper at least 50 trades",
+   "stop": "",
+   "exit": "",
+   "avoid": "No real-money talk before paper results compared with ranges",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-round5-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/leads-round5-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

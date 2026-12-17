@@ -1,0 +1,180 @@
+{
+ "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+ "hash": "2af12e0cda813ad2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:48:29+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The strongest-25 table only shows IWM/QQQ/SPY; results for XLK, XLF, XLE, UNG, GLD and for S2 (EMA20 pullback) and S6 (30-min range breakout) are not shown individually. 'Good trend bar' and 'stretched 2 bar-ranges' are not precisely defined. The 'other min' row's timeframes are unspecified. Brooks f_ tests are mentioned but no results shown. Criteria for 'every rule' aren't listed. The 'Way' column reads 'follow' for all rows even for fade rules, unexplained.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scalp scan verdict: nothing passed",
+   "timeframe": "5-min and other minute bars",
+   "context": "189 tests on design years 2016-2024; 1669 tests counted for luck check",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not turn any of these scalp rules into a strategy on this evidence",
+   "quote": "**No test met every rule.** Nothing here is ready to become a strategy on this evidence.",
+   "id": "research-patterns-scan-scalp-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method for scalp scan",
+   "timeframe": "5-min",
+   "context": "Returns per trade in bps, entered at open of bar after signal, spread deducted",
+   "entry": "Open of the bar after the signal",
+   "stop": "",
+   "exit": "15:55 unless rule says otherwise",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-scalp-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Coin-toss 0.05% stop / +0.1% target baseline loses heavily",
+   "timeframe": "5-min",
+   "context": "Random entry every bar, 0.05% stop, +0.1% target, max 1 hour",
+   "entry": "Random direction every bar",
+   "stop": "0.05%",
+   "exit": "+0.1% full exit or 1 hour",
+   "avoid": "Net -86.7 bps/trade IWM, -69.2 QQQ, -51.9 SPY; 0/9 years positive",
+   "quote": "| S0_5 | IWM | follow | 2248 | -64.9 | -86.7 | -89.78 | 0.000 | -57.7 / -75.8 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spread/costs dominate 0.1% scalps",
+   "timeframe": "5-min",
+   "context": "Gross losses widened by ~10-24 bps per trade after spread in top results",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tight 0.05-0.1% stop/target scalps",
+   "quote": "| S0_5 | QQQ | follow | 2252 | -53.3 | -69.2 | -59.72 | 0.000 | -39.7 / -46.5 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Follow big 5-min bar (S4_5) fails",
+   "timeframe": "5-min",
+   "context": "5-min bar moved >0.1%, follow it",
+   "entry": "Follow direction of a >0.1% 5-min bar",
+   "stop": "0.05%",
+   "exit": "+0.1% or 1 hour",
+   "avoid": "Net -54.0 bps IWM, -39.2 QQQ; 0/9 years",
+   "quote": "| S4_5 | IWM | follow | 2247 | -42.1 | -54.0 | -54.94 | 0.000 | -34.7 / -45.7 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fade big 5-min bar (S5_5) fails",
+   "timeframe": "5-min",
+   "context": "5-min bar moved >0.1%, fade it",
+   "entry": "Fade a >0.1% 5-min bar",
+   "stop": "0.05%",
+   "exit": "+0.1% or 1 hour",
+   "avoid": "Net -50.6 bps IWM, -37.7 QQQ; 0/9 years",
+   "quote": "| S5_5 | IWM | follow | 2247 | -38.5 | -50.6 | -49.77 | 0.000 | -30.6 / -42.5 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Good trend bar with EMA20 trend (S1) fails as scalp",
+   "timeframe": "5-min",
+   "context": "Good trend bar in EMA20 trend direction",
+   "entry": "Go the trend bar's way",
+   "stop": "0.05% (also 0.1% tested)",
+   "exit": "+0.1% or 1 hour; half-off variant also lost",
+   "avoid": "Net -44.8 bps IWM, -33.5 QQQ, -24.5 SPY; 0/9 years",
+   "quote": "| S1_5 | SPY | follow | 2262 | -19.7 | -24.5 | -31.87 | 0.000 | -24.3 / -20.6 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "VWAP stretch fade (S3) fails as scalp",
+   "timeframe": "5-min",
+   "context": "Price stretched 2 bar-ranges from VWAP",
+   "entry": "Fade the stretch",
+   "stop": "0.05%",
+   "exit": "+0.1% or 1 hour",
+   "avoid": "Net -40.9 bps IWM; 0/9 years",
+   "quote": "| S3_5 | IWM | follow | 2240 | -29.9 | -40.9 | -36.61 | 0.000 | -24.1 / -28.3 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trailing and half-off exit variants also lose",
+   "timeframe": "5-min",
+   "context": "Half off at +0.1%, rest to breakeven then trail; or pure trail at stop distance",
+   "entry": "",
+   "stop": "0.05%-0.1%",
+   "exit": "Trail / half-off, flat by 15:55",
+   "avoid": "S0_5t IWM -75.0 bps, S0_5h IWM -69.4 bps net",
+   "quote": "| S0_5t | IWM | follow | 2248 | -51.4 | -75.0 | -47.65 | 0.000 | -33.0 / -34.8 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "IWM",
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Event tags available for future tests",
+   "timeframe": "daily",
+   "context": "Design-year counts: fomc 71, opex 106, quad_witching 36, eia_gas 385, month_end 107; cpi and jobs not fetched",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "- cpi: not fetched yet\n- jobs: not fetched yet",
+   "id": "research-patterns-scan-scalp-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

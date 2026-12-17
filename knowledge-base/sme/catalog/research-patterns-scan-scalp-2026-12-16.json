@@ -1,0 +1,199 @@
+{
+ "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+ "hash": "f82fa1b31f69edf5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:48:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only top 25 results shown; results for S2 (EMA20 pullback), S6, 0.2% stop variants, Brooks f_ tests, and other ETFs (XLK XLF XLE UNG GLD) are not reported. 'Good trend bar', EMA20 trend, and 'other min' timeframes are undefined. Candidate rules (thresholds for passing) not specified. Event tags listed but not used in any reported result; cpi/jobs not fetched.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scan verdict: no scalping rule passed",
+   "timeframe": "5-min and other minute bars",
+   "context": "Chart-only scan, 189 tests, design years 2016-2024; 3479 tests counted for luck check",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not turn any tested rule into a strategy on this evidence",
+   "quote": "**No test met every rule.** Nothing here is ready to become a strategy on this evidence.",
+   "id": "research-patterns-scan-scalp-2026-12-16-01",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method",
+   "timeframe": "5-min",
+   "context": "Returns per trade in bps, entry at open of bar after signal, spread deducted; data 2016-01-04 to 2024-12-31, 2025+ vault unread",
+   "entry": "Open of bar after signal",
+   "stop": "Per rule (0.05%/0.1%/0.2%)",
+   "exit": "Per rule, else 15:55",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-scalp-2026-12-16-02",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Coin-toss 0.1% scalp baseline loses heavily after spread",
+   "timeframe": "5-min",
+   "context": "Random direction every bar, 0.05% stop, +0.1% target or 1 hour max (S0_5); ~2250 trades each",
+   "entry": "Random every bar",
+   "stop": "0.05%",
+   "exit": "+0.1% whole position, max 1 hour",
+   "avoid": "Net -46.1 bps SPY, -60.7 QQQ, -64.4 IWM per trade; 0/9 years positive",
+   "quote": "| S0_5 | QQQ | follow | 2252 | -42.3 | -60.7 | -45.77 | 0.000 | -32.1 / -33.0 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-03",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Tight trailing stop scalp (S0_5t) worst result",
+   "timeframe": "5-min",
+   "context": "Random entry, 0.05% stop, trail by stop distance, flat 15:55",
+   "entry": "Random every bar",
+   "stop": "0.05% trailing",
+   "exit": "Trail or 15:55",
+   "avoid": "Net -75.0 bps IWM, -51.9 SPY, -59.0 QQQ per trade",
+   "quote": "| S0_5t | IWM | follow | 2248 | -51.4 | -75.0 | -47.65 | 0.000 | -33.0 / -34.8 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-04",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "IWM",
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trend bar with EMA20 trend scalp (S1) loses",
+   "timeframe": "5-min",
+   "context": "Good trend bar in direction of EMA20 trend, go its way",
+   "entry": "After good trend bar with EMA20 trend",
+   "stop": "0.05%",
+   "exit": "+0.1% within an hour, or trailing variant",
+   "avoid": "S1_5 net -20.3 bps SPY, -26.3 QQQ; S1_5t IWM -34.8; 0/9 years",
+   "quote": "| S1_5 | SPY | follow | 2262 | -15.6 | -20.3 | -26.25 | 0.000 | -21.2 / -15.9 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-05",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Follow a >0.1% 5-min bar (S4) loses",
+   "timeframe": "5-min",
+   "context": "5-min bar moved more than 0.1%, follow it",
+   "entry": "Next bar open in bar's direction",
+   "stop": "0.05% or 0.1%",
+   "exit": "+0.1% within an hour, or trail",
+   "avoid": "S4_5 net -20.5 SPY, -29.9 QQQ; S4_10 IWM -35.3 bps",
+   "quote": "| S4_5 | QQQ | follow | 2213 | -22.0 | -29.9 | -30.39 | 0.000 | -21.3 / -21.8 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-06",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fade a >0.1% 5-min bar (S5) also loses",
+   "timeframe": "5-min",
+   "context": "5-min bar moved more than 0.1%, fade it",
+   "entry": "Next bar open against bar",
+   "stop": "0.05%",
+   "exit": "+0.1% within an hour",
+   "avoid": "S5_5 QQQ net -26.7 bps per trade, 0/9 years",
+   "quote": "| S5_5 | QQQ | follow | 2213 | -18.7 | -26.7 | -26.57 | 0.000 | -17.1 / -20.7 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-07",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "VWAP stretch fade (S3) loses",
+   "timeframe": "5-min",
+   "context": "Price stretched 2 bar-ranges from VWAP, fade it",
+   "entry": "Fade toward VWAP",
+   "stop": "0.05%",
+   "exit": "+0.1% within an hour or trail",
+   "avoid": "S3_5 QQQ -26.2, S3_5t SPY -22.3, IWM -36.7 bps net",
+   "quote": "| S3_5t | SPY | follow | 2241 | -17.5 | -22.3 | -24.59 | 0.000 | -16.9 / -17.9 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-08",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Half-off at +0.1% with breakeven trail (h variant) loses",
+   "timeframe": "5-min",
+   "context": "Random entry, 0.05% stop, half off at +0.1%, rest to breakeven then trail",
+   "entry": "Random",
+   "stop": "0.05%",
+   "exit": "Half at +0.1%, trail rest, flat 15:55",
+   "avoid": "Net -35.5 bps SPY, -43.2 QQQ",
+   "quote": "| S0_5h | SPY | follow | 2262 | -27.1 | -35.5 | -29.46 | 0.000 | -20.3 / -21.5 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-09",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Spread cost large relative to 0.1% target",
+   "timeframe": "5-min",
+   "context": "Gross vs net gap per trade, e.g. IWM S0_5 gross -35.0 vs net -64.4 bps; SPY -35.1 vs -46.1",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| S0_5 | IWM | follow | 2248 | -35.0 | -64.4 | -33.13 | 0.000 | -25.5 / -21.3 | 0/9 |",
+   "id": "research-patterns-scan-scalp-2026-12-16-10",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening-range breakout scalp (S6) tested, not in top results",
+   "timeframe": "5-min",
+   "context": "Close beyond first 30 minutes' range, go its way; stops 0.05/0.1/0.2%",
+   "entry": "Close beyond first 30-min range",
+   "stop": "0.05%, 0.1% or 0.2%",
+   "exit": "+0.1% within hour, trail, or half-off variants",
+   "avoid": "No candidate in scan",
+   "quote": "**S6_5**: close beyond the first 30 minutes' range, its way; 0.05% stop; exit: take the whole position off at +0.1%; at most an hour",
+   "id": "research-patterns-scan-scalp-2026-12-16-11",
+   "source": "knowledge-base/research/patterns/scan-scalp-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

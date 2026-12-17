@@ -1,0 +1,111 @@
+{
+ "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+ "hash": "9ef80e8b77529b65",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:43:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not define the Q60f_5 or Q60r_5 signals (entry, stop, target, hold time, direction, 'climax range' meaning). No explanation why IWM trade counts drop at 1-min. GLD and UNG have no 1-min bars and no results (also 0 trades at 5-min). Results are design-years only; no vault/out-of-sample test.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "1-min re-check method",
+   "timeframe": "1-minute replay of 5-minute signals",
+   "context": "Design years 2016-2024, vault untouched; fill minute checks stop only; minute touching both stop and target counts as stop; lab costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In the fill minute only the stop is checked, and a minute that touches both stop and target counts as the stop. Costs as in the lab. Not a new trial.",
+   "id": "research-patterns-minute-check-climax-range-2026-12-16-01",
+   "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 SPY holds up at 1-min",
+   "timeframe": "5-minute signal, 1-minute check",
+   "context": "2016-2024: 5-min 350 trades 6.5 bps net 61% win; 1-min 350 trades 7.0 bps 65% win; 9/9 years up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|SPY | 2264 of 2264 | 350, 6.5, 61% | 350, 7.0, 65% | 9/9 |",
+   "id": "research-patterns-minute-check-climax-range-2026-12-16-02",
+   "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 QQQ holds up at 1-min",
+   "timeframe": "5-minute signal, 1-minute check",
+   "context": "5-min 532 trades 8.8 bps 58%; 1-min 532 trades 9.1 bps 63%; 9/9 years up; best year 2022 +1573 bps summed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|QQQ | 2264 of 2264 | 532, 8.8, 58% | 532, 9.1, 63% | 9/9 |",
+   "id": "research-patterns-minute-check-climax-range-2026-12-16-03",
+   "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 IWM degrades at 1-min",
+   "timeframe": "5-minute signal, 1-minute check",
+   "context": "5-min 646 trades 10.5 bps 62%; 1-min only 337 trades 4.9 bps 55%; 7/9 years up (2016, 2017 negative)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|IWM | 2264 of 2264 | 646, 10.5, 62% | 337, 4.9, 55% | 7/9 |",
+   "id": "research-patterns-minute-check-climax-range-2026-12-16-04",
+   "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60r_5 IWM weak at 1-min",
+   "timeframe": "5-minute signal, 1-minute check",
+   "context": "5-min 801 trades 8.4 bps 52%; 1-min 435 trades 2.4 bps 59%; only 5/9 years up; 2021 -212 bps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60r_5|IWM | 2264 of 2264 | 801, 8.4, 52% | 435, 2.4, 59% | 5/9 |",
+   "id": "research-patterns-minute-check-climax-range-2026-12-16-05",
+   "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No 1-min data for GLD/UNG leads",
+   "timeframe": "1-minute",
+   "context": "0 days of 1-min bars; Q60f_5 on GLD and UNG untested at 1-min",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|GLD | 0 of 0 | 0, 0.0, 0% | 0, 0.0, 0% | 0/0 |",
+   "id": "research-patterns-minute-check-climax-range-2026-12-16-06",
+   "source": "knowledge-base/research/patterns/minute-check-climax-range-2026-12-16.md",
+   "instruments": [
+    "GLD",
+    "UNG"
+   ]
+  }
+ ]
+}

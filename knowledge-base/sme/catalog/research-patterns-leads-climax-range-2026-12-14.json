@@ -1,0 +1,190 @@
+{
+ "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+ "hash": "78bc70eb820ac24c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:29:41+00:00",
+ "dropped_unquoted": 1,
+ "gaps": "'Climax pair' is not defined (which bars, what makes a climax, size criteria). Side (long/short) and exact entry trigger level not given. '2x target' multiple basis unclear. Average holds of 3-4 min on 5-min bars are not explained. Cost assumptions behind net bps not stated. No context/avoid filters given. Locked 2025-2026 years not tested; all leads failed PBO.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Test thresholds for stage-1 leads",
+   "timeframe": "design years 2016-2024",
+   "context": "Pass criteria used in full checks; vault (locked years) not read",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2. $ a year assumes a $100k position on every trade.",
+   "id": "research-patterns-leads-climax-range-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax pair range, target middle (Q60f_5)",
+   "timeframe": "5-min bars",
+   "context": "Climax pair range; source does not define 'climax pair' further. Average hold 3-4 min. Failed testing (PBO).",
+   "entry": "Stop entry back toward the middle of the climax pair range",
+   "stop": "Past the end of the range",
+   "exit": "Target the middle of the range",
+   "avoid": "Not passed: PBO 0.364-0.962 vs required under 0.2",
+   "quote": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars.",
+   "id": "research-patterns-leads-climax-range-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax pair range, 2x target (Q60r_5)",
+   "timeframe": "5-min bars",
+   "context": "Climax pair range; average hold 23 min. Failed testing (PBO 0.962).",
+   "entry": "Stop entry back toward the middle of the range",
+   "stop": "Past the end of the range",
+   "exit": "2x target (multiple of risk not specified)",
+   "avoid": "Not passed: PBO 0.962",
+   "quote": "Climax pair range: stop entry back toward the middle, stop past the end, 2x target; 5-min bars. Average hold 23 min.",
+   "id": "research-patterns-leads-climax-range-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 GLD results",
+   "timeframe": "5-min, 2016-2024",
+   "context": "743 trades, 4.56 net bps/trade, $3,765/yr, 7/9 years up, 2017 -23.2 and 2018 -7.0 bps; PBO 0.364; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|GLD | 743 | 4.56 | $3,765 | 7/9 | 100% | 1.0 | 0.364 | no |",
+   "id": "research-patterns-leads-climax-range-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 IWM results",
+   "timeframe": "5-min, 2016-2024",
+   "context": "646 trades, 10.5 net bps/trade, $7,535/yr, 9/9 years; PBO 0.962; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|IWM | 646 | 10.5 | $7,535 | 9/9 | 100% | 1.0 | 0.962 | no |",
+   "id": "research-patterns-leads-climax-range-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 UNG results",
+   "timeframe": "5-min, 2016-2024",
+   "context": "578 trades, 19.52 net bps/trade, $12,539/yr, 9/9 years; PBO 0.679; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|UNG | 578 | 19.52 | $12,539 | 9/9 | 100% | 1.0 | 0.679 | no |",
+   "id": "research-patterns-leads-climax-range-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 QQQ results",
+   "timeframe": "5-min, 2016-2024",
+   "context": "532 trades, 8.82 net bps/trade, $5,211/yr, 9/9 years; PBO 0.77; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|QQQ | 532 | 8.82 | $5,211 | 9/9 | 100% | 1.0 | 0.77 | no |",
+   "id": "research-patterns-leads-climax-range-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 SPY results",
+   "timeframe": "5-min, 2016-2024",
+   "context": "350 trades, 6.54 net bps/trade, $2,544/yr, 9/9 years; PBO 0.897; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5|SPY | 350 | 6.54 | $2,544 | 9/9 | 100% | 1.0 | 0.897 | no |",
+   "id": "research-patterns-leads-climax-range-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60r_5 IWM results",
+   "timeframe": "5-min, 2016-2024",
+   "context": "801 trades, 8.42 net bps/trade, $7,492/yr, 9/9 years; PBO 0.962; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60r_5|IWM | 801 | 8.42 | $7,492 | 9/9 | 100% | 1.0 | 0.962 | no |",
+   "id": "research-patterns-leads-climax-range-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Validation path for a passing lead",
+   "timeframe": "",
+   "context": "Required steps after a lead passes, set by Nil Dec 14",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No real-money discussion before locked-year run, 3 independent reviews, and at least 50 shadow/paper trades",
+   "quote": "one run on the locked 2025-2026 years; then 3 independent reviewers who don't see each other's work until all are done",
+   "id": "research-patterns-leads-climax-range-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Paper/shadow minimum before real money",
+   "timeframe": "",
+   "context": "Final step after reviews",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-climax-range-2026-12-14-11",
+   "source": "knowledge-base/research/patterns/leads-climax-range-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

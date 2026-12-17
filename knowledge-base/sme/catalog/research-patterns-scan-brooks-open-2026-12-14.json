@@ -1,0 +1,134 @@
+{
+ "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+ "hash": "49102ab11421f2ef",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:47:26+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no definition of 'strong' bars/first 30 minutes, exact measured-move size for O2f (text says measured move, header says 2x target), stop-entry offset, or avoid conditions. No event-tag (EIA gas, FOMC) breakdown of results. Gross/net sign inconsistencies for fade rows (e.g. O5s XLK gross -43.9 net 37.2) are unexplained. Design years only; vault 2025+ untested.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "O2f_5 failed 18-bar breakout, other side (UNG) - candidate",
+   "timeframe": "5-min",
+   "context": "Opening 18-bar (90 min) range breaks one way, fails, then the other side breaks. Only candidate of 72 tests; design years 2016-2024; still needs lab ladder/paper.",
+   "entry": "Stop order at the break of the other side of the 18-bar range after the first breakout fails",
+   "stop": "Beyond the day's extreme",
+   "exit": "Measured-move target (Brooks full-form uses 2x target); otherwise 15:55",
+   "avoid": "Source gives no avoid conditions",
+   "quote": "**O2f_5**: Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars (Al Brooks, trading the open videos).",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "O2f_5 UNG test result",
+   "timeframe": "5-min",
+   "context": "317 trades, gross 21.8 bps, net 19.7 bps/trade after spread, t 3.73, q 0.002, halves t 1.8/3.3, same direction 6/9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| O2f_5 | UNG | follow | 317 | 21.8 | 19.7 | 3.73 | 0.002 | 1.8 / 3.3 | 6/9 | candidate |",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "O2s_5 UNG simple-hold version weaker",
+   "timeframe": "5-min",
+   "context": "Same failed-breakout signal held to 15:55: net 13.6 bps, t 2.19, q 0.18 (could be luck), weak in 2016-2020",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold to 15:55",
+   "avoid": "",
+   "quote": "| O2s_5 | UNG | follow | 317 | 15.8 | 13.6 | 2.19 | 0.183 | -0.1 / 2.8 | 7/9 | q 0.18 (could be luck); weak or reversed in 2016-2020 |",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fading a strong first 30 min with target at open loses (O3f_5)",
+   "timeframe": "5-min",
+   "context": "Fade strong first 30 min from 10:00, stop beyond extreme, target the open: negative on all listed ETFs; XLE -14.4 bps net, t -5.77, 0/9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Avoid this fade rule as tested",
+   "quote": "| O3f_5 | XLE | follow | 1124 | -6.3 | -14.4 | -5.77 | 0.000 | -4.9 / -3.3 | 0/9 |",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "XLE",
+    "XLK",
+    "XLF",
+    "UNG",
+    "IWM",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "18-bar range breakout stop-entry loses on XLF and XLE (O1f_5)",
+   "timeframe": "5-min",
+   "context": "Break of 18-bar range with stop order, stop at other end, measured-move target: XLF -9.8 bps net (t -3.86, 0/9 yrs); XLE -14.3 bps (t -2.88, 1/9 yrs)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Avoid on XLF, XLE",
+   "quote": "| O1f_5 | XLF | follow | 1766 | -5.9 | -9.8 | -3.86 | 0.001 | -2.9 / -2.6 | 0/9 |",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other Brooks open rules not significant",
+   "timeframe": "5-min",
+   "context": "O1s (break of first 90-min range after 11:00), O3s, O4s/O4f (three strong trend bars), O5s (four bull/bear days fade) all q above 0.05 or too few trades; O5s XLK only 54 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| O5s_5 | XLK | fade | 54 | -43.9 | 37.2 | -2.57 | 0.082 | -2.3 / -1.4 | 2/2 | only 54 trades; q 0.08 (could be luck) |",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method",
+   "timeframe": "5-min",
+   "context": "No stops for simple tests; enter at open of bar after signal; close 15:55; spread deducted; 1480 tests counted for luck check; full-form tests count each day as one result",
+   "entry": "Open of bar after signal",
+   "stop": "",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-brooks-open-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-brooks-open-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+ "hash": "a78b58706f153e5d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:49:06+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a pre-run plan with no vault results. Setup details are vague: how a 'climax pair' is identified, exact entry trigger offset, stop distance, time limits, and position sizing are not defined here (refers to leads-climax-range-wide-2026-12-16.md). No design-period numbers (bps, win rate) given. XLK, XLF, XLE not included.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Q60f_5 climax pair range fade",
+   "timeframe": "5-minute",
+   "context": "Every session, no big-news filter; Al Brooks climax pair range",
+   "entry": "Stop entry back toward the middle of the climax range",
+   "stop": "Past the end of the climax range",
+   "exit": "Target the middle of the range",
+   "avoid": "Not specified",
+   "quote": "Rule Q60f_5 (Al Brooks climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-minute bars), every session (no big-news filter), on:",
+   "id": "research-patterns-vault-plan-climax-range-01",
+   "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Design-year status of leads",
+   "timeframe": "5-minute",
+   "context": "Passed design checks on 2016-2024; overfitting check compared all 24 tried versions; vault test not yet run",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after the lead passed every design-year check with the overfitting\ncheck comparing all 24 tried versions",
+   "id": "research-patterns-vault-plan-climax-range-02",
+   "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Vault pass rules",
+   "timeframe": "5-minute",
+   "context": "Vault sessions 2025-01-01 to latest stored day, same costs as design",
+   "entry": "",
+   "stop": "",
+   "exit": "Pass requires net bps total > 0 after costs AND beating >=95% of 200 random-entry runs (same trade count, holds, spread)",
+   "avoid": "",
+   "quote": "1. made money after costs (net bps total above 0), and\n2. beat at least 95% of 200 random-entry runs (same number of trades, same holds, same spread).",
+   "id": "research-patterns-vault-plan-climax-range-03",
+   "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "After pass: reviews and paper trading",
+   "timeframe": "",
+   "context": "Following a vault pass",
+   "entry": "",
+   "stop": "",
+   "exit": "3 independent reviewers, then shadow and >=50 paper trades compared with design ranges",
+   "avoid": "",
+   "quote": "Pass: the 3 independent reviewers (rebuild from written rules; harsher costs and stress; flaw\n  hunt), then shadow and at least 50 paper trades compared with the design ranges.",
+   "id": "research-patterns-vault-plan-climax-range-04",
+   "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "After fail: lead stops, no vault tuning",
+   "timeframe": "",
+   "context": "Following a vault fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Never rerun on vault; never tune on vault results",
+   "quote": "Fail: the lead stops. It is never run on the vault again, and nothing is tuned on vault results.",
+   "id": "research-patterns-vault-plan-climax-range-05",
+   "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-register leads",
+   "timeframe": "",
+   "context": "Vault testing process",
+   "entry": "Log each lead in vault-runs.jsonl before computing any result",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Each lead is logged in vault-runs.jsonl before any result is computed.",
+   "id": "research-patterns-vault-plan-climax-range-06",
+   "source": "knowledge-base/research/patterns/vault-plan-climax-range.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

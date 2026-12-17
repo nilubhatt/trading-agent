@@ -1,0 +1,225 @@
+{
+ "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+ "hash": "5a91f48fd2d92108",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:47:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Pattern definitions (pushes, 'good signal bar', micro double, breakout mode) are only named, not specified. Where Brooks's stop sits and the stop-entry level are not given. 'follow' is not defined. Gross bps for the candidates are not shown. The luck-check method and the exact pass rules are not described. There is no vault/out-of-sample result, and the event tags were not used in any test shown. The multi-line cpi/jobs quote may not match as a single passage.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scan test method",
+   "timeframe": "5, 15, 60-min bars",
+   "context": "Design years 2016-01-04 to 2024-12-31 only; the 2025+ vault was not read. 864 tests run; 1408 counted for the luck check.",
+   "entry": "Scan form (s_): open of the bar after the signal",
+   "stop": "Scan form: no stops",
+   "exit": "Scan form: close at 15:55 unless the rule says otherwise",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-brooks-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks full-form test method",
+   "timeframe": "5, 15, 60-min bars",
+   "context": "Tests with f_ in the id",
+   "entry": "Brooks's stop entry",
+   "stop": "Brooks's stop (placement not given)",
+   "exit": "Target at 2x the stop distance",
+   "avoid": "",
+   "quote": "Brooks full-form tests (ids with f_) use his stop entry, stop and 2x target, and count each day's trades as one result.",
+   "id": "research-patterns-scan-brooks-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Six candidates passed every rule",
+   "timeframe": "60-min (5 tests), 15-min (1 test)",
+   "context": "These go on to the lab ladder as strategies; none were tested on the vault yet",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "6 test(s) met every rule and go on to become strategies for the lab ladder",
+   "id": "research-patterns-scan-brooks-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "XLK",
+    "QQQ",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B9as_60 single-pattern confluence, QQQ",
+   "timeframe": "60-min bars",
+   "context": "Exactly one of wedge, micro double, double, expanding triangle at the bar; follow direction. 1127 trades, +9.1 bps net/trade, t 3.95, q 0.001, halves t 2.8/2.8, 9/9 years same way",
+   "entry": "Open of next bar after signal",
+   "stop": "None in test",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "| B9as_60 | QQQ | follow | 1127 | 9.1 | 3.95 | 0.001 | 2.8 / 2.8 | 9/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B9as_60 single-pattern confluence, XLK",
+   "timeframe": "60-min bars",
+   "context": "Same rule as QQQ version. 1133 trades, +2.6 bps net/trade, t 4.07, q 0.001, halves t 2.9/2.9, 9/9 years",
+   "entry": "Open of next bar after signal",
+   "stop": "None in test",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "| B9as_60 | XLK | follow | 1133 | 2.6 | 4.07 | 0.001 | 2.9 / 2.9 | 9/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B9af_60 single-pattern confluence, full form, QQQ",
+   "timeframe": "60-min bars",
+   "context": "Exactly one of wedge, micro double, double, expanding triangle. 940 trades, +7.0 bps net, t 3.56, q 0.004, halves t 1.9/3.1, 8/9 years",
+   "entry": "Brooks's stop entry",
+   "stop": "Brooks's stop",
+   "exit": "2x target",
+   "avoid": "",
+   "quote": "| B9af_60 | QQQ | follow | 940 | 7.0 | 3.56 | 0.004 | 1.9 / 3.1 | 8/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B4s_60 double bottom/top then good signal bar, QQQ",
+   "timeframe": "60-min bars",
+   "context": "Double bottom or top (higher or lower second test) then a good signal bar. 844 trades, +8.5 bps net, t 3.16, q 0.015, halves 2.1/2.3, 8/9 years",
+   "entry": "Open of next bar after signal",
+   "stop": "None in test",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "| B4s_60 | QQQ | follow | 844 | 8.5 | 3.16 | 0.015 | 2.1 / 2.3 | 8/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B4s_60 double bottom/top then good signal bar, XLK",
+   "timeframe": "60-min bars",
+   "context": "812 trades, +2.0 bps net, t 3.15, q 0.016, halves 2.4/2.1, 8/9 years",
+   "entry": "Open of next bar after signal",
+   "stop": "None in test",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "| B4s_60 | XLK | follow | 812 | 2.0 | 3.15 | 0.016 | 2.4 / 2.1 | 8/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B6uf_15 contracting triangle upside breakout, UNG",
+   "timeframe": "15-min bars",
+   "context": "Contracting triangle, upside breakout only, full form. 530 trades, +9.9 bps net, t 2.97, q 0.026, halves 1.8/2.3, 8/9 years",
+   "entry": "Brooks's stop entry",
+   "stop": "Brooks's stop",
+   "exit": "2x target",
+   "avoid": "",
+   "quote": "| B6uf_15 | UNG | follow | 530 | 9.9 | 2.97 | 0.026 | 1.8 / 2.3 | 8/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No 5-min candidates; results improve on slower bars",
+   "timeframe": "5, 15, 60-min",
+   "context": "5-min: 288 tests, 0 candidates; 15-min: 1 candidate; 60-min: 5 candidates",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 5 min | 288 | 105 | 0 | B7f_5 XLF (-27.01) |",
+   "id": "research-patterns-scan-brooks-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakout-mode (oo, ii, ioi) full form on 5-min loses heavily",
+   "timeframe": "5-min bars",
+   "context": "B7f_5 XLF: -31.9 bps net/trade, t -27.01, 0/9 years; also negative on XLE (-37.8) and XLK (-32.0); 20-EMA-side version B7bf_5 also negative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop orders both sides of oo/ii/ioi on 5-min bars in XLF, XLE, XLK",
+   "quote": "| B7f_5 | XLF | follow | 2127 | -22.8 | -31.9 | -27.01 | 0.000 | -22.8 / -15.0 | 0/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-11",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "5-min full-form Brooks patterns negative after spread in XLE/XLF/XLK/GLD",
+   "timeframe": "5-min bars",
+   "context": "B9af_5 XLE -58.4 bps, B4f_5 XLE -46.5, B4f_5 GLD -14.8; gross already negative and spread made it worse; 0/9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Following these 5-min full-form signals",
+   "quote": "| B9af_5 | XLE | follow | 2129 | -33.8 | -58.4 | -20.28 | 0.000 | -14.2 / -14.6 | 0/9 |",
+   "id": "research-patterns-scan-brooks-2026-12-14-12",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "XLE",
+    "XLF",
+    "XLK",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Event tags available",
+   "timeframe": "daily",
+   "context": "cpi and jobs not fetched; tags in design years incl. fomc 71, opex 106, quad_witching 36, eia_gas 385, month_end 107",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "- cpi: not fetched yet\n- jobs: not fetched yet",
+   "id": "research-patterns-scan-brooks-2026-12-14-13",
+   "source": "knowledge-base/research/patterns/scan-brooks-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+ "hash": "b3dd555db06cd165",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:30:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Stop placement for scan-form leads not stated; Brooks stop entry/stop details and 'good signal bar' definition not given; pattern definitions (wedge, micro double, expanding triangle) not specified; trade direction rules for QQQ confluence leads unclear; big-news session totals were positive despite worst days. No lead passed.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Validation thresholds for leads",
+   "timeframe": "design years 2016-2024",
+   "context": "Full checks on stage-1 leads; locked vault (2025-2026) not read",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9as_60 QQQ confluence scan form - failed",
+   "timeframe": "60-min bars",
+   "context": "922 trades, 7.3 net bps/trade, $7,479/yr on $100k position, 8/9 years up, beat random 100%, deflated Sharpe 0.338, PBO 0.006; avg hold 245 min; 2016 -101.8 bps",
+   "entry": "Exactly one of wedge, micro double, double, expanding triangle; enter next bar",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55",
+   "avoid": "Failed deflated Sharpe; not a passer",
+   "quote": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; scan form (enter next bar, hold to 15:55). Average hold 245 min.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B6uf_15 UNG contracting triangle upside breakout - failed",
+   "timeframe": "15-min bars",
+   "context": "494 trades, 10.33 net bps/trade, $5,672/yr, 8/9 years up, deflated Sharpe 0.126, PBO 0.238; avg hold 78 min",
+   "entry": "Brooks stop entry on upside breakout of contracting triangle (long only)",
+   "stop": "Brooks stop (details not given)",
+   "exit": "2x target",
+   "avoid": "Failed deflated Sharpe and PBO",
+   "quote": "Contracting triangle, upside breakout only; 15-min bars; Brooks's stop entry, stop, 2x target. Average hold 78 min.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B4lls_60 QQQ double bottom lower low / top higher high - failed",
+   "timeframe": "60-min bars",
+   "context": "406 trades, 9.58 net bps/trade, $4,320/yr, 9/9 years up, deflated Sharpe 0.168, PBO 0.266; avg hold 239 min",
+   "entry": "Double bottom with lower low (or top with higher high); enter next bar",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55",
+   "avoid": "Failed deflated Sharpe and PBO",
+   "quote": "Double bottom with a lower low (top with a higher high); 60-min bars; scan form (enter next bar, hold to 15:55). Average hold 239 min.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9af_60 QQQ confluence Brooks form - failed",
+   "timeframe": "60-min bars",
+   "context": "826 trades, 4.46 net bps/trade, $4,096/yr, 8/9 years up, deflated Sharpe 0.111, PBO 0.006; avg hold 160 min",
+   "entry": "Exactly one of wedge, micro double, double, expanding triangle; Brooks stop entry",
+   "stop": "Brooks stop",
+   "exit": "2x target",
+   "avoid": "Failed deflated Sharpe",
+   "quote": "Confluence: exactly one of wedge, micro double, double, expanding triangle; 60-min bars; Brooks's stop entry, stop, 2x target. Average hold 160 min.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B4s_60 QQQ double bottom/top plus good signal bar - failed",
+   "timeframe": "60-min bars",
+   "context": "702 trades, 6.81 net bps/trade, $5,315/yr, 7/9 years up, deflated Sharpe 0.134, PBO 0.154; avg hold 251 min; 2017 and 2019 negative",
+   "entry": "Double bottom or top (higher or lower second test) then good signal bar; enter next bar",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55",
+   "avoid": "Failed deflated Sharpe",
+   "quote": "Double bottom or top (higher or lower second test) then a good signal bar; 60-min bars; scan form (enter next bar, hold to 15:55). Average hold 251 min.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Big-news sessions produce large single-day losses",
+   "timeframe": "intraday",
+   "context": "Big-news sessions (391 for QQQ leads, 180 for UNG) excluded and shown apart; worst days include Covid crash, VIX blow-up, META reports, SPY prior range 2.6-3.8x normal, SPY gap +2.2%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Big-news sessions: crashes, big report days, abnormal prior-day range, large opening gaps",
+   "quote": "Worst: 2020-03-10 -442.0 bps (Covid crash and lockdowns); 2018-02-05 -425.5 bps (volatility blow-up (VIX funds)); 2022-04-28 -293.7 bps (big report day: META); 2022-01-21 -268.9 bps (SPY's prior session range was 2.6x normal)",
+   "id": "research-patterns-leads-ordinary-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Path for a passing lead before real money",
+   "timeframe": "",
+   "context": "Nil, Dec 14",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No real-money talk before locked-year run, 3 independent reviews, and 50+ shadow/paper trades",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-ordinary-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/leads-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

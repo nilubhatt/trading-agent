@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/research/reviews/climax-range-spec.md",
+ "hash": "c507a8fcf7fe75b9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:50:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a rule specification only; it reports no test results (no trade counts, win rates or net bps for design or locked years). XLK, XLF and XLE were not tested. No position sizing or market-regime filter is given.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Climax-range fade (lead Q60f_5)",
+   "timeframe": "5-minute bars, regular hours 09:30-16:00",
+   "context": "First 'climax pair' of the day: bar j and j-1 both with range >= 2x the 20-bar average range at bar j-2, bodies pointing opposite ways (close=open never counts). Pair high/low/middle defined from the two bars. At most one trade per ETF per day.",
+   "entry": "In bars j+2..j+24, first good bear signal bar with high >= pair high - 0.25x avg range -> sell stop at signal low - $0.01; or good bull signal bar with low <= pair low + 0.25x avg range -> buy stop at signal high + $0.01. Bear test checked first. Order live for the next bar only.",
+   "stop": "Buy: pair low - $0.01. Sell: pair high + $0.01.",
+   "exit": "Target the pair middle ((high+low)/2); otherwise exit at the open of the 15:55 bar.",
+   "avoid": "Only the first pair of the day; no trade if it gives no signal or the entry order does not fill. Skip if entry = stop or the target is not beyond entry. Signal bars must start at or before 14:55; entry bar must start before 15:55.",
+   "quote": "Only the FIRST pair of the day is used; if it leads to no signal, the day has no trade.",
+   "id": "research-reviews-climax-range-spec-01",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Good signal bar definition",
+   "timeframe": "5-minute",
+   "context": "Defines bull/bear signal bars for the climax fade",
+   "entry": "Bull: range > 0, |close-open| >= 40% of range, close > open, close - low >= 2/3 of range. Bear: mirror (close < open, high - close >= 2/3 of range).",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Good bull signal bar: range > 0, |close - open| >= 40% of range, close > open, and\n  close - low >= 2/3 of range.",
+   "id": "research-reviews-climax-range-spec-02",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Average range measure",
+   "timeframe": "5-minute",
+   "context": "Average range at bar i = mean range of the 20 bars ending with bar i, carrying over from previous sessions into today early in the day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Average range at bar i = the mean range of the 20 bars ending with bar i (bar i included).",
+   "id": "research-reviews-climax-range-spec-03",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal bar eligibility",
+   "timeframe": "5-minute",
+   "context": "A bar can be a signal or second bar of the pair only if it is today's, starts at or before 14:55, and a later bar exists today.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bars after 14:55",
+   "quote": "A bar may be used as a signal (or as the second bar of the pair below) only if it is today's, it\n  starts at or before 14:55, and a later bar exists today.",
+   "id": "research-reviews-climax-range-spec-04",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entry fill rule",
+   "timeframe": "5-minute",
+   "context": "Entry order is live during the next bar only.",
+   "entry": "Buy fills if that bar's high >= trigger, at the higher of (trigger + $0.01) and the bar's open; sell mirror. No fill: no trade.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The entry order is live during the next bar only. Buy fills if that bar's high >= the trigger, at\n  the higher of (trigger + $0.01) and that bar's open.",
+   "id": "research-reviews-climax-range-spec-05",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade management order of checks",
+   "timeframe": "5-minute",
+   "context": "From entry bar to the 15:50 bar: check stop first; in entry bar only the stop is checked.",
+   "entry": "",
+   "stop": "Long: low <= stop -> exit at stop - $0.01 (entry bar) or the lower of that and the open (later bar); short mirror.",
+   "exit": "Long target: high >= target + $0.01 -> exit at the higher of target and open; short mirror. Else exit at 15:55 bar open.",
+   "avoid": "",
+   "quote": "If neither happened, exit at the open of the 15:55 bar.",
+   "id": "research-reviews-climax-range-spec-06",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cost assumptions in test",
+   "timeframe": "",
+   "context": "cost = 2 x half-spread / entry x 10,000 bps; half-spread $0.005 for SPY, QQQ, IWM, UNG; $0.02 for GLD; no commissions; stop slippage only $0.01.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "half-spread $0.005 for SPY, QQQ, IWM and UNG, and\n$0.02 for GLD. Nothing else is charged (no commissions; stop slippage is only the $0.01 above).",
+   "id": "research-reviews-climax-range-spec-07",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test data setup",
+   "timeframe": "5-minute",
+   "context": "Design years 2016-2024; locked years 2025 onward looked at once Dec 16; days used only with >= 75 of 78 bars; each ETF tested on its own.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years: 2016-01-01 to 2024-12-31. Locked years (looked at once, Dec 16): 2025-01-01 onward.",
+   "id": "research-reviews-climax-range-spec-08",
+   "source": "knowledge-base/research/reviews/climax-range-spec.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  }
+ ]
+}

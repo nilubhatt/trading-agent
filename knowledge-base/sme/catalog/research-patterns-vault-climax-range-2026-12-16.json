@@ -1,0 +1,78 @@
+{
+ "source": "knowledge-base/research/patterns/vault-climax-range-2026-12-16.md",
+ "hash": "79bc0466832963f1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:48:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not describe the climax-range (Q60f_5) rule itself: no entry, stop, exit or context definitions. The reported table figures (e.g. SPY 10.38 bps/trade, IWM 16.53 bps/trade) are invalidated by the engine bug; corrected per-ETF numbers are only in the referenced review file, not here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Climax-range vault results invalidated by engine bug",
+   "timeframe": "5-minute (Q60f_5)",
+   "context": "One-time vault run 2026-12-16 on sessions from 2025-01-01; review the same day found the results invalid",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not rely on the table's positive results; with the bug fixed the rule loses on every ETF",
+   "quote": "these results come from an engine bug that booked fills past their own stop as sure wins. With the bug fixed the rule loses on every ETF.",
+   "id": "research-patterns-vault-climax-range-2026-12-16-01",
+   "source": "knowledge-base/research/patterns/vault-climax-range-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Backtest engine booked fills past stop as wins",
+   "timeframe": "",
+   "context": "Engine bug: trades that went past their own stop were booked as sure wins, inflating win rate and net bps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Results from the buggy engine (e.g. 62-71% win rates, 100% beat-random) are not valid evidence",
+   "quote": "booked fills past their own stop as sure wins",
+   "id": "research-patterns-vault-climax-range-2026-12-16-02",
+   "source": "knowledge-base/research/patterns/vault-climax-range-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Vault test pass criteria",
+   "timeframe": "",
+   "context": "Vault = sessions from 2025-01-01, never used in design; each lead run once exactly as written",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pass (fixed beforehand): made money after costs and beat 95% of 200 random-entry runs.",
+   "id": "research-patterns-vault-climax-range-2026-12-16-03",
+   "source": "knowledge-base/research/patterns/vault-climax-range-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Post-vault process and no retries",
+   "timeframe": "",
+   "context": "A passed lead goes to 3 independent reviewers, then shadow and at least 50 paper trades (Nil, Dec 14)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A lead that failed the vault is not retried on the vault",
+   "quote": "A lead that passed goes next to the 3 independent reviewers, then shadow and at least 50 paper trades (Nil, Dec 14). A lead that failed is not retried on the vault.",
+   "id": "research-patterns-vault-climax-range-2026-12-16-04",
+   "source": "knowledge-base/research/patterns/vault-climax-range-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

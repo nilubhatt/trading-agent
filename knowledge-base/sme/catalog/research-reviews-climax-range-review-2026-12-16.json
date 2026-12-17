@@ -1,0 +1,247 @@
+{
+ "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+ "hash": "5cf21010103e619c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:50:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not define the climax-range fade rule itself (pair definition, signal criteria, exits). The exact PBO check thresholds are not given. No corrected locked-years result is reported.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Climax-range fade (Q60f_5) failed review: no edge",
+   "timeframe": "intraday (research engine)",
+   "context": "Independent review Dec 16 2026, 2016-2024 data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade this rule; lead is dead",
+   "quote": "The rule has no edge. Its whole result came from a bug in the research engine, and the \"pass\" on the\nlocked 2025-2026 years came from the same bug. The lead is dead.",
+   "id": "research-reviews-climax-range-review-2026-12-16-01",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG",
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bug: entry booked below its own protective stop gave sure wins",
+   "timeframe": "intraday",
+   "context": "Buy signal bar only needed low near pair low; whole bar could sit below pair, putting buy-stop entry below stop (pair low - 1c)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Brackets where entry is at or past its own stop; a real broker would not accept them",
+   "quote": "Then the buy-stop entry is BELOW its own protective stop (pair low - 1c). The engine saw \"low <= stop\"\n  in the entry bar and booked an exit at stop - 1c, above the entry: a sure win at a price the bar\n  often never traded.",
+   "id": "research-reviews-climax-range-review-2026-12-16-02",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Results without bugged trades: every ETF loses",
+   "timeframe": "intraday",
+   "context": "Design years; bugged trades were ~half of trades and 110-141% of total",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With them skipped, every ETF loses: SPY -1.5, QQQ -1.5, IWM -3.3, GLD -3.8,\n  UNG -5.8 net bps a trade; with realistic stop slippage, worse (-3.8 to -14.7).",
+   "id": "research-reviews-climax-range-review-2026-12-16-03",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random walk showed fake edge",
+   "timeframe": "intraday",
+   "context": "Old engine on pure random walk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On a pure random walk the old engine showed +14 to +47 bps a trade for this rule.",
+   "id": "research-reviews-climax-range-review-2026-12-16-04",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLK, XLF, XLE no edge even with bug",
+   "timeframe": "intraday",
+   "context": "Base rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Other ETFs (XLK, XLF, XLE) with the base rule: no edge even with the bug.",
+   "id": "research-reviews-climax-range-review-2026-12-16-05",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG split-adjusted prices understate cent costs",
+   "timeframe": "any",
+   "context": "Early years of backtests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using adjusted prices for fixed cent costs",
+   "quote": "UNG: split-adjusted prices made the fixed cent costs about a quarter of real in early years.",
+   "id": "research-reviews-climax-range-review-2026-12-16-06",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Stop slippage not charged in research tests",
+   "timeframe": "any",
+   "context": "universe.py models 1-5 bps stop slippage",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Backtests without stop slippage",
+   "quote": "Stop slippage in universe.py (1-5 bps) was never charged in these research tests.",
+   "id": "research-reviews-climax-range-review-2026-12-16-07",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Engine fix: skip fills at or past own stop; fills within bar range",
+   "timeframe": "any",
+   "context": "Fixed engine",
+   "entry": "Skip any fill at or past its own stop",
+   "stop": "",
+   "exit": "Entry and exit prices must lie within traded bar's range",
+   "avoid": "",
+   "quote": "brooks.py full_form, brooks_more.py full and manage_m1 now skip any fill at or past its own stop.",
+   "id": "research-reviews-climax-range-review-2026-12-16-08",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier failures stand",
+   "timeframe": "any",
+   "context": "After bug fix",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rules that failed before can only do worse after the fix, so earlier failures stand.",
+   "id": "research-reviews-climax-range-review-2026-12-16-09",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Random-walk test first",
+   "timeframe": "any",
+   "context": "Any new engine or rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Run every new engine and rule on a pure random walk first; any edge there is a bug.",
+   "id": "research-reviews-climax-range-review-2026-12-16-10",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fills must be prices the bar traded",
+   "timeframe": "any",
+   "context": "Backtest validation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Check that every fill and exit price is one the bar actually traded.",
+   "id": "research-reviews-climax-range-review-2026-12-16-11",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Don't change pass rule after a lead fails",
+   "timeframe": "any",
+   "context": "PBO check was widened after narrow one failed; wide family passes by construction with biased engine",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Widening checks after seeing failures",
+   "quote": "Don't change a pass rule after a lead fails it. If a check seems wrong, decide that before\n   seeing which leads it would let through.",
+   "id": "research-reviews-climax-range-review-2026-12-16-12",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Charge stop slippage and real cents",
+   "timeframe": "any",
+   "context": "Cost modeling",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Charge stop slippage and use real (unadjusted) cents for costs.",
+   "id": "research-reviews-climax-range-review-2026-12-16-13",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Independent review before locked-years run",
+   "timeframe": "any",
+   "context": "Holdout validation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Independent reviewers before the locked-years run, not after: the vault cannot catch a bug that\n   the same engine carries into the locked years.",
+   "id": "research-reviews-climax-range-review-2026-12-16-14",
+   "source": "knowledge-base/research/reviews/climax-range-review-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

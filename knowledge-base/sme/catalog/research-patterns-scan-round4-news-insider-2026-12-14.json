@@ -1,0 +1,243 @@
+{
+ "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+ "hash": "d4828be1c2b2d339",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:47:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The climax pair is not defined precisely: no threshold for a 'big bar', no limit on how many bars may separate the pair, and no rule for what counts as a 'test of either end'. 'Middle' is assumed to be the range midpoint. The header says 'f_' tests use a 2x target, yet the Q60f_5 rule targets the middle; this is inconsistent. No win rate, drawdown, or per-trade risk size is given. The news and insider rules (N1-N4, I1-I5) are listed but their individual results are not shown. All results are design-years only; the vault (2025 onward) has not been tested, and the candidates still need the lab ladder and paper trading.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Climax pair range fade to middle (Q60f_5)",
+   "timeframe": "5-min",
+   "context": "A climax pair: a big bar followed by a big opposite bar, forming a range. Long or short.",
+   "entry": "Stop entry back toward the middle of the climax pair range after price tests one end.",
+   "stop": "Just past the tested end of the range.",
+   "exit": "Target the middle of the range; otherwise close at 15:55.",
+   "avoid": "Did not qualify on XLK (weak or reversed 2016-2020) or XLE (0.0 bps net after spread).",
+   "quote": "**Q60f_5**: Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax pair range fade, 2x target (Q60r_5)",
+   "timeframe": "5-min",
+   "context": "Same climax pair range: a big bar followed by a big opposite bar.",
+   "entry": "Stop entry back toward the middle of the range.",
+   "stop": "Just past the tested end of the range.",
+   "exit": "Target 2x risk; otherwise close at 15:55.",
+   "avoid": "XLK failed: -0.3 bps net, same direction in only 5/9 years.",
+   "quote": "**Q60r_5**: Climax pair range: stop entry back toward the middle, stop past the end, 2x target; 5-min bars",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scan verdict: 10 candidates, all climax pair tests",
+   "timeframe": "5-min",
+   "context": "Design years 2016-2024. 146 tests in this run; 3407 tests counted for the luck check.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "10 test(s) met every rule and go on to become strategies for the lab ladder",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60f_5 results by ETF",
+   "timeframe": "5-min",
+   "context": "Net bps per trade after spread: GLD 4.6 (743 trades, t 11.32), IWM 10.5 (646 trades, t 9.74), UNG 19.5 (578 trades, t 9.13), QQQ 8.8 (532 trades, t 8.41), SPY 6.5 (350 trades, t 6.38). All same direction in 9/9 years.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5 | UNG | follow | 578 | 19.5 | 9.13 | 0.000 | 8.2 / 5.5 | 9/9 |",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q60r_5 results by ETF",
+   "timeframe": "5-min",
+   "context": "Net bps per trade after spread: GLD 3.2 (974 trades), IWM 8.4 (801 trades), UNG 15.7 (702 trades), QQQ 7.0 (649 trades, 8/9 years), SPY 5.1 (414 trades, t 4.42).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60r_5 | UNG | follow | 702 | 15.7 | 7.04 | 0.000 | 7.5 / 3.5 | 9/9 |",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spread eats small GLD edge",
+   "timeframe": "5-min",
+   "context": "GLD gross edge is small. Q60f_5 makes 7.1 bps gross but 4.6 bps net. Q60r_5 makes 5.7 bps gross but 3.2 bps net.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q60f_5 | GLD | follow | 743 | 7.1 | 4.6 | 11.32 |",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Climax pair fails on XLK and XLE",
+   "timeframe": "5-min",
+   "context": "Q60f_5 on XLK: 3.3 bps net, weak or reversed 2016-2020. On XLE: 0.0 bps net after spread. Q60r_5 on XLK: -0.3 bps net.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not apply the climax pair setup to XLK or XLE on this evidence.",
+   "quote": "| Q60f_5 | XLE | follow | 657 | 7.9 | 0.0 | 5.30 | 0.000 | 0.7 / 6.0 | 7/9 | 0.0 bps a trade after spread",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "XLK",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Second entry after new 20-bar low/high loses money",
+   "timeframe": "5-min",
+   "context": "Q90f_5 and Q90r_5 (stop entry, stop past the lowest low, 1x or 2x target) lost in every year. Net bps per trade: XLE -18.4/-17.4, XLF -11.2/-10.0, XLK -10.7/-9.8.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Avoid trading second-entry reversals after a new 20-bar extreme on these ETFs.",
+   "quote": "| Q90f_5 | XLE | follow | 2098 | -10.2 | -18.4 | -6.32 | 0.000 | -4.9 / -4.0 | 0/9 |",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "XLE",
+    "XLF",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Afternoon resumption: too few trades",
+   "timeframe": "5-min",
+   "context": "Q55 = strong morning, quiet midday, then a stop entry beyond the midday range. Only 5 trades on SPY (20.5 bps net, q 0.068) and 8 on QQQ (12.3 bps, q 0.13). Could be luck.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "only 5 trades; q 0.07 (could be luck)",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap-day EMA flag: few trades, negative",
+   "timeframe": "5-min",
+   "context": "Q30f_5 on XLF: 26 trades at -25.7 bps net. Q30r_5 on XLE: 31 trades at -28.7 bps net. Neither is significant.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "only 26 trades; q 0.07 (could be luck); -25.7 bps a trade after spread",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "News and insider rules produced no candidates",
+   "timeframe": "other min / intraday 09:35-15:55",
+   "context": "Non-5-min tests (52), including the GDELT news (N1-N4) and SEC insider (I1-I5) rules: 0 below q 0.05, 0 candidates. Best was I2 XLF at t 2.00.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| other min | 52 | 0 | 0 | I2 XLF (2.00) |",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-11",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method",
+   "timeframe": "5-min",
+   "context": "Returns are per trade, with no stops. Entry at the open of the bar after the signal; exit at 15:55 unless the rule says otherwise; spread deducted. Full-form tests use a stop entry, a stop, and a 2x target, and count each day's trades as one result.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-12",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Event tags not yet available",
+   "timeframe": "daily",
+   "context": "CPI and jobs tags were not fetched. News tags cover only 66 sessions (news_build 56, news_surge 30).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "- cpi: not fetched yet\n- jobs: not fetched yet",
+   "id": "research-patterns-scan-round4-news-insider-2026-12-14-13",
+   "source": "knowledge-base/research/patterns/scan-round4-news-insider-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

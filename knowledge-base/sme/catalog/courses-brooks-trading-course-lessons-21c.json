@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+ "hash": "e413eac846a1851e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:42:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; all candidate rules are explicitly untested with no test results reported. 'Very big', 'average' bars and R20 are not fully defined here. Failed-reversal buy details beyond the candidate rule are vague. No instrument-specific guidance; no ETF data.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Small risk is not an edge",
+   "timeframe": "intraday",
+   "context": "Counter-trend reversal trades with small stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking many low-risk counter-trend reversals; hoping a trade works signals low probability",
+   "quote": "Beginners hunt reversals because the stop is small, but low-risk counter-trend trades usually have low probability, so the small losses pile up (\"a thousand paper cuts\").",
+   "id": "courses-brooks-trading-course-lessons-21c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't short too early after strong bull breakout",
+   "timeframe": "5-minute",
+   "context": "Strong breakout with 3 consecutive bull bars closing on their highs; at least one more leg likely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Wedge tops and second-entry shorts on small bear pullback bars with big lower tails; wait for trend-line break and real selling pressure",
+   "quote": "After a strong breakout with 3 consecutive bull bars closing on their highs, at least one more leg is likely. Small pullback bear bars with big lower tails show little selling pressure, so wedge tops and second-entry shorts there usually become bull flags.",
+   "id": "courses-brooks-trading-course-lessons-21c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Low probability trades must be swung",
+   "timeframe": "intraday",
+   "context": "Counter-trend/low-probability entries need big reward; scalps only for high-probability with-trend trades",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing target (big reward) for low-probability trades, not scalp",
+   "avoid": "Scalping low-probability trades (negative equation)",
+   "quote": "A low-probability trade needs a big reward. Scalping it gives a negative equation. Scalps belong with high-probability, with-trend trades.",
+   "id": "courses-brooks-trading-course-lessons-21c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Expert buys the failed reversal",
+   "timeframe": "5-minute",
+   "context": "Bull trend; counter-trend reversal attempt fails into a bull flag",
+   "entry": "Buy the failed reversal back up (candidate: buy stop above next bull signal bar within 3 bars after a triggered bear signal bar)",
+   "stop": "Wider stop below the bull flag / pullback low",
+   "exit": "Candidate rule: 2R",
+   "avoid": "",
+   "quote": "Experts buy the failed reversal back up with a wider stop below the bull flag",
+   "id": "courses-brooks-trading-course-lessons-21c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pressure decides minor vs major reversal",
+   "timeframe": "5-minute",
+   "context": "Trend-line break of an existing trend; major reversal = two legs ~20 bars",
+   "entry": "Major reversal requires 2-3 very big trend bars closing on extremes or ~10 smaller bars at the break",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting major reversal with only 2-4 average bars; sideways more likely",
+   "quote": "A major reversal (two legs, about 20 bars) needs pressure on the trend-line break: 2-3 very big trend bars closing on their extremes, or about 10 smaller bars. Only 2-4 average bars, or 3 average bear bars against a bull trend, means a minor reversal into a flag or range.",
+   "id": "courses-brooks-trading-course-lessons-21c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range comes before opposite trend",
+   "timeframe": "intraday",
+   "context": "Trends usually become a range first; minor reversal with strong bars can set up major reversal on next test (HL MTR, failure near old high)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trends usually turn into a trading range before an opposite trend, and the range is where the other side builds pressure.",
+   "id": "courses-brooks-trading-course-lessons-21c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR outcome odds",
+   "timeframe": "intraday",
+   "context": "Major trend reversal entries",
+   "entry": "",
+   "stop": "",
+   "exit": "Needs at least 2x reward; most profitable reversals are 20-40 bar swings",
+   "avoid": "",
+   "quote": "A major trend reversal gives about a 40% chance of a swing, so it needs at least a 2x reward. Only about 20% become a big opposite trend.",
+   "id": "courses-brooks-trading-course-lessons-21c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Nested patterns raise reversal odds",
+   "timeframe": "multiple",
+   "context": "Small pattern in final leg of bigger same-kind pattern, e.g. small wedge as push 3 of big wedge; strongest when counts share one strong signal bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A small pattern in the final leg of a bigger one of the same kind (a small wedge as push 3 of a big wedge) has higher reversal odds.",
+   "id": "courses-brooks-trading-course-lessons-21c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failure near the old high (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Close ≥1×R20 below bull trend line, then rally to within 0.5×R20 of trend high",
+   "entry": "Sell stop below a bear reversal bar",
+   "stop": "Above the high",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "After a close ≥ 1 × R20 below the bull trend line, a rally back to within 0.5 × R20 of the trend high: sell stop below a bear reversal bar. Stop above the high, target 2R.",
+   "id": "courses-brooks-trading-course-lessons-21c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-leg filter (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "3 consecutive good bull bars at a breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorts on first pullback whose bear bars have body <40% of range or lower tails ≥40%",
+   "quote": "After 3 consecutive good bull bars at a breakout, block shorts on the first pullback whose bear bars have body < 40% of range or lower tails ≥ 40%.",
+   "id": "courses-brooks-trading-course-lessons-21c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+ "hash": "4a339c3b06519dc2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:46:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Rule definitions are terse (e.g. 'big good signal bar', 'good signal bars', EMA length, 'trading-range daily') with details deferred to rules.md section 7, not included. Q14s, Q21, Q31 results not in top 25, so their outcomes are unknown. Brooks full-form tests count each day's trades as one result. No stop/size guidance beyond test mechanics. Vault (2025+) not tested; all results stage 1 only.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scan verdict: no test passed",
+   "timeframe": "5-min",
+   "context": "Stage-1 chart-only scan, design years 2016-2024, 128 tests, 3205 counted for luck check",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**No test met every rule.** Nothing here is ready to become a strategy on this evidence.",
+   "id": "research-patterns-scan-q-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method",
+   "timeframe": "5-min",
+   "context": "Returns per trade in bps, no stops, spread deducted",
+   "entry": "Open of bar after signal",
+   "stop": "None (except f_ full-form tests)",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-q-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q20s_5 trend from the open on QQQ: closest but failed",
+   "timeframe": "5-min",
+   "context": "Big good signal bar in bars 1-3, follow its direction; 1432 trades, net 7.7 bps, t 3.14, q 0.011, 8/9 years",
+   "entry": "Next bar's open after big good signal bar in bars 1-3, in its direction",
+   "stop": "None",
+   "exit": "15:55",
+   "avoid": "Failed: weak or reversed in 2021-2024 (half t 0.9)",
+   "quote": "| Q20s_5 | QQQ | follow | 1432 | 8.2 | 7.7 | 3.14 | 0.011 | 3.7 / 0.9 | 8/9 | weak or reversed in 2021-2024 |",
+   "id": "research-patterns-scan-q-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend from the open (Brooks), hold variant",
+   "timeframe": "5-min",
+   "context": "Tested rule; not validated",
+   "entry": "Big good signal bar in bars 1-3 its way; next bar's open",
+   "stop": "None",
+   "exit": "Hold to 15:55",
+   "avoid": "Not ready as strategy; recent half weak",
+   "quote": "**Q20s_5**: Trend from the open: big good signal bar in bars 1-3 its way; next bar's open, hold to 15:55; 5-min bars",
+   "id": "research-patterns-scan-q-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q75s_5 one-swing-day on QQQ: possible luck",
+   "timeframe": "5-min",
+   "context": "Side with more good signal bars in first two hours; 2252 trades, net 4.7 bps, t 2.40, q 0.087, 8/9 years",
+   "entry": "Side with more good signal bars in first 2 hours",
+   "stop": "None",
+   "exit": "15:55",
+   "avoid": "q 0.09 could be luck",
+   "quote": "| Q75s_5 | QQQ | follow | 2252 | 5.2 | 4.7 | 2.40 | 0.087 | 1.5 / 1.9 | 8/9 | q 0.09 (could be luck) |",
+   "id": "research-patterns-scan-q-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q50s_5 first EMA touch on XLK: negative after spread",
+   "timeframe": "5-min",
+   "context": "With-trend after first EMA touch following 20 bars away; gross 5.1 bps, net -2.1, q 0.089",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Net negative after spread; q 0.09",
+   "quote": "| Q50s_5 | XLK | follow | 1206 | 5.1 | -2.1 | 2.39 | 0.089 | 1.0 / 2.4 | 8/9 | q 0.09 (could be luck); -2.1 bps a trade after spread |",
+   "id": "research-patterns-scan-q-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "First EMA touch full-form (stop entry, target trend extreme) loses",
+   "timeframe": "5-min",
+   "context": "Q50f_5 negative net in all listed ETFs, e.g. XLK -14.4 bps (t -5.71), XLE -18.7, XLF -11.1, IWM -4.4, GLD -4.8, SPY -2.2",
+   "entry": "Stop entry after first EMA touch after 20 bars away",
+   "stop": "Past the pullback",
+   "exit": "Trend extreme",
+   "avoid": "Consistently reversed in both halves",
+   "quote": "| Q50f_5 | XLK | follow | 446 | -8.2 | -14.4 | -5.71 | 0.000 | -4.3 / -3.8 | 1/9 | -14.4 bps a trade after spread; weak or reversed in 2016-2020; weak or reversed in 2021-2024; same direction in 1/9 years |",
+   "id": "research-patterns-scan-q-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLK",
+    "XLE",
+    "XLF",
+    "IWM",
+    "GLD",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "First EMA touch 2x target variant loses",
+   "timeframe": "5-min",
+   "context": "Q50r_5 net negative: XLF -12.1, XLE -18.2, XLK -13.0, IWM -5.4, GLD -4.3 bps",
+   "entry": "Stop entry",
+   "stop": "Past the pullback",
+   "exit": "2x target",
+   "avoid": "Reversed in both halves",
+   "quote": "| Q50r_5 | XLE | follow | 471 | -10.2 | -18.2 | -4.06 | 0.000 | -2.7 / -3.2 | 1/9 | -18.2 bps a trade after spread; weak or reversed in 2016-2020; weak or reversed in 2021-2024; same direction in 1/9 years |",
+   "id": "research-patterns-scan-q-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE",
+    "XLK",
+    "IWM",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "One swing a day, 2x target variant loses",
+   "timeframe": "5-min",
+   "context": "Q75r_5 XLF 1476 trades -12.0 bps 0/9 years; XLE -14.8 bps",
+   "entry": "Stop entry in first two hours",
+   "stop": "Past signal bar",
+   "exit": "2x target",
+   "avoid": "Reversed both halves",
+   "quote": "| Q75r_5 | XLF | follow | 1476 | -8.2 | -12.0 | -4.82 | 0.000 | -3.7 / -3.0 | 0/9 | -12.0 bps a trade after spread; weak or reversed in 2016-2020; weak or reversed in 2021-2024; same direction in 0/9 years |",
+   "id": "research-patterns-scan-q-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trend from open full-form loses on XLF/XLE",
+   "timeframe": "5-min",
+   "context": "Q20f_5 and Q20h_5: XLF -10.1/-11.5 bps, XLE -17.0/-17.3 bps",
+   "entry": "Stop entry",
+   "stop": "Past the day's other extreme",
+   "exit": "2x target or run to 15:55",
+   "avoid": "Negative after spread both halves",
+   "quote": "| Q20h_5 | XLF | follow | 966 | -7.7 | -11.5 | -3.20 | 0.009 | -2.2 / -2.3 | 0/9 | -11.5 bps a trade after spread; weak or reversed in 2016-2020; weak or reversed in 2021-2024; same direction in 0/9 years |",
+   "id": "research-patterns-scan-q-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Q75f_5 XLE top t is an artifact of 2 trades",
+   "timeframe": "5-min",
+   "context": "Only 2 trades; reported t meaningless",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Ignore tiny-sample results",
+   "quote": "only 2 trades; weak or reversed in 2016-2020; same direction in 0/0 years",
+   "id": "research-patterns-scan-q-2026-12-14-11",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Yesterday's high/low double-failure full-form loses",
+   "timeframe": "5-min",
+   "context": "Q14f_5 XLE -16.9 bps, XLK -11.3 bps",
+   "entry": "Stop entry on failed breakout of yesterday's high/low (twice)",
+   "stop": "Past signal bar",
+   "exit": "2x target",
+   "avoid": "Negative after spread",
+   "quote": "| Q14f_5 | XLE | follow | 451 | -8.7 | -16.9 | -2.72 | 0.038 | -2.0 / -1.9 | 2/9 |",
+   "id": "research-patterns-scan-q-2026-12-14-12",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLE",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Spread cost is large on XLE/XLK/XLF",
+   "timeframe": "5-min",
+   "context": "Gross-to-net gap ~8 bps on XLE (e.g. -10.7 to -18.7), ~6-7 on XLK, ~4 on XLF, vs <1 on QQQ/SPY/IWM",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Q50f_5 | XLE | follow | 438 | -10.7 | -18.7 | -5.08 | 0.000 | -3.6 / -3.6 | 1/9 |",
+   "id": "research-patterns-scan-q-2026-12-14-13",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "XLE",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Event tag counts available",
+   "timeframe": "daily",
+   "context": "Design-year tags: fomc 71, opex 106, quad_witching 36, eia_gas 385, month_end 107, etc.; cpi and jobs not fetched",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fomc 71, fomc_next_day 71, fomc_unscheduled 1, month_end 107, month_start 321, opex 106, quad_witching 36",
+   "id": "research-patterns-scan-q-2026-12-14-14",
+   "source": "knowledge-base/research/patterns/scan-Q-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

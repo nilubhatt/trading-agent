@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+ "hash": "4a897e3444fab0a2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:42:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; probabilities (80%, 75%, 40%, 60%) are Brooks's stated figures, not tested here. Candidate rules are untested. No exact stop/target values for most setups beyond 1x/2x risk; 'strong trend' and 'strong breakout' not quantified beyond 2 consecutive breakout trend bars. No instrument-specific details.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Reversal is earliest entry: big reward, low probability",
+   "timeframe": "5-min",
+   "context": "Trend reversal attempts",
+   "entry": "Reversal entry is earliest; later entries (H1/H2/H3, wedge flags, L2s, double tops, surprise-bar closes) have higher probability",
+   "stop": "Later entries need a wider stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "It has the biggest reward and often the smallest risk of the whole trend, but a low probability. Later entries have a higher probability but a wider stop.",
+   "id": "courses-brooks-trading-course-lessons-21b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Never too late once Always In",
+   "timeframe": "5-min",
+   "context": "Market clearly Always In",
+   "entry": "Many later setups: H1/H2/H3, wedge flags, L2s, double tops, closes of surprise bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Once the market is clearly Always In, it is never too late to enter, and there are many later setups",
+   "id": "courses-brooks-trading-course-lessons-21b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Major reversal needs trend-line break plus break of major HL/LH",
+   "timeframe": "5-min",
+   "context": "Deciding whether a trend has ended",
+   "entry": "Treat failed reversal attempts as with-trend flags until both conditions occur",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades before both the channel/trend-line break and the major higher-low (or lower-high) break",
+   "quote": "A bull trend ends only after a break below its channel or trend line and then a break below a major higher low. Until then, failed reversal attempts are just bull flags.",
+   "id": "courses-brooks-trading-course-lessons-21b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% rule",
+   "timeframe": "5-min",
+   "context": "Strong trends; support/resistance tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting resistance to hold in strong bull trend or support in bear trend",
+   "quote": "About 80% of trend reversal attempts fail. In a strong bull trend about 80% of resistance fails, and in a bear trend most support fails, because trends have inertia.",
+   "id": "courses-brooks-trading-course-lessons-21b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "All trends end at S/R",
+   "timeframe": "5-min",
+   "context": "Price at support/resistance",
+   "entry": "Watch behaviour at the level",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Yet all bull trends end at resistance and all bear trends end at support, so keep watching behaviour there",
+   "id": "courses-brooks-trading-course-lessons-21b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend reversals in strong trend are scalps",
+   "timeframe": "5-min",
+   "context": "Strong trend",
+   "entry": "Counter-trend reversal",
+   "stop": "",
+   "exit": "Scalp only (candidate: 1x risk target)",
+   "avoid": "Swinging counter-trend in a strong trend",
+   "quote": "Counter-trend reversals in a strong trend are scalps only",
+   "id": "courses-brooks-trading-course-lessons-21b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trapped-trader with-trend entry",
+   "timeframe": "5-min",
+   "context": "Bear trend (mirror in bull: H2/H3 or wedge bull flag)",
+   "entry": "Sell stop below an L2 or wedge lower high with a bear signal bar closing in bottom third",
+   "stop": "Above the lower high",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a bear trend, an L2 or wedge lower high with a bear signal bar (bottom-third close): sell stop below it, with the stop above the lower high.",
+   "id": "courses-brooks-trading-course-lessons-21b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First rally after strong selloff fails",
+   "timeframe": "5-min",
+   "context": "After a strong selloff",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the first rally as a reversal",
+   "quote": "The first rally after a strong selloff usually fails into a lower high and at least a small second leg",
+   "id": "courses-brooks-trading-course-lessons-21b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late biggest bars = exhaustion",
+   "timeframe": "5-min",
+   "context": "Biggest bear bars appearing 20+ bars into a bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reading late big bars as measuring gaps",
+   "quote": "The biggest bear bars coming 20+ bars into a bear trend point to an exhaustion gap more than a measuring gap.",
+   "id": "courses-brooks-trading-course-lessons-21b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bear channel overshoot reverses",
+   "timeframe": "5-min",
+   "context": "Breakout below a bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bear breakout below a bear channel reverses up within 5 bars about 75% of the time",
+   "id": "courses-brooks-trading-course-lessons-21b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Channel-overshoot fade (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "15+ bar channel",
+   "entry": "After a 5-min close beyond trend-channel line, stop entry on first opposite signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trigger: a 5-min close beyond the trend-channel line of a 15+ bar channel.",
+   "id": "courses-brooks-trading-course-lessons-21b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trader's equation: early vs late entry odds",
+   "timeframe": "5-min",
+   "context": "Reversal setups",
+   "entry": "Early reversal entry ~40% win at 2x reward; waiting for strong breakout ~60%",
+   "stop": "Later entry: stop stays at reversal extreme (wider)",
+   "exit": "Early: 2x+ risk target",
+   "avoid": "",
+   "quote": "Reversal setups with a reward of 2x risk or more win only about 40%. Waiting for a strong breakout raises the odds to about 60% but widens the stop and shrinks the reward left.",
+   "id": "courses-brooks-trading-course-lessons-21b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No high-prob, small-risk, big-reward trade",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "There is no trade with high probability, small risk and big reward, because no one would take the other side",
+   "id": "courses-brooks-trading-course-lessons-21b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Cup and handle",
+   "timeframe": "5-min",
+   "context": "Reversal (cup) followed by pullback (handle)",
+   "entry": "Bottoms: buy reversal, breakout, or handle (often HL MTR). Tops: sell breakout below handle (LH MTR/head and shoulders)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bottoms: buy the reversal, the breakout, or the handle (often an HL MTR). Tops: sell the breakout below the handle (LH MTR / head and shoulders)",
+   "id": "courses-brooks-trading-course-lessons-21b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Handle entry (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "After breakout from flag or reversal; 1-3 bar pullback holds breakout point",
+   "entry": "Stop entry beyond next with-trend bar",
+   "stop": "Beyond the handle",
+   "exit": "New extreme or measured move",
+   "avoid": "Pullback that fails to hold breakout point",
+   "quote": "if the 1-3 bar pullback holds the breakout point, use a stop entry beyond the next with-trend bar. Stop beyond the handle. Target a new extreme or a measured move.",
+   "id": "courses-brooks-trading-course-lessons-21b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Micro cup and handle: post-breakout pullback is just a flag",
+   "timeframe": "5-min",
+   "context": "After flag breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating small pullback after flag breakout as opposite-trend reversal",
+   "quote": "The small pullback after a flag breakout is usually just another smaller flag, not a reversal into the opposite trend",
+   "id": "courses-brooks-trading-course-lessons-21b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

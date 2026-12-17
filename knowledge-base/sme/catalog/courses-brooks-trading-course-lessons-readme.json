@@ -1,21 +1,21 @@
 {
  "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
- "hash": "d6bcc9d0aba1ab7a",
+ "hash": "fb1707673a413bd6",
  "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
- "at": "2026-12-16T23:46:22+00:00",
+ "at": "2026-12-17T01:43:14+00:00",
  "dropped_unquoted": 0,
- "gaps": "This is an index/README, not lesson content. All items come from terse lesson-title summaries, with no full entry triggers, stop placement or targets. Abbreviations (BOM, MTR, TTR, BLSHS, MM, PB, DB, LH) are only implied. Probabilities are Al Brooks' claims as paraphrased, not test results; all records are marked untested. No ETF-specific or timeframe-specific details are given beyond the note that rules are translated for 5-minute bars. Several lessons report missed caption spans (e.g. 15C ~16:07-16:12, 15H ~41:36-41:45, 18D outro end). Details are in the per-lesson .md/.jsonl files, which are not included here.",
+ "gaps": "This is an index README, not a lesson. Each item comes from a terse, paraphrased lesson-title summary; full entry, stop and exit details live in the per-lesson .md/.jsonl files, which are not included here. Abbreviations are left undefined in the source (BOM, LOM, MTR, MM, TL, H2/L2, BLSHS, PB). Stop distances and exact entry triggers are mostly absent. None of the rules are tested yet ('tested' = false). The source names no specific ETFs. Probabilities are Al Brooks' general figures, partly from forex/futures context (e.g. a forex 10-pip target with a 30-50 pip stop). The index gives no test results.",
  "items": [
   {
    "kind": "fact",
-   "name": "Lesson records are untested paraphrases",
-   "timeframe": "5-minute (rule field target)",
-   "context": "Every record is our paraphrase of Al Brooks. The 'rule' field is our own if-then translation for 5-minute bars, not Al's words.",
+   "name": "Records are untested paraphrases",
+   "timeframe": "5-minute",
+   "context": "Each lesson record has an if-then 'rule' field written for 5-minute bars; it is the team's translation, not Al's words.",
    "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Do not treat a record as validated until the research loop has tested it.",
-   "quote": "tested | false until the research loop tests it",
+   "avoid": "Do not treat the rules as validated; the 'tested' field stays false until the research loop tests them.",
+   "quote": "false until the research loop tests it",
    "id": "courses-brooks-trading-course-lessons-readme-01",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -23,32 +23,16 @@
    ]
   },
   {
-   "kind": "principle",
-   "name": "80% rule: most breakouts fail",
-   "timeframe": "unspecified",
-   "context": "Breakout attempts out of trading ranges.",
+   "kind": "fact",
+   "name": "Most range breakout attempts fail",
+   "timeframe": "intraday bars",
+   "context": "Trading ranges; setups tend to drift toward the middle (50%) of the range.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "80% rule, most breakouts fail; reversal is a breakout; TR = BLSHS",
+   "quote": "80% of BO attempts fail; setups gravitate to 50%",
    "id": "courses-brooks-trading-course-lessons-readme-02",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "setup",
-   "name": "Fade trading range breakouts",
-   "timeframe": "unspecified",
-   "context": "Trading range. Breakout attempts fail about 80% of the time, even strong ones. Expect a second leg.",
-   "entry": "Fade the range breakout. No entry trigger is given in the index.",
-   "stop": "Not specified",
-   "exit": "Not specified",
-   "avoid": "",
-   "quote": "perverse logic: fade range breakouts (80% fail even strong), firms build climaxes to trap the other side, no pullback forces chasing, expect a second leg",
-   "id": "courses-brooks-trading-course-lessons-readme-03",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -57,30 +41,14 @@
   {
    "kind": "fact",
    "name": "Pullback vs trading range by bar count",
-   "timeframe": "bars (likely 5-minute)",
-   "context": "Whether sideways action is a pullback or a range is a matter of belief, not shape. Odds reach about 50/50 near 20 bars, and are 51-52% at 20-30 bars.",
+   "timeframe": "bars (5-minute implied)",
+   "context": "A pullback reaches roughly 50/50 odds of being a trading range at about 20 bars, and 51-52% at 20-30 bars.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "pullback vs trading range (belief, not shape; ~20 bars to 50/50, 51-52% at 20-30 bars)",
-   "id": "courses-brooks-trading-course-lessons-readme-04",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Minimum trading range definition",
-   "timeframe": "bars",
-   "context": "A minimum trading range is 3 legs and 20 bars, below a major higher low. Setups gravitate to the 50% level.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "",
-   "quote": "minimum TR = 3 legs, 20 bars, below a major higher low; hallmarks confusion and disappointment; 80% of BO attempts fail; setups gravitate to 50%",
-   "id": "courses-brooks-trading-course-lessons-readme-05",
+   "quote": "~20 bars to 50/50, 51-52% at 20-30 bars",
+   "id": "courses-brooks-trading-course-lessons-readme-03",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -88,15 +56,15 @@
   },
   {
    "kind": "setup",
-   "name": "Buy low sell high in a trading range, scaling in",
-   "timeframe": "unspecified",
-   "context": "Every trading range has a reasonable buy (double bottom bull flag) and a reasonable sell (lower-high major trend reversal).",
-   "entry": "Limit orders placed one scalp apart.",
-   "stop": "Total risk across all entries equals one trade.",
-   "exit": "Not specified",
+   "name": "Buy low, sell high in a trading range with scale-in",
+   "timeframe": "intraday bars",
+   "context": "Inside a trading range; every range has a reasonable buy and a reasonable sell.",
+   "entry": "Limit orders placed a scalp apart, scaling in.",
+   "stop": "Size so that total risk across all entries equals one trade's risk.",
+   "exit": "Not specified in this index.",
    "avoid": "",
-   "quote": "every TR has a reasonable buy and sell (DB bull flag vs LH MTR); BLSHS, scale in with limits a scalp apart, total risk = one trade",
-   "id": "courses-brooks-trading-course-lessons-readme-06",
+   "quote": "BLSHS, scale in with limits a scalp apart, total risk = one trade",
+   "id": "courses-brooks-trading-course-lessons-readme-04",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -104,15 +72,15 @@
   },
   {
    "kind": "fact",
-   "name": "Breakout mode exception to the 80% rule",
+   "name": "Breakout above a channel vs breakout from a range",
    "timeframe": "bars",
-   "context": "In breakout mode (BOM), the first breakout fails 50% of the time. A bull breakout above a bull channel fails 75% of the time within about 5 bars, versus a 60% measured move from a trading range.",
+   "context": "A bull breakout above a bull channel fails 75% of the time within about 5 bars. A breakout from a trading range reaches a measured move 60% of the time.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "BOM is the exception to the 80% rule (50% first-BO failure, 50/50); bull BO above a bull channel fails 75% within ~5 bars vs 60% MM from a TR",
-   "id": "courses-brooks-trading-course-lessons-readme-07",
+   "quote": "bull BO above a bull channel fails 75% within ~5 bars vs 60% MM from a TR",
+   "id": "courses-brooks-trading-course-lessons-readme-05",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -122,13 +90,13 @@
    "kind": "fact",
    "name": "20+ bar trading range is breakout mode",
    "timeframe": "bars",
-   "context": "A range of 20+ bars is breakout mode: resumption vs reversal is about 50/50. Reversal comes via a major trend reversal; resumption via double top/bottom, triangle or wedge.",
+   "context": "A range of 20+ bars is in breakout mode: resumption vs reversal is about 50/50, and the first breakout works about 50% of the time.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "a TR of 20+ bars is BOM (resumption vs reversal ~50/50, first BO ~50%; reversal via MTR, resumption via DT/DB, triangle, wedge)",
-   "id": "courses-brooks-trading-course-lessons-readme-08",
+   "quote": "a TR of 20+ bars is BOM (resumption vs reversal ~50/50, first BO ~50%",
+   "id": "courses-brooks-trading-course-lessons-readme-06",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -138,12 +106,44 @@
    "kind": "fact",
    "name": "Channels become trading ranges",
    "timeframe": "bars",
-   "context": "Channels turn into ranges 75% of the time. A tight channel of 20+ bars is climactic: 70-75% chance of 20 bars sideways-up.",
+   "context": "Channels turn into trading ranges about 75% of the time; every channel is a flag (75%).",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "channels become TRs (75%, targets), tight channel exception and 20+ bar tight channel climactic (70-75% 20 bars sideways-up)",
+   "quote": "channels become TRs (75%, targets)",
+   "id": "courses-brooks-trading-course-lessons-readme-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight trading range: wait",
+   "timeframe": "bars",
+   "context": "Tight trading range is dead money, about 50/50, with a slight tilt from the moving average and the <20-bar direction.",
+   "entry": "Wait for the breakout.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry scalps inside a tight trading range fail.",
+   "quote": "tight trading range (dead money, stop-entry scalps fail, wait for BO; 50/50 with slight MA and <20-bar tilt)",
+   "id": "courses-brooks-trading-course-lessons-readme-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ledges act as magnets",
+   "timeframe": "intraday to multi-day",
+   "context": "A ledge is 3+ identical highs or lows; 4-5+ is a stronger magnet. Price breaks through 80% of the time, then pulls back into the ledge 80% of the time, usually within 1-3 days, sometimes up to a week.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not for forex.",
+   "quote": "ledges (3+ identical highs/lows, 4-5+ stronger magnet; 80% break through, then 80% pullback into it, usually within 1-3 days, can take a week; not for forex)",
    "id": "courses-brooks-trading-course-lessons-readme-09",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -151,15 +151,15 @@
    ]
   },
   {
-   "kind": "principle",
-   "name": "Every channel is a flag",
-   "timeframe": "unspecified",
-   "context": "Channels act as flags 75% of the time.",
-   "entry": "",
-   "stop": "",
+   "kind": "rule",
+   "name": "Limit-order market size condition",
+   "timeframe": "bars",
+   "context": "Limit-order (buy/sell zone) trading with scale-in and wide stops needs a range at least 3x the minimum scalp and at least 3x the average bar.",
+   "entry": "Buy/sell zones, scaling in.",
+   "stop": "Wide stops.",
    "exit": "",
-   "avoid": "",
-   "quote": "every channel is a flag (75%)",
+   "avoid": "Ranges smaller than 3x the minimum scalp or 3x the average bar.",
+   "quote": "range >= 3x minimum scalp and 3x average bar",
    "id": "courses-brooks-trading-course-lessons-readme-10",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -168,14 +168,14 @@
   },
   {
    "kind": "rule",
-   "name": "Tight trading range: wait for breakout",
-   "timeframe": "unspecified",
-   "context": "A tight trading range is dead money, about 50/50. There is a slight tilt from the moving average and if under 20 bars. A major trend reversal can form in one 40% of the time, in 2 legs.",
-   "entry": "Wait for the breakout.",
+   "name": "Don't bet on the breakout from the range middle",
+   "timeframe": "bars",
+   "context": "Trading range.",
+   "entry": "Fade breakouts using buy low, sell high; take entries close to the range edges.",
    "stop": "",
-   "exit": "",
-   "avoid": "Stop-entry scalps inside a tight trading range fail.",
-   "quote": "tight trading range (dead money, stop-entry scalps fail, wait for BO; 50/50 with slight MA and <20-bar tilt)",
+   "exit": "Scalp, or winners turn into losers.",
+   "avoid": "The middle of the range is a bad area.",
+   "quote": "don't bet on the BO (middle is a bad area, 80% fail, fade with BLSHS, scalp or winners turn to losers, close entries at the edges)",
    "id": "courses-brooks-trading-course-lessons-readme-11",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -183,15 +183,15 @@
    ]
   },
   {
-   "kind": "fact",
-   "name": "Ledges as magnets",
-   "timeframe": "intraday to multi-day",
-   "context": "A ledge is 3+ identical highs or lows; 4-5+ makes a stronger magnet. Price breaks through 80% of the time, then pulls back into it 80% of the time, usually within 1-3 days, sometimes a week.",
+   "kind": "principle",
+   "name": "Strong breakout checklist",
+   "timeframe": "bars",
+   "context": "Signs of a strong breakout: a big bar; follow-through within 1-4 bars; consecutive trend bars; small tails; a close beyond the 40-60 bar extreme.",
    "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Not for forex.",
-   "quote": "ledges (3+ identical highs/lows, 4-5+ stronger magnet; 80% break through, then 80% pullback into it, usually within 1-3 days, can take a week; not for forex)",
+   "avoid": "",
+   "quote": "strong BO checklist (big bar, follow-through 1-4 bars, consecutive trend bars, small tails, close beyond 40-60 bar extreme)",
    "id": "courses-brooks-trading-course-lessons-readme-12",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -199,15 +199,15 @@
    ]
   },
   {
-   "kind": "rule",
-   "name": "Limit order market size condition",
-   "timeframe": "unspecified",
-   "context": "Limit-order (range) trading uses buy/sell zones, scaling in and wide stops. It needs a range at least 3x the minimum scalp and 3x the average bar.",
-   "entry": "Limit orders in buy/sell zones, scaling in.",
-   "stop": "Wide stops.",
+   "kind": "fact",
+   "name": "Ranges often break the wrong way first",
+   "timeframe": "bars",
+   "context": "50% of trading ranges break the wrong way first.",
+   "entry": "",
+   "stop": "",
    "exit": "",
-   "avoid": "Ranges smaller than 3x the minimum scalp or 3x the average bar.",
-   "quote": "limit order market (buy/sell zones, scale in, wide stops; range >= 3x minimum scalp and 3x average bar",
+   "avoid": "",
+   "quote": "50% of TRs break the wrong way first",
    "id": "courses-brooks-trading-course-lessons-readme-13",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -215,15 +215,15 @@
    ]
   },
   {
-   "kind": "setup",
-   "name": "Surprise bar continuation",
-   "timeframe": "unspecified",
-   "context": "A surprise bar means the price is wrong. It gives a 60% (up to 70%) chance of a measured move.",
-   "entry": "A big bar carries big risk; buy a 50% pullback of it.",
-   "stop": "Not specified",
-   "exit": "Measured move.",
+   "kind": "principle",
+   "name": "Early trading-range-day signs",
+   "timeframe": "first 5-10 bars of session",
+   "context": "In the first 5-10 bars, these suggest a trading range day: dojis, tails, overlap, 5+ reversals, flat MA, no gap, LOM, prior session was a TR, anxiety.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
    "avoid": "",
-   "quote": "surprise bars (price is wrong; 60%, up to 70%, measured move; big bar big risk, buy 50% PB)",
+   "quote": "early TR-day signs (first 5-10 bars: dojis, tails, overlap, 5+ reversals, flat MA, no gap, LOM, prior session TR, anxiety)",
    "id": "courses-brooks-trading-course-lessons-readme-14",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -231,15 +231,15 @@
    ]
   },
   {
-   "kind": "rule",
-   "name": "Follow-through within ~10 bars",
-   "timeframe": "bars",
-   "context": "After a breakout: follow-through within about 10 bars, or the market is neutral. The first reversal after a tight channel is minor.",
+   "kind": "fact",
+   "name": "Trading range day returns to the open",
+   "timeframe": "daily session",
+   "context": "A trading range day tests the open. If the open is in the middle third of the day's range, the day closes near the open (doji day).",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "follow-through within ~10 bars or neutral; first reversal after a tight channel is minor",
+   "quote": "TR day tests the open, open in middle third closes near the open (doji day)",
    "id": "courses-brooks-trading-course-lessons-readme-15",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -248,14 +248,14 @@
   },
   {
    "kind": "fact",
-   "name": "Exhaustion vs measuring gap",
+   "name": "Follow-through window",
    "timeframe": "bars",
-   "context": "A late biggest bar 20+ bars into a trend suggests exhaustion. Climaxes usually lead to ranges. Weaker breakouts have deeper pullbacks.",
+   "context": "A breakout needs follow-through within about 10 bars, or the market is neutral.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "exhaustion or measuring gap (late biggest bar 20+ bars in); climaxes usually lead to ranges; weaker breakouts have deeper pullbacks",
+   "quote": "follow-through within ~10 bars or neutral",
    "id": "courses-brooks-trading-course-lessons-readme-16",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -263,15 +263,15 @@
    ]
   },
   {
-   "kind": "setup",
-   "name": "Fade weak setups, scale in",
-   "timeframe": "unspecified",
-   "context": "Limit-order scalpers fade stop-entry traders. Profit targets create support/resistance.",
-   "entry": "Fade weak setups, scaling in.",
-   "stop": "Not specified",
-   "exit": "Exit at the first entry price.",
+   "kind": "fact",
+   "name": "Surprise bars",
+   "timeframe": "bars",
+   "context": "A surprise bar means price is wrong; 60%, up to 70%, chance of a measured move.",
+   "entry": "Big bar means big risk; buy a 50% pullback.",
+   "stop": "",
+   "exit": "Measured move.",
    "avoid": "",
-   "quote": "limit-order scalpers fade stop-entry traders; fade weak setups and scale in, exit at first entry",
+   "quote": "surprise bars (price is wrong; 60%, up to 70%, measured move; big bar big risk, buy 50% PB)",
    "id": "courses-brooks-trading-course-lessons-readme-17",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -279,15 +279,15 @@
    ]
   },
   {
-   "kind": "risk",
-   "name": "Second-leg traps",
+   "kind": "fact",
+   "name": "Minor vs major reversal odds",
    "timeframe": "bars",
-   "context": "Second-leg traps occur beyond 20-50 bar extremes. Look left.",
+   "context": "Assume a reversal is minor until a trendline break lasts 10+ bars. Then a major trend reversal has ~40% odds (60% sideways or resumption).",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "2nd-leg traps beyond 20-50 bar extremes; beginners buy high, sell low",
+   "quote": "assume minor until a TL break lasting 10+ bars, then MTR ~40% (60% sideways/resumption)",
    "id": "courses-brooks-trading-course-lessons-readme-18",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -295,15 +295,15 @@
    ]
   },
   {
-   "kind": "principle",
-   "name": "Vacuum effect near magnets",
-   "timeframe": "unspecified",
-   "context": "Magnets pull price faster as it nears them. Price overshoots the edge, then reverses. Reversals are technical, not news.",
+   "kind": "rule",
+   "name": "Swing goal",
+   "timeframe": "bars",
+   "context": "Swing trade objective.",
    "entry": "",
    "stop": "",
-   "exit": "",
+   "exit": "2 legs, 20+ bars, reward more than 2x risk.",
    "avoid": "",
-   "quote": "vacuum effect (magnets pull faster as price nears; edge overshoot then reversal; order flow above support/below resistance; reversals are technical, not news",
+   "quote": "swing goal 2 legs, 20+ bars, reward > 2x risk",
    "id": "courses-brooks-trading-course-lessons-readme-19",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -311,16 +311,112 @@
    ]
   },
   {
-   "kind": "principle",
-   "name": "After a strong breakout, trade with it",
-   "timeframe": "unspecified",
-   "context": "After a strong breakout, the market either succeeds or reverses. Buy (or sell) for any reason in the breakout direction.",
-   "entry": "Any reason in the breakout direction.",
+   "kind": "fact",
+   "name": "Exhaustion and channel breakout reversal",
+   "timeframe": "bars",
+   "context": "The biggest bars 20+ bars into a trend signal exhaustion. A bear breakout below a bear channel reverses within 5 bars ~75% of the time.",
+   "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "succeed or reverse, buy (or sell) for any reason after a strong breakout",
+   "quote": "biggest bars 20+ bars into a trend = exhaustion, bear BO below bear channel reverses within 5 bars ~75%",
    "id": "courses-brooks-trading-course-lessons-readme-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trader's equation for reversals",
+   "timeframe": "bars",
+   "context": "Reversals with 2x reward succeed ~40%. Waiting for a strong breakout gives ~60%, but needs a wider stop. There are no perfect trades.",
+   "entry": "",
+   "stop": "Wider stop if waiting for the strong breakout.",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trader's Equation: 2x-reward reversals ~40%, wait for strong BO ~60% with wider stop, no perfect trades",
+   "id": "courses-brooks-trading-course-lessons-readme-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend reversals are scalps",
+   "timeframe": "bars",
+   "context": "Trading against the trend; trapped traders exit at H2/H3/L2/wedge flags.",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp only.",
+   "avoid": "",
+   "quote": "counter-trend reversals scalp only, trapped traders exit at H2/H3/L2/wedge flags",
+   "id": "courses-brooks-trading-course-lessons-readme-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs management style",
+   "timeframe": "bars",
+   "context": "Low-probability trades must be swung; scalps need high probability.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "low-probability trades must be swung, scalps need high probability",
+   "id": "courses-brooks-trading-course-lessons-readme-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pressure needed for a major reversal",
+   "timeframe": "bars",
+   "context": "A major reversal (2 legs, ~20 bars) needs 2-3 very big trend bars or ~10 smaller bars at the trendline break. 2-4 average bars means a minor reversal, and sideways is more likely.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "major reversal (2 legs, ~20 bars) needs 2-3 very big trend bars or ~10 smaller bars at the TL break, 2-4 average bars = minor reversal, sideways more likely",
+   "id": "courses-brooks-trading-course-lessons-readme-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fading three bull bars",
+   "timeframe": "bars",
+   "context": "3 consecutive bull bars closing on their highs make a second leg likely.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reversing short right after 3 consecutive bull bars closing on their highs.",
+   "quote": "3 consecutive bull bars on highs = second leg likely",
+   "id": "courses-brooks-trading-course-lessons-readme-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR payoff",
+   "timeframe": "bars",
+   "context": "A major trend reversal is ~40% to reach a swing with 2x reward. Only ~20% become a big opposite trend; at best a 20-40 bar swing.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MTR ~40% swing (2x reward), only ~20% big opposite trend, at best 20-40 bar swing",
+   "id": "courses-brooks-trading-course-lessons-readme-26",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"

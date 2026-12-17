@@ -1,0 +1,221 @@
+{
+ "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+ "hash": "d329e7a1486d63d4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:45:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "'Way: follow' is not defined. Pattern definitions (good signal bar, push, micro double, oo/ii/ioi) are referenced to rules.md, not given here. Brooks stop entry/stop/target placement not specified. Scan-form results have no stop. Whether negative results could be faded is not stated. Vault 2025+ not tested; results are stage 1 only. Exact news-exclusion criteria live in ordinary.py, not in this source.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scan test method (scan form)",
+   "timeframe": "5, 15, 60 min",
+   "context": "Design years 2016-01-04 to 2024-12-31; 864 tests, 2533 counted for the luck check",
+   "entry": "Open of the bar after the signal",
+   "stop": "None in scan form",
+   "exit": "15:55 unless the rule says otherwise",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks full-form test method (f_ ids)",
+   "timeframe": "5, 15, 60 min",
+   "context": "Each day's trades count as one result",
+   "entry": "Brooks stop entry",
+   "stop": "Brooks stop",
+   "exit": "2x target",
+   "avoid": "",
+   "quote": "Brooks full-form tests (ids with f_) use his stop entry, stop and 2x target, and count each day's trades as one result.",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Ordinary sessions only",
+   "timeframe": "session",
+   "context": "Rule fixed in ordinary.py before any results; excluded e.g. SPY 180, QQQ 391, XLK 391 sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "News-shock windows, SPY price shocks known by the open, big report days for the ETF's largest holdings",
+   "quote": "big-news sessions (news-shock windows, SPY price shocks known by the open, big report days for the ETF's largest holdings; rule in src/trading_agent/research/ordinary.py, written before any results) are left out.",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B9as_60 QQQ: single-pattern confluence, scan form",
+   "timeframe": "60 min",
+   "context": "Ordinary sessions; exactly one of wedge, micro double, double, expanding triangle at the bar; 'follow' way. 922 trades, 7.3 net bps/trade, t 3.36, q 0.004, 9/9 years",
+   "entry": "Open of next bar after signal",
+   "stop": "None (scan form)",
+   "exit": "15:55",
+   "avoid": "Big-news sessions (excluded from test)",
+   "quote": "| B9as_60~ord | QQQ | follow | 922 | 7.3 | 3.36 | 0.004 | 2.4 / 2.4 | 9/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B6uf_15 UNG: contracting triangle upside breakout, full form",
+   "timeframe": "15 min",
+   "context": "Ordinary sessions; upside breakout only; 483 trades, 10.6 net bps/trade, t 2.98, q 0.015, 8/9 years",
+   "entry": "Brooks stop entry",
+   "stop": "Brooks stop",
+   "exit": "2x target",
+   "avoid": "Big-news sessions (excluded from test)",
+   "quote": "| B6uf_15~ord | UNG | follow | 483 | 10.6 | 2.98 | 0.015 | 1.9 / 2.3 | 8/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B4lls_60 QQQ: double bottom lower low / top higher high, scan form",
+   "timeframe": "60 min",
+   "context": "Ordinary sessions; 406 trades, 9.6 net bps/trade, t 2.77, q 0.028, 9/9 years",
+   "entry": "Open of next bar after signal",
+   "stop": "None (scan form)",
+   "exit": "15:55",
+   "avoid": "Big-news sessions (excluded from test)",
+   "quote": "| B4lls_60~ord | QQQ | follow | 406 | 9.6 | 2.77 | 0.028 | 1.7 / 2.1 | 9/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B9af_60 QQQ: single-pattern confluence, full form",
+   "timeframe": "60 min",
+   "context": "Ordinary sessions; 764 trades, 4.8 net bps/trade, t 2.65, q 0.038, 8/9 years",
+   "entry": "Brooks stop entry",
+   "stop": "Brooks stop",
+   "exit": "2x target",
+   "avoid": "Big-news sessions (excluded from test)",
+   "quote": "| B9af_60~ord | QQQ | follow | 764 | 4.8 | 2.65 | 0.038 | 1.4 / 2.2 | 8/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B4s_60 QQQ: double bottom/top then good signal bar, scan form",
+   "timeframe": "60 min",
+   "context": "Ordinary sessions; 702 trades, 6.8 net bps/trade, t 2.62, q 0.041, 7/9 years",
+   "entry": "Open of next bar after signal",
+   "stop": "None (scan form)",
+   "exit": "15:55",
+   "avoid": "Big-news sessions (excluded from test)",
+   "quote": "| B4s_60~ord | QQQ | follow | 702 | 6.8 | 2.62 | 0.041 | 1.5 / 2.2 | 7/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candidates go to lab ladder",
+   "timeframe": "15/60 min",
+   "context": "Stage 1 scan; candidates still need lab testing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "5 test(s) met every rule and go on to become strategies for the lab ladder",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "5-min full-form Brooks patterns lose heavily on XLF/XLE/XLK",
+   "timeframe": "5 min",
+   "context": "Strongest 25 results are all negative, mostly 5-min f_ tests; e.g. B7f_5 XLF -32.4 net bps, B9af_5 XLE -57.1 net bps, 0/9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakout mode (B7f/B7bf), double (B4f/B4llf/B4hlf/B4bf), confluence B9af on 5-min for these ETFs",
+   "quote": "| B7f_5~ord | XLF | follow | 1964 | -23.2 | -32.4 | -27.34 | 0.000 | -23.3 / -15.0 | 0/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLF",
+    "XLE",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No 5-min candidates",
+   "timeframe": "5 min",
+   "context": "288 5-min tests, 110 with q<0.05, 0 candidates; 15-min 1; 60-min 4",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 5 min | 288 | 110 | 0 | B7f_5~ord XLF (-27.34) |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-11",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spread cost large vs gross on 5-min",
+   "timeframe": "5 min",
+   "context": "B9af_5 XLE gross -33.6 bps becomes -57.1 net",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| B9af_5~ord | XLE | follow | 1955 | -33.6 | -57.1 | -22.56 | 0.000 | -17.2 / -14.9 | 0/9 |",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-12",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Event tags status",
+   "timeframe": "daily",
+   "context": "CPI and jobs data not fetched; insider 0 days; earnings from 792 8-K filings",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "- cpi: not fetched yet\n- jobs: not fetched yet",
+   "id": "research-patterns-scan-b-ordinary-2026-12-14-13",
+   "source": "knowledge-base/research/patterns/scan-B-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

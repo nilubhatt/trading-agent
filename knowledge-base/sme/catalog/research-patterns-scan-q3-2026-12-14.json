@@ -1,0 +1,209 @@
+{
+ "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+ "hash": "3f98c9ecb0fe1581",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:46:42+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Rule definitions are terse (e.g., what counts as 'strong breakout', 'climax', 'swing', measured-move size); full text is in rules.md section 7, not included. 'Way' column labels 'follow'/'fade' vs rule direction are not explained. Only top 25 of 56 tests shown; SPY results not listed. Candidate criteria not fully stated. No event-filtered results given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scan verdict: no candidate passed",
+   "timeframe": "5-min",
+   "context": "Design years 2016-2024, 56 tests, luck check over 3261 tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not turn any tested rule into a strategy on this evidence",
+   "quote": "**No test met every rule.** Nothing here is ready to become a strategy on this evidence.",
+   "id": "research-patterns-scan-q3-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method",
+   "timeframe": "5-min",
+   "context": "Per-trade bps, no stops, entry at next bar open, exit 15:55, spread deducted; f_ tests use Brooks stop entry, stop and 2x target",
+   "entry": "Open of bar after signal",
+   "stop": "None (except full-form tests)",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-q3-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend from the open (Q20t_5) loses on XLF",
+   "timeframe": "5-min",
+   "context": "Brooks trend-from-open: stop entry, stop past day's other extreme, trail under each new swing",
+   "entry": "Stop entry with trend from open",
+   "stop": "Past the day's other extreme, trailed under swings",
+   "exit": "",
+   "avoid": "Following this on XLF: -11.9 bps net/trade, t -4.48, 0/9 years same direction",
+   "quote": "| Q20t_5 | XLF | follow | 966 | -8.1 | -11.9 | -4.48 | 0.000 | -3.6 / -2.7 | 0/9 |",
+   "id": "research-patterns-scan-q3-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend from the open (Q20t_5) loses on XLE",
+   "timeframe": "5-min",
+   "context": "Same rule on XLE",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Following on XLE: -17.7 bps net/trade, t -3.33, q 0.006, 0/9 years",
+   "quote": "| Q20t_5 | XLE | follow | 1052 | -9.5 | -17.7 | -3.33 | 0.006 | -3.3 / -1.3 | 0/9 |",
+   "id": "research-patterns-scan-q3-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failed strong breakout, measured-move (Q70f_5) loses on XLF",
+   "timeframe": "5-min",
+   "context": "Stop entry past its bottom, stop past its extreme, measured-move target",
+   "entry": "Stop entry past the failed breakout's bottom",
+   "stop": "Past its extreme",
+   "exit": "Measured-move target",
+   "avoid": "On XLF: -13.2 bps net, t -3.64, q 0.002, 1/9 years",
+   "quote": "| Q70f_5 | XLF | follow | 499 | -9.3 | -13.2 | -3.64 | 0.002 | -2.1 / -3.3 | 1/9 |",
+   "id": "research-patterns-scan-q3-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout above failed climax, measured-move (Q71f_5) loses on XLF",
+   "timeframe": "5-min",
+   "context": "Stop entry past its extreme, measured-move target",
+   "entry": "Stop entry past failed climax extreme",
+   "stop": "",
+   "exit": "Measured-move target",
+   "avoid": "On XLF: -10.4 bps net, t -2.65, q 0.046, 1/9 years",
+   "quote": "| Q71f_5 | XLF | follow | 478 | -6.6 | -10.4 | -2.65 | 0.046 | -1.0 / -3.1 | 1/9 |",
+   "id": "research-patterns-scan-q3-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q71s_5 fade XLF small positive but could be luck",
+   "timeframe": "5-min",
+   "context": "1-2 bar strong breakout with bad follow-through, trade the other way, hold to 15:55",
+   "entry": "Opposite direction of the weak breakout",
+   "stop": "None",
+   "exit": "15:55",
+   "avoid": "Only 1.5 bps net, q 0.17",
+   "quote": "| Q71s_5 | XLF | follow | 1101 | 5.3 | 1.5 | 2.08 | 0.171 | 1.8 / 1.1 | 7/9 | q 0.17 (could be luck); 1.5 bps a trade after spread |",
+   "id": "research-patterns-scan-q3-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q20t_5 on QQQ small positive, not significant",
+   "timeframe": "5-min",
+   "context": "Trend from the open on QQQ",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "2.7 bps net, q 0.18, weak in 2021-2024",
+   "quote": "| Q20t_5 | QQQ | follow | 1151 | 3.2 | 2.7 | 2.04 | 0.183 | 2.2 / 0.7 | 6/9 | q 0.18 (could be luck); weak or reversed in 2021-2024 |",
+   "id": "research-patterns-scan-q3-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLK failed-breakout/climax follow tests lose after spread",
+   "timeframe": "5-min",
+   "context": "Q71f_5, Q70f_5, Q71r_5 on XLK all about -11 bps net",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not significant (q 0.16-0.47) and negative net",
+   "quote": "| Q71f_5 | XLK | follow | 591 | -4.3 | -11.6 | -2.12 | 0.160 | -2.2 / -0.7 | 3/9 |",
+   "id": "research-patterns-scan-q3-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD tests near zero after spread",
+   "timeframe": "5-min",
+   "context": "Q70f_5, Q70s_5, Q70r_5 on GLD positive gross (~1.6-1.9 bps) but negative net",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Spread erases the small gross edge",
+   "quote": "| Q70f_5 | GLD | follow | 654 | 1.6 | -1.1 | 1.93 | 0.228 | 0.9 / 1.8 | 7/9 |",
+   "id": "research-patterns-scan-q3-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout fails, other way (Q70s_5) definition",
+   "timeframe": "5-min",
+   "context": "Strong breakout fails shown by 2 opposite trend bars",
+   "entry": "Trade the other way",
+   "stop": "None",
+   "exit": "Hold to 15:55",
+   "avoid": "No significant result in any ETF (best q 0.25)",
+   "quote": "**Q70s_5**: Strong breakout fails (2 opposite trend bars): the other way; hold to 15:55; 5-min bars",
+   "id": "research-patterns-scan-q3-2026-12-14-11",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Event tags available for later filtering",
+   "timeframe": "daily",
+   "context": "Counts in design years for event days; cpi and jobs not fetched",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fomc 71, fomc_next_day 71, fomc_unscheduled 1, month_end 107, month_start 321, opex 106, quad_witching 36",
+   "id": "research-patterns-scan-q3-2026-12-14-12",
+   "source": "knowledge-base/research/patterns/scan-Q3-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

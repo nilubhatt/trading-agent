@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+ "hash": "838e4378aa09fd16",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:41:19+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary from Forex (EURUSD) examples; no stops specified for discretionary edge fades or pressure swing entries; 'high score' threshold undefined; all candidate rules untested, no test results reported; pressure-imbalance thresholds (e.g. 2x runs) are proposed tests only.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Don't bet on the breakout in a trading range",
+   "timeframe": "5-min",
+   "context": "Inside a trading range; ranges spend little time at edges and return to middle",
+   "entry": "Fade breakout attempts: buy low, sell high, scalp (BLSHS)",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Buying high or selling low; entering in the middle of the range",
+   "quote": "Every bull or bear bar is a breakout attempt and 80% fail, so fade them: buy low, sell high and scalp",
+   "id": "courses-brooks-trading-course-lessons-18f-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Middle of range is a no-entry zone",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries in the middle of the range, except after a very climactic reversal down from the top",
+   "quote": "Ranges spend little time at their edges and keep returning to the middle, which is a bad place to enter",
+   "id": "courses-brooks-trading-course-lessons-18f-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range edge fade entries",
+   "timeframe": "5-min",
+   "context": "Trading range, price at an edge",
+   "entry": "Buy reversals or the close of a bear breakout bar at the bottom (micro double bottom, High 2); sell two-leg tops, often at the close of a big reversal bar",
+   "stop": "Not specified",
+   "exit": "Take profits in the middle or at a scalp target",
+   "avoid": "",
+   "quote": "Entries: buy reversals or the close of a bear breakout bar at the bottom (a micro double bottom, a High 2). Sell two-leg tops, often at the close of a big reversal bar rather than below it",
+   "id": "courses-brooks-trading-course-lessons-18f-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Climactic reversal exception",
+   "timeframe": "5-min",
+   "context": "Very climactic reversal down from range top",
+   "entry": "Selling in the middle can work",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Exception: after a very climactic reversal down from the top, selling in the middle can work",
+   "id": "courses-brooks-trading-course-lessons-18f-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take profits early in a range",
+   "timeframe": "5-min",
+   "context": "Trades inside a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits in the middle or at a scalp target",
+   "avoid": "Holding winners too long",
+   "quote": "In a range, winners turn into losers if held: take profits in the middle or at a scalp target",
+   "id": "courses-brooks-trading-course-lessons-18f-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Range trades to avoid",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a big bull bar above the top or a micro double bottom near the top without follow-through; selling a bear flag at the bottom after a bear breakout bar with a big tail",
+   "quote": "Don't buy a big bull bar above the top, or a micro double bottom near the top, without follow-through. Don't sell a bear flag at the bottom after a bear breakout bar with a big tail",
+   "id": "courses-brooks-trading-course-lessons-18f-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong breakout checklist",
+   "timeframe": "5-min",
+   "context": "Every range eventually breaks out; waiting for a strong breakout raises odds",
+   "entry": "Breakout with very big bar, 1-4 bars follow-through, consecutive big trend bars, small/no tails, close beyond high/low of past 40-60 bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakouts failing the checklist (fade those instead)",
+   "quote": "Strong breakout checklist: a very big breakout bar, follow-through over the next 1-4 bars, consecutive big trend bars, small or no tails, and a close beyond the high or low of the past 40-60 bars",
+   "id": "courses-brooks-trading-course-lessons-18f-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range can bend into a channel",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A range can also bend into a channel and a trend with no strong breakout at all",
+   "id": "courses-brooks-trading-course-lessons-18f-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buying/selling pressure predicts breakout direction",
+   "timeframe": "5-min",
+   "context": "Inside a range before breakout",
+   "entry": "Swing entries before the breakout in the direction of the side with more consecutive bars (e.g. 5-6 bear bars vs 2 bull), slightly lower highs/lows, legs with bigger bodies, gaps, closes on extremes",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An imbalance in buying or selling pressure often shows the breakout direction and allows swing entries before the breakout",
+   "id": "courses-brooks-trading-course-lessons-18f-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bulls in control after failed bear breakout",
+   "timeframe": "5-min",
+   "context": "After a failed bear breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a failed bear breakout, only 1 bear bar in the next 9 bars means the bulls are in control.",
+   "id": "courses-brooks-trading-course-lessons-18f-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "50/50 ranges and wrong-way breakouts",
+   "timeframe": "5-min",
+   "context": "20+ bar pullback; tight range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming first breakout will succeed; treat every breakout as possible reversal",
+   "quote": "A 20+ bar pullback is a 50/50 range, and a tight range fails its first breakout about 50% of the time. Slide: 50% of ranges break the wrong way before trending.",
+   "id": "courses-brooks-trading-course-lessons-18f-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early signs of a range day",
+   "timeframe": "5-min, first 5-10 bars",
+   "context": "Session open",
+   "entry": "Trade as a range (not trend) when cues present: doji first bar/many dojis, prominent tails, overlapping bars, 5+ reversals in first 1-2 hours, flat MA, no gap, limit orders beat stops, prior session range/broad channel, feeling confused/anxious",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading it as a trend",
+   "quote": "Watch the first 5-10 bars (bl-18F-037). Each of these raises the odds that the first 1-3 hours, and often the whole day, will be a range",
+   "id": "courses-brooks-trading-course-lessons-18f-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range day closes near the open",
+   "timeframe": "intraday/daily",
+   "context": "Range day with open in middle third of day's range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Weak late breakouts, which usually return to the open",
+   "quote": "If the open is in the middle third of the day's range, the day usually closes near the open and makes a doji daily bar. A weak late breakout usually comes back to the open",
+   "id": "courses-brooks-trading-course-lessons-18f-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candidate (untested): range-day return to the open",
+   "timeframe": "5-min",
+   "context": "High range-day score; open in middle third of day's range at 14:00 ET",
+   "entry": "After bar 52, price >= 0.5x day's range from open: stop entry toward open on first opposite signal bar",
+   "stop": "Beyond the day's extreme",
+   "exit": "Target the open",
+   "avoid": "",
+   "quote": "Entry: when price is >= 0.5 x the day's range from the open after bar 52, a stop entry back toward the open on the first opposite signal bar.",
+   "id": "courses-brooks-trading-course-lessons-18f-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candidate (untested): strong breakout buy the close",
+   "timeframe": "5-min",
+   "context": "Breakout bar largest of last 40 bars",
+   "entry": "At close of bull bar closing >= 0.5x its range above 40-bar high with tail <= 20%",
+   "stop": "Below its low",
+   "exit": "Target the range height",
+   "avoid": "",
+   "quote": "Trigger: a bull bar that is the largest of the last 40 bars, closes >= 0.5 x its range above the 40-bar high and has a tail <= 20%.",
+   "id": "courses-brooks-trading-course-lessons-18f-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candidate (untested): edge-only range fade, midpoint exit",
+   "timeframe": "5-min",
+   "context": "20+ bar range",
+   "entry": "Buy close of bear bar closing below range or High 2 in bottom third; sell close of bull bar closing above range or two-leg reversal in top third",
+   "stop": "Not specified",
+   "exit": "Midpoint",
+   "avoid": "Middle-third entries unless climactic reversal bar >= 2x average",
+   "quote": "Exit at the midpoint. No entries in the middle third, except bl-18F-006 (a climactic reversal bar >= 2 x average).",
+   "id": "courses-brooks-trading-course-lessons-18f-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candidate (untested): failed first breakout to opposite breakout",
+   "timeframe": "5-min",
+   "context": "Close beyond 20+ bar range, back inside within 3 bars",
+   "entry": "Stop 1 tick beyond opposite edge",
+   "stop": "The failed extreme",
+   "exit": "Range height",
+   "avoid": "",
+   "quote": "Entry: a stop 1 tick beyond the opposite edge. Stop: the failed extreme. Target: the range height.",
+   "id": "courses-brooks-trading-course-lessons-18f-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): range-day score gate",
+   "timeframe": "5-min, bars 1-12",
+   "context": "Score 1 point each: doji first bar, >=3 dojis, median tail >=50%, overlap >=60%, >=5 direction changes by bar 24, flat 20 EMA, no gap (within 0.25x ATR), limit fades beating stops, prior day closed middle third",
+   "entry": "High score favours edge fades",
+   "stop": "",
+   "exit": "",
+   "avoid": "High score blocks stop-entry breakouts",
+   "quote": "Use a high score as a gate: block stop-entry breakouts and favour edge fades.",
+   "id": "courses-brooks-trading-course-lessons-18f-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18F.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+ "hash": "b4adbd34c8bcd9ca",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:41:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; examples are EURUSD 5-min, nothing ETF-specific. Most setups lack explicit stops or targets (give-up bar, endless pullback, HL MTR checklist). 'Good signal bar', 'big trend bar', 'tight channel' are not defined quantitatively. Candidate rules (R20 multiples, 10-bar gate, close entries) are untested proposals, not results. The 40% MTR and 50/50 pullback figures are Brooks's estimates, not measured tests here. Spread/fees not discussed.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Definition of a reversal",
+   "timeframe": "any",
+   "context": "Trend to opposite trend, trend to range (pullback past ~20 bars), range to trend (breakout); even a one-tick dip or bar tail counts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any change in direction or behaviour is a reversal.",
+   "id": "courses-brooks-trading-course-lessons-21a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Minor vs major trend reversal",
+   "timeframe": "5-min",
+   "context": "Minor reversal becomes a flag or range; MTR turns the trend and needs ~10+ bars of pattern",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A minor reversal becomes a flag or a range. A major trend reversal (MTR) turns the trend around and needs about 10+ bars of pattern.",
+   "id": "courses-brooks-trading-course-lessons-21a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalp minor reversals",
+   "timeframe": "5-min",
+   "context": "Minor reversal (leg in a range or pullback)",
+   "entry": "",
+   "stop": "",
+   "exit": "Take most as a scalp; hold only a part as a swing",
+   "avoid": "",
+   "quote": "Scalp minor reversals and hold only a part as a swing",
+   "id": "courses-brooks-trading-course-lessons-21a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Noise is a minor reversal",
+   "timeframe": "any",
+   "context": "Small moves can be ignored but are not random",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing is random; ignore small moves if you like, but don't call them random",
+   "id": "courses-brooks-trading-course-lessons-21a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Assume minor until proven",
+   "timeframe": "5-min",
+   "context": "Every reversal attempt is minor until one breaks the trend line and lasts 10+ bars; the next attempt is then an MTR: ~40% opposite trend, ~60% sideways or resumption",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating reversal attempts as MTRs before the 10+ bar trend-line break",
+   "quote": "Treat every reversal attempt as minor until one breaks the trend line and lasts 10+ bars. The next attempt is then an MTR with about a 40% chance of an opposite trend and 60% of sideways or resumption",
+   "id": "courses-brooks-trading-course-lessons-21a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "First reversal in tight channel fails",
+   "timeframe": "5-min",
+   "context": "Tight channel; source notes this matches a measurement of 80% of first reversals failing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading the first reversal attempt in a tight channel",
+   "quote": "The first reversal in a tight channel usually fails",
+   "id": "courses-brooks-trading-course-lessons-21a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "5-bar counter-move too short for MTR",
+   "timeframe": "5-min",
+   "context": "Size of the trend-line-breaking counter-move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "MTR swings when counter-move is only ~5 bars (candidate filter: fewer than 10 bars)",
+   "quote": "A 5-bar counter-move is too short for an MTR",
+   "id": "courses-brooks-trading-course-lessons-21a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Long balanced pullback raises MTR odds",
+   "timeframe": "5-min",
+   "context": "A 30-bar balanced pullback before the next MTR attempt",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 30-bar balanced pullback raises the next MTR's odds",
+   "id": "courses-brooks-trading-course-lessons-21a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Higher-low MTR checklist",
+   "timeframe": "5-min",
+   "context": "Bear trend whose trend line has been broken",
+   "entry": "Higher-low double bottom with a good signal bar, then a breakout bar closing above the 15-20 bar high, then follow-through",
+   "stop": "",
+   "exit": "",
+   "avoid": "Missing any checklist element",
+   "quote": "HL MTR checklist: trend-line break, a higher-low double bottom with a good signal bar, a breakout bar closing above the 15-20 bar high, then follow-through",
+   "id": "courses-brooks-trading-course-lessons-21a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR swing expectations",
+   "timeframe": "5-min",
+   "context": "MTR swing trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Aim for 2 legs, 20+ bars, reward > 2x actual risk; probability ~40%",
+   "avoid": "",
+   "quote": "An MTR swing aims for 2 legs, 20+ bars and a reward above 2x actual risk, at about 40%",
+   "id": "courses-brooks-trading-course-lessons-21a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MTR gate + swing (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Counter-move broke the 5-min trend line and lasted 10+ bars before a new extreme",
+   "entry": "On next test of the extreme (HL/LH or slightly HH/LL), buy (sell) stop beyond a good signal bar",
+   "stop": "Beyond the test extreme",
+   "exit": "At least 2x actual risk, or hold 20 bars / 2 legs",
+   "avoid": "No MTR entries without the gate",
+   "quote": "Gate: a counter-move that breaks the 5-min trend line and lasts 10+ bars before a new extreme. Without it, no MTR entries.",
+   "id": "courses-brooks-trading-course-lessons-21a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Give-up bar, buy first pullback",
+   "timeframe": "5-min",
+   "context": "A bull bar reverses the bears' breakout bar, trapping bears",
+   "entry": "Buy the first pullback after the give-up bar",
+   "stop": "",
+   "exit": "Second leg up",
+   "avoid": "",
+   "quote": "A give-up bar (the bull bar that reverses the bears' breakout bar) traps the bears; buy the first pullback for a second leg",
+   "id": "courses-brooks-trading-course-lessons-21a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade breakouts and reversals the same",
+   "timeframe": "5-min",
+   "context": "Every reversal is a breakout of some channel",
+   "entry": "After a big trend bar with follow-through, buy or sell the close",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big trend bar with follow-through says the price is wrong, so buy or sell the close, or for any reason.",
+   "id": "courses-brooks-trading-course-lessons-21a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout close entry (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Trend bar closing beyond the 20-30 bar extreme",
+   "entry": "At the breakout bar's close; variant: if next bar opens beyond breakout bar's close, enter at that bar's close",
+   "stop": "Breakout bar's far end",
+   "exit": "Measured move",
+   "avoid": "",
+   "quote": "Trigger: a trend bar closing beyond the 20-30 bar extreme. Enter at the close.",
+   "id": "courses-brooks-trading-course-lessons-21a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gapping follow-through favours measured move",
+   "timeframe": "5-min",
+   "context": "Follow-through bar opens/gaps beyond breakout bar's close",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move more likely",
+   "avoid": "",
+   "quote": "A follow-through bar that gaps beyond the breakout bar's close shows eager traders and favours a measured move",
+   "id": "courses-brooks-trading-course-lessons-21a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "One-bar wedge reversal",
+   "timeframe": "5-min",
+   "context": "Wedge / 3 pushes with 2+ consecutive climaxes",
+   "entry": "Candidate: reversal bar >= 2x R20 range closing in top 10% and beyond prior bar's extreme; enter at close",
+   "stop": "Below the reversal bar",
+   "exit": "Expect 2 legs",
+   "avoid": "",
+   "quote": "After a wedge of consecutive climaxes, one huge reversal bar can flip Always In",
+   "id": "courses-brooks-trading-course-lessons-21a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Endless pullback reversal",
+   "timeframe": "5-min",
+   "context": "Pullback lasting 20+ bars (about 50/50 per source)",
+   "entry": "Only clear after 2-3 big bear bars plus follow-through",
+   "stop": "",
+   "exit": "Measured move likely",
+   "avoid": "Assuming direction before the big bars and follow-through appear",
+   "quote": "An endless pullback takes 20+ bars and only becomes clear after 2-3 big bear bars plus follow-through; then a measured move is likely",
+   "id": "courses-brooks-trading-course-lessons-21a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout + follow-through measured move (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "20+ bar flag",
+   "entry": "Breakout bar >= 1.5x R20 closing in outer half beyond flag, then same-colour follow-through bar",
+   "stop": "",
+   "exit": "Measured move = flag height",
+   "avoid": "Measuring-gap variant requires first pullback to hold the breakout point",
+   "quote": "Trigger: a breakout bar >= 1.5x R20 closing in its outer half beyond a 20+ bar flag, then a same-colour follow-through bar.",
+   "id": "courses-brooks-trading-course-lessons-21a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bear flag breaks the wrong way / measuring gap",
+   "timeframe": "5-min",
+   "context": "Bear flag after two failed bear breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After two failed bear breakouts, a bull breakout above the flag whose pullback holds above the breakout point is a measuring gap",
+   "id": "courses-brooks-trading-course-lessons-21a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wrong-way flag breakout (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Flag with 2 failed with-trend breakout attempts",
+   "entry": "Buy (sell) the breakout in the opposite direction",
+   "stop": "",
+   "exit": "Flag height",
+   "avoid": "",
+   "quote": "After 2 failed with-trend breakout attempts from a flag, buy (sell) the breakout the other way, targeting the flag height.",
+   "id": "courses-brooks-trading-course-lessons-21a-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Conflict: MTR definition vs rules.md B5",
+   "timeframe": "5-min",
+   "context": "B5 uses 20 EMA break after 20-bar trend; 21A uses trend-line break lasting 10+ bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "rules.md B5 defines the higher-low MTR by a break of the 20 EMA after a 20-bar trend.",
+   "id": "courses-brooks-trading-course-lessons-21a-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

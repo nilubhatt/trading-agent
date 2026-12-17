@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+ "hash": "cbe7d1c53dfa954c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:44:41+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not define 'good trend bar', exact EMA20 trend test, how VWAP 'bar-range' is measured, or S6 stop placement beyond % stops. Only SPY/QQQ/IWM tested; no results for XLK, XLF, XLE, UNG, GLD. No out-of-sample (post-2024) results. No conclusion or recommendation is stated; per-trade sizing is $100k position, not $100 risk.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scalp test design and costs",
+   "timeframe": "5-minute entries; 1-minute bars to resolve ambiguous bars",
+   "context": "Design years 2016-2024 only. One trade at a time, entries 09:35-15:30, flat by 15:55, stop for the day after a 1% loss. Stops tested: 0.05%, 0.1%, 0.2%. Target +0.1%. $ figures assume a $100k position.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years 2016-2024 only, SPY, QQQ and IWM. Entries on 5-minute bars, one trade at a time, entries 09:35-15:30, flat by 15:55, stop for the day after a 1% loss. Stops 0.05%, 0.1% or 0.2%.",
+   "id": "research-patterns-scalp-facts-2026-12-16-01",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cost model and target fill rule",
+   "timeframe": "5-minute",
+   "context": "Costs include spread, stop slippage, SEC and FINRA fees. A target counts as filled only when price trades 1 cent through it.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Costs: spread, stop slippage, SEC and FINRA fees; a target needs a trade 1 cent through it.",
+   "id": "research-patterns-scalp-facts-2026-12-16-02",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cautious vs best-case bar resolution",
+   "timeframe": "5-minute with 1-minute check",
+   "context": "If a 5-minute bar touches both stop and target, its 1-minute bars decide the order; a 1-minute bar touching both counts as the stop. 'Cautious' is the counted test; 'best case' always counts the target.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "its five 1-minute bars say which came first (1-minute bars cover 100% of these days; a minute that touches both counts as the stop). 'Cautious' is that reading and is the counted test; 'best case' always counts the target.",
+   "id": "research-patterns-scalp-facts-2026-12-16-03",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit variant: fixed",
+   "timeframe": "5-minute",
+   "context": "One of three exits tested.",
+   "entry": "",
+   "stop": "0.05%, 0.1% or 0.2%",
+   "exit": "Whole position off at +0.1%; max holding one hour",
+   "avoid": "",
+   "quote": "fixed: take the whole position off at +0.1%; at most an hour",
+   "id": "research-patterns-scalp-facts-2026-12-16-04",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit variant: trail",
+   "timeframe": "5-minute",
+   "context": "One of three exits tested (Nil's idea to let winners run).",
+   "entry": "",
+   "stop": "Trailing stop the stop's distance behind best price",
+   "exit": "No target; trail, or flat by 15:55",
+   "avoid": "",
+   "quote": "trail: no target: a trailing stop the stop's distance behind the best price, flat by 15:55",
+   "id": "research-patterns-scalp-facts-2026-12-16-05",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit variant: half",
+   "timeframe": "5-minute",
+   "context": "One of three exits tested.",
+   "entry": "",
+   "stop": "Initial stop; rest moved to breakeven after first half, then trailed the stop's distance",
+   "exit": "Half off at +0.1%, rest trailed, flat by 15:55",
+   "avoid": "",
+   "quote": "half: half off at +0.1%, stop on the rest to breakeven, then trail it the stop's distance, flat by 15:55",
+   "id": "research-patterns-scalp-facts-2026-12-16-06",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best rule for every exit loses money (cautious)",
+   "timeframe": "5-minute",
+   "context": "Best rule for all three exits was S6 on QQQ with 0.2% stop, 1.2 trades/day; cautious $/day: fixed -$13, trail -$17, half -$10 (half: -$211/month).",
+   "entry": "",
+   "stop": "0.2%",
+   "exit": "",
+   "avoid": "",
+   "quote": "| half | S6 | QQQ | 0.2% | 1.2 | 66% | $-10 | $-6 | $-211 | $-124 |",
+   "id": "research-patterns-scalp-facts-2026-12-16-07",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No rule is profitable in the cautious test",
+   "timeframe": "5-minute",
+   "context": "Every rule/ETF/stop/exit combination shows negative net bps per trade and negative $/day under the cautious count; least bad per trade about -0.7 bps (SPY S5 half 0.2%).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY | S5 | half | 0.2% | 6.2 | - | 66% | 67% | 9.9 | -0.7 / -0.3 | $-43 | $-21 |",
+   "id": "research-patterns-scalp-facts-2026-12-16-08",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fixed exit win rates fall short of breakeven win rate",
+   "timeframe": "5-minute",
+   "context": "Win needed for fixed exit: ~42-46% at 0.05% stop, ~55-58% at 0.1%, ~69-71% at 0.2%; cautious win rates are below these in every row.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY | S0 | fixed | 0.2% | 16.6 | 69% | 62% | 63% | 9.2 | -1.1 / -0.8 | $-183 | $-132 |",
+   "id": "research-patterns-scalp-facts-2026-12-16-09",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trail exit: bigger average win, still losing",
+   "timeframe": "5-minute",
+   "context": "Trailing exit avg win ~19-23 bps at 0.2% stop but win rate ~34-36% and net about -1.3 to -2.3 bps a trade; no difference between cautious and best case.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ | S0 | trail | 0.2% | 11.6 | - | 35% | 35% | 22.1 | -1.6 / -1.6 | $-182 | $-182 |",
+   "id": "research-patterns-scalp-facts-2026-12-16-10",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best-case-only profits at 0.05% stop for S4/S5",
+   "timeframe": "5-minute",
+   "context": "Only under best case (target always counted) do some 0.05% stop rows turn positive, e.g. QQQ S5 fixed +$160/day vs -$263/day cautious; result depends on intrabar ordering assumption.",
+   "entry": "",
+   "stop": "0.05%",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ | S5 | fixed | 0.05% | 17.3 | 42% | 32% | 47% | 9.5 | -1.5 / 0.9 | $-263 | $160 |",
+   "id": "research-patterns-scalp-facts-2026-12-16-11",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Coin-toss baseline loses most with tight stops",
+   "timeframe": "5-minute",
+   "context": "S0 random entry every bar: IWM fixed 0.05% stop 44.4 trades/day, -$644/day cautious; costs dominate high trade counts.",
+   "entry": "",
+   "stop": "0.05%",
+   "exit": "",
+   "avoid": "",
+   "quote": "| IWM | S0 | fixed | 0.05% | 44.4 | 45% | 36% | 42% | 9.4 | -1.4 / -0.3 | $-644 | $-156 |",
+   "id": "research-patterns-scalp-facts-2026-12-16-12",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "S1 trend bar with EMA20 trend",
+   "timeframe": "5-minute",
+   "context": "EMA20 trend",
+   "entry": "Good trend bar in EMA20 trend direction, go its way",
+   "stop": "0.05/0.1/0.2%",
+   "exit": "fixed/trail/half",
+   "avoid": "Lost in all tested variants (cautious)",
+   "quote": "S1: good trend bar with the EMA20 trend, go its way",
+   "id": "research-patterns-scalp-facts-2026-12-16-13",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "S2 EMA20 pullback continuation",
+   "timeframe": "5-minute",
+   "context": "Trend; pullback to EMA20",
+   "entry": "After pullback to EMA20, bar closing beyond prior bar, with trend",
+   "stop": "0.05/0.1/0.2%",
+   "exit": "fixed/trail/half",
+   "avoid": "Lost in all tested variants (cautious)",
+   "quote": "S2: pullback to the EMA20, then a bar closing beyond the prior bar, with the trend",
+   "id": "research-patterns-scalp-facts-2026-12-16-14",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "S3 VWAP stretch fade",
+   "timeframe": "5-minute",
+   "context": "Price 2 bar-ranges from VWAP",
+   "entry": "Fade the stretch",
+   "stop": "0.05/0.1/0.2%",
+   "exit": "fixed/trail/half",
+   "avoid": "Lost in all tested variants (cautious)",
+   "quote": "S3: stretched 2 bar-ranges from VWAP, fade it",
+   "id": "research-patterns-scalp-facts-2026-12-16-15",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "S4 follow >0.1% bar",
+   "timeframe": "5-minute",
+   "context": "5-minute bar moves more than 0.1%",
+   "entry": "Follow the bar's direction",
+   "stop": "0.05/0.1/0.2%",
+   "exit": "fixed/trail/half",
+   "avoid": "Lost in all tested variants (cautious)",
+   "quote": "S4: a 5-minute bar moved more than 0.1%, follow it",
+   "id": "research-patterns-scalp-facts-2026-12-16-16",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "S5 fade >0.1% bar",
+   "timeframe": "5-minute",
+   "context": "5-minute bar moves more than 0.1%",
+   "entry": "Fade the bar",
+   "stop": "0.05/0.1/0.2%",
+   "exit": "fixed/trail/half",
+   "avoid": "Lost in all tested variants (cautious)",
+   "quote": "S5: a 5-minute bar moved more than 0.1%, fade it",
+   "id": "research-patterns-scalp-facts-2026-12-16-17",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "S6 opening-range (30 min) breakout",
+   "timeframe": "5-minute",
+   "context": "First 30 minutes' range; ~1.2-1.3 trades/day",
+   "entry": "Close beyond first 30 minutes' range, trade its way",
+   "stop": "0.05/0.1/0.2%",
+   "exit": "fixed/trail/half",
+   "avoid": "Lost in all variants (cautious); best QQQ 0.2% half -$10/day",
+   "quote": "S6: close beyond the first 30 minutes' range, its way",
+   "id": "research-patterns-scalp-facts-2026-12-16-18",
+   "source": "knowledge-base/research/patterns/scalp-facts-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

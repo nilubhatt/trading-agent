@@ -1,0 +1,174 @@
+{
+ "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+ "hash": "a243a846abbd0dc2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:45:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source never defines 'fade' explicitly. It is inferred from the negative gross return for gap's way and the positive net return. The ATR length and the gap measurement (prior close to open?) are not specified. No stop or target was tested for the candidates, and the exit is fixed at 15:55. CPI and jobs event tags show as 'not fetched yet', so it is unclear how fully the -nomacro skips were applied. The exact criteria for 'every rule' (q, halves, years, net) are not listed. UNG and GLD had no strong results beyond GLD C01b, which loses after spread.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "XLE large-gap fade, entered after first 60-min bar",
+   "timeframe": "60-min bars, intraday",
+   "context": "Ordinary sessions only (big-news sessions removed). Gap of 0.5 ATR or more. Best version also skips FOMC, CPI and jobs days (-nomacro). Design years 2016-2024. This is a candidate for the lab ladder, not yet a proven strategy.",
+   "entry": "After the first 60-min bar, trade against the gap's direction (fade). Enter at the open of the bar after the signal.",
+   "stop": "None in the test (no stops)",
+   "exit": "Close at 15:55",
+   "avoid": "Big-news sessions; -nomacro version skips FOMC/CPI/jobs days",
+   "quote": "C04l_60-nomacro~ord | XLE | fade | 355 | 14.9 | -4.43 | 0.000 | -2.5 / -3.7 | 8/9",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Definition of the C04l gap rule",
+   "timeframe": "5/15/60-min",
+   "context": "Tested as gap's way; the result was negative gross, so the profitable way is the fade",
+   "entry": "Large gap (0.5 ATR or more), entered after the first bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Large gap (0.5 ATR or more): gap's way, entered after the first 60-min bar (gap fill vs continuation).",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLE large-gap fade, all-days version (60-min)",
+   "timeframe": "60-min",
+   "context": "Without the macro-day skip: 365 trades, net 13.3 bps/trade, t -4.13, q 0.000, both halves significant, same direction in 8 of 9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "C04l_60~ord | XLE | fade | 365 | 13.3 | -4.13 | 0.000 | -2.4 / -3.4 | 8/9",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "XLE large-gap fade, entered after first 15-min bar",
+   "timeframe": "15-min bars, intraday",
+   "context": "Ordinary sessions, gap of 0.5 ATR or more. -nomacro version: 355 trades, net 13.4 bps, q 0.002. All-days version: 365 trades, net 12.0 bps, q 0.004.",
+   "entry": "After the first 15-min bar, trade against the gap direction. Enter at the open of the next bar.",
+   "stop": "None in the test",
+   "exit": "Close at 15:55",
+   "avoid": "Big-news sessions; FOMC/CPI/jobs days in the -nomacro version",
+   "quote": "C04l_15-nomacro~ord | XLE | fade | 355 | 13.4 | -3.67 | 0.002 | -2.3 / -2.9 | 8/9",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLE large-gap fade on 5-min bars not significant",
+   "timeframe": "5-min",
+   "context": "Entered after the first 5-min bar: net 5.8 bps, t -2.18, q 0.142 (could be luck). No 5-min test reached q under 0.05.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| C04l_5-nomacro~ord | XLE | fade | 355 | -13.7 | 5.8 | -2.18 | 0.142 | -1.3 / -1.8 | 6/9 | q 0.14 (could be luck) |",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method",
+   "timeframe": "intraday",
+   "context": "544 tests in this run; 3077 counted for the luck check. Design years 2016-2024; 2025 onward vault not read.",
+   "entry": "Open of the bar after the signal",
+   "stop": "No stops",
+   "exit": "15:55 unless the rule says otherwise; spread deducted",
+   "avoid": "",
+   "quote": "Returns are per trade in basis points, no stops, entered at the open of the bar after the signal and closed at 15:55 unless the rule says otherwise; spread is taken off.",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ordinary-session filter",
+   "timeframe": "daily",
+   "context": "Excluded: news-shock windows, SPY price shocks known by the open, and big report days for the ETF's largest holdings. Sessions dropped: GLD 180, IWM 180, QQQ 391, SPY 180, UNG 180, XLE 184, XLF 186, XLK 391.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Big-news sessions",
+   "quote": "big-news sessions (news-shock windows, SPY price shocks known by the open, big report days for the ETF's largest holdings; rule in src/trading_agent/research/ordinary.py, written before any results) are left out.",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spread wipes out small edges",
+   "timeframe": "intraday",
+   "context": "Several statistically strong signals lose money after spread. XLK last-hour drift: gross 1.7 bps, net -5.6. XLE C01a: -6.2 bps net. GLD C01b: -2.3 bps net.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signals whose gross edge is only a few bps",
+   "quote": "| C13-nomacro~ord | XLK | follow | 1781 | 1.7 | -5.6 | 2.16 | 0.147 |",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLK",
+    "XLE",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Near misses (could be luck)",
+   "timeframe": "15/60-min",
+   "context": "Not candidates. SPY 60-min opening range breakout follow: net 2.8 bps, q 0.079. QQQ three 15-min bars same colour follow: net 4.1 bps, q 0.095, weak in 2016-2020. IWM 15-min failed breakout fade: net 7.4 bps, q 0.143.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| C02_60-nomacro~ord | SPY | follow | 1434 | 3.2 | 2.8 | 2.44 | 0.079 | 1.6 / 1.9 | 6/9 | q 0.08 (could be luck) |",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Verdict",
+   "timeframe": "",
+   "context": "Only the 4 XLE large-gap fade tests passed every rule. They go to the lab ladder.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "4 test(s) met every rule and go on to become strategies for the lab ladder",
+   "id": "research-patterns-scan-c-ordinary-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/scan-C-ordinary-2026-12-14.md",
+   "instruments": [
+    "XLE"
+   ]
+  }
+ ]
+}

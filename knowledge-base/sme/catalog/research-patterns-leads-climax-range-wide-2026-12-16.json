@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+ "hash": "9690b409efd39ca5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:30:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entire source is marked invalid due to an engine bug; all performance figures are unreliable. 'Climax pair range' and 'wide' are not defined (no criteria for the climax bars, range size, or what 'wide' means). Average hold of 3-4 min on 5-min bars is unexplained. Per-year bps figures look inconsistent with per-trade bps. No cost assumptions stated beyond 'net'. No details on the review's findings in this file.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Whole report marked invalid (engine bug)",
+   "timeframe": "5-min",
+   "context": "Dec 16 review flagged every result in this file as produced by an engine bug",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not rely on any numbers below; see climax-range-review-2026-12-16.md",
+   "quote": "**Invalid (Dec 16 review):** engine bug, see knowledge-base/research/reviews/climax-range-review-2026-12-16.md.",
+   "id": "research-patterns-leads-climax-range-wide-2026-12-16-01",
+   "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax pair range, wide (Q60f_5) - INVALIDATED",
+   "timeframe": "5-min bars; average hold 3-4 min",
+   "context": "After a 'climax pair' range (definition not given in source); results invalid due to engine bug",
+   "entry": "Stop entry back toward the middle of the range",
+   "stop": "Stop past the end of the range",
+   "exit": "Target the middle of the range",
+   "avoid": "Results invalidated by engine bug; untested in valid form",
+   "quote": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars.",
+   "id": "research-patterns-leads-climax-range-wide-2026-12-16-02",
+   "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reported stage-1 results (INVALID): trades and net bps per trade",
+   "timeframe": "5-min, 2016-2024",
+   "context": "Reported: SPY 350 trades 6.54 bps; QQQ 532, 8.82; IWM 646, 10.5; GLD 743, 4.56 (7/9 yrs up); UNG 578, 19.52; all 'passed'. Later marked invalid (engine bug)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not use; invalidated",
+   "quote": "| Q60f_5|UNG|wide | 578 | 19.52 | $12,539 | 9/9 | 100% | 1.0 | 0.049 | yes |",
+   "id": "research-patterns-leads-climax-range-wide-2026-12-16-03",
+   "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass thresholds for leads",
+   "timeframe": "design years 2016-2024",
+   "context": "Testing criteria used for strategy leads; vault not read",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fail if under any threshold",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2.",
+   "id": "research-patterns-leads-climax-range-wide-2026-12-16-04",
+   "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Validation path for a passer before real money",
+   "timeframe": "",
+   "context": "Nil, Dec 14: one run on locked 2025-2026; 3 independent blind reviewers (rebuild from rules, harsher costs/shuffle/other years & ETFs, look-ahead/leak/overfit hunt); then shadow and paper >=50 trades vs expected ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No talk of real money before these steps",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-climax-range-wide-2026-12-16-05",
+   "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Expected 50-trade paper ranges (INVALID basis)",
+   "timeframe": "5-min",
+   "context": "10th/50th/90th pct win rates e.g. SPY 0.52/0.62/0.7, GLD 0.46/0.54/0.64; derived from invalidated history",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not a valid benchmark given engine bug",
+   "quote": "| Q60f_5|SPY|wide | 0.52 / 0.62 / 0.7 | 145.099 / 315.967 / 517.325 | 9.924 / 14.525 / 19.938 | -8.484 / -6.62 / -5.077 |",
+   "id": "research-patterns-leads-climax-range-wide-2026-12-16-06",
+   "source": "knowledge-base/research/patterns/leads-climax-range-wide-2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  }
+ ]
+}

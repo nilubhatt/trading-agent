@@ -1,0 +1,178 @@
+{
+ "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+ "hash": "2f04230157d8f116",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:29:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The 'climax pair' is not defined (what bars qualify, size thresholds, how 'middle' and 'end' are measured). No direction rules, time-of-day filters, or cost assumptions given. 'Ordinary' session definition is implied only via excluded big-news categories. All leads failed PBO, so none passed. $ per year assumes $100k position per trade, not $100 risk.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Climax pair range fade (Q60f_5~ord)",
+   "timeframe": "5-min bars, avg hold 3-4 min",
+   "context": "Ordinary sessions (big-news sessions excluded); after a climax pair range forms",
+   "entry": "Stop entry back toward the middle of the climax pair range",
+   "stop": "Past the end of the climax pair range",
+   "exit": "Target the middle of the range",
+   "avoid": "Big-news sessions were left out of the test; failed PBO, not a passer",
+   "quote": "Climax pair range: stop entry back toward the middle, stop past the end, target the middle; 5-min bars.",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stage-1 pass thresholds",
+   "timeframe": "2016-2024 design years",
+   "context": "Validation criteria for leads",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2.",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD result",
+   "timeframe": "5-min",
+   "context": "697 trades, 4.28 bps net/trade, $3,314/yr on $100k positions, 7/9 years up, PBO 0.407",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed PBO",
+   "quote": "| Q60f_5~ord|GLD | 697 | 4.28 | $3,314 | 7/9 | 100% | 1.0 | 0.407 | no |",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "IWM result",
+   "timeframe": "5-min",
+   "context": "600 trades, 9.74 bps net/trade, $6,495/yr, 9/9 years up, PBO 0.668",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed PBO",
+   "quote": "| Q60f_5~ord|IWM | 600 | 9.74 | $6,495 | 9/9 | 100% | 1.0 | 0.668 | no |",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "UNG result",
+   "timeframe": "5-min",
+   "context": "533 trades, 19.5 bps net/trade, $11,547/yr, 9/9 years up, PBO 0.779",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed PBO",
+   "quote": "| Q60f_5~ord|UNG | 533 | 19.5 | $11,547 | 9/9 | 100% | 1.0 | 0.779 | no |",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ result",
+   "timeframe": "5-min",
+   "context": "453 trades, 8.05 bps net/trade, $4,051/yr, 8/9 years up, PBO 0.916",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed PBO",
+   "quote": "| Q60f_5~ord|QQQ | 453 | 8.05 | $4,051 | 8/9 | 100% | 1.0 | 0.916 | no |",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY result",
+   "timeframe": "5-min",
+   "context": "323 trades, 5.28 bps net/trade, $1,896/yr, 9/9 years up, deflated Sharpe 0.997, PBO 0.981",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed PBO",
+   "quote": "| Q60f_5~ord|SPY | 323 | 5.28 | $1,896 | 9/9 | 100% | 0.997 | 0.981 | no |",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Big-news session losses",
+   "timeframe": "5-min",
+   "context": "Worst news-day trades: Covid, SPY gap opens ~±1.5-1.8%, prior range 2.7-3.3x normal, elections, big report days (QQQ); UNG worst -69 bps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sessions with SPY gap >=1.5%, prior-day range far above normal, major macro events, megacap earnings for QQQ",
+   "quote": "Worst: 2020-10-02 -69.0 bps (SPY opened -1.6% from its prior close); 2020-04-21 -60.3 bps (Covid crash and lockdowns)",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "UNG",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "News sessions still net positive in aggregate",
+   "timeframe": "5-min",
+   "context": "QQQ excluded 391 news sessions: 79 trades, 1044.0 bps total",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big-news sessions left out (391), shown apart: 79 trades, 1044.0 bps in total.",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Process for a passer",
+   "timeframe": "",
+   "context": "After passing stage-1 checks",
+   "entry": "One run on locked 2025-2026; 3 independent reviewers; shadow and paper >=50 trades compared to test ranges",
+   "stop": "",
+   "exit": "",
+   "avoid": "No talk of real money before these steps",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-climax-range-ordinary-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/leads-climax-range-ordinary-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}
