@@ -38,7 +38,7 @@ from .models import (
 )
 from .sizing import entry_slip_per_share, risk_usd, shares_for_risk
 from .universe import round_trip_cost_per_share
-from . import sit_out
+from . import chop, sit_out
 from .strategies import BarContext, registry
 from .params import resolve
 from .trade_manager import update_stop
@@ -217,6 +217,7 @@ class Engine:
         self._add_events(events_for(day, None))
         for s in self.symbols:
             self.ranges[s].start_day()
+            self._profiles()[s].start_day()
             self._close_prior_day(s)
             self.day_bars[s] = []
             self.vwap[s].reset()
@@ -275,6 +276,8 @@ class Engine:
         self.vwap[sym].update(bar.high, bar.low, bar.close, bar.volume)
         self.day_bars[sym].append(bar)
         self.ranges[sym].update(bar.high, bar.low)
+        self._profiles()[sym].update(chop.slot_of(et_time(bar.ts), int(self.bar.total_seconds() // 60)),
+                                     bar.high, bar.low)
         self.last_price[sym] = bar.close
 
         bar_end = bar.ts + self.bar
@@ -342,6 +345,10 @@ class Engine:
                 continue
             if sig.quality is not None and sig.quality < min_q:
                 self._reject(sig, bar.ts, f"setup quality {sig.quality:.2f} below {min_q:.2f}", inputs)
+                continue
+            wild = self._chop_block(sym, sig.side)
+            if wild:
+                self._reject(sig, bar.ts, wild, inputs)
                 continue
             against = self._against_trend(sym, sig.side)
             if against:
@@ -471,6 +478,34 @@ class Engine:
         if (d == "up" and side is Side.SHORT) or (d == "down" and side is Side.LONG):
             return f"against the multi-day {d} trend"
         return None
+
+    # -- sit out wild, choppy days (Nil, Dec 17 2026; chop.py) ----------------------------------
+    def _profiles(self) -> dict:
+        p = getattr(self, "range_profiles", None)
+        if p is None:  # engines pickled before the choppy-day filter existed
+            p = self.range_profiles = {s: chop.RangeProfile() for s in self.symbols}
+        return p
+
+    def seed_profiles(self, days: dict[str, list[list[float]]]) -> None:
+        """Load past sessions' range-by-time-of-day paths (live warm-up). Oldest first."""
+        for sym, paths in days.items():
+            if sym in self.symbols:
+                self._profiles()[sym].seed(paths)
+
+    def _chop_block(self, sym: str, side: Side) -> str | None:
+        cfg = self.settings[sym]["sit_out"]
+        if not cfg.get("chop_filter", False):
+            return None
+        prof = self._profiles()[sym]
+        bars = self.day_bars[sym]
+        pace = prof.ratio(len(prof.today) - 1, int(cfg["lookback_days"]), int(cfg["min_history_days"]))
+        if pace is None:
+            pace = (self.movement.get(sym) or {}).get("pace")
+        ok, why, label = chop.check(cfg, pace, bars, 1 if side is Side.LONG else -1)
+        m = self.movement.get(sym)
+        if m is not None:
+            m["day_kind"] = label
+        return None if ok else why
 
     # -- sit out quiet markets ----------------------------------------------------------------
     def _moving_enough(self, sym: str, now: datetime) -> bool:

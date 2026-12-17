@@ -123,6 +123,14 @@ SIT_OUT_PARAM_SPACE: dict[str, ParamSpec] = {
     "lookback_days": ParamSpec(10, 5, 30, help="Sessions that define a normal daily range."),
     "min_history_days": ParamSpec(5, 3, 20, help="With fewer sessions of history than this, sit out."),
     "min_setup_quality": ParamSpec(0.5, 0.0, 1.0, help="Skip signals whose setup score (0 to 1) is below this, when the strategy scores them."),
+    # Sit out wild, choppy days unless the day is plainly one-way (Nil, Dec 17 2026). See chop.py.
+    # Off until Nil signs it on.
+    "chop_filter": ParamSpec(False, help="On a wild day, enter only if the day is going one way (chop.py)."),
+    "wild_pace": ParamSpec(1.5, 1.0, 4.0, help="A day moving at least this share of a normal day's pace is wild."),
+    "chop_min_bars": ParamSpec(6, 3, 24, help="On a wild day, no entries until this many bars show which kind of day it is."),
+    "trend_efficiency": ParamSpec(0.5, 0.2, 0.9, help="One-way needs net move / total path of today's closes at least this."),
+    "trend_max_mid_crosses": ParamSpec(2, 0, 10, help="One-way allows closes to cross the middle of the day's range at most this often."),
+    "wild_trend_with_only": ParamSpec(False, help="On a wild one-way day, only enter with the move."),
 }
 
 # Morning market bias and multi-day trend (Nil, Dec 13 2026). See premarket.py and trend.py. These are

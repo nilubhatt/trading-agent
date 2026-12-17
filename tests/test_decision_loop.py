@@ -65,6 +65,10 @@ def test_behavior_lock_default_rulebook_trades_exactly_as_before(seed, monkeypat
     p = _repo_params()
     for g in p["groups"].values():
         g["exits"]["lock_from_r"] = 0.0
+        # Locked with the placeholder on every group; settings v5 (Dec 17) moved two groups to
+        # climax_range_fade on purpose, so pin the strategies the fingerprints were taken with.
+        for name, st in g["strategies"].items():
+            st["enabled"] = name == "orb_placeholder"
     r = run_backtest(bars, p)
     n, net, sha = LOCK[seed]
     assert (len(r.trades), round(sum(t.net_pnl for t in r.trades), 2), _fingerprint(r)) == (n, net, sha)

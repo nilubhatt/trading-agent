@@ -120,3 +120,7 @@ trial, at least 2 bps net of the spread, both halves and 2 in 3 years the same s
   context card written before the test, context knowable before the trade, all checks on the
   in-context trades, every context tried counted as a trial, and the selector's mix tested as one.
 - Independent reviewers run before the locked years, not after.
+
+## Dec 17 2026: choppy-day sit-out filter
+- Nil's rule: sit out wild, choppy days unless the day is going one way. Plan and pass rules written
+  before any result: chop-filter-plan.md; results chop-filter-<date>.md (action `chop`).

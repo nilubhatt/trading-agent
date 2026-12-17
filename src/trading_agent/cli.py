@@ -342,6 +342,22 @@ def cmd_research(a) -> int:
         files.write(f"knowledge-base/research/patterns/brooks-open-facts-{stamp}.md", md, "Brooks open facts")
         print(md)
         a.rules, a.name = "O", "brooks-open"
+    if a.action == "chop":
+        # the choppy-day sit-out filter (chop.py): live setup with and without it, design years only
+        from .research import chop_test as ct
+        stamp = date.today().isoformat()
+        raw = files.read("config/params.json")
+        base = _json.loads(raw) if raw else None
+        if base is None:
+            from . import params as _pm
+            base = _pm.default_params()
+        res = ct.run(bars, base)
+        md = ct.report(res, stamp)
+        out = f"knowledge-base/research/patterns/chop-filter-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(out + ".md", md, "Choppy-day filter test")
+        files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Choppy-day filter test")
+        print(md)
+        return 0
     if a.action == "ladder":
         # the full checks for stage-1 leads (--rules "B9as_60|QQQ,O2f_5|UNG")
         from .research import ladder as rl
@@ -528,7 +544,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop"])
     rs_.add_argument("--design", help="vault: the ladder results json the leads passed on, to compare against")
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
