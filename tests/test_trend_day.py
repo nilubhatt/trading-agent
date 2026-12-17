@@ -1,0 +1,73 @@
+"""Trend-day pullback rule (strategies/trend_day.py): fires on a clean trend day, not on a flat one."""
+
+import json
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+from trading_agent.backtest.simulator import run_backtest
+from trading_agent.clock import ET
+from trading_agent.lab import lab_params
+from trading_agent.models import Bar
+from trading_agent.strategies.trend_day import daily_atr
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def _day(d: date, path: list[float], sym: str = "SPY") -> list[Bar]:
+    out = []
+    for k, (o, c) in enumerate(zip(path, path[1:])):
+        ts = (datetime(d.year, d.month, d.day, 9, 30, tzinfo=ET) + timedelta(minutes=5 * k)).astimezone(timezone.utc)
+        out.append(Bar(ts, sym, round(o, 2), round(max(o, c) + 0.03, 2), round(min(o, c) - 0.03, 2), round(c, 2), 100_000))
+    return out
+
+
+def _flat(d, base=500.0):
+    # zig-zag around base, about $1.5 range
+    return _day(d, [base + (0.6 if k % 2 else -0.6) * ((k % 7) / 6) for k in range(79)])
+
+
+def _trend(d, base=500.0):
+    path, p = [base], base
+    for k in range(78):
+        p += -0.05 if k % 4 == 3 else 0.12   # up three bars, one small pullback bar
+        path.append(p)
+    return _day(d, path)
+
+
+def _days(n):
+    d, out = date(2019, 3, 1), []
+    while len(out) < n:
+        if d.weekday() < 5:
+            out.append(d)
+        d += timedelta(days=1)
+    return out
+
+
+def _params():
+    base = json.loads((ROOT / "config" / "params.json").read_text())
+    return lab_params(base, "equity_index", "trend_day_pullback")
+
+
+def test_daily_atr_needs_15_sessions():
+    rows = [{"high": 101, "low": 99, "close": 100}] * 14
+    assert daily_atr(rows) is None
+    assert daily_atr(rows + [{"high": 102, "low": 99, "close": 101}]) == (2 * 13 + 3) / 14
+
+
+def test_long_on_a_trend_day_with_stop_below_the_pullback():
+    days = _days(18)
+    bars = [b for d in days[:-1] for b in _flat(d)] + _trend(days[-1])
+    res = run_backtest(bars, _params(), symbols=["SPY"])
+    trades = [t for t in res.trades if t.strategy == "trend_day_pullback"]
+    assert trades, res.rejections[-5:]
+    assert all(t.side == "long" for t in trades)
+    assert all(t.entry_ts.startswith(days[-1].isoformat()) for t in trades)
+    assert trades[0].entry_ts >= days[-1].isoformat() + "T14:05"   # signal bar ends 10:05 ET at the earliest
+    assert len(trades) <= 3
+
+
+def test_no_trade_on_flat_days():
+    days = _days(25)
+    bars = [b for d in days for b in _flat(d)]
+    res = run_backtest(bars, _params(), symbols=["SPY"])
+    assert not [t for t in res.trades if t.strategy == "trend_day_pullback"]

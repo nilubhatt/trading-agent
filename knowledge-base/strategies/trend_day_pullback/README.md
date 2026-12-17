@@ -86,3 +86,10 @@ Nil's signature. A fail is final for this rule: no re-tuning; a new idea needs a
 
 Code: `src/trading_agent/strategies/trend_day.py`, test `src/trading_agent/research/trend_test.py`,
 GitHub Actions "pattern research", action `trend`.
+
+## Implementation notes (added when coding, before any history result; not rule changes)
+
+- The engine keeps only 10 prior sessions for strategies, and the 14-session daily ATR needs 15, so the
+  strategy keeps its own list of completed sessions. Going live would need the warm-up seeded with 15+.
+- "Pullback bar" = a bar that does not make a new high (low for shorts); a bar that only equals the high
+  counts as a pullback bar, and the pullback starts after the first bar that set the high.
