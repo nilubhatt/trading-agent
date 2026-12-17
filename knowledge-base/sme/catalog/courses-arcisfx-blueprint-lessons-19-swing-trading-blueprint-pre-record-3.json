@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+ "hash": "80329650cafdd0ac",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:25:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is forex (EURUSD) daily/weekly, no ETF or intraday tests or results. No exits/targets for crossover, squeeze, or Fib setups; stops only loosely described ('beyond the bands', 'near the Fib levels'). Swing-length vs. 'strong trend' definitions not given; MA type (EMA vs SMA) for 5/13 unspecified. Bollinger period not stated. Homework (2/2.5/3 SD tests, failed touches) and spoken commentary not captured. Intraday adaptations are note-taker suggestions, untested; would need paper testing per Nil's rules.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "SMA roles 20/50/100/200",
+   "timeframe": "daily (timeframe-neutral)",
+   "context": "Moving averages used as dynamic S/R and trend gauge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "20 SMA: short-term trades. 50 SMA: smooths noise for mid-term trends. 100 SMA: strong S/R in larger moves. 200 SMA: long-term standard; institutions rely on it.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "5/13 MA crossover entry timing",
+   "timeframe": "1H entries for daily-chart trades; notes suggest 5m entry with 1H trend",
+   "context": "Trade direction taken from the higher-timeframe chart / SMA trend",
+   "entry": "5/13 MA crossover on the lower timeframe, confirmed by a candlestick pattern that lines up with the crossover",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "Entry timing: short-term MA crossover, e.g. 5/13 on the 1-hour chart,** to time entries for trades based on the daily chart. Confirm with a candlestick pattern that lines up with the crossover.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bollinger mean reversion",
+   "timeframe": "daily in source; notes suggest intraday",
+   "context": "Choppy conditions; notes mention UNG and choppy days",
+   "entry": "Price at upper or lower band, with confirmation from price action, patterns or divergence",
+   "stop": "Beyond the bands",
+   "exit": "Middle band",
+   "avoid": "Band touch alone without confirmation",
+   "quote": "price at the upper or lower band → expect a move back to the middle band.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bollinger squeeze breakout",
+   "timeframe": "timeframe-neutral",
+   "context": "Narrow bands (notes: low bandwidth percentile)",
+   "entry": "Trade the break after narrow bands",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "narrow bands often come before a breakout.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bollinger 3rd pierce reversal",
+   "timeframe": "timeframe-neutral",
+   "context": "Third touch of a band; bands at 2.5 or 3 SD for extreme overbought/oversold",
+   "entry": "Reversal after third band touch, confirmed by price action/pattern/divergence",
+   "stop": "Beyond the bands",
+   "exit": "not specified",
+   "avoid": "Relying on touches alone",
+   "quote": "a third touch of a band may signal a reversal; widening to **2.5 or 3 standard deviations** gives extreme overbought/oversold signals.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Confirm band touches; stops beyond bands",
+   "timeframe": "any",
+   "context": "All Bollinger trades",
+   "entry": "Require price action, pattern or divergence confirmation",
+   "stop": "Beyond the bands to avoid minor volatility",
+   "exit": "",
+   "avoid": "Band touch as sole signal",
+   "quote": "Don't rely on band touches alone; confirm with price action, patterns or divergence. Stops beyond the bands to avoid being stopped by minor volatility.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fib 38.2–50% pullback in strong trend",
+   "timeframe": "timeframe-neutral",
+   "context": "Strong trend; shallow 38.2% pullback implies strong continuation",
+   "entry": "Buy (with trend) the 38.2–50% retracement",
+   "stop": "Near the Fib levels",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "in a strong trend, buy the 38.2–50% pullback",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "61.8% overcrowded fake-out",
+   "timeframe": "any",
+   "context": "Golden ratio level crowded with orders",
+   "entry": "Wait for confirmation from other indicators",
+   "stop": "Near the Fib level",
+   "exit": "",
+   "avoid": "Blind entries at 61.8%",
+   "quote": "often overcrowded with orders; expect fake-outs or sharp reversals.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "78.6% last-chance reversal zone",
+   "timeframe": "timeframe-neutral",
+   "context": "Deep retracement to 78.6%",
+   "entry": "Reversal at 78.6% zone",
+   "stop": "Tight invalidation just beyond 78.6%",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "78.6 as a reversal zone with a tight invalidation just beyond it.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "50% retracement frequency",
+   "timeframe": "any",
+   "context": "50% is not a Fibonacci ratio but frequent",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "not a Fibonacci ratio, but one of the most frequent retracement levels.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "EURUSD example stall at 0.618–0.786",
+   "timeframe": "daily",
+   "context": "2021 EURUSD rally stalled in 0.618–0.786 zone before long decline (forex example, not tested on ETFs)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "EURUSD daily 2021 retracement where the rally stalled in the 0.618–0.786 zone before a long decline.",
+   "id": "courses-arcisfx-blueprint-lessons-19-swing-trading-blueprint-pre-record-3-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

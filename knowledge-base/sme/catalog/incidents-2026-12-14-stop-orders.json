@@ -1,0 +1,258 @@
+{
+ "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+ "hash": "9b7f16ea38bebae6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:25:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Incident report only; no trading setups or strategy test results. Strategy behind the 5 entries is not named. Final exit prices/P&L of GLD/XLE/XLF shorts deferred to Dec 15 reconciliation (data/carryover/), not in source. Email failure cause unconfirmed. Scheduled GitHub workflows never ran; no fix for that described.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Dec 14 session outcome: 2 recorded losses, 3 unclosed shorts",
+   "timeframe": "intraday",
+   "context": "First live paper session, 5 entries",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "2 closed normally and were recorded:\n  SPY long -$26.84, UNG long -$16.85.",
+   "id": "incidents-2026-12-14-stop-orders-01",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "SPY",
+    "UNG",
+    "GLD",
+    "XLE",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Shorts' +$740 gain was luck, not strategy",
+   "timeframe": "intraday",
+   "context": "Positions had no working protection after first stop move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not count this gain as strategy evidence",
+   "quote": "That gain\n  was luck, not the strategy: the positions had no working protection after the first move.",
+   "id": "incidents-2026-12-14-stop-orders-02",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "GLD",
+    "XLE",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Alpaca order replace returns a new id",
+   "timeframe": "any",
+   "context": "Changing an order (PATCH) creates a new order id; later moves on old id got 422 'order already replaced'",
+   "entry": "",
+   "stop": "Stops stayed at first moved level when later moves failed",
+   "exit": "",
+   "avoid": "Reusing the old order id after a change",
+   "quote": "Alpaca replaces an order with a NEW id when it is changed (PATCH). The code kept the old id,\n   so every later change or cancel aimed at a dead order.",
+   "id": "incidents-2026-12-14-stop-orders-03",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Use broker-returned id after any order change",
+   "timeframe": "any",
+   "context": "Order management code",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming an id survives a change",
+   "quote": "After any order change, use the id the broker returns. Never assume an id survives a change.",
+   "id": "incidents-2026-12-14-stop-orders-04",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Close refused while stop holds shares",
+   "timeframe": "intraday",
+   "context": "3:55 PM ET flat-by-close exits refused with 403 'insufficient qty available' (held_for_orders)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sending a close while a stop order is open on the symbol",
+   "quote": "A close was sent while a stop still held the shares. Alpaca refuses that.",
+   "id": "incidents-2026-12-14-stop-orders-05",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Cancel all open orders before closing",
+   "timeframe": "intraday",
+   "context": "Before any position close",
+   "entry": "",
+   "stop": "",
+   "exit": "Cancel every open order for the symbol, confirm none remain, then close",
+   "avoid": "",
+   "quote": "Before closing a position, cancel every open order for that symbol and confirm none remain.",
+   "id": "incidents-2026-12-14-stop-orders-06",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Retry refused exits each tick",
+   "timeframe": "intraday",
+   "context": "Exit order refused",
+   "entry": "",
+   "stop": "",
+   "exit": "Retry on next tick until flat or day ends",
+   "avoid": "",
+   "quote": "A refused exit is retried on the next tick until it is flat or the day ends.",
+   "id": "incidents-2026-12-14-stop-orders-07",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "After-hours safety flatten does not close same day",
+   "timeframe": "end of day",
+   "context": "4:10 PM ET flatten ran after hours; closes likely queued for next open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on a post-close flatten to be flat by the close",
+   "quote": "The 4:10 PM ET safety flatten ran after hours, so its closes were most likely queued for\n  Tuesday's open.",
+   "id": "incidents-2026-12-14-stop-orders-08",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Handle leftover positions at session start",
+   "timeframe": "session open",
+   "context": "Broker position the system didn't open today",
+   "entry": "",
+   "stop": "",
+   "exit": "Cancel its orders, close it, alert, record as unmanaged trade",
+   "avoid": "",
+   "quote": "At each session start, any broker position the system didn't open today is a leftover:\n  cancel its orders, close it, alert, and record it as an unmanaged trade.",
+   "id": "incidents-2026-12-14-stop-orders-09",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Record result of every outside action",
+   "timeframe": "any",
+   "context": "Orders, emails, syncs; Dec 14 report email failure was invisible",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every outside action (orders, emails, syncs) records its result, success or error.",
+   "id": "incidents-2026-12-14-stop-orders-10",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exclude unmanaged trades from strategy stats",
+   "timeframe": "any",
+   "context": "Unrecorded/unmanaged trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using their P&L as evidence for or against a strategy",
+   "quote": "Unrecorded or unmanaged trades are excluded from strategy statistics. Their P&L is reported\n  separately as execution outcome, never as evidence for or against a strategy.",
+   "id": "incidents-2026-12-14-stop-orders-11",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Execution failures don't justify parameter changes",
+   "timeframe": "any",
+   "context": "Strategy review",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Changing strategy parameters after an execution failure",
+   "quote": "An execution failure is never a reason to change strategy parameters.",
+   "id": "incidents-2026-12-14-stop-orders-12",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "One-shot cancel-then-close failed on Dec 15",
+   "timeframe": "session open",
+   "context": "Order still open 3 seconds after cancel, close not sent, no retry; new XLE/XLF trades overlapped leftovers",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "New entries in a symbol with an unresolved leftover",
+   "quote": "one order per symbol was still\n  open 3 seconds after its cancel, so the close was not sent, and the runner never tried again.",
+   "id": "incidents-2026-12-14-stop-orders-13",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "GLD",
+    "XLE",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Dec 16 fix: retry until flat, block symbol entries",
+   "timeframe": "intraday",
+   "context": "Leftover or failed close",
+   "entry": "Block new entries in that symbol until flat",
+   "stop": "Close a trade whose stop is no longer open",
+   "exit": "Retry every minute until flat; verify Alpaca positions after close",
+   "avoid": "",
+   "quote": "retry every minute until flat; block new entries in that symbol until then;\n  close a trade whose stop is no longer open; check Alpaca's real positions after the close.",
+   "id": "incidents-2026-12-14-stop-orders-14",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Safety steps retry until broker confirms",
+   "timeframe": "any",
+   "context": "Any one-time safety action",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a one-time safety step must keep retrying until the broker confirms the result.",
+   "id": "incidents-2026-12-14-stop-orders-15",
+   "source": "knowledge-base/incidents/2026-12-14-stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

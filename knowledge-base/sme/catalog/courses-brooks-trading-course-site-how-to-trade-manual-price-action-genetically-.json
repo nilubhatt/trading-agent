@@ -1,0 +1,314 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+ "hash": "6aee9f5963e59b97",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:02:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Example charts were not seen. No setups, entries, stops or exits from Brooks here. The seasonal stats are given without sample periods or sources and apply to S&P/Dow, not commodities. HM2 is the knowledge base authors' own untested idea. The 5/15/60-minute variant plan is also their interpretation. The vague Thanksgiving/Christmas claim gives no numbers.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Price action is the same across eras and timeframes (fractal)",
+   "timeframe": "any",
+   "context": "Charts reflect human behaviour; a higher timeframe is a bigger collection of the same behaviour",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Markets are fractal: a higher timeframe is a bigger collection of the same behaviour.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Same analysis on 60-minute and daily as on 5-minute",
+   "timeframe": "5m, 60m, daily",
+   "context": "Brooks applies the same analysis on all of these timeframes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He trades 60-minute and daily charts with the\n  same analysis as 5-minute",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Algorithms do not change the basis of trading",
+   "timeframe": "any",
+   "context": "Algorithms look for logical edges as traders always have",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "they move\n  trading closer to perfection without changing its basis.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Max 20 bars per hour; 5-minute is a good start",
+   "timeframe": "5m (12 bars/hour)",
+   "context": "Very small timeframes leave too little time to think; most traders using them lose",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Charts with more than 20 bars per hour (e.g. 1-minute)",
+   "quote": "A 5-minute chart is a good start; avoid any chart with more than 20 bars per hour.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Seasonal statistics do not help structure trades",
+   "timeframe": "daily/weekly/monthly",
+   "context": "Brooks says the seasonals are valid but not useful for trade structure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Seasonal statistics he quotes (and says are valid but **do not help structure trades**)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Year closes above its open 67% of the time",
+   "timeframe": "yearly",
+   "context": "S&P/Dow seasonal statistic",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A year closes above its open 67% of the time (down 33%).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First 5 days of January predict January",
+   "timeframe": "monthly",
+   "context": "First 5 days up: January up 76% (vs 65% all months); down: January down 60% (vs 35%)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "First 5 days of January up -> January up 76% (vs 65% for all months); first 5 days down ->\n    January down 60% (vs 35% normally).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "January direction predicts year",
+   "timeframe": "yearly",
+   "context": "January up: year up 82%, avg Feb-Dec +8.5%; January down: avg +1.7%, year down 58%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "January up -> year up 82%, average Feb-Dec gain 8.5%; January down -> average Feb-Dec gain 1.7%,\n    year down 58% (vs 33%).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sell in May: most gains October to April",
+   "timeframe": "monthly",
+   "context": "Seasonal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sell in May still holds: most gains come October to April.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late June to early July rally",
+   "timeframe": "daily",
+   "context": "June 26-July 6 rally 75% of the time; best June 30-July 5",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "June 26 to July 6: a rally 75% of the time; best window June 30 to July 5.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "September weakest month, only ~1% worse",
+   "timeframe": "monthly",
+   "context": "Bonds and S&P",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "September is the weakest month for bonds and the S&P, only about 1% worse on average.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Labor Day rally",
+   "timeframe": "daily",
+   "context": "Especially August 30 to September 5",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A rally tends to come around Labor Day, especially August 30 to September 5.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Nov 5 close above Oct 26 close ~95%",
+   "timeframe": "daily",
+   "context": "Partly window dressing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The November 5 close is above the October 26 close about 95% of the time (partly window dressing).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Election years: gains in final 12 weeks, else range",
+   "timeframe": "weekly",
+   "context": "Most gains from mid-September; most of year a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In election years most gains come in\n    the final 12 weeks from mid-September; most of the year is usually a trading range.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Unreliable seasonals",
+   "timeframe": "seasonal",
+   "context": "Thanksgiving bears/Christmas bulls adage and Dogs of the Dow are not reliable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on these",
+   "quote": "Dogs of the Dow: a value trade, not reliable.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM2 seasonal long-bias filter (untested, low priority)",
+   "timeframe": "intraday 5m, date filter",
+   "context": "Trading days dated June 26-July 6, Aug 30-Sep 5, Oct 26-Nov 5; variant HM2b uses narrow windows June 30-July 5, Aug 30-Sep 5. Interpretation by KB authors, not Brooks",
+   "entry": "Block short entries from every setup in windows; longs unchanged",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not for XLE, UNG, GLD; only ~25 days/year so results weak; measure first on design years",
+   "quote": "block short entries from every setup; longs unchanged.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-price-action-genetically--16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  }
+ ]
+}

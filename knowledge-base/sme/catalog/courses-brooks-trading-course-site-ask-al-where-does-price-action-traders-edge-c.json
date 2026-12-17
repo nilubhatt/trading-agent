@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md",
+ "hash": "073fd804fb3e229d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:29+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete stop sizes, targets, scale-in method, or definition of 'forceful move' or 'wide enough stop'. Bar numbers refer to a chart not shown. The late-entry rule is the note-taker's interpretation and untested; B41/B85 are not defined in this source. No test results or instrument-specific details.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Late entry in a forceful move still has edge",
+   "timeframe": "intraday (bars on a chart not shown)",
+   "context": "Forceful trending move / real swing",
+   "entry": "With-trend entry even after institutions entered earlier (e.g. buying at bar 15 when move began above bar 8)",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "not specified",
+   "quote": "In a forceful move \"it doesn't matter if an institution enters two bars before you\": a real swing pays wherever you get in (if they bought above bar 8, buying at 15 still works).",
+   "id": "courses-brooks-trading-course-site-ask-al-where-does-price-action-traders-edge-c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading-range fade: sell above bars, buy below bars",
+   "timeframe": "intraday",
+   "context": "Trading range",
+   "entry": "Sell above bars, buy below bars",
+   "stop": "Wide enough stop (size not given)",
+   "exit": "not specified",
+   "avoid": "not specified; requires proper scale-in",
+   "quote": "In ranges, selling above bars and buying below bars works with a wide enough stop, proper scale-in and logic.",
+   "id": "courses-brooks-trading-course-site-ask-al-where-does-price-action-traders-edge-c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Objectivity over a whole session",
+   "timeframe": "session (six hours)",
+   "context": "Trader psychology",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The real test is objectivity for six hours, not five minutes.",
+   "id": "courses-brooks-trading-course-site-ask-al-where-does-price-action-traders-edge-c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Aim for consistent and good, fix mistakes immediately",
+   "timeframe": "",
+   "context": "Trader performance goal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Goal: \"consistent and good\", fixing mistakes immediately.",
+   "id": "courses-brooks-trading-course-site-ask-al-where-does-price-action-traders-edge-c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late with-trend entry rule is untested (note-taker interpretation)",
+   "timeframe": "",
+   "context": "Interpretation by KB authors, not Brooks; linked to B41/B85",
+   "entry": "Late with-trend entry in a strong move",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Late with-trend entry in a strong move: same as B41 / B85. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-where-does-price-action-traders-edge-c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

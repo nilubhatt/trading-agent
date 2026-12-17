@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/README.md",
+ "hash": "0d9a95f2e66e2f72",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:28:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This README is only an index; it contains no setups, entries, stops, exits or test results. All trading content is in linked files (rules.md, videos/, site/, lessons/, members-forum/) that are not part of this source. All referenced rules are described as untested.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Video notes made without seeing charts",
+   "timeframe": "n/a",
+   "context": "Notes from free YouTube videos were read through the transcript panel only; charts were not seen.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The videos would\nnot play in our browser, so the charts were not seen; each page says so.",
+   "id": "courses-brooks-trading-course-readme-01",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Merged rules file is untested",
+   "timeframe": "n/a",
+   "context": "rules.md merges every setup, exit, filter and measurement into testable rules with conflicts and a suggested test order.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "merged into exact, testable rules, with conflicts and a suggested test order (not tested yet).",
+   "id": "courses-brooks-trading-course-readme-02",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Site material yields ~100 untested candidate rules",
+   "timeframe": "n/a",
+   "context": "Brooks's public site text (manual chapters, Q&As, articles, glossary, daily reports) was read Dec 16 2026.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 100 more candidate rules, untested.",
+   "id": "courses-brooks-trading-course-readme-03",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Paid lesson content not yet in KB",
+   "timeframe": "n/a",
+   "context": "209 lessons (~110 hours) are indexed with priorities, but are video-only.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The lessons are videos only, so their content isn't in the KB yet.",
+   "id": "courses-brooks-trading-course-readme-04",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Books still blocked",
+   "timeframe": "n/a",
+   "context": "Al Brooks books are not available in the KB (files too big; one is a scanned image PDF).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The books are still blocked\n(the Drive files are too big and one is a scanned image PDF).",
+   "id": "courses-brooks-trading-course-readme-05",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Members forum records untested",
+   "timeframe": "n/a",
+   "context": "457 paraphrased forum Q&A records (349 staff answers) exist, one JSONL per lesson.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "457 paraphrased Q&A records from the members forum (349 staff answers), one JSONL file per lesson, training-ready, untested.",
+   "id": "courses-brooks-trading-course-readme-06",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Non-Brooks video skipped",
+   "timeframe": "n/a",
+   "context": "Playlist video #10 (Forex Pasha MA crossover) is not Al Brooks and was skipped; #12 duplicates #7.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Not Al Brooks; skipped",
+   "id": "courses-brooks-trading-course-readme-07",
+   "source": "knowledge-base/courses/brooks-trading-course/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

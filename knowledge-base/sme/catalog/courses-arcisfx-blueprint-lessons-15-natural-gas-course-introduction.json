@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+ "hash": "03055b69b71a7fda",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:24:52+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only the top of the doc was visible and the spoken intro was not captured. The rest of the step list is missing. The source gives no entry, stop or exit rules, no thresholds for 'extreme' COT positions, no explanation of how contango or backwardation maps to a bias, and no test results. The $2–$5 range refers to the natural gas price, not UNG. The full module is said to be in lessons 27–28 ('Widow Maker Natural Gas'). The intraday UNG pre-market check comes from the note-taker's adaptation, not the course author.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "NatGas pre-trade checklist step 1: COT and curve",
+   "timeframe": "daily / multi-week (swing)",
+   "context": "Before initiating a natural gas trade: check COT positioning, extreme positions, forward curve (contango vs. backwardation), comparison to 5-year average, and where price sits in the $2.00–$5.00 range. Source: Barchart.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "**Check COT:** positioning, extreme positions, the forward curve (\"forward ribbon\": contango vs. backwardation), comparison to the 5-year average, and where price is within the **$2.00–$5.00 range**",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Natural gas normal range $2.00–$5.00 (author's view)",
+   "timeframe": "multi-year",
+   "context": "Author treats $2.00–$5.00 as natural gas's normal range; applies to the natural gas price, not the UNG share price.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "(his view of natural gas's normal range)",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "NatGas checklist step 2: weather and seasonality",
+   "timeframe": "daily / multi-week",
+   "context": "Check weather and seasonality using a natural gas weather site.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "**Check weather and seasonality.** Source: a natural gas weather site.",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "NatGas checklist step 3: news, politics, economics",
+   "timeframe": "daily",
+   "context": "Check news, politics and economics using the MyFXBook calendar.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "**Check news, politics and economics.** Source: MyFXBook calendar.",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "NatGas checklist step 4: longer-term charts",
+   "timeframe": "higher timeframe",
+   "context": "Check longer-term charts on TradingView; the rest of the list was not shown.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "**Check longer-term charts** (TradingView). (Rest of the list not shown.)",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "UNG daily pre-market context check (background bias only)",
+   "timeframe": "daily pre-market, applied to intraday",
+   "context": "Notes suggest a daily pre-market flag set: weather/seasonal flag, EIA storage day, calendar events, position of natural gas in its multi-year range. Background bias only, not a trigger.",
+   "entry": "None; bias only",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "A daily UNG pre-market context check: weather/seasonal flag, EIA storage day, calendar events, and where natural gas sits in its multi-year range. Background bias only.",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "COT/seasonality inputs are multi-week, swing content",
+   "timeframe": "multi-week",
+   "context": "COT, 5-year average, range position and seasonality are multi-week ideas flagged for Nil, not intraday signals.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "COT, 5-year average, range position and seasonality are multi-week ideas.",
+   "id": "courses-arcisfx-blueprint-lessons-15-natural-gas-course-introduction-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md",
+   "instruments": [
+    "UNG"
+   ]
+  }
+ ]
+}

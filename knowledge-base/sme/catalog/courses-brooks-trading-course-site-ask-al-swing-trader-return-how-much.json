@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+ "hash": "71edf1477fd91abe",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:41:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source has no entry or exit setups; it covers risk and return targets only. The Emini point sizes (scalps ~5, swings 10–20) are not converted to ETF terms. 'Cut size until consistent again' has no measurable definition. QA2 is untested, and its 5-session window is the notes' interpretation of Al's 'in a week'. Al's daily return goals assume aggressive compounding and are not validated.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Daily return goals (benchmark)",
+   "timeframe": "daily",
+   "context": "Performance goals from Al; the notes treat them as a report benchmark, not a trading rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most traders: aim for 0.5–1% a day while risking 1% a day; a very\n  good day trader 1–2% a day.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Per-trade risk cap",
+   "timeframe": "per trade",
+   "context": "Risk about 1%, maybe 2%, of the account per trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Risking more than 1–2% of combined accounts on one trade or in one day",
+   "quote": "Never risk more than 1–2% of combined accounts on one trade or in one day.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Daily loss limit 2%",
+   "timeframe": "daily",
+   "context": "Al's limit is 2% of the account per day, from one trade or several; the notes say the system's 1% daily stop is tighter and stands",
+   "entry": "",
+   "stop": "Stop trading for the day at 2% down; on a small account, after one 1% loss take at most one more smaller trade",
+   "exit": "",
+   "avoid": "",
+   "quote": "Daily loss limit 2% of the account, whether from one trade or several.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "5% drawdown size cut",
+   "timeframe": "weekly / from peak",
+   "context": "Account down 5% in a week, or 5% below its high",
+   "entry": "",
+   "stop": "Stop for the day, review, and trade smaller size for a day or two until consistent again",
+   "exit": "",
+   "avoid": "",
+   "quote": "If down 5% in a week, or 5% from the account high: stop for the day, review, cut size",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide-range days need large stops",
+   "timeframe": "intraday",
+   "context": "On 80–100 point Emini days, stops had to be 50+ points; with fixed-dollar sizing the notes say the share count drops automatically",
+   "entry": "",
+   "stop": "A wide stop means smaller size so dollar risk stays fixed",
+   "exit": "",
+   "avoid": "Normal size on high-range days",
+   "quote": "On high-range days the signal-bar stop gets large; with fixed-dollar sizing the share count falls\n  automatically",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginner stop after losses",
+   "timeframe": "daily",
+   "context": "Beginners trading the smallest size",
+   "entry": "",
+   "stop": "After a couple of losing trades in a day, stop and review",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beginners: smallest size; after a couple of losses in a day, stop and review.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Professional annual return expectations",
+   "timeframe": "yearly",
+   "context": "Pros aim for 10–20% a year; a fund netting 10% a year with a 3–4% drawdown would attract large capital",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pros aim for 10–20% a year; a fund netting 10% a year with 3–4% drawdown would attract\n  huge money.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA2 drawdown risk-halving overlay (untested)",
+   "timeframe": "daily / session",
+   "context": "Candidate risk overlay, not a setup; untested and must be paper-tested by comparing equity curves with and without it",
+   "entry": "",
+   "stop": "If equity is ≥5% below its running peak, or down ≥5% over the last 5 sessions, cut per-trade risk to $50 for the next 2 sessions",
+   "exit": "Restore $100 risk once the condition has cleared",
+   "avoid": "",
+   "quote": "If equity is ≥ 5% below its running peak, or down ≥ 5%\n  over the last 5 sessions, halve the per-trade risk ($50) for the next 2 sessions, then restore if the\n  condition has cleared.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trader-return-how-much-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

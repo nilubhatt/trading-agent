@@ -1,0 +1,92 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md",
+ "hash": "3a8f579a3634c0d5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:22:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Spoken reasoning not captured; setups are inferred from chart frames only. No entry triggers, stop placement, targets, MA periods, channel drawing rules or zone-sizing rules given. Examples are multi-day daily/4H index swings, not intraday 5-min; applicability to intraday is the source's assertion without tests. No test results reported. Lesson 29 may be a repeat.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Channel top + resistance band caution/short",
+   "timeframe": "daily and 4-hour (source example)",
+   "context": "S&P 500 in rising channel drawn from swing lows with parallel top line; price testing channel top and red resistance band at prior highs",
+   "entry": "Possible short at channel top + resistance band (inferred, no trigger given)",
+   "stop": "not specified",
+   "exit": "Also described as a take-profit area for longs",
+   "avoid": "not specified",
+   "quote": "Index at channel top + resistance band = caution / possible short or take-profit area.",
+   "id": "courses-arcisfx-blueprint-lessons-04-addendum-advanced-analysis-2-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy pullback into demand zone after MSB up",
+   "timeframe": "4-hour (source example)",
+   "context": "After a sharp drop, market structure breaks back up (MSB); green demand zone at base of rebound",
+   "entry": "Buy pullback/retest into the green demand zone left by the break, after MSB confirmation",
+   "stop": "not specified",
+   "exit": "not specified; red supply band overhead shown",
+   "avoid": "not specified",
+   "quote": "After a sharp drop and an MSB back up, buy pullbacks into the green demand zone left by the\n  break.",
+   "id": "courses-arcisfx-blueprint-lessons-04-addendum-advanced-analysis-2-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Codable reaction levels for intraday ETFs",
+   "timeframe": "intraday",
+   "context": "Channel/regression-line boundaries and supply/demand zones from base of impulsive moves",
+   "entry": "Require MSB confirmation before buying a retest",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "not specified",
+   "quote": "Channel/regression-line top/bottom as reaction levels; supply/demand zones from the base of\n  impulsive moves; MSB confirmation before buying a retest.",
+   "id": "courses-arcisfx-blueprint-lessons-04-addendum-advanced-analysis-2-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Aug 2024 sell-off dipped below channel then recovered",
+   "timeframe": "daily",
+   "context": "Horizontal support at prior swing lows; channel break was temporary",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the Aug 2024 sell-off dipped below the channel\n  then recovered.",
+   "id": "courses-arcisfx-blueprint-lessons-04-addendum-advanced-analysis-2-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Four moving averages used",
+   "timeframe": "daily and 4-hour",
+   "context": "Green fast, red, black, purple slow; periods not given",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same four moving averages (green fast, red, black, purple slow).",
+   "id": "courses-arcisfx-blueprint-lessons-04-addendum-advanced-analysis-2-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

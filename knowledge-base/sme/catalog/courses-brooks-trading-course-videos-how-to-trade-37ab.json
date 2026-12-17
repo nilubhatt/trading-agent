@@ -1,0 +1,273 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+ "hash": "de7e640c945d90f7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:06:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts not seen; market and bar size not named. Brooks gives no stops/targets for the price-is-truth reversal entries; thresholds for market-cycle states (S1-S4), B65, F55, F56, X55, X56 are the notes' own proposals, untested. No test results reported; M55/M56 are planned measurements. 'Near end of session' and 'around 50% pullback' are vague.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Four market states and their shares",
+   "timeframe": "any (bar size not named)",
+   "context": "Strong breakout, tight channel, broad channel, trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong breakouts usually occupy \"no more\n  than 10% of the chart\"; \"90% of every chart is either in a trading range or in a channel\".",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade direction by market cycle: breakout/tight channel",
+   "timeframe": "intraday",
+   "context": "Strong breakout or very tight channel",
+   "entry": "Only with-trend entries",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades",
+   "quote": "Strong breakout or very tight channel: \"only trade in the direction of the trend\".",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Broad channel: both ways, counter-trend scalps",
+   "timeframe": "intraday",
+   "context": "Broad trend channel",
+   "entry": "With trend; counter-trend allowed at least for scalps",
+   "stop": "",
+   "exit": "Counter-trend: scalp",
+   "avoid": "",
+   "quote": "always trade in the direction of the trend but you can usually trade in the\n  opposite direction as well, at least for scalps",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trading range: buy low, sell high",
+   "timeframe": "intraday",
+   "context": "Trading range",
+   "entry": "Buy near range low, sell near range high",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "",
+   "quote": "Trading range: \"buy low, sell high and scalp\".",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "40-60 rule",
+   "timeframe": "any",
+   "context": "90% of bars (ranges and channels)",
+   "entry": "Either direction can be structured profitably",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend in the strong-breakout 10%",
+   "quote": "during 90% of the bars \"the probability is always between 40 and 60%\", so you can\n  \"structure a profitable trade buying or selling during 90% of the bars\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Price is truth: sell reversal after bull micro channel",
+   "timeframe": "not named in transcript",
+   "context": "Bull tight/micro channel (e.g. 16 bars no pullback) that starts failing",
+   "entry": "Sell the close of the 3rd consecutive bear bar closing on its low with growing bodies",
+   "stop": "Not stated by Brooks (notes propose 1 tick above channel high)",
+   "exit": "Not stated (notes propose 2R, variant 1R)",
+   "avoid": "Staying in denial (pain trade)",
+   "quote": "At \"the third consecutive bear close on the low, especially with the bigger bear body… you sell\n  the close, that's a reasonable way to approach that\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the close after bear micro channel fails",
+   "timeframe": "not named",
+   "context": "Bear micro channel ~7 bars; first bull breakout usually a bear flag, but 4-5 consecutive bull bars show no sellers",
+   "entry": "Buy the close of the 4th or 5th consecutive bull bar",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "Buying the first bull breakout of a strong bear micro channel (usually a bear flag)",
+   "quote": "\"by maybe\n  the fourth or fifth close you just buy the close\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull inside bar after strong outside down bar",
+   "timeframe": "not named",
+   "context": "Very strong outside down bar followed by bull inside bar",
+   "entry": "Buy (notes: buy stop above inside bar)",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "",
+   "quote": "A very strong outside down bar followed by a bull inside bar: \"the market's going up… doesn't\n  matter if this is a big bear bar… you've got to buy\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Higher-low reversal: earliest vs breakout entry",
+   "timeframe": "not named",
+   "context": "Higher-low MTR after very strong bull breakout, ~50% pullback",
+   "entry": "Earliest: buy stop above prior bar high; or wait to buy the breakout",
+   "stop": "Earliest: the low or below signal bar low; breakout entry: much further",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Great risk reward… always comes with low\n  probability\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Risk/reward vs probability trade-off",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Whenever you have a low probability trade the risk/reward is good\"; when the probability is high\n  the risk/reward is bad; \"both are acceptable… if you manage them correctly\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Low-probability trade needs >=2R",
+   "timeframe": "any",
+   "context": "Weak signal (doji signal bar after strong opposite bar), ~40% trade",
+   "entry": "Buy above signal bar",
+   "stop": "Just below signal bar low",
+   "exit": "At least 2x actual risk",
+   "avoid": "Scalp targets on weak signals",
+   "quote": "For a low-probability trade \"you need to get a reward equal to at least two times [your] actual\n  risk\".",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Hold past 2R after very strong breakout",
+   "timeframe": "any",
+   "context": "After a very strong breakout in trade direction",
+   "entry": "",
+   "stop": "",
+   "exit": "2R acceptable but try to hold for bigger profit",
+   "avoid": "",
+   "quote": "\"the minimum profit is usually\n  not the optimum profit… try to hold for a bigger profit\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default target 2x initial risk",
+   "timeframe": "any",
+   "context": "When unsure where to take profits",
+   "entry": "",
+   "stop": "",
+   "exit": "At least partial profits at 2x initial risk",
+   "avoid": "",
+   "quote": "\"a good default is always two times your initial\n  risk\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Initial risk exceeds actual risk",
+   "timeframe": "any",
+   "context": "Brooks claim, untested here (M55 proposed)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Initial risk is always greater than actual risk\"",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default scale-out and trailing stop",
+   "timeframe": "intraday",
+   "context": "Default management",
+   "entry": "",
+   "stop": "Trail last quarter just beyond each new major lower high (short) after a breakout to new low",
+   "exit": "1/2 at 2R initial, 1/4 at 3R, swing last 1/4; near session end exit on any reason",
+   "avoid": "",
+   "quote": "half off at 2× initial risk, another quarter off at 3× initial risk, then\n  swing the last quarter",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "2R at 40% thin after costs",
+   "timeframe": "5-min",
+   "context": "Notes' own reading: ETFs must clear spread/slippage",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "so 2R at 40% is a\n  thin edge for us",
+   "id": "courses-brooks-trading-course-videos-how-to-trade-37ab-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  }
+ ]
+}

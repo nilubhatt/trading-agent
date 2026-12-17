@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+ "hash": "d68075e4a4d930ad",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:21:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Point figures are for a futures index (likely Emini), not ETF prices; must be scaled to ETF ranges. Stop placement for the 50% pullback short is not specified. 'Quiet' is defined only by example ranges. Chart with bar numbers not shown. Candidate rules QB12/QB13 and the 25-50% quiet ratio are the note-writer's interpretation, untested, not Brooks. No test results reported.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Wide-stop breakout pullback scalp with scale-in, quiet market only",
+   "timeframe": "5-minute",
+   "context": "Quiet stretch with ~10-point (sometimes 20) range, vs a normal day with a 40-point range; trader willing to scale in",
+   "entry": "Limit buy on breakout pullback, add one point lower",
+   "stop": "5-6 points (3-4 point stop for 1-2 point profit)",
+   "exit": "1-2 point profit",
+   "avoid": "Normal days with 40-point range; beginners; if a 4-5 bar move against you causes great stress",
+   "quote": "He does it often, but only in quiet conditions: not on a normal day with a 40-point range; yes in a quiet stretch with a 10-point (sometimes 20) range, and only if willing to scale in (e.g. limit buy, add one point lower, stop 5-6 points).",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win rate needed for 4:1 risk/reward",
+   "timeframe": "any",
+   "context": "Small reward vs big risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "without scaling in, a 4:1 risk/reward needs about 90% winners; a trader with a 100-point stop scaling in 20-40 points lower wins about 80% but sometimes loses 100.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No buying in a tight bear channel",
+   "timeframe": "5-minute / 15-minute",
+   "context": "Read the market cycle; a 5-min bear channel can be a 15-min bear breakout with every bar closing on its low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying in a tight bear channel",
+   "quote": "Read the market cycle: don't buy in a tight bear channel (a 5-minute bear channel can be a 15-minute bear breakout with every bar closing on its low).",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversal buy exiting at breakeven after bear breakout",
+   "timeframe": "5-minute",
+   "context": "Good context and decent signal bar, even after a five-bar bear breakout",
+   "entry": "Buy the reversal",
+   "stop": "",
+   "exit": "Breakeven is logical",
+   "avoid": "",
+   "quote": "If context is good and the signal bar decent, buying a reversal and exiting at breakeven is logical even after a five-bar bear breakout.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell 50% pullback in bear trend",
+   "timeframe": "any",
+   "context": "Bear trend, pullback of about 50%",
+   "entry": "Sell the 50% pullback",
+   "stop": "Not specified; reward equals risk",
+   "exit": "New low (reward = risk)",
+   "avoid": "",
+   "quote": "Selling a 50% pullback in a bear trend has about a 60% chance of a new low before the stop, with reward equal to risk, so it is a good trade.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% failure figures are guides",
+   "timeframe": "any",
+   "context": "80% breakout failure in ranges, 80% reversal failure in trends; failed reversal can become a range rather than new low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "80% breakout failure in ranges and 80% reversal failure in trends are guides, not rules.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Limit scale-in in quiet range",
+   "timeframe": "any",
+   "context": "Quiet range with little breakout risk",
+   "entry": "Scale in 1-2 points, depending on swing size",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a quiet range with little breakout risk he likes scaling in 1-2 points, depending on swing size.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "HFT does not affect 5-minute charts",
+   "timeframe": "5-minute",
+   "context": "Markets fractal and logical",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "There are never enough losers to influence the charts.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakout-pullbacks-trading-4-point-sto-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

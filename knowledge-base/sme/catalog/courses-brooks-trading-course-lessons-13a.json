@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+ "hash": "459cdb2fdb148084",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:28:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; probabilities (80%, 60%, 50/50) are Brooks' claims, not test results. 'Huge', 'far beyond', 'dominant breakout' and 'strong reversal' are not precisely defined. Micro-channel buy-at-market with pre-budgeted second unit (bl-13A-010) is mentioned but not detailed. No instrument-specific, time-of-day, or cost/spread guidance; rules.md cost gate #7 referenced but not given. Some slides/captions missed during transitions. Stop placement differs from rules.md default (1 tick beyond signal bar).",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Markets alternate trend and range; ~80% of reversal/breakout attempts fail",
+   "timeframe": "any",
+   "context": "Every market is always in a trend or a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading strong trends or buying range breakouts expecting success",
+   "quote": "Inertia means about 80% of trend reversal attempts and 80% of range breakout attempts fail",
+   "id": "courses-brooks-trading-course-lessons-13a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trend: trade with it; range: fade; confused = range",
+   "timeframe": "intraday",
+   "context": "Classify session as trend or range",
+   "entry": "Trend: enter with trend almost anywhere. Range: buy low, sell high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades in a trend",
+   "quote": "In a trend, trade only with the trend and enter almost anywhere. In a range, fade: buy low, sell high. If you are confused, assume an early range.",
+   "id": "courses-brooks-trading-course-lessons-13a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always In direction as filter",
+   "timeframe": "intraday",
+   "context": "Side you would hold if forced to be in market all day",
+   "entry": "Trade with the Always In direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Always In direction is the side you would hold if forced to be in the market all day. It is usually clear, and trading with it is easier money",
+   "id": "courses-brooks-trading-course-lessons-13a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Flip Always In only with follow-through",
+   "timeframe": "5-minute",
+   "context": "Existing Always In direction",
+   "entry": "Flip after breakout bar plus follow-through bar, or two consecutive opposite bars closing past midpoints",
+   "stop": "",
+   "exit": "",
+   "avoid": "Flipping on a single opposite bar; without follow-through expect lower high/higher low and re-enter old direction",
+   "quote": "Flip the Always In direction only after a breakout bar plus a follow-through bar, or two consecutive opposite bars closing past their midpoints. One opposite bar is not enough.",
+   "id": "courses-brooks-trading-course-lessons-13a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Setting Always In from breakout bars",
+   "timeframe": "5-minute",
+   "context": "Breakout definitions (candidate, untested)",
+   "entry": "One huge bar (largest of 20, close in top 10%, far beyond 20-bar extreme), or two biggest-bar closes on extremes, or 4+ consecutive trend bars spanning >=2x R20",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Set Always In from one huge bar (largest of 20, close in its top 10%, far beyond the 20-bar extreme), two biggest-bar closes on their extremes, or 4+ consecutive trend bars spanning 2 x R20 or more.",
+   "id": "courses-brooks-trading-course-lessons-13a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Unclear: stay with last clear direction; 20-bar pullback rule",
+   "timeframe": "5-minute",
+   "context": "Pullback after strong breakout",
+   "entry": "Pullbacks under 20 bars favour resumption; >20 bars ~50/50 slightly favouring resumption",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pullbacks under 20 bars usually resume the trend. Past 20 bars the odds are about 50/50, still slightly favouring resumption. A dominant breakout keeps control even 20 bars into a range",
+   "id": "courses-brooks-trading-course-lessons-13a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy first bear bar after huge bull breakout bar",
+   "timeframe": "5-minute",
+   "context": "Huge bull breakout bar just formed (candidate, untested); mirror for bears implied by 'both bulls and bears' only generally",
+   "entry": "Limit buy at or below the first bear bar",
+   "stop": "Below the huge bar",
+   "exit": "Measured move of the huge bar (~60% probability per Brooks)",
+   "avoid": "",
+   "quote": "After a huge bull breakout bar, buy a limit at or below the first bear bar. Stop below the huge bar, target its measured move (about 60% per Brooks).",
+   "id": "courses-brooks-trading-course-lessons-13a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell close after bear breakout plus follow-through",
+   "timeframe": "5-minute",
+   "context": "Bear breakout bar followed by follow-through bar (candidate, untested)",
+   "entry": "Sell the close of the follow-through bar",
+   "stop": "Above the breakout bars",
+   "exit": "Measured move of breakout height",
+   "avoid": "",
+   "quote": "After a bear breakout plus follow-through, sell the close. Stop above the breakout bars, target the breakout-height measured move.",
+   "id": "courses-brooks-trading-course-lessons-13a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop for pullback buys after bull breakout",
+   "timeframe": "5-minute",
+   "context": "Pullback long after bull breakout",
+   "entry": "",
+   "stop": "Below low of most recent breakout, not at trend start; if unsure use start of the leg",
+   "exit": "",
+   "avoid": "",
+   "quote": "For pullback buys after a bull breakout, put the stop below the low of the most recent breakout, not at the trend start.",
+   "id": "courses-brooks-trading-course-lessons-13a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum reward and 1R vs 2R targets",
+   "timeframe": "any",
+   "context": "Target selection",
+   "entry": "",
+   "stop": "",
+   "exit": "1R only when estimated probability >=60%, otherwise 2R; or breakout measured move",
+   "avoid": "Trades with less than 1R to logical target",
+   "quote": "Skip trades with less than 1R to the logical target. Use 1R only when estimated probability is 60% or more, otherwise 2R.",
+   "id": "courses-brooks-trading-course-lessons-13a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold swing longs through single bear bars",
+   "timeframe": "5-minute",
+   "context": "Still Always In Long",
+   "entry": "",
+   "stop": "",
+   "exit": "Do not exit on a single bear bar",
+   "avoid": "",
+   "quote": "Hold swing longs through single bear bars while still Always In Long.",
+   "id": "courses-brooks-trading-course-lessons-13a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trader's equation in strong trend ~60% at 1:1",
+   "timeframe": "any",
+   "context": "Strong trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a strong trend, an equal move with the trend is more likely than against it. Brooks puts it at about 60%, and 60% at 1:1 is profitable",
+   "id": "courses-brooks-trading-course-lessons-13a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test method for Always In definitions",
+   "timeframe": "5-minute",
+   "context": "Backtest proposal; expected ~60%, not yet tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Test Always In definitions by P(+X before -X) for X = 0.5, 1 and 2 x R20. The expectation is above 50%, about 60%.",
+   "id": "courses-brooks-trading-course-lessons-13a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

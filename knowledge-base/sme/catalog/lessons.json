@@ -1,0 +1,227 @@
+{
+ "source": "knowledge-base/lessons.md",
+ "hash": "478646d79435a02a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:25:54+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No complete setups defined; opening-range strategy rules (entry/stop/exit) not described. Reason XLF order was no longer open not stated. Give-back pattern is unconcluded. No guidance given on how to handle EIA timing beyond noting it.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Tiny samples are noise",
+   "timeframe": "session",
+   "context": "Reviewing results of a placeholder strategy",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging edge from two trades or from beating SPY on a down day while mostly flat",
+   "quote": "Two trades in one session from a placeholder strategy are noise; outperforming SPY buy-and-hold on a down day came from being mostly flat, not from edge.",
+   "id": "lessons-01",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Costs dominate quick exits on low-priced volatile ETFs",
+   "timeframe": "intraday",
+   "context": "UNG round-trip spread was about 1/3 of a small losing trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Quick exits on low-priced volatile ETFs where spread eats the trade",
+   "quote": "On UNG, round-trip spread was about a third of a small losing trade; on low-priced volatile ETFs, costs dominate quick exits.",
+   "id": "lessons-02",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Check journal against Facts before judging a group",
+   "timeframe": "review",
+   "context": "Positions appeared in the journal but not in trade facts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Check the journal against the Facts before judging a group. Positions in GLD, XLE and XLF appeared in the journal (with failed stop updates and a late flatten) but not in the trade facts.",
+   "id": "lessons-03",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "GLD",
+    "XLE",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Simultaneous index opening-range signals are one correlated bet",
+   "timeframe": "5m",
+   "context": "Opening-range signals firing on SPY, QQQ, IWM together; 14:50 shorts on Dec 15 and Dec 16",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating 3 simultaneous index signals as 3 bets; Dec 15 two stop-outs within a minute, Dec 16 SPY+QQQ stopped same minute (15:06)",
+   "quote": "Simultaneous opening-range signals on SPY, QQQ and IWM are one correlated bet, not three; on Dec 15 the three index shorts at 14:50 gave two stop-outs within a minute.",
+   "id": "lessons-04",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Count simultaneous index signals as one bet in win rate",
+   "timeframe": "review",
+   "context": "14:50 index cluster repeated on Dec 16",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Count simultaneous index signals as one bet when reading the win rate.",
+   "id": "lessons-05",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Entry fill drift tightens real stop",
+   "timeframe": "intraday",
+   "context": "Fill drifted toward the stop; IWM initial risk 40.76 vs budget 91.21",
+   "entry": "",
+   "stop": "Real stop distance much tighter than intended, noise takes it out",
+   "exit": "",
+   "avoid": "",
+   "quote": "When the entry fill drifts toward the stop, the real stop gets much tighter than intended (IWM initial risk 40.76 vs budget 91.21) and noise takes it out; compare initial_risk_usd with risk_usd when reviewing losers.",
+   "id": "lessons-06",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakeven stop nets near zero after costs",
+   "timeframe": "intraday",
+   "context": "XLK reached 141.83 open profit, closed +1.71 with 3.78 spread paid",
+   "entry": "",
+   "stop": "Breakeven stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakeven stop can still net almost nothing after spread and stop-fill slippage: XLK reached 141.83 open profit and closed at +1.71 with 3.78 spread paid.",
+   "id": "lessons-07",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Safety close not done until broker confirms flat",
+   "timeframe": "multi-session",
+   "context": "GLD -105 short from Dec 14 couldn't close Dec 15 open because open orders held shares; closed Dec 16 at 333.942381",
+   "entry": "",
+   "stop": "",
+   "exit": "Confirm flat with broker; open orders can block closing",
+   "avoid": "",
+   "quote": "A safety close is not done until the broker confirms the position is flat.",
+   "id": "lessons-08",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exclude unmanaged leftover P&L from strategy stats",
+   "timeframe": "review",
+   "context": "GLD leftover P&L $335.35 before costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counting execution-outcome P&L as strategy evidence",
+   "quote": "It is not evidence for or against any strategy and stays out of strategy statistics.",
+   "id": "lessons-09",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Alpaca 422 'order is not open' retries futile",
+   "timeframe": "intraday",
+   "context": "XLF stop move hit order d9ec77ac seven times 16:50-17:50 UTC",
+   "entry": "",
+   "stop": "Resending same change to same order id cannot work",
+   "exit": "",
+   "avoid": "Retrying stop change on same order id after 422",
+   "quote": "When Alpaca answers a stop change with 422 'order is not open', sending the same change to the same order id again cannot work.",
+   "id": "lessons-10",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Reconciler skips equity check with carried-over positions",
+   "timeframe": "session",
+   "context": "$519.79 equity change not checked against recorded P&L",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming matching share/P&L table proves account matches",
+   "quote": "A matching share and P&L table does not by itself prove the account matches.",
+   "id": "lessons-11",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Winners give back much open profit after breakeven/trail",
+   "timeframe": "intraday",
+   "context": "Dec 16: IWM 135.52->17.7, GLD 163.71->72.54, XLK 121.24->36.82, XLF 144.16->84.10",
+   "entry": "",
+   "stop": "Breakeven/trail",
+   "exit": "",
+   "avoid": "Drawing conclusions before tracking across sessions",
+   "quote": "All four winners today exited far below their best open profit after the breakeven/trail engaged",
+   "id": "lessons-12",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "IWM",
+    "GLD",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLE trade timing around EIA release",
+   "timeframe": "intraday",
+   "context": "Entry 20 min before 10:30 ET EIA release, exited at release minute",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An XLE entry 20 minutes before the 10:30 ET EIA release was exited at the release minute. Note scheduled-event timing when reviewing energy trades.",
+   "id": "lessons-13",
+   "source": "knowledge-base/lessons.md",
+   "instruments": [
+    "XLE"
+   ]
+  }
+ ]
+}

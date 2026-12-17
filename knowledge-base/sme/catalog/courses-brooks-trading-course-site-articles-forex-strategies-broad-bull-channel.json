@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+ "hash": "aee1eb8f3860ccfe",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:45+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is forex/daily EURJPY; chart not seen, typos make some details ambiguous. A4/A5 untested, parameters marked (O) optional. R20, phases P1-P3, F55b, X1, X10, B99 etc. defined elsewhere. Tight bull channel trading not detailed. No test results.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Markets mostly in channels/ranges; buy support, sell resistance",
+   "timeframe": "any",
+   "context": "Channel or trading range about 90% of the time",
+   "entry": "Buy support, sell resistance",
+   "stop": "",
+   "exit": "",
+   "avoid": "The ~10% successful breakout phase of a trend",
+   "quote": "The market is in a channel or a trading range about **90%** of the time; buying support and selling\n  resistance is sound in every market.",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Enter early in successful breakouts",
+   "timeframe": "any",
+   "context": "Successful breakout phase of a trend (~10% of time)",
+   "entry": "Enter as soon as the breakout looks successful; don't wait for a pullback",
+   "stop": "Breakout stops often far away; adjust size",
+   "exit": "Adjust targets",
+   "avoid": "",
+   "quote": "then enter as soon as the breakout looks successful instead of waiting for a pullback that may not\n  come for many bars. Breakout stops are often far away, so size and targets must be adjusted.",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Broad bull channel characteristics",
+   "timeframe": "daily example (EURJPY)",
+   "context": "Higher highs and lows with deep pullbacks, often >50% of prior leg (example ~75%); traders trade both ways and scalp",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Broad bull channel: higher highs and lows, but pullbacks are deep, often **more than 50%** of the prior\n  leg (his example retraced about **75%**).",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull buys in broad bull channel (Brooks)",
+   "timeframe": "daily example",
+   "context": "Broad bull channel",
+   "entry": "Buy stop 1 pip above strong bull reversal bar, esp. second entries; or fixed steps down (100/200 pips, 25/50/75% of move, Fib); or buy closes of strong bear bars in bottom third of prior leg",
+   "stop": "1 pip below the reversal bar",
+   "exit": "Swing",
+   "avoid": "",
+   "quote": "stop orders above strong bull reversal bars, especially **second entries**, entry\n  1 pip above the bar and stop 1 pip below it, for a swing",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear shorts at prior high in broad bull channel (Brooks)",
+   "timeframe": "daily example",
+   "context": "Broad bull channel",
+   "entry": "Short at prior high, scale in higher (perhaps 100 pips)",
+   "stop": "50-100% of range height (~200 pips for 400-pip leg)",
+   "exit": "Some exit on 2-3 consecutive bull bars closing near highs (possible breakout)",
+   "avoid": "",
+   "quote": "Some get out when\n  **two or three consecutive bull bars close near their highs**, a possible breakout (his example had\n  five such bars).",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "After bull breakout only buy",
+   "timeframe": "any",
+   "context": "Breakout from channel begins",
+   "entry": "With-trend only (buy after bull breakout)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend shorts after breakout",
+   "quote": "Once a breakout starts, switch to trend trading: after a bull breakout, only buy.",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Brooks bear stop too wide for $100 sizing",
+   "timeframe": "any",
+   "context": "Fixed $100 risk per trade",
+   "entry": "Keep his entry",
+   "stop": "Use own stop",
+   "exit": "Keep his early exit",
+   "avoid": "Using 50-100% range stop unless position tiny",
+   "quote": "His bear stop (50–100% of the range) is far too wide for our $100 fixed-risk sizing unless the\n  position is tiny; we keep his entry and early exit and use our own stop.",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A4 Deep-pullback buy in broad bull channel (untested)",
+   "timeframe": "not stated (system 5-min)",
+   "context": "Phase P3 bull; pullback retraces 50-80% of prior bull leg (k=2 swing low to high), stays above leg start",
+   "entry": "Buy stop 1 tick above first good bull signal bar (A4b: second signal)",
+   "stop": "1 tick below signal bar; variant below pullback low (X10)",
+   "exit": "Prior swing high; variant 2R",
+   "avoid": "Pullback below the leg's start",
+   "quote": "Entry: buy stop 1 tick above it. Stop: 1 tick below the signal bar (Brooks); variant below the\n  pullback low (X10).",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A5 Short prior high in broad bull channel (untested)",
+   "timeframe": "not stated (system 5-min)",
+   "context": "Phase P3 bull; price within 0.25×R20 of last k=2 swing high or above it by ≤0.5×R20",
+   "entry": "Sell limit at swing high, live 3 bars; A5b second unit 0.5×R20 higher, total risk ≤$100",
+   "stop": "50% of prior bull leg height above entry",
+   "exit": "Midpoint of prior bull leg (variant 1R); early exit at close of 2nd consecutive good bull trend bar (close top third), variant three",
+   "avoid": "",
+   "quote": "Early exit: at the close of the second consecutive good bull trend bar (close in top third) after\n  entry (Brooks \"two or three\"; variant three = X1's count).",
+   "id": "courses-brooks-trading-course-site-articles-forex-strategies-broad-bull-channel-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+ "hash": "5757246ed4a78258",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:09:45+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to an unseen chart; instrument appears to be an index future (points), not ETF-specific. No precise definition of 'weak bull channel', 'strong breakout' or 'good context'. Range-day scalp method gives point stops/targets not scaled to ETFs and no rules for which trades to skip. 60% measured-move figure is Brooks' estimate, not a test result. Candidate rules (B80/X12, QB22 with B40/F51/F80) are the knowledge base authors' untested interpretations referencing items not in this source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Strict Always In trader stays in trend until final exit",
+   "timeframe": "5-minute",
+   "context": "Trend day where bears do nothing after a swing high; never really Always In Short",
+   "entry": "Always In long above key low bar and above a strong bull close",
+   "stop": "Possible exit below an interim swing low; final exit below a later swing low",
+   "exit": "If exited below interim low, must re-enter long above subsequent bars",
+   "avoid": "",
+   "quote": "A strict trader who exits below 39 must get back long (above 46, maybe 50 or 55).",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Holding swing beat taking a 2-point swing on that day",
+   "timeframe": "5-minute",
+   "context": "Example day (chart not shown)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He took the bar 16 swing for two points; holding would have made more.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "All-day limit-order scalps in weak bull channel/range",
+   "timeframe": "5-minute",
+   "context": "Weak bull channel / trading range day with small moves",
+   "entry": "Buy closes and lows in bottom half, buy below prior lows, buy strong bear bars near bottom; sell above bars in top half, above new highs, sell strong bull bars near top; scale in lower/higher",
+   "stop": "3-4 point stops with scaling in",
+   "exit": "1-point scalps",
+   "avoid": "He would not take them all; selective",
+   "quote": "sell above new highs, buy below prior lows, buy strong bear bars near the bottom, sell strong bull bars near the top, 3-4 point stops with scaling in. He would not take them all.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop orders and 2:1 swing trading best for consistency",
+   "timeframe": "any",
+   "context": "Becoming consistently profitable",
+   "entry": "Stop orders",
+   "stop": "",
+   "exit": "Reward at least 2x risk",
+   "avoid": "",
+   "quote": "stop orders and swing trading (reward 2x risk) is the best approach",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit entry on first reversal attempt after strong breakout",
+   "timeframe": "5-minute",
+   "context": "Strong breakout with good follow-through and context; ~60% chance of measured move",
+   "entry": "Limit order on the first reversal attempt (pullback) after the breakout",
+   "stop": "Swing stop",
+   "exit": "Measured move target",
+   "avoid": "Bad context, e.g. breakout stalling below a lower high from 40 bars ago",
+   "quote": "A limit order on the first reversal attempt is reasonable for a beginner after a strong breakout with good follow-through and context, since such a breakout often has a 60% chance of a measured move; use a swing stop.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners should not scale in",
+   "timeframe": "any",
+   "context": "Beginner traders",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in unless very small and already profitable",
+   "quote": "Beginners should not scale in unless very small and already profitable.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Minimum-profit scalping needs ~90% win rate",
+   "timeframe": "any",
+   "context": "Trading for minimum profits (e.g. 1 point)",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimums are not good targets",
+   "avoid": "Minimum-profit targets; 60-70% winners with minimum profits often only break even",
+   "quote": "minimum-profit trading needs ~90% winners for years; traders winning 60-70% with minimum profits often just break even",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-and-breakout-scalps-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

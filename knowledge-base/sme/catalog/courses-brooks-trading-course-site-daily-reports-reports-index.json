@@ -1,0 +1,262 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+ "hash": "5821839468a2f56d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:50:21+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Index summarizes E-mini only; ETF applicability inferred by bar mapping only for SPY-like index. Entry/stop/exit details for most setups are missing; outcomes are from chart labels, not per-trade results. No costs, win rates, or sample beyond 6 weeks of one falling market. Terms (wedge, spike and channel, Always In) undefined here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Reports are by Brad Wolff, not Al Brooks",
+   "timeframe": "5-minute",
+   "context": "Brooks site daily E-mini reports Nov 2 to Dec 15, 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not cite as Al Brooks's own words",
+   "quote": "They follow Al Brooks's method and vocabulary, but they are **not Al Brooks's own words**.",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Setup outcomes not in text",
+   "timeframe": "5-minute",
+   "context": "Entry arrows exist only in chart images",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "entries are green and\n  red arrows we cannot see, so **setup outcomes are not in the text**",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar numbering matches ETF bars",
+   "timeframe": "5-minute",
+   "context": "E-mini 81 bars; ETF day ends bar 78",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bar n here is the same clock bar as our\n  ETF bar n (bar 1 = 09:30–09:35 ET); our day ends at bar 78.",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day type tally: ranges most common",
+   "timeframe": "daily",
+   "context": "29 labelled E-mini days, 6 weeks, falling market",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "label contains \"Trading Range\" 14",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range expected but trend came on 7 days",
+   "timeframe": "5-minute",
+   "context": "Mid-session range expectation was wrong on 7 of ~29 days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Expected a range at the time of writing, day ended as a trend**: Nov 2, 5, 9, 16, 20, Dec 4, Dec 7\n  (7 days).",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range day odds after a climactic bear day",
+   "timeframe": "5-minute",
+   "context": "Day after a climactic bear day (Nov 3)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a range of at least 2 hours, starting before the end of hour 2, \"probably a 75% chance\"",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most range breakout attempts fail",
+   "timeframe": "5-minute",
+   "context": "Staff comment Nov 25",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting breakouts of trading ranges",
+   "quote": "Staff comment: about 80% of range breakout attempts fail.",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull trend from the open: buy early closes for measured move",
+   "timeframe": "5-minute",
+   "context": "Gap up, strong rally first 3 bars (Nov 9)",
+   "entry": "Buy bar 2 and bar 3 closes",
+   "stop": "Below bar 1",
+   "exit": "Measured move = bar 1 low to bar 3 close (reached bar 33)",
+   "avoid": "",
+   "quote": "Buy the bar 2 and bar 3 closes, stop below bar 1, for a measured move (bar 1 low to bar 3 close) → reached at bar 33",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy only pullbacks in a tight bull channel",
+   "timeframe": "5-minute",
+   "context": "Small pullback bull trend; climactic bar far from moving average expected to test it",
+   "entry": "Pullbacks only",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bar 39 climactic, far from the moving average → expected test of it; text: buy only pullbacks in a tight channel",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout leads to second leg",
+   "timeframe": "5-minute",
+   "context": "Strong bear breakout bar (Dec 10, Nov 19)",
+   "entry": "Trade in breakout direction for second leg",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bar 7 bear breakout → second leg down (worked)",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Take profits at climax after breakout",
+   "timeframe": "5-minute",
+   "context": "Higher-low major trend reversal after triangle, strong breakout (Nov 25)",
+   "entry": "After higher-low MTR bars 28–34",
+   "stop": "",
+   "exit": "Take profits on climax bars",
+   "avoid": "",
+   "quote": "higher-low major trend reversal bars 28–34 then strong breakout; climax bars 51–52 → take profits",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Buy lower third of big outside up bar",
+   "timeframe": "5-minute",
+   "context": "Trading range day (Nov 18)",
+   "entry": "Buy in the lower third of a big outside up bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bar 23 big outside up bar (buy its lower third)",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Low volume holiday week sideways risk",
+   "timeframe": "5-minute",
+   "context": "Thanksgiving week",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting trends",
+   "quote": "Thanksgiving week: low volume, sideways risk.",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Round numbers act as support/magnets",
+   "timeframe": "5-minute",
+   "context": "E-mini 7,000 round number",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sell-off into 7,000 reversed (bar 6)",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong opening trend can last all day despite range expectation",
+   "timeframe": "5-minute",
+   "context": "Twelve consecutive big bear bars from open (Nov 5)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading on assumption of range",
+   "quote": "Twelve consecutive big bear bars to bar 12, 80 points through 7,500; text expected a range by bar 21 → the trend from the open lasted all day.",
+   "id": "courses-brooks-trading-course-site-daily-reports-reports-index-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

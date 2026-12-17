@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+ "hash": "5b7dc2d0043c5e8c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:22:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No profit targets/exits, no entry trigger timing (close vs break), no test results or win rates beyond subjective 1-10 scores; how 'deep into' a candle for DCC, level proximity tolerance, and wick/body ratios undefined. Fib '59' assumed 50. Spoken detail not captured. No ETF-specific guidance.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Patterns only count at a chart level",
+   "timeframe": "5m, 15m (also 1h, 4h, 1d, 1w)",
+   "context": "Reversal candle must form at S/R (hourly/daily/weekly), trend line, 20/50/200 MA, or Fib 38.2/50/61.8/78.6",
+   "entry": "Only take a pattern that forms at a qualifying level",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pattern in open space is ignored",
+   "quote": "Trade a reversal candle only when it forms at a qualifying level (S/R, trend line, 20/50/200 MA,\n  Fib 38.2/50/61.8/78.6). A pattern in open space is ignored.",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Qualifying chart levels list",
+   "timeframe": "hourly/daily/weekly levels",
+   "context": "S/R lines and trend lines on hourly, daily, weekly; MAs 20, 50, 200; Fib 38.2, 50 (slide shows '59'), 61.8, 78.6",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Chart levels that qualify a pattern: support/resistance lines (hourly, daily, weekly),\n  trend lines (hourly, daily, weekly), moving averages 20, 50 and 200",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Evaluate each pattern on look, probability, stop size",
+   "timeframe": "any",
+   "context": "Pattern assessment framework",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "For each pattern ask: what does it look like, how probable is it, and how big is the stop\n  (risk) it needs.",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Prefer rank-1 patterns; stop beyond extreme; size down DCC/piercing",
+   "timeframe": "5m, 15m",
+   "context": "At a qualifying level",
+   "entry": "Rank-1 pattern: engulfing, DCC, piercing, shaven head",
+   "stop": "Beyond the pattern's extreme; DCC/piercing need wider stops so reduce size",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Prefer rank-1 patterns (engulfing, DCC, piercing, shaven head). Stop beyond the pattern's\n  extreme; DCC/piercing need wider stops, so size down.",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Dark Cloud Cover (bearish reversal)",
+   "timeframe": "5m, 15m",
+   "context": "At resistance/qualifying level; ranked 1 (prob 8, risk 6)",
+   "entry": "Up candle, then down candle opening above it and closing deep into it",
+   "stop": "Beyond pattern high; bigger stop, size down",
+   "exit": "Not specified",
+   "avoid": "Open space away from levels",
+   "quote": "up candle, then down candle opening above and closing deep into it | high prob / bigger stop",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Piercing pattern (bullish reversal)",
+   "timeframe": "5m, 15m",
+   "context": "At a low/qualifying level; ranked 1 (prob 8, risk 6)",
+   "entry": "Mirror of DCC at a low",
+   "stop": "Beyond pattern low; bigger stop, size down",
+   "exit": "Not specified",
+   "avoid": "Open space away from levels",
+   "quote": "mirror of DCC at a low | high prob / bigger stop",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Engulfing",
+   "timeframe": "5m, 15m",
+   "context": "At qualifying level; ranked 1 (prob 9, risk 5)",
+   "entry": "Second candle body engulfs the first",
+   "stop": "Beyond pattern extreme",
+   "exit": "Not specified",
+   "avoid": "Open space away from levels",
+   "quote": "Engulfing 9/5 = 14",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Shaven head",
+   "timeframe": "5m, 15m",
+   "context": "At qualifying level; ranked 1 (prob 6, risk 8)",
+   "entry": "Full body candle, no wick at one end",
+   "stop": "Beyond pattern extreme; tighter stop",
+   "exit": "Not specified",
+   "avoid": "Open space away from levels",
+   "quote": "full body, no wick at one end | medium prob / tighter stop",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Lower-ranked patterns scores",
+   "timeframe": "any",
+   "context": "Hammer/gravestone 5/8=13; Star 4/8=12; 1U/1D 6/5=11; Tweezer 6/5=11; Dragonfly, spike 5/5=10; 3 step 4/6=10. Higher risk score = smaller stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rank 4: 1U/1D 6/5 = 11; Tweezer 6/5 = 11.",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Higher-timeframe patterns are swing signals",
+   "timeframe": "4H/daily/weekly vs 5/15m",
+   "context": "Intraday use is only 5/15 min versions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same patterns on 4H/daily/weekly are swing signals; intraday use is the 5/15 min versions only.",
+   "id": "courses-arcisfx-blueprint-lessons-03-candlestick-patterns-made-easier-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

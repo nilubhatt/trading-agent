@@ -1,0 +1,314 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+ "hash": "e7a8be19ebd53a59",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:44:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; exact entry/stop/exit for most setups are vague. Candidate rules (breakout-mode classification, scale-in, 2nd-leg trap short, 60-bar filter) are untested; no test results reported. Probabilities are Brooks's claims, not measured. Terms P4, R20, measurement numbers refer to other documents not included. No instrument-specific notes; timeframe not stated.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Range test: both a buy and a sell exist",
+   "timeframe": "5-minute (not specified)",
+   "context": "Any trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It works as a test too: if both exist at once, call it a range (bl-18B-002).",
+   "id": "courses-brooks-trading-course-lessons-18b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Final range break direction",
+   "timeframe": "not specified",
+   "context": "Trading range within a prior trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The final break is about 50/50, but the prior trend is slightly favoured unless the reversal setup is especially strong (bl-18B-006).",
+   "id": "courses-brooks-trading-course-lessons-18b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout attempt failure rates",
+   "timeframe": "not specified",
+   "context": "Ordinary trading ranges (not breakout mode)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 50% of first attempts fail and about 80% of all attempts fail (bl-18B-008).",
+   "id": "courses-brooks-trading-course-lessons-18b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "BLSHS in ranges: scalp, don't swing",
+   "timeframe": "not specified",
+   "context": "Trading range",
+   "entry": "Buy low, sell high",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Swinging; buying runs of bull bars at the top or selling runs of bear bars at the bottom",
+   "quote": "So: BLSHS, scalp, don't swing (bl-18B-009, -012).",
+   "id": "courses-brooks-trading-course-lessons-18b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Beginner trap at range extremes",
+   "timeframe": "not specified",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying 5-7 consecutive bull bars at the top / selling bear bars at the bottom",
+   "quote": "Beginners buy runs of bull bars at the top and sell runs of bear bars at the bottom (bl-18B-010).",
+   "id": "courses-brooks-trading-course-lessons-18b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range limit-order scale-in",
+   "timeframe": "not specified",
+   "context": "Trading range; buys in bottom half (bottom third in candidate rule), sells in top half/top third",
+   "entry": "Limit orders at prior lows (buy) or highs (sell); add at least a scalp's distance away (1-2 scalp sizes)",
+   "stop": "One shared stop; total loss of all units no bigger than a normal trade (candidate: <=$100)",
+   "exit": "First unit at breakeven, add at a scalp profit",
+   "avoid": "Adding with a wide stop unless pre-budgeted",
+   "quote": "Exit the first unit at breakeven and the add at a scalp profit (bl-18B-014, -017).",
+   "id": "courses-brooks-trading-course-lessons-18b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in sizing cap",
+   "timeframe": "any",
+   "context": "Scaling in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size all units so the total loss is no bigger than a normal trade (bl-18B-021).",
+   "id": "courses-brooks-trading-course-lessons-18b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout mode definition and odds",
+   "timeframe": "not specified",
+   "context": "Range so tight (often a triangle) that a breakout is due within 5-10 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Applying the 80% fade edge here",
+   "quote": "About 50% of first breakouts fail and the final direction is 50/50 (bl-18B-025).",
+   "id": "courses-brooks-trading-course-lessons-18b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout mode profit vs reversal",
+   "timeframe": "not specified",
+   "context": "Breakout mode",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About a 50% chance of a profitable trade vs a reversal before the target (bl-18B-027).",
+   "id": "courses-brooks-trading-course-lessons-18b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull breakout above a bull channel usually reverses",
+   "timeframe": "about 5 bars",
+   "context": "Breakout above bull channel line vs out of a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bull breakout above a bull channel reverses about 75% of the time within about 5 bars (bl-18B-030).",
+   "id": "courses-brooks-trading-course-lessons-18b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range-origin breakout measured move",
+   "timeframe": "not specified",
+   "context": "Strong breakout out of a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The identical breakout out of a range has about a 60% chance of a measured move (bl-18B-031).",
+   "id": "courses-brooks-trading-course-lessons-18b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Market cycle odds",
+   "timeframe": "not specified",
+   "context": "After breakout and channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Market cycle: breakout, channel, range about 75% of the time; a restart about 25% (bl-18B-032).",
+   "id": "courses-brooks-trading-course-lessons-18b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "2nd-leg trap second-entry sell (candidate, untested)",
+   "timeframe": "within 5 bars of breakout",
+   "context": "Strong bull breakout above bull channel that fails; weak first leg, pullback, strong second leg testing range edge",
+   "entry": "Sell stop below second signal bar (micro double top) within 5 bars of breakout",
+   "stop": "Above the higher top",
+   "exit": "Channel bottom; variant 2R",
+   "avoid": "",
+   "quote": "Sell stop below the second signal bar (micro double top) within 5 bars of the breakout.",
+   "id": "courses-brooks-trading-course-lessons-18b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "2nd-leg trap signs",
+   "timeframe": "not specified",
+   "context": "Strong second leg that breaks last ~20 bars but not whole range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high / selling low on such breakouts",
+   "quote": "Signs: bad follow-through, big tails, a closed gap, alternating bars (bl-18B-043, -046).",
+   "id": "courses-brooks-trading-course-lessons-18b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Second legs break recent bars only",
+   "timeframe": "~20 bars",
+   "context": "2nd-leg trap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Second legs are often stronger than first legs and break the last ~20 bars, not the whole range (bl-18B-050).",
+   "id": "courses-brooks-trading-course-lessons-18b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit after strong opposite reversal bar",
+   "timeframe": "not specified",
+   "context": "After strong second leg",
+   "entry": "",
+   "stop": "",
+   "exit": "Get out after a strong opposite reversal bar (candidate: or two opposite bars within 3 bars)",
+   "avoid": "",
+   "quote": "After a strong second leg and a strong opposite reversal bar, get out (bl-18B-051, -054).",
+   "id": "courses-brooks-trading-course-lessons-18b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Look left",
+   "timeframe": "not specified",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high or selling low unless sure the range ended",
+   "quote": "Look left: do not buy high or sell low unless sure the range has ended (bl-18B-056).",
+   "id": "courses-brooks-trading-course-lessons-18b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate filter: breakout entries need 60-bar extreme",
+   "timeframe": "5-minute bars implied",
+   "context": "P4 (range) phase",
+   "entry": "Allow breakout stop entries only if close beyond 60-bar extreme",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries that only break the 20-bar extreme",
+   "quote": "Block breakout stop entries in P4 unless the close is beyond the 60-bar extreme, not just the 20-bar one.",
+   "id": "courses-brooks-trading-course-lessons-18b-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Default to range after trap",
+   "timeframe": "not specified",
+   "context": "After a 2nd-leg trap; bulls want broad channel from higher low, bears from lower high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks still assumes a range without strong evidence (bl-18B-055).",
+   "id": "courses-brooks-trading-course-lessons-18b-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

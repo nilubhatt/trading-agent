@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+ "hash": "a8e8b6dd8aa0fb3b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:47:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown; bar numbers and prices are unreferenced. No profit targets for the range scale-in setup. Brooks' advice is for Emini futures ticks/points; translation to ETF prices is only the KB's untested candidate rules (QB23/QB24, R20 and F81 undefined here). No test results reported. 'Tight range' not quantitatively defined by Brooks.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "No stops 1 tick beyond tight range edge",
+   "timeframe": "intraday (Emini example)",
+   "context": "Tight trading range; institutions on both sides expect little movement and run stops",
+   "entry": "",
+   "stop": "At least 3-6 ticks beyond the prior range extreme, not 1-2 ticks",
+   "exit": "",
+   "avoid": "Stops one tick below range low / on range borders",
+   "quote": "Stops on the borders of a tight range are \"always a losing strategy\"; keep them at least 3, 4 or 5 ticks beyond the prior extreme, not 1 or 2.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy range low and scale in at lower low",
+   "timeframe": "intraday (Emini example)",
+   "context": "Tight trading range",
+   "entry": "Buy at a range low (bar 10 low), add at the lower prior low (bar 5 low)",
+   "stop": "About 2 points (6 ticks) beyond the lower low, position sized for total contracts",
+   "exit": "Not specified in source",
+   "avoid": "Tight 1-tick stop under the range low",
+   "quote": "buy the bar 10 low, add at the bar 5 low, stop about 2 points (or 6 ticks) beyond, sized for the contracts",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Markets gun for stops in tight ranges",
+   "timeframe": "intraday",
+   "context": "Tight trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in tight ranges the market is \"gunning for stops\" because institutions on both sides know it won't go far",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "If correct stop exceeds risk budget, wait for pullback",
+   "timeframe": "intraday (Emini example)",
+   "context": "Market turned Always In Long after strong bull bars; correct stop below swing low (13-14) is wider than the trader's 2-point risk",
+   "entry": "Wait for a pullback instead of buying at the breakout close",
+   "stop": "Below the swing low; do not tighten",
+   "exit": "Example used 4-point target / 2-point stop",
+   "avoid": "Buying the strong move with a stop tighter than the logical stop",
+   "quote": "If you can risk only 2 points, wait for a pullback (above 28-30); five consecutive bull bars closing near their highs show strong buyers.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Consecutive strong bull bars signal strong buyers",
+   "timeframe": "intraday",
+   "context": "Five consecutive bull bars closing near their highs; Always In Long by bar 15 close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Emini went Always In Long by the bar 15 close; buying then was reasonable only if willing to risk below 13-14.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB23 tight-range stop buffer (untested, KB interpretation)",
+   "timeframe": "5-minute",
+   "context": "Tight range filter F81 on, or setups B92/B40",
+   "entry": "",
+   "stop": "max(4 ticks, 0.3 x R20) beyond range extreme instead of 1 tick",
+   "exit": "",
+   "avoid": "",
+   "quote": "place the protective stop max(4 ticks, 0.3 x R20) beyond the range extreme instead of 1 tick",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB24 skip wide-stop signals, arm pullback entry (untested, KB interpretation)",
+   "timeframe": "5-minute",
+   "context": "Correct stop beyond swing extreme is more than 3 x R20 from entry",
+   "entry": "Skip signal; stop entry above first pullback's signal bar",
+   "stop": "Never use a tighter stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "if the setup's correct stop (beyond the swing extreme) is more than 3 x R20 from entry, skip the signal and arm a pullback entry instead (stop entry above the first pullback's signal bar), never a tighter stop.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-stops-in-tight-trading-ranges-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "source": "knowledge-base/instruments/README.md",
+ "hash": "70c75002ce1231bb",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:25:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Index/overview file only: no setups, entries, stops, exits, or test results. Spread figures, UNG volatility/decay magnitudes, the exact meaning of 'half risk' (presumably ~$50 vs $100 per trade, not stated), and the specific group strategies and settings are not given. The crypto group is only a proposal.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Separate strategies and settings per instrument group",
+   "timeframe": "any",
+   "context": "Each group (equity_index, sectors, commodities) evolved on its own data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Different instruments move in different ways, so each group gets its own strategies and settings,\nevolved on its own data and judged against buy-and-hold of the same ETFs.",
+   "id": "instruments-readme-01",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Benchmark each group against buy-and-hold of its own ETFs",
+   "timeframe": "any",
+   "context": "Evaluation of group strategies",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "judged against buy-and-hold of the same ETFs",
+   "id": "instruments-readme-02",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Equity index ETFs have tightest spreads; SPY is portfolio benchmark",
+   "timeframe": "any",
+   "context": "Broad index ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "broad index ETFs; tightest spreads; SPY is also the portfolio benchmark",
+   "id": "instruments-readme-03",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLE follows oil and can diverge from the index",
+   "timeframe": "any",
+   "context": "Sector ETF driven by oil",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "XLE follows oil and can move apart from the index",
+   "id": "instruments-readme-04",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Commodity ETFs follow futures, not stocks",
+   "timeframe": "any",
+   "context": "Commodities group",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "follow futures, not stocks",
+   "id": "instruments-readme-05",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "UNG trades at half risk",
+   "timeframe": "any",
+   "context": "UNG is very volatile and decays over time",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "UNG is very volatile and decays over time, so it trades at half risk",
+   "id": "instruments-readme-06",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Possible crypto ETF group trades only in US market hours",
+   "timeframe": "intraday",
+   "context": "Proposed future group (e.g. spot bitcoin ETF); underlying coin trades 24/7",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a crypto ETF group (for example a spot bitcoin ETF), which trades only in US stock\nmarket hours although the coin trades around the clock.",
+   "id": "instruments-readme-07",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Record per-ETF observations with dates and sources",
+   "timeframe": "any",
+   "context": "Knowledge base upkeep for review",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Write what is learned about each ETF here (one file per ETF or group), with dates and the source\nof each observation, so the review can use it.",
+   "id": "instruments-readme-08",
+   "source": "knowledge-base/instruments/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

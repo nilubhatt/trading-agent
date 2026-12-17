@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+ "hash": "7df3dc04880fe271",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:28:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results; QA13 explicitly untested. 80% figure is Brooks's claim, not measured here. Exit/target for range-fade trades not given; N bars unspecified; how to classify a trading-range day not defined in source. Stop sizes given in Emini points/forex dollars, not ETF terms.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "80% rule: trading-range day breakouts usually fail",
+   "timeframe": "intraday",
+   "context": "Trading-range day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying breakout bull bar closes / selling breakout bear bars on TR days",
+   "quote": "His \"80% rule\": on a trading-range day, about 80% of attempts to break out fail and reverse; expect\n  disappointment again and again.",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Buy bottom half / sell top half on trading-range days",
+   "timeframe": "intraday (Emini in source; 5-min in notes)",
+   "context": "Trading-range day",
+   "entry": "Buy only in bottom half of day's range, sell only in top half, using limit orders",
+   "stop": "Logical stop at obvious level (3-5 Emini points in source)",
+   "exit": "Not specified",
+   "avoid": "Buying above midpoint or selling below midpoint of day's range",
+   "quote": "On a trading-range day buy only in the bottom half of the day's range and sell only in the top half;\n  use limit orders and a logical stop (3–5 Emini points).",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Common losing pattern: scalping without stops, buying tops/selling bottoms in ranges",
+   "timeframe": "intraday",
+   "context": "Trading-range days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalping without proper stops; waiting for 'higher probability' breakout entries like buying close of a breakout bull bar",
+   "quote": "too much scalping without proper stops, and\n  on trading-range days buying tops and selling bottoms",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Place stops at obvious levels",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "At obvious stop levels",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"You know where the stops are; just put the\n  stop there.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade small while struggling",
+   "timeframe": "1-3 hour charts (forex example)",
+   "context": "Small/struggling trader",
+   "entry": "Small size (e.g. 10,000 forex units) or one-month ATM/slightly OTM call",
+   "stop": "Obvious levels; for options exit if half premium gone",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trade small: forex 10,000 units on 1–3 hour charts with stops at obvious levels ($20–50 outcomes)",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA13 candidate: block buys above / sells below day-range midpoint on TR days (untested)",
+   "timeframe": "5-minute",
+   "context": "TR-open (#21/M30) or TR-daily days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buys above midpoint of day's range so far; sells below it",
+   "quote": "on TR-open (#21 /\n  M30) or TR-daily days, block buys above the midpoint of the day's range so far and sells below it\n  (halves, not thirds).",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% claim is measurable",
+   "timeframe": "5-minute",
+   "context": "TR-classified days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "on TR-classified days, share of 20-bar-extreme\n  breakouts that close back inside within N bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-psychologically-incapable-trading-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

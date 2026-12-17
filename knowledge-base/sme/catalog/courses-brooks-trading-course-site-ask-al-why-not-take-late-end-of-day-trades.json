@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+ "hash": "7a9265f0a931454e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown; the 68-74 range instrument and context unknown. No stop placement given for late scalps; 'strong breakout' undefined; point targets (1-2 points) are in instrument-specific units (likely Emini) without ETF translation. No test results; candidate rules marked untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Avoid wide-stop / scale-in trading late in the day",
+   "timeframe": "intraday, end of session",
+   "context": "Late in the session the risk of wide stops plus scaling in is too big",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in with wide stops near the close",
+   "quote": "His usual method is wide stops and scaling in, which doesn't fit late in the day (the risk is too big, e.g. buying below 69 or selling at 74-76 with wide stops).",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fatigue and order errors in last 30 minutes",
+   "timeframe": "last 30 minutes",
+   "context": "Trader is tired and slower; may forget a position",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Heavy trading in final 30 minutes",
+   "quote": "He is also tired, slower, and \"more prone to making mistakes\" placing orders, sometimes forgetting a position; the last 30 minutes are harder for him.",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-day 1-minute bear momentum scalp",
+   "timeframe": "1-minute",
+   "context": "Late in the day; consecutive bear bars closing near their lows on the 1-minute chart",
+   "entry": "Market sell",
+   "stop": "Not specified",
+   "exit": "Target 1-2 points",
+   "avoid": "",
+   "quote": "a market sell when the 1-minute chart shows consecutive bear bars closing near their lows, aiming for 1-2 points",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Allowed late-day trade types",
+   "timeframe": "intraday, end of session",
+   "context": "Late trades restricted to stop entries or quick scalps on strong breakouts",
+   "entry": "Stop entry, or quick scalp on a strong breakout",
+   "stop": "Not specified",
+   "exit": "Quick scalp",
+   "avoid": "",
+   "quote": "Late trades he does take: stop entries, a quick scalp on a strong breakout",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late limit sell at bar high too risky",
+   "timeframe": "intraday, end of session",
+   "context": "Fading with a limit order late in the day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit sell at a bar's high with stop above, especially above a bull bar",
+   "quote": "A limit sell at a bar's high with a stop above is more risk than he wants late, especially above a bull bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Existing cut-off: no new signal after 15:00, flat 15:55",
+   "timeframe": "5-minute",
+   "context": "KB's own rules (interpretation, not Brooks)",
+   "entry": "No new signal bar after 15:00",
+   "stop": "",
+   "exit": "Flat at 15:55",
+   "avoid": "Wide-stop/scale-in setups (B40, B85b) in last hour",
+   "quote": "rules.md already allows no new signal bar after 15:00 and flat at 15:55, which is stricter than Brooks.",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB18 candidate (untested): late stop-entry only",
+   "timeframe": "5-minute",
+   "context": "Only if 15:00 cut-off relaxed in a variant; untested",
+   "entry": "After bar 66 (15:00) only stop-entry, single-unit trades",
+   "stop": "Not specified",
+   "exit": "1R target",
+   "avoid": "Limit and scale-in setups after 15:00",
+   "quote": "after bar 66 (15:00) allow only stop-entry, single-unit trades with a 1R target; block limit and scale-in setups.",
+   "id": "courses-brooks-trading-course-site-ask-al-why-not-take-late-end-of-day-trades-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

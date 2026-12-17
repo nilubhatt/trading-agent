@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+ "hash": "18f60cad4420f7c0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:30:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; no test results. All candidate rules untested. No stop/size specifics for 75% channel setup; endless-pullback entry details are the analyst's proposal, not Brooks's. Soft conflicts with rules F40, X42, #12, F56 unresolved. Chart examples only described generally.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trend phases: spike vs channel; climax not a reversal",
+   "timeframe": "any",
+   "context": "Every trend bar/run is a breakout; every trend sits in a channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Don't assume a climax bar means reversal or pause",
+   "quote": "A trend is either in its breakout (spike) phase, the strongest, or its channel phase, which is weaker and two-sided. A climax bar doesn't mean the trend will reverse or even pause",
+   "id": "courses-brooks-trading-course-lessons-14c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout strength features",
+   "timeframe": "5m",
+   "context": "Judging breakout strength: urgency (next bar never trades back to prior close), big bodies closing near extreme, little overlap; or 20-30 bar tight channel with 1-3 bar pullbacks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "urgency: the next bar never trades back to the prior close",
+   "id": "courses-brooks-trading-course-lessons-14c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Two-bar measuring-gap breakout of endless pullback (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Bull flag (bear channel) of 20+ bars",
+   "entry": "Two consecutive big bear bars (each >=1.5x R20, closing bottom quarter) below channel low; short the second close",
+   "stop": "Above the pair",
+   "exit": "Measured move of channel height",
+   "avoid": "Untested candidate rule",
+   "quote": "After a bull flag (bear channel) of 20 bars or more, two consecutive big bear bars (each ≥ 1.5 × R20, closing in the bottom quarter) below the channel low → short the second close.",
+   "id": "courses-brooks-trading-course-lessons-14c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend type frequencies (Brooks, intraday)",
+   "timeframe": "intraday",
+   "context": "Spike and Channel almost every chart; Trend From The Open ~once a week; Trending Trading Range a couple times a week; Trend Resumption ~once a month; Small Pullback Trend ~twice a month, strongest",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Small Pullback Trend: about twice a month, the strongest type",
+   "id": "courses-brooks-trading-course-lessons-14c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Only with-trend in Small Pullback Trend",
+   "timeframe": "5m",
+   "context": "Small Pullback Trend (P2)",
+   "entry": "With-trend only",
+   "stop": "",
+   "exit": "",
+   "avoid": "Countertrend trades",
+   "quote": "In a Small Pullback Trend, only trade with the trend",
+   "id": "courses-brooks-trading-course-lessons-14c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing; don't exit on ranges/triangles/three pushes",
+   "timeframe": "5m",
+   "context": "Swing long in bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "Candidate: exit only on 2+ consecutive strong bear bars or close below major higher low",
+   "avoid": "Exiting just on a range, triangle or three pushes",
+   "quote": "Hold until there's a good reason to exit; a range, triangle or three pushes is not one",
+   "id": "courses-brooks-trading-course-lessons-14c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Traps in strong trends",
+   "timeframe": "5m",
+   "context": "Strong trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Small-risk countertrend trades (low probability, losses add up); being stopped out of with-trend trades by too-tight stops",
+   "quote": "In a strong trend beginners get trapped into small-risk countertrend trades, which have low probability, so the small losses add up.",
+   "id": "courses-brooks-trading-course-lessons-14c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Expert approach in strong trend: bad signal bars, far stop, small size",
+   "timeframe": "5m",
+   "context": "Strong trend (P1/P2)",
+   "entry": "With-trend stop entries even on doji/opposite-colour signal bars",
+   "stop": "At the major swing, not signal bar; size position to 1R (~$100)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Place the stop at the major swing (not the signal bar), and size the position to 1R.",
+   "id": "courses-brooks-trading-course-lessons-14c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Raise stop after strong breakout",
+   "timeframe": "5m",
+   "context": "Bull trend after 2+ strong bull bars close above prior swing high",
+   "entry": "",
+   "stop": "Move long stop to 1 tick below the preceding swing low (new major higher low)",
+   "exit": "",
+   "avoid": "",
+   "quote": "move the long stop to 1 tick below the swing low that came before it",
+   "id": "courses-brooks-trading-course-lessons-14c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% channel breakout against channel",
+   "timeframe": "any",
+   "context": "Every bear channel is a bull flag and vice versa; channels 15+ bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Target channel start, then expect trading range",
+   "avoid": "",
+   "quote": "Each has a 75% chance of an eventual breakout against the channel, which usually tests the channel's start and then turns into a trading range",
+   "id": "courses-brooks-trading-course-lessons-14c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Channel trend-line break target (candidate)",
+   "timeframe": "5m",
+   "context": "Channel of 15+ bars",
+   "entry": "First close beyond channel's trend line",
+   "stop": "",
+   "exit": "Target channel's starting swing, then switch to range rules",
+   "avoid": "Untested",
+   "quote": "After the first close beyond a channel's trend line, target the channel's starting swing, then switch to P4 range rules.",
+   "id": "courses-brooks-trading-course-lessons-14c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

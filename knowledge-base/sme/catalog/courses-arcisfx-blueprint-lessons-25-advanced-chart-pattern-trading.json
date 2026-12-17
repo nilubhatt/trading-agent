@@ -1,0 +1,172 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+ "hash": "ba01ae388d1f74b7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:27:06+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stops/targets for most patterns, no N bars for false-breakout confirmation, no test results or win rates. Examples mostly daily/weekly; intraday versions are note-taker's codings. Speech and some document pages not captured. S&P overextension call is discretionary.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "False-breakout fade (codable intraday)",
+   "timeframe": "intraday (5-min implied)",
+   "context": "Price breaks prior-day high/low or opening-range edge",
+   "entry": "Price closes back inside within N bars -> enter the opposite direction",
+   "stop": "Beyond the false-break extreme",
+   "exit": "Not specified",
+   "avoid": "N bars not defined; no target given",
+   "quote": "price breaks the prior-day high/low or opening-range edge, then closes back inside within N bars → enter the other way, stop beyond the false-break extreme",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "False breakout trading strategy",
+   "timeframe": "any",
+   "context": "Price pokes through support/resistance (e.g. several wicks below support) then fails",
+   "entry": "Enter opposite the false breakout once it confirms",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Before confirmation",
+   "quote": "enter in the opposite direction of the false breakout once it confirms",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Pin bar at a key level",
+   "timeframe": "intraday",
+   "context": "Key support or resistance level",
+   "entry": "Wick >= 2x body, close back inside the level; enter on the next bar",
+   "stop": "Beyond the wick",
+   "exit": "Not specified",
+   "avoid": "Pin bars not at a key level",
+   "quote": "wick ≥ 2× body, closing back inside the level → enter on the next bar; stop beyond the wick.",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Megaphone third touch",
+   "timeframe": "any",
+   "context": "Expanding range: two higher highs and two lower lows; homework suggests highly volatile markets",
+   "entry": "On third touch of a boundary, trade the breakout (or the rejection)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "detect an expanding range (two higher highs and two lower lows); on the third touch of a boundary, trade the breakout (or the rejection).",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Flag/pennant continuation",
+   "timeframe": "any",
+   "context": "Strong impulse bar(s) followed by tight pullback channel sloping against it or converging triangle",
+   "entry": "Breakout in impulse direction, BOPB retest entry",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "strong impulse bar(s), tight pullback channel, breakout in the impulse direction (BOPB retest entry).",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Double/triple top/bottom neckline break",
+   "timeframe": "any",
+   "context": "Two or three peaks/troughs at similar level",
+   "entry": "Neckline break, ideally with a retest",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "neckline break, ideally with a retest.",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Head and shoulders",
+   "timeframe": "any",
+   "context": "Three peaks, middle highest, flat neckline",
+   "entry": "Neckline break starts the decline",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "three peaks, the middle highest, on a flat neckline; the neckline break starts the decline.",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rising wedge bearish",
+   "timeframe": "any",
+   "context": "Rising wedge in downtrend or uptrend",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "generally bearish; usually found in downtrends, still bearish if found in an uptrend.",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Descending triangle breaks down",
+   "timeframe": "any",
+   "context": "Flat support with lower highs",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "flat support with lower highs; breaks down",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MA + demand-zone long (gold daily example)",
+   "timeframe": "daily",
+   "context": "Pullback into demand zone coinciding with 20 MA",
+   "entry": "Strong bullish candle off the zone",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "pullback into a green demand zone that coincides with the 20 MA, followed by a strong bullish candle off the zone",
+   "id": "courses-arcisfx-blueprint-lessons-25-advanced-chart-pattern-trading-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md",
+   "instruments": [
+    "GLD"
+   ]
+  }
+ ]
+}

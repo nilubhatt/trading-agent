@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+ "hash": "1363dbcd71a0776f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:59+00:00",
+ "dropped_unquoted": 1,
+ "gaps": "About 15 chart images not seen. A10 is untested; R20, TTR, X55, X41, F81, B4b etc. are defined in rules.md, not here. Brooks gives no stop/exit specifics for the bull-bar reversal or double top bear flag examples. 'Tight range' and 'strong trend' are not quantified in the Brooks text. No test results reported.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Brooks example: small double top one tick below day's high",
+   "timeframe": "intraday",
+   "context": "Tight trading range near the day's high",
+   "entry": "Short 1 tick below the signal bar",
+   "stop": "Risk 5 ticks",
+   "exit": "Reward many times larger (double top lower-high major trend reversal)",
+   "avoid": "Low probability trade, offset by large reward",
+   "quote": "traders shorted 1 tick below the signal bar, risking **5 ticks** for a reward many times larger",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Tight stops: small risk, low probability, large reward",
+   "timeframe": "any",
+   "context": "Stop placement trade-off",
+   "entry": "",
+   "stop": "Tight stop",
+   "exit": "Needs large reward to compensate",
+   "avoid": "",
+   "quote": "Tight stops mean small risk\n   and usually low probability, offset by a large reward.",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "80% rule / market inertia",
+   "timeframe": "any",
+   "context": "Trends and trading ranges",
+   "entry": "Buy reversal attempts in bull trends, sell bottoms in bear trends, buy low/sell high/scalp in ranges",
+   "stop": "",
+   "exit": "",
+   "avoid": "Betting against inertia (reversal or breakout attempts) is wrong ~80% of the time",
+   "quote": "**80%** of attempts to reverse a trend fail, and **80%** of attempts to break out of a trading range fail.",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy above bull bar after double bottom or wedge reversal",
+   "timeframe": "any",
+   "context": "Reversal up from a double bottom or wedge sell-off",
+   "entry": "Buy above a bull bar closing near its high; mirror for shorts",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "buy above a bull bar closing near its high after a\n   reversal up from a double bottom or wedge sell-off (sell the mirror)",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Double top bear flag is common and reliable",
+   "timeframe": "any",
+   "context": "Bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the **double top bear flag** is\n   common, reliable and often missed",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Time over price; trend bar series show winning side",
+   "timeframe": "any",
+   "context": "Reading pressure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "time often matters more than price, and a series of trend bars one\n   way shows which side is winning",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Support/resistance act as magnets",
+   "timeframe": "any",
+   "context": "Key price levels tracked by algorithms",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Support and resistance are magnets; the market moves to one and then picks the next.",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Indicators hurt",
+   "timeframe": "any",
+   "context": "Tool choice",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on indicators / candlestick pattern 'secrets'",
+   "quote": "indicators lower a trader's chances and hide what the\n   market is doing",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Price action is fractal across chart types and timeframes",
+   "timeframe": "any",
+   "context": "Same setups appear on time, volume, tick, range and daily charts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "range and daily charts all show the same setups; markets are fractal.",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Short-term trading essentially zero-sum",
+   "timeframe": "weeks",
+   "context": "About 75% of trading automated; patterns unchanged",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "but essentially zero-sum over a few weeks",
+   "id": "courses-brooks-trading-course-site-articles-what-is-price-action-6-aspects-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

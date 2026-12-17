@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+ "hash": "b85df4d6d9faecff",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:10:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a methodology warning with no setups, entries, stops or exits. Brooks gives no quantitative test results beyond hours spent; exception examples are listed without how they change outcomes. The 'Ours' section is project interpretation, not Brooks. No candidate rules.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Backtested ideas lose money",
+   "timeframe": "any",
+   "context": "Retail backtests on TradeStation/eSignal/MetaTrader; backtesting is far more mathematically involved than most backtesters understand",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading ideas solely because a backtest looked good",
+   "quote": "\"You will lose money if you backtest ideas and trade those ideas.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks' own backtesting result",
+   "timeframe": "any",
+   "context": "Over 10,000 hours of backtesting; concluded he can't profit from backtested ideas due to too many exceptions (prior two bars big bear bars closing below midpoints, range 50% bigger than average, MA slope about 20, higher timeframes)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He did over 10,000 hours of backtesting and concluded he can't make money from backtested ideas because of too many exceptions",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Simple mechanical rules break down",
+   "timeframe": "intraday bars",
+   "context": "Examples: buy above the high when the open bar closes above its midpoint; trade after five consecutive bull bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on simple single-condition bar rules",
+   "quote": "Simple rules (buy above the high when the open bar closes above its midpoint; trade after five consecutive bull bars) break down.",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Edges decay fast / regime switching",
+   "timeframe": "days",
+   "context": "Firms run thousands of algorithms, drop them after 2-3 days, switch between range and trend programs; a working edge is copied by ~50 traders within ~2 days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a found edge persists",
+   "quote": "firms run thousands of algorithms and drop them after two or three days, switching between range and trend programs; a golden goose is copied by 50 traders within about two days",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Learn to read the market instead",
+   "timeframe": "any",
+   "context": "Alternative to backtesting: draw channel and trend lines, spot lower-low major trend reversals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Learn to read the market: draw channel and trend lines, spot lower-low major trend reversals.",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Futures term structure + mean reversion not used by day traders",
+   "timeframe": "weeks",
+   "context": "Only relevant maybe if holding crude or corn for weeks; no day trader he knows uses it",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only Gartman mentions it; no day trader he knows uses it; he might check it if holding crude or corn for weeks.",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "State results as survived tests (project interpretation, not Brooks)",
+   "timeframe": "any",
+   "context": "Guard against overfitting, regime switching, arbitraged edges via trial counting, out-of-sample, per-quarter stability, cost gates",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Claiming a strategy 'works'",
+   "quote": "claims should be stated as \"survived these tests\", not \"works\".",
+   "id": "courses-brooks-trading-course-site-ask-al-backtesting-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

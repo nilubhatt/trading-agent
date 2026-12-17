@@ -1,0 +1,561 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+ "hash": "19b66118176deaa6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nothing has been tested; all probabilities are Brooks's untested claims, and the charts were never seen (transcripts only). Many thresholds are the authors' own (O) choices, not Brooks's. Some referenced items are not defined on this page: B16, the M30 TR-open score, the C-series rules, and the 'good signal bar' quality beyond the table. The '+2.0' term in the p* break-even formula is unexplained. The exact bars meant by 'first two hours' (bar 18 vs bar 24) are disputed. Only a subset of the 45 setups, 24 exits and 25 filters is cataloged here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Whole page is untested",
+   "timeframe": "5m",
+   "context": "All rules were written before any test. Brooks's numbers are claims, not results.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating any figure here as a test result",
+   "quote": "Nothing on this page has been run on price data.",
+   "id": "courses-brooks-trading-course-rules-01",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks sizes do not transfer; charts unseen",
+   "timeframe": "any",
+   "context": "Built from transcripts only. Sizes are expressed as R20 multiples with a 1-cent entry tick.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks trades the Emini; his ticks and points do not transfer.",
+   "id": "courses-brooks-trading-course-rules-02",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "R20 volatility unit",
+   "timeframe": "5m",
+   "context": "R20 is the mean high-low of the last 20 bars, across days. It scales 'big', 'small' and every tolerance.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "= mean high−low of the last 20 bars, across days (O)",
+   "id": "courses-brooks-trading-course-rules-03",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shared entry mechanics",
+   "timeframe": "5m",
+   "context": "Applies to all setups unless marked otherwise.",
+   "entry": "Stop order 1 cent beyond the signal bar, live for the next bar only",
+   "stop": "1 tick beyond the other end of the signal bar",
+   "exit": "Target 2x initial risk; exit early if an opposite good signal bar triggers; flat at 15:55",
+   "avoid": "",
+   "quote": "Entry: stop order 1 tick ($0.01) beyond the signal bar",
+   "id": "courses-brooks-trading-course-rules-04",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shared stop and target",
+   "timeframe": "5m",
+   "context": "Default mechanics.",
+   "entry": "",
+   "stop": "1 tick beyond the other end of the signal bar",
+   "exit": "2 x initial risk",
+   "avoid": "",
+   "quote": "Stop: 1 tick beyond the other end of the signal bar.",
+   "id": "courses-brooks-trading-course-rules-05",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fixed-risk sizing and pre-budgeted scale-in",
+   "timeframe": "intraday",
+   "context": "About $100 risk on the initial stop. Any scale-in must keep all units on one stop, with total risk from the first entry's stop ≤ $100.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adding size beyond the budget",
+   "quote": "shares = floor(100 / (entry − stop))",
+   "id": "courses-brooks-trading-course-rules-06",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scaling-in conflict resolved by guardrails",
+   "timeframe": "intraday",
+   "context": "Brooks adds size after a trade goes against him. Here only the pre-budgeted form is allowed.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any scale-in that is not pre-budgeted; loosening the 1% daily or 10% halts",
+   "quote": "anything else is out, and the daily 1% stop and 10% halt never loosen.",
+   "id": "courses-brooks-trading-course-rules-07",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Session clock limits",
+   "timeframe": "5m",
+   "context": "78 bars a day. Flat at 15:55.",
+   "entry": "No new signal bar after 15:00",
+   "stop": "",
+   "exit": "Flat at 15:55",
+   "avoid": "",
+   "quote": "No new signal bar after 15:00 (O).",
+   "id": "courses-brooks-trading-course-rules-08",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fill assumptions",
+   "timeframe": "5m",
+   "context": "Backtest fills. Close entries fill at the close plus half the spread. Stop and target hit in the same bar count as the stop.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "stop entries and stops fill 1 cent worse; a limit fills only if the next bar trades ≥ 1 tick through it",
+   "id": "courses-brooks-trading-course-rules-09",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend context definition",
+   "timeframe": "5m",
+   "context": "Bull trend context; the bear side is the mirror.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "≥ 14 of the last 20 closes above the EMA and the EMA rising over 10 bars (O).",
+   "id": "courses-brooks-trading-course-rules-10",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks claim: high/low-of-day timing",
+   "timeframe": "5m",
+   "context": "Claimed share of days whose final high or low is already set by bar n. Bar 18 = 10:55-11:00. Gates all opening setups. Untested.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bar 1: 20% a side (up to 30%); 7: 50%; 12: 70%; 15–16: ~80%; 18: 90%",
+   "id": "courses-brooks-trading-course-rules-11",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B12 18-bar range breakout",
+   "timeframe": "5m",
+   "context": "Brooks: after a break of Range(1..18), the other end holds as the day's extreme 90% of the time.",
+   "entry": "Stop order 1 tick beyond Range(1..18) on the first bar in bars 19-60; one trade a day per ETF",
+   "stop": "1 tick beyond the other side of the range",
+   "exit": "Range height beyond the breakout; variant 2R",
+   "avoid": "F20 blocks it on trading-range daily days",
+   "quote": "Rule: the first bar in bars 19–60 (O) trading 1 tick beyond Range(1..18); enter on that stop (B). Stop: 1 tick beyond the other side (B).",
+   "id": "courses-brooks-trading-course-rules-12",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B11 Breakout-mode open",
+   "timeframe": "5m",
+   "context": "By bar k ≥ 10, the day has broken both sides of bar 1 and closed back inside each time.",
+   "entry": "OCO stops 1 tick beyond Range(1..k), live until bar 24",
+   "stop": "The other side of the range",
+   "exit": "Range height; variant 2R",
+   "avoid": "Variant: skip if ≥ 50% of bars 1..k are dojis",
+   "quote": "by bar k the day traded above bar 1's high and closed back below it, and traded below bar 1's low and closed back above it, in either order; k ≥ 10",
+   "id": "courses-brooks-trading-course-rules-13",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B13 Reversal at the 18-bar range edge",
+   "timeframe": "5m",
+   "context": "Front-run the range edge on bars 15-25.",
+   "entry": "Good bull signal bar within 0.5 x R20 of the day's low so far",
+   "stop": "1 tick below the day's low",
+   "exit": "18-bar high plus a measured move; variant 2R",
+   "avoid": "",
+   "quote": "price within 0.5 × R20 (O) of the day's low so far, a good bull signal bar. Stop: 1 tick below the day's low (B).",
+   "id": "courses-brooks-trading-course-rules-14",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B14 Failed break of yesterday's high, second entry",
+   "timeframe": "5m",
+   "context": "Brooks: second entries at yesterday's extreme work ~60%. Window bars 1-40.",
+   "entry": "After two pokes above yesterday's high, sell stop below a good bear signal bar closing below that high",
+   "stop": "Above the signal bar",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "a bear bar closes back below it; price again trades above yesterday's high or that bar's high; then a good bear signal bar closing below",
+   "id": "courses-brooks-trading-course-rules-15",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B20 Trend-from-open entry",
+   "timeframe": "5m",
+   "context": "Brooks: trend from the open occurs on ~20% of days.",
+   "entry": "Stop entry on a good signal bar in bars 1-3 with range ≥ 1.5 x R20, in bar 1's direction; up to 3 re-entries a day on the trend side of the EMA",
+   "stop": "1 tick beyond the day's opposite extreme; variant signal-bar stop",
+   "exit": "X12 measured move; variant 2R or X41 trail",
+   "avoid": "",
+   "quote": "in bars 1–3, a good signal bar with range ≥ 1.5 × R20 (O) in bar 1's direction → stop entry. Stop: 1 tick beyond the day's opposite extreme (B)",
+   "id": "courses-brooks-trading-course-rules-16",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B21 Opening climax reversal",
+   "timeframe": "5m",
+   "context": "Gap day. Climax extreme within 0.5 x R20 of the EMA or the prior day/week/month high or low.",
+   "entry": "Stop entry on a good opposite signal bar after the climax leg",
+   "stop": "1 tick beyond the climax extreme",
+   "exit": "2R; variant capped at the day's opposite extreme",
+   "avoid": "",
+   "quote": "Climax leg = ≥ 3 trend bars in a row, ≥ 2 of them good signal bars, total move ≥ 2 × R20, ending in bars 3–24",
+   "id": "courses-brooks-trading-course-rules-17",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B30 Opening flag at the EMA on gap days",
+   "timeframe": "5m",
+   "context": "Gap-up day. Pullback of ≥ 3 bars to the EMA, depth 0.35-0.65, forming a double bottom or wedge.",
+   "entry": "Good bull signal bar in bars 6-30",
+   "stop": "1 tick below the pullback low L",
+   "exit": "H - L added to the breakout; variant 2R",
+   "avoid": "",
+   "quote": "the first pullback stalls at the EMA, \"about a 50% pullback\", and resumes",
+   "id": "courses-brooks-trading-course-rules-18",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B31 Middle-third fade back to the open",
+   "timeframe": "5m",
+   "context": "Trading-range daily context only. Brooks claims 60-70%.",
+   "entry": "Stop entry on a good bear signal bar near the day's high, in bars 27-52",
+   "stop": "1 tick above the day's high",
+   "exit": "The 09:30 open; variant 2R",
+   "avoid": "Days that are not trading-range daily days",
+   "quote": "in bars 27–52, the day's high ≥ 0.5 × daily ATR(20) (O) above the open; a good bear signal bar within 0.5 × R20 (O) of the high.",
+   "id": "courses-brooks-trading-course-rules-19",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B75 One bracket swing a day",
+   "timeframe": "5m",
+   "context": "Bars 1-24. Trade the side with more good signal bars so far.",
+   "entry": "Stop entry on the first good signal bar on that side",
+   "stop": "Other end of the signal bar",
+   "exit": "+0.20% of price, or stop, or 15:55 only; variant 2R",
+   "avoid": "Skip if risk > target",
+   "quote": "Target: entry + 0.20% of price (B \"four points\" at ~2,000; conversion O)",
+   "id": "courses-brooks-trading-course-rules-20",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B1 Wedge reversal",
+   "timeframe": "5m",
+   "context": "Three pushes up with rising swing lows between them.",
+   "entry": "Sell stop below a good bear signal bar within 3 bars after H3",
+   "stop": "Signal-bar stop",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "three consecutive swing highs H1 < H2 < H3 (each higher), with the swing lows between them also rising, all within the last 30 bars.",
+   "id": "courses-brooks-trading-course-rules-21",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B4 Double bottom/top",
+   "timeframe": "5m",
+   "context": "Second low may be a higher or a lower low.",
+   "entry": "Buy stop above a good bull signal bar within 3 bars of the second low",
+   "stop": "Signal-bar stop",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "two swing lows 5–40 bars apart, with a swing high between them at least 1.0 × R20 above both; second low within ±0.5 × R20 of the first",
+   "id": "courses-brooks-trading-course-rules-22",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B8 Strong run continuation",
+   "timeframe": "5m",
+   "context": "After a strong run: 3 trend bars, little overlap, closing near their extremes; or after a surprise bar.",
+   "entry": "Buy stop above the first pullback bar",
+   "stop": "Below that bar's low",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "buy the first pullback: the first bar whose low is below the prior bar's low, then a buy stop above that bar. Stop below its low.",
+   "id": "courses-brooks-trading-course-rules-23",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B50 First EMA test after 20 gap bars",
+   "timeframe": "5m",
+   "context": "Bull trend context, with ≥ 20 consecutive bars whose lows stay above the EMA.",
+   "entry": "Buy the close of a small bear bar at the EMA, or a buy stop above that bar live for 3 bars",
+   "stop": "Below the pullback low",
+   "exit": "The trend high; variant 2R",
+   "avoid": "",
+   "quote": "bull trend context and ≥ 20 consecutive bars (B; variant 30) with lows above the EMA.",
+   "id": "courses-brooks-trading-course-rules-24",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B55 Afternoon trend resumption",
+   "timeframe": "5m",
+   "context": "Bars 1-12 net ≥ 3 x R20, then a quiet midday: bars 13-54 within ≤ 50% of that move.",
+   "entry": "In bars 43-66, stop entry beyond the bars 13-54 range in the morning direction",
+   "stop": "The range's other side",
+   "exit": "Hold to 15:55; variant 2R",
+   "avoid": "",
+   "quote": "in bars 43–66, stop entry beyond the bars 13–54 range in the morning direction. Stop: the range's other side. Hold to 15:55 (B)",
+   "id": "courses-brooks-trading-course-rules-25",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B52 Consecutive-climax reversal",
+   "timeframe": "5m",
+   "context": "Brooks: after a 2nd consecutive climax, expect an EMA test lasting ≥ 10 bars with 2 legs.",
+   "entry": "Stop entry on the first good opposite signal bar within 6 bars",
+   "stop": "1 tick beyond the climax extreme",
+   "exit": "The EMA; variant 2R; time exit after 12 bars",
+   "avoid": "",
+   "quote": "after the 2nd consecutive climax (variant 3rd), the first good opposite signal bar within 6 bars",
+   "id": "courses-brooks-trading-course-rules-26",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B70 Failed strong breakout",
+   "timeframe": "5m",
+   "context": "Within 24 bars of a bull SBO, 2 or more bear trend bars appear.",
+   "entry": "Sell stop below the bottom of the breakout",
+   "stop": "Above the highest high since the SBO",
+   "exit": "Bottom - H; variant 2R",
+   "avoid": "",
+   "quote": "within 24 bars (O) of a bull SBO, ≥ 2 consecutive bear trend bars closing in their bottom third (B \"two, three or four\") → sell stop below the bottom of the breakout.",
+   "id": "courses-brooks-trading-course-rules-27",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks probability claims",
+   "timeframe": "5m",
+   "context": "Claims only. The 60% second-entry figure is to be treated as an upper bound.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most setups 40–60%; strong-breakout bars 5% (PTS) or 5–10% (HTT); second entry ≈ 60%, first 40–50%",
+   "id": "courses-brooks-trading-course-rules-28",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First reversal in a trend fails (claim)",
+   "timeframe": "5m",
+   "context": "Good bear signal bar at a 20-bar high in bull context.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading the first reversal",
+   "quote": "80% fail and become bull flags",
+   "id": "courses-brooks-trading-course-rules-29",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range breakout attempts fail (claim)",
+   "timeframe": "5m",
+   "context": "Breakouts from a trading range (phase P4).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "80% fail; final break 50/50",
+   "id": "courses-brooks-trading-course-rules-30",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scalps likely fail ETF costs",
+   "timeframe": "5m",
+   "context": "1R variants run only where break-even p* ≤ 70%, using p* = (R + c + 2.0) / (2R).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "1R scalp targets where costs are too high",
+   "quote": "swing-size targets (scalps likely fail ETF costs)",
+   "id": "courses-brooks-trading-course-rules-31",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Barbwire filter",
+   "timeframe": "5m",
+   "context": "≥ 3 of 4 bars ≥ 1.0 x R20, overlapping ≥ 50%, with the EMA through ≥ 2 of them.",
+   "entry": "No stop entries until a close 0.5 x R20 outside",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakouts from barbwire",
+   "quote": "\"most breakouts from barbwire fail\"",
+   "id": "courses-brooks-trading-course-rules-32",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report bar filter",
+   "timeframe": "5m",
+   "context": "Scheduled 10:00 ET reports and 14:00 FOMC.",
+   "entry": "First signal allowed 2 bars after the report bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signals on the report bar",
+   "quote": "no signal on the 10:00 report bar (or 14:00 on FOMC days); first allowed 2 bars later",
+   "id": "courses-brooks-trading-course-rules-33",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Multiple-testing correction",
+   "timeframe": "any",
+   "context": "454 trials per timeframe, 1,362 across 3 timeframes. BH correction at q ≤ 0.05 counts every trial, including earlier stage-1 tests.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Changing parameters after a scan without counting a new trial",
+   "quote": "The Benjamini-Hochberg correction (q ≤ 0.05) must use the full count of every trial in `trials.jsonl`",
+   "id": "courses-brooks-trading-course-rules-34",
+   "source": "knowledge-base/courses/brooks-trading-course/rules.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

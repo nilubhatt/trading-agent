@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+ "hash": "fe1299b3b5dc300e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:28:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Brooks gives no stop or target for his examples; stop, target, 12-bar life and phase labels (P1/P2/P3, B80, SBO, X60, B30, QA5) come from the knowledge base's own interpretation and are not defined in this source. QA24/QA25 are untested. 'Strong' vs 'weaker' trend is not quantified. Exits for the 50% pullback and first-reversal setups are not given by Brooks.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No fixed rule for pullback entry depth",
+   "timeframe": "intraday",
+   "context": "Choosing between entering just beyond the prior bar and waiting for a deeper (e.g. 50%) pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No fixed rule (a reliably profitable rule would become \"a perfect trade\" and disappear).",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners should not buy with limit orders",
+   "timeframe": "intraday",
+   "context": "Even easy limit buys below a bar in a bull move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Beginners using limit buys",
+   "quote": "Beginners should not buy with limit orders, even easy ones (buying below his bar 58)",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Buyers below the prior bar probability",
+   "timeframe": "5-minute",
+   "context": "Example of buying below a bar in a bull move (bar 58)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "there is about a\n  70–80% probability of buyers below it within four or five bars, before the market falls below the bars\n  57 or 56 lows.",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Limit buy only on first reversal after strong breakout",
+   "timeframe": "intraday",
+   "context": "Bull breakout",
+   "entry": "Limit buy only on the very first reversal up after a strong breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit buys on later pullbacks",
+   "quote": "In a bull breakout, the only time to consider a limit buy is \"the very first reversal up after a strong\n  breakout\".",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trend strength sets pullback depth",
+   "timeframe": "intraday",
+   "context": "Strong trend: small pullbacks; two-sided trend: deeper pullbacks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"The stronger a trend is, the more likely pullbacks will be small\"; the more two-sided, the deeper.",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy 50% pullbacks in weaker trends; sell 50% pullbacks in ranges",
+   "timeframe": "intraday",
+   "context": "Weaker trend with two-sided trading, or trading range",
+   "entry": "Buy at 50% pullback (bull weak trend); bears sell 50% pullbacks in a range",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a weaker trend expect two-sided trading and deeper pullbacks; traders then buy 50%\n  pullbacks (and in a range, bears sell 50% pullbacks).",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA24 B80 one-shot first pullback (untested)",
+   "timeframe": "5-minute",
+   "context": "Right after an SBO or strong run",
+   "entry": "Limit buy on the first bar trading below the prior bar's low; first pullback only, no re-arming",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-arming on later pullbacks",
+   "quote": "B80 one-shot: only the first pullback after an SBO or strong run\n  (the first bar trading below the prior bar's low); no re-arming.",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA25 P3 broad channel 50% pullback limit (untested)",
+   "timeframe": "5-minute",
+   "context": "Bull P3 (broad channel) after a new k=2 swing high; mirror for bear P3 and sells in ranges",
+   "entry": "Buy limit at 50% of the leg from last k=2 swing low to the new swing high, live 12 bars",
+   "stop": "1 tick below the leg's swing low",
+   "exit": "Target the swing high",
+   "avoid": "",
+   "quote": "buy limit at 50% of the leg from the last k = 2 swing low to that high, live 12 bars (O). Stop 1 tick\n  below the leg's swing low",
+   "id": "courses-brooks-trading-course-site-ask-al-pullbacks-entering-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

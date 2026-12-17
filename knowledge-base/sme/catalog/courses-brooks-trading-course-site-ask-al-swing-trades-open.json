@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+ "hash": "852c20c4c7a6fb3b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:42:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to a specific chart (July 27, 2016) not included; instrument unspecified (likely Emini). Q2 trade details (above 36 'maybe', bars 56-61) vague. QA16 untested; F20, R20, B11/B12/B20 defined elsewhere. Win rates 60-70% loss are Al's estimate, not a test.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "No trade on bar 1 alone",
+   "timeframe": "5-minute",
+   "context": "Opening bar of the session",
+   "entry": "Do not enter on bar 1 information alone; if bar-1 open was bought, exit below bar 1 once it closes",
+   "stop": "Below bar 1 (for a long)",
+   "exit": "When bar 1's far end breaks",
+   "avoid": "Entering on the open with only bar 1 as information",
+   "quote": "Bar 1 alone is not enough information; if he had bought the bar-1\n  open he would exit below bar 1 as soon as it closed.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing trades need swing stops",
+   "timeframe": "5-minute",
+   "context": "Opening swing trades",
+   "entry": "",
+   "stop": "Below bar 1 for open buyers; above bar 1 for bar-4 sellers",
+   "exit": "",
+   "avoid": "Tight scalp stops on swing trades",
+   "quote": "Swing trades need swing stops: below bar 1 for the open buyers, above bar 1 for the bar-4 sellers.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Quick exit on long at resistance",
+   "timeframe": "5-minute",
+   "context": "Long near resistance (prior bar high, high of day, yesterday's high)",
+   "entry": "Buy bar-6 close or above bar 6 acceptable",
+   "stop": "Below the signal bar",
+   "exit": "Exit quickly: below bar 6, or when next bar falls below prior bar",
+   "avoid": "Holding for a swing at resistance",
+   "quote": "Buying the bar-6 close or above bar 6: acceptable but at resistance (bar-3 high, high of day,\n  yesterday's high), so exit quickly",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakout buys at top of multi-day range fail often",
+   "timeframe": "daily context, 5-minute entries",
+   "context": "After ~10 days sideways, buying breakouts at top of range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying breakouts at the top of a ~10-day trading range; may lose 60-70% of time",
+   "quote": "After about 10 days sideways, buying breakouts at the top of that range is a low-probability swing;\n  such trades may lose 60%, maybe 70%, of the time",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't buy high after weak rally at resistance",
+   "timeframe": "5-minute",
+   "context": "Weak rally into resistance such as all-time high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high after a weak rally at resistance",
+   "quote": "he also would not buy high after a weak rally at resistance (all-time high)",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wait for clearer information (bear close sell)",
+   "timeframe": "5-minute",
+   "context": "After unclear open in trading range",
+   "entry": "Sell close of a strong bearish bar (e.g. bar-13 close) after earlier bearish close",
+   "stop": "Above signal bar or prior swing high (above 13, 11 or 7)",
+   "exit": "Toward a measured move down",
+   "avoid": "",
+   "quote": "Better: wait for clearer information (the bearish bar-11 close; the bar-13 close gave a high\n  probability move down toward a measured move).",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day varies: big swings vs many reversals",
+   "timeframe": "5-minute",
+   "context": "Example day best swings: sell bar-10 close stop above bar 7, exit above bar 22",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Some days give big swings; others many reversals with little follow-through.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA16 breakout filter near 10-day extremes (untested)",
+   "timeframe": "daily context, 5-minute entries",
+   "context": "TR daily context per F20 definition",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Block stop-entry longs within 0.5 x R20 of 10-day high and stop-entry shorts within 0.5 x R20 of 10-day low",
+   "quote": "On TR daily context (F20 definition), block stop-entry longs within\n  0.5 × R20 (O) of the 10-day high, and stop-entry shorts within 0.5 × R20 of the 10-day low.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trades-open-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

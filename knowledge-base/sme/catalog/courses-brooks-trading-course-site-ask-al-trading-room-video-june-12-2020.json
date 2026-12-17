@@ -1,0 +1,9 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-video-june-12-2020.md",
+ "hash": "fe90e7bed46238bf",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:46:39+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a video-only page. It lists three questions with timestamps and no answers: Q1, whether there is a time of day when he is more open to limit-order trades than on the open; Q2, his drawdown experience and whether he ever exceeds 1%; Q3, whether he waits or stops when the last hour is quiet, and whether there are days he does not trade. It also lists one segment, 'Stop and limit order trades for the day', with no content. The page itself says there is nothing citable beyond the questions and no candidate rules. No setups, rules, principles, risks or facts can be extracted without watching the video.",
+ "items": []
+}

@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+ "hash": "1a2dbc3c40b4f1f6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:25:29+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown; bar numbers refer to an unseen chart, instrument not stated (contracts imply futures). No precise stop distance, profit target, or method to classify a range day early. Pullback '4 ticks' is futures-specific. Candidate rule is untested; references B40/F51/F81 not included in this source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Low volume is not the concern on quiet days",
+   "timeframe": "intraday",
+   "context": "Quiet, low-volume sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Volume isn't the issue (a two-tick bar traded 1,600 contracts; only matters if you trade 200-300 contracts).",
+   "id": "courses-brooks-trading-course-site-ask-al-limit-order-days-anxiety-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit-order (trading range) day: buy drops, sell rallies",
+   "timeframe": "intraday (source chart bars; 5-min implied but not stated)",
+   "context": "Trading range day reversing every two or three bars",
+   "entry": "Buy drops (bar lows), sell rallies, with limit orders against instinct; e.g. bought bar 6 low, bought bar 18",
+   "stop": "Keep a stop in place for the low-probability breakout; size not given",
+   "exit": "Scalp: sold as bars 10-11 formed; sold 26 and more at 29",
+   "avoid": "",
+   "quote": "a limit-order (trading range) day reversing every two or three bars, where you must buy drops and sell rallies against instinct.",
+   "id": "courses-brooks-trading-course-site-ask-al-limit-order-days-anxiety-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Big bars on range days usually lead nowhere (traps)",
+   "timeframe": "intraday",
+   "context": "Range day; big bar or strong-looking bull leg",
+   "entry": "Treat as fade candidate rather than breakout entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a big bull bar/leg on a range day as a breakout; likely exhaustion, not a measuring gap",
+   "quote": "A big bar (bar 10) or a strong-looking bull leg (bar 62) on such a day usually leads nowhere; bar 62 was more likely exhaustion than a measuring gap, a trap.",
+   "id": "courses-brooks-trading-course-site-ask-al-limit-order-days-anxiety-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pullback depth affects timing of fade",
+   "timeframe": "intraday",
+   "context": "Strong-looking leg on range day",
+   "entry": "Would have sold sooner if pullbacks had been more than 4 ticks",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He would have sold sooner if pullbacks had been more than 4 ticks.",
+   "id": "courses-brooks-trading-course-site-ask-al-limit-order-days-anxiety-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Keep stops; accept occasional stop-outs",
+   "timeframe": "intraday",
+   "context": "Range-day limit-order trading",
+   "entry": "",
+   "stop": "Always keep a protective stop for breakout risk",
+   "exit": "",
+   "avoid": "",
+   "quote": "Keep stops in place for the low-probability breakout; occasional stop-outs are acceptable because the odds favour you.",
+   "id": "courses-brooks-trading-course-site-ask-al-limit-order-days-anxiety-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range-day limit fades with hard stop (candidate, untested)",
+   "timeframe": "intraday",
+   "context": "Classified range day; KB interpretation, not Brooks",
+   "entry": "Fade big trend bars instead of entering breakout",
+   "stop": "Hard stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Range-day limit fades with a hard stop: same as B40 (with F51 / F81). untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-limit-order-days-anxiety-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

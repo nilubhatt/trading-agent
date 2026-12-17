@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+ "hash": "7303d49d5bbd0032",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:43:21+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; no test results reported. Tick-grid levels (4/8/12/16 ticks) are Emini-specific and need translation for cent-priced ETFs (e.g. R20 multiples). 'Weak signal bar' and 'strong trend context' are not precisely defined. Forex chart data may be Ask-only, making fills look real when not. Stop for the mirror Forex setup not stated.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Stop-entry target needs two extra ticks",
+   "timeframe": "intraday scalps",
+   "context": "Entry on a stop 1 tick beyond the signal bar; profit limit needs a trade-through",
+   "entry": "",
+   "stop": "",
+   "exit": "1-point Emini scalp needs a 6-tick move (10/14/18 for 2-4 points; 12 pips for 10 pips Forex)",
+   "avoid": "",
+   "quote": "With a stop entry 1 tick beyond the signal bar and a limit that needs a trade-through, a 1-point scalp needs a 6-tick move (10, 14, 18 for 2-4 points; 12 pips for 10 pips)",
+   "id": "courses-brooks-trading-course-lessons-15g-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "One-tick-short scalper trap",
+   "timeframe": "intraday scalps",
+   "context": "Move stops at 5, 9, 13 or 17 ticks (11, 21, 31, 51 pips) beyond signal bar and reverses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A move that stops at 5, 9, 13 or 17 ticks (11, 21, 31, 51 pips) and reverses leaves scalpers in the trade without profit; they exit and feed the reversal",
+   "id": "courses-brooks-trading-course-lessons-15g-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cause of the one-short trap",
+   "timeframe": "intraday",
+   "context": "Unsure traders and opposite limit traders",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Part of the cause: unsure traders aim 1 tick short, and opposite traders place limits just inside the targets",
+   "id": "courses-brooks-trading-course-lessons-15g-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Profit targets act as support and resistance",
+   "timeframe": "intraday",
+   "context": "Standard scalp target levels from signal bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bulls and bears buy together at the bears' targets and sell together at the bulls' targets",
+   "id": "courses-brooks-trading-course-lessons-15g-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Limit-order scalpers fade stop-entry traders",
+   "timeframe": "intraday",
+   "context": "Weak signal bars",
+   "entry": "Limits 1-2 ticks inside stop-entry traders' targets, or 4 ticks beyond a weak signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Opposite scalpers fade stop-entry traders with limits 1-2 ticks inside their targets, or 4 ticks beyond a weak signal bar",
+   "id": "courses-brooks-trading-course-lessons-15g-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade weak buy signal after sell climax",
+   "timeframe": "5-minute (Emini examples)",
+   "context": "After a sell climax / big bear bar, a small bear-body buy signal bar (weak bull flag)",
+   "entry": "Sell limit at the buy signal bar's high; add 1-2 points (4 ticks in candidate rule) higher",
+   "stop": "Above the top of the sell climax",
+   "exit": "Exit both at first entry price; swing part only in strong trend context",
+   "avoid": "Scaling in is not for most traders",
+   "quote": "After a sell climax, a small bear-body buy signal bar is sold with a limit at its high; stop above the climax; Brooks adds 1-2 points higher",
+   "id": "courses-brooks-trading-course-lessons-15g-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Faders exit at first entry price",
+   "timeframe": "intraday",
+   "context": "Scaled-in fade of weak setup",
+   "entry": "",
+   "stop": "",
+   "exit": "First entry price, where trapped side exits breakeven",
+   "avoid": "Holding swing portion unless strong trend context",
+   "quote": "Faders exit at their first entry price, which is also where the trapped side gets out breakeven; swing part only in strong trend context",
+   "id": "courses-brooks-trading-course-lessons-15g-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak-setup traders exit fast",
+   "timeframe": "intraday",
+   "context": "Entered on a weak signal bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp small; exit at market if profit limit is touched without fill (and price heads back to entry)",
+   "avoid": "",
+   "quote": "Weak-setup traders scalp small and exit fast if their limit is touched without a fill",
+   "id": "courses-brooks-trading-course-lessons-15g-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade weak sell signal (mirror)",
+   "timeframe": "intraday",
+   "context": "Bad/weak sell signal bar",
+   "entry": "Buy limit at low of signal bar (candidate: 4-5 ticks below), scale in 10 pips lower",
+   "stop": "",
+   "exit": "Take profits where bears sold",
+   "avoid": "",
+   "quote": "Mirror in Forex: bulls buy the low of a bad sell signal bar and 10 pips lower",
+   "id": "courses-brooks-trading-course-lessons-15g-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum scalp size",
+   "timeframe": "intraday",
+   "context": "Emini 1 point, Forex 10 pips; source notes rules.md minimum of 10 cents for ETF scalps as nearest match",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalps with targets below minimum",
+   "quote": "Minimum scalp: 1 point Emini, 10 pips Forex",
+   "id": "courses-brooks-trading-course-lessons-15g-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scale-in risk about 3x minimum scalp",
+   "timeframe": "intraday",
+   "context": "Scaling into fades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Most traders should not scale in",
+   "quote": "Scaling in risks about 3x the minimum scalp; most traders should not do it, and 10-pip Forex scalping needs fast, experienced traders",
+   "id": "courses-brooks-trading-course-lessons-15g-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Small bars and tails indicate scalping",
+   "timeframe": "intraday",
+   "context": "Small bars, prominent tails, small range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Small bars, prominent tails and a small range mean traders are scalping",
+   "id": "courses-brooks-trading-course-lessons-15g-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Stop-entry 2R on weak signal bars may be unrealistic",
+   "timeframe": "5-minute",
+   "context": "Conflict with rules.md stop entry 1 tick beyond signal bar with 2R target",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A weak-signal filter (bl-15G-038, -040) should be tested on the stop-entry setups, and 2R may be unrealistic there.",
+   "id": "courses-brooks-trading-course-lessons-15g-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15G.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

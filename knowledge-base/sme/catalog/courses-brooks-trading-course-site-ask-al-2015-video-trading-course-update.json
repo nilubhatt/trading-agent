@@ -1,0 +1,42 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/2015-video-trading-course-update.md",
+ "hash": "ab76a6943bd1d2da",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:07:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is mostly a course-logistics update. It gives no entry, stop, exit or bar-count details for reversals or traps, and no test results. The priority given to failed-breakout/trapped-trader setups (B8b, B15, B70) is the knowledge-base editor's interpretation, not Brooks's. Those setups are only referenced here and are not described.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Major vs minor reversals and Always In",
+   "timeframe": "not specified",
+   "context": "Classifying reversal strength",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not expect a minor reversal (range or pullback) to flip the Always In direction",
+   "quote": "major reversals, more likely to flip the Always In direction, from minor reversals (ranges or pullbacks), which usually produce only a pullback without a flip",
+   "id": "courses-brooks-trading-course-site-ask-al-2015-video-trading-course-update-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/2015-video-trading-course-update.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Traps usually produce high-probability trades",
+   "timeframe": "not specified",
+   "context": "Trapped traders; topic covered in 'Entering Late in a Trend'",
+   "entry": "Not specified in source",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Traps: easy to miss, and a trap usually produces a high-probability trade; covered in \"Entering Late in a Trend\".",
+   "id": "courses-brooks-trading-course-site-ask-al-2015-video-trading-course-update-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/2015-video-trading-course-update.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

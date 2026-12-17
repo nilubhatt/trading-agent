@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+ "hash": "87326bf282930cca",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:28:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a GBPUSD swing example from on-screen frames only; speech and his exact entry/stop for the example are not captured. No defined entry trigger, stop placement for the main setup, oscillator thresholds beyond the example values (Stoch ~17, RSI ~45), MSB definition, or test results. Intraday adaptation is the note-taker's suggestion, not tested; no ETF-specific content.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Top-down pullback long to demand zone / breakout level (BOPB) with oscillators oversold",
+   "timeframe": "weekly/daily/4H/1H in source (GBPUSD swing); notes suggest daily/60-min/5-min for intraday",
+   "context": "Higher timeframes bullish (MAs in bullish order 20>50>100>200, rising trend lines); short-term pullback inside the uptrend",
+   "entry": "Wait for pullback to reach the 4H demand zone / prior breakout level with Stochastic oversold (~17) and RSI ~45, then look for a long trigger (trigger not specified)",
+   "stop": "Not specified for this example",
+   "exit": "1H supply zones (order blocks) above are the first hurdles/targets",
+   "avoid": "Not specified",
+   "quote": "wait for the pullback to reach the 4H demand zone / prior breakout level (a BOPB) with oscillators oversold, then look for a long trigger; the 1H supply zones are the first hurdles/targets.",
+   "id": "courses-arcisfx-blueprint-lessons-30-advanced-technical-analysis-v1-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Coded top-down filter",
+   "timeframe": "daily + 60-min + 5-min",
+   "context": "Daily trend sets direction via MA order and price vs 20/50 MAs; 60-min latest MSB direction confirms",
+   "entry": "5-min order block or BOPB retest gives entry; Stochastic/RSI oversold adds confirmation for longs",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "daily trend (MA order + price vs 20/50) sets direction; 60-min structure (latest MSB direction) confirms; 5-min order block / BOPB retest gives the entry; Stochastic/RSI oversold (for longs) adds confirmation.",
+   "id": "courses-arcisfx-blueprint-lessons-30-advanced-technical-analysis-v1-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fibonacci retracement of the day's impulse",
+   "timeframe": "intraday (e.g. morning move)",
+   "context": "Higher timeframe agrees with the impulse direction",
+   "entry": "Enter at 50–61.8% retracement of the day's impulse",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "When higher timeframe does not agree",
+   "quote": "**Fibonacci retracement of the day's impulse** (e.g. the morning move) with entries at 50–61.8% when the higher timeframe agrees.",
+   "id": "courses-arcisfx-blueprint-lessons-30-advanced-technical-analysis-v1-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Supply/demand zones from MSBs as stops and targets",
+   "timeframe": "intraday",
+   "context": "Zones left by market structure breaks (MSB)",
+   "entry": "",
+   "stop": "Just beyond the zone",
+   "exit": "Target the opposite zone",
+   "avoid": "",
+   "quote": "**Supply/demand zones from MSBs** as targets and stop locations: stop just beyond the zone, target the opposite zone.",
+   "id": "courses-arcisfx-blueprint-lessons-30-advanced-technical-analysis-v1-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Demand zone forms at breakout level after an upward MSB",
+   "timeframe": "4H in example",
+   "context": "An MSB up leaves a demand zone at the old breakout level; an MSB down leaves supply zones (order blocks) above",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "an earlier MSB up (mid-August) left a **green demand zone** at ~1.285–1.288 (the old breakout level)",
+   "id": "courses-arcisfx-blueprint-lessons-30-advanced-technical-analysis-v1-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing content not intraday",
+   "timeframe": "weekly/daily",
+   "context": "Weekly/daily Fibs and channels require multi-day holds; flagged for Nil",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weekly/daily Fibs and channels; holding until the 4H/daily plays out takes days.",
+   "id": "courses-arcisfx-blueprint-lessons-30-advanced-technical-analysis-v1-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "source": "knowledge-base/research/patterns/README.md",
+ "hash": "8615df8272a1485d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:27:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a pre-registration plan and reports no test results. No rule has passed or failed yet, and the Brooks percentages are his claims, not measurements. Stops and targets for the C-rules are not specified; they are scan form, held to 15:55 at the latest. The page does not define ATR length (except the 14-day ATR in the O-rule definitions), the VWAP trend criteria, 'holds', or 'wide range'. The 9 Brooks rules (B1-B9) are not described here (see rules.md). Stage 2 (news) is not defined.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Locked vault: one out-of-sample run per candidate",
+   "timeframe": "all",
+   "context": "Bars from 2025-01-01 on are locked. Design years are 2016-2024, split into 2016-2020 and 2021-2024.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scanning vault days; running a candidate on the vault a second time",
+   "quote": "A candidate gets exactly ONE run on the vault, logged in `vault-runs.jsonl`; a second run is refused.",
+   "id": "research-patterns-readme-01",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No lookahead in rules",
+   "timeframe": "5m/15m/60m",
+   "context": "A rule gives a direction, an entry bar and an exit bar, exiting at the 15:55 bar at the latest. A test scrambles later bars to confirm the decision does not change.",
+   "entry": "Use only bars finished before the entry",
+   "stop": "",
+   "exit": "15:55 bar at the latest (flat by close)",
+   "avoid": "Using any unfinished or later bar",
+   "quote": "It only uses bars that have finished before the entry.",
+   "id": "research-patterns-readme-02",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate thresholds (all must hold)",
+   "timeframe": "all",
+   "context": "Thresholds: at least 100 trades; Benjamini-Hochberg q at most 0.05 over all logged trials; at least 2.0 bps per trade net of the spread both ways; same sign in both halves with |t| of at least 1.0; same sign in at least 2/3 of years with 10+ trades.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rules failing any threshold",
+   "quote": "at least 2.0 basis points per trade after paying the spread both ways;",
+   "id": "research-patterns-readme-03",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Multiple-testing control over every trial ever",
+   "timeframe": "all",
+   "context": "Every test is logged and never deleted, so each later test raises the bar for earlier ones.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "false-discovery q at most 0.05 (Benjamini-Hochberg over EVERY trial ever logged in `trials.jsonl`, so later tests make earlier ones harder to pass);",
+   "id": "research-patterns-readme-04",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Full ladder after candidacy, then shadow, then paper only with Nil's sign-off",
+   "timeframe": "all",
+   "context": "Ladder on the design years: walk-forward, beat 95% of random entries, deflated Sharpe, PBO, replays. Then one vault run, then the shadow lane with no orders.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Paper trading before Nil approves and signs",
+   "quote": "Passing ideas go to the shadow lane (no orders); paper trading only after Nil says yes and signs.",
+   "id": "research-patterns-readme-05",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Follow vs fade chosen on design years as a separate trial",
+   "timeframe": "all",
+   "context": "The direction choice counts as its own trial.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Whether to follow or fade the signal is decided on the design years, and counted as a separate trial.",
+   "id": "research-patterns-readme-06",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "-nomacro event-filter variant",
+   "timeframe": "all",
+   "context": "Each rule is also run with Fed, CPI and jobs days removed. This gives 68 tests from 34 rules.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fed, CPI and jobs days (in the variant)",
+   "quote": "Every rule also runs a second time with Fed days, CPI days and jobs days removed (\"-nomacro\"), the simple event filter Nil allowed in stage 1.",
+   "id": "research-patterns-readme-07",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scheduled event times",
+   "timeframe": "daily",
+   "context": "Event times: FOMC 14:00 ET; CPI and jobs 08:30; EIA gas storage Thu 10:30; Baker Hughes Fri 13:00. Also tagged: opex, quad witching, month start/end, the day after the Fed, 8-K earnings, Form 4 insider buys (counted from the day after filing).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "FOMC (14:00 ET), unscheduled Fed moves, CPI and jobs (08:30), EIA gas storage (Thu 10:30), Baker Hughes (Fri 13:00)",
+   "id": "research-patterns-readme-08",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C01a market intraday momentum (untested hypothesis)",
+   "timeframe": "5m",
+   "context": "Direction of overnight move plus first 30 min. Source: Gao et al. 2018. No results reported.",
+   "entry": "15:30 in that direction (follow/fade decided on design years)",
+   "stop": "not specified",
+   "exit": "close (15:55 bar)",
+   "avoid": "",
+   "quote": "Overnight plus first half hour direction, traded 15:30 to the close",
+   "id": "research-patterns-readme-09",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C02 opening range breakout (untested hypothesis)",
+   "timeframe": "5m/15m/60m",
+   "context": "Opening range is the first 5, 15 or 60-min bar (Crabel 1990). No results reported.",
+   "entry": "First bar close beyond the opening range, before 14:00",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "Signals after 14:00",
+   "quote": "Opening range = first 5-min bar; first 5-min close beyond it, before 14:00",
+   "id": "research-patterns-readme-10",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C03 gap and go (untested hypothesis)",
+   "timeframe": "5m/15m/60m",
+   "context": "Gap of at least 0.25 ATR. No results reported.",
+   "entry": "Go with the gap if the first bar closes in the gap's direction",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "",
+   "quote": "Gap of 0.25 ATR or more and the first 5-min bar closes the gap's way: go with the gap",
+   "id": "research-patterns-readme-11",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C04 small/large gap continuation (untested hypothesis)",
+   "timeframe": "5m/15m/60m",
+   "context": "Small gap is 0.1-0.5 ATR; large gap is at least 0.5 ATR. No results reported.",
+   "entry": "In the gap's direction after the first bar",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "",
+   "quote": "Small gap (0.1-0.5 ATR): gap's way, entered after the first 5-min bar",
+   "id": "research-patterns-readme-12",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C06 prior-day high/low break (untested hypothesis)",
+   "timeframe": "5m/15m/60m",
+   "context": "Support/resistance at the prior day's levels. No results reported.",
+   "entry": "First bar close beyond the prior day's high or low, before 14:00",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "Signals after 14:00",
+   "quote": "First 5-min close beyond the prior day's high or low, before 14:00",
+   "id": "research-patterns-readme-13",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C08p VWAP pullback (untested hypothesis)",
+   "timeframe": "5m/15m",
+   "context": "VWAP trending at 10:30. No results reported.",
+   "entry": "A pullback to VWAP that holds, before 14:30",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "Signals after 14:30",
+   "quote": "VWAP trend at 10:30, then a 5-min pullback to VWAP that holds, before 14:30",
+   "id": "research-patterns-readme-14",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C15 failed breakout of prior-day extreme (untested hypothesis)",
+   "timeframe": "5m/15m",
+   "context": "Al Brooks failed breakout. No results reported.",
+   "entry": "After a break of the prior day's extreme that closes back inside within 2 bars",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "",
+   "quote": "Breakout of the prior day's extreme on 5-min bars that closes back inside within two bars",
+   "id": "research-patterns-readme-15",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C05 trend day (untested hypothesis)",
+   "timeframe": "60m/30m",
+   "context": "First hour range at least 0.5 ATR, or first 30 min at least 0.35 ATR. No results reported.",
+   "entry": "Close in the top or bottom quarter of that range",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "",
+   "quote": "Trend day: first hour range 0.5 ATR or more and closing in its top or bottom quarter",
+   "id": "research-patterns-readme-16",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C09 NR7 then 30-min ORB (untested hypothesis)",
+   "timeframe": "daily+30m",
+   "context": "Prior day was the narrowest range of the last 7. No results reported.",
+   "entry": "Breakout of the 30-min opening range",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "",
+   "quote": "Narrow-range day (smallest of 7) then a 30-min opening range breakout",
+   "id": "research-patterns-readme-17",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C10 late-day trend (untested hypothesis)",
+   "timeframe": "intraday",
+   "context": "Move from the open by 14:00 of 0.5-1 ATR (C10a) or at least 1 ATR (C10b). No results reported.",
+   "entry": "14:00 in the move's direction",
+   "stop": "not specified",
+   "exit": "close",
+   "avoid": "",
+   "quote": "Move from the open of 0.5-1 ATR by 14:00: its way to the close",
+   "id": "research-patterns-readme-18",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C13 last-hour drift (untested hypothesis)",
+   "timeframe": "intraday",
+   "context": "Direction from the open measured at 15:00. No results reported.",
+   "entry": "15:00",
+   "stop": "not specified",
+   "exit": "close",
+   "avoid": "",
+   "quote": "Direction from the open at 15:00, traded to the close",
+   "id": "research-patterns-readme-19",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C16 opening drive (untested hypothesis)",
+   "timeframe": "30m",
+   "context": "First 30 min moves at least 0.3 ATR and closes near its extreme. No results reported.",
+   "entry": "not specified",
+   "stop": "not specified",
+   "exit": "15:55 at the latest",
+   "avoid": "",
+   "quote": "Opening drive: first 30 min moves 0.3 ATR or more and closes near its extreme",
+   "id": "research-patterns-readme-20",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Brooks full-form execution",
+   "timeframe": "5m/15m/60m",
+   "context": "Applies to Brooks rules B1-B9 in full form (scan form: next-bar entry, hold to 15:55). Swing strength k=2; big bar = 2.0x average range.",
+   "entry": "Stop order 1 cent beyond the signal bar",
+   "stop": "Beyond the other end of the signal bar; stops fill 1 cent worse",
+   "exit": "2x target, early exit on an opposite signal, flat at 15:55",
+   "avoid": "",
+   "quote": "full form (`f`, Brooks's stop entry 1 cent beyond the signal bar, stop beyond its other end, 2x target, early exit on an opposite signal, flat at 15:55)",
+   "id": "research-patterns-readme-21",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks's claim on when the day's high/low is set (to be measured vs a random walk)",
+   "timeframe": "5m",
+   "context": "Brooks's claimed odds that the day's high or low is in by bar 1/7/12/15/18/30: 20/50/70/80/90/90+%. These are his figures, not measured results; some may hold by arithmetic alone.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the day's high or low is already in by bar 1 / 7 / 12 / 15 / 18 / 30 (his 20/50/70/80/90/90+%)",
+   "id": "research-patterns-readme-22",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks claims on the open (unverified)",
+   "timeframe": "5m",
+   "context": "Brooks claims a strong first 30 min reverses to the open about half the time, and about 1 day in 5 trends from the open. Not yet measured.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a strong first 30 minutes later trades back to the open (his \"about half reverse\");",
+   "id": "research-patterns-readme-23",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "O1 18-bar range breakout after 11:00 (untested)",
+   "timeframe": "5m",
+   "context": "Range of the first 18 bars. Breakout = first bar from 11:00 to 15:00 trading 1 cent beyond it. Brooks claims the other end holds 90% of the time.",
+   "entry": "In the breakout direction",
+   "stop": "Other end of the 18-bar range",
+   "exit": "Measured move (range size); flat by 15:55",
+   "avoid": "Breakouts before 11:00 or after 15:00",
+   "quote": "O1: break of the 18-bar range, its way (full: stop at the other end, target a measured move).",
+   "id": "research-patterns-readme-24",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "O2 failed 18-bar breakout then opposite break (untested)",
+   "timeframe": "5m",
+   "context": "Brooks claims 90% do not come back.",
+   "entry": "Break of the other side of the 18-bar range",
+   "stop": "Beyond the day's extreme so far",
+   "exit": "Measured-move target; flat by 15:55",
+   "avoid": "",
+   "quote": "O2: 18-bar breakout fails and the other side breaks, that way (full: stop beyond the day's extreme",
+   "id": "research-patterns-readme-25",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "O3 fade strong first 30 minutes (untested)",
+   "timeframe": "5m",
+   "context": "Strong = range at least 0.3x 14-day ATR and the 6th bar closing in the outer quarter. Overlaps C16.",
+   "entry": "Fade from 10:00",
+   "stop": "Beyond the 30-minute extreme",
+   "exit": "The day's open; flat by 15:55",
+   "avoid": "",
+   "quote": "O3: fade a strong first 30 minutes from 10:00 (full: stop beyond the 30-minute extreme, target the",
+   "id": "research-patterns-readme-26",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "O4 three strong trend bars in first 30 min (untested)",
+   "timeframe": "5m",
+   "context": "Brooks: 3-5 big bull bars means not a bear trend day.",
+   "entry": "In the direction of the 3 bars",
+   "stop": "Beyond the day's extreme so far",
+   "exit": "2x target; flat by 15:55",
+   "avoid": "",
+   "quote": "O4: three strong trend bars in a row in the first 30 minutes, their way (full: stop beyond the day's",
+   "id": "research-patterns-readme-27",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "O5 counter-move after 4 same-direction days (untested)",
+   "timeframe": "5m",
+   "context": "After 4 bull (bear) days in a row, the first 30 min closed below (above) the day's open. Scan form only.",
+   "entry": "Buy (sell) at 10:00",
+   "stop": "none (scan form)",
+   "exit": "hold to 15:55",
+   "avoid": "",
+   "quote": "O5: after four bull (bear) days in a row, buy (sell) at 10:00 when the first 30 minutes closed below",
+   "id": "research-patterns-readme-28",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Random-walk check and stop-fill correction",
+   "timeframe": "all",
+   "context": "A rule must show no edge on a pure random walk. Fills at or past the rule's own stop are not trades; the old engine scored them as wins.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counting fills at or beyond the stop",
+   "quote": "fills at or past their own stop are no trade (the climax-range review found the old engine scored",
+   "id": "research-patterns-readme-29",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test rules in pre-written context",
+   "timeframe": "all",
+   "context": "A context card is written before the test. Context must be knowable before the trade, and every context tried counts as a trial.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a context card written before the test, context knowable before the trade, all checks on the",
+   "id": "research-patterns-readme-30",
+   "source": "knowledge-base/research/patterns/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

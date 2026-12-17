@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+ "hash": "e0ce8b4c43e20a4e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:21:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a GBPUSD forex chart walkthrough; spoken reasoning not captured, setups are inferred from drawings. MA lengths not given (deferred to lesson 31). No exit/target rules, no stop for confluence setup, no RSI/Stoch RSI parameters or thresholds, no swing-point definition, no test results. No ETF-specific content; applicability to intraday ETFs is the note-taker's mapping. Lesson 30 likely a repeat.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Top-down analysis",
+   "timeframe": "weekly, daily, 4-hour (source); mapped to daily/60-min direction + 5-15 min entries",
+   "context": "Analyze same instrument from higher to lower timeframe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Top-down analysis: weekly first, then daily, then 4-hour on the same instrument.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Four moving average trend filter",
+   "timeframe": "all charts",
+   "context": "Trend read from price above/below 4 MAs (fast green, red, black, slow purple) and their order/slope; lengths not given",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trend read from price above/below the MAs and their order/slope.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fibonacci pullback zones",
+   "timeframe": "daily/4-hour in source",
+   "context": "Fib retracement of the big swing with 0.382, 0.5, 0.618, 0.786 levels to find pullback zones",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fibonacci retracement of the big swing (0.382, 0.5, 0.618, 0.786 drawn) to find pullback zones.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trend channel + Fib confluence target",
+   "timeframe": "daily/4-hour in source",
+   "context": "Rising trendline from swing lows, parallel line across highs; confluence zone where pullback meets trendline and a Fib level",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a target\n  circle where a pullback would meet the trendline and a Fib level (confluence zone).",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Market structure break (MSB) and buy zone",
+   "timeframe": "daily/4-hour in source",
+   "context": "MSB labeled where price breaks a prior swing high/low; broken level shaded as buy zone for the retest",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the broken level becomes a shaded \"buy zone\" to buy the\n  retest.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "RSI and Stoch RSI timing",
+   "timeframe": "4-hour in source",
+   "context": "RSI with its own MA plus Stochastic RSI used for overbought/oversold and turning points near zones",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "used for overbought/oversold and turning points near the zones.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Break-and-retest after MSB up",
+   "timeframe": "daily/4-hour in source; noted codable on 5-15 min",
+   "context": "After an upside market structure break",
+   "entry": "Buy first pullback into the broken level (demand zone), ideally aligning with Fib level, trendline or MA",
+   "stop": "Below the zone",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Break-and-retest: after an MSB up, buy the first pullback into the broken level (demand zone),\n  ideally where it lines up with a Fib level, trendline or MA; stop below the zone.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Pullback-to-confluence in uptrend",
+   "timeframe": "daily/4-hour in source; noted codable on 5-15 min",
+   "context": "Uptrend: price above stacked MAs",
+   "entry": "Long on pullback to 0.5-0.618 Fib area plus trendline with Stoch RSI oversold",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "in an up-trend (price above stacked MAs), wait for a pullback\n  to the 0.5–0.618 area plus trendline, with Stoch RSI oversold, then enter long.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Swing timeframe conflicts with flat-by-close",
+   "timeframe": "daily/4-hour",
+   "context": "Examples are swings held days to weeks; must be rescaled to intraday bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding 4-hour setups overnight",
+   "quote": "holding the 4-hour setups overnight would break flat-by-close.",
+   "id": "courses-arcisfx-blueprint-lessons-02-advanced-technical-analysis-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

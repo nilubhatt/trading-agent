@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+ "hash": "663b4a7f3317282f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:49:33+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Nothing tested; all percentages are report claims (75% range after climactic day, ~80% failed breakouts) on small samples. Many terms (R20, strong run, good signal bar, CBB, SBO, X10/X12/X60, B/F/C codes) defined only in rules.md, not here. Stops and targets missing for D4, D6–D10. Measurements DM1–DM13 are proposals, no results. Source examples are E-mini based; no ETF-specific findings.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "All candidate rules untested",
+   "timeframe": "5-minute",
+   "context": "Rules drawn from 30 daily reports (Nov 2 to Dec 15, 2026) by Brad Wolff in Al Brooks's method",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treat none of these as validated",
+   "quote": "every rule here is untested. Nothing has been run on price data.",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shared conventions",
+   "timeframe": "5-minute",
+   "context": "Bars 1–78, 20-bar EMA, R20 as defined in rules.md section 1; bull side shown, mirror for bear unless stated",
+   "entry": "Stop entry 1 tick beyond the signal bar",
+   "stop": "",
+   "exit": "2R target; flat at 15:55",
+   "avoid": "",
+   "quote": "stop entries 1 tick beyond the signal bar, 2R target, flat 15:55, $100 risk",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "D1 Range-day switch after a climactic prior day (filter)",
+   "timeframe": "5-minute, daily",
+   "context": "Prior day climactic: close in outer 15% of its range and range ≥ 1.5 × 20-day median range, or ≥ 1 climax breakout bar in its last 24 bars. Report claims ~75% chance of a ≥2-hour range starting before end of hour 2",
+   "entry": "Bars 1–24 today: allow range fades (B13, B40) only",
+   "stop": "",
+   "exit": "Cap all targets at 1R or the range midpoint; filter switches off at the first strong run closing beyond the range so far by ≥ 1.0 × R20",
+   "avoid": "Block with-trend stop-entry breakouts (B12, B20, B41) in bars 1–24",
+   "quote": "block with-trend stop-entry breakouts (B12, B20, B41) and cap all targets at 1R or the range midpoint",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D2 Failed rally into the EMA on a gap-down open (short)",
+   "timeframe": "5-minute",
+   "context": "Gap down: open below prior close and below the EMA",
+   "entry": "In bars 2–12 price rallies to within 0.25 × R20 of the EMA without a close above it; then a good bear signal bar, sell stop 1 tick below it",
+   "stop": "1 tick above the rally high",
+   "exit": "Day's low so far; variant 2R",
+   "avoid": "More than one per day per ETF; counter-example Nov 12 stalled at the EMA then made a second leg up",
+   "quote": "Stop: 1 tick above the rally high (X10). Target: the day's low so far; variant 2R (O).",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D3 Gap-up sell-off to the EMA, opening reversal up (long)",
+   "timeframe": "5-minute, daily ATR",
+   "context": "Gap up with open ≥ 0.5 × daily ATR(20) above prior close",
+   "entry": "Bars 1–6 sell off to within 0.25 × R20 of the EMA or prior close (whichever higher); good bull signal bar there, buy stop",
+   "stop": "Below the sell-off low",
+   "exit": "The day's open; variant 2R",
+   "avoid": "Skip if ≥ 3 of bars 1–3 are good bear bars closing in their bottom third (bear trend from the open shape, Nov 13)",
+   "quote": "Skip if ≥ 3 of bars 1–3 are good bear bars closing in their bottom third",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D4 Strong breakout, buy first pullback for second leg",
+   "timeframe": "5-minute",
+   "context": "After a strong breakout; most repeated expectation in reports (failures Nov 10, 18, 20)",
+   "entry": "Buy the first pullback (same as B8)",
+   "stop": "",
+   "exit": "Measured move where leg 1 = leg 2 (X60)",
+   "avoid": "",
+   "quote": "with target X60 (leg 1 = leg 2)",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D5 Buy closes of bars 2–3 of a strong open",
+   "timeframe": "5-minute",
+   "context": "Strong open (B20b variant)",
+   "entry": "Buy the bar 2 and bar 3 closes",
+   "stop": "Below bar 1",
+   "exit": "Measured move from bar 1 low to bar 3 close (reached at bar 33 on Nov 9)",
+   "avoid": "Gap-down opens: bar 2 close buy was big risk and day reversed down (Dec 10)",
+   "quote": "buy the bar 2 and bar 3 closes, stop below bar 1, target the measured move from the bar 1 low to the bar 3 close, reached at bar 33",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Buying the bar 2 close on gap-down open",
+   "timeframe": "5-minute",
+   "context": "Gap-down open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the bar 2 close",
+   "quote": "buyers of the bar 2 close on a gap-down open took big risk and the day reversed down",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D6 Climax far from EMA, counter-trend to EMA",
+   "timeframe": "5-minute",
+   "context": "Climactic run far from the EMA (same as B52)",
+   "entry": "Counter-trend only after a trend-line break and sideways bars",
+   "stop": "",
+   "exit": "Target the EMA",
+   "avoid": "No counter-trade while the run is a tight channel",
+   "quote": "no counter-trade while the run is a tight channel; wait for a trend-line break and sideways bars first",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D7 Fade back to the open on intraday range days",
+   "timeframe": "5-minute",
+   "context": "Intraday range read by bar 36: day range ≤ 2.0 × mean range of bars 1–12 over last 20 days and ≥ 50% of bars 13–36 overlap prior bar by ≥ 50%",
+   "entry": "Fade toward the open (same as B31)",
+   "stop": "",
+   "exit": "The open (magnet)",
+   "avoid": "",
+   "quote": "by bar 36 the day's range ≤ 2.0 × the mean range of bars 1–12 of the last 20 days and ≥ 50% of bars 13–36 overlap the prior bar by ≥ 50%",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D8 Sell above yesterday's high, first entry",
+   "timeframe": "5-minute",
+   "context": "Up day testing yesterday's high as resistance, bars 1–24; mirror: buy below yesterday's low after strong bear day",
+   "entry": "First good bear signal bar after the first close back below yesterday's high",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "D8 is the first good bear signal bar after the first close back below yesterday's high, bars 1–24 (O)",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D9 Breakout from a sideways open with follow-through",
+   "timeframe": "5-minute",
+   "context": "Sideways first 11–35 bars or triangle = breakout mode (same as B11/B12b)",
+   "entry": "Trade the breakout only with follow-through",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakouts without follow-through (Nov 6, Nov 30 failed)",
+   "quote": "sideways first 11–35 bars or a triangle = breakout mode; trade the breakout only with follow-through",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "D10 Wedge bottom at the EMA",
+   "timeframe": "5-minute",
+   "context": "Range day; wedge bottom (B1)",
+   "entry": "Only when the third push is within 0.25 × R20 of the EMA",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "B1 only when the third push is within 0.25 × R20 (O) of the EMA",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "D11 Thanksgiving-week filter",
+   "timeframe": "5-minute",
+   "context": "Thanksgiving week: lower volume, more sideways trading; FOMC handled by F85",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Apply D1 range-day settings all day",
+   "quote": "on the trading days of Thanksgiving week (O), apply D1's range-day settings all day",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "D12 No adding on strong bar at poor location",
+   "timeframe": "5-minute",
+   "context": "Late big bar at poor location (same as F40/F11)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No stop entry beyond a late big bar; buyers of bars 4–6 trapped Dec 1",
+   "quote": "a strong bar at a poor location is no reason to add",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failed range breakouts ~80% (staff claim, unmeasured)",
+   "timeframe": "5-minute",
+   "context": "Range breakout attempts closing back inside within 5 bars (DM8)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"approximately 80%\" (staff comment)",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day-type mix in reports",
+   "timeframe": "daily",
+   "context": "29 labelled days; 3 of 29 trend from the open (~10%) vs rules.md ~20%; small sample",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "14 range, 11 trend, 4 other of 29 labelled days",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big early sell-off unlikely to close on low (claim)",
+   "timeframe": "5-minute",
+   "context": "Days with ≥ 3 × R20 sell-off in bars 1–40 (DM6, to be measured)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"unlikely to close on its low\"",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Source hierarchy",
+   "timeframe": "",
+   "context": "Reports by Brad Wolff vs rules.md from Al Brooks's videos",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Where they differ, rules.md's Brooks quotes outrank this page.",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reports lean to waiting for pullback over buying closes",
+   "timeframe": "5-minute",
+   "context": "Unresolved conflict 8 in rules.md; Nov 9 did buy closes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"higher probability to wait for a pullback before buying\" (Nov 11)",
+   "id": "courses-brooks-trading-course-site-daily-reports-candidate-rules-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

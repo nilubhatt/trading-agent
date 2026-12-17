@@ -1,0 +1,426 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+ "hash": "5178d3ad7291eefd",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:50:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary of E-mini reports by Brad Wolff; no win rates, stop or target sizes, position sizing, or text outcomes. Entries/stops for setups are not specified. Section 8 is the page authors' interpretation; whole-dollar ETF levels as round-number analogue untested. Bar mapping: E-mini bar n = ETF bar n by clock, bars 79-81 absent.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Range after climactic prior day (75%)",
+   "timeframe": "5-minute, intraday",
+   "context": "Prior day climactic",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after a climactic prior day, a trading range lasting at least 2 hours that starts before the end of the second hour",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most range breakout attempts fail (~80%, staff comment)",
+   "timeframe": "intraday",
+   "context": "Trading range breakout attempts; figure from staff reply 'Jed' in comments, not article",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "share of trading-range breakout attempts that fail (staff reply \"Jed\" in the comments, not the article)",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reports give conditions, not probabilities",
+   "timeframe": "",
+   "context": "Almost no numeric odds in 30 reports",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Treat the reports as a source of **conditions and expectations**, not of probabilities.",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-down rally to moving average fails (bear flag)",
+   "timeframe": "5-minute, first ~3-9 bars",
+   "context": "Gap-down open; first bars rally into the moving average and stall/fail",
+   "entry": "Short when rally into the MA fails (not specified exactly)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Gap-down opens that rallied into the moving average and failed were read as bear\n  flags (Nov 10 bars 6–7; Nov 12 bar 5 stalled there; Nov 24 rally to bar 7 at the average).",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Big gap up sells to MA then opening reversal up",
+   "timeframe": "5-minute, bars 1-3",
+   "context": "Big gap up that sells straight down to the moving average (test of support)",
+   "entry": "Buy the opening reversal up at the MA (not specified exactly)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "A big gap\n  up that sold straight down to the moving average was read as a test of support, followed by an opening\n  reversal up (Nov 23 bars 1–3).",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Opening move usually reverses or stalls",
+   "timeframe": "5-minute, first 3-7 bars",
+   "context": "First 3-7 bars move one way then opening reversal; gap-down days often rally early",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Many reports describe the first 3–7 bars going one\n  way and then an \"opening reversal\"",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bar 1 as a signal",
+   "timeframe": "5-minute, bar 1",
+   "context": "Bull bar 1 after gap down = unlikely low of day; weak bar 1 sell bar = bad sell; doji bar 1 = sideways start",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Weak bar 1 sell signals",
+   "quote": "A bull bar 1 after a gap down was called an unlikely low of the day (Dec 4); a\n  weak bar 1 sell bar was called a \"bad sell signal\" (Nov 18); a doji bar 1 pointed to a sideways start",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong first bars set Always In direction",
+   "timeframe": "5-minute, opening bars",
+   "context": "Three strong trend bars from open; preceded trend-from-the-open days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Three strong bear bars from the open made the market Always In\n  Short by the bar 2 close (Nov 13)",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sideways opens are breakout mode",
+   "timeframe": "5-minute, first 11-35 bars",
+   "context": "Tight range or triangle over first 11-35 bars",
+   "entry": "On breakout with follow-through",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakouts without follow-through",
+   "quote": "A tight range or triangle over the first 11–35 bars was treated as\n  breakout mode; the breakout then needed follow-through",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Yesterday's levels: fade extremes, close as magnet",
+   "timeframe": "intraday",
+   "context": "After up days sellers above yesterday's high; after strong bear day buyers below yesterday's low; yesterday's close draws price",
+   "entry": "",
+   "stop": "",
+   "exit": "Yesterday's close as target",
+   "avoid": "",
+   "quote": "After up days the report favoured sellers above yesterday's high (Dec 1,\n  Dec 2); after a strong bear day and a Low 1 short it favoured buyers below yesterday's low (Nov 3).",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Default day type is trading range",
+   "timeframe": "daily",
+   "context": "14 of 29 days labeled Trading Range, 11 trend, 4 reversal/other; 7 days expected range but ended trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "14 of 29 days carry \"Trading Range\" in the label, 11 a trend label, 4 a\n  reversal or other label.",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "After intraday climax expect sideways, no close on extreme",
+   "timeframe": "intraday",
+   "context": "Climactic intraday sell-off or buy climax",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a climactic\n  intraday sell-off or buy climax it expects sideways trading, a bounce, and that the day will not close\n  on its extreme",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trend days are usually trending trading ranges; gaps close",
+   "timeframe": "intraday",
+   "context": "If a trend develops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On trending trading range days \"gaps often close\" (Dec 11, Dec 15).",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second leg after strong breakout",
+   "timeframe": "5-minute",
+   "context": "Strong breakout or strong reversal with follow-through",
+   "entry": "Trade in breakout direction for second leg (details not given)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Failed on Nov 10, 18, 20; bulls trapped Nov 10",
+   "quote": "After a strong breakout, or a strong reversal with follow-through, the\n  odds favour a second leg the same way",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Three consecutive trend bars closing on extremes",
+   "timeframe": "5-minute",
+   "context": "Three trend bars in a row closing on extremes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Three consecutive trend bars closing on their extremes** raise the odds of more in that direction",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax far from MA → test of MA",
+   "timeframe": "5-minute",
+   "context": "Climactic run far from moving average",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Pullback target: the moving average",
+   "avoid": "In a tight channel the other side only gets sideways",
+   "quote": "After a climactic run far from the\n  average, expect a pullback to it",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight channels: trade with trend only",
+   "timeframe": "5-minute",
+   "context": "Tight bull channel; reversal needs trend-line break and sideways trading",
+   "entry": "Buy or buy pullbacks only",
+   "stop": "",
+   "exit": "",
+   "avoid": "Picking a bottom/top; minimum for reversal is trend-line break plus double bottom",
+   "quote": "In a tight bull channel, look only to buy or to buy pullbacks; tight channels look\n  overbought but can last",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Traps in tight channels",
+   "timeframe": "5-minute",
+   "context": "Buying a breakout or its close in a tight bear channel traps bulls",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying breakouts in tight bear channels; adding on a strong bar at poor location",
+   "quote": "bulls who bought a\n  breakout or its close in a tight bear channel were trapped (Dec 10, Nov 10)",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wedges and triangles",
+   "timeframe": "5-minute",
+   "context": "Parabolic wedges at extremes → minor bounces/reversals; wedge bottoms at MA turned up; triangles = breakout mode",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Parabolic wedges at the extremes led to minor bounces or reversals",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Big outside up bar: buy lower third",
+   "timeframe": "5-minute",
+   "context": "Big outside up bar carries big risk",
+   "entry": "Buy in lower third of the bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big outside up bar has a big risk; buying in its lower third had better odds",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "First reversal after strong pressure is minor",
+   "timeframe": "5-minute",
+   "context": "After buying pressure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling the first reversal down",
+   "quote": "After buying pressure, the first reversal down is\n  likely minor, so sellers should wait",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-21",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Profit-taking areas",
+   "timeframe": "intraday",
+   "context": "Measured moves from opening bars, MA, day's open (late in range days), yesterday's close/high/low, early swing points, midpoint of move, round numbers, climax bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Targets at these levels",
+   "avoid": "",
+   "quote": "The day's open** as a magnet late in range days",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-22",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Most swing setups don't become swings",
+   "timeframe": "intraday",
+   "context": "Traders often exit small profit/loss; if risk too big, wait for smaller risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades with risk too big for account",
+   "quote": "Most swing setups do not become swing trades; disappointed traders often exit with a small profit or a\n  small loss",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-23",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Calendar context",
+   "timeframe": "daily",
+   "context": "Holiday week lower volume, more sideways; Friday weekly levels matter; FOMC noted separately",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Holiday week: lower volume, more sideways (Nov 24). Friday: weekly\n  levels matter into the close (Nov 6).",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-24",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ours: range filter needs trend escape",
+   "timeframe": "5-minute",
+   "context": "Page authors' interpretation, not from site",
+   "entry": "Fade edges with 1R or middle targets",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend entries once day keeps making new extremes with strong closes",
+   "quote": "if the day keeps making new extremes with strong closes,\n   switch off counter-trend entries",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-25",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ours: weight of evidence low",
+   "timeframe": "",
+   "context": "Six weeks, one instrument, falling market, analyst-written, outcomes unseen",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Use these pages to choose what to test, never as evidence that it works.",
+   "id": "courses-brooks-trading-course-site-daily-reports-patterns-26",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

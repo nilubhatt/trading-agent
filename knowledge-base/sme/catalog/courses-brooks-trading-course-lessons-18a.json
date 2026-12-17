@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+ "hash": "aff523d98f58193a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:43:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; no stops, profit targets, or tested results given. Range fades and classifiers are explicitly untested candidates. 'Very tight range' and 'strong breakout' not quantified. Volume mentioned only as illustration with warning not to use it. No instrument-specific content.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Pullback vs range is a belief",
+   "timeframe": "5-min",
+   "context": "Any pause in a trend",
+   "entry": "While traders expect resumption, call it a pullback and trade only with the trend",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend entries while it is still a pullback",
+   "quote": "While traders expect the trend to resume, call it a pullback and trade only with the trend. Once resumption vs reversal is unclear, call it a range",
+   "id": "courses-brooks-trading-course-lessons-18a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pullback length vs resumption odds",
+   "timeframe": "5-min",
+   "context": "Pullback after a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At 20-30 bars it is about 51-52% resumption",
+   "id": "courses-brooks-trading-course-lessons-18a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "15-20 bar pullback still slightly favors trend",
+   "timeframe": "5-min",
+   "context": "Pullback 15-20 bars without major reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At 15-20 bars without a major reversal, the trend is still slightly favored",
+   "id": "courses-brooks-trading-course-lessons-18a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Past 20 bars call it a range; 20-60 bars balanced",
+   "timeframe": "5-min",
+   "context": "Pause longer than 20 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At 20-60 bars it is balanced, because the old trend is too far left to matter",
+   "id": "courses-brooks-trading-course-lessons-18a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "10-bar pause after strong breakout is a pullback",
+   "timeframe": "5-min",
+   "context": "Strong breakout followed by pause",
+   "entry": "With-trend only",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 10-bar pause after a strong breakout is still a pullback",
+   "id": "courses-brooks-trading-course-lessons-18a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum range: three legs, ~20 bars, below major higher low",
+   "timeframe": "5-min",
+   "context": "Bull trend turning to range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reclassifying on a break of a minor higher low (only a deeper pullback)",
+   "quote": "Minimum range: three legs in about 20 bars.** The third leg must fall below a major higher low",
+   "id": "courses-brooks-trading-course-lessons-18a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Major higher low definition",
+   "timeframe": "5-min",
+   "context": "Bull trend structure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A major higher low is one followed by a strong breakout to a new high",
+   "id": "courses-brooks-trading-course-lessons-18a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confusion and disappointment mean range",
+   "timeframe": "5-min",
+   "context": "Equally good buy and sell setups; strong bars get bad follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If you feel either, assume a range",
+   "id": "courses-brooks-trading-course-lessons-18a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Setups squeeze toward 50% in ranges",
+   "timeframe": "5-min",
+   "context": "Inside trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weak-looking 40% setups and strong-looking 60% setups both behave closer to 50%",
+   "id": "courses-brooks-trading-course-lessons-18a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "80% of range breakout attempts fail",
+   "timeframe": "5-min",
+   "context": "Breakout attempts from a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting breakouts however strong; second legs often trap; gaps soon close; pullbacks go past breakout points",
+   "quote": "80% of breakout attempts fail, however strong",
+   "id": "courses-brooks-trading-course-lessons-18a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Only 5-10% of bars in strong breakouts",
+   "timeframe": "5-min",
+   "context": "General market structure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only 5-10% of bars are in strong breakouts; about 90% are in channels or ranges",
+   "id": "courses-brooks-trading-course-lessons-18a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range trading: buy low, sell high, scalp",
+   "timeframe": "5-min",
+   "context": "Established trading range; weak signal bars and deep pullbacks are normal; much time in middle third",
+   "entry": "Buy near range low, sell near range high",
+   "stop": "Not specified",
+   "exit": "Scalp",
+   "avoid": "Very tight ranges",
+   "quote": "Avoid very tight ranges",
+   "id": "courses-brooks-trading-course-lessons-18a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade one chart",
+   "timeframe": "5-min vs 60-min",
+   "context": "5-min range may be a 60-min pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Letting a 60-min filter block profitable 5-min range swings",
+   "quote": "Brooks still says to trade the one chart in front of you; 5-minute swings against a 60-minute flag can pay",
+   "id": "courses-brooks-trading-course-lessons-18a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range fade candidates (untested)",
+   "timeframe": "5-min",
+   "context": "Classified range",
+   "entry": "Fade breakout that closes back inside on next bar; limit at body gap edge targeting gap closure; entries beyond breakout point",
+   "stop": "Not specified",
+   "exit": "Gap closure for gap variant",
+   "avoid": "",
+   "quote": "A breakout that closes back inside on the next bar.",
+   "id": "courses-brooks-trading-course-lessons-18a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Regime switch candidates (untested)",
+   "timeframe": "5-min",
+   "context": "Detecting range legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A leg retraced by two-thirds within 10 bars counts as a range for the next 20 bars.",
+   "id": "courses-brooks-trading-course-lessons-18a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/best-price-action-trader-in-the-world.md",
+ "hash": "561cbd10aa77feba",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:10:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a video-only podcast page with no transcript or answers; it lists only topics (becoming a full-time trader, market personality, overactivity, letting systems work instead of micromanaging, scalping vs swing, learning price action, mentors, a day in his life). No setups, rules, numbers, or test results are stated, so nothing tradable can be cataloged. The video content itself would need to be transcribed to extract anything.",
+ "items": []
+}

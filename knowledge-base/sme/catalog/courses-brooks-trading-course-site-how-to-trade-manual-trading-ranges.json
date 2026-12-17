@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+ "hash": "ddf3b36b7108a8c0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:03:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Brooks gives no stop placement or numeric targets; all stops/targets/sizes in HM4-HM7 are the notes' own (O) and untested. 'Scalp' size and 'good' signal/trend bar not defined. Chart images not seen; no bar numbers. 80% failure figure is Brooks's claim, not tested on these ETFs (#10 pending). Costs (#7) may defeat 1R targets.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trading range as area of confusion",
+   "timeframe": "any",
+   "context": "Range: market probes up and down for a fair price; most rallies/sell-offs fail until a breakout succeeds",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most rallies and sell-offs inside it fail. Eventually a breakout succeeds and a new\n  range forms.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pullback beyond 20 bars loses trend influence",
+   "timeframe": "bars (5m)",
+   "context": "Pullback > 20 bars: reversal and resumption equally likely; basis for P4 phase",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Once a pullback grows beyond 20 bars, it loses most or all of the prior trend's influence; the\n  chance of reversal then equals the chance of resumption.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "BLSHS in ranges, avoid middle third",
+   "timeframe": "5m",
+   "context": "In a trading range (P4)",
+   "entry": "Buy low, sell high, scalp; no buys above lower third, no sells below upper third (F80)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Middle third of the range",
+   "quote": "In a range, trade only BLSHS: buy low, sell high, scalp.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of range breakout attempts fail",
+   "timeframe": "any",
+   "context": "Strong legs inside range act like vacuum to edge then lack follow-through (Brooks claim; to verify via measurement #10)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high / selling low on strong legs in range",
+   "quote": "80% of breakout attempts up and down fail.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM4 Sell strong bull close at range top (untested)",
+   "timeframe": "5m",
+   "context": "P4, broad range (Hr >= 3x R20); gated by #10 per ETF",
+   "entry": "Good bull trend bar, range >= 1.0x R20, closes in top third or <= 0.5x R20 above range high: sell at close; mirror at bottom",
+   "stop": "1 tick above max(bar high, range high) + 0.25x R20",
+   "exit": "Range midpoint; variants 1R, 2R",
+   "avoid": "More than 2 per day per ETF; vulnerable to surprise bar against (X30)",
+   "quote": "Stop: 1 tick above max(bar high, range high) + 0.25 x R20 (O).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM5 Limit fade above prior swing high (untested)",
+   "timeframe": "5m",
+   "context": "P4, broad range, price in top third; gated by #10 and #7",
+   "entry": "Sell limit 1 tick above most recent confirmed k=2 swing high in range, live 6 bars; HM5b adds second unit 0.5x R20 higher, total risk <= $100; mirror at swing low",
+   "stop": "Range high + 0.5x R20",
+   "exit": "Range midpoint; variant 1R",
+   "avoid": "",
+   "quote": "sell limit 1 tick above the most recent confirmed k = 2 swing high inside the range, live 6 bars (O).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM6 Stop-entry reversal at range edge (untested)",
+   "timeframe": "5m",
+   "context": "P4, broad range, all day",
+   "entry": "Good bear signal bar with high in top third: sell stop 1 tick below it; mirror at bottom",
+   "stop": "1 tick above signal bar",
+   "exit": "Range midpoint; variant 2R",
+   "avoid": "Skip if midpoint < 1R away",
+   "quote": "a good bear signal bar\n  whose high is in the top third → sell stop 1 tick below it; stop 1 tick above it (B defaults).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight ranges: most traders should not trade",
+   "timeframe": "5m",
+   "context": "Tight range (Hr < 3x R20 or TTR on); experienced may scalp with limits in bottom/top thirds, scaling in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Range only ~2x scalp height: wait for breakout",
+   "quote": "If the range is too tight, e.g. only about **twice the height of a scalp**, wait for the\n  breakout.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM7 Tight-range breakout either side (untested)",
+   "timeframe": "5m",
+   "context": "TTR on >= 12 bars, before 15:00; breakout mode",
+   "entry": "OCO buy/sell stops 1 tick beyond TTR high/low; HM7b only in direction of 20-bar EMA slope before TTR",
+   "stop": "1 tick beyond other side of TTR",
+   "exit": "2R; variant TTR height x2",
+   "avoid": "More than one per TTR; entries inside TTR (F81); after 15:00",
+   "quote": "OCO buy/sell stops 1 tick beyond the TTR high/low; stop 1 tick beyond the other side; target\n  2R (B swing)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Very tight ranges can break out hard",
+   "timeframe": "intraday",
+   "context": "ES example broke out at 1 p.m. on 77,000 contracts as trend resumption",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A tight range is a breakout-mode setup: a breakout and swing are likely either way.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-ranges-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

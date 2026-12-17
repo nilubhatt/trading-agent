@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+ "hash": "c1e16181bb846005",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:43:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of an audio Q&A; no concrete entry triggers, stop placement, or measured-move calculation details given. Probabilities (60%/40%) are Brooks's rough heuristics, not test results. QA20 is untested; short-side mirror not stated. No instrument-specific content.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Breakout phase: ~60% chance of measured move",
+   "timeframe": "5-minute (source general)",
+   "context": "Breakout phase of the market cycle",
+   "entry": "Trade in breakout direction (details not given)",
+   "stop": "Not specified",
+   "exit": "Target a measured move based on the breakout",
+   "avoid": "",
+   "quote": "in a breakout phase, about a 60% chance of a measured move based on the\n  breakout.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Channel width decides direction",
+   "timeframe": "any",
+   "context": "Tight channel up vs broad channel",
+   "entry": "Tight channel up: buys only; broad channel: both directions",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Selling in a fairly tight channel up",
+   "quote": "In a fairly tight channel up, the math favours buys only; in a broad channel, both ways.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry in channel or range (60%)",
+   "timeframe": "5-minute (per interpretation)",
+   "context": "Channel or trading range",
+   "entry": "Second-entry buy at the bottom or second-entry sell at the top",
+   "stop": "Not specified (risk measured as actual risk)",
+   "exit": "Target 1 × risk (high-probability case)",
+   "avoid": "Unclear/confused context",
+   "quote": "In a\n  channel or range, second entries make 60% setups easy to find (second-entry buy at the bottom or sell\n  at the top).",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Unclear context: assume 40%, aim 2R",
+   "timeframe": "any",
+   "context": "Market unclear or trader nervous",
+   "entry": "",
+   "stop": "Wider stops and scaling in raise probability but also raise risk",
+   "exit": "Target at least 2 × actual risk",
+   "avoid": "",
+   "quote": "When unclear, assume 40% and aim for 2 × risk, or raise probability with wider stops and\n  scaling in (which raises risk).",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Target sizing by probability",
+   "timeframe": "any",
+   "context": "High probability vs unclear",
+   "entry": "",
+   "stop": "",
+   "exit": "High probability: reward = risk (actual risk as minimum); otherwise at least 2 × actual risk",
+   "avoid": "",
+   "quote": "when probability is high, reward = risk (initial or actual, actual as the minimum); when\n  unclear or nervous, assume low probability; any trade should aim for at least 2 × actual risk.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Think in 60% or 40%, not 80–90%",
+   "timeframe": "any",
+   "context": "Probability estimation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming 80–90% probabilities",
+   "quote": "He thinks in 60% (strong breakout) or 40% (confused) terms, not 80–90%.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit at market when target touched but not filled",
+   "timeframe": "any",
+   "context": "Price reaches 1 tick short of profit-taking limit",
+   "entry": "",
+   "stop": "Holding risks 7–8 ticks to stop",
+   "exit": "Exit at market rather than wait for the last tick unless 90% sure",
+   "avoid": "Holding for one tick while risking the full stop",
+   "quote": "holding for that tick while\n  risking 7–8 ticks to the stop is \"insanity\" unless you are 90% sure; otherwise exit at market.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Limits usually touched several times before filling",
+   "timeframe": "any",
+   "context": "Limit order fills",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most\n  limits get touched several times before filling.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA20 candidate: near-target market exit (untested)",
+   "timeframe": "5-minute",
+   "context": "Long trade whose bar high = target or target − $0.01 without fill under fill rule",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at market at that bar's close (variant: next bar's open); compare vs holding",
+   "avoid": "",
+   "quote": "If a bar trades to within 1 cent of the target without\n  filling under our fill rule (high = target or target − $0.01 for a long), exit at market at that bar's\n  close (variant: next bar's open).",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-probabilities-book-recommendatio-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

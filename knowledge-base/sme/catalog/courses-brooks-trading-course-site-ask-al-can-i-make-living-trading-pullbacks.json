@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+ "hash": "8b16c19f6e2eb5e0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:21:54+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a summary of a Q&A referencing a chart not shown. No specifics on how to define a channel, a 'good' signal bar, what counts as 'too far' a stop or 'too big' a bar, how to recognise a trading range day or an expected big breakout, scale-in sizing or stop width for range fading. QB11 and the MTR swing rule are the note-writer's interpretations, untested, with no reported results. B5, B8, B30, B50, X41, X55 are referenced but not defined here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Living from high-probability pullbacks is possible but hard",
+   "timeframe": "intraday",
+   "context": "Trading only high-probability pullbacks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Absolutely, but a lot of them are hard.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakouts favoured; breakout pullbacks can lead into hard channels",
+   "timeframe": "intraday",
+   "context": "Pullbacks after breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Be aware the pullback can turn into a channel where trades get hard",
+   "quote": "Breakouts are his favourite setup; pullbacks from breakouts work too but can leave you in a channel where trades get hard.",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip entries when the stop is too far / signal bar too big",
+   "timeframe": "intraday",
+   "context": "Selling below a pair of bars after a big bull bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip if the stop would be too far and the bull bar too big (in his example the trade still worked)",
+   "quote": "He skipped selling below a pair of bars because the stop would have been too far and the bull bar too big (it still worked).",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Two-legged pullback to the moving average (QB11, untested)",
+   "timeframe": "5-minute",
+   "context": "Trend: >= 75% of the last 20 closes on one side of the 20 EMA; pullback of two legs reaching within 0.25 x R20 of the EMA",
+   "entry": "Stop order 1 tick beyond the next good with-trend signal bar (high 2 / low 2)",
+   "stop": "1 tick beyond the pullback extreme",
+   "exit": "Target 2R; variant: the prior trend extreme",
+   "avoid": "",
+   "quote": "QB11 (untested): two-legged pullback to the EMA: in a trend (>= 75% of the last 20 closes on one side of the 20 EMA), after a pullback of two legs (two swing pushes against the trend) that reaches within 0.25 x R20 of the EMA",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Major trend reversal outcome split ~60/40",
+   "timeframe": "intraday",
+   "context": "Major trend reversals",
+   "entry": "",
+   "stop": "",
+   "exit": "Trade only as swings",
+   "avoid": "Do not trade as scalps",
+   "quote": "Major trend reversals are worth it only as swings: about 60% of the time you won't make money (small wins and losses), about 40% you catch a real swing.",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MTR as a swing only (untested)",
+   "timeframe": "intraday",
+   "context": "Major trend reversal entries (B5)",
+   "entry": "Same as B5",
+   "stop": "",
+   "exit": "X55/X41-type trailing exits, not a 1R target",
+   "avoid": "1R target on B5 conflicts with this",
+   "quote": "MTR as a swing only: same as B5 with X55/X41-type trailing exits; note conflict with any 1R target on B5. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fading trading ranges",
+   "timeframe": "intraday",
+   "context": "Trading range day",
+   "entry": "Sell every rise, buy every drop, scaling in",
+   "stop": "Wide stops",
+   "exit": "",
+   "avoid": "Hardest for most traders",
+   "quote": "Trading ranges are the hardest for most traders, but you can make a living fading them: sell every rise, buy every drop, scale in, wide stops.",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Don't fade when a big breakout is expected",
+   "timeframe": "intraday",
+   "context": "Day where a big breakout is expected",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading bars; he refused and accepted missing points",
+   "quote": "On a day he expected a big breakout he refused to fade bars and missed points.",
+   "id": "courses-brooks-trading-course-site-ask-al-can-i-make-living-trading-pullbacks-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+ "hash": "d384e5b913805ca3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:29:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is in ES points with a chart not shown; no defined entry patterns for the 2-point scalps beyond general descriptions. Probabilities are Brooks's estimates, not test results. All candidate rules (X55, X10/X70, F41/F55, QB27) are marked untested; conflict with X86 per-bar trail unresolved. Point-to-SPY conversion is KB interpretation and dated (ES ~2,000). No guidance for specific ETFs, spread/fee effects, or limit-entry scalp mechanics.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "1-point scalps with 1-point stops lose over time",
+   "timeframe": "intraday (5-min implied)",
+   "context": "Stop-entry scalps risking 1 point to make 1 point (ES points)",
+   "entry": "",
+   "stop": "1-point stop gets hit because price often pulls back 4-6 ticks after a stop entry without reaching the signal bar's low",
+   "exit": "",
+   "avoid": "Risk:reward 1:1 with tight 1-point stop; it needs about 60% winners and most setups are 40-60%",
+   "quote": "Risking 1 point to make 1 you need about 60% winners, which is hard because after a stop entry price often pulls back 4-6 ticks without reaching the signal bar's low, so a 1-point stop is hit on trades that would have worked.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most setups are 40-60% probability",
+   "timeframe": "intraday",
+   "context": "Probability of typical setups",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most setups are 40-60% probability; picking only the 60% ones leaves little margin.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "2-point scalp with 2-point stop and scale-out",
+   "timeframe": "intraday (ES points; source notes 2 pts ≈ 0.10% of price, $0.20 SPY)",
+   "context": "Average-sized bars; trades expected to reach 2 points, some 4 points (4-point trades usually reversals needing an extreme)",
+   "entry": "Trades expected to reach at least 2 points",
+   "stop": "2 points",
+   "exit": "Half at 2 and half at 4, or a quarter at 1, half at 2, last quarter at 4",
+   "avoid": "",
+   "quote": "Scale-out: half at 2 and half at 4, or a quarter at 1, half at 2, last quarter at 4. Four-point trades are usually reversals (need an extreme).",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Buying close of strong spike ~60% to make risk",
+   "timeframe": "intraday",
+   "context": "Strong spike",
+   "entry": "Buy the close of a strong spike",
+   "stop": "Risk ~5 points",
+   "exit": "Target equal to risk",
+   "avoid": "",
+   "quote": "Buying the close of a strong spike had about a 60% chance of making as much as the risk (~5 points).",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Average day trade counts",
+   "timeframe": "intraday",
+   "context": "Typical day per Brooks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Average day: at least five decent 2-point trades, usually a couple of 4-point trades, at least ~10 stop-entry and ~15 limit-entry scalps.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "In strong trend, counter-trend short only below very strong bear bar",
+   "timeframe": "intraday",
+   "context": "Strong (bull) trend",
+   "entry": "Short only on a stop below a very strong bear bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting weak bear bars in a strong trend",
+   "quote": "In a strong trend he shorts only below a very strong bear bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Take nearly all swing trades; reversals lower probability",
+   "timeframe": "intraday",
+   "context": "Swing trades 40-50% probability; reversals pay most but ~30% probability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Cherry-picking swing setups; 1-point scalps needing 70-80% estimates",
+   "quote": "Most swing trades are 40-50% probability, so you must take nearly all of them rather than cherry-pick. 1-point scalps need a 70-80% estimate that is very hard to judge.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop beyond leg or big breakout bar, not latest bar",
+   "timeframe": "intraday",
+   "context": "Managing trend trades",
+   "entry": "",
+   "stop": "Beyond the whole leg or beyond a large breakout bar",
+   "exit": "",
+   "avoid": "Trailing beyond every latest bar (usually less profitable)",
+   "quote": "A stop beyond the whole leg or beyond a large breakout bar is usually more profitable than beyond the latest bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-day bear microchannel exit",
+   "timeframe": "5-min, final 30 minutes",
+   "context": "Shorting a sell-the-close bear microchannel in the final 30 minutes",
+   "entry": "",
+   "stop": "",
+   "exit": "First bar trading above the prior bar's high, especially if prior bar is a bull bar closing near its high",
+   "avoid": "",
+   "quote": "Exception: shorting a sell-the-close bear microchannel in the final 30 minutes; there exit on the first bar trading above the prior bar's high, especially if the prior bar is a bull bar closing near its high.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swings more profitable than 1:1 high-probability scalps for most",
+   "timeframe": "intraday",
+   "context": "High-probability trades appear suddenly or have far stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "High-probability trades appear too suddenly to act on, or the breakout is so big the stop is far away and traders fear it. Most successful traders look for swings.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Point conversion to SPY (KB interpretation)",
+   "timeframe": "intraday",
+   "context": "KB's own interpretation, not Brooks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In SPY terms 2 points is about $0.20 and 4 points about $0.40 at ES ~2,000 (about 0.10% and 0.20% of price).",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB27 late microchannel exit (untested candidate)",
+   "timeframe": "5-min, after bar 72",
+   "context": "Trade in direction of microchannel (>=4 bars with lower highs for shorts) after bar 72; KB candidate, untested",
+   "entry": "",
+   "stop": "",
+   "exit": "First bar trading 1 tick beyond prior bar's high (low for longs); sooner if prior bar is opposite trend bar closing near extreme",
+   "avoid": "",
+   "quote": "QB27 (untested): late microchannel exit",
+   "id": "courses-brooks-trading-course-site-ask-al-scalping-strategy-for-1-or-2-point-sca-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+ "hash": "3f08a04e436c96af",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:45+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "A2 is untested; thresholds marked (O) are the notes' own choices, not Brooks's. Chart not seen; bar-number examples are from one Emini chart. Definitions of R20, SBO, X12, good bull signal bar, B90 etc. live in rules.md, not this source. Mirror stop/target for shorts inferred by symmetry only. No test results or win rates for A2; no ETF-specific info.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "A2: skip weak first buy after strong sell-off; buy second entry or strong breakout",
+   "timeframe": "5-minute",
+   "context": "Trading range day; new low of day after strong bear leg: >=3 good bear trend bars in last 6 bars and leg >= 2 x R20. First buy signal bar S1 is weak (close not in top third, or body <40%). Untested candidate rule.",
+   "entry": "No trade on S1. Within 12 bars take first of: (a) second entry: good bull signal bar with low >= day's low - 0.25 x R20, buy stop 1 tick above it; (b) bull strong breakout starting above day's low, buy at close of its last bar.",
+   "stop": "1 tick below the day's low",
+   "exit": "Target 2R; variant for (b): X12 measured move",
+   "avoid": "Buying the weak first reversal signal bar S1 after strong opposite momentum",
+   "quote": "The first buy signal bar S1 is weak (not\n  a good bull signal bar per rules.md: close not in the top third, or body < 40%): **no trade on S1**.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "A2 mirror for sells",
+   "timeframe": "5-minute",
+   "context": "After a strong rally with weak first sell signal bar",
+   "entry": "Skip first weak sell signal; sell second entry or strong bear breakout",
+   "stop": "1 tick above the day's high (mirror)",
+   "exit": "2R (mirror)",
+   "avoid": "Weak first sell signal",
+   "quote": "Mirror for sells after a strong rally.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak signal after strong momentum: wait for second entry or strong breakout",
+   "timeframe": "5-minute",
+   "context": "Strong momentum against the intended trade; first reversal likely limited and retest of extreme likely",
+   "entry": "Second-entry buy or strong bull breakout; cautious bulls bought closes at bars 72-73",
+   "stop": "",
+   "exit": "",
+   "avoid": "First reversal from weak signal bar",
+   "quote": "When momentum against a buy is strong, wait for a second-entry buy or a strong bull breakout.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Major trend reversals work about 40%",
+   "timeframe": "5-minute",
+   "context": "MTR short example: ~2-point stop could make ~16 points; large reward offsets low win rate",
+   "entry": "",
+   "stop": "~2 points (Emini example)",
+   "exit": "~16 points (Emini example)",
+   "avoid": "",
+   "quote": "Major trend reversals work **about 40%** of the time but can still be reasonable trades",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second entry higher probability than first",
+   "timeframe": "5-minute",
+   "context": "Reversal trades",
+   "entry": "Prefer second entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A **second entry** short usually has a higher\n  probability than the first.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First attempt down after strong rally likely fails",
+   "timeframe": "5-minute",
+   "context": "After strong momentum up, at least a test of the high after first pullback likely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting first attempt down after a strong rally",
+   "quote": "After strong momentum up (to bar 18), at least a test of that high after the first pullback was\n  likely, so the first attempt down below bar 19 would likely fail.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit-taking at highest scale-in entry creates overhead supply",
+   "timeframe": "5-minute",
+   "context": "Bulls scaling in lower place limit orders at highest entry close",
+   "entry": "",
+   "stop": "Below earlier swing lows (bars 14 or 12)",
+   "exit": "Breakeven on highest entry",
+   "avoid": "",
+   "quote": "many put profit-taking limit orders at their highest entry (bar 18's close),\n  which creates overhead supply and often a retest and more range.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in increases risk",
+   "timeframe": "any",
+   "context": "Scaling in needs bigger position and wider stop; system keeps scaling in pre-budgeted only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unbudgeted scaling in",
+   "quote": "Scaling in raises the chance of profit but needs a bigger position and a wider stop, so more risk.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong momentum favors range over full reversal",
+   "timeframe": "5-minute",
+   "context": "After strong bull breakout and higher-high MTR top, staying in range more likely than full reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Because the momentum up had been strong, staying\n  inside the range that started at bar 19 was more likely than a full reversal.",
+   "id": "courses-brooks-trading-course-site-articles-trading-range-weak-signal-bar-needs--09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

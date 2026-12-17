@@ -1,0 +1,26 @@
+{
+ "source": "knowledge-base/charts/README.md",
+ "hash": "66015f854af626af",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:21:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is only a folder README. It describes the purpose of the chart notes (patterns, how to read them, how to turn them into testable rules) but contains no actual setups, entries, stops, exits, contexts, instruments, timeframes or test results. Specific chart content must come from the other files in knowledge-base/charts/.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Purpose of the charts folder",
+   "timeframe": "",
+   "context": "README describing the charts section of the knowledge base",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Notes from the chart material Nil provides: patterns, how to read them, and how each could\nbe written as a rule a strategy can test.",
+   "id": "charts-readme-01",
+   "source": "knowledge-base/charts/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+ "hash": "05af800794563f80",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:26:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is psychology, not chart setups; no entry/stop/exit rules or test results. Thresholds for 'far above recent average' bar range, 'enough trades and sessions', cooldown length, 'strong morning' and soft cap are unspecified. Video seen via transcript only; sponsor bias noted; quantum/manifestation claims excluded as unsupported. Playbooks and soft cap not yet built.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Symptoms are stress reactions, not lack of discipline",
+   "timeframe": "any",
+   "context": "Revenge trading, FOMO, over-leveraging, rule breaking seen as symptoms of a stress reaction",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Revenge trading, FOMO, over-leveraging and breaking\n   rules are symptoms.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-01",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pause before acting on uncertainty",
+   "timeframe": "any",
+   "context": "Big candle or news event triggers survival mode; fix is to pause and label the thought before acting",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Acting immediately on a volatile candle",
+   "quote": "The fix is a **pause**: notice and label\n   the thought (\"decoupling\") before acting.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-02",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Sizing up after losses / volatile candles",
+   "timeframe": "1 to 3 sessions after a loss",
+   "context": "Machine version: flag if size per trade or trades per day rise after a loss vs strategy baseline; watches review proposals and manual changes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Raising size or trade count after losing days",
+   "quote": "Flag if size per trade or trades per day rise in the 1 to 3 sessions after a loss, versus the strategy's own baseline.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-03",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report entries on abnormally wide bars separately (candidate)",
+   "timeframe": "5m",
+   "context": "Entries fired into news spikes or bars far outside normal range; untested candidate rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Count entries taken on bars whose range is far above the recent average; report them separately so the review sees whether they help or hurt. Candidate rule, to test before using.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-04",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum evidence and cooldown before strategy changes",
+   "timeframe": "nightly review",
+   "context": "Guards against recency bias after one bad day; thresholds not specified",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Changes citing only the latest day",
+   "quote": "Minimum evidence before any change goes live: enough trades and sessions since the last change, and a change may not cite only the latest day. Cooldown between changes per group.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-05",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Cumulative rule drift",
+   "timeframe": "many sessions",
+   "context": "Track drift of settings from validated baseline; flag several small changes pushing same way",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Gradually looser stops, bigger targets",
+   "quote": "flag when several small changes all push the same way (looser stops, bigger targets).",
+   "id": "research-2026-12-13-nav-trading-psychology-video-06",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-written playbooks for stress scenarios",
+   "timeframe": "intraday",
+   "context": "Guardrails act as blueprint; add playbooks for named scenarios (not yet built)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Improvising under stress",
+   "quote": "Add written playbooks the review must follow for named scenarios (gap against us, a halt day, three losses in a row) rather than improvising.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-07",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Cutting winners early",
+   "timeframe": "intraday",
+   "context": "Most common coaching problem per guest; measure post-exit favourable move ('left on the table')",
+   "entry": "",
+   "stop": "",
+   "exit": "Let trailing stop decide exit rather than early profit-taking",
+   "avoid": "Taking profit before trailing stop says so",
+   "quote": "Measure \"left on the table\": how far price went in our favour after each exit. Flags a strategy that exits early.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-08",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overtrading after a strong morning",
+   "timeframe": "intraday",
+   "context": "Flag trade count after strong morning vs normal days; optional soft cap only if testing shows it helps (not built)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Extra trades after an easy good day",
+   "quote": "Optionally a soft cap on new entries once a day's target is well exceeded, only if testing shows it helps.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-09",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Manual overrides by Nil",
+   "timeframe": "any",
+   "context": "Log every manual action with time, reason and counterfactual; report override results in evening email",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Overriding the system on a hunch",
+   "quote": "This is the most human risk in the setup.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-10",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Calming breath technique (human only)",
+   "timeframe": "any",
+   "context": "Breathe 4 in, 6 out before deciding; applies to Nil, not the agent",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "breathe out longer than you breathe in (4 in, 6 out) to calm down before deciding.",
+   "id": "research-2026-12-13-nav-trading-psychology-video-11",
+   "source": "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

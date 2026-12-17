@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+ "hash": "bc1b6a934eab42bd",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:01:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Brooks does not quantify 'confluence of support or resistance' or define 'context' measurably; HM1 level list and 0.5 x R20 threshold are the notes' own interpretation and untested. No test results reported. Chart images not seen. TTR, R20, signal bar definitions referenced in rules.md, not in this source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Setup = signal + context; no trade without both",
+   "timeframe": "5-minute (any chart)",
+   "context": "Bars to the left must support the trade, e.g. confluence of support/resistance",
+   "entry": "Only when a signal bar appears AND left-side context supports it",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signal with no supporting context",
+   "quote": "**A setup has two parts, a signal and context; without both, no trade.** Context = the bars to the left support the trade (e.g. a confluence of support or resistance).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Candle patterns inside tight trading range lose",
+   "timeframe": "5-minute",
+   "context": "Middle of a tight trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading even perfect candle patterns in the middle of a tight trading range",
+   "quote": "A perfect candle pattern in the middle of a tight trading range will consistently lose.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Named candle patterns are unreliable",
+   "timeframe": "any",
+   "context": "Professionals often fade strong candles; institutions control the market",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on named candle patterns alone",
+   "quote": "If the patterns worked as advertised,\n  institutions would stop taking the other side and they would stop working.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Work from assumptions, drop them when contradicted",
+   "timeframe": "intraday",
+   "context": "Day trading; only question is whether price goes far enough for a profitable trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding assumptions price contradicts",
+   "quote": "He works from assumptions that fit what the chart shows and\n  drops them when price contradicts them.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Why price ticks",
+   "timeframe": "tick",
+   "context": "Up tick = not enough sellers at current price to fill buys; down tick mirror",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "there are not enough sellers at the current price to fill the buy orders, so\n  price has to rise to find sellers.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks uses 5-minute chart primarily",
+   "timeframe": "5-minute",
+   "context": "Same methods on 60-min, daily, weekly, monthly",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He has watched the 5-minute chart for 99% of every day for over 30 years",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "TTR block (same as F81, untested)",
+   "timeframe": "5-minute",
+   "context": "Tight trading range active per rules.md TTR definition",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No stop or close entries while a TTR is on",
+   "quote": "**TTR block: same as F81.** No stop or close entries while a tight trading range is on.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM1 level-confluence filter (untested, interpretation not Brooks)",
+   "timeframe": "5-minute",
+   "context": "Filter on reversal setups B1, B4, B13, B21, B53, HM6; levels: 5-min 20 EMA, 60-min 20 EMA projected, prior RTH high/low/close, 09:30 open, Range(1..18) high/low from bar 19, k=2 swing high/low within last 60 bars",
+   "entry": "Keep signal only if signal bar far extreme (low for buy, high for sell) within 0.5 x R20 of at least one level; entry unchanged from host setup",
+   "stop": "Unchanged from host setup",
+   "exit": "Target unchanged from host setup",
+   "avoid": "Bare signal bar with no level nearby",
+   "quote": "Keep a signal only if the signal bar's far extreme (low for a buy, high for a sell) is within\n    0.5 x R20 (O) of at least one level",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM1b two-level confluence variant (untested)",
+   "timeframe": "5-minute",
+   "context": "Same host reversal setups as HM1",
+   "entry": "Require two different levels within 0.5 x R20 of each other and of the signal extreme",
+   "stop": "Unchanged from host setup",
+   "exit": "Unchanged from host setup",
+   "avoid": "",
+   "quote": "Variant HM1b: require two different levels within 0.5 x R20 of each other and of the signal\n    extreme (\"confluence\").",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-candlestick-charts-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

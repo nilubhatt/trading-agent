@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+ "hash": "81bfdd0e83b30d64",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:45:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown, so bar numbers are uninterpretable. No point values convert to ETFs (Emini points). No concrete stop sizes, scale-in sizing or day-type classification rule beyond examples. Probabilities (70%, 80/80) are Brooks's subjective estimates, untested. Candidate rules QB2/QB3 and the 'Ours' notes are knowledge-base interpretations (untested) referencing external IDs (B40, F51, F20, F55, X12, R20) not defined here; scale-in risk conflicts with ~$100 risk per trade but source gives no budget. Calendar spread comment is irrelevant to ETF intraday trading.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Range day: assume breakouts reverse, fade with wide stop and scale in",
+   "timeframe": "intraday (bar chart not shown)",
+   "context": "Day classified as trading range day",
+   "entry": "Buy below almost anything, sell above almost anything; scale in",
+   "stop": "Wide stop (no number given)",
+   "exit": "Return toward range top/bottom (bar 53 buy expected return to top)",
+   "avoid": "Do not call it a trend day just from a 10-point rally or a 4-5 bar plunge",
+   "quote": "On a trading range day he assumes breakouts will reverse, so you can buy below almost anything (and sell above almost anything) with a wide stop and scale in.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks probability estimate for range-day reversal back to top",
+   "timeframe": "intraday",
+   "context": "Bull reversal bar on a trading range day",
+   "entry": "Bought bar 53 bull reversal",
+   "stop": "",
+   "exit": "Expected return to top of range",
+   "avoid": "",
+   "quote": "He bought the bar 53 bull reversal expecting a return to the top, \"Probably 70 percent chance\".",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big bounces in a sell-off suggest trading range day",
+   "timeframe": "intraday",
+   "context": "Day classification",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big bounces during a sell-off point to a trading range day.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80/80 priors by day type",
+   "timeframe": "intraday",
+   "context": "Trend day: 80% of reversals fail; range day: 80% of breakouts fail (Brooks estimates, not tested here)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "on a trend day \"80 percent of reversals will fail\"; on a trading range day \"80 percent of breakouts will fail\"",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measured-move target fades depend on context",
+   "timeframe": "intraday",
+   "context": "MM targets are support/resistance like prior highs/lows and lines; fade with supportive context, more readily in ranges and after climaxes",
+   "entry": "Limit fade at MM target when context supports",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a limit at an MM target in a strong bear trend",
+   "quote": "Fading them is fine with supportive context but buying a limit at an MM target in a strong bear trend is a mistake.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-day limit-order scalping",
+   "timeframe": "intraday",
+   "context": "Trading range day; repeated failed breakouts confirm the range",
+   "entry": "Limit orders, prefers selling above bars and scaling in higher",
+   "stop": "",
+   "exit": "Take 1-2 points",
+   "avoid": "Holding for 10-20 point swing unless day clearly changes",
+   "quote": "On a trading range day he scalps with limit orders: about 40 or more 1-point scalps were available that day; he takes many, some 2-point, with a high win rate.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Switch from scalping to swinging only on clear day change",
+   "timeframe": "intraday",
+   "context": "Range day keeps pretending to become a trend day",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing only after e.g. a big bull bar closing on its high; otherwise take 1-2 points",
+   "avoid": "Hoping for 10-20 point moves on range day",
+   "quote": "He would only switch to swinging if the day clearly changed, e.g. a big bull bar closing on its high. Otherwise take 1-2 points",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No stop entries inside tight range within range day",
+   "timeframe": "intraday",
+   "context": "Tight range inside a range day",
+   "entry": "Wait for a very strong breakout before entering on stops",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop entries inside the tight range; selling bear bar closes after a double bottom formed is aggressive",
+   "quote": "Inside a tight range within a range day he would not enter on stops; wait for a very strong breakout. Treat a range as a range until it is clearly wrong.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops are stressful",
+   "timeframe": "intraday",
+   "context": "Selling close of third bear bar with wide stop after double bottom",
+   "entry": "",
+   "stop": "Wide stop acceptable but stressful",
+   "exit": "",
+   "avoid": "Selling into an already-formed double bottom",
+   "quote": "\"A little bit aggressive\" since a double bottom had already formed; the wide stop was acceptable but too stressful for him.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-days-price-action-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

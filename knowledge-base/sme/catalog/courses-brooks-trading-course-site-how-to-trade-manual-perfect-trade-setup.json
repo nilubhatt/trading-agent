@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+ "hash": "5e36533f2dca082c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:02:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is purely philosophical: no entries, stops, targets, probabilities, timeframes or instrument-specific guidance. 'Ours' items are the note-writer's interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No perfect secret setup",
+   "timeframe": "any",
+   "context": "Profitable traders use the same setups everyone sees; the difference is experience in picking the side and managing the trade.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "profitable traders use the setups everyone sees. What separates them is\n  experience in choosing which side to take and how to manage the trade.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Counterparty limits edge",
+   "timeframe": "any",
+   "context": "A trade with high probability, large profit and small risk would have no counterparty; the current price is fair to both sides, so edges are small.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A trade with high probability, large profit and small risk would never find a counterparty.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Institutions on both sides",
+   "timeframe": "any",
+   "context": "Individuals only get filled when institutions trade the other way at that price; institutions scale in or hedge to raise probability.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Individual traders only\n  fill when institutions trade at that price the other way.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Profit only by trading better than the other side",
+   "timeframe": "any",
+   "context": "Every dollar earned comes from another trader (eat what you kill).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every dollar earned comes from another trader, so you profit only by trading better than\n  the other side",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Consistency over brilliance",
+   "timeframe": "any",
+   "context": "Need to be consistently good, not brilliant.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "You need to be consistently good, not brilliant (golf analogy).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Large backtest edge likely an error",
+   "timeframe": "5-minute",
+   "context": "Notes' interpretation (not Brooks): a large edge on 5-min ETF bars more likely reflects data, cost or look-ahead errors; check fills and costs first.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting large backtested edges without checking fills/costs",
+   "quote": "Any rule showing a large edge on 5-minute ETF bars is more\n  likely a data, cost or look-ahead error than a discovery; check fills and costs first.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Spend test budget on exits",
+   "timeframe": "any",
+   "context": "Notes' interpretation (not Brooks): test exits/management at least as much as new entries.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "supports spending test budget on exits\n  (rules.md section 4) at least as much as on new entries.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Beware get-rich promises",
+   "timeframe": "any",
+   "context": "Brooks criticises promises of riches from memorising candle patterns in a week or two, and $1,000/day claims.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on memorised candle patterns as a quick path to profit",
+   "quote": "He criticises sites that promise riches after a week or two of memorising candle patterns, and\n  claims of $1,000 a day.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-perfect-trade-setup-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

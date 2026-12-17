@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+ "hash": "53dea5508208250a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:29:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to an unseen chart; point values (2, 4-5, 10 points) are from an unnamed instrument, likely index futures, with no ETF conversion. No test results; QB25 and the stop-method alternatives are untested. No exit rules or win rates given. The 'Ours' and candidate rule sections are the notes' interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Avoid buying new lows while bear gaps remain open",
+   "timeframe": "intraday (5-min chart implied)",
+   "context": "Bear trend with breakout gaps: a pullback high stays below an earlier broken low",
+   "entry": "Buying new lows has a better chance after the gaps close (price trades back above the broken low)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying new lows while gaps are still forming downward",
+   "quote": "buying new lows while gaps are still forming downward (a pullback high staying below an earlier broken low) has a much lower chance than buying after the gaps close",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wider stop, fewer stop-outs; 4-5 points usually enough",
+   "timeframe": "intraday",
+   "context": "Buying a low with a scale-in (example appears to be an index futures chart; points not converted to ETFs)",
+   "entry": "Buy, then add lower (scale in)",
+   "stop": "Wider stop; a 10-point stop with a scale-in would have worked in the example; 4-5 points usually enough",
+   "exit": "",
+   "avoid": "",
+   "quote": "a 10-point stop with a scale-in would have done great; 4-5 points is usually enough",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakouts usually shrink; FOMC-day breakout grew",
+   "timeframe": "intraday",
+   "context": "FOMC report day: consecutive sell climaxes, a wedge and two-sided trading before the report",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakouts should shrink; this FOMC-day breakout grew, which is unusual; weak bulls were flushed, then strong bulls bought and bears stopped selling after consecutive sell climaxes, a wedge and two-sided trading before the report.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement for reversal buys",
+   "timeframe": "intraday",
+   "context": "Reversal buy setups",
+   "entry": "Standard: buy above the signal bar. Alternative: buy small above the signal bar, add at its low",
+   "stop": "Most traders: one tick beyond the signal bar. Alternative: wide stop, only if confident and trading small",
+   "exit": "",
+   "avoid": "Alternative method when not confident or not trading small",
+   "quote": "stop one tick beyond the signal bar for most traders; or buy small above the signal bar, add at its low, wide stop, if confident and trading small. Both mathematically acceptable.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Chasing unfilled limit orders",
+   "timeframe": "intraday",
+   "context": "Limit order nearly fills but does not",
+   "entry": "Place a new limit; if that fails, enter at market. Place limits where a fill is expected",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "When a limit nearly fills but doesn't, he often chases with a new limit, then at market if that fails; he places limits where he expects a fill, which keeps him from being trapped.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Selling after a big bear breakout bar",
+   "timeframe": "intraday",
+   "context": "After a big bear breakout bar",
+   "entry": "Traders sold above bars, sold the breakout test and sold the 50% pullback, all at about the same price",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After the big bear breakout bar, traders sold above bars, sold the breakout test and sold the 50% pullback, all at about the same price.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Limit fills at exact level are unreliable (notes' interpretation)",
+   "timeframe": "intraday",
+   "context": "Paper fill simulation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a limit fills on touch",
+   "quote": "limit orders at the exact level often miss; our simulator should not assume fills on touch.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB25 open-gap filter (candidate, untested)",
+   "timeframe": "intraday, k=2 swings",
+   "context": "After a bear breakout, while the latest k=2 swing high stays below the swing low the breakout broke (gap open)",
+   "entry": "Unblock counter-trend buys once price trades above the broken low",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend buys (B13, B40, B92 longs) while gap open; mirror for bull breakouts",
+   "quote": "QB25 (untested): open-gap filter: after a bear breakout, while the latest k = 2 swing high stays below the swing low that the breakout broke (gap open), block counter-trend buys (B13, B40, B92 longs); unblock once price trades above that broken low.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-gaps-and-stops-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

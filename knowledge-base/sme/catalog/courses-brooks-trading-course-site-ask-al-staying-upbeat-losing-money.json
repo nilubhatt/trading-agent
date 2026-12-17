@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+ "hash": "4d165da857e57eb4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:41:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "There are no test results. All candidate rules (X10, B40 with X31b, QB1) are marked untested, and X10, B40 and X31b are not defined in this source. The bar numbers refer to a chart that is not shown. 'High probability' is not quantified. There is no profit target for the swing approach. The size reduction is described only as small enough to bear the wide stop. The short-side mirror of the setup is implied but not described.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Consistent losses come from management and trade selection",
+   "timeframe": "any",
+   "context": "Traders who lose consistently",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying too high or selling too low with stops that are too tight",
+   "quote": "Consistent losses are \"almost certainly due to management and trade selection\": traders buy too high or sell too low with stops that are too tight.",
+   "id": "courses-brooks-trading-course-site-ask-al-staying-upbeat-losing-money-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide stop and small size when entering near an extreme",
+   "timeframe": "any",
+   "context": "Buying near a top or selling near a bottom",
+   "entry": "",
+   "stop": "Wide stop at the swing extreme",
+   "exit": "",
+   "avoid": "Normal size with a tight stop",
+   "quote": "Buying near a top or selling near a bottom needs a wide stop and a size small enough to bear it.",
+   "id": "courses-brooks-trading-course-site-ask-al-staying-upbeat-losing-money-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Swing-low stop with one scale-in on a bull bar",
+   "timeframe": "intraday (bar chart not shown)",
+   "context": "Long entered high; a second leg down follows. Called high probability, even on volatile days.",
+   "entry": "Buy above the signal bar (bar 35 in the example). Add once, only above a bull bar (bar 52) if a second leg down comes.",
+   "stop": "Below the swing low (bar 18), not a few ticks under entry. After the add, raise the stop to below the scale-in bar.",
+   "exit": "Breakeven on the whole position, or breakeven on the first entry and profit on the second",
+   "avoid": "Adding above a bear micro channel whose bull bar has a tail on top",
+   "quote": "Example: if you buy above bar 35, the right stop is below bar 18 (the swing low), not a few ticks under entry. Scale in once, only above a bull bar (bar 52) if a second leg down comes",
+   "id": "courses-brooks-trading-course-site-ask-al-staying-upbeat-losing-money-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in exit management",
+   "timeframe": "intraday",
+   "context": "After a single scale-in",
+   "entry": "",
+   "stop": "Raised to below the scale-in bar",
+   "exit": "Breakeven on the whole position, or breakeven on the first entry plus profit on the second",
+   "avoid": "",
+   "quote": "Then raise the stop below the scale-in bar. Exit either at breakeven on the whole position, or breakeven on the first entry and profit on the second.",
+   "id": "courses-brooks-trading-course-site-ask-al-staying-upbeat-losing-money-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Simple swing method seen in chart review",
+   "timeframe": "swing",
+   "context": "Al's review of printed charts after about 10 losing years",
+   "entry": "Buy a close",
+   "stop": "Below the swing low",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reviewing printed charts he saw a simple swing (buy a close, stop below the swing low) would work",
+   "id": "courses-brooks-trading-course-site-ask-al-staying-upbeat-losing-money-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB1 scale-in filter (untested candidate, not Brooks)",
+   "timeframe": "5m",
+   "context": "Single pre-budgeted add. This is the knowledge-base authors' interpretation, not Brooks.",
+   "entry": "Stop entry above a bull signal bar whose upper tail is under 25% of its range",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip the add if the prior 3+ bars form a bear micro channel (each high below the prior high)",
+   "quote": "QB1 (untested): scale-in filter: allow the single add only on a stop entry above a bull signal bar whose upper tail is < 25% of its range",
+   "id": "courses-brooks-trading-course-site-ask-al-staying-upbeat-losing-money-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

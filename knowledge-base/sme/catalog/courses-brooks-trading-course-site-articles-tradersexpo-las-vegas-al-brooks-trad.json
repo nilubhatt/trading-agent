@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+ "hash": "04d3d0347f979793",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only the outline and one comment reply were read; the video and slides were not watched. The four gap trend types, flags on the open and second-entry reversals are named but not described. No entry, stop or exit details are given. 'Big' gap and 'big move' are undefined, and the 45% and 50% figures are approximate ('maybe', 'about'). Setups B30 and B21 are referenced but defined only in rules.md, not in this source. Note: two quotes copied from the source span a line break.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Day's high or low usually set early",
+   "timeframe": "intraday",
+   "context": "Outline point from Brooks's Trading the Open talk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the high or low of the day usually comes early",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early trading range then breakout",
+   "timeframe": "intraday",
+   "context": "Most days open with a trading range that later breaks out; outline only, no detail given",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most days have an early trading range and\n  then a breakout",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bigger gap, more likely a trend day in the gap's direction",
+   "timeframe": "daily/intraday",
+   "context": "Gap openings; Brooks says this comes from over 10,000 hours of testing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the **bigger the gap**, the more likely a **trend day**, and the more likely the trend\n    runs **in the gap's direction**",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big opening moves reverse about 50% of the time; gaps less",
+   "timeframe": "intraday",
+   "context": "Any big move on the open; gaps reverse less often than 50%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any big move on the open has about a **50%** chance of reversing; gaps are included but reverse\n    **less** often than that.",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big gap fills about 45% of the time, possibly hours later",
+   "timeframe": "intraday",
+   "context": "Big gap openings; 'big' is not defined",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big gap has maybe a **45%** chance of closing (filling), and that may take several hours.",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No blanket gap-fade rule; trade with the gap",
+   "timeframe": "5-minute",
+   "context": "Notes' reading: the gap figures argue against fading gaps by default; setup B30 (with the gap, buy the first EMA pullback) fits",
+   "entry": "With the gap, at the first EMA pullback (B30, details in rules.md, not in this source)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading every gap",
+   "quote": "They argue against a blanket gap-fade rule; B30 (with the gap, buy the first EMA pullback) is the\n  rules.md setup that fits.",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Proposed gap base-rate measurement",
+   "timeframe": "daily + 5-minute",
+   "context": "Sort gaps into buckets by |bar-1 open − prior close| / daily ATR(20): <0.25, 0.25–0.5, 0.5–1, >1. For each bucket, measure the share of trend days and their direction vs the gap, the share that fill by 15:55, and the median bar of the fill. This is a measurement, not a trial.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "for gaps by size bucket\n  (|bar-1 open − prior close| in units of daily ATR(20), O: < 0.25, 0.25–0.5, 0.5–1, > 1)",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-al-brooks-trad-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

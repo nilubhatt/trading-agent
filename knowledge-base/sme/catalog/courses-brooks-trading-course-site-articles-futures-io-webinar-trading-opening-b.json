@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+ "hash": "512506dab1b81bec",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:03:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only the outline and one Brooks comment were read; the replay and slides were not watched. No entries, stops or targets are given for opening-range breakouts or for failed breakouts of yesterday's high/low. 'Very small range' is not quantified by Brooks; the 2.5×R20 threshold is the notes' own (R20 is not defined here). Tick-based figures (more than 2 ticks) come from futures and still need translating to ETF prices. B12, B15, O2 and the measurements are referenced but not defined in this source. No test results are reported.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Strong opening moves fail half the time",
+   "timeframe": "5-minute (opening bars)",
+   "context": "Strong move on the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**50%** of strong moves on the open fail and reverse",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day's high or low in by bar 18 ~90%",
+   "timeframe": "5-minute",
+   "context": "Brooks believes the odds are the same on all days, gap days included",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The high or low of the day is in by the close of bar 18 about **90%** of the time; he believes the\n    odds are the same on all days, gap days included.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First bar is the high or low of the day 20-25%",
+   "timeframe": "5-minute",
+   "context": "First bar of the session",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The **first bar** stays the high or the low of the day about **20–25%** of the time.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opposite extreme holds 70-80% after an 18-bar range breakout",
+   "timeframe": "5-minute",
+   "context": "Breakout of the first-18-bar range by more than 2 ticks. The notes treat the 90% figure in rules.md (B12) as an upper bound.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a breakout of the 18-bar range by **more than 2 ticks**, the chance that the market does **not**\n    go beyond the opposite extreme is **70–80%**.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Very small 18-bar range favours fail-then-reverse",
+   "timeframe": "5-minute",
+   "context": "First 18 bars have a very small range",
+   "entry": "Failed breakout of the range, then a breakout the other way",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "When the first 18 bars have a **very small range**, a failed breakout of that range followed by a\n    breakout the other way is more likely.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A19 small 18-bar range filter (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "H18 = height of bars 1-18. Small if H18 ≤ 2.5 × R20; variant: H18 in the lowest quartile of the ETF's last 60 days of H18.",
+   "entry": "Small days: run B15's 18-bar form (failed break on one side, then break of the other side) and skip B12. Other days: run B12 and skip B15.",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Untested. To be measured first as a split of measurement #2 by H18 bucket.",
+   "quote": "Small if H18 ≤ 2.5 × R20 (O); variant: H18 in the lowest quartile of\n  the ETF's last 60 days of H18 (O). On small days, run B15's 18-bar form (research O2: failed break one\n  side, then break the other) and skip B12; on other days, the reverse.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening-session trade types listed in the outline",
+   "timeframe": "5-minute",
+   "context": "Topics from the webinar outline only; no details are given",
+   "entry": "Opening-range breakouts (breakout-mode opens); breakouts of the 18-bar range; failed breakouts of yesterday's high or low",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "opening-range breakouts (breakout-mode opens); breakouts of the\n  18-bar range; failed breakouts of yesterday's high or low.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-trading-opening-b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

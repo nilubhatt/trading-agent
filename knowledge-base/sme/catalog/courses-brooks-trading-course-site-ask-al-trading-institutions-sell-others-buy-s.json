@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+ "hash": "5d69a11f85e9ef4b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:44:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a Q&A summary on ES futures, not ETFs; no concrete entry/stop rules from Brooks. The QB14 filter and 60-minute EMA level ideas are the knowledge base's own interpretation, marked untested. R20(5m), B12, B41, F1 are not defined here. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Institutions take the other side because the math can favour them",
+   "timeframe": "daily",
+   "context": "ES ~40 points below its high, October low 160 points below; 50% chance of each",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a breakout where the downside to support is much larger than the upside to the high at equal odds",
+   "quote": "a 50% chance of each gives the buyer 4 wins x 40 vs 6 losses x 160 on ten trades, a net loss of 800",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Range traders fade until breakout is clearly strong, then hold for measured move",
+   "timeframe": "any",
+   "context": "Trading range (ES sideways 7 months); traders dislike dead money and take profits within 1-10 days",
+   "entry": "Fade every move in the range; switch to the breakout side once the breakout is clearly strong",
+   "stop": "",
+   "exit": "Hold the breakout for a measured move",
+   "avoid": "",
+   "quote": "range traders fade every move until a breakout is clearly strong, then switch and hold for a measured move; earlier profits pay for the final loss",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Structured bulls can have good math at low probability",
+   "timeframe": "daily",
+   "context": "7-month trading range",
+   "entry": "",
+   "stop": "Risk ~80 points",
+   "exit": "Target a 300-point measured move of the 7-month range",
+   "avoid": "",
+   "quote": "Bulls with structure (risk ~80 points, target a 300-point measured move of the 7-month range) can have good math at 30-40% odds.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Large firms scale in and hedge across markets",
+   "timeframe": "any",
+   "context": "Deep-pocketed firms; e.g. ES vs SPY calls, weak stocks, bonds, Forex",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Deep-pocketed firms scale in and hedge in other markets (e.g. ES vs SPY calls, weak stocks, bonds, Forex).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "5-minute breakout can be a 60-minute flag",
+   "timeframe": "5m vs 60m",
+   "context": "Breakouts look different on higher timeframes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A 5-minute bull breakout may be a 60-minute bear flag",
+   "quote": "\"The 5-minute bull breakout is a 60-minute bear flag.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Assume an institution is on the other side of every trade",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Assume an institution is on the other side of every trade; illogical-looking trades are usually part of a profitable strategy.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Winning traders lose often",
+   "timeframe": "any",
+   "context": "Winners lose 40-60% of the time but have bigger average wins; skilled scalpers ~90% winners",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Winners lose 40-60% of the time (skilled scalpers ~90% winners) but have bigger average wins.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Monthly bulls bought at 20-month EMA after sharp drop",
+   "timeframe": "monthly",
+   "context": "After a 260-point drop in 4 days; first touch of 20-month EMA in 38 bars",
+   "entry": "Buy at the 20-month EMA",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after a 260-point drop in 4 days, monthly bulls bought at the 20-month EMA for the first time in 38 bars",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB14 HTF-flag filter (untested, KB interpretation not Brooks)",
+   "timeframe": "5m with 60m filter",
+   "context": "60-minute bear trend: >= 75% of last 20 hourly closes below the 20 EMA",
+   "entry": "Skip 5-minute bull breakout entries (B12, B41) under the filter condition; mirror for shorts",
+   "stop": "",
+   "exit": "",
+   "avoid": "Price within 0.5 x R20(5m) below the 60-minute EMA while the 60-minute chart is in a bear trend",
+   "quote": "skip a 5-minute bull breakout entry (B12, B41) when the 60-minute chart is in a bear trend (>= 75% of last 20 hourly closes below its 20 EMA) and price is within 0.5 x R20(5m) below the 60-minute EMA; mirror for shorts",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-institutions-sell-others-buy-s-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

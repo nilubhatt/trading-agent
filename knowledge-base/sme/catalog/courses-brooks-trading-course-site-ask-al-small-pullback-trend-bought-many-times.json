@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+ "hash": "5c4a60a84c3b1e26",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:41:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of a Q&A, no chart. Stop distance given in futures points (5-10), not translated to ETFs. No definition of 'tight bear channel' or 'small pullback' in bar counts, no profit targets, no exit for scale-in trade, no test results. References to F55, F41, B20, X55 are KB-internal and undefined here.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Buying small bull signal bars in tight bear channel loses",
+   "timeframe": "intraday (5-minute in KB interpretation)",
+   "context": "Small pullback / tight bear channel; bounces small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying above small bull signal bars in a tight bear channel just to keep risk small",
+   "quote": "Buying above small bull signal bars in a tight bear channel to keep risk small \"usually loses money\":\n  it ignores probability.",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small pullback bear trend: longs hard to profit",
+   "timeframe": "intraday",
+   "context": "Small pullback bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend longs while bounces stay small",
+   "quote": "A small pullback bear trend: bounces are small and longs hard to profit from.",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Early counter-trend buy with wide stop and scale-in",
+   "timeframe": "intraday",
+   "context": "Bear trend where buyers are expected below the lows, but exact low unknown",
+   "entry": "Buy early near lows; scaling in is better than single entry",
+   "stop": "Wide: 5-10 points under entry (Al's market); KB notes total risk must stay pre-budgeted at $100",
+   "exit": "Not specified",
+   "avoid": "If account cannot afford the wide stop: trade small or skip and wait for strong reversal up",
+   "quote": "with a stop 5–10 points under, odds of profit are very high, and scaling in is better.",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Can't afford wide stop: trade small or wait",
+   "timeframe": "intraday",
+   "context": "Counter-trend buying in bear trend",
+   "entry": "Alternative: wait for a strong reversal up",
+   "stop": "",
+   "exit": "",
+   "avoid": "Full size with a tight stop",
+   "quote": "If the account cannot afford the wide stop, trade small or skip and wait for a strong reversal up.",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Three variables: risk, reward, probability",
+   "timeframe": "any",
+   "context": "Trade evaluation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Minimizing risk while ignoring probability",
+   "quote": "Three variables: risk, reward, probability.",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Add to winners via partials and re-entry with trend",
+   "timeframe": "intraday",
+   "context": "Strong trend, pullbacks",
+   "entry": "Re-buy (with trend) on pullback after taking partial profits",
+   "stop": "Not specified",
+   "exit": "Take partial profits; swing part, scalp the rest; KB candidate caps re-entries at max 3 a day",
+   "avoid": "",
+   "quote": "All the time: take partial profits, then buy again; swing part, scalp the rest",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "KB candidate: block small bull bar longs in tight bear channel",
+   "timeframe": "5-minute",
+   "context": "Tight bear channel; counter-trend entries need strong signal bars",
+   "entry": "With-trend only",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend stop entries on small bull bars",
+   "quote": "No buying small bull bars in a tight bear channel: same as F55 (with F41).",
+   "id": "courses-brooks-trading-course-site-ask-al-small-pullback-trend-bought-many-times-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

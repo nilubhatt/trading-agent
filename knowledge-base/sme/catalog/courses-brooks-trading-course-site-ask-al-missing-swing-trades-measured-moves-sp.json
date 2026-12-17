@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+ "hash": "d76ee2556727e96c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:26:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of a Q&A; point values (1-2 point scalps, 4-5 point stops) are for Emini, not ETF-scaled. No definition of TR day vs trend day in Al's answers; 'wide stops' unquantified for Q2. QA14 is untested; its thresholds marked (O) are the notes' own choices. No 1-minute data assumed in notes (conflicts with system having 1-minute data). Referenced rules X12, B80, B61, F20, F51, P4, M30 not defined here. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Skip bear-channel swing short after strong reversal",
+   "timeframe": "5-minute",
+   "context": "Strong reversal ('Down big, up big'); bear channel with lower highs but a higher low already in; near left-side range bottom support",
+   "entry": "If trading it: small trades only",
+   "stop": "Above a pullback bar when the pullback is only 1-3 bars",
+   "exit": "Scalp; 'a scalper's market'",
+   "avoid": "Swing shorting it: weak trader's equation (big risk, small reward)",
+   "quote": "a bear channel with lower highs but a higher low\n  already in. A bear-channel swing short had a weak trader's equation (big risk, small reward).",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Possible exhaustive sell climax / measuring gap",
+   "timeframe": "5-minute",
+   "context": "Bars 54-55 in the example were a possible exhaustive sell climax or measuring gap; generally swings pay more than scalps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bars\n  54–55 were a possible exhaustive sell climax / measuring gap.",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading-range day: fade breakout-bar closes, expect gaps to close",
+   "timeframe": "5-minute",
+   "context": "Day is a trading-range day; assume every gap will close",
+   "entry": "Buy/sell the close of the breakout bar the other way (buy closes of bear breakout bars, sell closes of bull breakout bars); limit orders",
+   "stop": "Wide stops",
+   "exit": "Scalp ~1 point, sometimes 2; quick decisions",
+   "avoid": "Strong trend days",
+   "quote": "On a trading-range day assume\n  every gap will close (his examples all closed); trades: buy/sell the closes of the breakout bars the\n  other way",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "TR-day management: assume big breakouts fail until a strong trend forms",
+   "timeframe": "5-minute",
+   "context": "Trading-range day",
+   "entry": "Mostly limit orders",
+   "stop": "",
+   "exit": "Scalp 1 point, sometimes 2; if breakout reasonably strong take 2 points and wait; swing part only if it becomes a strong trend",
+   "avoid": "",
+   "quote": "On TR days he mostly uses limits and scalps 1 point, sometimes 2.",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Measured move entry never too late, but first reversal limited",
+   "timeframe": "5-minute",
+   "context": "Measured move seen after the gap is in",
+   "entry": "Can still enter for a swing",
+   "stop": "",
+   "exit": "First reversal will not go far",
+   "avoid": "",
+   "quote": "Never too late for a swing, but the first reversal will not go far.",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend day breakout measured move",
+   "timeframe": "5-minute",
+   "context": "Strong trend day with strong breakout",
+   "entry": "With the trend; never too late",
+   "stop": "",
+   "exit": "Target another measured move equal to the breakout's height",
+   "avoid": "Trading-range days",
+   "quote": "On strong trend days it is never too late; a strong breakout likely gives another measured move based\n  on the breakout's height.",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Entering big spikes",
+   "timeframe": "1-minute (source); 5-minute per notes",
+   "context": "Big spike / breakout; follow-through 'probably more' but 'not a lot more'",
+   "entry": "Usually enter immediately with spike; if 2-3 minutes in, bull: buy limit below prior bar's low; bear: sell limit at prior bar's high; scale in",
+   "stop": "Wide, 4-5 points",
+   "exit": "Often exit at breakeven; exit near average price if reversal looks too strong, re-enter a bar or two later",
+   "avoid": "",
+   "quote": "in a bull breakout a buy limit below the\n  prior bar's low; in a bear breakout a sell limit at the prior bar's high. Prefers a wide stop of 4–5\n  points, scaling in, quick decisions",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spike trading needs experience",
+   "timeframe": "intraday",
+   "context": "Spike scaling approach",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Takes years and thousands of trades.",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA14 (untested): TR-day breakout-bar close fade",
+   "timeframe": "5-minute",
+   "context": "Only when day classified TR so far (P4, TR open M30, or TR daily F20)",
+   "entry": "Good trend bar >= 1.5 x R20 closing beyond 20-bar extreme: enter against it at its close",
+   "stop": "Its close + its body",
+   "exit": "Breakout point (gap closes); variant 1R",
+   "avoid": "More than 2 a day; conflicts with B12/B41 on TR days; untested, paper first",
+   "quote": "A good trend bar ≥ 1.5 × R20 (O) closing beyond the 20-bar extreme →\n  enter against it at its close. Stop: its close + its body (B \"wide stops\"; placement O). Target: the\n  breakout point (the gap closes, B), variant 1R. Max 2 a day (O).",
+   "id": "courses-brooks-trading-course-site-ask-al-missing-swing-trades-measured-moves-sp-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

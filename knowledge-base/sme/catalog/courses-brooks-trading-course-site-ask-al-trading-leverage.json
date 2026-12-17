@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+ "hash": "557ae8032c7adf15",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:45:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Q&A on leverage/sizing, no chart setups. 'Wide enough stop' and 'correct management' not quantified. QA22 is untested; no test results reported. ETF/5-minute items are the knowledge base's interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Size by total trading capital, low futures margin use",
+   "timeframe": "any",
+   "context": "Leverage/margin decisions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using >50% of one futures account for margin; >~10% of total capital across accounts",
+   "quote": "Unusual to use more than 50% of any one futures\n  account for margin; across all accounts probably no more than 10% of total capital.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stock account leverage up to 100%; options risk ≤3%",
+   "timeframe": "any",
+   "context": "Stock account: comfortable at 100% use; options risk no more than 3% of trading capital per trade, usually less",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stock account: happy\n  at 100%. Options: small, risking no more than 3% of trading capital on any trade (usually less).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Losing streaks of 6-8 are normal even for winners",
+   "timeframe": "any",
+   "context": "Small accounts; heavy margin use (25%) plus six straight losses blows up the account",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Large size relative to account; trade as small as possible",
+   "quote": "Even winners hit losing\n  streaks of six, seven or eight in a row; margining 25% and losing six in a row blows up the account.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade minimum size; size up only rarely",
+   "timeframe": "any",
+   "context": "Accounts under $25,000 act as one-contract traders",
+   "entry": "Size up only on really good setups, rarely",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trade as small as possible; size up only rarely on really good setups.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "\"I don't care\" size; wide stop and scaling in two-sided markets",
+   "timeframe": "any",
+   "context": "Trusting the math; high-odds trades still lose sometimes; two-sided markets",
+   "entry": "Scale in on two-sided markets",
+   "stop": "Wide enough stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "With a wide\n  enough stop and correct management (scale in on two-sided markets) big losses should be very rare.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Streak vs daily stop (interpretation)",
+   "timeframe": "intraday",
+   "context": "6-8 losses at $100 = $600-800; fits 1% daily stop only if account ≥ $80k; daily stop will trip on such streaks",
+   "entry": "",
+   "stop": "1% daily loss stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Plan for 6–8 consecutive losses as normal: at $100 a trade that is $600–800, inside our 1% daily stop\n  only if the account is ≥ $80k (O check); the daily stop will trip on such streaks, by design.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA22 gross notional cap 100% of equity (untested)",
+   "timeframe": "5-minute",
+   "context": "Fixed $100 risk with tight stops can need large notional",
+   "entry": "If new trade would exceed 100% equity gross notional, cut shares to fit",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Cap gross notional of all open positions at 100% of equity (B \"stock\n  account 100%\"); if a new trade would exceed it, cut its shares to fit. Report how often tight-stop\n  trades hit the cap.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-leverage-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

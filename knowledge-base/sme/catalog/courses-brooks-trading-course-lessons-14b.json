@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+ "hash": "702fd5e7f6ac5154",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:29:46+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is paraphrased notes; most rules are explicitly untested candidates. Profit targets for tight-channel buys and stops for High 1 entries not specified. 'Tight channel' and 'P2' phase not precisely defined here. Chart examples described only generally; small caption gap at 21:12-21:17. No instrument-specific or timeframe-specific guidance.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "80% rule (inertia)",
+   "timeframe": "any",
+   "context": "Trading ranges and trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Betting on range breakouts or trend reversals by default",
+   "quote": "about 80% of breakout attempts out of a trading range fail, and about 80% of reversal attempts in a trend fail. In a strong bull trend 80% of the tops fail",
+   "id": "courses-brooks-trading-course-lessons-14b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Unclear chart = trading range",
+   "timeframe": "any",
+   "context": "Chart not clearly trending; bulls and bears both have reasonable arguments",
+   "entry": "Trade it as a trading range",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the chart is not clearly trending, and bulls and bears both have reasonable arguments, assume a trading range and trade it as one.",
+   "id": "courses-brooks-trading-course-lessons-14b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Look left: range length vs odds",
+   "timeframe": "any",
+   "context": "Pullback/range within a trend",
+   "entry": "Before ~20 bars, favor the last clear Always In direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming edge after ~20 bars of range (odds near 50/50)",
+   "quote": "After about 20 bars of range, reversal and resumption odds drift toward 50/50. Until then, the last clear Always In direction keeps a small edge: \"look left\"",
+   "id": "courses-brooks-trading-course-lessons-14b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout bar buy",
+   "timeframe": "any (5-min applicable)",
+   "context": "Bull bar about 10x the size of prior bars (candidate rule: range >=5x prior 20-bar mean, closing above 20-bar high); >=60% for higher prices",
+   "entry": "Buy the close of the breakout bar, or the next bull close",
+   "stop": "Below the breakout bar or below the whole leg; trade smaller",
+   "exit": "Measured move, e.g. bar's body added to its close",
+   "avoid": "",
+   "quote": "A bull bar about 10x the size of the prior bars gives at least 60% for higher prices and some measured move, for example the bar's body added to its close. Buy the close of the breakout bar, or the next bull close.",
+   "id": "courses-brooks-trading-course-lessons-14b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs risk/reward trade-off",
+   "timeframe": "any",
+   "context": "All trades",
+   "entry": "",
+   "stop": "Far stop = high probability but poor R/R; very small risk = low probability",
+   "exit": "",
+   "avoid": "Trades lacking both good R/R and good probability",
+   "quote": "high probability comes with a far stop and poor risk/reward, and a very small risk always means low probability. A trade needs both good risk/reward and good probability.",
+   "id": "courses-brooks-trading-course-lessons-14b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tight bull channel: buy pullbacks, never sell",
+   "timeframe": "any",
+   "context": "Tight bull channel (a breakout on higher timeframe); pullbacks 1-2 bars with weak signal bars",
+   "entry": "Buy at market or buy small on any High 1; keep buying bear closes",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling it, even with limit orders",
+   "quote": "Do not sell it, even with limit orders. Pullbacks are 1-2 bars with weak signal bars and are mostly bull profit taking. Buy at the market or buy small on any High 1, and keep buying bear closes",
+   "id": "courses-brooks-trading-course-lessons-14b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Counter-trend shorts in tight bull channel",
+   "timeframe": "any",
+   "context": "Tight bull channel; last 20-40 bars have no big bear bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tight-stop shorts below a bar (lose ~80%), wedge tops, even second-entry higher-high MTR shorts",
+   "quote": "A tight-stop short below a bar loses about 80% of the time, and the small losses add up. Even a credible second-entry, higher-high major trend reversal short is low probability while the last 20-40 bars have no big bear bars",
+   "id": "courses-brooks-trading-course-lessons-14b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bear breakouts from tight bull channels",
+   "timeframe": "any",
+   "context": "First bear breakout after tight bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Candidate: cap short targets at range middle",
+   "avoid": "Expecting a bear trend without full MTR",
+   "quote": "at least 70% of its bear breakouts become a bear leg in a trading range. Bears need a full major trend reversal (test of the high, second-entry reversal, rally and second reversal down). A decline lasting 20-40 bars is a bear trend even without one",
+   "id": "courses-brooks-trading-course-lessons-14b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trends go further than seems rational",
+   "timeframe": "any",
+   "context": "Strong trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling too early before weak bears give up",
+   "quote": "trends go further than seems rational. Weak bears selling too early fuel the trend, and a real top comes only after they stop and strong bears start selling",
+   "id": "courses-brooks-trading-course-lessons-14b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade failed tight-stop short (candidate, untested)",
+   "timeframe": "any",
+   "context": "Strong bull trend, bear signal bar",
+   "entry": "Buy at the level 1 tick above the bear signal bar (where shorts' stops sit)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a strong bull trend, a short below a bear signal bar with the stop 1 tick above it loses about 80% of the time. Test the fade: buy at that stop level (a B15-style failed reversal).",
+   "id": "courses-brooks-trading-course-lessons-14b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Selling-pressure filter for reversal shorts (candidate)",
+   "timeframe": "any",
+   "context": "Second-entry or MTR shorts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip when last 20 bars have no bear trend bar with range >=1.5x mean",
+   "quote": "Second-entry or MTR shorts are filtered out when the last 20 bars have no bear trend bar with range >= 1.5x the mean.",
+   "id": "courses-brooks-trading-course-lessons-14b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

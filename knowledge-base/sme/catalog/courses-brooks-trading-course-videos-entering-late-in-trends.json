@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+ "hash": "0dfbb94f547642ec",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:05:48+00:00",
+ "dropped_unquoted": 1,
+ "gaps": "Charts were not seen; the notes come only from the spoken transcript, and auto-captions garble words. Examples are the Emini (5-min) and EURUSD (daily), not the ETFs; the tick-to-R20 scaling is the note authors' rough estimate. Most numeric definitions (late trend, XC, disappointment, F75 thresholds, the 12/20-bar windows, 0.25×R20) are the authors' ('Ours'), not Brooks'. No test results are reported; M75/M76 are proposed measurements only. Around 28:40–28:54 slides are skipped without speech. Note: the quote for the biggest-bar fade item was truncated incorrectly; the supporting passage is 'a tick or two below the measured move down based upon the height of that bear body'.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Buy the close in a strong breakout (late entry)",
+   "timeframe": "5-min",
+   "context": "Strong breakout, closes on the highs of the bars; trader tempted to wait for a pullback",
+   "entry": "Buy a strong bull close instead of waiting for a pullback (mirror: sell strong bear close)",
+   "stop": "Appropriate stop, even if far; all late buys in the same breakout share one stop (start of the move)",
+   "exit": "Expect a quick profit, else exit with no loss or small profit",
+   "avoid": "Do not size so the far stop loses more than you can handle; reduce size instead",
+   "quote": "simply buy strong bull closes and… use the appropriate stop",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Size absorbs risk, not the stop",
+   "timeframe": "any",
+   "context": "Late entries with far stops",
+   "entry": "",
+   "stop": "Use the stop where it must be, even far away",
+   "exit": "",
+   "avoid": "Waiting for a pullback that never comes",
+   "quote": "trade small enough and then use the appropriate stop even if the stop is far, far away",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Same stop for every late buy in one breakout",
+   "timeframe": "5-min",
+   "context": "Multiple possible entry points within one breakout",
+   "entry": "",
+   "stop": "Start of the move, regardless of where you buy",
+   "exit": "",
+   "avoid": "",
+   "quote": "it doesn't matter if you buy here, here, here… the stop is still the same",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Weak counter-trend small-risk entries bleed",
+   "timeframe": "5-min",
+   "context": "Strong bear trend; bulls buy above small bars because risk looks small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend stop entries in a strong trend",
+   "quote": "very little chance of profit, so you bleed to death with a thousand paper cuts",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trapped traders lead to a measured move",
+   "timeframe": "5-min",
+   "context": "Strong trend traps bulls out and bears in; measuring gap between two bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move from start of move to breakout, projected beyond the breakout",
+   "avoid": "",
+   "quote": "the market usually ends up going for some kind of a measured move",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakeven via scale-in (Brooks' form)",
+   "timeframe": "5-min",
+   "context": "Bought a close, follow-through disappointing",
+   "entry": "Buy more lower",
+   "stop": "Wide stop",
+   "exit": "Breakeven on first entry with profit on second, or breakeven at average price on whole trade",
+   "avoid": "Source notes this adds risk after the trade goes against you; only a pre-budgeted split of $100 fits the system's guardrails",
+   "quote": "has the price action been so disappointing that I'll try to get out in between my two entries, breakeven on the entire trade",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tighter stop after a second breakout",
+   "timeframe": "5-min",
+   "context": "Breakout, pause, another breakout",
+   "entry": "Buying high after the second breakout",
+   "stop": "Tighter stop (source variant: last swing low)",
+   "exit": "",
+   "avoid": "",
+   "quote": "a breakout, a pause, another breakout: you could use a tighter stop if you're buying up here",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-trend strength check (~20 bars in)",
+   "timeframe": "5-min",
+   "context": "About 20 bars into a trend; bars closing on their highs, little overlap",
+   "entry": "Still buy a close; odds favor 1-3 more higher bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "you're entering very late in a trend but the odds are the market is still going higher, at least for one, two or three more bars",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Momentum loss: switch from buying high to buying low",
+   "timeframe": "5-min",
+   "context": "After a strong run, bars get small, small bodies, tails on tops",
+   "entry": "Bulls buy below bars / buy bear closes for scalps; bears sell above bars and bull closes for scalps",
+   "stop": "",
+   "exit": "Scalps",
+   "avoid": "Buying high looking for swings; result is a trading range",
+   "quote": "the bars getting small… the bodies getting small, getting tails on tops of the bars",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "After first big tail or bear bar, expect pullback within 3 bars",
+   "timeframe": "5-min",
+   "context": "Late bull trend, first big tail or bear bar",
+   "entry": "May still buy the close but goal changes",
+   "stop": "",
+   "exit": "",
+   "avoid": "A pullback does not mean a bear trend",
+   "quote": "you have to assume the market is going to have a pullback within three bars",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Disappointing follow-through means range more likely",
+   "timeframe": "5-min",
+   "context": "After buying a close in a buy-the-close market",
+   "entry": "",
+   "stop": "",
+   "exit": "Take quick scalp if offered; else scale/breakeven",
+   "avoid": "",
+   "quote": "Once you start to see disappointing follow-through after a buy-the-close market, the market is more likely to enter a trading range",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Time-boxed breakeven exit",
+   "timeframe": "5-min",
+   "context": "Bought closes; market weak but still letting you out at breakeven",
+   "entry": "",
+   "stop": "",
+   "exit": "Limit at entry price; if still not working after 3-6 bars, get out (source code X75: market exit at close of 6th bar)",
+   "avoid": "",
+   "quote": "after three, four, five, six bars… the market is letting me out breakeven; it may not continue to let me out breakeven, I better get out",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failure to exit at breakeven signals reversal",
+   "timeframe": "5-min",
+   "context": "Trapped traders forced to exit with a loss",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the bears cannot get out breakeven… they have to buy back with a loss, and that tells you that the market might reverse",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Extreme close is a key level",
+   "timeframe": "5-min",
+   "context": "Lowest close of a bear leg (close of last bear bar before first pullback) or highest close of bull leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Professional traders pay attention to the lowest close of the day and the highest close of the day",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit buy at the bears' breakeven close",
+   "timeframe": "5-min",
+   "context": "Bear leg with extreme close; disappointed sell-the-close bears exiting at that close",
+   "entry": "Buy limit at the close or 1 tick above (source code: within 12 bars, after disappointment)",
+   "stop": "3-5 ticks (source scaling ~0.4×R20 below the close)",
+   "exit": "At least a scalp (1R; 2R variant)",
+   "avoid": "Source says gated on its M76 test",
+   "quote": "you place a limit order to buy at that close or one tick above that close and maybe risk… three or four or five ticks",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Missed-by-a-tick reversal (trapped at the close)",
+   "timeframe": "5-min",
+   "context": "Retest comes near the extreme close but does not trade 1 tick through it; bears trapped",
+   "entry": "Buy when it reverses up near that close (source code: stop 1 tick above next good bull signal bar, test low within 0.25×R20 of the close)",
+   "stop": "1 tick below test low (source code)",
+   "exit": "Expect follow-through buying; 2R or leg measured move (source code)",
+   "avoid": "If price trades through the close, bears get out and can sell higher",
+   "quote": "It had to get one tick below that close to let those bears out; it did not, so the bears are trapped",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Mirror: trapped bulls at the high close",
+   "timeframe": "5-min",
+   "context": "Bulls bought a close before a possible double top, bad follow-through",
+   "entry": "Sell limit at their entry price or a tick below",
+   "stop": "Fairly tight stop",
+   "exit": "Expect follow-through selling once bulls give up",
+   "avoid": "",
+   "quote": "they don't have to use a wide stop… a fairly tight stop, betting that the bulls are trapped",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big late bar: exhaustion vs measuring gap odds",
+   "timeframe": "5-min",
+   "context": "Biggest bar ~30 bars into a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "There's a 75% chance when you see a big bar like that… 30 bars into a trend it's probably an exhaustion gap, and… maybe 25%… 30% chance it's a measuring gap",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability can offset weak risk/reward",
+   "timeframe": "any",
+   "context": "Reward = risk with ~60% win probability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "risk is equal to reward, probability 60%: that is a mathematically reasonable trade",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-budgeted scale-in only (system note)",
+   "timeframe": "5-min",
+   "context": "Source's own reading for the system's $100 risk guardrail",
+   "entry": "Unit 1 $50 at close; unit 2 $50 limit 0.5×R20 lower, same stop",
+   "stop": "Common stop; total risk ≤ $100",
+   "exit": "Breakeven on unit 1 or average price",
+   "avoid": "Any scale-in that adds risk beyond the original $100",
+   "quote": "split the $100 between two units with one common stop, so the worst case (both filled, stop hit) is still ≤ $100",
+   "id": "courses-brooks-trading-course-videos-entering-late-in-trends-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

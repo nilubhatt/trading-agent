@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/29-addendum-technical-analysis-essentials.md",
+ "hash": "69588ae9fccc4881",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:27:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes come from on-screen frames only; speech not captured. No stop placement, position sizing, MSB or order-block definitions, entry trigger within the zone, or test results given. Main example is a daily/4H swing on the S&P 500 (flagged as multi-day); the intraday 60-min/5-min translation is the note-writer's adaptation, not demonstrated in the video. Likely duplicate of lesson 4; read with lesson 26.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "4H demand-zone pullback after MSB within daily trend",
+   "timeframe": "daily + 4-hour (swing)",
+   "context": "Daily uptrend/channel; after a fast V low, 4H shows a market structure break (MSB) on the way up, leaving green demand zones (order blocks)",
+   "entry": "Buy pullbacks into the 4H demand zones created after the MSB",
+   "stop": "Not specified",
+   "exit": "Be careful or take profit at the old high plus channel line / resistance zone",
+   "avoid": "Red supply zone just above at the old breakdown level (implied caution)",
+   "quote": "use the **4H to find the entry zones** inside the daily picture — the demand zones created after the MSB are where you'd buy pullbacks; the old high plus channel line is where you'd be careful or take profit.",
+   "id": "courses-arcisfx-blueprint-lessons-29-addendum-technical-analysis-essentials-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/29-addendum-technical-analysis-essentials.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Two-timeframe structure, intraday version",
+   "timeframe": "60-min + 5-min",
+   "context": "Higher timeframe sets trend and levels",
+   "entry": "MSB + order-block entries on the 5-min",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Intraday version: 60-min for trend/levels, 5-min for MSB/OB entries.",
+   "id": "courses-arcisfx-blueprint-lessons-29-addendum-technical-analysis-essentials-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/29-addendum-technical-analysis-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take profit / no new longs at prior high or channel line; break-and-retest is next long",
+   "timeframe": "intraday",
+   "context": "Price reaching a prior high or channel line",
+   "entry": "New long only on a break and retest of that level",
+   "stop": "Not specified",
+   "exit": "Take profit at the prior high or channel line",
+   "avoid": "Opening new longs at the prior high/channel line",
+   "quote": "**Take profit / no new longs at the prior high or a channel line**; a break and retest of that level is the next long.",
+   "id": "courses-arcisfx-blueprint-lessons-29-addendum-technical-analysis-essentials-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/29-addendum-technical-analysis-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Aug 2024 S&P drop held the 200 MA and recovered",
+   "timeframe": "daily",
+   "context": "MAs 20/50/100/200 on daily S&P 500",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The August 2024 drop broke below the channel and the 20/50/100, held above the 200, then recovered back to the old high.",
+   "id": "courses-arcisfx-blueprint-lessons-29-addendum-technical-analysis-essentials-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/29-addendum-technical-analysis-essentials.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

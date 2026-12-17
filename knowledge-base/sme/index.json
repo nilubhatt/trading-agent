@@ -119,6 +119,1506 @@
    "items": 21,
    "dropped": 0,
    "at": "2026-12-16T23:10:42+00:00"
+  },
+  "knowledge-base/charts/README.md": {
+   "hash": "66015f854af626af",
+   "items": 1,
+   "dropped": 0,
+   "at": "2026-12-16T23:21:01+00:00"
+  },
+  "knowledge-base/courses/README.md": {
+   "hash": "af37beba42869356",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-16T23:21:07+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/README.md": {
+   "hash": "f53912f973cf06e4",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-16T23:21:31+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md": {
+   "hash": "07f983ec63e05dc8",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-16T23:21:40+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/02-advanced-technical-analysis.md": {
+   "hash": "e0ce8b4c43e20a4e",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-16T23:21:53+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/03-candlestick-patterns-made-easier.md": {
+   "hash": "5b7dc2d0043c5e8c",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:22:08+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/04-addendum-advanced-analysis-2.md": {
+   "hash": "3a8f579a3634c0d5",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-16T23:22:16+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md": {
+   "hash": "4c978ff738f5e7fb",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-16T23:22:25+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md": {
+   "hash": "933a89f2e6e8d102",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-16T23:22:36+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md": {
+   "hash": "70e0b43c8cb40d57",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-16T23:22:51+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md": {
+   "hash": "03216d14dc5f6b78",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:23:05+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md": {
+   "hash": "fe29df3b7a06417c",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-16T23:23:28+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md": {
+   "hash": "90c6231e38191c4c",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-16T23:23:45+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md": {
+   "hash": "b70e0260b268d09c",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-16T23:24:01+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md": {
+   "hash": "574ee07d802f1122",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-16T23:24:15+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md": {
+   "hash": "b62c7c0ab9ba0645",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:24:31+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/14-natural-gas-hedging-strategy.md": {
+   "hash": "ec251e6b59e9bad0",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-16T23:24:40+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/15-natural-gas-course-introduction.md": {
+   "hash": "03055b69b71a7fda",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-16T23:24:52+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md": {
+   "hash": "bbcb217201ed7993",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-16T23:25:04+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md": {
+   "hash": "ae4e1835b7c69dd0",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-16T23:25:18+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md": {
+   "hash": "7549fb08a5bf9515",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:25:31+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/19-swing-trading-blueprint-pre-record-3.md": {
+   "hash": "80329650cafdd0ac",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-16T23:25:50+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md": {
+   "hash": "3ae95b1ebde11efb",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-16T23:26:02+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md": {
+   "hash": "175fb18a0c971158",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-16T23:26:15+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md": {
+   "hash": "8692a5cf760ee9ee",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-16T23:26:27+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/23-setting-up-for-swing-trading.md": {
+   "hash": "a4f11542dafdc054",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-16T23:26:34+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md": {
+   "hash": "5dcf850792608442",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-16T23:26:53+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/25-advanced-chart-pattern-trading.md": {
+   "hash": "ba01ae388d1f74b7",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:27:06+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md": {
+   "hash": "8c396540c4392399",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:27:20+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md": {
+   "hash": "6e90163d95ed20d5",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-16T23:27:32+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/28-widow-maker-natural-gas-techniques-v1.md": {
+   "hash": "71908a5ecd5c4234",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-16T23:27:42+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/29-addendum-technical-analysis-essentials.md": {
+   "hash": "69588ae9fccc4881",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-16T23:27:50+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/30-advanced-technical-analysis-v1.md": {
+   "hash": "87326bf282930cca",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-16T23:28:01+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/README.md": {
+   "hash": "0d9a95f2e66e2f72",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-16T23:28:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/13A.md": {
+   "hash": "459cdb2fdb148084",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-16T23:28:28+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/13B.md": {
+   "hash": "6f488335cd2254e6",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-16T23:28:51+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/13C.md": {
+   "hash": "6a58c520708a720f",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-16T23:29:13+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/14A.md": {
+   "hash": "22ac046d631c088d",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-16T23:29:30+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/14B.md": {
+   "hash": "702fd5e7f6ac5154",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-16T23:29:46+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/14C.md": {
+   "hash": "18f60cad4420f7c0",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-16T23:30:01+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/14D.md": {
+   "hash": "d4a3557782c431f6",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-16T23:30:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/14E.md": {
+   "hash": "1620ef580832c19d",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-16T23:30:42+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15A.md": {
+   "hash": "62817680b6f8fa3f",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-16T23:41:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15B.md": {
+   "hash": "fdacd304a42cc262",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-16T23:41:34+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15C.md": {
+   "hash": "51353420f9ae3bb2",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-16T23:41:57+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15D.md": {
+   "hash": "0b5823b805a5e27b",
+   "items": 19,
+   "dropped": 0,
+   "at": "2026-12-16T23:42:20+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15E.md": {
+   "hash": "a3aee769192009c2",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-16T23:42:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15F.md": {
+   "hash": "d0b988f63a8d2740",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-16T23:43:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15G.md": {
+   "hash": "7303d49d5bbd0032",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-16T23:43:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/15H.md": {
+   "hash": "2d3203471015f896",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-16T23:43:43+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/18A.md": {
+   "hash": "aff523d98f58193a",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-16T23:43:58+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/18B.md": {
+   "hash": "e7a8be19ebd53a59",
+   "items": 19,
+   "dropped": 0,
+   "at": "2026-12-16T23:44:19+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/18C.md": {
+   "hash": "44c5b77543aea260",
+   "items": 21,
+   "dropped": 0,
+   "at": "2026-12-16T23:44:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/18D.md": {
+   "hash": "31384df4182c5e90",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-16T23:45:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/18E.md": {
+   "hash": "b646dc3a9401466d",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-16T23:45:24+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/23A.md": {
+   "hash": "6cdbda61d4cc5cc1",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-16T23:45:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
+   "hash": "d6bcc9d0aba1ab7a",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-16T23:46:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
+   "hash": "2ee0e9c0f68f5fd8",
+   "items": 21,
+   "dropped": 0,
+   "at": "2026-12-16T23:46:46+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/members-forum/README.md": {
+   "hash": "e8cc2a76467d1dce",
+   "items": 25,
+   "dropped": 0,
+   "at": "2026-12-16T23:47:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/README.md": {
+   "hash": "94e854c05cbac22d",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:49:23+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md": {
+   "hash": "3d5896d1033af272",
+   "items": 23,
+   "dropped": 0,
+   "at": "2026-12-16T23:50:16+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/5-steps-to-finding-todays-trades.md": {
+   "hash": "a82c6591e26598d8",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-16T23:50:28+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/README.md": {
+   "hash": "6679aa959e9f5d72",
+   "items": 43,
+   "dropped": 0,
+   "at": "2026-12-16T23:51:31+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/rules.md": {
+   "hash": "19b66118176deaa6",
+   "items": 34,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/brooks-encyclopedia-chart-patterns-sampler.md": {
+   "hash": "e438c8e96faf0452",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md": {
+   "hash": "8ee9f19935cfc414",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:19+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md": {
+   "hash": "e1f9e7185ae247e6",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:31+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/forex-strategies-broad-bull-channel.md": {
+   "hash": "aee1eb8f3860ccfe",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md": {
+   "hash": "3e9bb17528a18e85",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:52+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-patterns-on-the-open.md": {
+   "hash": "3ef218a885e435c0",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:02:57+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-trading-opening-breakouts-reversals.md": {
+   "hash": "512506dab1b81bec",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:03:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md": {
+   "hash": "52b582ad0071dca4",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:03:20+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md": {
+   "hash": "68e920483d368435",
+   "items": 36,
+   "dropped": 0,
+   "at": "2026-12-17T00:04:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md": {
+   "hash": "4580fd67941ed553",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T00:04:27+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md": {
+   "hash": "43f1d1e6eebedcc7",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:04:37+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md": {
+   "hash": "535639791f04c2b3",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:04:47+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-florida-al-brooks-end-of-day-bull-and-bear-traps.md": {
+   "hash": "35278d62205b190c",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:04:55+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-trading-when-market-in-bull-channel.md": {
+   "hash": "6f9c8c29cc445882",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:05:00+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md": {
+   "hash": "3ce4e78b5c574300",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:05:10+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md": {
+   "hash": "5749096c08fb48a3",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T00:05:27+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/sample-recent-swing-trade-setups-day-traders.md": {
+   "hash": "dae5770a4e60ca02",
+   "items": 2,
+   "dropped": 0,
+   "at": "2026-12-17T00:05:32+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md": {
+   "hash": "cbd76c413ae827ea",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-17T00:06:01+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-al-brooks-trading-open.md": {
+   "hash": "04d3d0347f979793",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:06:11+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md": {
+   "hash": "4dda32a669172148",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:06:19+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-5-thoughts-protective-stops.md": {
+   "hash": "1bb710c930a6cb27",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:06:26+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-patterns-emini-open.md": {
+   "hash": "32350a19fa618618",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:06:32+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/trading-range-weak-signal-bar-needs-breakout.md": {
+   "hash": "3f08a04e436c96af",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:06:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/articles/what-is-price-action-6-aspects.md": {
+   "hash": "1363dbcd71a0776f",
+   "items": 10,
+   "dropped": 1,
+   "at": "2026-12-17T00:06:59+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/2015-video-trading-course-update.md": {
+   "hash": "ab76a6943bd1d2da",
+   "items": 2,
+   "dropped": 0,
+   "at": "2026-12-17T00:07:03+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md": {
+   "hash": "45d046a8a2850c43",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:07:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md": {
+   "hash": "68a419798c831249",
+   "items": 48,
+   "dropped": 0,
+   "at": "2026-12-17T00:08:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md": {
+   "hash": "60adffacc968fee3",
+   "items": 39,
+   "dropped": 0,
+   "at": "2026-12-17T00:09:08+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md": {
+   "hash": "fd54228c4c64a0d3",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:09:20+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md": {
+   "hash": "32e06631e8f6fcac",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:09:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-and-breakout-scalps.md": {
+   "hash": "5757246ed4a78258",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:09:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md": {
+   "hash": "419af6d96ebd18ea",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:09:54+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/automated-trading-and-emotions.md": {
+   "hash": "709b1bc16c66131a",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:10:03+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/backtesting.md": {
+   "hash": "b85df4d6d9faecff",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:10:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md": {
+   "hash": "1ecf6922a5ef8c3f",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:10:23+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/best-price-action-trader-in-the-world.md": {
+   "hash": "561cbd10aa77feba",
+   "items": 0,
+   "dropped": 0,
+   "at": "2026-12-17T00:10:25+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/bitcoin-analysis-jamie-dimon-warren-buffett.md": {
+   "hash": "39bbcc43a3612210",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:10:32+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md": {
+   "hash": "cf0659bfc16a7a03",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T00:10:44+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/breakout-pullbacks-trading-4-point-stop-for-1-point-scalp.md": {
+   "hash": "d68075e4a4d930ad",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:21:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md": {
+   "hash": "2bacf9a6f02b9767",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:21:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md": {
+   "hash": "2715f349b6b06343",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:21:32+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md": {
+   "hash": "29affa8027c2e64d",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:21:42+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/can-i-make-living-trading-pullbacks.md": {
+   "hash": "8b16c19f6e2eb5e0",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:21:54+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md": {
+   "hash": "cba63bf7d26f633f",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-17T00:22:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md": {
+   "hash": "15c8fb5ddef69832",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:22:26+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/cognitive-dissonance-trading.md": {
+   "hash": "5436c3045eeee317",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:22:31+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md": {
+   "hash": "da6d53cf675f0a15",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:22:44+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/depression-recession-where-are-we-heading.md": {
+   "hash": "ecac030931a2bcb0",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:22:50+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/desire-trade-podcast.md": {
+   "hash": "d0dd8722bf50b988",
+   "items": 0,
+   "dropped": 0,
+   "at": "2026-12-17T00:22:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md": {
+   "hash": "64a66e41faf37e10",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:23:02+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/engineered-trading-mindset-podcast.md": {
+   "hash": "a12159ad23014242",
+   "items": 2,
+   "dropped": 0,
+   "at": "2026-12-17T00:23:07+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md": {
+   "hash": "d17a867e8fa5599e",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:23:16+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md": {
+   "hash": "709ad1d4d59c8cb1",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:23:27+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md": {
+   "hash": "d6730384b5447819",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:23:43+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md": {
+   "hash": "9d044b4bcdb64c04",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:23:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/going-for-points-vs-structured-good-trades.md": {
+   "hash": "f3af9e18b46136b4",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:24:01+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md": {
+   "hash": "502ce46daa0a9e11",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:24:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md": {
+   "hash": "7a1cd31bfa8b270e",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:24:25+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md": {
+   "hash": "34f987e7c54e6246",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:24:35+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md": {
+   "hash": "80c1943dd4909b2d",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:24:43+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md": {
+   "hash": "d7ab6f0e584b2a47",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:24:55+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md": {
+   "hash": "319cd5575d4cf832",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:25:05+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md": {
+   "hash": "fa299202b3137161",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:25:19+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/limit-order-days-anxiety.md": {
+   "hash": "1a2dbc3c40b4f1f6",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:25:29+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md": {
+   "hash": "fc69cbddebddee92",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:25:41+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/make-money-following-al-brooks.md": {
+   "hash": "e63fb147c921ad7a",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:25:52+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/making-profit-then-passing-on-trades.md": {
+   "hash": "ef87ee003f3508f4",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:25:59+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md": {
+   "hash": "66fc7d2676295e27",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:26:07+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/market-profile-trading.md": {
+   "hash": "39b5f3af95865571",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:26:13+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md": {
+   "hash": "91da9da6e40046eb",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:26:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/missing-swing-trades-measured-moves-spikes.md": {
+   "hash": "d76ee2556727e96c",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:26:38+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md": {
+   "hash": "126b4df1aa52c266",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:26:49+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/on-trading-and-being-hopeful.md": {
+   "hash": "53eb12e57f06012b",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:03+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/online-traders-approach-known.md": {
+   "hash": "4c6e6eacd4385ec1",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:11+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md": {
+   "hash": "25a5f2878204f61b",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:23+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/paper-trading-a-simulated-account.md": {
+   "hash": "931049339809a335",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:30+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md": {
+   "hash": "afdce04bdfe25862",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md": {
+   "hash": "049ce31c69f6f4b5",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:48+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md": {
+   "hash": "1b82119a688f96dc",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:27:55+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/psychologically-incapable-trading.md": {
+   "hash": "7df3dc04880fe271",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:28:05+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md": {
+   "hash": "2d9a1d10c700fc2a",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:28:16+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/pullbacks-entering.md": {
+   "hash": "fe1299b3b5dc300e",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:28:28+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md": {
+   "hash": "6941ef68ae9a3b80",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T00:28:41+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md": {
+   "hash": "d84f1b5416dc00af",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:28:49+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-gaps-and-stops.md": {
+   "hash": "53dea5508208250a",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:29:02+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md": {
+   "hash": "f3ef5d12203d6246",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:29:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md": {
+   "hash": "833f85d8b39e31f1",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T00:29:26+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md": {
+   "hash": "5dd5516b8577b169",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:29:38+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/scalping-strategy-for-1-or-2-point-scalps.md": {
+   "hash": "d384e5b913805ca3",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T00:29:56+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md": {
+   "hash": "f6281e13c2207251",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:30:08+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md": {
+   "hash": "9adce384d2f2a115",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:30:17+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md": {
+   "hash": "47b6ec0557544a4a",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:30:27+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md": {
+   "hash": "8b9b58bb00c74d8c",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:30:39+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/small-pullback-trend-bought-many-times.md": {
+   "hash": "5c4a60a84c3b1e26",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:41:05+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/staying-upbeat-losing-money.md": {
+   "hash": "4d165da857e57eb4",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:41:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/still-learning-getting-emotional.md": {
+   "hash": "41d0f8ba87a90099",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:41:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md": {
+   "hash": "2bc5762f3322857a",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:41:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md": {
+   "hash": "2812bb661c91b116",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:41:43+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trader-return-how-much.md": {
+   "hash": "71edf1477fd91abe",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:41:55+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md": {
+   "hash": "ba756aee5c99605a",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:42:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trades-open.md": {
+   "hash": "852c20c4c7a6fb3b",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:42:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md": {
+   "hash": "8b6d0df471f96876",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:42:34+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/tesla-stock-price.md": {
+   "hash": "2d11ec12bba30904",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:42:39+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md": {
+   "hash": "522b66ff12b41bea",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:42:50+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md": {
+   "hash": "ef717d48703575b5",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:42:59+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md": {
+   "hash": "1ea78f52ad845f37",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:43:11+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md": {
+   "hash": "2cc81b50c8e26dac",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:43:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-probabilities-book-recommendation.md": {
+   "hash": "c1e16181bb846005",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:43:35+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md": {
+   "hash": "4f2847541131c666",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:43:46+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md": {
+   "hash": "9bd23192510c2900",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:00+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md": {
+   "hash": "6c9ac4989547333e",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:07+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md": {
+   "hash": "65ea2e323c23570f",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:16+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-course-update-support-resistance-trading-breakouts.md": {
+   "hash": "ab16cebb1ecc0dbe",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:23+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-days-easiest-to-lose-on.md": {
+   "hash": "d932223fbfd555b0",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-for-fun-will-get-you-fired.md": {
+   "hash": "97f24370b8854f16",
+   "items": 4,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-institutions-sell-others-buy-successful-breakout.md": {
+   "hash": "5d69a11f85e9ef4b",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:44:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-leverage.md": {
+   "hash": "557ae8032c7adf15",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:45:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md": {
+   "hash": "4de52f8f3f795652",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T00:45:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md": {
+   "hash": "885eb7bd79250e85",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:45:25+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md": {
+   "hash": "8e68707fde9b63f1",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:45:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md": {
+   "hash": "12eee7dcb68170b6",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:45:43+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-days-price-action.md": {
+   "hash": "81bfdd0e83b30d64",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T00:45:58+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md": {
+   "hash": "6be0e0ae0e4ce75f",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:46:11+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md": {
+   "hash": "a251484f5b89dafd",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T00:46:26+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md": {
+   "hash": "7687a9dacb4e4df9",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:46:37+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-video-june-12-2020.md": {
+   "hash": "fe90e7bed46238bf",
+   "items": 0,
+   "dropped": 0,
+   "at": "2026-12-17T00:46:39+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md": {
+   "hash": "67416315a205e4df",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:46:49+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md": {
+   "hash": "9dfd63b99d34edc2",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T00:47:06+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-stops-in-tight-trading-ranges.md": {
+   "hash": "a8e8b6dd8aa0fb3b",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:47:18+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md": {
+   "hash": "ed2bc85a51e38153",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T00:47:31+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-time-sales-benefit.md": {
+   "hash": "4aca944b497bf1ff",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T00:47:36+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md": {
+   "hash": "824fe17e9306f43e",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:47:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md": {
+   "hash": "273597ddf32680c8",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:47:55+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md": {
+   "hash": "b69a982f857cf806",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:03+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md": {
+   "hash": "e8c4f87478d1ff99",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:13+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md": {
+   "hash": "854fd0a61baf2a41",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/where-does-price-action-traders-edge-come-from.md": {
+   "hash": "073fd804fb3e229d",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:29+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/why-not-take-late-end-of-day-trades.md": {
+   "hash": "7a9265f0a931454e",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md": {
+   "hash": "d25ea3eb95a92c65",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:47+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md": {
+   "hash": "9c1e8147cc4bace4",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T00:48:56+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/daily-reports/candidate-rules.md": {
+   "hash": "663b4a7f3317282f",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-17T00:49:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/daily-reports/patterns.md": {
+   "hash": "5178d3ad7291eefd",
+   "items": 26,
+   "dropped": 0,
+   "at": "2026-12-17T00:50:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/daily-reports/reports-index.md": {
+   "hash": "5821839468a2f56d",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-17T00:50:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md": {
+   "hash": "e92258afbd14e52a",
+   "items": 28,
+   "dropped": 0,
+   "at": "2026-12-17T00:51:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/candlestick-charts.md": {
+   "hash": "bc1b6a934eab42bd",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T01:01:08+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md": {
+   "hash": "ff310ed1112f0a5c",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T01:01:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md": {
+   "hash": "687f87db76b8d451",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T01:01:38+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md": {
+   "hash": "2ba5dc5ac0b2a874",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T01:01:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/perfect-trade-setup.md": {
+   "hash": "5e36533f2dca082c",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T01:02:03+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/price-action-genetically-based.md": {
+   "hash": "6aee9f5963e59b97",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-17T01:02:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md": {
+   "hash": "8deac6323b5b1828",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T01:02:37+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md": {
+   "hash": "42cbe33241f40466",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T01:02:49+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md": {
+   "hash": "e509426f0c35a266",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T01:02:58+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md": {
+   "hash": "c9e33c75b0408109",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:03:11+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md": {
+   "hash": "e6a4bbbaa6ff8381",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T01:03:23+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md": {
+   "hash": "1706446d43fdb0a9",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:03:38+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-ranges.md": {
+   "hash": "ddf3b36b7108a8c0",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:03:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md": {
+   "hash": "11a7ba9a8d1b228c",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T01:04:10+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md": {
+   "hash": "b30f853771ebb4f4",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-17T01:04:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md": {
+   "hash": "0a1fda9d94209eb9",
+   "items": 22,
+   "dropped": 0,
+   "at": "2026-12-17T01:05:18+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/entering-late-in-trends.md": {
+   "hash": "0dfbb94f547642ec",
+   "items": 20,
+   "dropped": 1,
+   "at": "2026-12-17T01:05:48+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/how-to-trade-37ab.md": {
+   "hash": "de7e640c945d90f7",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-17T01:06:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md": {
+   "hash": "a8a32ec74c642ac8",
+   "items": 26,
+   "dropped": 0,
+   "at": "2026-12-17T01:06:57+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md": {
+   "hash": "b991e8697bf20241",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:07:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/opening-breakouts-and-reversals.md": {
+   "hash": "b58ccdb71a3ae48e",
+   "items": 25,
+   "dropped": 0,
+   "at": "2026-12-17T01:08:09+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md": {
+   "hash": "c96f83d76e84341f",
+   "items": 33,
+   "dropped": 0,
+   "at": "2026-12-17T01:09:11+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md": {
+   "hash": "c4dda20ec45aae5a",
+   "items": 23,
+   "dropped": 0,
+   "at": "2026-12-17T01:10:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md": {
+   "hash": "c5572c01023b86b8",
+   "items": 28,
+   "dropped": 0,
+   "at": "2026-12-17T01:11:10+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md": {
+   "hash": "31b7e03279754ac9",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:21:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md": {
+   "hash": "15ab4c1c4ceb15f6",
+   "items": 36,
+   "dropped": 0,
+   "at": "2026-12-17T01:22:18+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md": {
+   "hash": "42a702e60dc22f51",
+   "items": 65,
+   "dropped": 0,
+   "at": "2026-12-17T01:24:02+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md": {
+   "hash": "2109324e0559bcf6",
+   "items": 26,
+   "dropped": 0,
+   "at": "2026-12-17T01:24:55+00:00"
+  },
+  "knowledge-base/discipline/README.md": {
+   "hash": "8a75d4d6d89ff1a3",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T01:25:10+00:00"
+  },
+  "knowledge-base/incidents/2026-12-14-stop-orders.md": {
+   "hash": "9b7f16ea38bebae6",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-17T01:25:27+00:00"
+  },
+  "knowledge-base/instruments/README.md": {
+   "hash": "70c75002ce1231bb",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T01:25:36+00:00"
+  },
+  "knowledge-base/lessons.md": {
+   "hash": "478646d79435a02a",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:25:54+00:00"
+  },
+  "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md": {
+   "hash": "05af800794563f80",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T01:26:08+00:00"
+  },
+  "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md": {
+   "hash": "6b979bcc186be2df",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-17T01:26:30+00:00"
+  },
+  "knowledge-base/research/2026-12-14-systematic-trading-landscape.md": {
+   "hash": "5dc25c1827c0798c",
+   "items": 23,
+   "dropped": 0,
+   "at": "2026-12-17T01:26:58+00:00"
+  },
+  "knowledge-base/research/README.md": {
+   "hash": "2a74f57cbd5e3767",
+   "items": 3,
+   "dropped": 0,
+   "at": "2026-12-17T01:27:03+00:00"
+  },
+  "knowledge-base/research/patterns/README.md": {
+   "hash": "8615df8272a1485d",
+   "items": 30,
+   "dropped": 0,
+   "at": "2026-12-17T01:27:51+00:00"
+  },
+  "knowledge-base/research/patterns/brooks-open-facts-2026-12-14.md": {
+   "hash": "066f7cf428c700e1",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T01:28:12+00:00"
+  },
+  "knowledge-base/research/patterns/brooks-round2-rules.md": {
+   "hash": "2e3356c3a67af6be",
+   "items": 19,
+   "dropped": 0,
+   "at": "2026-12-17T01:28:44+00:00"
+  },
+  "knowledge-base/research/patterns/event-footprints-2026-12-14.md": {
+   "hash": "017fc90ca6ea693d",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T01:28:56+00:00"
+  },
+  "knowledge-base/research/patterns/filings-rules.md": {
+   "hash": "ad1a85c66729922d",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T01:29:08+00:00"
+  },
+  "knowledge-base/research/patterns/leads-brooks-2026-12-14.md": {
+   "hash": "7c368692b120d322",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T01:29:25+00:00"
   }
  },
  "senior": {}

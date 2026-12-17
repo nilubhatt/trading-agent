@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+ "hash": "6a58c520708a720f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:29:13+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased from subtitles; candidate rules are untested and examples include EURUSD, not the ETFs. R20 not defined in this note. Some caption lines missed (e.g. after 'Whenever you have a Double Bottom in a breakout'); narration/slide disagree on trade count at 15:09. No numeric scalp target besides 1x R20; credible reversal criteria qualitative; no test results on ETFs or cost impact.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Size so swing stop hit is a normal loss",
+   "timeframe": "5m",
+   "context": "Trading in the Always In direction",
+   "entry": "Any bar for any reason once AI direction is known",
+   "stop": "Distant swing stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Knowing the Always In direction lets you enter on any bar for any reason. Trade small enough that a hit on the distant swing stop is a normal-sized loss",
+   "id": "courses-brooks-trading-course-lessons-13c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Scalping in Always In Short",
+   "timeframe": "5m",
+   "context": "Always In Short (AIS)",
+   "entry": "Sell at market, next close, a pause bar, or pullback reversal on a stop",
+   "stop": "Above most recent major lower high (swing stop)",
+   "exit": "Scalp target smaller than initial risk",
+   "avoid": "",
+   "quote": "Scalpers in AIS can sell at the market, the next close, a pause bar or a pullback reversal on a stop. They rely on the swing stop: initial risk is bigger than the target, but actual risk usually is not, and the high probability makes the math work",
+   "id": "courses-brooks-trading-course-lessons-13c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement and swing grading",
+   "timeframe": "5m",
+   "context": "AIS trade",
+   "entry": "",
+   "stop": "Above most recent major lower high; swing is more major the stronger the breakout after it",
+   "exit": "",
+   "avoid": "",
+   "quote": "The stop goes above the most recent major lower high, and the stronger the breakout after a swing, the more major that swing is",
+   "id": "courses-brooks-trading-course-lessons-13c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing beat scalps in worked examples",
+   "timeframe": "5m",
+   "context": "Clear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In the bear example the single swing short held to the close matched four scalps. In the EURUSD bull example one swing entry made 78 pips against a theoretical 60 for five scalps",
+   "id": "courses-brooks-trading-course-lessons-13c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scalpers miss entries in practice",
+   "timeframe": "5m",
+   "context": "Clear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalping a clear trend",
+   "quote": "The scalper usually takes 1-2 of the 4-5 entries, or mismanages them.",
+   "id": "courses-brooks-trading-course-lessons-13c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Swing trade in Always In direction",
+   "timeframe": "5m",
+   "context": "Clear trend; most traders should simply swing",
+   "entry": "First pullback entry in AI direction",
+   "stop": "Initial major swing stop, held",
+   "exit": "Hold to close or credible reversal: wedge higher-high major trend reversal with micro double top and strong opposite signal bar; or state flip on consecutive big opposite trend bars / break of prior lower high or higher low",
+   "avoid": "",
+   "quote": "Swing trading means taking the first pullback entry and holding while the state lasts, to the close or until a credible reversal.",
+   "id": "courses-brooks-trading-course-lessons-13c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "State flip conditions",
+   "timeframe": "5m",
+   "context": "Holding a swing",
+   "entry": "",
+   "stop": "",
+   "exit": "Flip only on consecutive big opposite trend bars or break of prior lower high/higher low",
+   "avoid": "",
+   "quote": "The state flips only on consecutive big opposite trend bars or a break of the prior lower high or higher low",
+   "id": "courses-brooks-trading-course-lessons-13c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Conservative flip confirmation (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Short, possible bull reversal",
+   "entry": "AIL only after breakout above channel plus >=2 consecutive bull trend bars, or close above most recent lower high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Otherwise hold the short",
+   "quote": "A reversal becomes AIL only after a breakout above the channel plus at least 2 consecutive bull trend bars, or a close above the most recent lower high. Otherwise hold the short.",
+   "id": "courses-brooks-trading-course-lessons-13c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Huge breakout bar sets state (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Single breakout bar",
+   "entry": "Bar range >=2x R20, closes in extreme 20%, beyond prior 10-bar extreme; enter at its close even if next bar opposite",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Set the Always In state from a single bar with range of at least 2 x R20 that closes in its extreme 20% and beyond the prior 10-bar extreme, even if the next bar is opposite. Sell (or buy) its close.",
+   "id": "courses-brooks-trading-course-lessons-13c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight bear channel wedge bottom is minor (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Bear channel with at most 1 bull bar body >=0.5x R20",
+   "entry": "Wedge-bottom buy only as scalp",
+   "stop": "",
+   "exit": "Target at most 1x R20; expect trading range",
+   "avoid": "Treating it as AIL",
+   "quote": "In a bear channel with at most 1 bull bar whose body is at least 0.5 x R20, treat a wedge-bottom buy as a minor-reversal scalp only (target at most 1 x R20). Expect a trading range, not AIL.",
+   "id": "courses-brooks-trading-course-lessons-13c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small reversals and tails are not major",
+   "timeframe": "5m",
+   "context": "Bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Calling a higher-low reversal with ~5-6 bar legs major; exiting shorts on bull bar with big top tail at double bottom",
+   "quote": "A higher-low reversal with legs of only about 5-6 bars is probably too small to be major. A bull bar with a big top tail at a double bottom is no reason for bears to exit",
+   "id": "courses-brooks-trading-course-lessons-13c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Re-sell after minor long on good bear bar",
+   "timeframe": "5m",
+   "context": "After a minor long reversal in bear trend",
+   "entry": "Sell below a good bear bar (closing near its low)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji signal bars",
+   "quote": "After a minor long, look to sell again below a good bear bar, not a doji",
+   "id": "courses-brooks-trading-course-lessons-13c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Front-run wedges",
+   "timeframe": "5m",
+   "context": "Obvious wedge bottom",
+   "entry": "Candidate: count third low within 0.25x R20 above second as wedge",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "when a wedge bottom is obvious, buyers front-run it and the third push may not make a lower low. It is still a wedge",
+   "id": "courses-brooks-trading-course-lessons-13c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Decide from the traded chart only",
+   "timeframe": "5m",
+   "context": "AIL on 60-min can be AIS on 5-min",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Mixing higher-timeframe AI state",
+   "quote": "AIL on the 60-minute chart can be AIS on the 5-minute chart. Brooks decides only from the chart he is trading",
+   "id": "courses-brooks-trading-course-lessons-13c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale scalp size with bar size",
+   "timeframe": "5m",
+   "context": "Wide-range days",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp target as multiple of R20, e.g. 20 pips instead of 10",
+   "avoid": "",
+   "quote": "Scalp size should scale with bar size, for example 20 pips instead of 10 on a wide EURUSD day",
+   "id": "courses-brooks-trading-course-lessons-13c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Conservative vs aggressive reversal trading",
+   "timeframe": "5m",
+   "context": "Unclear reversals",
+   "entry": "Conservative: flip after follow-through series of trend bars; aggressive: take minor reversals",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reversals are often unclear. Conservative traders flip only after breakout follow-through, a series of trend bars, and trade the last clear reversal until a new clear one.",
+   "id": "courses-brooks-trading-course-lessons-13c-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

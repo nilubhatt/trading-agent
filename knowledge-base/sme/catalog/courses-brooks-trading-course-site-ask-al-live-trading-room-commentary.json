@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+ "hash": "fc69cbddebddee92",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:25:41+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Commentary references bar numbers on an unspecified chart (instrument not named; likely Emini). No profit targets, scalp sizes, stop distances in points, or test results given. Stops for most scalps unspecified. 'Ours' section is the knowledge base's interpretation, referencing F41/F81/B92/B1 rules not detailed here.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Big opposite tail disqualifies signal bar",
+   "timeframe": "5-minute",
+   "context": "Considering a sell signal bar; bar 31 had a big lower tail near a wedge, micro double top, bear body and the 60-minute MA",
+   "entry": "Would have sold for a scalp only if the bar closed on its low",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Do not sell a bar with a big lower tail; do not buy in that context either (sell or wait)",
+   "quote": "A big lower tail on bar 31 stopped him selling (and he would not buy)",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bars that would have triggered a scalp sell",
+   "timeframe": "5-minute",
+   "context": "Wedge, micro double top, bear body, 60-minute MA nearby",
+   "entry": "Sell if the signal bar closes on its low",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Buying in this context",
+   "quote": "Wedge, micro double top, bear body and the 60-minute\n  MA nearby made him unwilling to buy; had 31 closed on its low he would have sold it for a scalp.",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Scalp sells and buys listed in commentary",
+   "timeframe": "5-minute",
+   "context": "Bull breakout above a bear channel; weak buy signals; three pushes up; micro double bottom with big high 2",
+   "entry": "Sell a bull breakout above a bear channel; sell weak buys; buy micro double bottom / big high 2",
+   "stop": "",
+   "exit": "Scalp; three pushes up expected to give at least a pullback",
+   "avoid": "",
+   "quote": "Scalps: sell a bull breakout above a bear channel; sell weak buys; three pushes up → at least a\n  pullback; a micro double bottom and big high 2 buy",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Three pushes up lead to at least a pullback",
+   "timeframe": "5-minute",
+   "context": "After three pushes up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "three pushes up → at least a\n  pullback",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit buys with scale-in",
+   "timeframe": "5-minute",
+   "context": "Example bars 19-20 and 16",
+   "entry": "Limit buy below bars 19-20",
+   "stop": "Below bar 16",
+   "exit": "",
+   "avoid": "",
+   "quote": "Prefers limit buys (below bars 19–20, stop below 16, buy more if stopped)",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Two-sided close entry at bar 28",
+   "timeframe": "5-minute",
+   "context": "Bar 28, either side workable",
+   "entry": "Sell the close, or buy the close and add lower",
+   "stop": "For sell: above a prior high",
+   "exit": "",
+   "avoid": "",
+   "quote": "either side workable at bar\n  28 (sell the close with a stop above a prior high, or buy the close and add lower)",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight trading range = limit-order market",
+   "timeframe": "5-minute",
+   "context": "About ten sideways bars form a tight trading range",
+   "entry": "Buy at lows, sell above highs (limit orders), or wait",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-order breakout entries inside TTR (implied by limit-order market)",
+   "quote": "Ten sideways bars since bar 24 form a tight trading range: a limit-order market; buy at lows, sell above\n  highs, or wait.",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Good signal bar closes in outer third",
+   "timeframe": "5-minute",
+   "context": "Knowledge-base interpretation for ETF code",
+   "entry": "Signal bar close in outer third",
+   "stop": "",
+   "exit": "",
+   "avoid": "Big opposite tail",
+   "quote": "a big opposite tail disqualifies a signal bar (our good signal bar needs the close\n  in the outer third; F41 adds tail limits).",
+   "id": "courses-brooks-trading-course-site-ask-al-live-trading-room-commentary-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/live-trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

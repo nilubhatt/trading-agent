@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md",
+ "hash": "d25ea3eb95a92c65",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:47+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a Q&A summary about the ES Emini, not our ETFs; no definition of 'tight trading range' beyond the 2-point example, no entry/stop/exit specifics, no test results. Mapping to SPY/QQQ/IWM vs UNG/XLE is the note-taker's interpretation, not Brooks. F81 is referenced but not defined here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Emini as preferred market",
+   "timeframe": "intraday",
+   "context": "Emini tracks S&P 500; heavy institutional and computer participation, very mathematical",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "calls the Emini \"the most perfect market in the world\": heavy institutional and computer participation, tracks the S&P 500, very mathematical",
+   "id": "courses-brooks-trading-course-site-ask-al-why-trade-the-es-sp500-emini-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid very quiet tight ranges",
+   "timeframe": "intraday",
+   "context": "Very quiet market, e.g. 2-point tight range likely to last; usually all markets quiet together",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading inside a tight quiet range where scalping a small move takes ~30 minutes",
+   "quote": "In a very quiet market (e.g. a 2-point tight range likely to last) he trades other markets, though usually everything is quiet together; buying below a bar and waiting 30 minutes for a point is \"just too much work\".",
+   "id": "courses-brooks-trading-course-site-ask-al-why-trade-the-es-sp500-emini-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spread matters more in slow markets",
+   "timeframe": "intraday",
+   "context": "Slow-moving markets (bonds) make spread cost relatively larger",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Slow-moving instruments where spread is large relative to movement",
+   "quote": "Bonds move slowly so the spread matters more",
+   "id": "courses-brooks-trading-course-site-ask-al-why-trade-the-es-sp500-emini-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Manipulation limited in Emini",
+   "timeframe": "intraday",
+   "context": "Over 200 major institutions; colluding firms can't move price more than 2-3 ticks for long (site admin partly disagreed)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "with over 200 major institutions, a few colluding firms can't move price more than 2-3 ticks for long",
+   "id": "courses-brooks-trading-course-site-ask-al-why-trade-the-es-sp500-emini-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight trading range skip filter (candidate)",
+   "timeframe": "5-minute",
+   "context": "Note-taker's candidate rule, same as F81; untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading inside a tight trading range",
+   "quote": "Skip trading inside a tight trading range: same as F81. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-why-trade-the-es-sp500-emini-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/why-trade-the-es-sp500-emini.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

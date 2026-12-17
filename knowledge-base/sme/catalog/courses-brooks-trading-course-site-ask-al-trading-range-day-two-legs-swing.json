@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+ "hash": "12eee7dcb68170b6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:45:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased transcript; bar numbers refer to one Emini session (Aug 12, 2016). No precise entry triggers, stop prices or profit targets for scalps; how to classify a day as trading range is not defined; 80% figure is Al's claim, not a reported test. 'Points' refer to Emini, not ETFs.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Scalp, don't swing, on trading-range days",
+   "timeframe": "5-minute",
+   "context": "Mostly trading-range day; small bars and small moves (e.g. 5-tick) suggest a bull leg inside a range",
+   "entry": "Take scalps only, until the day stops being a range day",
+   "stop": "",
+   "exit": "Scalp targets (size not specified)",
+   "avoid": "Taking the leg as a swing; strong trend days do not usually start at bars 16-18",
+   "quote": "On mostly-range days he scalps until the day stops being a range day. Strong\n  trend days do not usually start at bars 16–18.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-day-two-legs-swing-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stop at top of range day needs tiny size",
+   "timeframe": "5-minute",
+   "context": "Swing entry near the top of a trading-range day",
+   "entry": "",
+   "stop": "May need 10+ points",
+   "exit": "",
+   "avoid": "Normal size with a wide stop",
+   "quote": "A wide stop at the top of a range day may need 10+\n  points, so size very small.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-day-two-legs-swing-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit after 3-4 bars without follow-through",
+   "timeframe": "5-minute",
+   "context": "Trade on a trading-range day",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit and take the loss after 3-4 bars with no follow-through",
+   "avoid": "Scaling in against the position",
+   "quote": "After three or four bars without follow-through he would exit and take\n  the loss rather than scale in.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-day-two-legs-swing-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% rule: TR-day breakouts fail",
+   "timeframe": "5-minute",
+   "context": "Probable trading-range day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a strong bull breakout near the top or selling a bear breakout near the bottom of the range",
+   "quote": "strong breakout attempts up and\n  down on a trading-range day fail about 80% of the time",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-day-two-legs-swing-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-leg trap at major support/resistance",
+   "timeframe": "5-minute",
+   "context": "Range day; second leg reaches major support/resistance (e.g. yesterday's low, measured-move target) without big consecutive bear bars closing on their lows",
+   "entry": "Treat the strong second leg as a climax and fade it (exact trigger not specified)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling into the second leg near support; buying strong breakouts at the top",
+   "quote": "When a strong\n  second leg stays inside major support/resistance, assume it is a climax.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-day-two-legs-swing-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit on third consecutive opposite bar, then rebuy lower",
+   "timeframe": "5-minute",
+   "context": "Range day; strong breakouts around 10-11 a.m. are common",
+   "entry": "After exiting, expect a second-leg trap and buy again above a bull bar later, lower",
+   "stop": "",
+   "exit": "If long, exit on the close of the third consecutive bear bar (especially one closing on its low), take the loss",
+   "avoid": "",
+   "quote": "If long, exit on the\n  close of the third consecutive bear bar (bars 40–42, 42 closing on its low) and take the loss",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-day-two-legs-swing-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-day-two-legs-swing.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

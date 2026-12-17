@@ -1,0 +1,587 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+ "hash": "15ab4c1c4ceb15f6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:22:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; only spoken words kept. Examples are Emini futures and higher-timeframe S&P/notes/gold/Apple, not the ETFs; tick/point numbers are Emini-specific and to be converted to R20. Many parameters (5-bar failure window, 0.5x R20 poke, 0.25x R20 tolerance, 10-bar minimum) are 'Ours', untested. Probabilities ('most of the time', 'pretty good chance', 'two chances out of three', 80%) are Brooks's claims, not test results; no backtest results are reported. 'Closest' vs 'broadest' channel choice is vague; measurements M85-M90 pending.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Channel lines v1 definition (Ours)",
+   "timeframe": "5-min",
+   "context": "Bull P2 or P3 phase; mirror for bear",
+   "entry": "TL = line through two most recent k=2 swing lows L1<L2; TCL = parallel to TL through highest high since L1",
+   "stop": "",
+   "exit": "",
+   "avoid": "Invalid if TL slope <= 0 or fewer than 10 bars since L1; redraw on each new swing low",
+   "quote": "TCL = the parallel to TL through the highest high since L1. Valid only if TL slope > 0 and ≥ 10 bars",
+   "id": "courses-brooks-trading-course-videos-trading-channels-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Channels broaden and flatten after each breakout",
+   "timeframe": "any",
+   "context": "After the trend line breaks and a new extreme forms, a new trend line is drawn; channels weaken and become trading ranges, then the other side takes over",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "with each successive breakout channels get broader and flatter",
+   "id": "courses-brooks-trading-course-videos-trading-channels-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Tight channel = trade like a spike, with trend only",
+   "timeframe": "5-min",
+   "context": "Steep, very small pullbacks, little overlap, mostly trend bars, no big tails; a spike on the higher timeframe",
+   "entry": "Only in trend direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades",
+   "quote": "I trade it more like a spike",
+   "id": "courses-brooks-trading-course-videos-trading-channels-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak channel = tilted trading range",
+   "timeframe": "5-min",
+   "context": "Overlapping bars, weak follow-through, tails on tops, many opposite bodies, 2-5 bar pullbacks; wedge or stairs",
+   "entry": "Buy support; scalp; sometimes short new highs/resistance",
+   "stop": "",
+   "exit": "Take profits at new highs",
+   "avoid": "",
+   "quote": "a weak channel \"behaves like a trading range that is tilted up\"",
+   "id": "courses-brooks-trading-course-videos-trading-channels-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Channels are low probability",
+   "timeframe": "any",
+   "context": "Channels are two-sided; reward shrinks as channel weakens; buying near the top may be buying the top of a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "channels are hard: two-sided, \"probability is often 50/50, it can be less\"",
+   "id": "courses-brooks-trading-course-videos-trading-channels-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel is a flag; market often tests channel start",
+   "timeframe": "any",
+   "context": "After a spike, assume the move evolves into a trading range; bull channel is a bear flag",
+   "entry": "",
+   "stop": "",
+   "exit": "Target: start (bottom) of the channel",
+   "avoid": "",
+   "quote": "a bull channel is a bear flag, and there is a \"pretty good chance\" the market tests",
+   "id": "courses-brooks-trading-course-videos-trading-channels-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend line poke buy (B96)",
+   "timeframe": "5-min",
+   "context": "Valid bull channel lines; not in P4",
+   "entry": "Bar low pokes below TL by <=0.5x R20 and is a good bull signal bar closing above TL; buy stop 1 tick above it",
+   "stop": "1 tick below signal bar low",
+   "exit": "TCL value at entry bar; variant 2R",
+   "avoid": "Skip if TCL target <1R away; P4",
+   "quote": "A bar's low goes below the TL by ≤ 0.5 × R20",
+   "id": "courses-brooks-trading-course-videos-trading-channels-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend line poke reverses (Brooks)",
+   "timeframe": "any",
+   "context": "Poke below channel bottom and reversal up; reward can be many times larger, up to top of channel",
+   "entry": "Buy above the reversal bar",
+   "stop": "Below the reversal bar",
+   "exit": "Top of the channel",
+   "avoid": "",
+   "quote": "market pokes below the bottom of the channel and reverses",
+   "id": "courses-brooks-trading-course-videos-trading-channels-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed trend-channel-line breakout fade (B95)",
+   "timeframe": "5-min",
+   "context": "Valid bull channel lines; a bar closes above TCL",
+   "entry": "Within 5 bars a good bear signal bar closes back below TCL; sell stop 1 tick below it",
+   "stop": "1 tick above highest high since breakout",
+   "exit": "TL value at entry bar; variant 2R",
+   "avoid": "Skip if TL target <1R away",
+   "quote": "above the TCL. Failure: within 5 bars (Ours) a good bear signal bar closes back below the TCL. Sell",
+   "id": "courses-brooks-trading-course-videos-trading-channels-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "TCL breakouts usually fail to the other side",
+   "timeframe": "any",
+   "context": "Bull channel breaking above its top; S&P daily example formed a wedge",
+   "entry": "",
+   "stop": "",
+   "exit": "First target: bottom of channel (closest channel line; broadest if closest fails)",
+   "avoid": "",
+   "quote": "most of the time... it reverses and then tests the bottom of the channel",
+   "id": "courses-brooks-trading-course-videos-trading-channels-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gold: bull breakout of bull channel re-enters",
+   "timeframe": "higher timeframes",
+   "context": "Brooks gold example",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"two chances out of three\" it trades back in and pokes below the bottom",
+   "id": "courses-brooks-trading-course-videos-trading-channels-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend trades in channels are scalps",
+   "timeframe": "any",
+   "context": "Bears short top of bull channel; not a major reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp only",
+   "avoid": "Swinging counter-trend in a channel",
+   "quote": "top of the channel to go short, mostly for scalps",
+   "id": "courses-brooks-trading-course-videos-trading-channels-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Inverse sizing for wide spike stops",
+   "timeframe": "any",
+   "context": "Spike: buy at market, stop below spike bottom",
+   "entry": "Buy at market",
+   "stop": "Below bottom of spike",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"If the risk is four or five times bigger than what you normally risk you trade four or five times smaller.\"",
+   "id": "courses-brooks-trading-course-videos-trading-channels-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fixed-risk sizing may round tiny on wide stops",
+   "timeframe": "any",
+   "context": "size = $100 / stop distance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip trades whose size rounds below minimum",
+   "quote": "we skip trades whose size rounds below our minimum (M31)",
+   "id": "courses-brooks-trading-course-videos-trading-channels-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Spike/tight channel limit buy at prior bar low",
+   "timeframe": "5-min",
+   "context": "Strong spike, e.g. six bars up without a pullback; also tight channels",
+   "entry": "Limit buy at the low of the prior bar; also buy closes of strong bull bars and of strong bear bars",
+   "stop": "",
+   "exit": "In a channel start taking profits at new highs",
+   "avoid": "",
+   "quote": "place a limit order to buy at the low of the prior bar",
+   "id": "courses-brooks-trading-course-videos-trading-channels-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong bear bar in spike likely fails",
+   "timeframe": "5-min",
+   "context": "Bull spike; bear bar closing near its low",
+   "entry": "Buy the close of that bear bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a reversal attempt that will very likely fail",
+   "id": "courses-brooks-trading-course-videos-trading-channels-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take profits at new highs in channel",
+   "timeframe": "5-min",
+   "context": "Tight channel: only buy, try to swing part; entries after 1-5 bar pullback above prior high or at MA",
+   "entry": "",
+   "stop": "",
+   "exit": "Start taking profits at new highs",
+   "avoid": "",
+   "quote": "in a channel I usually start to take profits at new highs",
+   "id": "courses-brooks-trading-course-videos-trading-channels-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trapped-bear buy stop (B98)",
+   "timeframe": "5-min",
+   "context": "P1 or P2 bull",
+   "entry": "After bear reversal bar (bear body >=40%, close bottom third), buy stop 1 tick above its high, valid 1 bar",
+   "stop": "1 tick below its low",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "after a bear reversal bar (bear body ≥ 40%,",
+   "id": "courses-brooks-trading-course-videos-trading-channels-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Prefer buying above strong bull bars",
+   "timeframe": "5-min",
+   "context": "Bull trend",
+   "entry": "Buy stop above bull bars closing near their high",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in general I prefer to buy above bull bars, especially bull bars that close near",
+   "id": "courses-brooks-trading-course-videos-trading-channels-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing stop and target",
+   "timeframe": "any",
+   "context": "Swing trade in bull channel",
+   "entry": "",
+   "stop": "Below most recent higher low",
+   "exit": "Target equal to risk; trail below newest higher low after new high",
+   "avoid": "",
+   "quote": "usually you should go for a profit target equal to your risk",
+   "id": "courses-brooks-trading-course-videos-trading-channels-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No-pullback scalp exit (X85)",
+   "timeframe": "5-min",
+   "context": "Scalp in strong move or weak channel",
+   "entry": "",
+   "stop": "After each completed bar, stop to 1 tick below that bar's low (never lower)",
+   "exit": "Target 1R",
+   "avoid": "Risk greater than reward",
+   "quote": "After entry, at each completed bar's close move the stop to 1 tick",
+   "id": "courses-brooks-trading-course-videos-trading-channels-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wider stop, higher win rate, bigger losses",
+   "timeframe": "any",
+   "context": "High-probability trades usually don't go far",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the wider the stop the higher the probability of profit",
+   "id": "courses-brooks-trading-course-videos-trading-channels-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge bottom limit buy at bad sell bar",
+   "timeframe": "5-min",
+   "context": "Three pushes down far below MA (wedge bull flag), buying pressure; advanced",
+   "entry": "Limit buy at low of bad-looking sell signal bar",
+   "stop": "Below bottom of wedge (Emini 5-7 ticks)",
+   "exit": "Channel up to at least the moving average; reward >= risk",
+   "avoid": "Beginners",
+   "quote": "buy with a limit at the low of the bad sell bar",
+   "id": "courses-brooks-trading-course-videos-trading-channels-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Shrinking-stairs fade (B97)",
+   "timeframe": "5-min",
+   "context": "Bear P3, three falling swing lows, pullbacks reach prior low, stair depths shrinking (d3<d2); waits for M86",
+   "entry": "On break below S3, limit buy at S3 - 0.45 x d3",
+   "stop": "S3 - d3",
+   "exit": "S3 + 0.25 x R20; variant S3",
+   "avoid": "More than one trade per stair; for experienced traders",
+   "quote": "limit buy at S3 − 0.45 × d3 (Brooks 4 of 9 ticks); stop at S3 − d3",
+   "id": "courses-brooks-trading-course-videos-trading-channels-24",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout-point pullback buy (B99)",
+   "timeframe": "5-min",
+   "context": "Bull P3; pullback low within 0.25 x R20 of broken swing high, above last swing low",
+   "entry": "Buy stop 1 tick above next good bull signal bar within 3 bars",
+   "stop": "1 tick below pullback low",
+   "exit": "2R",
+   "avoid": "Very deep pullbacks = likely trading range",
+   "quote": "a higher low that tests a prior breakout high is",
+   "id": "courses-brooks-trading-course-videos-trading-channels-25",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Broad bull channel: prefer buying",
+   "timeframe": "5-min",
+   "context": "Trade broad channel like range; if unsure assume range, buy low sell high, scalp",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "I'd rather buy... the selling is optional",
+   "id": "courses-brooks-trading-course-videos-trading-channels-26",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop trading in barbwire",
+   "timeframe": "5-min",
+   "context": "Overlap, tails, small bodies, alternating colours; stop entries fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop entries in barbwire; F81b after 4 barbwire bars",
+   "quote": "\"three four five bars in... just stop trading\"",
+   "id": "courses-brooks-trading-course-videos-trading-channels-27",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overtrading",
+   "timeframe": "5-min",
+   "context": "Most common mistake",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop entries in barbwire",
+   "quote": "overtrading is the most common mistake, especially stop entries in barbwire",
+   "id": "courses-brooks-trading-course-videos-trading-channels-28",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Never more than 60% right",
+   "timeframe": "any",
+   "context": "Other side at least 40% likely right",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "assume I'm never more than 60% right",
+   "id": "courses-brooks-trading-course-videos-trading-channels-29",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of range breakouts fail",
+   "timeframe": "any",
+   "context": "In trends 80% of reversal attempts fail; eventual range breakout direction ~50/50",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Betting on range breakouts",
+   "quote": "\"80% of the attempts to break out will fail\"",
+   "id": "courses-brooks-trading-course-videos-trading-channels-30",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait after reports (F85)",
+   "timeframe": "5-min",
+   "context": "10:00 ET reports, FOMC 14:00; proxy: block 10:00 bar daily",
+   "entry": "First allowed signal bar is the 2nd bar after",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signal bar at report time",
+   "quote": "wait a bar or two before I enter",
+   "id": "courses-brooks-trading-course-videos-trading-channels-31",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Caution at end of day",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "I tend to get cautious at the end of the day",
+   "id": "courses-brooks-trading-course-videos-trading-channels-32",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climactic run corrects ~10 bars, two legs",
+   "timeframe": "weekly",
+   "context": "After 11 consecutive weekly bull bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the market usually will correct for about 10 bars and two",
+   "id": "courses-brooks-trading-course-videos-trading-channels-33",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day open is a final-hour magnet (M89, unmeasured)",
+   "timeframe": "5-min",
+   "context": "Price reasonably close to the open in last hour",
+   "entry": "",
+   "stop": "",
+   "exit": "Possible target after 15:00 if it holds on ETFs",
+   "avoid": "",
+   "quote": "if the market's reasonably close to it, it'll be a magnet in",
+   "id": "courses-brooks-trading-course-videos-trading-channels-34",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "HFT weakens signal bars",
+   "timeframe": "5-min",
+   "context": "Often must buy a bull bar closing above prior high, entering later",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "HFT makes signal bars less reliable",
+   "id": "courses-brooks-trading-course-videos-trading-channels-35",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Keep hard daily stops",
+   "timeframe": "any",
+   "context": "Brooks has no daily loss limit; channel days expect more stop-outs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He trades without a daily loss limit; we keep our hard daily stops.",
+   "id": "courses-brooks-trading-course-videos-trading-channels-36",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-channels.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

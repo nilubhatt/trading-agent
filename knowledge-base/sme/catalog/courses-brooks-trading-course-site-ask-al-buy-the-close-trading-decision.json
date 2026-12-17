@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+ "hash": "29affa8027c2e64d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:21:42+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased transcript of a single 2016 chart; no ETF-specific info, no stop sizes, no measured-move calculation details, no test results. QA12 is explicitly untested; 3-bar count is an optimizable parameter. References to B41, B85, F40, B52, P1, F70 etc. are undefined in this source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Urgency: buying at market instead of limits",
+   "timeframe": "5-minute",
+   "context": "Rally after many early reversals; traders buying as bars open",
+   "entry": "Signs of strength: bulls' limit orders at prior bar close do not fill; bars not trading below prior bar's close",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Too many traders are buying the market instead of buying with limit orders.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-buy-the-close-trading-decision-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Who is making money test",
+   "timeframe": "5-minute",
+   "context": "Assess stop bears, limit bears, stop bulls, limit bulls",
+   "entry": "If only buying the market works, expect higher prices, likely a measured move up",
+   "stop": "",
+   "exit": "Measured move up target (unspecified size)",
+   "avoid": "",
+   "quote": "if only buying the market\n  works, the market will probably go higher, likely a measured move up",
+   "id": "courses-brooks-trading-course-site-ask-al-buy-the-close-trading-decision-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Do not short strong rally at resistance",
+   "timeframe": "5-minute",
+   "context": "Expanding-triangle bottom, strong reversal up, strong trend prior week; price at high of day / 60-minute MA",
+   "entry": "Buy closes or wait for a pullback rather than short",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting at resistance in this context",
+   "quote": "At resistance\n  (high of the day, 60-minute MA) he would not short; buy closes or wait for a pullback.",
+   "id": "courses-brooks-trading-course-site-ask-al-buy-the-close-trading-decision-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Third push = consecutive buy climax",
+   "timeframe": "5-minute",
+   "context": "Third push up in a rally",
+   "entry": "Buying here needs a wide stop and patience",
+   "stop": "Wide (size not given)",
+   "exit": "Expect some more upside, then likely sideways",
+   "avoid": "",
+   "quote": "Bar 31 was the third push up (consecutive buy climaxes): some more upside, then likely sideways.\n  Buying a consecutive buy climax at resistance needs a wide stop and patience.",
+   "id": "courses-brooks-trading-course-site-ask-al-buy-the-close-trading-decision-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA12 urgency filter (untested)",
+   "timeframe": "5-minute",
+   "context": "≥3 consecutive bars each with low > prior bar's close (bull; mirror for bear) marks leg 'urgent'",
+   "entry": "Allow buy-the-close entries (B41/B85) in the urgent direction",
+   "stop": "",
+   "exit": "Urgent status ends when a bar's low trades below the prior close",
+   "avoid": "Block counter-trend fades (B13, B42 mirror, B65) while urgent",
+   "quote": "if ≥ 3 (O) consecutive bars each have low > the prior bar's close\n  (bull; mirror for bear), mark the leg \"urgent\"",
+   "id": "courses-brooks-trading-course-site-ask-al-buy-the-close-trading-decision-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measuring unfilled limit at prior close",
+   "timeframe": "5-minute",
+   "context": "Bar-based proxy",
+   "entry": "Next bar's low stays above prior bar's close = limit at close unfilled",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Unfilled limit at the prior close\" can be measured on bars: the next bar's low stays above the close.",
+   "id": "courses-brooks-trading-course-site-ask-al-buy-the-close-trading-decision-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/buy-the-close-trading-decision.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

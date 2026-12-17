@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+ "hash": "cbd76c413ae827ea",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Video and charts not seen; digest only. Emini point/tick figures not translated to ETFs. Many setups lack explicit stops/targets in Brooks; candidate rules A6-A8 are untested with operator-chosen (O) parameters. Source uses 10-bar EMA; notes keep 20-bar. 'Strong', 'big', 'far from MA' undefined beyond candidate thresholds. Half-bar scalps flagged as likely failing costs.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Sell The Close in bear trend",
+   "timeframe": "2-minute (Emini)",
+   "context": "Bear trend, always in short",
+   "entry": "After a big bear bar closing on/near its low following another bear bar: sell near the close, sell stop 1 tick below its low, or limit orders on very big fast bars",
+   "stop": "not stated",
+   "exit": "Scalp ~ half average bar range",
+   "avoid": "A bar can change in its last seconds",
+   "quote": "the minimum signal is a big bear bar closing on or near its low after\n  another bear bar (\"always in short\")",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ii breakout mode, side chosen by second inside bar",
+   "timeframe": "2-minute (Emini); 5-minute in candidate A6",
+   "context": "ii = two consecutive inside bars, a small triangle / breakout mode",
+   "entry": "If 2nd inside bar is strong bear bar closing near low: only sell stop 1 tick below ii low; mirror for bulls; otherwise no trade. Live next bar (variant 3 bars)",
+   "stop": "1 tick beyond the first inside bar's far extreme",
+   "exit": "Target 2R (candidate A6, untested)",
+   "avoid": "Taking the opposite side to the second inside bar",
+   "quote": "If the second inside bar is a strong bear bar closing near its low, favour **only** the sell below.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ii in bear trend often final bear flag",
+   "timeframe": "2-minute",
+   "context": "Bear trend with ii",
+   "entry": "Price breaks out, returns to the ii (magnet) and reverses",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An ii in a bear trend is often the **final bear flag**: price breaks out, comes\n  back to the ii (a magnet) and reverses.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalp size about half average bar range",
+   "timeframe": "2-minute",
+   "context": "Emini: 4-pt bars -> 2-pt scalp; 20-pt bars -> 5-10; 2-3-pt bars -> ~1",
+   "entry": "Sell 1 tick below signal bar",
+   "stop": "",
+   "exit": "Bracket target 8 ticks; limit needs 1 extra tick, so price must fall 10+ ticks below bar for 2-pt scalp",
+   "avoid": "Notes say half-bar scalps likely fail ETF spread costs on 5-min bars",
+   "quote": "**Scalp size** ≈ half the average bar range (4-point bars → 2-point scalp; 20-point bars → 5–10;\n  2–3-point bars → about 1).",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Micro/parabolic wedge attracts profit-taking",
+   "timeframe": "2-minute",
+   "context": "Three legs down on smaller TF or accelerating bodies",
+   "entry": "",
+   "stop": "",
+   "exit": "Shorts must decide fast",
+   "avoid": "",
+   "quote": "Three legs down on a smaller time frame (micro wedge) or accelerating bodies (parabolic wedge)\n  attract profit-taking; shorts must decide fast.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal from strong micro channel is minor",
+   "timeframe": "2-minute",
+   "context": "7-bar bear micro channel after three big bear bars",
+   "entry": "Bears may sell higher",
+   "stop": "",
+   "exit": "Scalpers get in and out",
+   "avoid": "Treating first reversal up as major",
+   "quote": "The first reversal up from a 7-bar bear micro channel after three big bear bars is usually\n  **minor**.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong reversal bar far from EMA targeting EMA",
+   "timeframe": "2-minute source; 5-minute candidate A7",
+   "context": "Bear trend; bar low >= 2.0 x R20 below EMA; good bull signal bar range >= 1.0 x R20",
+   "entry": "Buy stop 1 tick above the bull bar",
+   "stop": "1 tick below its low; variant below the leg's low",
+   "exit": "EMA value at entry; skip if < 1R away. Mirror for shorts (untested)",
+   "avoid": "Near the EMA the same bar is a with-trend signal instead",
+   "quote": "**Far from it**, a strong bull\n  bar often starts a climactic reversal up toward the moving average (a magnet)",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Near MA bear reversal bars are sells",
+   "timeframe": "2-minute",
+   "context": "Bear trend, price near the moving average",
+   "entry": "Sell bear reversal bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Near the moving average**, bear reversal bars are sell signals.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversing is hard; don't trade when not at best",
+   "timeframe": "any",
+   "context": "",
+   "entry": "Most traders exit, wait a bar or two, then trade the new direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when not at your best",
+   "quote": "most traders exit, wait a bar or two, then trade the new way. If not\n  at your best, don't trade.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Consecutive strong bull bars = always in long",
+   "timeframe": "2-minute",
+   "context": "Consecutive bull bars with decent bodies closing on highs",
+   "entry": "Buy the close, even a smaller bull bar with top tail",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Consecutive bull bars with decent bodies closing on their highs = always in long.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "After sell climax three bull bars suggest second leg up",
+   "timeframe": "2-minute",
+   "context": "After sell climax; 5-bar bull micro channel and low 1 sell can precede small-pullback bull trend",
+   "entry": "Scalpers often buy a point or two below a bar with stop below it",
+   "stop": "Below the bar",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a sell climax, three bull bars suggest a second leg up.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "9-tick trap",
+   "timeframe": "2-minute",
+   "context": "Stop-entry bears 1 tick below a bar need 10 ticks for 2 points; limit bulls scaling in 2 points lower need only 9",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**9-tick trap**: stop-entry bears 1 tick below a bar need 10 ticks for 2 points; limit bulls\n  scaling in 2 points lower need only 9.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight trading range: no stop entries, mostly avoid",
+   "timeframe": "2-minute",
+   "context": "Consecutive dojis / small-bar tight range (e.g. 8 bars)",
+   "entry": "Buy low, sell high with limits only",
+   "stop": "",
+   "exit": "Quick exits; even 1-pt scalp needed limits",
+   "avoid": "Stop-entry buys after two bear bars in range; most traders should avoid small-bar tight ranges",
+   "quote": "Small-bar tight ranges are a limit-order\n  market most traders should avoid.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "After parabolic wedge and reversal, no stop-entry sell",
+   "timeframe": "2-minute",
+   "context": "Four bars with no bull body after parabolic wedge and reversal still favour second leg sideways to up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry sells there; bear bar closing at low but not below prior low is less bearish",
+   "quote": "Four bars with no bull body after a parabolic wedge and reversal still favour a second leg sideways to up; no stop-entry\n  sell there.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Higher-low double bottom after parabolic wedge sell-off",
+   "timeframe": "2-minute",
+   "context": "After parabolic wedge sell-off; major reversal on 2-min = 10+ bars up (~20 min), minor on 5/15-min",
+   "entry": "Buy stop above the signal bar",
+   "stop": "Below the signal bar",
+   "exit": "not stated",
+   "avoid": "",
+   "quote": "A **higher-low double bottom after a parabolic\n  wedge sell-off** is a common, reliable buy.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ioi / ioii breakout mode side by third bar",
+   "timeframe": "2-minute",
+   "context": "ioi or ioii breakout mode",
+   "entry": "Third bar bull closing near high: buys only; closing near low below MA: sells only",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying at top of range/triangle is lower probability; bias >50% but not 60%",
+   "quote": "If the\n  third bar is a bull bar closing near its high, favour buys only; a bar closing near its low below the\n  moving average favours sells only.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout bar above last 15 bars",
+   "timeframe": "2-minute",
+   "context": "Big bull bar closing above high of last 15 bars, even after bad buy signal",
+   "entry": "Buy the close, above its high, or after follow-through bar; scale in on consecutive big bull bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big bull bar closing above the high of the last **15 bars** is a strong breakout even after a bad\n  buy signal",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement relative to opposite bars",
+   "timeframe": "2-minute; candidate A8 uses 0.25 x R20",
+   "context": "Long in trade",
+   "entry": "",
+   "stop": "1 tick below a strong bear bar; ~4 ticks (0.25 x R20 in A8) below a bull bar or weak bear bar, only moved up",
+   "exit": "Target 2R (A8, untested)",
+   "avoid": "",
+   "quote": "get out 1 tick below a **strong bear bar**, and about **4 ticks** below\n  a bull bar or a weak bear bar.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Shrinking bodies in micro channel -> tight range",
+   "timeframe": "2-minute",
+   "context": "7-bar bull micro channel with shrinking bodies; bears making money raises trading-range chance",
+   "entry": "Third-leg-up high 1 credible buy",
+   "stop": "",
+   "exit": "Quick exit likely",
+   "avoid": "",
+   "quote": "A 7-bar bull micro channel with shrinking bodies suggests profit-taking and a coming tight range.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalping results and win rates",
+   "timeframe": "2-minute",
+   "context": "Two hours ~18 points (~$900/contract before commissions); 50+ scalps/day; skilled scalpers win 80-90% over 10-30 trades/day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Most traders should swing with stops instead",
+   "quote": "A few very skilled scalpers win **80–90%**\n  over **10–30** trades a day. Most traders should swing with stops instead.",
+   "id": "courses-brooks-trading-course-site-articles-scalping-2-minute-emini-chart-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/scalping-2-minute-emini-chart.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

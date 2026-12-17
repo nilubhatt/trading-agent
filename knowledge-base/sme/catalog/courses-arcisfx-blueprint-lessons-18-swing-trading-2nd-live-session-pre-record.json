@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+ "hash": "7549fb08a5bf9515",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:25:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is EURUSD daily/4H forex, notes from frames only (spoken commentary not captured). No exit/target rules, no N/M values for impulse detection, no swing-pivot parameters, no test results or win rates. Fake-breakout warning signs not described. MA colour mapping is a guess. Applicability to the 8 ETFs intraday is untested.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "No entries directly at S/R; wait for confirmation",
+   "timeframe": "daily/4H (taught); intraday version proposed",
+   "context": "Price at horizontal support or resistance",
+   "entry": "Only after confirmation of breakout or reversal (candle close beyond, or reversal candle)",
+   "stop": "Slightly beyond the level",
+   "exit": "Not specified",
+   "avoid": "Entering straight at the level",
+   "quote": "**Don't enter directly at support/resistance.** Wait for confirmation of a breakout or a reversal. Stop slightly beyond the level.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "S/R definition and confluence",
+   "timeframe": "daily",
+   "context": "Support = where price tends to stop falling; resistance = where it stops rising",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candlestick patterns or divergence at these levels raise the odds.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fake breakouts of S/R",
+   "timeframe": "daily",
+   "context": "Failed breaks of major S/R; source suggests studying warning signs but gives none",
+   "entry": "",
+   "stop": "Just beyond S/R zones",
+   "exit": "",
+   "avoid": "",
+   "quote": "study failed breaks (fake breakouts) and what warned of them",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Order block retest",
+   "timeframe": "4H/daily taught; 5m/15m untested",
+   "context": "Consolidation before a sharp move; OB = last opposite-colour candle before impulse (e.g. move > N x ATR in M bars); zone = that candle's high-low",
+   "entry": "First retest of the zone",
+   "stop": "Beyond the zone / near OB boundary",
+   "exit": "Not specified",
+   "avoid": "Lower timeframes less reliable",
+   "quote": "Entry on first retest, stop beyond the zone. Fully codable.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Order block identification",
+   "timeframe": "4H/daily",
+   "context": "Higher timeframes more reliable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**the last bullish (or bearish) candle before the strong move** is the order block. Higher timeframes (4H, daily) are more reliable.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Market structure break then retest",
+   "timeframe": "daily/4H taught",
+   "context": "MSB = close beyond last swing high in downtrend or last swing low in uptrend, signals trend change",
+   "entry": "Only on retest or confirming pattern after MSB",
+   "stop": "Near boundary of the order block",
+   "exit": "Not specified",
+   "avoid": "Trading the MSB break itself",
+   "quote": "**Don't trade the MSB itself;** wait for a retest or a confirming pattern. Stop near the boundary of the order block (or hedge).",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fib 0.618-0.786 pullback into OB after MSB",
+   "timeframe": "daily (example); intraday untested",
+   "context": "After MSB, Fib from swing low to MSB high; pullback into order block",
+   "entry": "In 0.618-0.786 retracement zone overlapping order block",
+   "stop": "Beyond order block (implied)",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "**Fib 0.618–0.786 pullback after an MSB** into the order block = a high-quality entry zone, codable.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "EURUSD 2022 example",
+   "timeframe": "daily",
+   "context": "Single chart example, not a test result",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a Fibonacci retracement from the swing low to the MSB high showed the pullback holding in the 0.618–0.786 area before the up-move.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "20/50/100/200 SMA trend filter",
+   "timeframe": "setup timeframe",
+   "context": "20 short-term, 50 mid-term, 100 strong S/R in larger moves, 200 long-term institutional",
+   "entry": "Use as trend filter / dynamic S/R",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**20/50/100/200 SMA** set on the setup timeframe as trend filter.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Intraday transfer unverified",
+   "timeframe": "5m/15m",
+   "context": "Taught on daily/4H forex; intraday OB/MSB needs backtesting",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Intraday version means detecting OB/MSB on 5m/15m; whether that holds up is something to backtest.",
+   "id": "courses-arcisfx-blueprint-lessons-18-swing-trading-2nd-live-session-pre-record-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/18-swing-trading-2nd-live-session-pre-record.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

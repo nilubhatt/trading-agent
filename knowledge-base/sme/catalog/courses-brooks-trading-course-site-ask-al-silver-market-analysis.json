@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+ "hash": "47b6ec0557544a4a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:30:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is higher-timeframe (monthly/weekly/daily) silver analysis, paraphrased; no specific entry/stop/exit prices, no 5-minute rules, no test results. 'Second-entry', 'deep pullback', and 'tight channel' are undefined here. Silver is not in the ETF list; GLD link only via 'moves with gold'. No new candidate rules; refers to B1/B5/B52/B90/B14 not included.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Weekly three-push buy climax: expect pullback to prior higher lows",
+   "timeframe": "weekly",
+   "context": "Parabolic buy climax with three pushes on weekly chart (silver, moves with gold)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weekly: parabolic buy climax with three\n  pushes; if three or four consecutive bear bars close on their lows, expect a pullback to prior higher\n  lows.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Major reversal needs pullback, higher low, then reversal up",
+   "timeframe": "weekly",
+   "context": "Bottom not strong enough for a major reversal",
+   "entry": "After pullback and higher low, then reversal up",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bottom not strong enough for a major reversal: bulls need a pullback, a higher low, then a\n  reversal up.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "After three pushes up, expect a couple of legs down before major trend reversal",
+   "timeframe": "weekly/daily",
+   "context": "Three pushes up / consecutive buy climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After three pushes up it probably needs a couple of legs down before a major trend\n  reversal.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No position trades before FOMC report",
+   "timeframe": "position (multi-day)",
+   "context": "Ahead of FOMC report",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Position-trading before FOMC report",
+   "quote": "Would not position-trade before the FOMC report.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Volatility handled with smaller size, not avoidance",
+   "timeframe": "any",
+   "context": "Highly volatile market",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Too volatile to trade is \"total nonsense\"; trade a smaller position.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Consecutive buy climaxes raise risk of two legs down",
+   "timeframe": "weekly/daily",
+   "context": "Consecutive buy climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Consecutive buy climaxes raise\n  the risk of a couple of legs down.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry short after strong breakout at resistance; or buy deep pullback",
+   "timeframe": "daily",
+   "context": "Strong daily breakout reaching resistance",
+   "entry": "Preferred: second-entry short at resistance; alternative: buy a deep pullback (possibly months away)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong daily breakout at resistance: he prefers a second-entry\n  short there; if trading it he would buy a deep pullback, possibly months away.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fixed-dollar risk sizing handles volatility",
+   "timeframe": "5-minute",
+   "context": "Notes' interpretation for ETF code",
+   "entry": "Shares = $100 / risk per share",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Volatility is handled by size, not by avoidance: our fixed-dollar risk (shares = $100 / risk) already\n  does this for UNG and others.",
+   "id": "courses-brooks-trading-course-site-ask-al-silver-market-analysis-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/silver-market-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

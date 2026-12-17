@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+ "hash": "8b9b58bb00c74d8c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:30:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased transcript; bar numbers refer to unseen charts, so setups lack defined entry conditions. No test results; QA21 is untested. How small to size for scaling in and how to define 'true swing stop' are not quantified beyond examples.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Avoid the in-between 'skunk' stop",
+   "timeframe": "5-minute",
+   "context": "Entering in a trend after a climax; choosing a stop",
+   "entry": "",
+   "stop": "Either a tight/early exit or a true swing stop with small size to allow scaling in; not the middle",
+   "exit": "Early exit and re-buy if trend resumes",
+   "avoid": "Stops near a 50% pullback or at the bottom of the recent buy climax (a magnet)",
+   "quote": "Either exit early and re-buy if the trend resumes, or use a true swing stop and trade small enough to\n  scale in. \"Anything in between those two choices is, I think, a losing strategy.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-skunk-stops-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "50% pullback stop gets hit then market bounces",
+   "timeframe": "5-minute",
+   "context": "Beginners place stops near a 50% pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop near 50% pullback; strong bulls buy there, expect bounce off it",
+   "quote": "Beginners choose an in-between stop near a 50% pullback; strong bulls buy there, so expect a bounce off\n  it.",
+   "id": "courses-brooks-trading-course-site-ask-al-skunk-stops-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Do not place stop just below bottom of recent buy climax",
+   "timeframe": "5-minute",
+   "context": "Long bought at a bar close after a buy climax",
+   "entry": "Buy at bar close (example: bar 26)",
+   "stop": "Not below climax bottom (bar 24); instead exit early (below 27 or on 29 close) or very wide (below bar 14)",
+   "exit": "Early exit a few bars after entry",
+   "avoid": "Stop below the bottom of the recent buy climax, which acts as a magnet",
+   "quote": "Below 24, the bottom of the recent buy climax and a magnet, is \"the one place where you do not\n  want to put your stop.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-skunk-stops-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Test of the open on trading-range day supports wide stop",
+   "timeframe": "5-minute",
+   "context": "Trading-range day, pullback testing the day's open after a buy climax; many stops sit below the climax bars",
+   "entry": "Buy at bar close near test of the open (example: bar 46)",
+   "stop": "Very wide (below bar 33) rather than just below prior bar (45)",
+   "exit": "Or early exit below 48, 49 or 50",
+   "avoid": "Stop below 45 (just below the climax area where many stops sit)",
+   "quote": "Knowing it was a test of the open on a trading-range day makes the wide stop easier to hold.",
+   "id": "courses-brooks-trading-course-site-ask-al-skunk-stops-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Short stop placement example",
+   "timeframe": "5-minute",
+   "context": "Short sold at bar-14 close",
+   "entry": "Sell close of bar 14",
+   "stop": "Above bar 13, or above bar-5 high; both acceptable",
+   "exit": "Watch bars 15–16, probably exit above 16",
+   "avoid": "",
+   "quote": "Selling 14 and exiting above 13 is reasonable (others put the stop above the bar-5 high, not much\n  higher: also fine).",
+   "id": "courses-brooks-trading-course-site-ask-al-skunk-stops-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA21 candidate: test middle stop as third arm (untested)",
+   "timeframe": "5-minute",
+   "context": "Bench entries comparing signal-bar vs swing-extreme stops",
+   "entry": "Bench entries",
+   "stop": "Third arm: 50% point between signal-bar stop and swing-extreme stop, or low of last climax bar, whichever nearer",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks predicts this arm loses to both others.",
+   "id": "courses-brooks-trading-course-site-ask-al-skunk-stops-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/skunk-stops.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

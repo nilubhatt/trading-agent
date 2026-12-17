@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+ "hash": "afdce04bdfe25862",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:27:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete entry/stop/target rules for the inside-bar breakout are given; 'singles' and 'positive math' are not quantified. Interpretation items and QB5 are the knowledge base's own notes, not Brooks, and are untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Timeframe does not matter for patterns",
+   "timeframe": "any intraday (15-min, 5-min)",
+   "context": "Asked about inside-bar breakout on 15-min chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The timeframe doesn't matter: without scales you can't tell a 15-minute chart from a 5-minute one, and computers trade them all.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Pattern edge decays within days",
+   "timeframe": "any",
+   "context": "HFT firms switch algorithms every few days and fade found patterns",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on a pattern because it worked the last several days",
+   "quote": "A pattern can work well on one timeframe for several days and then stop; high-frequency firms switch algorithms every few days (two days, five days) and take the other side once a pattern is found.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Judge trades by context, setup and positive math",
+   "timeframe": "any",
+   "context": "Evaluate context and setup quality plus stop/target/probability",
+   "entry": "Only when context and setup are good and math is positive",
+   "stop": "",
+   "exit": "",
+   "avoid": "Hunting a 'golden goose' setup",
+   "quote": "Ask whether context and setup are good and whether stop, target and probability give positive math, rather than hunting a \"golden goose\".",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Chasing perfect setups loses money",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "Aim for singles (modest gains)",
+   "avoid": "Searching for perfect setups",
+   "quote": "Chasing perfect setups is \"a sure way to lose money\"; aim for singles, stay humble, keep a consistent basic toolset.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Every buy needs a willing institutional seller",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every buy needs an institution willing to sell to you.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big moves just before bar close on watched timeframes",
+   "timeframe": "1, 3, 5, 15, 60 minute",
+   "context": "Institutions work the end of every bar; markets are fractal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Institutions work the end of every bar; widely watched timeframes (1, 3, 5, 15, 60 minute) have more computers watching and often make big moves just before the bar closes.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test entries-at-close with one-bar delay (interpretation, not Brooks)",
+   "timeframe": "5-minute",
+   "context": "5-min bar close is noisy due to late-bar moves",
+   "entry": "Test sensitivity to a one-bar entry delay",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big moves just before bar close imply that a 5-minute bar's close is noisy; entries \"at the close\" should be tested with a one-bar delay sensitivity.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB5 stability check (untested, not a trade rule)",
+   "timeframe": "research",
+   "context": "Edge expected to drift over days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting setups whose result depends on a single quarter",
+   "quote": "QB5 (untested): stability check, not a trade rule: for every setup, report expectancy per calendar quarter and per symbol; flag any setup whose result depends on a single quarter.",
+   "id": "courses-brooks-trading-course-site-ask-al-perfect-trade-setups-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/perfect-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

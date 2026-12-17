@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+ "hash": "52b582ad0071dca4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:03:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only the topic outline was read; the video and slides were not. The three kinds of protection are not named. No test results; A20 is untested. 'Good signal bar', trend-disappointment management and trapped-trade handling are not defined. The 10-bar window is marked (O).",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Market risk vs mistakes",
+   "timeframe": "any",
+   "context": "Losses from probability, not errors; experienced traders keep losses small and need rules to avoid big losses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About **market risk**: losses that come from probability, not from mistakes",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Three kinds of protection per trade",
+   "timeframe": "any",
+   "context": "Every trade should have three kinds of protection; the three are not listed in the source",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "every trade should have\n  three kinds of protection (not listed on the page)",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No mental stops",
+   "timeframe": "any",
+   "context": "Brooks does not recommend mental stops; the notes say the system already uses hard stops on every trade",
+   "entry": "",
+   "stop": "Use actual (hard) stops, not mental ones",
+   "exit": "",
+   "avoid": "Mental stops",
+   "quote": "Mental stops are not recommended.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Re-enter after stop-out if trend resumes",
+   "timeframe": "any",
+   "context": "Stopped out of a trade and the trend then resumes",
+   "entry": "Get back in when trend resumes",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If you are stopped out and the trend then resumes, you can get back in.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trends disappoint; change management when premise changes",
+   "timeframe": "any",
+   "context": "All trends eventually disappoint; if the trade's premise changes, management style should change (notes map this to exits X11, X30, X75)",
+   "entry": "",
+   "stop": "",
+   "exit": "Adjust management when premise changes",
+   "avoid": "",
+   "quote": "If the premise of the trade changes, the management style should change too.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trapped in a losing trade",
+   "timeframe": "any",
+   "context": "Reasonable entries usually allow an exit without a loss",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at breakeven often possible after a reasonable entry",
+   "avoid": "",
+   "quote": "reasonable entries usually allow an exit without a loss",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A20 one re-entry after with-trend stop-out (untested candidate)",
+   "timeframe": "5-minute bars",
+   "context": "With-trend trade (B8, B12, B20, B41, A12, A13) stopped out; trend still holds: >=14 of last 20 closes on trade's side of EMA",
+   "entry": "Within 10 bars of stop-out, new good signal bar in original direction; enter on its stop; once per original trade",
+   "stop": "1 tick beyond extreme of the move that stopped the first trade",
+   "exit": "Target 2R",
+   "avoid": "More than one re-entry per original trade; trend context no longer holding; beyond 10 bars",
+   "quote": "Within 10 bars (O), if trend\n  context still holds on the trade's side (rules.md: ≥ 14 of the last 20 closes on that side of the EMA)\n  and a new good signal bar in the original direction appears, re-enter on its stop, once per original\n  trade.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "A20 re-entry counts as new risk",
+   "timeframe": "intraday",
+   "context": "Re-entry is a new $100 trade counting toward the daily 1% stop; overlaps B20's built-in re-entries (max 3 a day) and B15",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Double-counting with B20 re-entries / B15",
+   "quote": "the re-entry is a new $100 trade; it counts toward the daily 1% stop.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-when-good-trade-goes-bad-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-when-good-trade-goes-bad.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

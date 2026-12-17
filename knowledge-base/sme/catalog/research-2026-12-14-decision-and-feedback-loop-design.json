@@ -1,0 +1,308 @@
+{
+ "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+ "hash": "6b979bcc186be2df",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:26:30+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Proposal only; no test results reported. Strategies noise_area_momentum, vwap_reversion and orb_placeholder are named without entry/stop/exit definitions; regime, gamma and pace computations are not defined. exp-0007/exp-0009 evidence not given. ORB example stop/target logic unspecified.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Sit out low-pace sessions (EQ-001)",
+   "timeframe": "5-min",
+   "context": "Equity group rulebook row, status paper; Nil's rule",
+   "entry": "none",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade when pace < 0.75 of normal",
+   "quote": "| EQ-001 | `pace < 0.75` | sit out | paper | rules/sit-out-quiet-markets.md | Nil's rule |",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-01",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No new entries near FOMC (EQ-002)",
+   "timeframe": "intraday",
+   "context": "FOMC event day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No new entries when minutes_to_event < 30 on FOMC day",
+   "quote": "| EQ-002 | `event_day == \"FOMC\" and minutes_to_event < 30` | no new entries | paper | calendar | Nil's rule |",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-02",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend + negative gamma allows noise-area momentum (EQ-010, shadow)",
+   "timeframe": "5-min",
+   "context": "regime == trend and gamma == negative; shadow status only (logged, no orders)",
+   "entry": "Allow noise_area_momentum strategy, size x1.0 (strategy details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| EQ-010 | `regime == \"trend\" and gamma == \"negative\"` | allow `noise_area_momentum`, size x1.0 | shadow | research/2026-12-14-... | exp-0007 |",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-03",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range regime allows VWAP reversion at half size (EQ-011, shadow)",
+   "timeframe": "5-min",
+   "context": "regime == range; shadow status",
+   "entry": "Allow vwap_reversion strategy, size x0.5 (details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| EQ-011 | `regime == \"range\"` | allow `vwap_reversion`, size x0.5 | shadow | ... | exp-0009 |",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-04",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default ORB placeholder (EQ-099)",
+   "timeframe": "5-min",
+   "context": "Fallback row when no earlier row fires; example: long when price closed 0.1 ATR above 15-min high, above VWAP, pace 82%",
+   "entry": "Opening-range strategy allowed; example long SPY after close 0.1 ATR above 15-minute high, above VWAP",
+   "stop": "Example stop 602.90 vs OR high 604.12 (below OR high)",
+   "exit": "",
+   "avoid": "",
+   "quote": "price closed 0.1 ATR above the 15-minute high, above\nVWAP; market pace 82% of normal",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-05",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First-match decision table",
+   "timeframe": "",
+   "context": "Rulebook evaluation",
+   "entry": "Rows checked top to bottom; first row whose conditions all hold decides",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "rows are checked top to bottom, the first row whose\nconditions all hold decides.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-06",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rows can only select, block or scale down",
+   "timeframe": "",
+   "context": "Rulebook limits",
+   "entry": "",
+   "stop": "Risk gate, 1% daily stop, 10% drawdown halt and caps cannot be loosened",
+   "exit": "",
+   "avoid": "Size multiplier > 1",
+   "quote": "A row can only **select** strategies, **block** entries or **scale size down** (multiplier ≤ 1).",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-07",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Judge process and outcome separately",
+   "timeframe": "",
+   "context": "Nightly review",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Changing a rule because of a good-process loss; crediting a rule for a bad-process win",
+   "quote": "A good-process loss is never, by itself, a reason to change a rule.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-08",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Label skipped signals too",
+   "timeframe": "",
+   "context": "For sit-outs, blocked and shadow rows compute what they would have made with same exits",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Filters are rules too, and they get judged.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-09",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Walk-forward validation threshold",
+   "timeframe": "1-min bars since 2016",
+   "context": "Yearly folds with real spread plus slippage allowance",
+   "entry": "Candidate must win >=70% of folds and the most recent fold",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Must win in at least 70% of folds and in the most recent fold.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-10",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Random-entry benchmark",
+   "timeframe": "",
+   "context": "Same exits, sizing; random entry times/directions, 200+ runs",
+   "entry": "Candidate must beat >=95% of random runs",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The candidate must beat at least 95% of them. This is the test that separates a real\n   entry signal from good exits plus luck.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-11",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Deflated Sharpe and PBO limits",
+   "timeframe": "",
+   "context": "Uses trial register count of variants",
+   "entry": "Deflated Sharpe >= 0.95; PBO < 0.2 (CSCV, 16 blocks)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Deflated Sharpe ratio** ≥ 0.95, using the number of variants ever tried from the trial register.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-12",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shadow incubation before paper orders",
+   "timeframe": "",
+   "context": "New row or strategy after passing ladder",
+   "entry": "Promote only if shadow results within backtest band after >=20 trades and 10 sessions",
+   "stop": "",
+   "exit": "",
+   "avoid": "Parameter tweaks exempt: can go live next day",
+   "quote": "runs in **shadow** (logged, no orders) for\n  at least 20 trades and 10 sessions.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-13",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "CUSUM automatic demotion",
+   "timeframe": "",
+   "context": "Live row R drifting below tested expectation",
+   "entry": "",
+   "stop": "",
+   "exit": "When CUSUM trips, row moved to shadow automatically; Nil told",
+   "avoid": "Rows with zero trades in 60 sessions flagged for review",
+   "quote": "Demotion only ever\n  reduces trading, so it can be automatic; promotion never is.",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-14",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measure execution lag before moving runner",
+   "timeframe": "5-min",
+   "context": "Lambda each minute means order can lag bar close up to a minute",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the lag costs more than about 0.05 R per trade over 20+ trades, move the\n  runner to an always-on server on Alpaca's streaming bars",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-15",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Replay mismatch blocks rule changes",
+   "timeframe": "nightly",
+   "context": "Re-run engine on stored bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Applying rule changes on a night with replay mismatch",
+   "quote": "A mismatch raises an alert and blocks that night's rule changes",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-16",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Alpaca Algo Trader Plus data",
+   "timeframe": "",
+   "context": "Already paid $99/month",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "All-exchange real-time stock data, unrestricted history since 2016, OPRA options feed, 10,000 history calls/min",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-17",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SpotGamma has no data API",
+   "timeframe": "",
+   "context": "Gamma levels; build own proxy instead",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Their page documents no data API, so it can't feed the code. Don't buy; build our own proxy first",
+   "id": "research-2026-12-14-decision-and-feedback-loop-design-18",
+   "source": "knowledge-base/research/2026-12-14-decision-and-feedback-loop-design.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

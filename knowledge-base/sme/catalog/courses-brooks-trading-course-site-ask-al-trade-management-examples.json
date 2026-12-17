@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+ "hash": "1ea78f52ad845f37",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:43:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased transcript referencing chart bar numbers without the chart. QA23 is explicitly untested; no test results. 'Good trend bar' and 'wide stop' are not quantified. Overlaps with X30/X30b, X11, F10 are referenced but not defined here.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Exit fade when opposite breakout gets follow-through",
+   "timeframe": "intraday (5-min chart in source)",
+   "context": "Holding a short/fade; bull breakout of a bear flag gets follow-through",
+   "entry": "If flat, consider getting long (reverse)",
+   "stop": "n/a",
+   "exit": "Exit immediately once breakout has follow-through",
+   "avoid": "Do not scale in to reduce the loss",
+   "quote": "Once a bull breakout of a bear flag has follow-through, the trade is bad whatever the idea was: exit at once, do not scale in to",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Mechanical exits reduce stress",
+   "timeframe": "intraday",
+   "context": "Trade management",
+   "entry": "",
+   "stop": "",
+   "exit": "Use mechanical exits; sometimes exits early",
+   "avoid": "",
+   "quote": "Mechanical exits sometimes get him out\n  early but cut stress.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No first-entry short after consecutive bull bars closing on highs",
+   "timeframe": "5-min",
+   "context": "Strong rally, e.g. 3 of 4 bull bars closing on their highs",
+   "entry": "Wait for sideways action first before shorting",
+   "stop": "",
+   "exit": "",
+   "avoid": "First-entry or limit shorts after too many bars up; same as F10",
+   "quote": "He dislikes shorting after\n  consecutive bull bars, especially 3 of 4 closing on their highs; wants sideways first.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sell at MA to take long profits, not to short",
+   "timeframe": "intraday",
+   "context": "Rally reaches moving average",
+   "entry": "Not a short entry",
+   "stop": "",
+   "exit": "Take profits on longs at MA",
+   "avoid": "Shorting the MA test in a strong rally",
+   "quote": "He sells at the MA to take profits on longs, not to enter shorts.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Prior high is not necessarily resistance; strong rallies make measured moves",
+   "timeframe": "intraday",
+   "context": "Rally approaching a prior high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming the rally stops at a prior high",
+   "quote": "a rally reaching a prior high does not mean it stops there; a weak rally tests back down, a strong one\n  often makes a measured move from the bar height.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Managing a losing short with wide stop",
+   "timeframe": "intraday",
+   "context": "Short taken against a rally",
+   "entry": "Sell again below a later bear bar",
+   "stop": "Wide stop acceptable",
+   "exit": "Try to exit whole position at breakeven; exit on breakout with follow-through (measuring-gap risk), may reverse",
+   "avoid": "",
+   "quote": "Wide stops are acceptable; then sell again below a later bear bar and\n  try to exit the whole at breakeven. He usually exits on a breakout with follow-through (risk of a\n  measuring gap) and may reverse.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA23 / QA23b exit-and-reverse on follow-through (untested)",
+   "timeframe": "5-min",
+   "context": "Open fade (B13, B21, B40, B42, QA4, QA14, QA17); good trend bar against trade breaks most recent k=2 swing extreme",
+   "entry": "QA23b: enter opposite direction at close of follow-through bar",
+   "stop": "Below (beyond) the breakout bar",
+   "exit": "QA23: exit fade at follow-through bar close; QA23b target 2R",
+   "avoid": "",
+   "quote": "if a good\n  trend bar against the trade breaks the most recent k = 2 swing extreme and the next bar closes beyond\n  that bar's close (follow-through), exit at that close; variant QA23b also enter the other way at the\n  same close with a stop below the breakout bar, 2R.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-examples-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-examples.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

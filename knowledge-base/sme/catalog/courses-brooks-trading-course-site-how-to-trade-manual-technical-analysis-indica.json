@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+ "hash": "42cbe33241f40466",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:02:49+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Brooks gives no definition of 'strong breakout', 'buying pressure', or a list of S/R levels; no stop for the breakout trade. HM3/HM3b are the notes' interpretation, untested; X55, X61, X87, rules #23/#24, F70 referenced but not defined here. Chart images not seen. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Price action over indicators; focus on support/resistance",
+   "timeframe": "any",
+   "context": "Most profitable traders read price action at support and resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on indicators or gurus; indicators are a 'crutch' that hides the chart",
+   "quote": "Most profitable traders read price action, focused\n  on support and resistance and on how price behaves when it reaches them.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Basic breakout handling: hold to next S/R level",
+   "timeframe": "intraday",
+   "context": "Strong bull or bear breakout",
+   "entry": "Buy at the market in a strong bull breakout (mirror for bear)",
+   "stop": "Not specified by Brooks",
+   "exit": "Take partial or full profits at resistance (longs) / support (shorts)",
+   "avoid": "",
+   "quote": "in a strong bull breakout, traders buy at the market and hold until\n  price reaches resistance, where they take partial or full profits; in a strong bear breakout they\n  take profits at support.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks uses only a 20-bar EMA on price",
+   "timeframe": "5-minute (per notes)",
+   "context": "EMA acts as support and resistance and reveals trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Oscillators (notes' design choice)",
+   "quote": "His own chart: price plus a **20-bar EMA** only. Not strictly needed, but he uses it because it acts\n  as support and resistance and shows trades he might otherwise miss.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buying/selling pressure drives direction at S/R",
+   "timeframe": "any",
+   "context": "At support after a pullback or at resistance",
+   "entry": "Stronger buying pressure makes an up move more likely; mirror for selling",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stronger buying pressure makes an up move more likely, whether price is at support (after a\n  pullback) or has reached resistance; selling pressure is the mirror.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Good trading is mostly patient waiting",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Price is truth\"; the skill takes a long time; good trading is mostly boring waiting.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM3 Next-level profit target (untested)",
+   "timeframe": "5-minute",
+   "context": "Exit overlay for an existing host setup; untested candidate",
+   "entry": "Host setup's entry",
+   "stop": "Host setup's stop; opposite-signal exit and 15:55 flat unchanged",
+   "exit": "Long: 1 tick below nearest level above entry (day high so far, prior RTH high/low/close, today's 09:30 open, 60-min 20-bar EMA, Range(1..18) high from bar 19, confirmed k=2 swing highs of last 60 bars); skip levels <1R; if none in 1R-4R use 2R. Mirror for shorts",
+   "avoid": "Levels less than 1R from entry",
+   "quote": "For a long, the target is 1 tick below the nearest level above entry, from: the day's high so far",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM3b partial at level, trail rest (untested)",
+   "timeframe": "5-minute",
+   "context": "Variant of HM3",
+   "entry": "Host setup's entry",
+   "stop": "Host setup's stop",
+   "exit": "Half off at the HM3 level, remainder trailed as X55's last part",
+   "avoid": "",
+   "quote": "Variant HM3b (B: partial or full profits at resistance): half at the level, rest trailed as X55's last part.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-technical-analysis-indica-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/technical-analysis-indicators.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

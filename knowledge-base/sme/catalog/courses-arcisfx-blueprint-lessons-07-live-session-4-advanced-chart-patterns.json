@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+ "hash": "70e0b43c8cb40d57",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:22:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from on-screen frames only; spoken commentary and Q&A not captured. No targets, position sizes, confirmation filters, or stops given except for double top/bottom. Megaphone third-touch rule vague. False-breakout confirmation (N bars) and pivot tolerance undefined. MA length of red line unspecified. Examples are swing timeframes (daily/4H) on forex/indices/energy; no intraday test results reported.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Double top / double bottom neckline break",
+   "timeframe": "timeframe-neutral (source examples daily/4H; notes suggest 5m/15m)",
+   "context": "Two peaks (or troughs) at a similar level; failure to break signals reversal",
+   "entry": "Breakout of the neckline after the second peak/trough",
+   "stop": "Above second peak (double top) / below second trough (double bottom)",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Breakout of the neckline after the second peak/trough | Stop above/below the second peak/trough",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Cup and handle breakout",
+   "timeframe": "timeframe-neutral",
+   "context": "Rounded base then a small pullback handle",
+   "entry": "Breakout above the handle's resistance",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Enter on the breakout above the handle's resistance",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Flag / pennant continuation",
+   "timeframe": "several timeframes",
+   "context": "Sharp move (pole) then a small channel or converging triangle",
+   "entry": "Breakout in the direction of the pole",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Sharp move (pole) then a small channel or converging triangle; continuation | Breakout in the direction of the pole",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Ascending / descending triangle",
+   "timeframe": "timeframe-neutral",
+   "context": "Flat resistance with higher lows (bullish) or flat support with lower highs (bearish)",
+   "entry": "Breakout of the flat side",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Flat resistance with higher lows (bullish), or flat support with lower highs (bearish) | Breakout of the flat side",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Head and shoulders / inverse",
+   "timeframe": "timeframe-neutral",
+   "context": "Three peaks/troughs, middle one extreme; inverse at bottom of downtrend is bullish",
+   "entry": "Break of the neckline",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Break of the neckline | Inverse version at the bottom of a downtrend is bullish",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Megaphone (broadening) breakout",
+   "timeframe": "timeframe-neutral",
+   "context": "Higher highs and lower lows, expanding; most common in volatile markets",
+   "entry": "Breakout after the third touch of a boundary",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Notes call third-touch rule vague, lower priority",
+   "quote": "Trade the breakout after the third touch of a boundary | Most common in volatile markets",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rising / falling wedge",
+   "timeframe": "timeframe-neutral",
+   "context": "Converging channel; rising usually bearish, falling usually bullish",
+   "entry": "Break of the wedge against its slope",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Break of the wedge against its slope",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bump and run reversal",
+   "timeframe": "timeframe-neutral",
+   "context": "Sharp, unsustainable rise or fall then reversal back to prior trend",
+   "entry": "After the bump as the reversal starts",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "Enter after the bump as the reversal starts",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "False breakout fade",
+   "timeframe": "intraday 5m/15m per notes",
+   "context": "Price pokes through a level then falls back inside; notes: useful around opening range and prior-day high/low",
+   "entry": "Trade opposite direction once failure confirms (close back inside level within N bars, N undefined)",
+   "stop": "Not given",
+   "exit": "Not given",
+   "avoid": "Not given",
+   "quote": "False-breakout fade is especially useful intraday around the opening range and prior-day high/low.",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Handout charts use one short MA as trend guide",
+   "timeframe": "any",
+   "context": "Red short moving average on all handout charts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Charts in the handout all show price with one short moving average (red line) used as a trend guide.",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "No targets, sizes or filters given",
+   "timeframe": "any",
+   "context": "Rules incomplete; must be defined and tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No targets, sizes or confirmation filters were shown on screen; we must define them ourselves and test.",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Patterns are timeframe-neutral",
+   "timeframe": "intraday",
+   "context": "Examples are daily/4H swing; detect on intraday bars to stay flat by close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The patterns themselves are timeframe-neutral, so this lesson conflicts little with flat-by-close as long as we detect them on intraday bars.",
+   "id": "courses-arcisfx-blueprint-lessons-07-live-session-4-advanced-chart-patterns-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/07-live-session-4-advanced-chart-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

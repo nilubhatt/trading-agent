@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+ "hash": "2715f349b6b06343",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:21:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown, so bar numbers (28, 35, 45, 50, 52) cannot be mapped to price action. Entry trigger and stop below bar 28 are the reader's, not endorsed rules. 2-point target is ES-specific; ETF conversion is the KB's own untested candidate (QB28). Range-day classification references F51/F20 not defined here. 3-push bear flag question unanswered. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Bear channel that is really a trading range: buy low, scalp",
+   "timeframe": "intraday (chart bars, likely 5-min)",
+   "context": "Choppy day; bear channel acting as a range with no strong bear breakouts",
+   "entry": "Buy low in the range",
+   "stop": "",
+   "exit": "Take profits quickly; exit if a breakout fails",
+   "avoid": "Expecting swing targets before a breakout above the range with good follow-through",
+   "quote": "A choppy day: a bear channel that was really range trading, where buying low worked because there were no strong bear breakouts.",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range-day partial profit at scalp target",
+   "timeframe": "intraday",
+   "context": "Trading range day",
+   "entry": "",
+   "stop": "",
+   "exit": "Take at least half off after 2 ES points; with one contract take all at 2 points",
+   "avoid": "",
+   "quote": "On a range day \"I always take at least half off\" after two points; with one contract take it all at two points.",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stay cautious until bull breakout with follow-through",
+   "timeframe": "intraday",
+   "context": "Long scalps inside a range/bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Keep scalping management until breakout above the range top (bar 45 in example) with good follow-through",
+   "avoid": "",
+   "quote": "Stay cautious until a breakout above the range (45) with good follow-through.",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't let a near-target trade become a loser",
+   "timeframe": "intraday",
+   "context": "Trade nears but misses its target",
+   "entry": "",
+   "stop": "Move to breakeven or below a nearby bar",
+   "exit": "Exit at breakeven or below a nearby bar rather than letting price fall back below entry",
+   "avoid": "",
+   "quote": "If the trade nears but doesn't reach the target, don't let it fall back below entry: exit at breakeven or below a nearby bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big bear bar closing on its low shows active sellers",
+   "timeframe": "intraday",
+   "context": "Long position in range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big bear bar closing on its low (bar 50) showed sellers were active.",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "2R target too ambitious on range days (interpretation, not Brooks)",
+   "timeframe": "intraday",
+   "context": "Range day",
+   "entry": "",
+   "stop": "Breakeven protection on remainder",
+   "exit": "Scalp-size partial instead of 2R",
+   "avoid": "2R targets on range days",
+   "quote": "On range days a 2R target is too ambitious by his practice; a scalp-size partial plus breakeven protection is his management.",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB28 range-day management overlay (untested candidate)",
+   "timeframe": "intraday",
+   "context": "Day classified trading range (F51 / F20 TR)",
+   "entry": "",
+   "stop": "Once open profit reaches 0.5x scalp target, move stop on remainder to entry",
+   "exit": "Take at least half at scalp target = 0.10% of price, floor $0.10; single-unit trades exit fully at target",
+   "avoid": "",
+   "quote": "take at least half the position at a scalp target (ES 2 points, i.e. 0.10% of price, floor $0.10) and, once open profit reaches 0.5 x that target, move the stop on the rest to entry",
+   "id": "courses-brooks-trading-course-site-ask-al-bull-scalping-in-a-bear-channel-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bull-scalping-in-a-bear-channel.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

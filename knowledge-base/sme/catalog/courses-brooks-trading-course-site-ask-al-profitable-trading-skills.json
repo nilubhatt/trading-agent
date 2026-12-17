@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md",
+ "hash": "1b82119a688f96dc",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:27:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Q&A on trader development, not a setup. It gives no entry triggers, stops, targets, definitions of 'falling', 'rising', 'trading range' or 'weak rally', no timeframe and no test results. It points to F55 for the underlying rules, and F55 is not in this source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trade objectively with the market's direction",
+   "timeframe": "any",
+   "context": "Market clearly falling or rising",
+   "entry": "Falling market: sell regardless of opinion or news; rising market: buy",
+   "stop": "",
+   "exit": "",
+   "avoid": "Letting personal opinion or news override what the chart is doing",
+   "quote": "falling → sell whatever your opinion or\n  the news; rising → buy",
+   "id": "courses-brooks-trading-course-site-ask-al-profitable-trading-skills-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "In a trading range, trade the range; do not predict breakouts",
+   "timeframe": "any",
+   "context": "Trading range",
+   "entry": "Trade the range rather than betting on a breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Predicting a breakout from inside the range",
+   "quote": "in a trading range, trade the range instead of predicting a breakout",
+   "id": "courses-brooks-trading-course-site-ask-al-profitable-trading-skills-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak rally is a likely sell",
+   "timeframe": "any",
+   "context": "Weak rally",
+   "entry": "Treat a weak rally as a likely sell opportunity (no entry details given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a weak rally is a likely sell",
+   "id": "courses-brooks-trading-course-site-ask-al-profitable-trading-skills-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Time to consistent profitability varies; depends on dropping bad habits",
+   "timeframe": "",
+   "context": "Trader development",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Some get there in six months to a year, others a year or two, others a few years. It depends\n  \"entirely\" on willingness to drop bad habits and be objective",
+   "id": "courses-brooks-trading-course-site-ask-al-profitable-trading-skills-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Knowledge-base note: nothing new beyond F55",
+   "timeframe": "5-minute",
+   "context": "Interpretation for ETF code",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The objective rules restate F55 (with-trend in trends, range trading in ranges, no breakout prediction\n  inside ranges). Nothing new to code.",
+   "id": "courses-brooks-trading-course-site-ask-al-profitable-trading-skills-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/profitable-trading-skills.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

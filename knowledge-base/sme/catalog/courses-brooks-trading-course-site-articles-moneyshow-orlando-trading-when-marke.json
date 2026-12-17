@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-trading-when-market-in-bull-channel.md",
+ "hash": "6f9c8c29cc445882",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:05:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is only a short announcement summary; the video is no longer public. Specific setups, entries, stops, management and how to measure 'tight' vs 'broad' channel width were covered in the talk but not on the page. P2/P3/F55b/A4/A5 are references to rules.md not defined here. No test results.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Bull channel width determines trading style",
+   "timeframe": "any (Emini examples; same principles in all markets and time frames)",
+   "context": "Market in a bull channel",
+   "entry": "Tight channel: treat as strong trend (trade with trend). Broad channel: trade more like a trading range.",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "not specified",
+   "quote": "tight channels are strong trends; the\n  broader the channel, the more he trades it like a trading range.",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-trading-when-marke-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-trading-when-market-in-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Knowledge-base mapping: P2 trend-only vs P3 both-ways",
+   "timeframe": "any",
+   "context": "Notes' own mapping to rules.md: tight channel = P2, broad channel = P3",
+   "entry": "P2: trade with the trend only. P3: trade both ways.",
+   "stop": "not specified",
+   "exit": "P3 uses range-style targets (F55b)",
+   "avoid": "not specified",
+   "quote": "P2 = trade with the trend only; P3 = trade both ways with range-style targets (F55b), see also A4/A5.",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-trading-when-marke-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-trading-when-market-in-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No new candidate rules; untested",
+   "timeframe": "any",
+   "context": "Source adds nothing beyond F55b; no test results reported",
+   "entry": "n/a",
+   "stop": "n/a",
+   "exit": "n/a",
+   "avoid": "n/a",
+   "quote": "None new: **same as F55b**.",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-trading-when-marke-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-trading-when-market-in-bull-channel.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

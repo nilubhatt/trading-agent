@@ -1,0 +1,387 @@
+{
+ "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+ "hash": "5dc25c1827c0798c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:26:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Most setups lack exact parameters: noise-area band width/trailing stop details, Williams' range fraction, Raschke ADX threshold and exits, Crabel NR filter exits, Chan mean-reversion rules, and stops for late-day momentum are not given. Gamma regime computation method unspecified. ORB evidence is from CFDs, not ETFs; ETF cost survival untested. Al Brooks material still unreadable.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Fixed written rules, no in-the-moment judgement",
+   "timeframe": "any",
+   "context": "Every firm with a public record runs fixed written rules; rules are changed slowly, offline, with evidence",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Discretionary overrides of the rules",
+   "quote": "Nobody successful trades on judgement in the moment.",
+   "id": "research-2026-12-14-systematic-trading-landscape-01",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-day market intraday momentum",
+   "timeframe": "intraday, last 30 min",
+   "context": "Day's return so far (SPY: first half-hour) predicts last half-hour; strongest on negative-gamma (dealers short gamma) days, absent on positive-gamma days. Later work finds it weaker in recent years",
+   "entry": "~15:30 in the day's direction",
+   "stop": "not specified",
+   "exit": "flat 15:55",
+   "avoid": "Positive-gamma days; conflicts with existing no-entries-after-15:30 setting, needs its own window",
+   "quote": "A late-day continuation rule (enter ~15:30 in the day's direction, flat 15:55) for the equity group. Conflicts with our \"no new entries after 15:30\" setting; would need its own window",
+   "id": "research-2026-12-14-systematic-trading-landscape-02",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gamma drives intraday momentum (Baltussen et al.)",
+   "timeframe": "intraday",
+   "context": "Peer reviewed, 60+ futures, 1974-2020; Sharpe 0.87-1.73 by asset class. Gamma can be approximated from options open interest and greeks (OPRA feed in Algo Trader Plus, to check when built)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "it is strong on negative-gamma days and absent on positive-gamma days, across 60+ futures, 1974-2020; Sharpe 0.87-1.73 by asset class",
+   "id": "research-2026-12-14-systematic-trading-landscape-03",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "SPY noise-area breakout with trailing stops",
+   "timeframe": "intraday",
+   "context": "Band around the open set by recent intraday volatility; authors' own backtest 19.6%/yr, Sharpe 1.33, 2007-2024 net of costs, not independently replicated",
+   "entry": "When price leaves the noise band around the open",
+   "stop": "Trailing stop (details not given)",
+   "exit": "Trailing stop",
+   "avoid": "Trusting numbers before testing on 10 years of own SIP data",
+   "quote": "enter when price leaves a band around the open set by recent intraday volatility; 19.6% a year, Sharpe 1.33, 2007-2024, net of costs",
+   "id": "research-2026-12-14-systematic-trading-landscape-04",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "5-minute opening-range breakout (first candle direction)",
+   "timeframe": "5-minute",
+   "context": "Authors claim 33% alpha/yr 2016-2023 (net of commissions only). Independent replication: +0.13 R gross, hit rate ~23%, about zero net of spread/slippage on index CFDs; beats random direction by ~0.1 R",
+   "entry": "Direction of the first 5-min candle",
+   "stop": "Other side of the first 5-min candle",
+   "exit": "Target 10 R or the close",
+   "avoid": "Accepting without own-data test; edge easily eaten by costs",
+   "quote": "direction of the first 5-min candle, stop at its other side, target 10 R or the close",
+   "id": "research-2026-12-14-systematic-trading-landscape-05",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ORB replication net of costs ~zero",
+   "timeframe": "5-minute",
+   "context": "Index CFDs 2015-2026; negative 2015-2017, small out of sample",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "gross edge reproduces (+0.13 R on Nasdaq, hit rate ~23%), but **net of spread and slippage it is about zero** on index CFDs, 2015-2026",
+   "id": "research-2026-12-14-systematic-trading-landscape-06",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Crabel narrow-range filter on ORB",
+   "timeframe": "intraday with daily filter",
+   "context": "Prior-day range contraction (NR4/NR7)",
+   "entry": "Opening-range breakout only after narrow-range day",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "Opening-range breakouts filtered by prior-day range contraction (narrow range days, \"NR4/NR7\")",
+   "id": "research-2026-12-14-systematic-trading-landscape-07",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Larry Williams volatility breakout",
+   "timeframe": "intraday",
+   "context": "Fraction of yesterday's range from open (fraction not given)",
+   "entry": "Price moves a set fraction of yesterday's range from the open",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "Volatility breakout: enter when price moves a set fraction of yesterday's range from the open",
+   "id": "research-2026-12-14-systematic-trading-landscape-08",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Raschke Holy Grail pullback",
+   "timeframe": "intraday",
+   "context": "Strong ADX trend; trend days",
+   "entry": "Pullback to 20-EMA in strong ADX trend",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Non-trend days",
+   "quote": "\"Holy Grail\" pullback to a 20-EMA in a strong ADX trend",
+   "id": "research-2026-12-14-systematic-trading-landscape-09",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Intraday mean reversion on range days (Chan)",
+   "timeframe": "intraday",
+   "context": "Range days",
+   "entry": "not specified",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "Intraday mean reversion in ETFs is the natural counterpart for *range* days",
+   "id": "research-2026-12-14-systematic-trading-landscape-10",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade with multi-day trend, judge each ETF separately",
+   "timeframe": "daily filter",
+   "context": "Existing 3/8-day EMA commodity trend filter is in time-series momentum family",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Supports keeping trades in the direction of the multi-day trend and judging each ETF separately.",
+   "id": "research-2026-12-14-systematic-trading-landscape-11",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Equity premium earned overnight",
+   "timeframe": "intraday vs overnight",
+   "context": "Intraday long-only SPY has little drift to ride",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The equity premium is earned overnight, not intraday",
+   "id": "research-2026-12-14-systematic-trading-landscape-12",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Volatility-based sizing / sit-out",
+   "timeframe": "daily",
+   "context": "Volatility clusters",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Dead days: sit out; very high-volatility days: smaller size",
+   "quote": "on very high-volatility days, smaller size; on dead days, sit out",
+   "id": "research-2026-12-14-systematic-trading-landscape-13",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Half-hour seasonality",
+   "timeframe": "intraday",
+   "context": "Return in a given half-hour tends to repeat at same time later days; keep minutes since open as feature",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a stock's return in a given half-hour tends to repeat at the same time on later days",
+   "id": "research-2026-12-14-systematic-trading-landscape-14",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Backtest decay out of sample",
+   "timeframe": "any",
+   "context": "97 predictors; expect backtests to shrink by half live",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Published return predictors lose about **26% out of sample and 58% after publication** (97 predictors)",
+   "id": "research-2026-12-14-systematic-trading-landscape-15",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "PBO rejection threshold",
+   "timeframe": "validation",
+   "context": "CSCV across history blocks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reject candidate set when PBO > 0.2",
+   "quote": "A deterministic, cheap test to run on every candidate set. Reject when PBO > 0.2",
+   "id": "research-2026-12-14-systematic-trading-landscape-16",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "t-stat ~3 for new signals; trial register",
+   "timeframe": "validation",
+   "context": "Bar rises with number of rules tried; deflated Sharpe needs register of every variant",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A new signal needs t ≈ 3 given how many have been tried",
+   "id": "research-2026-12-14-systematic-trading-landscape-17",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beat random entry and buy-and-hold, net of spread",
+   "timeframe": "validation",
+   "context": "Validate on years of SIP history (since 2016) with walk-forward, not 60 days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every rule must beat \"random entry, same exits\"** and buy-and-hold of its own ETF, net of the real spread.",
+   "id": "research-2026-12-14-systematic-trading-landscape-18",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Thin validation sample",
+   "timeframe": "validation",
+   "context": "60 days / 20 trades too few",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Our validator tests on 60 days with as few as 20 trades; that is too thin to tell skill from luck.",
+   "id": "research-2026-12-14-systematic-trading-landscape-19",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day trader base rate",
+   "timeframe": "intraday",
+   "context": "Brazil 2013-2015, 300+ days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Persistent day traders: **97% lost money**; 0.4% earned more than a bank teller",
+   "id": "research-2026-12-14-systematic-trading-landscape-20",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Retire-rule alarms",
+   "timeframe": "live monitoring",
+   "context": "CUSUM or SPRT on live R-multiple stream",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Deterministic, cheap \"retire this rule\" alarms on the live R-multiple stream",
+   "id": "research-2026-12-14-systematic-trading-landscape-21",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "LLM never a live input",
+   "timeframe": "any",
+   "context": "LLM training knowledge leaks into backtests; LLM proposes offline, code decides",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using LLM opinion live or in backtests",
+   "quote": "never let it be a live input and never backtest with it",
+   "id": "research-2026-12-14-systematic-trading-landscape-22",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Incubation and Monte Carlo of trade order",
+   "timeframe": "validation",
+   "context": "Run new system on paper/tiny size before trusting; Monte Carlo for realistic drawdown",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Incubation\" = our shadow/paper stage. Monte Carlo of trade order to estimate realistic drawdown",
+   "id": "research-2026-12-14-systematic-trading-landscape-23",
+   "source": "knowledge-base/research/2026-12-14-systematic-trading-landscape.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

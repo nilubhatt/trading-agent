@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+ "hash": "5dcf850792608442",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:26:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bodies of steps 6 (trade management/exit) and 7 (monitoring) not captured; speech not captured. Bollinger third-pierce mechanics, indicator settings for RSI/MACD/Stochastic, target sizing, and triple top/bottom trading rules unspecified. Source method is swing (daily/weekly, days to weeks) on forex/metals/BTC; intraday ETF adaptation is the note-taker's, untested. No test results reported. Hedging as an alternative to stops is mentioned without detail.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Define medium-term trend with SMAs",
+   "timeframe": "daily, weekly",
+   "context": "Rising set of 20/50/100/200 SMAs = uptrend, falling = downtrend; trend lines, channels, S/R to classify trending/ranging/reversing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "20/50/100/200 SMA on higher timeframes (daily, weekly) to filter noise; a rising set of MAs = uptrend, falling = downtrend.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Key zones for entries/exits",
+   "timeframe": "any",
+   "context": "S/R where price reversed or consolidated before; Fib 38.2/50/61.8/78.6 as pullback areas",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Key zones: S/R where price reversed or consolidated before; Fibonacci 38.2/50/61.8/78.6 as pullback areas.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Round-number magnets",
+   "timeframe": "any",
+   "context": "Round numbers (800, 80, 8 depending on price) attract price; notes suggest SPY whole/5-dollar levels",
+   "entry": "",
+   "stop": "",
+   "exit": "Potential exit at round number, especially when market shows exhaustion near it",
+   "avoid": "",
+   "quote": "**Round numbers** (e.g. 800, 80, 8 depending on price) act as magnets and potential exits, especially when the market shows exhaustion near them.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "5/13 MA crossover timing",
+   "timeframe": "hourly (notes suggest short timeframe intraday)",
+   "context": "Within the higher-timeframe MA trend",
+   "entry": "5/13 MA crossover in the direction of the higher-timeframe trend",
+   "stop": "",
+   "exit": "",
+   "avoid": "Crossovers against the higher-timeframe trend (implied)",
+   "quote": "**5/13 MA crossover on the hourly chart** for precise timing within the higher-timeframe trend",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bollinger third pierce",
+   "timeframe": "unspecified",
+   "context": "Bollinger Bands with SD 2.5 or 3",
+   "entry": "Third pierce of the band (details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Bollinger \"third pierce\"** with SD set to 2.5 or 3",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "BOPB (breakout-pullback)",
+   "timeframe": "any",
+   "context": "Breakout from a pattern such as triangle or wedge",
+   "entry": "Wait for pullback to the breakout level, then enter",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on the initial breakout without pullback",
+   "quote": "**BOPB** — after a breakout from a pattern (triangle, wedge), wait for the pullback to the breakout level, then enter.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk and stops",
+   "timeframe": "any",
+   "context": "Risk 1–2% of account per trade",
+   "entry": "",
+   "stop": "Just beyond critical levels (S/R zones or candle wicks)",
+   "exit": "Move stop to breakeven or trail as trade moves in favour",
+   "avoid": "",
+   "quote": "Risk 1–2% of the account per trade. **Use stop-loss orders**, placed just beyond critical levels (S/R zones or candle wicks).",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakeven then trail",
+   "timeframe": "any",
+   "context": "Trade moving in your favour",
+   "entry": "",
+   "stop": "Move to breakeven, then trail",
+   "exit": "Trailing stop locks profit",
+   "avoid": "",
+   "quote": "as a trade moves in your favour, **move stops to breakeven or trail them to lock in profit.**",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Seykota Whipsaw Song rules",
+   "timeframe": "any",
+   "context": "Cut losses quickly, let profits run, protect capital, adapt, discipline",
+   "entry": "",
+   "stop": "Cut losses quickly; don't hold losers hoping",
+   "exit": "Let profits run while trend moves your way",
+   "avoid": "",
+   "quote": "1) cut losses quickly — don't hold losers hoping they'll come back; 2) let profits run — ride the trend while it moves your way",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Piercing / Dark Cloud Cover",
+   "timeframe": "unspecified",
+   "context": "Trend extremes: piercing at bottom of downtrend, dark cloud at top of uptrend",
+   "entry": "Piercing: strong green candle closing more than halfway into prior red candle; dark cloud: red candle covering more than half the prior green",
+   "stop": "",
+   "exit": "",
+   "avoid": "Outside trend extremes",
+   "quote": "Piercing = at the bottom of a downtrend, a strong green candle closing more than halfway into the prior red candle. Dark cloud = at the top of an uptrend, a red candle covering more than half the prior green candle.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Hammer/hanging man stronger on Fib",
+   "timeframe": "unspecified (example 1H)",
+   "context": "Hanging man at top or hammer at bottom landing on 38.2/50/61.8% retracement",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a hanging man at the top, or a hammer at the bottom, is stronger when it lands on a 38.2/50/61.8% retracement.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Core candlestick pattern process",
+   "timeframe": "any",
+   "context": "Pattern at key level (support, resistance, Fib) plus confluence (volume, S/R, MAs)",
+   "entry": "BOPB entry or wait for retracement to significant level",
+   "stop": "Beyond recent highs/lows",
+   "exit": "Realistic targets from pattern strength and context",
+   "avoid": "Patterns not at a key level; failures linked to weak volume or wrong context",
+   "quote": "Identify the pattern **at a key level** (support, resistance, Fib retracement).",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Codable intraday candlestick rule (notes' adaptation)",
+   "timeframe": "intraday 5-min",
+   "context": "Pattern only at key level (prior-day high/low, VWAP, round number, Fib of morning range) + one confluence (MA or volume)",
+   "entry": "Candle close or BOPB retest",
+   "stop": "Beyond the pattern's wick",
+   "exit": "Trailing stop once ahead",
+   "avoid": "Patterns away from key levels",
+   "quote": "pattern detected *only* at a key level (prior-day high/low, VWAP, round number, Fib of the morning range) + one confluence (MA or volume) → enter on the candle close or a BOPB retest → stop beyond the pattern's wick → trailing stop once ahead.",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-13",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Failed patterns",
+   "timeframe": "any",
+   "context": "Patterns fail from weak volume or wrong context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Weak volume, wrong context",
+   "quote": "study at least two failed patterns and why they failed (weak volume, wrong context)",
+   "id": "courses-arcisfx-blueprint-lessons-24-advanced-candlestick-trading-14",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/24-advanced-candlestick-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

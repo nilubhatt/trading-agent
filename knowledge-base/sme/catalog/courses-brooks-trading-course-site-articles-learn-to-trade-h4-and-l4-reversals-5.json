@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md",
+ "hash": "43f1d1e6eebedcc7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:04:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is one short paragraph; main teaching is in an unwatched video with no transcript. No test results; A1/A1b are untested candidates. Many parameters marked (O) (60-bar window, 3-bar trigger window, bar 15 cap) are the note-writers' choices, not Brooks's. 'Good bear signal bar' and phases P2/P3 are defined in rules.md, not here. Source is about Emini; applicability to the ETFs is not stated.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Bull channels often reverse after a fourth push up",
+   "timeframe": "5-minute",
+   "context": "Bull channel with four pushes up; bear channel mirror (four pushes down)",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target TBTL: ten bars, two legs, sideways to down",
+   "avoid": "",
+   "quote": "Bull channels often reverse down after a **fourth push up**; the minimum target is a \"TBTL SD\":\n  ten bars, two legs, sideways to down.",
+   "id": "courses-brooks-trading-course-site-articles-learn-to-trade-h4-and-l4-reversals-5-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "H4/L4 definitions",
+   "timeframe": "any",
+   "context": "H4 = four-legged bear channel or bull flag, often consecutive H2 pullbacks; L4 = four-legged bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "H4 = a four-legged bear channel or bull flag, often made of\n  consecutive H2 pullbacks; L4 = the mirror (four-legged bull channel).",
+   "id": "courses-brooks-trading-course-site-articles-learn-to-trade-h4-and-l4-reversals-5-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A1 Fourth-push channel reversal (L4 top / H4 bottom), untested",
+   "timeframe": "5-minute",
+   "context": "Phase P2/P3 bull; four rising k=2 swing highs P1<P2<P3<P4 with rising swing lows between, within last 60 bars. Mirror for bear channel (buy H4 bottom)",
+   "entry": "Good bear signal bar within 3 bars after P4 confirmed, or forming P4; sell stop 1 tick below signal bar",
+   "stop": "1 tick above P4's high",
+   "exit": "2R default",
+   "avoid": "Fires only after B1 (3-push wedge) failed; B1 loss and A1 entry can land on same channel",
+   "quote": "Entry: sell stop 1 tick below the signal bar. Stop: 1 tick above P4's high (X10 form).",
+   "id": "courses-brooks-trading-course-site-articles-learn-to-trade-h4-and-l4-reversals-5-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "A1b TBTL time-and-structure exit, untested",
+   "timeframe": "5-minute",
+   "context": "After A1 entry",
+   "entry": "",
+   "stop": "Original A1 stop",
+   "exit": "At bar 10 after entry, exit at close if second leg down formed (lower k=1 swing low after lower-high bounce); otherwise exit at bar 15 or stop",
+   "avoid": "",
+   "quote": "hold until 10 bars after entry; exit at that\n  bar's close if a second leg down has formed (a lower k = 1 swing low after a lower-high bounce),\n  otherwise at bar 15 or at the stop.",
+   "id": "courses-brooks-trading-course-site-articles-learn-to-trade-h4-and-l4-reversals-5-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Third push is the usual end; A1 overlaps B1",
+   "timeframe": "5-minute",
+   "context": "A1 is a B1 variant with push count 4 instead of 3",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks says the third push is the usual end (TPAT, in B1), so A1 only fires after B1 already failed",
+   "id": "courses-brooks-trading-course-site-articles-learn-to-trade-h4-and-l4-reversals-5-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/learn-to-trade-h4-and-l4-reversals-5-min-emini.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

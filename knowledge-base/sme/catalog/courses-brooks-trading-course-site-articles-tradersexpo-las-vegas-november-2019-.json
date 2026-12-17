@@ -1,0 +1,94 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md",
+ "hash": "4dda32a669172148",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:19+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is only an announcement with two short workshop descriptions; recordings not watched. No entry, stop or exit details from Brooks. Base rates are for Emini, not the ETFs. R20, B11, B40, F32, F55b and P2/P3 are defined in rules.md, not here. The classifier is proposed and untested; no test results are given.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Tight vs broad channel",
+   "timeframe": "any",
+   "context": "Bear (or any) channels; Emini examples, said to apply to all markets and time frames",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "tight channels are strong trends; the broader a channel, the more he\n  trades it like a trading range",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-november-2019--01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First-hour reversal base rate",
+   "timeframe": "5m, first hour (bars 1-12)",
+   "context": "Emini day session; about 80% of sessions have at least one reversal in the first hour",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "about **80%** of the time the Emini day session has at least one\n  reversal in its first hour",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-november-2019--02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight trading-range open base rate",
+   "timeframe": "5m, open",
+   "context": "About 25% of opens are a tight trading range with 5 or more reversals; frustrating, but a good setup eventually comes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About **25%** of the time the open is a tight trading range with **5 or more**\n  reversals, which frustrates traders, but a good setup eventually comes.",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-november-2019--03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Proposed tight-range-open classifier (untested)",
+   "timeframe": "5m, bars 1-12",
+   "context": "Day-type classifier: count k=1 swing points in bars 1-12 that reverse by >=0.5 x R20, with bars 1-12 range <=2.5 x R20; tight-range open if >=5 reversals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in bars 1–12, the number of k = 1 swing points that reverse by\n  ≥ 0.5 × R20, and the bars 1–12 range ≤ 2.5 × R20.",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-november-2019--04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trading tight-range opens maps to existing rules",
+   "timeframe": "5m, open",
+   "context": "No new rule; use B11 (breakout-mode open, OCO orders beyond the range) or B40 (limit fades on trading-range opens), with F32 choosing between them",
+   "entry": "B11: OCO beyond the opening range; or B40: limit fades",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "trading such opens is **same as B11** (breakout-mode open, OCO beyond the range) or B40 (limit\nfades on trading-range opens), with F32 choosing between them.",
+   "id": "courses-brooks-trading-course-site-articles-tradersexpo-las-vegas-november-2019--05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/tradersexpo-las-vegas-november-2019-al-brooks.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

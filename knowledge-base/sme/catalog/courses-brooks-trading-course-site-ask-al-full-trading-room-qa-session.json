@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+ "hash": "d6730384b5447819",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:23:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Transcript price levels are garbled and paraphrased. The ~60% win rate is Brooks's estimate, not a test result; candidate rule QA4 parameters (bars 7-48, 1.0x R20, 0.8-1.5 ratio) are the note-taker's own, untested. Examples are Emini points (4-point scalps, 10-point stops) with no ETF translation; ETF cost check is not done. 'Decent bull bar' and 'good signal bar' are undefined. The source does not specify the number of contracts or the spacing for the wide-stop scale-in.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Below-the-open reversal back to the open (\"trade stupid\")",
+   "timeframe": "5-minute intraday",
+   "context": "After a move down, market trading below the day's open; a bull micro channel forms and price breaks above it",
+   "entry": "Buy at market once the market breaks above a bull micro channel. Candidate coding: bars 7-48, price >= 1.0 x R20 below the open, >= 3 consecutive higher-low bars, then a bar closes above the prior bar's high; buy that close",
+   "stop": "Below the low of the day (candidate: 1 tick below)",
+   "exit": "Limit order at the day's open",
+   "avoid": "Candidate rule: skip unless (open - entry)/(entry - stop) is 0.8-1.5. Mirror for shorts above the open. Untested.",
+   "quote": "once the market breaks above a bull micro channel, buy at market with the stop below the low of the day and a limit to exit at the day's open. Reward about equal to risk, win probability about 60%.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stated odds of the open-reversal trade",
+   "timeframe": "intraday",
+   "context": "Brooks's estimate, not a backtest",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reward about equal to risk, win probability about 60%.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight or wide stop, never in between (skunk stop)",
+   "timeframe": "intraday",
+   "context": "In a short when a decent bull bar forms against it",
+   "entry": "Wide plan: sell more higher, betting on a range",
+   "stop": "Tight: 1 tick above the bull bar. Wide: above the high of the day",
+   "exit": "Wide plan: exit the pair between the two sells, or breakeven on first and profit on second",
+   "avoid": "A stop placed between the tight and wide levels",
+   "quote": "use either a tight stop (1 tick above it; about a 4-point\n  loss) or a wide stop (above the high of the day, betting on a range and selling more higher); \"the\n  worst choice\" is a skunk stop in between.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Triangle as trading range: buy low, sell high",
+   "timeframe": "intraday",
+   "context": "Triangle pattern, treated as a trading range",
+   "entry": "Buy low, sell high; scalp with stop or limit orders; stop entries need good signal bars; after a strong leg prefer a second signal",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "10:00-11:00 often traps traders and runs stops",
+   "quote": "A triangle is a trading range: buy low, sell high, scalp with stops or limits; want good signal bars\n  for stop entries, and after a strong leg prefer a second signal.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "10:00-11:00 stop runs",
+   "timeframe": "intraday",
+   "context": "Mid-morning period",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expect traps and stop runs in this window",
+   "quote": "10:00–11:00 often traps traders and\n  runs stops.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Order type by day type",
+   "timeframe": "intraday",
+   "context": "Trading-range days vs trend days",
+   "entry": "TR days: limit orders (buy below, sell above), fade closes. Trend days: stop, market or close entries. Very choppy days (reversals every 2-3 bars, overlapping bars, big tails): buy the close at the bottom, sell the close at the top",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "on trading-range days he mostly uses limits (buy below, sell above) and fades closes; on trend\n  days stop entries, market or close entries.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Don't hop timeframes/markets; use OCO and step away",
+   "timeframe": "intraday",
+   "context": "Trade selection and management discipline",
+   "entry": "Judge each trade by risk, reward and probability",
+   "stop": "OCO stop + target bracket",
+   "exit": "Step away 30-60 minutes if prone to micromanaging",
+   "avoid": "Switching timeframes or markets",
+   "quote": "If you micromanage, use an OCO stop + target and step away 30–60 minutes.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk per trade and account size",
+   "timeframe": "any",
+   "context": "Position sizing",
+   "entry": "",
+   "stop": "Risk 1-2% per trade; small accounts (<= $10k) up to 3% at times",
+   "exit": "",
+   "avoid": "If a trade needs > 3% of the account, size down instead",
+   "quote": "Risk 1–2% per trade; accounts ≤ $10,000 may need 3% at times.",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day traders as liquidity providers",
+   "timeframe": "any",
+   "context": "Market structure claim",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "without them volume would be about 70% lower and spreads wider",
+   "id": "courses-brooks-trading-course-site-ask-al-full-trading-room-qa-session-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/full-trading-room-qa-session.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

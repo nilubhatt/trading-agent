@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/online-traders-approach-known.md",
+ "hash": "4c6e6eacd4385ec1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:27:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stops, targets, or test results given. Other traders' methods (band-test entries, tick-chart timing) described only vaguely with no parameters. 'Buy closes, buy below bars' references existing rules B41/B80 not defined here. Source is futures/general, no ETF specifics.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Indicators mislead in strong trends",
+   "timeframe": "5-minute",
+   "context": "Strong bull trend where oscillators show divergence that looks like a top",
+   "entry": "In strong bull trend keep buying closes and buying below bars rather than fading on divergence",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading a strong trend because an oscillator shows divergence",
+   "quote": "He finds indicators misleading: in a strong bull trend they look like they are topping with divergence, when he only wants to be \"buying closes, buying below bars\".",
+   "id": "courses-brooks-trading-course-site-ask-al-online-traders-approach-known-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/online-traders-approach-known.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Price action alone yields many trades on 5-min",
+   "timeframe": "5-minute",
+   "context": "Brooks reports seeing many trades per day without indicators",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He sees 50 to 70 trades a day on a 5-minute chart and does not need indicators to find or confirm them.",
+   "id": "courses-brooks-trading-course-site-ask-al-online-traders-approach-known-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/online-traders-approach-known.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other traders' styles: scalping, lower-timeframe timing, band breakouts",
+   "timeframe": "1-minute / tick charts",
+   "context": "Descriptions of other online price-action traders; not endorsed or tested",
+   "entry": "Some timed entry at a buy area on 1-min/1,000-tick charts then swung; some waited for small-timeframe breakout then bought a test of Keltner/Bollinger band",
+   "stop": "",
+   "exit": "One scalped for 1 to 2 points",
+   "avoid": "",
+   "quote": "one scalped 20 to 30 trades a day for 1 to 2 points; others dropped to 1-minute or 1,000-tick charts (also 5,000-tick or 5,000-share) to time an entry at a buy area, then swung",
+   "id": "courses-brooks-trading-course-site-ask-al-online-traders-approach-known-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/online-traders-approach-known.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Keep oscillator divergence out of trend-day rules (KB interpretation)",
+   "timeframe": "5-minute",
+   "context": "Note author's interpretation, not Brooks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using divergence as reason to fade a strong trend; if tested, only as filter on reversals",
+   "quote": "Supports keeping oscillator divergence out of the trend-day rule set; if tested at all, test only as a filter on reversals, never as a reason to fade a strong trend.",
+   "id": "courses-brooks-trading-course-site-ask-al-online-traders-approach-known-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/online-traders-approach-known.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

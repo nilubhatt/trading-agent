@@ -1,0 +1,129 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+ "hash": "9c1e8147cc4bace4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This README is an index only: no setups, entries, stops or exits are given here. The actual patterns, rules D1-D12, measurements DM1-DM13 and day-type tallies live in reports-index.md, patterns.md and candidate-rules.md, which were not provided. Dec 15 report lacked its end-of-day summary.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Reports are by Brad Wolff, not Al Brooks",
+   "timeframe": "n/a",
+   "context": "Daily E-mini reports Nov 2 to Dec 15, 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "They use Al Brooks's method and terms but are **not Al Brooks's own words**.",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "rules.md outranks daily reports on conflict",
+   "timeframe": "n/a",
+   "context": "When daily report guidance differs from rules.md built from Al Brooks's videos",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "rules.md (built from Al Brooks's videos) outranks these pages where they differ.",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trade outcomes not visible",
+   "timeframe": "n/a",
+   "context": "Setup outcomes were chart images; only session text and end-of-day labels were used",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Yesterday's setups\" and \"Summary of today\" are chart images with entry\n   arrows; we could not see them.",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Almost no numeric probabilities",
+   "timeframe": "n/a",
+   "context": "One 75% figure (Nov 3) and one 80% in a staff comment (Nov 25); rest qualitative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only one numeric probability appears in 30 article bodies (75%, Nov 3), plus an\n   80% figure in a staff comment (Nov 25).",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Small, one-sided sample",
+   "timeframe": "n/a",
+   "context": "Six weeks of E-mini only, falling market ~7,900 to 7,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Six weeks of one instrument in a falling market (about 7,900 down to 7,000).",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "E-mini bar numbers map to ETF bars by clock",
+   "timeframe": "5-minute",
+   "context": "Bar 1 = 09:30 ET; E-mini price levels like 7,000 do not transfer to ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "E-mini bar n\n   matches ETF bar n by clock (bar 1 = 09:30 ET); E-mini levels such as 7,000 have no ETF equivalent.",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candidate rules D1-D12 are untested",
+   "timeframe": "n/a",
+   "context": "candidate-rules.md holds D1-D12 and measurements DM1-DM13",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "rules D1–D12 (all untested; duplicates of rules.md marked\n  \"same as Bxx\"), measurements DM1–DM13",
+   "id": "courses-brooks-trading-course-site-daily-reports-readme-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/daily-reports/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

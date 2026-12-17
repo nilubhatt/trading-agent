@@ -1,0 +1,410 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+ "hash": "e8cc2a76467d1dce",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:47:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a README summary of forum records; rules are paraphrased, untested, and mostly lack timeframes, exact entry triggers, stop and target placement. Probabilities are not tied to instruments (Brooks material is futures-oriented; Globex point may not map to ETFs). Many threads relied on unseen chart images. Ledge bar count disputed (2/3/4); bar-counting chapter citation conflicts. The 772-topic general discussion section was not read. Terms (H1/H2, always-in, MTR, ledge) not defined here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Target size by setup probability",
+   "timeframe": "unspecified",
+   "context": "Untested staff answer (bf-30-001)",
+   "entry": "",
+   "stop": "",
+   "exit": "60% setup: reward = risk; 40% setup: reward = 2x risk",
+   "avoid": "",
+   "quote": "Target by probability: a 60% setup uses reward = risk; a 40% setup uses reward = 2x risk (bf-30-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-01",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout target odds",
+   "timeframe": "unspecified",
+   "context": "Strong breakout; untested",
+   "entry": "",
+   "stop": "",
+   "exit": "About 60% reach 1R, about 40% reach 2R",
+   "avoid": "",
+   "quote": "A strong breakout is about 60% to reach reward = risk, about 40% to reach 2x risk (bf-30-015, bf-40-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-02",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalp needs high win rate",
+   "timeframe": "unspecified",
+   "context": "Reward smaller than risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalps unless win rate over 80%",
+   "quote": "If the reward is smaller than the risk (scalp), you need over 80% winners (bf-20-001, bf-50-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-03",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reversal attempt odds",
+   "timeframe": "unspecified",
+   "context": "Any single reversal attempt ~40%; minor reversals lead at most to a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any single reversal attempt works about 40%; minor reversals lead at most to a trading range (bf-21-003, bf-24-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-04",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull channels end with bear breakout",
+   "timeframe": "unspecified",
+   "context": "About 75% of bull channels end with a bear breakout, but each attempt ~40%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 75% of bull channels end with a bear breakout, but each attempt is still about 40% (bf-14-005).",
+   "id": "courses-brooks-trading-course-members-forum-readme-05",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First breakout of 20+ bar range",
+   "timeframe": "unspecified",
+   "context": "Trading range of 20+ bars; first breakout near 50/50",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 20+ bar trading range's first breakout is near 50/50 (bf-12-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-06",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening breakout failure rate",
+   "timeframe": "open",
+   "context": "Breakout mode on the open; ~50% of first breakouts fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On the open, about 50% of first breakouts from breakout mode fail (bf-48-003).",
+   "id": "courses-brooks-trading-course-members-forum-readme-07",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other side rarely breaks after 20-bar range breakout",
+   "timeframe": "intraday",
+   "context": "After a 20-bar range breaks out, ~20% chance the opposite side breaks by the close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a 20-bar range breaks out, only about 20% chance the other side breaks by the close (bf-48-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-08",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Globex high/low tested",
+   "timeframe": "day session",
+   "context": "Overnight (Globex) high or low tested on ~90% of day sessions; futures concept, ETF applicability not stated",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Globex high or low is tested on about 90% of day sessions (bf-encyclopedia-019).",
+   "id": "courses-brooks-trading-course-members-forum-readme-09",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ledge return",
+   "timeframe": "unspecified",
+   "context": "Ledge of 4+ matching bars: ~80% chance of return within ~2 days; sources disagree on 2, 3 or 4 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Ledge of 4+ matching bars: about 80% chance of a return within about 2 days; sources disagree on 2, 3 or 4 bars (bf-18-003, bf-18-004).",
+   "id": "courses-brooks-trading-course-members-forum-readme-10",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Prefer H2 over H1",
+   "timeframe": "unspecified",
+   "context": "Pullback entries; H1 acceptable in small-pullback trends; close-based H1/H2 counts",
+   "entry": "H2 preferred",
+   "stop": "",
+   "exit": "",
+   "avoid": "H1 except in small-pullback trends",
+   "quote": "H2 beats H1 except in small-pullback trends; a close-based H1/H2 also counts (bf-09-021, bf-09-005).",
+   "id": "courses-brooks-trading-course-members-forum-readme-11",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small breakout keeps H1/H2 count",
+   "timeframe": "unspecified",
+   "context": "Bar counting",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A small breakout does not reset the H1/H2 count (bf-51-003).",
+   "id": "courses-brooks-trading-course-members-forum-readme-12",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy strong breakout bar at close",
+   "timeframe": "unspecified",
+   "context": "Breakout bar closing on its high, far beyond EMA and prior extremes",
+   "entry": "Buy at the bar's close",
+   "stop": "not stated",
+   "exit": "not stated",
+   "avoid": "",
+   "quote": "A breakout bar closing on its high, far beyond the EMA and prior extremes, can be bought at its close (bf-18-001, bf-30-005).",
+   "id": "courses-brooks-trading-course-members-forum-readme-13",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always-in flip criteria",
+   "timeframe": "unspecified",
+   "context": "Always-in direction flips after one huge bar, two big bars, or 3-5 small bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Always-in flips after one huge bar, two big bars, or three to five small bars (bf-30-005, bf-how-to-learn-010).",
+   "id": "courses-brooks-trading-course-members-forum-readme-14",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late-trend climax",
+   "timeframe": "unspecified",
+   "context": "More than ~20 bars into a trend, a run of trend bars is more likely a climax than a breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating late trend-bar runs as breakouts",
+   "quote": "More than about 20 bars into a trend, a run of trend bars is more likely a climax than a breakout (bf-29-006).",
+   "id": "courses-brooks-trading-course-members-forum-readme-15",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade strong bars at range extremes",
+   "timeframe": "unspecified",
+   "context": "Trading range",
+   "entry": "Sell strong bull bars in top third; buy strong bear bars in bottom third",
+   "stop": "not stated",
+   "exit": "not stated",
+   "avoid": "",
+   "quote": "In a trading range, sell strong bull bars in the top third and buy strong bear bars in the bottom third (bf-47-002).",
+   "id": "courses-brooks-trading-course-members-forum-readme-16",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bull bars near EMA in bear channel are traps",
+   "timeframe": "unspecified",
+   "context": "Bear channel, strong bull bar near EMA",
+   "entry": "Wait for a second entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the first strong bull bar near the EMA",
+   "quote": "Strong bull bars near the EMA in a bear channel are usually traps; wait for a second entry (bf-encyclopedia-010).",
+   "id": "courses-brooks-trading-course-members-forum-readme-17",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight channel definition",
+   "timeframe": "unspecified",
+   "context": "Channel tight when pullbacks under ~2x average bar height",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A channel is tight when pullbacks are under about twice the average bar height (bf-17-001).",
+   "id": "courses-brooks-trading-course-members-forum-readme-18",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight vs swing stop",
+   "timeframe": "unspecified",
+   "context": "Pullback entries",
+   "entry": "",
+   "stop": "Past signal bar only with with-trend pressure in pullback and good signal bar; otherwise swing stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "A tight stop past the signal bar only with with-trend pressure in the pullback and a good signal bar; else use the swing stop (bf-09-015).",
+   "id": "courses-brooks-trading-course-members-forum-readme-19",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakeven after first target",
+   "timeframe": "unspecified",
+   "context": "Moving stop to breakeven after first target gets stopped ~50% of time",
+   "entry": "",
+   "stop": "Breakeven stop hit ~50%",
+   "exit": "",
+   "avoid": "",
+   "quote": "Moving to breakeven after the first target gets stopped out about 50% of the time (bf-09-014).",
+   "id": "courses-brooks-trading-course-members-forum-readme-20",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scale out half at scalp target",
+   "timeframe": "unspecified",
+   "context": "Half off at scalp target, remainder runs",
+   "entry": "",
+   "stop": "",
+   "exit": "~50% return to entry, 30-40% reach 2R",
+   "avoid": "",
+   "quote": "Half off at the scalp target, rest runs: about 50% back to entry, 30-40% reach 2x risk (bf-40-002).",
+   "id": "courses-brooks-trading-course-members-forum-readme-21",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit swing on second return to entry",
+   "timeframe": "unspecified",
+   "context": "Swing trade management",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit when price returns to entry a second time",
+   "avoid": "",
+   "quote": "Exit a swing when price returns to entry a second time (bf-39-001, bf-how-to-learn-018).",
+   "id": "courses-brooks-trading-course-members-forum-readme-22",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "FOMC no-trade window",
+   "timeframe": "intraday",
+   "context": "FOMC announcement",
+   "entry": "No new trades within 30 minutes",
+   "stop": "",
+   "exit": "Exit 5-10 minutes before if in a trade",
+   "avoid": "Trading around FOMC",
+   "quote": "FOMC: no new trades within 30 minutes; exit 5 to 10 minutes before if in a trade (bf-daily-reports-002).",
+   "id": "courses-brooks-trading-course-members-forum-readme-23",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR 2R backtest conflict",
+   "timeframe": "unspecified",
+   "context": "MTR 40% for 2x measured from initial risk; member ~900-trade backtest at fixed 2R won only 34%",
+   "entry": "",
+   "stop": "",
+   "exit": "Fixed 2R",
+   "avoid": "",
+   "quote": "MTR \"40% for 2x\" is from initial risk; a member's ~900-trade backtest at fixed 2R won only 34% (bf-22-006, bf-22-007).",
+   "id": "courses-brooks-trading-course-members-forum-readme-24",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "All rules untested",
+   "timeframe": "",
+   "context": "Forum-derived candidate rules not yet tested; member answers are opinion",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "All candidate rules are **untested**.",
+   "id": "courses-brooks-trading-course-members-forum-readme-25",
+   "source": "knowledge-base/courses/brooks-trading-course/members-forum/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

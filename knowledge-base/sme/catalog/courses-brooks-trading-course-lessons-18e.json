@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+ "hash": "b646dc3a9401466d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:45:24+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; no test results reported. 80% figure restated without new data. Perverse-logic firm behavior is Brooks's unproven speculation, not a rule basis. 'Big bar', 'strong reversal' only partly quantified; R20 undefined here. No instrument-specific guidance.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Reversals at S/R are technical, not news",
+   "timeframe": "any",
+   "context": "Strong trends reversing at measured-move targets, prior climax tops, trend lines, prior extremes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating report-day splits as causal; read them as volatility splits",
+   "quote": "Strong trends reverse abruptly at support or resistance (measured-move targets, the top of a prior sell climax, trend lines, prior extremes); reporters credit whatever news was out",
+   "id": "courses-brooks-trading-course-lessons-18e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Best price probing",
+   "timeframe": "all timeframes; monthly levels can matter on 5-min",
+   "context": "Near fair price bars and swings shrink and overlap; when fair price shifts, fast breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "near fair price bars and swings shrink and overlap; when fair price shifts it breaks out fast",
+   "id": "courses-brooks-trading-course-lessons-18e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Vacuum effect toward magnets",
+   "timeframe": "any",
+   "context": "Magnets: trend/channel lines, prior highs/lows, measured moves, measuring gaps; acceleration near level, often slight overshoot, then reversal toward other edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Near a range edge price is in its gravitational field until it hits the edge, often slightly beyond, and then the magnet switches off and it reverses toward the other edge",
+   "id": "courses-brooks-trading-course-lessons-18e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Order flow at support",
+   "timeframe": "intraday",
+   "context": "Just above support bulls stop buying, bears/HFT sell; 1-2 big bear bars race through support, then bulls and profit-taking bears buy and market reverses; mirror at resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "one or two big bear bars race through support; there bulls and profit-taking bears buy and the market reverses",
+   "id": "courses-brooks-trading-course-lessons-18e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of range breakout attempts fail",
+   "timeframe": "any",
+   "context": "Strong 2nd legs inside ranges, even closing beyond 20/30-40/40-50-bar extremes, usually reverse; figure applies to ranges not in breakout mode",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "80% of range breakout attempts fail, even strong ones",
+   "id": "courses-brooks-trading-course-lessons-18e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Perverse logic: fade BO in range, follow in trend",
+   "timeframe": "any",
+   "context": "Trading range vs trend",
+   "entry": "Range: fade breakouts; trend: follow them",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a range, fade breakouts; in a trend, follow them",
+   "id": "courses-brooks-trading-course-lessons-18e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Beginner momentum trap in ranges",
+   "timeframe": "any",
+   "context": "Inside a range beginners buy high/sell low, enter early with small stops, exit where pros enter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying highs/selling lows in a range with small stops ignoring probability",
+   "quote": "they buy high and sell low, enter early with small stops ignoring probability, and exit exactly where professionals enter",
+   "id": "courses-brooks-trading-course-lessons-18e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "After failed breakout behavior",
+   "timeframe": "any",
+   "context": "Trapped traders exit and won't re-enter until far away; reversal can run to opposite range edge; strong reversals avoid pullbacks; first counter-move usually fails giving a second leg",
+   "entry": "",
+   "stop": "",
+   "exit": "Reversal may reach other edge of range",
+   "avoid": "",
+   "quote": "The reversal can run all the way to the other edge of the range",
+   "id": "courses-brooks-trading-course-lessons-18e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-edge vacuum fade (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Trading range of 20+ bars; 1-2 big bars (>=1.5x average) reach or overshoot an edge by <=0.5x R20",
+   "entry": "Stop order beyond the next opposite signal bar",
+   "stop": "Beyond the overshoot extreme",
+   "exit": "Range midpoint; variant opposite edge",
+   "avoid": "Never sell (buy) the close of the vacuum bar",
+   "quote": "Trigger: a trading range of 20+ bars; one or two big bars (>= 1.5 x average) reach or overshoot an edge by <= 0.5 x R20.",
+   "id": "courses-brooks-trading-course-lessons-18e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong 2nd-leg breakout fade (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "In a range, second-leg bar closes beyond 20-50-bar extreme, followed by big opposite reversal bar",
+   "entry": "Stop beyond the reversal bar",
+   "stop": "Beyond the breakout extreme",
+   "exit": "Range midpoint",
+   "avoid": "",
+   "quote": "Entry: a stop beyond the reversal bar. Stop: beyond the breakout extreme. Target: the range midpoint.",
+   "id": "courses-brooks-trading-course-lessons-18e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell first rally after big range-top reversal (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "After big reversal down from range top; first counter-move usually fails",
+   "entry": "Stop below the first reversal-up signal bar",
+   "stop": "Above that pullback's high",
+   "exit": "Second leg equal to the first",
+   "avoid": "",
+   "quote": "Entry: a stop below the first reversal-up signal bar. Stop: above that pullback's high.",
+   "id": "courses-brooks-trading-course-lessons-18e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range breakout entry filters (candidate)",
+   "timeframe": "5-min",
+   "context": "Inside a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakout entries on breakout close or first small pullback without follow-through; same-direction entries after failed edge breakout until price moved half range height the other way",
+   "quote": "After a failed edge breakout, block same-direction entries until price has moved half the range height the other way.",
+   "id": "courses-brooks-trading-course-lessons-18e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "1-tick stops at range edges exposed to overshoot",
+   "timeframe": "5-min",
+   "context": "Market usually falls a little below support before reversing",
+   "entry": "Or enter only after the overshoot",
+   "stop": "Test 0.5x R20 below the low instead of 1 tick",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 1-tick stop is exposed to exactly that overshoot. Test B13 with the stop at 0.5 x R20 below the low, or entry only after the overshoot.",
+   "id": "courses-brooks-trading-course-lessons-18e-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confluence of S/R at reversals",
+   "timeframe": "any",
+   "context": "Several S/R types usually coincide at edge reversals; candidate score: prior extreme, trend/channel line, MM target, HTF level",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Count coinciding levels at each edge reversal: prior extreme, trend or channel line, measured-move target, higher-timeframe level.",
+   "id": "courses-brooks-trading-course-lessons-18e-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

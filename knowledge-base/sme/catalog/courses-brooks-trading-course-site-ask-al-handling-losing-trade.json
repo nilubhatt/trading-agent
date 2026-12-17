@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md",
+ "hash": "502ce46daa0a9e11",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:24:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Q&A about one unspecified chart; timeframe, instrument and bar prices not given. QA26/QA26b are the source's own untested interpretations; no test results. Exhaustion vs measuring gap distinction at bar 13 is left unresolved; the possible later short around bars 13–14 has no defined entry/stop. Referenced rules (QA18, X12, B1, etc.) are not defined here.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Gap above prior swing high warns against wedge-top short",
+   "timeframe": "5-minute (source chart timeframe unstated)",
+   "context": "Shorting a possible wedge top in a rising market; the pullback low (bar 12) stays above the prior high (bar 7), leaving a gap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not sell more above the pullback bar's high and do not add at the prior bar's close",
+   "quote": "He flagged it as a possible measuring gap leading to a measured move up, so he would not sell more above\n  12 (and not add at the 11 close).",
+   "id": "courses-brooks-trading-course-site-ask-al-handling-losing-trade-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit fade short when market tests pullback and turns up",
+   "timeframe": "5-minute (source chart timeframe unstated)",
+   "context": "Short open against a rising market after a gap formed between the pullback low and the prior swing high",
+   "entry": "",
+   "stop": "",
+   "exit": "Buy back above the pullback bar (bar 12) high once the market tests down to it and turns up; get out at the big bull bar where shorts cover",
+   "avoid": "Holding the short through the measuring-gap breakout",
+   "quote": "If short from bar 10, he would buy back above 12 as soon as the market tested down to 12 and turned up.",
+   "id": "courses-brooks-trading-course-site-ask-al-handling-losing-trade-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy above pullback bar for measured move up after measuring gap",
+   "timeframe": "5-minute (source chart timeframe unstated)",
+   "context": "Flat; rising market where the pullback low stays above the prior swing high (possible measuring gap)",
+   "entry": "Buy above the pullback bar (bar 12) high",
+   "stop": "Below the pullback low (from the source's untested variant QA26b)",
+   "exit": "Measured-move target (measuring-gap projection: gap midpoint + leg, per QA26b)",
+   "avoid": "",
+   "quote": "If flat, buy above 12 for a measured move up.",
+   "id": "courses-brooks-trading-course-site-ask-al-handling-losing-trade-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull bar after gap was short covering; later short possible",
+   "timeframe": "5-minute (source chart timeframe unstated)",
+   "context": "After the big bull bar breaking above the pullback; unclear if exhaustion or measuring gap",
+   "entry": "Possibly short later around bars 13–14 (vague)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bar 13 was a big bull bar because shorts saw that gap and covered.",
+   "id": "courses-brooks-trading-course-site-ask-al-handling-losing-trade-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA26 untested gap exit rule for fades",
+   "timeframe": "5-minute",
+   "context": "Open short against a rising market (mirror for longs); k=1 pullback low stays above prior k=2 swing high",
+   "entry": "Variant QA26b: also buy where the exit triggers",
+   "stop": "QA26b: below the pullback low",
+   "exit": "Exit at market (stop order 1 tick above) when the next bar trades above the pullback bar's high; QA26b target: gap midpoint + leg",
+   "avoid": "Do not add to a fade after a gap (block the planned add)",
+   "quote": "if a k = 1 pullback low stays above the prior k = 2 swing high (gap) and the\n  next bar trades above the pullback bar's high, exit at market (stop-order 1 tick above).",
+   "id": "courses-brooks-trading-course-site-ask-al-handling-losing-trade-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/handling-losing-trade.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

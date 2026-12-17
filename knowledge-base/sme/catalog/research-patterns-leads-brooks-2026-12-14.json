@@ -1,0 +1,172 @@
+{
+ "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+ "hash": "7c368692b120d322",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:29:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Pattern definitions (wedge, micro double, good signal bar, Brooks's stop entry/stop) are not specified; scan-form trades have no stated stop or direction rule; O2f entry trigger unclear; cost assumptions behind net bps not stated; 'Beat random' column doesn't show the quote for that general item precisely—table supports it. No lead passed.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Validation thresholds for leads",
+   "timeframe": "design years 2016-2024",
+   "context": "Full checks on stage-1 pattern leads; vault (locked years) not read",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Leads failing any threshold do not pass",
+   "quote": "Thresholds: money in at least 70% of years, beat 95% of 200 random-entry runs, deflated Sharpe at least 0.95, PBO under 0.2.",
+   "id": "research-patterns-leads-brooks-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9as_60 QQQ confluence scan - failed",
+   "timeframe": "60-min",
+   "context": "Exactly one of wedge, micro double, double, expanding triangle",
+   "entry": "Enter next bar after signal",
+   "stop": "Not stated (scan form)",
+   "exit": "Hold to 15:55; avg hold 246 min",
+   "avoid": "Not passed: deflated Sharpe 0.637 < 0.95",
+   "quote": "| B9as_60|QQQ | 1127 | 9.1 | $11,397 | 8/9 | 100% | 0.637 | 0.013 | no |",
+   "id": "research-patterns-leads-brooks-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9as_60 XLK confluence scan - failed",
+   "timeframe": "60-min",
+   "context": "Same confluence as QQQ version",
+   "entry": "Enter next bar",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55; avg hold 243 min",
+   "avoid": "Failed walk_forward and deflated Sharpe (0.01); 6/9 years up, 2.62 bps/trade",
+   "quote": "Average hold 243 min. By year (bps): 2016 -648.0, 2017 -1218.9, 2018 192.0, 2019 -1033.5, 2020 2135.1, 2021 1569.7, 2022 959.1, 2023 184.4, 2024 830.6. Failed: walk_forward, deflated_sharpe.",
+   "id": "research-patterns-leads-brooks-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9af_60 QQQ confluence with Brooks stop entry - failed",
+   "timeframe": "60-min",
+   "context": "Exactly one of wedge, micro double, double, expanding triangle",
+   "entry": "Brooks's stop entry",
+   "stop": "Brooks's stop",
+   "exit": "2x target; avg hold 163 min",
+   "avoid": "Failed deflated Sharpe (0.467); 6.49 bps/trade, 8/9 years up",
+   "quote": "| B9af_60|QQQ | 1009 | 6.49 | $7,274 | 8/9 | 100% | 0.467 | 0.013 | no |",
+   "id": "research-patterns-leads-brooks-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B4s_60 QQQ double bottom/top scan - failed",
+   "timeframe": "60-min",
+   "context": "Double bottom or top (higher or lower second test) then a good signal bar",
+   "entry": "Enter next bar",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55; avg hold 251 min",
+   "avoid": "Failed deflated Sharpe (0.341); 8.55 bps/trade, PBO 0.12",
+   "quote": "| B4s_60|QQQ | 844 | 8.55 | $8,014 | 8/9 | 100% | 0.341 | 0.12 | no |",
+   "id": "research-patterns-leads-brooks-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B4s_60 XLK double bottom/top scan - failed",
+   "timeframe": "60-min",
+   "context": "Double bottom or top then good signal bar",
+   "entry": "Enter next bar",
+   "stop": "Not stated",
+   "exit": "Hold to 15:55; avg hold 250 min",
+   "avoid": "Failed walk_forward, deflated Sharpe 0.003; 2.01 bps/trade",
+   "quote": "| B4s_60|XLK | 812 | 2.01 | $1,817 | 6/9 | 100% | 0.003 | 0.001 | no |",
+   "id": "research-patterns-leads-brooks-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B6uf_15 UNG contracting triangle upside breakout - failed",
+   "timeframe": "15-min",
+   "context": "Contracting triangle, upside breakout only",
+   "entry": "Brooks's stop entry",
+   "stop": "Brooks's stop",
+   "exit": "2x target; avg hold 76 min",
+   "avoid": "Failed deflated Sharpe (0.158); 9.74 bps/trade, 8/9 years up",
+   "quote": "| B6uf_15|UNG | 541 | 9.74 | $5,852 | 8/9 | 100% | 0.158 | 0.146 | no |",
+   "id": "research-patterns-leads-brooks-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "O2f_5 UNG failed 18-bar breakout fade - failed",
+   "timeframe": "5-min",
+   "context": "Failed 18-bar breakout; trade the other side",
+   "entry": "Other side of failed breakout (trigger detail not stated)",
+   "stop": "Beyond the day's extreme",
+   "exit": "Measured-move target; avg hold 115 min",
+   "avoid": "Failed walk_forward, deflated Sharpe 0.487, PBO 0.272; 2024 -874.2 bps",
+   "quote": "O2f_5|UNG: Failed 18-bar breakout, other side: stop beyond the day's extreme, measured-move target; 5-min bars. Average hold 115 min.",
+   "id": "research-patterns-leads-brooks-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "All leads beat random but none passed",
+   "timeframe": "2016-2024",
+   "context": "All 7 leads beat 100% of random-entry runs yet failed deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$ a year assumes a $100k position on every trade.",
+   "id": "research-patterns-leads-brooks-2026-12-14-09",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "QQQ",
+    "XLK",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Process for a passing lead",
+   "timeframe": "",
+   "context": "Nil's Dec 14 procedure",
+   "entry": "One run on locked 2025-2026; 3 independent blind reviewers (rebuild, harsher costs/shuffles/other ETFs, look-ahead/overfit hunt)",
+   "stop": "",
+   "exit": "",
+   "avoid": "No real-money talk before shadow and paper of at least 50 trades compared with ranges",
+   "quote": "then shadow and paper for at least 50 trades, compared with the ranges above, before any talk of real money.",
+   "id": "research-patterns-leads-brooks-2026-12-14-10",
+   "source": "knowledge-base/research/patterns/leads-brooks-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

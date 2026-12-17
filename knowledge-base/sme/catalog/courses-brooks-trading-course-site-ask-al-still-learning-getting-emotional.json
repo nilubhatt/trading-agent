@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/still-learning-getting-emotional.md",
+ "hash": "41d0f8ba87a90099",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:41:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Psychology-only Q&A; no setups, entries, stops, targets, instruments or timeframes. 'Correct management' and 'winners managed well' are not defined (no reward/risk numbers). The source states no codeable rules. The regime-evaluation item is the note-writer's interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Winning streaks reflect market regime, not skill",
+   "timeframe": "multi-week",
+   "context": "A multi-week winning streak usually means the current market suits the trading style; when the market changes, the style stops working.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a recent streak as proof of skill or of a method's edge.",
+   "quote": "A three-week winning streak usually meant the market suited his style, not skill; when the market changed, the style stopped working.",
+   "id": "courses-brooks-trading-course-site-ask-al-still-learning-getting-emotional-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/still-learning-getting-emotional.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Emotional detachment enables objectivity",
+   "timeframe": "",
+   "context": "Trader psychology; stop caring about individual wins/losses, do what is appropriate and trust the method (takes a long time to develop).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Emotional swings from wins and losses.",
+   "quote": "Eventually \"I just stopped caring\", and objectivity became easy; what matters is doing what is appropriate and trusting the method, which takes a long time.",
+   "id": "courses-brooks-trading-course-site-ask-al-still-learning-getting-emotional-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/still-learning-getting-emotional.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win rate alone does not determine profitability",
+   "timeframe": "",
+   "context": "A method can be profitable at 60% wins or at 40% wins if trades, especially winners, are managed correctly.",
+   "entry": "",
+   "stop": "",
+   "exit": "Manage winners well; with a 40% win rate profitability depends on winner management.",
+   "avoid": "",
+   "quote": "A method can lose 40% and win 60% and make money with correct management, or lose 60% and win 40% and still make money if the winners are managed well.",
+   "id": "courses-brooks-trading-course-site-ask-al-still-learning-getting-emotional-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/still-learning-getting-emotional.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Evaluate setups by regime/period (note-writer interpretation)",
+   "timeframe": "",
+   "context": "Labelled as the knowledge base's interpretation, not Brooks: assess setups by market regime/period rather than recent streaks.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging setups by recent streaks.",
+   "quote": "His point that streaks reflect market regime, not skill, supports evaluating setups by regime/period, not by recent streaks.",
+   "id": "courses-brooks-trading-course-site-ask-al-still-learning-getting-emotional-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/still-learning-getting-emotional.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

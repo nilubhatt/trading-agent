@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+ "hash": "2bc5762f3322857a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:41:33+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown; no stops, targets, bar-size thresholds, or definition of 'big' bar or 'weak channel' beyond 'overlapping'. Candidate rules are untested and reference external rules B61, B8b, B21 not described here. Bull-side mirror not explicitly stated. No timeframe or instrument specifics.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Big bar at end of weak channel often capitulation, not breakout",
+   "timeframe": "intraday bars (chart not shown)",
+   "context": "Big bear bar closing on its low at the end of a weak bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weak bulls, who scaled in to about four times their intended size, capitulate on the bar 75 close. Strong bulls see that capitulation exhausts the selling and buy.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong bears take profits on big bear bar in weak channel",
+   "timeframe": "intraday",
+   "context": "Weak bear channel ending in big bear bar closing on its low",
+   "entry": "Strong bears would sell again only if next bar also closes on its low",
+   "stop": "",
+   "exit": "Take short profits on the big bear bar",
+   "avoid": "Shorting the close of the big bear bar in a weak channel",
+   "quote": "strong bears don't short there; they see a weak channel and take profits on the big bear bar (a gift), and would sell again only if the next bar also closed on its low.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Weak bears selling the breakout get trapped",
+   "timeframe": "intraday",
+   "context": "Big bear bar at end of weak bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling the breakout expecting sell-the-close; they panic-cover when next bars turn up",
+   "quote": "Weak bears sell the breakout expecting a sell-the-close market and panic-cover when bars 76-77 turn up.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Source of big reversal bar",
+   "timeframe": "intraday",
+   "context": "End of weak channel after climax bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong bulls buying plus strong bears covering produce the big reversal bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Next-bar test for breakout vs capitulation (interpretation, not Brooks)",
+   "timeframe": "intraday",
+   "context": "Big bar closing on its extreme after a weak (overlapping) channel",
+   "entry": "If next bar also closes on its extreme, treat as breakout; otherwise capitulation",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the test is the next bar: if it also closes on its extreme, it was a breakout.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade climax bar at close (candidate, untested)",
+   "timeframe": "intraday",
+   "context": "Big climax bar at end of weak channel",
+   "entry": "Fade at the close of the big climax bar",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "Fade the big climax bar at the end of a weak channel at its close: same as B61. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Confirmed fade: buy above next bar (candidate, untested)",
+   "timeframe": "intraday",
+   "context": "Big bear climax bar at end of weak bear channel",
+   "entry": "Next bar fails to close on its low, then buy above it",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Next bar closes on its low (breakout)",
+   "quote": "Confirmation version (next bar fails to close on its low, then buy above it): close to B8b and B21. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-strong-and-weak-bulls-and-bears-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/strong-and-weak-bulls-and-bears.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

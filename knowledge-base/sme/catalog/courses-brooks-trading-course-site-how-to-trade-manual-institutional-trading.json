@@ -1,0 +1,193 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+ "hash": "2ba5dc5ac0b2a874",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:01:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all candidate rules untested. Strong-breakout trade defers to B41 with no stop/exit given here. 'Strong breakout', 'continues far' and reward size 'not too big for the timeframe' are undefined. Conflict: 5% here vs ~10% of the time on other Brooks pages. SBO/P1, R20, #11, #15 defined in rules.md, not in this source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Institutions on both sides of every trade",
+   "timeframe": "any",
+   "context": "Major markets; both sides assumed competent",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In every major market, no trade prints unless an institution takes each side. Both sides are\n  assumed competent, so at almost any instant there is some way to make money buying or selling.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Low visible volume is not low real volume",
+   "timeframe": "intraday",
+   "context": "Institutions trade blocks in dark pools and step onto the exchange when its price drifts from theirs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Low visible volume on time and sales does not mean low real volume.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most trading is by computers",
+   "timeframe": "any",
+   "context": "Brooks estimates 75%+ of trading is algorithmic; many small prints are HFT, scaling or hedging algorithms",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He estimates 75% or more of trading is by computers. Every tick has a reason, and a reasonable trade\n  exists on every bar.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trader's Equation tradeoff",
+   "timeframe": "any",
+   "context": "Probability vs risk/reward: you get one or the other. High-probability methods such as scaling into a short as price rises pay small profits relative to risk and can carry large risk.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "you can have good probability or good risk/reward, never both; otherwise no\n  one would take the other side.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Positive-expectancy trade exists both ways",
+   "timeframe": "any",
+   "context": "Even in strong trends a long and a short can each be structured with positive Trader's Equation; you can lose most trades and still profit if the winners are big enough",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At every moment both a long and a short can be structured with a positive Trader's Equation, even in\n  strong trends. You can lose most trades and still profit if the winners are big enough.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "40-60% baseline for symmetric N-tick bets",
+   "timeframe": "any",
+   "context": "Risk N ticks to make N ticks, reward not too big for the timeframe: 40-60% win chance about 95% of the time",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "risking N ticks to make the same N ticks (reward not too big for the\n  timeframe), assume a **40-60% chance of winning about 95% of the time**.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakouts ~5% of bars, ~70% continuation",
+   "timeframe": "any",
+   "context": "The other ~5% are strong breakouts where one side's probability is above 60%; the chance the trend continues far is often ~70%. Other Brooks pages say ~10%.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "such breakouts occur on **about 5% of\n  bars**, and during them the chance the trend continues far is **often about 70%**.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong-breakout trade (same as B41)",
+   "timeframe": "5m",
+   "context": "Strong breakout with follow-through; untested",
+   "entry": "Buy the close of a breakout with follow-through (short mirrored per notes' convention)",
+   "stop": "Not specified in this source",
+   "exit": "Not specified in this source",
+   "avoid": "",
+   "quote": "The strong-breakout trade itself: **same as B41** (buy the close of a breakout with follow-through).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Setups must beat ~50% baseline after costs",
+   "timeframe": "5m",
+   "context": "Measurement #15 P(+X before -X) should be near 50% on most bars (notes' interpretation)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "measurement #15 (P(+X before -X)) should land near 50% on most bars; any setup must beat that after costs.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Mirror setups and report long/short separately",
+   "timeframe": "any",
+   "context": "Notes' interpretation of trade-exists-both-ways",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the reason to keep every setup mirrored (rules.md\n  convention) and to report long and short results separately.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Calibrate SBO definition against ~5% of bars",
+   "timeframe": "5m",
+   "context": "Measure share of bars in SBO/P1 series per ETF vs ~5%, and P(continuation to 2 x R20 before series start broken) vs ~70%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If our SBO definition flags far more or fewer than ~5% of\n  bars, its thresholds disagree with Brooks's sense of \"strong\".",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-institutional-trading-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/institutional-trading.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  }
+ ]
+}

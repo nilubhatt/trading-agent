@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+ "hash": "319cd5575d4cf832",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:25:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete setup: no definition of 'strong breakout', no entry/stop/exit levels, scaling-in details vague. 90/10 figures are Brooks's estimate, not test results. QB17 untested. Referenced chart not shown; F55/F40 references not explained.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Time to profitability",
+   "timeframe": "n/a",
+   "context": "Following trading-room calls; Brooks says at least two years even doing everything right, it took him 10",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He said at least two years for someone who does everything right; it took him 10.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Traits over IQ",
+   "timeframe": "n/a",
+   "context": "Discipline, objectivity, size, management and a style fitting personality matter more than IQ",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Discipline, objectivity, size, management and a style fitting your personality matter more than IQ.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "90/10 bars: two-sided vs strong breakout",
+   "timeframe": "5-minute",
+   "context": "About 90% of bars allow a profitable buy or sell if managed well; about 10%, during a strong breakout, call for one direction only",
+   "entry": "Either direction on ordinary bars if managed (e.g. scaling in); only breakout direction during strong breakout",
+   "stop": "Example management: breakeven on the first entry (no further detail)",
+   "exit": "",
+   "avoid": "Counter-direction entries during strong breakout bars",
+   "quote": "90% of bars allow a profitable buy or sell if managed well (e.g. scaling in, breakeven on the first entry); only about 10% of bars, during a strong breakout, call for one direction only.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit when on wrong side",
+   "timeframe": "intraday",
+   "context": "When positioned on the wrong side of the market",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit and take the loss rather than hoping",
+   "avoid": "Holding and hoping",
+   "quote": "If on the wrong side, exit and take the loss rather than hoping.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Time-of-day trading windows",
+   "timeframe": "5-minute",
+   "context": "Brooks trades less in last hour when tired; friends trade only first hour, or first two and last two hours",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when tired, e.g. last hour",
+   "quote": "He trades less in the last hour when tired; friends trade only the first hour, or the first two and last two.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB17 session-window variants (untested, KB interpretation)",
+   "timeframe": "5-minute",
+   "context": "Not Brooks; candidate reporting rule: results for bars 1-12, bars 1-24 plus 55-78, and all day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "QB17 (untested): session-window variants for every setup: report results for bars 1-12 only, bars 1-24 plus 55-78, and all day; no new rule logic.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Block counter-trend only in strong breakout (KB interpretation)",
+   "timeframe": "5-minute",
+   "context": "Not Brooks; KB's reading of 90/10 split: key classifier is strong breakout now or not",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-direction entries only when strong breakout is present",
+   "quote": "The 90/10 split argues that the important classifier is \"strong breakout now or not\": only then should counter-direction entries be blocked (F55 P1, F40).",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-to-get-profitable-following-t-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-to-get-profitable-following-trading-room.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

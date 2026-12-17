@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-for-fun-will-get-you-fired.md",
+ "hash": "97f24370b8854f16",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:44:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is a short monologue with no codeable setup. 'Tight range' and 'late in the day' are not defined: there are no range-width thresholds and no time cut-off, only bar numbers 72/76 as examples. The 10-day example is illustrative and gives incomplete numbers. The F81 rule and the 15:00 cut-off appear only in the knowledge base's own interpretation section, not in what Brooks says.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trades need a statistical edge over many repetitions",
+   "timeframe": "intraday",
+   "context": "Any trade under consideration; judge it by its outcome over many days, not by one good example",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Whimsical trades taken hoping for a big win",
+   "quote": "Trades need a statistical, mathematical basis that pays over many repetitions",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-for-fun-will-get-you-fired-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-for-fun-will-get-you-fired.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip speculative trades in a tight range late in the day",
+   "timeframe": "5-minute bars, late session",
+   "context": "Tight trading range late in the day (source example: bars 72 or 76)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Speculative entries in a tight late-day range taken for fun or hoping for a big win",
+   "quote": "He acts as his own employer and employee and won't make whimsical trades (e.g. on bars 72 or 76) hoping for a big win.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-for-fun-will-get-you-fired-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-for-fun-will-get-you-fired.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trading for fun drains the account",
+   "timeframe": "any",
+   "context": "Self-directed trading without an employer to stop you",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades taken just for entertainment",
+   "quote": "\"trading just for the fun of it will get you fired\" at a firm like Goldman Sachs; on your own you just drain the account.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-for-fun-will-get-you-fired-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-for-fun-will-get-you-fired.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Illustration: a big winner can net less over many repeats",
+   "timeframe": "intraday",
+   "context": "Hypothetical example from the source, not a test result",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging a trade by today's 10-point result",
+   "quote": "a trade that made 10 points today, repeated over ten days, might make 10 once and lose 4 and 2 on others, netting less; better avoided.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-for-fun-will-get-you-fired-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-for-fun-will-get-you-fired.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

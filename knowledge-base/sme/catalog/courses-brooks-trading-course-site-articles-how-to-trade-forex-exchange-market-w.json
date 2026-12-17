@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+ "hash": "4580fd67941ed553",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:04:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a garbled webinar transcript digest about EURUSD; pip values approximate. Brooks's stop 'below the low' undefined; the 0.75xR20, 1.0xR20, 10-bar order life are the knowledge base's own (O) choices. R20 not defined in source. No test results; 70-80% claim unmeasured. Measurement #7, B41, B12b, B99 referenced but not described.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "A3 Weak breakout: buy the pullback, target the breakout's closes (untested)",
+   "timeframe": "5-minute",
+   "context": "Bull breakout series: consecutive bull bars (max 3) closing above prior 20-bar high; weak if every bar range <= 0.75 x R20. Mirror for bear breakouts.",
+   "entry": "No close entry. Limit buy at breakout point (20-bar high before the series), live 10 bars. Variant A3b: second unit 0.5 x R20 lower, shared stop, total risk <= $100.",
+   "stop": "Breakout point - 1.0 x R20",
+   "exit": "Target the highest close of the breakout series",
+   "avoid": "Untested; measure first, gated by measurement #7 (costs)",
+   "quote": "Entry: no close entry. Limit buy at the breakout point (the 20-bar high before the series), live\n  10 bars (O).",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak breakout definition",
+   "timeframe": "5-minute",
+   "context": "Breakout series of max 3 consecutive bull bars closing above prior 20-bar high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**weak** if every bar of the series has range ≤ 0.75 × R20 (O, for \"small bars\").",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong vs weak breakout split",
+   "timeframe": "5-minute",
+   "context": "Strong breakouts bought at the close (B41); weak ones only on a pullback with modest target",
+   "entry": "Weak: pullback only",
+   "stop": "",
+   "exit": "Weak: back at breakout's closes",
+   "avoid": "Buying the breakout close on weak breakouts",
+   "quote": "strong breakouts are bought at the close (B41),\n  weak ones only on a pullback, with a modest target back at the breakout's closes.",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks claim: 70-80% return to breakout closes after pullback",
+   "timeframe": "",
+   "context": "Weak breakouts; claim unmeasured; reward smaller than risk so cost-sensitive",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Building a trade before measuring the claim",
+   "quote": "He puts\n  the chance of a return to the breakout closes after a pullback at **70–80%**.",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Reward smaller than risk lives or dies on costs",
+   "timeframe": "",
+   "context": "1R-type rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "reward is smaller than risk,\n  so it lives or dies on costs, like every 1R rule; gate with measurement #7",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Reward at least twice risk",
+   "timeframe": "",
+   "context": "Reward equal to risk only in very high-probability setups",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Aim for a reward at least **twice** the risk, or\n  reward equal to risk only in very high-probability setups.",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Max 20 bars per hour chart",
+   "timeframe": "5-minute",
+   "context": "5-minute bars (12/hour) are within limit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Charts with more than 20 bars per hour",
+   "quote": "Use no chart with more than **20 bars per hour**.",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sideways market odds 40-60%",
+   "timeframe": "",
+   "context": "Trading ranges; 60% side usually smaller reward, wider stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In sideways markets the odds of a long or a short working are about **40–60%**.",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Market cycle",
+   "timeframe": "",
+   "context": "Breakout, channel, correction, trading range, next breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Market cycle: breakout → channel → correction → trading range → next breakout.",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Price action tools only; fundamentals useless for traders",
+   "timeframe": "",
+   "context": "Uses S/R, moving averages, prior highs/lows, trend lines, patterns; not Fibonacci, bands, oscillators, cycles, Gann",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fundamentals for trading",
+   "quote": "Fundamentals are of no use to traders (acceptable for investors holding for months).",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measurement planned before trial",
+   "timeframe": "5-minute",
+   "context": "Share of weak 20-bar breakouts whose first pullback touches breakout point then returns to highest close before falling 1.0 x R20, vs strong breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Measurement first (not a trial): share of weak 20-bar breakouts whose first pullback touches the\n  breakout point and then returns to the series' highest close before falling 1.0 × R20 below it",
+   "id": "courses-brooks-trading-course-site-articles-how-to-trade-forex-exchange-market-w-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/how-to-trade-forex-exchange-market-weak-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

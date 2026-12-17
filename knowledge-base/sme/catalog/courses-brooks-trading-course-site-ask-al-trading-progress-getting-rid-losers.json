@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+ "hash": "885eb7bd79250e85",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:45:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of a short Q&A; bar numbers refer to an unseen chart, so stop levels are relative to unspecified bars. 'Late tight trading range' not defined numerically. Scalp 1R / swing 2R+ is the knowledge base's interpretation, not Al's. No test results reported; references F81, QA21, X31b, X80/X32 not explained here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Profitability comes from cutting losers, not adding winners",
+   "timeframe": "intraday",
+   "context": "Traders with occasional outsized losses ruining good days",
+   "entry": "Trade only setups with a mathematical edge",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades without an edge",
+   "quote": "The transition to profit is getting rid of losers, not adding winners: \"Everybody takes enough winning\n  trades.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-progress-getting-rid-losers-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No trading in a late tight trading range",
+   "timeframe": "5-minute",
+   "context": "Late-session tight trading range (his bar 74 example)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering trades inside a late tight trading range",
+   "quote": "Trade only setups with a mathematical edge (e.g. do not trade the late tight trading range,\n  his bar 74).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-progress-getting-rid-losers-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Decide swing or scalp before entry",
+   "timeframe": "5-minute",
+   "context": "Every trade",
+   "entry": "Before entry, decide swing or scalp and check that setup, stop and target fit that goal",
+   "stop": "Scalp: tight stop; swing: structural stop (source's interpretation)",
+   "exit": "Scalp ~1R target; swing 2R+ (source's interpretation)",
+   "avoid": "Mismatched stop/target for the trade type",
+   "quote": "Before entry decide: swing or scalp? Does the setup, the stop and the target fit that goal?",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-progress-getting-rid-losers-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Repair a bad trade: scale in, exit at breakeven",
+   "timeframe": "5-minute",
+   "context": "Long entered (buys at bar 34–36 closes) that goes against you while the premise still holds",
+   "entry": "Buy more above a later bull bar",
+   "stop": "Keep the original correct stop (below bar 29)",
+   "exit": "Exit the whole position at breakeven",
+   "avoid": "Using it when the premise no longer holds",
+   "quote": "with buys at the 34–36 closes and the stop still below bar 29, if the premise\n  holds, keep the right stop, buy more above a later bull bar, and exit the whole at breakeven.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-progress-getting-rid-losers-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Middle (skunk) stops lose",
+   "timeframe": "5-minute",
+   "context": "Stop placement on a long",
+   "entry": "",
+   "stop": "Use the right structural stop (below bar 29) or an early exit (below bar 46), not a middle stop (below bar 42)",
+   "exit": "",
+   "avoid": "Stops placed in the middle where price gets bought after stopping you out",
+   "quote": "many traders put the stop in the middle (below 42) instead of the right place (below\n  29) or an early exit (below 46); the middle gets bought and still stops them.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-progress-getting-rid-losers-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Repeated small give-backs turn net negative",
+   "timeframe": "intraday",
+   "context": "Repeated losses of a couple of points",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Repeatedly giving back a couple of points via poor stops",
+   "quote": "Giving back a couple of points repeatedly can make you net negative.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-progress-getting-rid-losers-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-progress-getting-rid-losers.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

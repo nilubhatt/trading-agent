@@ -1,0 +1,42 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/engineered-trading-mindset-podcast.md",
+ "hash": "a12159ad23014242",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:23:07+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is an audio-only podcast summary with no transcript. Topics are named but their answers are missing: real market probabilities (the exact % numbers are not given), dwelling on past trades, the \"I don't care\" position size (no size or method stated), and the #1 trait for success (not named). The 90% line has no context such as timeframe, trade type or win rate. The source cross-references a 90% / 40–60% claim in china-futures-daily-interview-part-1.md#Q2, which is not included here. The source itself states there are no candidate rules. There is no entry, stop or exit content.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Can buy or sell 90% of the time (summary line only)",
+   "timeframe": "unspecified",
+   "context": "Topic summary of an audio-only podcast; no transcript or explanation on the page",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "you can buy or sell 90% of the\n  time (the one figure stated) [trading-ranges]",
+   "id": "courses-brooks-trading-course-site-ask-al-engineered-trading-mindset-podcast-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/engineered-trading-mindset-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "\"I don't care\" position size (topic only)",
+   "timeframe": "unspecified",
+   "context": "Listed as a risk/psychology topic; the content of the answer is not in the page text",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the \"I don't\n  care\" position size [risk, psychology]",
+   "id": "courses-brooks-trading-course-site-ask-al-engineered-trading-mindset-podcast-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/engineered-trading-mindset-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

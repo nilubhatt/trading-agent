@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md",
+ "hash": "824fe17e9306f43e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:47:44+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Q&A. It gives no numeric rules for when or how much to cut size after losses, beyond a mention in the interpretation section that a short cut after a drawdown is allowed. 'Several months' is vague. No setups and no test results. The life-stage guidance (young and unattached can risk more) is qualitative only.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Do not scale up too fast",
+   "timeframe": "any",
+   "context": "Consistently profitable trader considering larger size; emotion is the biggest factor",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading too big, which raises awareness of risk of ruin",
+   "quote": "Do not scale up too fast; emotion is the biggest factor.",
+   "id": "courses-brooks-trading-course-site-ask-al-upsizing-advice-profitable-trader-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Oversizing and risk of ruin",
+   "timeframe": "any",
+   "context": "Trading too big; a long enough losing streak can wipe an account",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Size large enough that a losing streak could wipe the account",
+   "quote": "Trading too big makes you aware, even subconsciously, of risk of\n  ruin; a long enough losing streak can wipe an account.",
+   "id": "courses-brooks-trading-course-site-ask-al-upsizing-advice-profitable-trader-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default size a third to a quarter of intended",
+   "timeframe": "any",
+   "context": "Choosing default position size",
+   "entry": "Trade 1/3 to 1/4 of the size you think you should",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Default: trade a third or a quarter of the size you think you should.",
+   "id": "courses-brooks-trading-course-site-ask-al-upsizing-advice-profitable-trader-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Change size rarely",
+   "timeframe": "any",
+   "context": "Sizing up after profitability; e.g., profitable with 3 contracts, wait several months before going to 5",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Changing size three times in a month; it shifts focus from trade quality to size",
+   "quote": "Change size rarely: if profitable with 3 contracts, wait several months before going to 5. Changing\n  size three times in a month is too often",
+   "id": "courses-brooks-trading-course-site-ask-al-upsizing-advice-profitable-trader-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fixed per-trade risk supported over frequent adaptive sizing",
+   "timeframe": "5-minute",
+   "context": "Note-taker interpretation for the ETF system's $100 fixed risk; drawdown size cut (QA2) should fire rarely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adaptive sizing that changes often",
+   "quote": "Supports our fixed per-trade risk ($100) and argues against adaptive sizing that changes often.",
+   "id": "courses-brooks-trading-course-site-ask-al-upsizing-advice-profitable-trader-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/upsizing-advice-profitable-trader.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

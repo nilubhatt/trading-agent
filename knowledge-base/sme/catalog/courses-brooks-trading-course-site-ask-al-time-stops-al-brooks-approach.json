@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+ "hash": "ef717d48703575b5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:42:59+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results; both candidate rules are untested. 'Disappointed by the entry bar' and 'tight trading range' are not defined here (F81 condition referenced elsewhere). Timeframe not stated by Brooks; original context is futures (points/ticks). X75, B52, F81 refer to other KB entries not included.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Disappointment exit near breakeven",
+   "timeframe": "intraday bars (source doesn't specify; Q about trades under 10 minutes)",
+   "context": "Trade entered but entry bar is disappointing",
+   "entry": "",
+   "stop": "",
+   "exit": "If entry bar disappoints and 2-3 follow-through bars later the trade still isn't working, exit near breakeven (a tick or two either way)",
+   "avoid": "",
+   "quote": "if \"I am disappointed by the entry bar\" and two to three follow-through bars later the trade still isn't working, he exits near breakeven (a tick or two either way)",
+   "id": "courses-brooks-trading-course-site-ask-al-time-stops-al-brooks-approach-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit if market turns into tight trading range",
+   "timeframe": "intraday",
+   "context": "After entry, market unexpectedly becomes a tight trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit the trade",
+   "avoid": "",
+   "quote": "He also exits if the market unexpectedly turns into a tight trading range.",
+   "id": "courses-brooks-trading-course-site-ask-al-time-stops-al-brooks-approach-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Prefer movement-based stops over rigid clock exits",
+   "timeframe": "intraday",
+   "context": "Choosing between time-based and price-based exits",
+   "entry": "",
+   "stop": "Stops based on movement, not elapsed time",
+   "exit": "Hold while the premise holds",
+   "avoid": "Rigid clock exits such as a 4-point bracket cancelled after 30 minutes",
+   "quote": "the math may work, but \"I don't like being too rigid\"; he prefers stops based on movement, and holds while the premise holds.",
+   "id": "courses-brooks-trading-course-site-ask-al-time-stops-al-brooks-approach-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "DOM used only for order placement",
+   "timeframe": "intraday",
+   "context": "Per site admin",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not used for order flow; time and sales watched only for momentum",
+   "quote": "Al uses the DOM ladder only to place and move orders (market button when fast), not for order flow; he watches time and sales only for momentum.",
+   "id": "courses-brooks-trading-course-site-ask-al-time-stops-al-brooks-approach-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB19 tight-range-after-entry exit (untested, KB interpretation)",
+   "timeframe": "5-minute bars implied (bar counts)",
+   "context": "Tight trading range (F81 condition) forms within 6 bars after entry",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at market if trade is within +/- 0.25R of entry",
+   "avoid": "",
+   "quote": "QB19 (untested): exit at market if a tight trading range (F81 condition) forms within 6 bars after entry and the trade is within +/- 0.25R of entry.",
+   "id": "courses-brooks-trading-course-site-ask-al-time-stops-al-brooks-approach-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fixed-bar time exits are not Brooks' method",
+   "timeframe": "intraday",
+   "context": "KB interpretation",
+   "entry": "",
+   "stop": "",
+   "exit": "Any fixed-bar exit (e.g. B52 12-bar exit) is a KB addition",
+   "avoid": "",
+   "quote": "a pure clock exit is not his method, so any fixed-bar time exit (e.g. B52's 12-bar exit) is our addition.",
+   "id": "courses-brooks-trading-course-site-ask-al-time-stops-al-brooks-approach-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/time-stops-al-brooks-approach.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

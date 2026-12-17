@@ -1,0 +1,205 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+ "hash": "90c6231e38191c4c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:23:45+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from on-screen frames only; spoken commentary and part of practical steps not captured. No definition of 'key' S/R, MA type/length, partial hedge size, or quantified test results. Worked gold example gives units only, no prices or stops. Intraday adaptation and recommendation against hedging are the note-taker's, not the course's; flagged for Nil.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Risk per trade cap 1-2%",
+   "timeframe": "any",
+   "context": "Account-level risk per trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Risking more than 2% of account on one trade",
+   "quote": "**Risk per trade:** no more than 1–2% of the account. He says this leaves room for hedging without large losses.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Size positions with hedge in mind",
+   "timeframe": "any",
+   "context": "Position sizing so an opposite hedge position can be added",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "size the position so a hedge can be added and still keep a balanced position.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hedge instead of stop loss near key S/R",
+   "timeframe": "swing / multi-day (daily chart)",
+   "context": "Open position approaching key support/resistance; source's own notes say it conflicts with hard-stop risk gate and Alpaca netting",
+   "entry": "Open opposite position (hedge) when price nears key support/resistance",
+   "stop": "None - hedge replaces stop; no fixed max loss",
+   "exit": "Remove hedge once market stabilises, original direction confirmed (breakout/continuation), or exit both if new info changes setup",
+   "avoid": "Not compatible with hard stop per trade; same-ETF long+short nets in one Alpaca account",
+   "quote": "Instead of a stop, when price nears a key support/resistance he opens an opposite position (a hedge) to ride out a retracement, then removes it.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Partial vs full hedge",
+   "timeframe": "swing",
+   "context": "Full hedge for very volatile markets or major economic announcements; partial keeps some upside",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Full hedge:** equal and opposite; for very volatile markets or major economic announcements; freezes the position until removed.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "When to exit the hedge",
+   "timeframe": "swing",
+   "context": "Hedge on",
+   "entry": "",
+   "stop": "",
+   "exit": "After market stabilises post-event; on confirmation of original direction; or close both if setup changes",
+   "avoid": "",
+   "quote": "once the market stabilises after the volatile period/event; once the original direction is confirmed (breakout, continuation); or exit both if new technical/fundamental information changes the setup.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Claimed psychological benefits of hedging",
+   "timeframe": "swing",
+   "context": "Avoids stop hunts, more confidence to hold",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "avoids \"stop hunts\" (a dip that just hits stops before continuing), more confidence to hold, less emotional reaction.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Markets suited to hedging",
+   "timeframe": "swing",
+   "context": "Indices hedged with correlated assets/ETFs; gold/oil; cross-asset gold or USD vs stocks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "indices (hedge S&P 500 / NASDAQ with correlated assets or ETFs), cross-asset (e.g. gold or USD against stock exposure).",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "GLD",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gold daily: MA pullback long, hedge at resistance, re-long on bounce",
+   "timeframe": "daily",
+   "context": "Uptrend in gold (2024 example)",
+   "entry": "Long +1 at pullback to MA in uptrend; re-enter long +1 on pullback bounce",
+   "stop": "Not stated (hedge used instead)",
+   "exit": "Short hedge at resistance as price stalls, cover it on pullback; final take profit total +3 units",
+   "avoid": "",
+   "quote": "Long +1 at a pullback to the MA in an uptrend.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Predefine hedge entry/exit conditions",
+   "timeframe": "any",
+   "context": "Adjust partial vs full exposure to confidence and volatility",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Set entry and exit conditions for the hedge in advance; adjust partial vs. full exposure to your confidence and volatility.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Intraday adaptation: scale out at resistance, re-add on pullback",
+   "timeframe": "5-minute intraday",
+   "context": "Note-taker's adaptation for the agent; no simultaneous opposite position, fits trailing stop",
+   "entry": "Re-add on pullback after partial sale",
+   "stop": "Hard stop per trade (agent design)",
+   "exit": "Sell part at resistance",
+   "avoid": "",
+   "quote": "scale out / re-enter around key levels (sell part at resistance, re-add on the pullback) is the same profit logic without a simultaneous opposite position, and fits our trailing-stop design.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Cut size or stand aside into major news",
+   "timeframe": "intraday",
+   "context": "Major news/economic events",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Full size into major news",
+   "quote": "cut size or stand aside into major news (matches lesson 9's calendar filter).",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Hedging has no fixed max loss; conflicts with risk gate",
+   "timeframe": "any",
+   "context": "Alpaca nets positions; risk gate requires hard stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using hedges instead of stops",
+   "quote": "Holding a long and a short at the same time in the same ETF isn't possible in one Alpaca account (positions net), and our risk gate needs a hard stop on every trade. A hedge has no fixed maximum loss.",
+   "id": "courses-arcisfx-blueprint-lessons-10-live-session-7-risk-management-and-hedging-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/10-live-session-7-risk-management-and-hedging.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

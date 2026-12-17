@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-profile-trading.md",
+ "hash": "39b5f3af95865571",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:26:13+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a short paraphrased Q&A with no setups, entries, stops, exits or test results. It does not say what counts as a 'busy day' and gives no detail on why market profile is inferior beyond opinion. The 'Ours' rule is the knowledge base's own interpretation. The source lists no candidate rules.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Brooks does not use market profile; prefers 5-minute candlestick charts",
+   "timeframe": "5-minute",
+   "context": "Choice of chart/indicator tools; Brooks says 5-minute candles show more than market profile or DOM",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Market profile as a way to show price (per Brooks)",
+   "quote": "No. A week with Peter Steidlmayer around 1988 cost him about $3,000; he calls it a bad way to show price",
+   "id": "courses-brooks-trading-course-site-ask-al-market-profile-trading-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-profile-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "5-minute chart trade opportunities on busy days",
+   "timeframe": "5-minute",
+   "context": "Busy day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Five-minute candlestick charts give more: 40, 50 or 60 trades on a busy\n  day; he sees more there than on a DOM.",
+   "id": "courses-brooks-trading-course-site-ask-al-market-profile-trading-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-profile-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Use other tools if they work for you",
+   "timeframe": "any",
+   "context": "Tool selection is personal; profitability and comfort decide",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If another tool makes you money and you are happy, use it.",
+   "id": "courses-brooks-trading-course-site-ask-al-market-profile-trading-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-profile-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Leave market/volume profile features out of Brooks-derived rules",
+   "timeframe": "5-minute",
+   "context": "Knowledge-base interpretation for 5-minute ETF code, not Brooks' own words",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Market-profile / volume-profile features in Brooks-derived rules",
+   "quote": "Supports leaving market-profile / volume-profile features out of Brooks-derived rules.",
+   "id": "courses-brooks-trading-course-site-ask-al-market-profile-trading-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-profile-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

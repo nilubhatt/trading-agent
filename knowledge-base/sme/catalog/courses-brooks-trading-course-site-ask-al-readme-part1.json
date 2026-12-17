@@ -1,0 +1,778 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+ "hash": "68a419798c831249",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:08:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is an index of summaries, not the answers themselves. Most setups lack explicit stops or exits; full text is in the named per-post files. All percentages are Brooks's untested estimates for the Emini, and the QA1–QA27 rules are untested candidates. Point and tick figures are Emini-specific and need conversion for the ETFs. 4 posts have no text and 9 have only partial summaries. Rule ids from rules.md (F55, X1, B41, etc.) are referenced but not defined here. Nothing is specific to the sector or commodity ETFs.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Status of this file's numbers and candidate rules",
+   "timeframe": "n/a",
+   "context": "Index of 60 Ask Al posts. Brooks's teaching is paraphrased; the QA rules are the compilers' own.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating QA1–QA27 as validated; all are untested.",
+   "quote": "candidate rules are ours, all **untested**",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks's probabilities are untested guidelines",
+   "timeframe": "any",
+   "context": "Brooks's own percentages are guidelines, not test results.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "His numbers are untested guidelines",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar references not reproducible",
+   "timeframe": "5-min",
+   "context": "Bar numbers in the answers refer to Brooks's Emini chart of that day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bar numbers inside answers refer to Brooks's Emini chart of that day and are not reproducible.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Price-action stops, 2R, hold 1–2 h",
+   "timeframe": "intraday",
+   "context": "Stop placement per trade.",
+   "entry": "",
+   "stop": "At a price-action level, not a fixed number of points.",
+   "exit": "Target 2R; hold 1–2 hours.",
+   "avoid": "Two failed longs suggest a bear trend.",
+   "quote": "Price-action stops, not fixed points; 2R, hold 1–2 h; two failed longs = bear trend",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA1 block a direction after 2 stop-outs",
+   "timeframe": "intraday",
+   "context": "Candidate filter, untested.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "After 2 stopped-out trades in one direction in a day, take no more trades that direction.",
+   "quote": "After 2 stopped-out trades one way in a day, block that direction",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Return goals and loss limits",
+   "timeframe": "daily",
+   "context": "Brooks's figures for a swing trader.",
+   "entry": "",
+   "stop": "Risk 1–2% per trade; 2% daily loss limit.",
+   "exit": "",
+   "avoid": "Cut size after a 5% drawdown. Goal is 0.5–1% per day.",
+   "quote": "0.5–1%/day goal; 1–2% risk; 2% daily loss limit; cut size after 5% drawdown",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA2 halve risk after a drawdown",
+   "timeframe": "daily",
+   "context": "Candidate risk rule, untested.",
+   "entry": "",
+   "stop": "Halve risk for 2 sessions when ≥5% below the equity peak or down 5% in 5 days.",
+   "exit": "",
+   "avoid": "",
+   "quote": "Halve risk for 2 sessions when ≥ 5% below equity peak / down 5% in 5 days",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "OCO bracket 2R, walk away 1–2 h",
+   "timeframe": "intraday",
+   "context": "Brooks's estimated outcome split for an OCO bracket.",
+   "entry": "",
+   "stop": "OCO protective stop.",
+   "exit": "2R target; walk away for 1–2 h. About 40% reach target, 20–30% hit the stop, the rest neither.",
+   "avoid": "",
+   "quote": "OCO stop + 2R, walk away 1–2 h: ~40% target, 20–30% stop",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA3 2R bracket with a 24-bar time cap",
+   "timeframe": "5-min",
+   "context": "Candidate exit rule, untested.",
+   "entry": "",
+   "stop": "Bracket stop.",
+   "exit": "2R OCO target; exit after 24 bars (2 h). Report the target/stop/time split.",
+   "avoid": "",
+   "quote": "Bracket 2R OCO with a 24-bar (2 h) time cap; report target/stop/time split",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "News bar 50% pullback (QA5)",
+   "timeframe": "5-min",
+   "context": "After a big (news) bar. Candidate setup, untested.",
+   "entry": "Limit order at 50% of the big bar.",
+   "stop": "Not specified.",
+   "exit": "The big bar's extreme.",
+   "avoid": "",
+   "quote": "50% pullback limit after a big (news) bar, target its extreme",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Break of an 18-bar low then reversal",
+   "timeframe": "5-min",
+   "context": "News bars example from Brooks.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "News bars; 50% pullback; break of 18-bar low → ~20% back above high",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "'Trade stupid': buy below the open, target the open",
+   "timeframe": "5-min",
+   "context": "Price is below the open; QA4 adds a bull micro channel. About 60% per Brooks; untested.",
+   "entry": "Buy below the open.",
+   "stop": "Low of day.",
+   "exit": "The open.",
+   "avoid": "",
+   "quote": "buy below open, stop LOD, target open, ~60%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA4b fade an extended move back to the open",
+   "timeframe": "5-min",
+   "context": "Price is ≥0.4 × the median day range from the open. Brooks: fade 4–5 Emini points, risk ≈ reward. Untested.",
+   "entry": "Fade toward the open.",
+   "stop": "Symmetric (risk equal to reward).",
+   "exit": "The open.",
+   "avoid": "",
+   "quote": "≥ 0.4 × median day range from open: fade to the open, symmetric stop",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing vs scalp math",
+   "timeframe": "intraday",
+   "context": "Reward needed for each style.",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing target ≥ 2 × actual risk.",
+   "avoid": "Scalping requires 70–90% winners.",
+   "quote": "Swing ≥ 2 × actual risk; scalping needs 70–90% wins",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar probability distribution",
+   "timeframe": "5-min",
+   "context": "90% of bars have 40–60% odds; about 10% (breakouts) are higher.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Max risk 2%.",
+   "quote": "90% bars 40–60%, 10% breakouts; phase rules; tight-channel test; 2% max",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout bars ~70%, rest 40–60%",
+   "timeframe": "5-min",
+   "context": "Brooks's estimate.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "10% breakout bars ~70%; rest 40–60%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA6 tight-channel test",
+   "timeframe": "5-min",
+   "context": "Candidate filter, untested.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treat as a tight channel (don't fade) if fading recent swing highs would have lost.",
+   "quote": "Tight-channel test: would fading recent swing highs have lost?",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA7 sizing by entry number",
+   "timeframe": "5-min",
+   "context": "Candidate sizing rule, untested.",
+   "entry": "Full risk on 2nd/3rd entries at a level; half risk on first entries.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Full risk on 2nd/3rd entries at a level, half on first entries",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell the close of a big early reversal bar",
+   "timeframe": "5-min",
+   "context": "Early in the session, a big reversal bar. 60–70% per Brooks.",
+   "entry": "At the close of the reversal bar.",
+   "stop": "Not specified.",
+   "exit": "Not specified.",
+   "avoid": "QA9: skip if there is less than 1R of room to the day's opposite extreme.",
+   "quote": "Sell the close of a big early reversal bar: 60–70%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sharp reversal at support, close entry",
+   "timeframe": "5-min",
+   "context": "Sharp reversal at support (QA8b: prior-day low or 60-min EMA, any time of day).",
+   "entry": "At the close of the reversal bar.",
+   "stop": "Not specified.",
+   "exit": "Measured move; about 70% per Brooks.",
+   "avoid": "",
+   "quote": "Sharp reversal at support, close entry, ~70% MM",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in spacing and missed breakeven",
+   "timeframe": "5-min",
+   "context": "Small-range day.",
+   "entry": "Space scale-ins by the scalp size.",
+   "stop": "",
+   "exit": "Missing breakeven means you are trapped: exit. QA10: exit if a limit at entry is missed twice by ≤0.1 × R20.",
+   "avoid": "",
+   "quote": "Scale-in spacing = scalp size; missed-breakeven = trapped, exit",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-21",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Volatility and three pushes",
+   "timeframe": "any",
+   "context": "From a silver analysis.",
+   "entry": "",
+   "stop": "Use smaller size when volatility is higher.",
+   "exit": "",
+   "avoid": "After three pushes, expect two legs down.",
+   "quote": "Volatility → smaller size; three pushes → two legs down",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-22",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No buying small bull bars in tight bear channels",
+   "timeframe": "5-min",
+   "context": "Tight bear channel with small pullbacks.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying small bull bars.",
+   "quote": "Don't buy small bull bars in tight bear channels",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-23",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY behaves like the Emini",
+   "timeframe": "intraday",
+   "context": "SPY has more 1-tick false breakouts. QA11: offset entries/stops by about 0.004% of price (untested).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY = Emini, but more 1-tick false breakouts",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-24",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong rising market: only buy",
+   "timeframe": "intraday",
+   "context": "Strong, rising market.",
+   "entry": "Only buy.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling.",
+   "quote": "Strong and rising → only buy; loss causes list",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-25",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA12 urgency filter",
+   "timeframe": "5-min",
+   "context": "≥3 bars with lows above the prior closes signal urgency. Candidate filter, untested.",
+   "entry": "Only with-trend entries at bar closes.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend entries.",
+   "quote": "Urgency: ≥ 3 bars with lows above prior closes → with-trend closes only",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-26",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading-range days: breakouts fail, trade by halves",
+   "timeframe": "5-min",
+   "context": "Trading-range day; about 80% of breakouts fail.",
+   "entry": "Buy only in the bottom half, sell only in the top half (QA13: split at the day's midpoint).",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakout trades.",
+   "quote": "80% of TR-day breakouts fail; buy bottom half, sell top half",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-27",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade breakout-bar closes on TR days (QA14)",
+   "timeframe": "5-min",
+   "context": "Trading-range day; gaps tend to close. On trend days, use measured moves instead.",
+   "entry": "Fade at the close of a big breakout bar.",
+   "stop": "Not specified.",
+   "exit": "The breakout point.",
+   "avoid": "Trend days.",
+   "quote": "TR day: gaps close, fade breakout closes; trend day: MM",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-28",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit a breakout without follow-through",
+   "timeframe": "5-min",
+   "context": "Trading-range day; about 80% of breakouts fail.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit after 3–4 bars without follow-through.",
+   "avoid": "",
+   "quote": "80% TR breakout failure; exit after 3–4 bars w/o follow-through",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-29",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Position size by market type",
+   "timeframe": "intraday",
+   "context": "Size depends on market type.",
+   "entry": "Full size in strong trends; 1/4–1/3 size in trading ranges.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Full size in strong trends; 1/4–1/3 in ranges",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-30",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop width vs hit rate",
+   "timeframe": "5-min",
+   "context": "Selling a wedge top (Emini ticks). QA15: stop 0.25 × R20 beyond small signal bars instead of 1 cent (untested).",
+   "entry": "",
+   "stop": "A 1-tick stop is hit about 70% of the time; 4–6 ticks, under 50%.",
+   "exit": "",
+   "avoid": "",
+   "quote": "1-tick stop ~70% hit; 4–6 ticks < 50%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-31",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Opening swings and range-top breakouts",
+   "timeframe": "5-min",
+   "context": "The open.",
+   "entry": "Bar 1 alone is not enough reason for a swing entry.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakouts at the top of a range lose 60–70% of the time. QA16: no breakout entries within 0.5 × R20 of the 10-day high/low.",
+   "quote": "Bar 1 is not enough; range-top breakouts lose 60–70%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-32",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear channel: sell big bull bar closes below the MA (QA17)",
+   "timeframe": "5-min",
+   "context": "Bear channel, price below the moving average. Most breakouts fail.",
+   "entry": "Sell the close of a big bull bar below the EMA.",
+   "stop": "1R (per QA17).",
+   "exit": "1R target.",
+   "avoid": "",
+   "quote": "Sell closes of big bull bars below MA in bear channel; most breakouts fail",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-33",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small-pullback trends with gaps: with-trend only",
+   "timeframe": "5-min",
+   "context": "Small-pullback trend with many gaps. QA18: ≥3 micro gaps in the leg blocks counter-trend entries.",
+   "entry": "With-trend only.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades.",
+   "quote": "Small pullback trends with many gaps: only with-trend",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-34",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold a breakout while pullbacks stay above the last leg",
+   "timeframe": "5-min",
+   "context": "In a breakout trade.",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold while pullbacks stay above the last breakout leg.",
+   "avoid": "",
+   "quote": "Hold while pullbacks stay above the last breakout leg",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-35",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Surprise bars and adding to counter-trend trades",
+   "timeframe": "5-min",
+   "context": "Countertrend trading. QA19: ≥2 surprise bars one way block fades against it for the day.",
+   "entry": "Add only at least 2 scalps apart.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading after surprise bars.",
+   "quote": "Surprise bars warn against fading; add ≥ 2 scalps apart",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-36",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Probabilities by setup type",
+   "timeframe": "5-min",
+   "context": "Breakout measured moves and second entries are about 60%. Unclear setups are about 40% and need 2R.",
+   "entry": "",
+   "stop": "",
+   "exit": "2R when the setup is unclear.",
+   "avoid": "QA20: if the target is touched but not filled, exit at that bar's close.",
+   "quote": "60% breakout MM / second entries; 40% unclear → 2R",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-37",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Assume 40% odds of the opposite outcome",
+   "timeframe": "any",
+   "context": "Cognitive dissonance in trading.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Always assume 40% opposite",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-38",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No lead-lag between markets",
+   "timeframe": "intraday",
+   "context": "Market correlation offers no lead (50/50); trade one chart.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using one market to time another.",
+   "quote": "No lead between markets (50/50); trade one chart",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-39",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Losing streaks and leverage",
+   "timeframe": "any",
+   "context": "Expect 6–8 losers in a row. QA22: cap gross notional of open positions at 100% of equity (untested).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Expect 6–8 losers in a row; margin limits",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-40",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skunk stops: tight or wide, not middle",
+   "timeframe": "5-min",
+   "context": "Stop placement.",
+   "entry": "",
+   "stop": "Either a tight stop or a truly wide stop, never in between.",
+   "exit": "",
+   "avoid": "",
+   "quote": "Tight or truly wide stop, never the middle",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-41",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit a fade on a breakout with follow-through",
+   "timeframe": "5-min",
+   "context": "In a fade when the market breaks out with follow-through (QA23).",
+   "entry": "Optionally reverse.",
+   "stop": "",
+   "exit": "Exit.",
+   "avoid": "",
+   "quote": "Exit and reverse on breakout with follow-through",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-42",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measuring gap: exit the fade",
+   "timeframe": "5-min",
+   "context": "In a fade when a measuring gap forms (QA26; QA26b also reverses).",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit the fade.",
+   "avoid": "",
+   "quote": "Measuring gap = exit the fade",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-43",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the breakout close, measured-move target",
+   "timeframe": "5-min",
+   "context": "Breakout. 60–70% per Brooks.",
+   "entry": "Buy at the close of the breakout bar.",
+   "stop": "Below bar 1.",
+   "exit": "Measured move.",
+   "avoid": "",
+   "quote": "Buy breakout close, stop below bar 1, MM target: 60–70%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-44",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Limit entries on pullbacks",
+   "timeframe": "5-min",
+   "context": "After a strong breakout, only the first pullback (QA24). In weak/broad channels, 50% of the last leg (QA25).",
+   "entry": "Limit order on the first pullback after a strong breakout; 50% pullback limit in weak trends.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Limit only on first pullback after strong breakout; 50% in weak trends",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-45",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA27 second break of a micro channel",
+   "timeframe": "5-min",
+   "context": "Micro channel lasting ≥10 bars. Candidate setup, untested.",
+   "entry": "Counter-trend entry on the second break of the channel.",
+   "stop": "Not specified.",
+   "exit": "Not specified.",
+   "avoid": "",
+   "quote": "Second break of a ≥ 10-bar micro channel → counter-trend entry",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-46",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Algorithms: still tradeable, aim for half the day's range",
+   "timeframe": "intraday",
+   "context": "Markets remain tradeable despite algorithms.",
+   "entry": "",
+   "stop": "",
+   "exit": "Goal: capture at least half of the day's range.",
+   "avoid": "Buying at the top of a range.",
+   "quote": "Still tradeable; goal ≥ half the day's range; avoid range-top buys",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-47",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy pullbacks to the MA",
+   "timeframe": "any",
+   "context": "Bull trend.",
+   "entry": "Buy pullbacks to the moving average.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Chasing.",
+   "quote": "Buy pullbacks to the MA, don't chase",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part1-48",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part1.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

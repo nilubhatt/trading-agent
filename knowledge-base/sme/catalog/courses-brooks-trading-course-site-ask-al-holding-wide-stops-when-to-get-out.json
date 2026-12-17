@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+ "hash": "34f987e7c54e6246",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:24:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to an unseen chart; 'big' bear bars, 'bear channel' and timeframe are undefined. Al did not answer whether exits are general or how to handle flags in trends. No test results; QB7 untested; X1 and R20 defined elsewhere.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Wide stop is only a catastrophe stop",
+   "timeframe": "intraday",
+   "context": "Long bought high in an upswing with a logical (wide) stop",
+   "entry": "",
+   "stop": "Wide/logical stop kept only for when trader cannot act (fainting, internet outage)",
+   "exit": "Exit earlier on evidence the premise is wrong",
+   "avoid": "Waiting and hoping for the wide stop to be hit",
+   "quote": "Almost never: \"I never want to let my wide stop get hit\". It is a catastrophe stop for when he can't act (fainting, internet outage).",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Evidence exit: three consecutive bear bars",
+   "timeframe": "5m",
+   "context": "Long position (mirror for shorts)",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit when three consecutive bear bars complete with two closing below their midpoints; or exit below the low of a following bar",
+   "avoid": "",
+   "quote": "exit below bar 4, or on bar 6 if it completes three consecutive bear bars with two closing below their midpoints",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Other evidence exits for longs",
+   "timeframe": "5m",
+   "context": "Long position",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit on a bar closing on its low at the top of a bear channel, or two big bear bars followed by an outside down bar",
+   "avoid": "",
+   "quote": "Other exit reasons: a bar closing on its low at the top of a bear channel; two big bear bars followed by an outside down bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit execution method",
+   "timeframe": "5m",
+   "context": "Long position when exit evidence appears",
+   "entry": "",
+   "stop": "",
+   "exit": "At market or on a stop below the current bar's low",
+   "avoid": "",
+   "quote": "When long he exits at market or on a stop below the current bar's low.",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Take the loss once premise is probably wrong",
+   "timeframe": "any",
+   "context": "Trade premise likely invalid",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit and take the loss",
+   "avoid": "Holding hoping for the stop",
+   "quote": "Once the premise is probably wrong, take the loss; waiting and hoping for the stop is \"not trading\".",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Three bear bars may just be a bull flag",
+   "timeframe": "5m",
+   "context": "Strong bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unanswered reader objection; untested",
+   "quote": "Readers' objection (three bear bars inside a strong bull trend are often just a flag) is exactly what a test should measure",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB7 candidate exit (untested)",
+   "timeframe": "5m",
+   "context": "Looser variant of X1; paper-test first",
+   "entry": "",
+   "stop": "Wide stop remains hard stop for sizing",
+   "exit": "Exit long when 3 consecutive bear bars with >=2 closing below midpoints; or on outside bar against trade after two opposite trend bars >= 1.0 x R20 (mirror for shorts)",
+   "avoid": "",
+   "quote": "QB7 (untested): looser X1 variant per this page: exit a long when three consecutive bars are bear bars and at least two of them close below their midpoints (mirror for shorts)",
+   "id": "courses-brooks-trading-course-site-ask-al-holding-wide-stops-when-to-get-out-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/holding-wide-stops-when-to-get-out.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

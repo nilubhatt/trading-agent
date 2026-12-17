@@ -1,0 +1,129 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+ "hash": "f6281e13c2207251",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:30:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; both candidate rules are marked untested. The stop for the short-side swing is only 'above' (the bar is not stated precisely). 'Good' and 'decent' bars and 'Always In' are not defined here. R20 is not defined in the source. Bar numbers refer to a chart that is not shown. The EURUSD follow-up had no reply. The conversion of 4 ES points to SPY (0.20%) is the notes' interpretation, not Brooks's.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Beginners should swing rather than scalp",
+   "timeframe": "intraday",
+   "context": "Unprofitable or beginner traders; scalps need fast, correct scaling in and out",
+   "entry": "Mostly swing trades, with an occasional buy-the-close / sell-the-close bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Focusing on scalps as a beginner",
+   "quote": "Unprofitable beginners \"are going to lose money if they focus on scalps\", which need fast, correct scaling in and out. Beginners should mostly swing, with an occasional buy-the-close / sell-the-close bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalp setups are common, good swing setups are rarer",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Swings are better for beginners, and he prefers them too, but good swing setups are rarer: \"I see scalps on every bar.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Minimum 4-point bracket swing, walk away",
+   "timeframe": "5-minute bars (Emini context)",
+   "context": "Emini; trade in the Always In direction",
+   "entry": "Long: buy stop above a bull bar. Short: sell a bear close",
+   "stop": "Long: below the bull bar. Short: above (the bear bar)",
+   "exit": "Limit 4 points from entry (about 0.20% of price per the notes' interpretation at ES ~2000), then walk away",
+   "avoid": "",
+   "quote": "buy above a bull bar with the stop below it and a limit 4 points higher, or sell a bear close with a stop above and a target 4 points lower, then walk away",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Early-session swing entry on stop beyond a strong bar",
+   "timeframe": "first 1-2 hours of session",
+   "context": "About 90% of days offer a reasonable swing in the first hour or two; market Always In long or short",
+   "entry": "Stop order above a good bull bar when Always In long, or below a decent bear bar when Always In short",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading against the Always In direction",
+   "quote": "About 90% of days have a reasonable swing in the first hour or two; enter on stops above good bull bars (or below decent bear bars) while Always In that way.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks's daily target and the size of high-win-rate trades",
+   "timeframe": "intraday",
+   "context": "Emini points",
+   "entry": "",
+   "stop": "",
+   "exit": "Aims for at least one 4, 5 or 10 point trade per day",
+   "avoid": "",
+   "quote": "He tries to take at least one 4, 5 or 10 point trade a day; 90%-win traders usually make 1-3 points per trade.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Scale targets to the market's bar and range size",
+   "timeframe": "intraday",
+   "context": "Average day: CL swing 50c vs scalp 10-20c; Forex swing ~50 pips vs scalp 10-20 pips",
+   "entry": "",
+   "stop": "",
+   "exit": "Bigger bars and ranges mean bigger targets; swing target about 2.5-5x the scalp target (notes' interpretation)",
+   "avoid": "",
+   "quote": "Bigger bars and ranges mean bigger targets.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate QB15: volatility-scaled targets (untested)",
+   "timeframe": "intraday",
+   "context": "Interpretation, not Brooks; untested",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp target = 1.0 x R20; swing target = 4 x R20; compare with B75's fixed 0.20%",
+   "avoid": "",
+   "quote": "scalp target = 1.0 x R20, swing target = 4 x R20 (Brooks's 4:1 ES ratio, 50c:10-20c CL), instead of fixed % of price; compare with B75's 0.20%.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalps-versus-swings-for-beginner-trad-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalps-versus-swings-for-beginner-traders.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  }
+ ]
+}

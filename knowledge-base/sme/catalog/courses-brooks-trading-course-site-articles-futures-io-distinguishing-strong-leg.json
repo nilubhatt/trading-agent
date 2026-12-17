@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+ "hash": "3e9bb17528a18e85",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:52+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Topic outline only; the video and slides were not read. No concrete criteria for 'early signs' of a range, what counts as a tight range, entry/stop/exit levels, scaling-in method, or test results. No instrument-specific or timeframe details.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Watch for strong move turning into trading range",
+   "timeframe": "intraday (not specified)",
+   "context": "After a strong leg/move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Look for early signs that a strong move is turning into a trading range.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-distinguishing-strong-leg-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "In trading range expect breakouts to fail: BLSHS",
+   "timeframe": "intraday (not specified)",
+   "context": "Evidence favours a trading range",
+   "entry": "Buy low, sell high in the range",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Trading breakouts as if they will continue",
+   "quote": "If the evidence favours a trading range, expect breakouts to fail: buy low, sell high, scalp (BLSHS).",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-distinguishing-strong-leg-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Second-leg traps",
+   "timeframe": "intraday (not specified)",
+   "context": "Expected second leg in a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Being trapped buying the expected second leg",
+   "quote": "Traps on the expected second leg are common (the outline says buy-side second-leg traps).",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-distinguishing-strong-leg-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Experienced traders scale in",
+   "timeframe": "intraday (not specified)",
+   "context": "Trading ranges",
+   "entry": "Scale in (details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Experienced traders scale in.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-distinguishing-strong-leg-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't force trades in tight trading ranges",
+   "timeframe": "intraday (not specified)",
+   "context": "Tight trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Forcing trades inside tight ranges",
+   "quote": "Don't force trades inside tight trading ranges.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-distinguishing-strong-leg-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No new candidate rules; overlaps existing rules",
+   "timeframe": "",
+   "context": "Notes say content already covered by F55b, B40, B13, F80, F81, B90, A12; scaling only pre-budgeted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "None new: **same as F55b / B40 / F81**.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-distinguishing-strong-leg-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-distinguishing-strong-legs-trading-range-vs-trend.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

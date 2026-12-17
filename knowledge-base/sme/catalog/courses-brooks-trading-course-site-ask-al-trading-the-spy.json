@@ -1,0 +1,147 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+ "hash": "ed2bc85a51e38153",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:47:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a short Q&A with no setups, exits or test results. QA11 is explicitly untested. The formula is ambiguous: 'round(price × 0.25 / ES-equivalent level)' does not clearly give ~0.004% of price as written (0.25/ES-level ≈ 1/24000 of price). R20 is not defined in this source. The applicability to non-SPY ETFs is the notes' interpretation, not Brooks's. No guidance is given on SPY options or on size limits beyond 5,000 shares being common.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "SPY equivalent to Emini for price action",
+   "timeframe": "any",
+   "context": "Brooks says SPY can be traded with the same price action as the Emini; 500 SPY shares ≈ 1 Emini contract, so 5,000 shares ≈ 10 contracts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"The SPYDER is exactly the same as the Emini.\" 5,000 shares = 10 Emini contracts (500 shares ≈ 1\n  contract); a very common size.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "More false breakouts on 1-tick SPY triggers",
+   "timeframe": "intraday",
+   "context": "A SPY stop entry can trigger 1 cent beyond a bar; the Emini needs about 2.5 SPY cents, so trades that trigger by only 1-2 SPY cents may never trigger in the Emini",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signals that trigger by only 1-2 cents beyond the signal bar",
+   "quote": "Main drawback: more false breakouts. A SPY signal can trigger on 1 SPY tick beyond a bar, whereas the\n  Emini needs the equivalent of about 2.5 SPY ticks",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "SPY has more bad trades and slippage than Emini",
+   "timeframe": "intraday",
+   "context": "Emini has more money behind it, so its signals are more reliable; Brooks trades SPY mostly through options, rarely the shares",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Emini has more money behind it, so its signals are more reliable; SPY has\n  more bad trades and more slippage.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Volume shifted from SPY to Emini",
+   "timeframe": "any",
+   "context": "Over ~15 years volume moved to the Emini; Brooks thinks computers mainly trade the Emini",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Volume moved from SPY to the Emini over ~15 years; he thinks computers mainly trade the Emini.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Emini patterns apply to SPY and liquid ETFs (notes' interpretation)",
+   "timeframe": "5-minute",
+   "context": "Knowledge-base interpretation, not Brooks's own words",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Supports using Brooks's Emini patterns on SPY (and by extension the other liquid ETFs) unchanged.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Thinner ETFs: more false triggers and slippage (interpretation)",
+   "timeframe": "intraday",
+   "context": "Notes' interpretation; check fills",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Thinner ETFs (UNG, XLE, XLF) should expect more false triggers and slippage than SPY; check fills.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "UNG",
+    "XLE",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA11 Emini-equivalent entry/stop offset (untested)",
+   "timeframe": "5-minute",
+   "context": "Mechanics variant to test against the default 1-cent offset and 0.1 × R20; paper-test only",
+   "entry": "Stop entry offset = max($0.01, Emini-tick equivalent) ≈ 0.004% of price (SPY ≈ 3 cents) beyond the signal bar",
+   "stop": "Same offset applied to the stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Entry and stop offset = the Emini-tick equivalent instead of\n  1 cent: offset = max($0.01, round(price × 0.25 / ES-equivalent level)), i.e. ≈ 0.004% of price (O; SPY\n  ≈ $0.025 → 3 cents).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test 1-cent vs Emini-equivalent vs 0.1×R20 offsets",
+   "timeframe": "5-minute",
+   "context": "Comparison test for all setups' stop entries; no results reported",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Run all setups' stop entries with 1 cent vs this offset vs 0.1 × R20 (the\n  existing variant).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-the-spy-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-the-spy.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

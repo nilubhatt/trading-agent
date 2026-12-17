@@ -1,0 +1,293 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+ "hash": "f53912f973cf06e4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:21:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This README is a summary; detailed rules live in lesson files not included here. No stop/target specifics for most setups (false-breakout fade, MSB, Fib pullback, Bollinger, MA cross). No test results reported. Spoken commentary not captured; lessons 1, 14, 16, 22, 28 thin; lessons 31-37 unreleased (four MAs unconfirmed). All setups come from swing timeframes; 5-min adaptations are proposals, untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Top-down timeframe structure",
+   "timeframe": "weekly/daily/4H/1H",
+   "context": "Weekly and daily set trend and big levels; 4H finds zone; 1H times entry",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weekly and daily set the trend and the big levels; 4H finds the zone; 1H times the entry",
+   "id": "courses-arcisfx-blueprint-readme-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend defined by 20/50/100/200 SMA stack",
+   "timeframe": "any (course uses daily/4H)",
+   "context": "Bullish when price above all four SMAs stacked 20>50>100>200; longer MA matters more; deeper pullbacks find longer MAs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bullish when price is above them and they're stacked 20>50>100>200;\n   the longer MA matters more, and deeper pullbacks find the longer MAs",
+   "id": "courses-arcisfx-blueprint-readme-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade at zones with a closed trigger",
+   "timeframe": "any",
+   "context": "Zones: prior S/R, order blocks after MSB, Fib 38.2/50/61.8/78.6, round numbers, channel lines",
+   "entry": "Trigger at zone: closed candlestick pattern (engulfing, hammer/pin, piercing/dark cloud, stars), 5/13 MA cross on 1H, BOPB retest, RSI/Stoch/MACD divergence, or Bollinger third pierce at 2.5-3 SD",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A candlestick pattern that closes (engulfing, hammer/pin bar,\n   piercing/dark cloud, stars), the 5/13 MA crossover on the 1H, BOPB (breakout, pull back, enter on the\n   retest)",
+   "id": "courses-arcisfx-blueprint-readme-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "False-breakout fade (prior-day high/low or opening range)",
+   "timeframe": "5-min (proposed adaptation)",
+   "context": "Breakout of prior-day high/low or opening range fails",
+   "entry": "Trade the other way once the breakout fails",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "**False-breakout fade** of the prior-day high/low or opening range (7, 25). Clear rules, good first candidate.",
+   "id": "courses-arcisfx-blueprint-readme-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "BOPB (breakout, pullback, retest)",
+   "timeframe": "5-min (proposed adaptation)",
+   "context": "Break of a level",
+   "entry": "On the retest after price pulls back to the broken level",
+   "stop": "Just beyond the level",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "**BOPB:** break of a level, pullback to it, entry on the retest with a stop just beyond (20, 24).",
+   "id": "courses-arcisfx-blueprint-readme-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MSB + order-block entry",
+   "timeframe": "5-min inside 60-min trend",
+   "context": "Market structure break leaves an order block; trade in the 60-min trend direction",
+   "entry": "At order block on 5-min bars",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Against 60-min trend",
+   "quote": "**MSB + order-block entries** on 5-min bars inside the 60-min trend (18, 29, 30).",
+   "id": "courses-arcisfx-blueprint-readme-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candlestick trigger at key level",
+   "timeframe": "5-min (proposed adaptation)",
+   "context": "Key level plus one confluence",
+   "entry": "On the candle close",
+   "stop": "Beyond the wick",
+   "exit": "Not specified",
+   "avoid": "Candles not at a key level",
+   "quote": "**Candlestick trigger only at a key level** with one confluence, entered on the candle close, stop\n  beyond the wick",
+   "id": "courses-arcisfx-blueprint-readme-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Pullback to 50-61.8% of morning impulse",
+   "timeframe": "5-min with higher timeframe",
+   "context": "Morning impulse move, higher timeframe agrees",
+   "entry": "At 50-61.8% retracement of the impulse",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Higher timeframe disagrees",
+   "quote": "**Pullback to 50–61.8% of the morning impulse** with the higher timeframe agreeing (19, 30).",
+   "id": "courses-arcisfx-blueprint-readme-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bollinger third pierce / triple spike mean reversion",
+   "timeframe": "not specified",
+   "context": "Range-bound instrument, especially UNG; bands at 2.5-3 SD",
+   "entry": "Third pierce of the band / triple spike, fade",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "**Bollinger third pierce / triple spike** mean-reversion, especially for UNG, which he treats as\n  range-bound",
+   "id": "courses-arcisfx-blueprint-readme-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "5/13 MA crossover with 20/50 trend",
+   "timeframe": "1H in course; intraday adaptation untested",
+   "context": "20/50 trend direction",
+   "entry": "5/13 MA cross in trend direction",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Crosses against 20/50 trend",
+   "quote": "**5/13 MA crossover** in the direction of the 20/50 trend (13, 19, 24).",
+   "id": "courses-arcisfx-blueprint-readme-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "News, resistance and correlation filters",
+   "timeframe": "intraday",
+   "context": "Filters on new trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "High-impact US news (CPI, jobs, FOMC); Thursday EIA gas report for UNG; new longs at channel top/resistance or with bearish divergence; too many correlated positions in SPY/QQQ/IWM/XLK",
+   "quote": "no new trades around high-impact US news (CPI, jobs, FOMC) or the Thursday EIA gas report\n  for UNG; no new longs at a channel top/resistance or with bearish divergence; a cap on correlated\n  positions (SPY/QQQ/IWM/XLK move together)",
+   "id": "courses-arcisfx-blueprint-readme-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk per trade and stop management",
+   "timeframe": "any",
+   "context": "Course risk rules",
+   "entry": "",
+   "stop": "Beyond the level or wick; move to breakeven then trail",
+   "exit": "Partial profits at Fib extensions or Bollinger reversals",
+   "avoid": "",
+   "quote": "1–2% per trade, stops beyond the level or wick, breakeven then trailing stop, partial profits\n   at Fib extensions or Bollinger reversals",
+   "id": "courses-arcisfx-blueprint-readme-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Hedging, DCA and leverage conflict with hard stops",
+   "timeframe": "any",
+   "context": "Course often hedges instead of stopping out, scales in 20-25%, uses 2-5x leverage, ignores fixed R:R; clashes with $100 stop and 1%/10% limits",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Hedging instead of stops, scaling in, leverage",
+   "quote": "he often **hedges instead of stopping out**,\n   scales in (DCA 20–25%), uses 2–5x leverage, and says to ignore fixed reward/risk",
+   "id": "courses-arcisfx-blueprint-readme-13",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Instrument personalities",
+   "timeframe": "any",
+   "context": "Indices and gold trend; energies range; trend-following for indices/sectors/GLD, mean reversion for UNG",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "trend-following for SPY/QQQ/IWM/sectors and GLD; mean reversion for UNG",
+   "id": "courses-arcisfx-blueprint-readme-14",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Swing rules untested intraday",
+   "timeframe": "weekly/daily/4H vs intraday",
+   "context": "Course trades held days to weeks; intraday use must be tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Intraday we can only borrow the rules and run them on smaller bars; whether they still work there is\n  something to test, not assume.",
+   "id": "courses-arcisfx-blueprint-readme-15",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "COT/seasonality/weather as daily bias only",
+   "timeframe": "daily",
+   "context": "Multi-week views; could feed daily long/short/neutral bias, not intraday entries",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "They could feed a daily long/short/neutral bias\n  input but can't drive intraday entries.",
+   "id": "courses-arcisfx-blueprint-readme-16",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG overnight contango/tracking error",
+   "timeframe": "overnight",
+   "context": "His notes on contango and tracking error support flat overnight in UNG",
+   "entry": "",
+   "stop": "",
+   "exit": "Flat overnight",
+   "avoid": "Holding UNG overnight",
+   "quote": "his own notes on contango and\n  tracking error support staying flat overnight in UNG",
+   "id": "courses-arcisfx-blueprint-readme-17",
+   "source": "knowledge-base/courses/arcisfx-blueprint/README.md",
+   "instruments": [
+    "UNG"
+   ]
+  }
+ ]
+}

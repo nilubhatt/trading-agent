@@ -1,0 +1,225 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+ "hash": "5749096c08fb48a3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:05:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Article digest only; 28:05 video not seen. No definition of 'good bear signal bar' or R20 (assumed 20-bar average range). Scale-in sizing, live examples, and costs for ETFs not quantified. A9 is untested; no test results reported. Measurement #7 and rules.md conflicts referenced but not detailed here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scalp definition and chart used",
+   "timeframe": "2-minute",
+   "context": "Brooks scalping examples use 2-min chart with 10-bar EMA instead of usual 20-bar EMA",
+   "entry": "",
+   "stop": "",
+   "exit": "Quick profit, often entered and exited within one bar",
+   "avoid": "",
+   "quote": "A scalp is a quick profit, often entered and exited within one bar.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum scalp size",
+   "timeframe": "intraday",
+   "context": "Scalp targets",
+   "entry": "",
+   "stop": "",
+   "exit": "Target never less than 1 point Emini, 10 pips Forex, 10 cents stocks",
+   "avoid": "Scalping for 1 tick (loses money)",
+   "quote": "never less than **1 point** in the Emini, **10 pips** in Forex, **10 cents** in stocks.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalp geometry and break-even win rate",
+   "timeframe": "intraday",
+   "context": "Reward ~0.5 average bar, risk ~1 average bar",
+   "entry": "",
+   "stop": "~1 average bar",
+   "exit": "~0.5 average bar",
+   "avoid": "",
+   "quote": "With risk\n  twice the reward you must win **67%** just to break even before commissions and mistakes; he says you\n  really need **70%+**, and a great scalper can win **90%**.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Institutional/HFT dominance of volume",
+   "timeframe": "intraday",
+   "context": "Claimed ~95% Emini volume institutions, ~75% HFT, scalping 1-3 ticks retail cannot copy",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He claims institutions do about **95%** of Emini volume and HFT firms about **75%**",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "With-trend stop-entry scalp (Brooks)",
+   "timeframe": "2-minute (Brooks); 5-minute candidate",
+   "context": "Price below moving average (bear); mirror above for longs",
+   "entry": "Sell 1 tick below a bear bar closing on its low; scale into shorts while price stays below that bar or an ii",
+   "stop": "~1 average bar (per geometry)",
+   "exit": "~0.5 average bar",
+   "avoid": "",
+   "quote": "below the moving average, sell 1 tick below a bear bar closing on its low; scale into shorts while price stays below that bar or an ii. Mirror above the average.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most traders should swing trade",
+   "timeframe": "intraday",
+   "context": "Trader's equation: win rate x avg win > loss rate x avg loss",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Scalpers need > 70% (good ones 80–90%); swing traders can profit at **30–40%** because\n  rewards are much larger than risks.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Closed charts look easier than live",
+   "timeframe": "intraday",
+   "context": "Signal bars change in their last seconds",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Closed charts look easier than live trading: signal bars change in their last seconds",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners use stop orders, no scaling in",
+   "timeframe": "intraday",
+   "context": "Limit-order traders fade breakouts with wide stops and scale-ins",
+   "entry": "Stop orders",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit orders with scale-ins and wide stops",
+   "quote": "**Beginners should use stop orders and not scale in**; limit orders with scale-ins and wide stops lose\n  too much for most people.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Risk/reward vs probability trade-off",
+   "timeframe": "intraday",
+   "context": "Good R/R usually means poor probability or reverse; scaling in raises probability and risk; pros trade very small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "you usually get good risk/reward with poor probability\n  or the reverse.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "One big loss wipes many scalps",
+   "timeframe": "intraday",
+   "context": "13-14 point panicked loss after three big bear bars = six or seven 2-point scalps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "One big panicked loss (about 13–14 points after three big bear bars) wipes out six or seven 2-point\n  scalps.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Very short timeframes too fast; small stops add up",
+   "timeframe": "1-minute, 2-minute",
+   "context": "Too little decision time; 2-4 point stops accumulate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "1-min and 2-min charts for decisions",
+   "quote": "1-minute and even 2-minute charts leave too little time to decide; small 2–4 point stops still add\n  up (\"a thousand papercuts\").",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks's scalp result",
+   "timeframe": "2-minute",
+   "context": "Two hours of scalps; scalping as small-size hobby, swing as main",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Two hours of his scalps made about 18 points (about $900 per contract).",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A9 with-trend stop-entry scalp (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Close below EMA (bear); mirror above; gated by measurement #7, run only where p* <= 70%; one open trade per ETF",
+   "entry": "Good bear signal bar closing below EMA -> sell stop 1 tick below its low",
+   "stop": "Entry + 1.0 x R20",
+   "exit": "Entry - 0.5 x R20, never less than $0.10",
+   "avoid": "Expected to fail costs; ETF scalps start in a deep hole",
+   "quote": "Stop: entry + 1.0 × R20 (O, \"risk about one average bar\"). Target: entry − 0.5 × R20,\n  never less than $0.10 (B). One open trade per ETF.",
+   "id": "courses-brooks-trading-course-site-articles-rules-for-scalping-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/rules-for-scalping.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  }
+ ]
+}

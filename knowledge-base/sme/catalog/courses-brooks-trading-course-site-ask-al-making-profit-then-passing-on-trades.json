@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/making-profit-then-passing-on-trades.md",
+ "hash": "ef87ee003f3508f4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:25:59+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a short psychology Q&A; no setups, entries, stops, exits, or test results. The source itself states no codeable rules. The point about daily profit caps is the note authors' interpretation, not Brooks. For an automated agent, the 'emotional state' criterion has no direct equivalent.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Don't trade when emotion interferes",
+   "timeframe": "session",
+   "context": "After early profits (e.g. three or four 1-2 point scalps, or wins of 3 and 8 points) a trader may become over-careful and miss trades out of fear of giving back gains",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when emotion interferes or when sick, tired or distracted, even if many trades are missed",
+   "quote": "If emotion interferes, don't trade; he also sits out when sick, tired or distracted, even if he misses many trades.",
+   "id": "courses-brooks-trading-course-site-ask-al-making-profit-then-passing-on-trades-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/making-profit-then-passing-on-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sit out when not at your best",
+   "timeframe": "session",
+   "context": "Trader's state, not P&L, decides whether to trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when you don't feel your best",
+   "quote": "\"If you really don't feel your best, don't trade.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-making-profit-then-passing-on-trades-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/making-profit-then-passing-on-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Over-caution after early profits",
+   "timeframe": "intraday",
+   "context": "After earlier-than-usual wins, fear of giving back the gift can cause missed trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after three or four 1-2 point scalps, or wins like 3 and 8 points, earlier than usual, you fear giving back the gift",
+   "id": "courses-brooks-trading-course-site-ask-al-making-profit-then-passing-on-trades-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/making-profit-then-passing-on-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Daily profit cap should be tested (note-writer's interpretation)",
+   "timeframe": "daily",
+   "context": "Interpretation by note authors, not Brooks: Brooks stops based on state, not P&L",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a profit-target stop helps without testing",
+   "quote": "Brooks stops for state, not for P&L. Any profit-target stop should be tested, not assumed.",
+   "id": "courses-brooks-trading-course-site-ask-al-making-profit-then-passing-on-trades-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/making-profit-then-passing-on-trades.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+ "hash": "017fc90ca6ea693d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:28:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only 9 events / 30 pairs from design years 2016-2024; vault events excluded. No entry/exit rules, stops, or trading strategy given. Hour-before data available for one event only. No conclusion on whether options-flow data will be tested. Methods for volume z, percentile and drift sd not specified in detail.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Pre-news heavy volume rarely seen",
+   "timeframe": "daily (5 sessions before news)",
+   "context": "9 big news events 2016-2024, 30 event-ETF pairs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Unusually heavy volume (top 10% of ordinary 5-day windows) in the 5 sessions before the news: 5 of 30 pairs.",
+   "id": "research-patterns-event-footprints-2026-12-14-01",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pre-news drift direction no better than chance",
+   "timeframe": "daily (5 sessions before news)",
+   "context": "30 event-ETF pairs; drift same way as reaction 14/30",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The pre-news drift pointed the same way as the reaction: 14 of 30 pairs (half would be chance).",
+   "id": "research-patterns-event-footprints-2026-12-14-02",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Large pre-news drift uncommon",
+   "timeframe": "daily (5 sessions before news)",
+   "context": "Drift measured in sd vs SPY",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Drift of 2 or more standard deviations before the news: 4 of 30 pairs.",
+   "id": "research-patterns-event-footprints-2026-12-14-03",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small sample cannot prove a tradeable rule",
+   "timeframe": "",
+   "context": "Study only checks whether footprints are visible in ETF bars, to decide if options-flow data is worth testing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat findings as a trading rule",
+   "quote": "A handful of events can't prove a tradeable rule. This only shows whether footprints are visible in our ETF bars at all, which decides whether paying for options-flow data is worth testing.",
+   "id": "research-patterns-event-footprints-2026-12-14-04",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most big events hit outside US session",
+   "timeframe": "",
+   "context": "8 of 9 events became public after close, overnight or on weekends; only the 2024-10-01 Iran warning was during the session",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reported during the US session, so the hour before is visible.",
+   "id": "research-patterns-event-footprints-2026-12-14-05",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Hour-before footprint in one intraday event",
+   "timeframe": "intraday (hour before news)",
+   "context": "2024-10-01 Iran warning at 11:00 ET: XLE hour-before volume z +3.1, move +0.72%, reaction +2.23%; SPY volume z +1.8; GLD +0.8",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| US warns Iran is about to launch missiles at Israel | XLE | 2024-10-01 11:00 | +2.23 | +0.6 | 79 | -0.9 | no | +3.1 | +0.72 |",
+   "id": "research-patterns-event-footprints-2026-12-14-06",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "XLE",
+    "GLD",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reaction-day moves of big events",
+   "timeframe": "daily",
+   "context": "Brexit: SPY -3.61%, XLF -5.44%, GLD +4.88%; Covid Italy: QQQ -3.87%; SVB: XLF -4.07%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| UK votes to leave the EU | XLF | 2016-06-23 23:00 | -5.44 | +0.6 | 79 | +0.9 | no | - | - |",
+   "id": "research-patterns-event-footprints-2026-12-14-07",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "XLF",
+    "GLD",
+    "IWM",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD large pre-drift opposite to reaction (Ukraine)",
+   "timeframe": "daily",
+   "context": "GLD drift +5.0 sd and 94th pctile volume before invasion, yet reaction -0.62%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Russia invades Ukraine | GLD | 2022-02-23 21:50 | -0.62 | +1.3 | 94 | +5.0 | no | - | - |",
+   "id": "research-patterns-event-footprints-2026-12-14-08",
+   "source": "knowledge-base/research/patterns/event-footprints-2026-12-14.md",
+   "instruments": [
+    "GLD"
+   ]
+  }
+ ]
+}

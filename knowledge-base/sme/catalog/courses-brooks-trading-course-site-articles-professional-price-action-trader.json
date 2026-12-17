@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+ "hash": "3ce4e78b5c574300",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:05:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Article is learning/process advice by Ali (not Brooks), read as a digest. No concrete entry/stop/target rules, no test results. Surprise categories are undefined (no size thresholds). The 20-30% figure claims a code model but no details. Futures examples (crude, Emini) not mapped to the ETFs. Related exits X30/X56/X70 referenced but not defined here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Surprise-based trade management",
+   "timeframe": "intraday",
+   "context": "Managing an open trade after an unexpected bar; Ali's deliberate-practice example (site article, not Brooks)",
+   "entry": "",
+   "stop": "Big adverse surprise: exit at market",
+   "exit": "Big favourable surprise: hold and add; favourable surprise: hold for more (e.g. 3 -> 5 points); disappointment: exit or cut target",
+   "avoid": "",
+   "quote": "a big favourable surprise → hold and add; a\n  favourable surprise → hold for more (e.g. 3 → 5 points); a disappointment → exit or cut the target; a\n  big adverse surprise → exit at market.",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend day frequency per Ali",
+   "timeframe": "daily",
+   "context": "Ali's figure: trend days ~15% of days; different measure from Brooks's 20% trend-from-open; do not mix",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "practise only on trading range days (trend days are about **15%** of\n  days)",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Setup vs signal bar",
+   "timeframe": "5-minute",
+   "context": "A setup is a multi-bar imbalance; the signal bar is its last bar",
+   "entry": "Entry price set by the signal bar, not the setup",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on a setup without a signal bar",
+   "quote": "A **setup** is an imbalance that usually takes several bars; the **signal bar** is its last bar and\n  sets the exact entry price. A setup does not trigger; a signal bar does.",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Deliberate practice on range days with few setups",
+   "timeframe": "5-minute",
+   "context": "Practise only trading range days and one or two setups (second entries, wedges)",
+   "entry": "Identify setup within 10 seconds, place entry within 2-5 seconds",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "only one or two setups (e.g. second entries and wedges); identify a setup within 10 seconds,\n  place the entry within **2–5** seconds.",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scale in slowly after practice",
+   "timeframe": "",
+   "context": "After practice, trade live at small size before full size; consistency first",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Going to full size before consistency",
+   "quote": "Then trade live at 1/20th size before full size.",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Static charts miss live-bar information",
+   "timeframe": "intraday",
+   "context": "End-of-day charts lose information seen while bars form",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Static end-of-day charts miss about **20–30%** of the information visible while bars form",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Market character differs",
+   "timeframe": "5-minute",
+   "context": "Crude oil ranges then explodes; Emini S&P slower; Emini Nasdaq moves almost every 5-min bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Crude oil ranges then explodes;\n  the Emini S&P is slower; the Emini Nasdaq moves on almost every 5-minute bar.",
+   "id": "courses-brooks-trading-course-site-articles-professional-price-action-trader-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/professional-price-action-trader.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

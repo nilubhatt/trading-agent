@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+ "hash": "94e854c05cbac22d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:49:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is an index README; actual setups and rules are in folder READMEs. Nothing tested. 18-bar breakout direction/details, micro channel trade direction, rule ids X85/X86/X10/X70/B12/B80b are not defined here. Exact stop distances ('a few ticks') unspecified.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Brooks percentages are estimates, not tested",
+   "timeframe": "any",
+   "context": "All probability figures from Brooks site",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating his figures as tested results",
+   "quote": "Treat every figure as something to measure.",
+   "id": "courses-brooks-trading-course-site-readme-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily reports not Brooks's own words; rules.md wins on conflict",
+   "timeframe": "any",
+   "context": "Nov–Dec 2026 daily reports by Brad Wolff",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Overriding rules.md with daily report content",
+   "quote": "Where they differ from rules.md (built from Brooks's own talks), rules.md wins.",
+   "id": "courses-brooks-trading-course-site-readme-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Unverified numbers from summaries/cached pages",
+   "timeframe": "any",
+   "context": "Some pages read via fetch-tool summary or cache; charts not seen",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on a number before checking the live page",
+   "quote": "Check a number on the live page before a rule depends on it.",
+   "id": "courses-brooks-trading-course-site-readme-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop 1 tick beyond small signal bar gets hit ~70%",
+   "timeframe": "5m",
+   "context": "Small signal bar entries",
+   "entry": "",
+   "stop": "Few ticks beyond signal bar: under 50% stopped vs ~70% at 1 tick (Brooks estimate)",
+   "exit": "",
+   "avoid": "Stops only 1 tick beyond a small signal bar",
+   "quote": "Brooks says about 70% get stopped, against under 50% with a few ticks more room",
+   "id": "courses-brooks-trading-course-site-readme-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "SPY entry offset matched to Emini tick",
+   "timeframe": "5m",
+   "context": "SPY 1-cent triggers fire on moves the Emini never makes, more false breakouts",
+   "entry": "Test an entry offset beyond trigger equal to Emini tick equivalent (untested)",
+   "stop": "",
+   "exit": "",
+   "avoid": "1-cent trigger offsets",
+   "quote": "SPY's 1-cent triggers fire on moves the Emini never makes, giving more false breakouts; test an offset matched to the Emini tick",
+   "id": "courses-brooks-trading-course-site-readme-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "18-bar opening breakout other end holds 70–80%",
+   "timeframe": "5m",
+   "context": "Opening range of first 18 bars; site comment vs rules.md B12 90%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a site comment gives 70–80% for the other end holding; rules.md B12 uses 90%.",
+   "id": "courses-brooks-trading-course-site-readme-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Micro channel of 10+ bars reads as exhaustion",
+   "timeframe": "5m",
+   "context": "10+ bars without a pullback (A16) conflicts with B80b 6+ bar momentum buy",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "10+ bars without a pullback reads as exhaustion (A16) vs B80b's 6+ bar momentum buy.",
+   "id": "courses-brooks-trading-course-site-readme-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop beyond whole leg beats per-bar trailing",
+   "timeframe": "5m",
+   "context": "Trade management; test X85/X86 vs X10/X70",
+   "entry": "",
+   "stop": "Beyond the whole leg rather than trailing each bar",
+   "exit": "",
+   "avoid": "Per-bar trailing stops",
+   "quote": "he says a stop beyond the whole leg usually does better",
+   "id": "courses-brooks-trading-course-site-readme-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Adding size: stop handling undecided",
+   "timeframe": "5m",
+   "context": "Scaling in; Brooks moves whole position stop, rules.md caps total risk from first entry stop",
+   "entry": "",
+   "stop": "Decision needed before testing",
+   "exit": "",
+   "avoid": "",
+   "quote": "he moves the whole position's stop when adding; rules.md caps total risk from the first entry's stop. Needs a decision before testing.",
+   "id": "courses-brooks-trading-course-site-readme-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Backtested/automated systems tend to fail; robustness checks",
+   "timeframe": "any",
+   "context": "Patterns shift; a few big wins carry results",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting backtests without checking stability by quarter and results with top winners removed",
+   "quote": "QB5 and QB26 propose robustness checks (stability by quarter; results with the top winners removed).",
+   "id": "courses-brooks-trading-course-site-readme-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

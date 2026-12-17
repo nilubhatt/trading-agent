@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+ "hash": "d4a3557782c431f6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:30:21+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All rules are untested candidates; no backtest results reported. Stops for most setups unspecified; 'scalp distance', 'strong bull bar' and 'average day's height' undefined numerically. Some examples are Forex/Emini, not ETFs. Recap 31:01-31:28 not captured; chart references approximate.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Bar 1 as day's extreme",
+   "timeframe": "5-minute intraday",
+   "context": "Trend From The Open need not start on bar 1",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bar 1 is the day's high or low about 20% of the time, and every added trend bar raises the odds that the opening extreme holds.",
+   "id": "courses-brooks-trading-course-lessons-14d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gap up + two bull bars = Always In Long",
+   "timeframe": "5-minute, open",
+   "context": "Gap up open followed by two bull bars",
+   "entry": "Treat day as Always In Long (direction bias)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Lower threshold than F12/F21; source says test as variant of F21, not replacement",
+   "quote": "A gap up and two bull bars were enough for Brooks to call the day Always In Long",
+   "id": "courses-brooks-trading-course-lessons-14d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening two-bar measured move",
+   "timeframe": "5-minute, bars 1-2",
+   "context": "Bars 1 and 2 both strong bull bars (consecutive strong trend bars on the open)",
+   "entry": "Long after bar 2 (untested candidate)",
+   "stop": "Bar 1 low (implied by test framing)",
+   "exit": "Target = close of bar 2 + (close of bar 2 - open of bar 1)",
+   "avoid": "Untested candidate rule",
+   "quote": "Bars 1-2 both strong bull bars → target the close of bar 2 plus (close of bar 2 − open of bar 1). Expect the target to be hit before bar 1's low 60% of the time or more.",
+   "id": "courses-brooks-trading-course-lessons-14d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sideways after an hour of breakout",
+   "timeframe": "5-minute intraday",
+   "context": "After ~1 hour of strong opening breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After about an hour of strong breakout, the market usually goes sideways for hours and then resumes or reverses",
+   "id": "courses-brooks-trading-course-lessons-14d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First pullback after no-pullback run is a with-trend flag",
+   "timeframe": "5-minute intraday",
+   "context": "Eager sellers/buyers, run without pullbacks",
+   "entry": "First pullback likely a bear flag (bear case) / bull flag mirror",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Eager sellers without pullbacks mean the first pullback is likely a bear flag",
+   "id": "courses-brooks-trading-course-lessons-14d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trending trading range day stats",
+   "timeframe": "5-minute intraday",
+   "context": "Opening range 10-30 bars about half an average day's height",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "an opening range of 10-30 bars about half an average day's height means the range will probably double",
+   "id": "courses-brooks-trading-course-lessons-14d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakouts between ranges and overlap",
+   "timeframe": "5-minute intraday",
+   "context": "Trending trading range day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "breakouts between ranges are brief, usually 3-6 bars",
+   "id": "courses-brooks-trading-course-lessons-14d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Later range retraces into prior range 60%",
+   "timeframe": "5-minute intraday",
+   "context": "Days with 2+ trading ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60% of the time the later range comes back into the prior one",
+   "id": "courses-brooks-trading-course-lessons-14d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "20-bar range is 50/50 breakout",
+   "timeframe": "5-minute intraday",
+   "context": "Range of ~20 bars inside a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after about 20 bars a range is a 50/50 breakout",
+   "id": "courses-brooks-trading-course-lessons-14d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Gap between ranges / third range overlap",
+   "timeframe": "5-minute intraday",
+   "context": "Trending trading range day",
+   "entry": "Unclosed gap between ranges favors next breakout in trend direction (>50/50)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Third range overlapping second = trend weakening",
+   "quote": "A gap between ranges that bears can't close means strong bulls and better than 50/50 odds for the next breakout. A third range overlapping the second means the trend is weakening.",
+   "id": "courses-brooks-trading-course-lessons-14d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-trend triangle final flag",
+   "timeframe": "5-minute intraday",
+   "context": "Triangle 50-70 bars into a trend, breaks with trend",
+   "entry": "Expect reversal back through triangle (candidate)",
+   "stop": "",
+   "exit": "Measure within 20 bars",
+   "avoid": "Untested",
+   "quote": "A triangle after 50 bars or more of trend that breaks with the trend reverses back through the triangle within 20 bars 60-70% of the time.",
+   "id": "courses-brooks-trading-course-lessons-14d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stairs: trade as range when unsure",
+   "timeframe": "intraday",
+   "context": "Broad channel where pullbacks go above prior breakout point = weak trend",
+   "entry": "With-trend entries may swing in part; counter-trend only scalp",
+   "stop": "",
+   "exit": "",
+   "avoid": "Swinging counter-trend",
+   "quote": "When unsure whether it's a trend or a range, trade it as a range: with-trend entries may swing in part, counter-trend entries only scalp",
+   "id": "courses-brooks-trading-course-lessons-14d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broad channel middle-third pullback",
+   "timeframe": "intraday (example on daily EURUSD)",
+   "context": "Broad channel trend (P3)",
+   "entry": "Buy (bull) / sell (bear) pullbacks into middle third of last leg; filter: signal bar bull bar, second leg down or micro double bottom",
+   "stop": "Beyond signal bar (filtered variant)",
+   "exit": "Take profits at prior extreme",
+   "avoid": "Untested filters",
+   "quote": "In a broad channel, sell (bear) or buy (bull) pullbacks into the middle third of the last leg. Take profits at the prior extreme.",
+   "id": "courses-brooks-trading-course-lessons-14d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broad channel counter-trend scale-in scalp",
+   "timeframe": "intraday",
+   "context": "Broad channel",
+   "entry": "Buy new lows / sell new highs; add second unit at least a scalp away",
+   "stop": "Shared pre-budgeted stop within risk budget (per guardrails)",
+   "exit": "Exit both at first entry price",
+   "avoid": "Only pre-budgeted with total risk within budget; 1% daily stop still applies",
+   "quote": "Counter-trend traders buy new lows or sell new highs for scalps, scaling in at least a scalp's distance away and exiting at the first entry",
+   "id": "courses-brooks-trading-course-lessons-14d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Shrinking stairs = losing momentum",
+   "timeframe": "intraday",
+   "context": "Each breakout smaller than the last",
+   "entry": "Gate with-trend swing entries off; expect range",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-trend swings",
+   "quote": "Shrinking stairs, where each breakout is smaller (2 ticks then 1 tick; 17, 9, 8 then 6 pips), mean the trend is losing momentum and turning into a range.",
+   "id": "courses-brooks-trading-course-lessons-14d-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Break of major higher/lower low ends trend",
+   "timeframe": "intraday",
+   "context": "Close beyond major higher low or lower high",
+   "entry": "Default to trading range; opposite trend only on strong break",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming opposite trend",
+   "quote": "A break of the major higher or lower low ends the trend state, but by default the market becomes a range, not an opposite trend",
+   "id": "courses-brooks-trading-course-lessons-14d-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

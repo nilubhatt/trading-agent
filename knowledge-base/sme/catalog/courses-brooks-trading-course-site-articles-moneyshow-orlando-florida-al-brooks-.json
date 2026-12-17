@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-florida-al-brooks-end-of-day-bull-and-bear-traps.md",
+ "hash": "35278d62205b190c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:04:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a short announcement; the 48:30 video was not watched, so Brooks' actual setups, entries and management are not given. A18/A18b are the knowledge base's own untested codings, with no test results. R20 and day-type labels are defined elsewhere (rules.md), not here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Late-day breakouts/failed breakouts swing to the close",
+   "timeframe": "intraday, late session",
+   "context": "Late in the day; common bull and bear traps occur then",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakout or a failed breakout late in the day\n  usually creates a swing that often lasts until the close.",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-florida-al-brooks--01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-florida-al-brooks-end-of-day-bull-and-bear-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A18 Late-day afternoon-range breakout held to close (untested)",
+   "timeframe": "5-minute",
+   "context": "Afternoon range = high/low of bars 43-60 (13:00-14:30). Untested candidate rule.",
+   "entry": "In bars 61-72, first bar closing >= 0.25 x R20 beyond the afternoon range: stop order 1 tick beyond breakout bar, live 1 bar",
+   "stop": "Other side of afternoon range; variant: breakout bar's other end",
+   "exit": "Hold to 15:55; variant 2R. One sequence per day per ETF",
+   "avoid": "",
+   "quote": "In bars 61–72 (O), the first bar\n  closing ≥ 0.25 × R20 (O) beyond that range → enter that way with a stop order 1 tick beyond the\n  breakout bar, live 1 bar.",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-florida-al-brooks--02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-florida-al-brooks-end-of-day-bull-and-bear-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A18b Late-day trap (failed breakout) reversal (untested)",
+   "timeframe": "5-minute",
+   "context": "After an A18 breakout of the afternoon range",
+   "entry": "If within 3 bars of breakout a bar closes back inside the range: exit and enter opposite on stop 1 tick beyond that bar",
+   "stop": "1 tick beyond the breakout's extreme",
+   "exit": "Hold to 15:55; variant 2R",
+   "avoid": "",
+   "quote": "if, within 3 bars of the breakout, a bar closes back inside the afternoon range,\n  exit and enter the other way on a stop 1 tick beyond that bar; stop 1 tick beyond the breakout's\n  extreme.",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-florida-al-brooks--03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-florida-al-brooks-end-of-day-bull-and-bear-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict with late-day open magnet on range days",
+   "timeframe": "intraday, late session",
+   "context": "A15/B31/measurement #28 say price is pulled back to the open late on trading-range days; opposite expectation to A18",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Test A18 split by day-type labels before use",
+   "quote": "this says late breakouts run to the close, while A15 / B31 / measurement #28 say price\n  is pulled back to the open late on trading-range days. Likely both hold on different day types",
+   "id": "courses-brooks-trading-course-site-articles-moneyshow-orlando-florida-al-brooks--04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/moneyshow-orlando-florida-al-brooks-end-of-day-bull-and-bear-traps.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+ "hash": "3d5896d1033af272",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:50:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased digest; 24 figure charts not seen. Brooks gives no single stop or target formula for most patterns; stops/targets for MTR, wedges, opening reversals and gap-day flags are unspecified. Candidate rules A11-A16 are the knowledge base's own untested proposals with many optimizable (O) parameters; no test results reported. Terms like R20, P1-P4 phases, TCL, X/B rule references, 'good signal bar' are defined elsewhere (rules.md), not here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Major trend reversal: early entry odds",
+   "timeframe": "intraday bars",
+   "context": "Trend, pullback breaking the channel, resumption, then second pullback growing into opposite trend",
+   "entry": "Early entry before new trend is clear: ~40% odds, tight stop; or wait for strong breakout: better odds, wider stop",
+   "stop": "Tight for early entry; wider when waiting for strong breakout",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Early entries, before the new trend is clear, have about **40%** odds even when good; tight stop, low risk, low probability.",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second reversal after tight bear channel",
+   "timeframe": "intraday bars",
+   "context": "After a tight bear channel; first breakout usually minor",
+   "entry": "On the second reversal, buy above a bull bar closing near its high; ~40% chance of becoming a major reversal",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Treating the first breakout as major",
+   "quote": "usually minor and the **second** reversal has about a **40%** chance of becoming major (buy above a bull",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Final flag odds and outcomes",
+   "timeframe": "intraday bars",
+   "context": "Trend near a magnet, mostly sideways pullback (can be one bar), other reversal signs",
+   "entry": "Swing chance ~40%; waiting for strong breakout raises it to 60%+ with a far stop",
+   "stop": "Far stop if waiting for strong breakout",
+   "exit": "Goal: ten-bar two-leg swing (TBTL) with at least 2x risk",
+   "avoid": "",
+   "quote": "The swing chance is usually about **40%**; his goal is a ten-bar, two-leg swing",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Final flag: most trades roughly cancel",
+   "timeframe": "intraday bars",
+   "context": "Final flag reversal trades",
+   "entry": "",
+   "stop": "",
+   "exit": "About 60% end as small wins or small losses that roughly cancel",
+   "avoid": "",
+   "quote": "of these trades end as small wins or small losses",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A11 Final flag reversal (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Late bull trend (>=20 bars into leg, >=75% closes above EMA); pause of 1-8 bars, range <=1.5xR20, high within 0.5xR20 of magnet (prior-day high, measured-move target, TCL)",
+   "entry": "Bar trades above pause high, then within 3 bars a good bear signal bar closes back below pause high; sell stop 1 tick below it",
+   "stop": "1 tick above the breakout's high",
+   "exit": "2R; variant TBTL time exit",
+   "avoid": "Untested; mirror for final bear flags",
+   "quote": "Stop: 1 tick above the breakout's high. Target: 2R; variant TBTL time exit as in A1b.",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A11b Final flag, wait for strong bear breakout (candidate)",
+   "timeframe": "5-minute",
+   "context": "After a failed breakout of a final flag",
+   "entry": "No entry on signal bar; enter at close of first strong bear breakout bar after the failed breakout",
+   "stop": "Above the final-flag high",
+   "exit": "2R",
+   "avoid": "Untested",
+   "quote": "no entry on the signal bar; enter at the close of the",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout definition",
+   "timeframe": "any",
+   "context": "Support/resistance levels",
+   "entry": "Trend bar closing beyond at least minor S/R; bigger bar and more important level = more likely continuation",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakout is a trend bar closing beyond at least minor support or",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A12 High 2 bull flag / low 2 bear flag (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Bull trend; pullback from last swing high: H1 = first bar with high above prior bar's high; after a new pullback low, next such bar = H2; good bull signal bar before H2",
+   "entry": "Buy stop 1 tick above signal bar",
+   "stop": "1 tick below pullback low (swing stop); variant below signal bar",
+   "exit": "2R; variants 1R scalp, X55",
+   "avoid": "Untested; variant A12b allows H1 only in strong P1/P2 trends",
+   "quote": "Entry: buy stop 1 tick above the signal bar. Stop: 1 tick below the pullback's low",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge top (three pushes)",
+   "timeframe": "intraday bars",
+   "context": "Three (sometimes 4-5) sloped pushes; after two pushes draw the line, watch for reversal on third approach",
+   "entry": "Sell below a bear bar closing near its low",
+   "stop": "Not specified",
+   "exit": "Expect at least two legs down",
+   "avoid": "In trends, wedge pullbacks are continuation patterns",
+   "quote": "pushes draw the line and watch for a reversal on the third approach. Wedge top: sell below a bear bar",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull channel breaks below trend line 75%",
+   "timeframe": "any",
+   "context": "Any bull channel can be viewed as a bear flag",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "with a **75%** chance of breaking below the bull trend line",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Parabolic wedge is a buy climax",
+   "timeframe": "intraday bars",
+   "context": "Three surges in a tight bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Leads to a range or bear reversal",
+   "avoid": "",
+   "quote": "surges in a tight bull channel = parabolic wedge, a buy climax",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout above bull channel succeeds 25%",
+   "timeframe": "any",
+   "context": "Breakout above a bull channel; reversals more common than breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying breakouts above bull channels",
+   "quote": "**25%** chance that a breakout above a bull channel succeeds",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Micro channel exhaustion",
+   "timeframe": "intraday bars",
+   "context": "Bars with no pullback (example 17 bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expect climax into trading range after ~10 bars",
+   "quote": "unsustainable after about **10 bars**, so it is a climax that usually turns into a trading range",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "A16 Micro-channel exhaustion filter (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": ">=10 consecutive bars each with low >= prior low (bull; mirror highs); variant 8",
+   "entry": "For next 10 bars block new with-trend stop and close entries",
+   "stop": "",
+   "exit": "Cap with-trend targets at 1R",
+   "avoid": "Untested; tension with B80b momentum rule",
+   "quote": "(bull; mirror with highs), for the next 10 bars (O) block new with-trend stop and close entries and cap",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Measured move after range breakout",
+   "timeframe": "any",
+   "context": "Leg 2 tends to equal leg 1; most tops/bottoms are double-top/bottom variants",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect move about the range's height after a range breakout",
+   "avoid": "",
+   "quote": "bottoms double-bottom variants. Leg 2 tends to equal leg 1. After a range breakout, expect a move",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A13 Breakout-point test after range breakout (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Range >=20 bars, height <=4xR20; bull bar closes >=0.25xR20 above range high (BP)",
+   "entry": "Within 10 bars (variant 5) pullback low within ±0.25xR20 of BP, no close below BP-0.25xR20; good bull signal bar, buy stop 1 tick above",
+   "stop": "1 tick below pullback low",
+   "exit": "BP + range height; variant 2R",
+   "avoid": "Untested; mirror for bear breakouts",
+   "quote": "Stop: 1 tick below the pullback low. Target: BP + range height (X12c); variant 2R.",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout point test after break of prior high",
+   "timeframe": "any",
+   "context": "After break above a prior high",
+   "entry": "Bulls buy the reversal up from the breakout-point test",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "often pulls back to test the breakout point; bulls buy the reversal up",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early signs of a trading range",
+   "timeframe": "intraday bars",
+   "context": "Many prominent tails, frequent pullbacks, tight prior-day range, few consecutive big trend bars; both sides expect breakouts to fail; second signals better",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "8. **Trading range reversals**: early signs of a range: many prominent tails, frequent pullbacks, a",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A14 Failed new low of day, target first-hour low (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "After bar 24; range-like day (bar-24 close in middle 50% of day range or trading-range daily context); price below day's low by <=0.5xR20",
+   "entry": "Second good bull signal bar within 10 bars of new low; buy stop 1 tick above",
+   "stop": "1 tick below the new low",
+   "exit": "First-hour low (bars 1-12) if >=1R above entry, else 2R",
+   "avoid": "Untested; mirror at new high of day",
+   "quote": "Stop: 1 tick below the new low. Target: the first-hour low (low of Range(1..12)) if it is ≥ 1R above",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening reversals",
+   "timeframe": "intraday",
+   "context": "Fast move to a magnet then reversal in first 60-90 minutes; can lead to swing for hours or whole day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "9. **Opening reversals**: a fast move to a magnet, then a reversal in the first **60–90 minutes** that",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-down double-top bear flag at EMA",
+   "timeframe": "5-minute",
+   "context": "Gap down open; 20-bar EMA",
+   "entry": "Sell the reversal down from a double-top bear flag around the EMA",
+   "stop": "Not specified",
+   "exit": "Hoping for an early high of the day",
+   "avoid": "",
+   "quote": "the third rally attempt made a wedge bull flag test of the EMA. Gap down: watch for a double-top bear",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-21",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range days revert to the open",
+   "timeframe": "intraday",
+   "context": "Trading range day; price near day's high or low in final two hours",
+   "entry": "Look for a reversal toward the open",
+   "stop": "",
+   "exit": "Most trading range days close near the open",
+   "avoid": "",
+   "quote": "hours**, look for a reversal toward the open; most trading range days close near the open. A strong",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-22",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A15 Final-two-hours fade to the open (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Bars 55-72 (14:00-15:30); range-like day; price within 0.5xR20 of day's high",
+   "entry": "Good bear signal bar; sell stop 1 tick below it",
+   "stop": "1 tick above the day's high",
+   "exit": "09:30 open price; else exit 15:55",
+   "avoid": "Skip if open is <1R away; untested; mirror near day's low",
+   "quote": "Stop: 1 tick above the day's high (X10). Target: the 09:30 open; skip if < 1R away (O). Exit at 15:55",
+   "id": "courses-brooks-trading-course-site-articles-10-best-price-action-trading-pattern-23",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/10-best-price-action-trading-patterns.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

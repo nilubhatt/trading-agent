@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+ "hash": "c9e33c75b0408109",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:03:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stop placement, entry trigger bar, or trend definition given. Example charts were not seen. No test results reported; candidate rules marked untested. JPM/P/E and Shiller examples not detailed.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Fundamentals add no edge for short-term trades",
+   "timeframe": "intraday to a few days",
+   "context": "Trades held a few days or less; Brooks exits most trades within 15 min to 1 hour",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using fundamentals or pundit views as trade inputs",
+   "quote": "For trades of a few days or less they add no\n  edge; almost every profitable short-term trader trades price action, knowingly or not.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Short moves race to support/resistance then break out or reverse",
+   "timeframe": "moves shorter than a week",
+   "context": "After news, the chart shows whether the news was taken as bullish or bearish",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "nearly all moves shorter than a week are price action:\n  the market races to support or resistance, then breaks out or reverses.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Markets balanced ~90% of the time",
+   "timeframe": "any",
+   "context": "Strong breakouts only about 10% of the time; otherwise bulls and bears evenly matched, so edge is small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "except for **roughly 10% of the time** when there is a strong\n  breakout, bulls and bears are evenly matched, so even the best traders' edge is small.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trading on known fundamentals means entering late",
+   "timeframe": "any",
+   "context": "Institutions know fundamentals first, so they are priced in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on a pundit's fundamental view",
+   "quote": "Institutions usually know the fundamentals first, so they are priced in; trading on a pundit's view\n  means entering late.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "With-trend pullback at support/resistance, 2R",
+   "timeframe": "intraday (5-min per project rules)",
+   "context": "Existing trend; pullback reaching a support or resistance level (e.g. EMA first test or breakout point)",
+   "entry": "With-trend pullback entry at support or resistance",
+   "stop": "Not specified (risk unit R)",
+   "exit": "Target at least 2x risk (2R default)",
+   "avoid": "",
+   "quote": "actually took with-trend trades, usually\n  at support or resistance, mostly pullback entries, with reward about **twice the risk**. He says to\n  take trades with at least twice the reward as risk.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum reward:risk of 2",
+   "timeframe": "any",
+   "context": "Applies to trade selection",
+   "entry": "",
+   "stop": "",
+   "exit": "Reward at least twice risk",
+   "avoid": "Trades with reward under 2x risk",
+   "quote": "He says to\n  take trades with at least twice the reward as risk.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't take reversals on indicator divergence alone",
+   "timeframe": "any",
+   "context": "Strong trends produce endless divergences",
+   "entry": "Only when price action supports the trade",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reversal trades based solely on divergence",
+   "quote": "strong trends make endless divergences, so they\n  should not drive reversal trades on their own. Act only when price action supports the trade.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trading horizons",
+   "timeframe": "any",
+   "context": "Day trader exits minutes to a few hours; daily-chart trader a day to ~1 week; investor months to years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a day trader exits within minutes to a few hours; a daily-chart trader within a day to\n  about a week; an investor holds months to years.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Project: no fundamental/news inputs; -nomacro only a robustness check",
+   "timeframe": "any",
+   "context": "Project interpretation, not Brooks; Fed/CPI/jobs day exclusion used only as robustness check",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The research's `-nomacro` copies\n  (excluding Fed/CPI/jobs days) stay a robustness check, not a signal.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No new candidate rule; maps to B50 and B99",
+   "timeframe": "5-min",
+   "context": "Pullback-at-level trade equals B50 (first EMA test) and B99 (pullback to breakout point); untested",
+   "entry": "",
+   "stop": "",
+   "exit": "2R default",
+   "avoid": "",
+   "quote": "The with-trend pullback-at-a-level trade is **same as B50** (first EMA test, the EMA\n  as the level) and **same as B99** (pullback to the breakout point); target **2R default**.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-fundamentals-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-fundamentals.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

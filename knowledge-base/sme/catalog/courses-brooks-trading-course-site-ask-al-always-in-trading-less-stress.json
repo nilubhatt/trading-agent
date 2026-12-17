@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+ "hash": "419af6d96ebd18ea",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:09:54+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete stops/targets for the second-entry or lower-high setups; 'strong breakout' and 'about 50%' not defined; charts referenced are not shown; the 40-60% range and exit-on-second-signal are the knowledge base's interpretation, not Brooks; all candidate rules are untested; no instrument-specific or 5-minute details.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trade very small to reduce stress",
+   "timeframe": "any",
+   "context": "Always In trading feels stressful",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "trade so small \"that you do not care\", for cheap experience",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-less-stress-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Do not exit on the first reversal; institutions expect a test",
+   "timeframe": "swing / intraday",
+   "context": "After the first move down in an uptrend, institutions expect a test up and many wait to sell a double top",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit on the second attempt (double top), not the first reversal down",
+   "avoid": "Getting out on the first reversal bar",
+   "quote": "after the first move down they expect a test up and many wait to sell a double top, so they \"don't get out on the first reversal down\"",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-less-stress-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry reversal (double top / double bottom)",
+   "timeframe": "daily example (1987); general",
+   "context": "Always In position; first opposite move occurs",
+   "entry": "Short the second time down; buy the second time up or at a double bottom",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Entering or reversing on the first opposite move",
+   "quote": "Always In traders held through the first drop, shorted the second time down, bought the second time up or a double bottom",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-less-stress-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold the long unless the bar is likely the high of the day",
+   "timeframe": "intraday",
+   "context": "In a trend; tempted to catch every swing",
+   "entry": "",
+   "stop": "Below the prior swing lows",
+   "exit": "Only if convinced this bar is likely the high of the day",
+   "avoid": "Trying to catch every swing",
+   "quote": "ask whether this bar is likely the high of the day; if not convinced, hold the long with the stop below the prior swing lows and assume the trend to the left continues",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-less-stress-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Lower high after ~50% pullback of strong bear breakout (major trend reversal)",
+   "timeframe": "any",
+   "context": "After a strong bear breakout, pullback often retraces about 50%",
+   "entry": "Sell the rally / lower high formed after the ~50% pullback",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "after a strong bear breakout, the pullback is often about 50%, bears who skipped the first sell-off sell the rally, giving a lower high and a major trend reversal",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-less-stress-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candidate rules are untested",
+   "timeframe": "any",
+   "context": "Knowledge-base candidate rules: hold through first opposite signal, exit on second (X81); sell first lower high after 40-60% retracement (B5d)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Hold a swing through the first opposite signal and exit on the second attempt: same as X81. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-trading-less-stress-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-trading-less-stress.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

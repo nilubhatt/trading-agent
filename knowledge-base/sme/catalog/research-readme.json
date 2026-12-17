@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/research/README.md",
+ "hash": "2a74f57cbd5e3767",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:27:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is an index README only; it contains no setups, entry/stop/exit rules or test results. Content lives in the referenced notes (Nav psychology video, systematic trading landscape, decision loop design, patterns/README.md, trials.jsonl), which were not provided. Also note the README's \"Notes\" section lists only the psychology video while the \"Index\" section lists three research notes plus patterns/README.md, so the Notes list looks incomplete compared with the Index.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Research note format",
+   "timeframe": "n/a",
+   "context": "Research folder holds notes from articles, Nil's trading community and market studies",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Each note: source, date read, the idea in our own words, and whether it could\nbecome a testable rule.",
+   "id": "research-readme-01",
+   "source": "knowledge-base/research/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pattern scan stage 1 setup",
+   "timeframe": "n/a",
+   "context": "Own chart-only patterns; 34 rules fixed before scanning; 2025-2026 data held out as vault; all trials logged",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "34 rules written down before\n  the scan, 2025-2026 locked as a vault, every trial logged in `patterns/trials.jsonl`.",
+   "id": "research-readme-02",
+   "source": "knowledge-base/research/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Decision/feedback loop design is proposal only",
+   "timeframe": "n/a",
+   "context": "Deterministic replayable decision model (signed rulebook, feature snapshots, decision records) not yet approved",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Proposal only, awaiting Nil.",
+   "id": "research-readme-03",
+   "source": "knowledge-base/research/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

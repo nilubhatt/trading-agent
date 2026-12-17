@@ -1,0 +1,9 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/desire-trade-podcast.md",
+ "hash": "d0dd8722bf50b988",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:22:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is an audio podcast page with only a topic list and no transcript. It names these topics: surgeon to trader, price action amid algorithms, leaving a job to trade, candlesticks alone won't make you rich, using market statistics (percentages) to structure trades, and trending vs sideways trading. None of the answers appear in the text, so there are no setups, entries, stops, exits, rules or test results to catalog. The page itself says 'Nothing citable beyond the topic list' and 'Candidate rules: None.' Getting the content would require the audio or a transcript.",
+ "items": []
+}

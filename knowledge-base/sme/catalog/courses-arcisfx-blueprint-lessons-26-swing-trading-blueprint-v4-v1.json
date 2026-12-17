@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+ "hash": "8c396540c4392399",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:27:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from on-screen frames only; speech not captured. No concrete entry triggers, stop placements, targets, or test results. Demand zones/MSB and BOPB not defined in detail. Short trigger at channel top unspecified. ATR band fraction unspecified. Bollinger use detail deferred to earlier lessons. Source is swing/daily; intraday translations are the note-taker's suggestions, not tested. Lesson 33 likely a duplicate.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "MA order of importance",
+   "timeframe": "daily (illustrated); any",
+   "context": "MAs act as support/resistance; longer MA matters more: 200 > 100 > 50 > 20",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MAs act as support/resistance; **order of importance** (the longer MA matters more: 200 > 100 > 50 > 20).",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "S&P 500 2024 pullbacks held at 20/50, Aug 2024 at 200",
+   "timeframe": "daily",
+   "context": "2024 uptrend pullbacks held at 20/50 SMA; Aug 2024 sell-off cut through 20/50/100 and reversed above 200",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the August 2024 sell-off cut through the 20, 50 and 100 and reversed above the 200 — illustrating \"order of importance\" (deeper pullbacks find the longer MAs).",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MA hierarchy trend filter",
+   "timeframe": "15-min or hourly filter, 5-min trading",
+   "context": "Trade only in direction of the 20/50 slope on higher timeframe",
+   "entry": "Pullbacks to a longer MA are higher-quality entries",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading against the 20/50 slope",
+   "quote": "trade only in the direction of the 20/50 slope on a higher timeframe (e.g. 15-min or hourly); pullbacks to a longer MA are higher-quality entries.",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Support/resistance as zones",
+   "timeframe": "any",
+   "context": "S/R are zones not lines; false breaks occur; round numbers act as price magnets; model as band e.g. ± a fraction of ATR around level",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "model S/R as bands (e.g. ± a fraction of ATR around the level), not exact prices.",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid FOMO breakouts; wait for BOPB retest",
+   "timeframe": "5–15 min",
+   "context": "Late emotional breakouts tend to fail",
+   "entry": "Wait for retest of broken level (BOPB) instead of chasing",
+   "stop": "",
+   "exit": "",
+   "avoid": "Chasing a break already far from the level",
+   "quote": "don't chase a break that is already far from the level; wait for the retest (BOPB).",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "S&P 2023 trend line break and retest",
+   "timeframe": "daily",
+   "context": "Falling 2022 bear-market trend line broken early 2023, retested (BOPB), then uptrend began",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A falling trend line from the 2022 bear market, broken in early 2023, retested (BOPB), then the uptrend began.",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bearish divergence check",
+   "timeframe": "any",
+   "context": "Price higher high while Stochastic/RSI makes lower high",
+   "entry": "",
+   "stop": "Tighten trailing stop on longs",
+   "exit": "",
+   "avoid": "No new longs",
+   "quote": "price higher high + Stochastic/RSI lower high = no new longs / tighten trailing stop.",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Channel top + resistance zone",
+   "timeframe": "any",
+   "context": "Price at top of rising channel and under resistance zone near old high",
+   "entry": "Possible short trigger (unspecified)",
+   "stop": "",
+   "exit": "",
+   "avoid": "No new longs",
+   "quote": "**Channel top + resistance zone = no new longs** (and a possible short trigger).",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend line timeframes",
+   "timeframe": "4H, daily, weekly; intraday adaptation 5–15 min",
+   "context": "Source draws trend/channel lines on 4H/daily/weekly; notes suggest same rules on 5–15 min bars with daily as context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Intraday we'd use the same rules on 5–15 minute bars, with the daily chart only as context.",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bollinger settings referenced",
+   "timeframe": "any",
+   "context": "20-period, 2 SD; 2.5–3 SD for third-pierce setup (from earlier lessons)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "20-period, 2 SD, 2.5–3 SD for the third-pierce setup",
+   "id": "courses-arcisfx-blueprint-lessons-26-swing-trading-blueprint-v4-v1-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/26-swing-trading-blueprint-v4-v1.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

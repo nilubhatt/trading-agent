@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+ "hash": "049ce31c69f6f4b5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:27:48+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Summary of a 9:34 audio; no concrete setups, entries, stops, targets, bar counts or instruments. 'Reasonable' setup/stop/target is undefined. Source states no codeable rules. The 5%/top-45% cost hurdle is Brooks' rough estimate, not a test result.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Cut bad trades rather than add setups",
+   "timeframe": "any",
+   "context": "Beginners' bad trades erase their good ones",
+   "entry": "Be more selective; take fewer, higher-quality trades",
+   "stop": "",
+   "exit": "",
+   "avoid": "Low-quality signals",
+   "quote": "Beginners make enough bad trades to erase the good ones: cut bad trades, be more selective, manage better.",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Consistently good, hitting singles",
+   "timeframe": "any",
+   "context": "General approach to profitability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "You need to be \"consistently good\", hitting singles.",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Costs require beating the average trader by ~5%",
+   "timeframe": "any",
+   "context": "Buying the ask, selling the bid and commissions are a cost hurdle",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With costs (buy the ask, sell the bid, commissions), he estimated he needed to beat the average trader by about 5%, i.e. be in the top 45%.",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Judge setup, stop and target as a business decision",
+   "timeframe": "any",
+   "context": "Before each trade",
+   "entry": "Only when setup, stop and target are reasonable",
+   "stop": "Must be reasonable relative to setup",
+   "exit": "Target must be reasonable",
+   "avoid": "Trades where setup/stop/target are not reasonable",
+   "quote": "Trading is a business; judge whether setup, stop and target are reasonable.",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Markets are fair",
+   "timeframe": "any",
+   "context": "Fairer than 28 years ago when floor brokers had an edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Markets are fair (fairer than when he began 28 years ago, when floor brokers had an edge).",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fit style to personality",
+   "timeframe": "any",
+   "context": "Choosing trading style",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Choose styles that fit your personality.",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Filter research over new setups (KB interpretation, not Brooks)",
+   "timeframe": "any",
+   "context": "Knowledge-base authors' interpretation",
+   "entry": "Skip low-quality signals",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the expected gain is in skipping low-quality signals, not adding setups.",
+   "id": "courses-brooks-trading-course-site-ask-al-problems-on-road-to-trading-profitabil-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/problems-on-road-to-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

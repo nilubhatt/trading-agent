@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md",
+ "hash": "45d046a8a2850c43",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:07:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is audio. Only a short third-party summary is on the page, and most of the 20 answers (Q1, Q4, Q5, Q9–18, Q20) are missing. The breakout setup is a forex example with no timeframe and no ETF-specific details. 'Well above' the highs is not quantified (no number of days or distance given). The setup does not say how to manage the trade after the first target. The retracement levels come with no entry rules. Cross-references in the source (B12, X32a, QA16) are not defined in this source.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Host summary of Brooks' style and trade count",
+   "timeframe": "5-minute",
+   "context": "Third-party host summary of the podcast, not Al's own words. Describes using time charts only, the 5-minute chart alone, and no indicators.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "time charts only, 5-minute chart alone, no indicators; 10–30 trades on an average day; 81 bars,\n  about 40 one-point scalps, 20 two-point scalps, 60–70 setups a day",
+   "id": "courses-brooks-trading-course-site-ask-al-52-traders-al-brooks-podcast-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Flat-range breakout buy above multi-day highs",
+   "timeframe": "unspecified (example given in forex)",
+   "context": "Host summary. A flat trading range breaks out and rallies (the example uses 100 pips). The breakout must be well above the highs of the past few days.",
+   "entry": "Buy for any reason after the breakout, but only if the breakout is well above the highs of the past few days.",
+   "stop": "Below the flat range.",
+   "exit": "First target equals the risk (1R).",
+   "avoid": "Breakouts that are not well above the highs of the past few days.",
+   "quote": "buy for any reason but only if the\n  breakout is well above the highs of the past few days; stop below the flat range; first target equal to\n  the risk",
+   "id": "courses-brooks-trading-course-site-ask-al-52-traders-al-brooks-podcast-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "High-probability trades need reward at least equal to risk",
+   "timeframe": "any",
+   "context": "Host summary, stated for the range-breakout example.",
+   "entry": "",
+   "stop": "",
+   "exit": "Reward must be at least equal to risk.",
+   "avoid": "",
+   "quote": "a high-probability trade so reward must be at least equal to risk",
+   "id": "courses-brooks-trading-course-site-ask-al-52-traders-al-brooks-podcast-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Key retracement levels and trend lines",
+   "timeframe": "time charts",
+   "context": "Host summary. 50%, 75% and 100% retracements are very important, and trend lines on time charts are reliable.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "50%, 75% and 100% retracements are very important; trend lines on time charts are reliable",
+   "id": "courses-brooks-trading-course-site-ask-al-52-traders-al-brooks-podcast-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Indicators are derived from price; Fibonacci often misused",
+   "timeframe": "any",
+   "context": "Host summary. Indicators are variations of price, and many uses of Fibonacci are called fraudulent.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on many Fibonacci uses.",
+   "quote": "indicators\n  are variations of price; many Fibonacci uses are fraudulent",
+   "id": "courses-brooks-trading-course-site-ask-al-52-traders-al-brooks-podcast-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/52-traders-al-brooks-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

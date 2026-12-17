@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+ "hash": "2d9a1d10c700fc2a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:28:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased psychology Q&A; no definitions of breakout vs channel bars, no exit targets, no position sizes or scale-in distances, and the probabilities are rough estimates not test results. 'Always In' is not defined here. The cross-references (B40, B91, F55, trade-probabilities post) are not included in this source.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Breakout vs channel/range bar split",
+   "timeframe": "intraday",
+   "context": "About 10% of bars each day are in a breakout; the other 90% are in a channel or range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 10% of bars each day are in a breakout: trade only in the\n  breakout's direction. The other 90% are in a channel or range",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade only in breakout direction during breakouts",
+   "timeframe": "intraday",
+   "context": "Bar is part of a breakout (~10% of bars)",
+   "entry": "Only in the breakout's direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Countertrend trades during breakouts",
+   "quote": "trade only in the\n  breakout's direction",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Channels/ranges allow entries both ways with scaling",
+   "timeframe": "intraday",
+   "context": "Channel or trading range (~90% of bars)",
+   "entry": "Buy or sell almost anytime with scaling in",
+   "stop": "Wide stops",
+   "exit": "Proper scaling out",
+   "avoid": "",
+   "quote": "you can buy or sell almost anytime with\n  scaling in, wide stops and proper scaling out",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stated probabilities: breakout vs rest of day",
+   "timeframe": "intraday",
+   "context": "Breakout-direction trades ~70% likely; rest of day 40-60% (~60% if reasonably confident, 40% if not)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trading the breakout direction is the best money, probably about 70% likely; the rest of the day is\n  40–60%",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Always In Short sell below a low",
+   "timeframe": "5-minute",
+   "context": "Market still Always In Short",
+   "entry": "Sell below a low; add higher with a limit order or below a bear bar after a rally",
+   "stop": "Above prior swing high, or tighter above the signal bar",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "sell below a low, stop above the prior\n  swing high or, tighter, above the signal bar; add higher with a limit or below a bear bar after a\n  rally",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Limit buy below strong bear bar: use stop, scale in; not for beginners",
+   "timeframe": "intraday",
+   "context": "Buying into a strong bear bar with a limit order",
+   "entry": "Limit buy below bar, scaling in",
+   "stop": "Wide stop; accept being stopped",
+   "exit": "",
+   "avoid": "Beginners should not buy those lows",
+   "quote": "Use a stop and accept being stopped; he usually scales in with a wide stop, which raises probability.\n  Beginners should not buy those lows.",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sell above bars in likely range/bear channel",
+   "timeframe": "intraday",
+   "context": "Market likely to become a range or bear channel",
+   "entry": "Sell above bars rather than below them",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling below bars (instinctive) in such markets",
+   "quote": "In a market likely to become a range or bear channel, selling\n  above bars is often better than selling below them",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Instinct often wrong",
+   "timeframe": "any",
+   "context": "What feels natural is often the exact wrong thing; train against instinct",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "what feels natural is often \"the exact wrong\n  thing\"; train against instinct",
+   "id": "courses-brooks-trading-course-site-ask-al-psychology-confidence-mistakes-fear-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/psychology-confidence-mistakes-fear.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

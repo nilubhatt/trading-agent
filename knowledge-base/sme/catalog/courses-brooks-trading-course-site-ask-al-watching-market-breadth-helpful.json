@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md",
+ "hash": "b69a982f857cf806",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased opinion piece; no setups, entries, stops, exits or test results. No candidate rules listed. The 'leave out breadth' rule is the knowledge base's own interpretation, not Brooks' explicit instruction. 'F1' reference is undefined in the source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Market breadth indicators overrated",
+   "timeframe": "5-minute",
+   "context": "Brooks' view on breadth, TRIN, TICK, advance-decline lines",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on breadth/TRIN/TICK/A-D lines as inputs",
+   "quote": "Breadth, TRIN, TICK and advance-decline lines are overrated; he does not make much money\n  from them and no longer tests other people's ideas.",
+   "id": "courses-brooks-trading-course-site-ask-al-watching-market-breadth-helpful-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Price chart alone gives enough trades",
+   "timeframe": "5-minute",
+   "context": "An average 81-bar day chart offers 50-70 reasonable trades; extra inputs add work not profit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adding more inputs beyond the chart",
+   "quote": "An average 81-bar chart already gives him 50, 60, 70 reasonable trades; more inputs add work, not\n  profit.",
+   "id": "courses-brooks-trading-course-site-ask-al-watching-market-breadth-helpful-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks works ~99% on 5-minute chart",
+   "timeframe": "5-minute; occasionally weekly, daily, 60-minute",
+   "context": "Focus: lines, support/resistance, breakouts vs reversals, ranges, low momentum, limit scalps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 99% of his work is on the 5-minute chart (lines, support/resistance, breakouts vs\n  reversals, ranges, low momentum, limit scalps); occasionally TICK, weekly, daily or 60-minute.",
+   "id": "courses-brooks-trading-course-site-ask-al-watching-market-breadth-helpful-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Use whatever indicators work for you",
+   "timeframe": "any",
+   "context": "Profitable indicator traders (stochastics, bands, RSI) deserve respect",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Anyone who makes money with indicators (stochastics, bands, RSI) deserves respect; use what works.",
+   "id": "courses-brooks-trading-course-site-ask-al-watching-market-breadth-helpful-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Leave breadth/TICK/TRIN out of feature set",
+   "timeframe": "5-minute",
+   "context": "Knowledge-base interpretation; higher timeframes only occasional context (daily, 60-min EMA)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breadth/TICK/TRIN features",
+   "quote": "Supports leaving breadth/TICK/TRIN out of the feature set; higher timeframes are occasional context\n  (daily context, 60-minute EMA in F1).",
+   "id": "courses-brooks-trading-course-site-ask-al-watching-market-breadth-helpful-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/watching-market-breadth-helpful.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

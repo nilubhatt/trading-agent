@@ -1,0 +1,96 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md",
+ "hash": "66fc7d2676295e27",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:26:07+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased transcript; no setups, stops, targets or test results. Brooks gives no candidate rules. The 50/50 lead-lag claim is asserted, not tested; the notes suggest measuring SPY vs QQQ/XLK/IWM swing turns. Portfolio cap on correlated trades has no size specified and is the KB authors' interpretation.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No cross-market confirmation; trade each chart on its own",
+   "timeframe": "5-minute",
+   "context": "Brooks rejects watching bonds, VIX, crude, the tick or NASDAQ to confirm the Emini trend",
+   "entry": "Use one chart (5-minute): if it goes up, buy; if down, sell",
+   "stop": "",
+   "exit": "",
+   "avoid": "Cross-market confirmation filters (e.g. only buy XLK if QQQ above EMA) - no edge predicted by Brooks",
+   "quote": "Use one chart (the 5-minute); if it goes up, buy; if down, sell.",
+   "id": "courses-brooks-trading-course-site-ask-al-market-correlation-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No usable lead-lag between markets (claimed 50/50)",
+   "timeframe": "5-minute",
+   "context": "Emini turns first ~50% of the time, other market first the other ~50%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Emini turns first about 50% of the time and the other\n  market first the other 50%: no usable lead.",
+   "id": "courses-brooks-trading-course-site-ask-al-market-correlation-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "XLK",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Divergent other markets are wrong",
+   "timeframe": "5-minute",
+   "context": "Other markets turn but the traded chart does not",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Acting on other markets' turn when own chart has not turned",
+   "quote": "If other markets turn but the Emini does not, read it as\n  the other markets being wrong.",
+   "id": "courses-brooks-trading-course-site-ask-al-market-correlation-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Hedges are independent trades; pairs trades rejected",
+   "timeframe": "",
+   "context": "Long gold / short euro treated as two separate trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pairs trades (long one bank, short another)",
+   "quote": "Hedges like long gold / short euro are two independent trades; pairs trades (long one bank, short\n  another) are \"lunacy\".",
+   "id": "courses-brooks-trading-course-site-ask-al-market-correlation-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Correlated same-direction positions add up as one risk",
+   "timeframe": "intraday",
+   "context": "Long SPY, QQQ, XLK, IWM together is not a hedge; a portfolio cap is the KB authors' risk idea, not a Brooks rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Correlated positions (SPY, QQQ, XLK, IWM long together) are not hedges and add up as one risk",
+   "id": "courses-brooks-trading-course-site-ask-al-market-correlation-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/market-correlation.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "XLK",
+    "IWM"
+   ]
+  }
+ ]
+}

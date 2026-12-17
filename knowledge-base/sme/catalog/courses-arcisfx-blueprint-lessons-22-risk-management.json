@@ -1,0 +1,141 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+ "hash": "8692a5cf760ee9ee",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:26:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes come from on-screen frames only; spoken explanation of each point not captured. DCA 20-25% interpretation is the note-taker's reading. No concrete correlation limits, exposure numbers per group, entry triggers, stops, or test results given. Source is swing-trading oriented; intraday applicability is the note-taker's suggestion and untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Four risk pillars",
+   "timeframe": "swing",
+   "context": "Course slide listing risk topics; most time spent on diversity/correlation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Slide 1, \"RISK\": 1) Sizing, 2) DCA, 3) Diversity/correlation, 4) Hedging. He spent a long stretch on diversity/correlation (arrowed on screen).",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Instructor sizing: 2-5x leverage",
+   "timeframe": "swing",
+   "context": "Total exposure 2 to 5 times the account; notes flag this as far above $100-risk sizing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Conflicts with $100-risk-per-trade sizing and 1%/10% guardrails",
+   "quote": "**Sizing:** 2–5:1 leverage (total exposure 2 to 5 times the account).",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Instructor ignores fixed risk/reward",
+   "timeframe": "swing",
+   "context": "No fixed R:R used to pick trades; differs from plan of ~$100 risk vs ~$100+ target",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Risk/Reward:** \"Ignore\" — he does not use a fixed reward-to-risk ratio to pick trades.",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Correlation cap per group",
+   "timeframe": "intraday",
+   "context": "SPY, QQQ, IWM, XLK move together; several positions there are one bet",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding multiple positions in the same correlated group beyond a coded total exposure limit",
+   "quote": "**Correlation cap:** don't hold several positions that are really the same bet (SPY, QQQ, IWM and XLK move together). A coded limit on total exposure per correlated group fits our risk gate.",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Scaling in (DCA) in 20-25% pieces",
+   "timeframe": "intraday (to be tested)",
+   "context": "Testable strategy option only inside fixed $100 total risk per trade; paper-test first",
+   "entry": "Add about 20-25% of planned size at a time as price moves, not all at once",
+   "stop": "Stop sized to cover full planned size so total risk stays $100",
+   "exit": "Not specified",
+   "avoid": "Averaging down into a losing position (conflicts with hard $100 stop)",
+   "quote": "**Scaling in** could be tested as a strategy option, but only inside the fixed $100 total risk per trade (the stop covers the full planned size).",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Averaging down conflicts with hard stop",
+   "timeframe": "intraday",
+   "context": "Adding to a position moving against you",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adding to losers; decision left to Nil",
+   "quote": "**DCA / adding to a position** that moves against you conflicts with a hard $100 stop if it means averaging down.",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Hedging instead of stops",
+   "timeframe": "swing",
+   "context": "Instructor manages losers by opening opposite spot, similar instrument, or options rather than stopping out; conflicts with hard stop and flat-by-close rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Replacing the hard-coded stop with a hedge",
+   "quote": "**Hedging instead of stops** conflicts with our hard-coded stop and flat-by-close rules (same as lesson 10).",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Diversify across asset classes",
+   "timeframe": "swing",
+   "context": "Spread across stocks, bonds, metals, commodities, crypto",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Diversity/correlation:** spread across stocks, bonds, metals, commodities, crypto.",
+   "id": "courses-arcisfx-blueprint-lessons-22-risk-management-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/22-risk-management.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

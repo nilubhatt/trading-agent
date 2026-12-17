@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+ "hash": "6941ef68ae9a3b80",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:28:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased transcript; no test results. R20 and the (O) parameters are undefined here. QA5 is untested. Brooks traded inverse ETFs (SDS, QID) and Emini, not the listed ETFs directly. The 'channel start magnet' gives no entry or stop.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Ignore news content, read the bar",
+   "timeframe": "intraday",
+   "context": "Breaking news during session",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He did not know or care what the news was; it gave the bears a strong bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Spike then channel: channel start is a magnet",
+   "timeframe": "intraday",
+   "context": "After a spike followed by a channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Channel start is a likely target; afterwards market often goes into a trading range",
+   "avoid": "",
+   "quote": "Spike then channel: the start of the channel is a magnet, and after reaching it the market often\n  goes into a trading range.",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Selling after very big bars needs a wide stop",
+   "timeframe": "intraday",
+   "context": "After a news bar or very big bar",
+   "entry": "Some traders sell a 50% pullback instead of chasing",
+   "stop": "Stop above the big bar was 40 Emini points ($2,000/contract)",
+   "exit": "",
+   "avoid": "Chasing a very big bar; better to be patient, missing trades is fine",
+   "quote": "Selling after very big bars is hard: a stop above would have risked 40 Emini points ($2,000 a\n  contract). Some sell a 50% pullback. \"Better to be patient here\"",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Judge trades by process",
+   "timeframe": "any",
+   "context": "Trade review",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "missing trades is fine; judge each\n  trade by whether it was reasonable and well managed.",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "18-bar low break rarely reaches back above the high",
+   "timeframe": "intraday",
+   "context": "Break below 18-bar low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A break below the 18-bar low\n  alone gives only about a 20% chance of getting back above the (18-bar) high",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failed breakout below 18-bar low with micro double bottom",
+   "timeframe": "intraday",
+   "context": "Emini example; day was a mess",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Emini: micro double bottom and a failed breakout below the 18-bar low.",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60-min MA as support; weekly 20-week MA forecast",
+   "timeframe": "60-minute / weekly",
+   "context": "Higher-timeframe context, April 2020",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60-minute moving average acting as support. Weekly: near the 20-week MA, likely an inside week (high 1\n  bull flag); his forecast was a reversal down after a poke above the 20-week MA, then a 2–3 week\n  correction.",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Don't trust a single drug study",
+   "timeframe": "any",
+   "context": "Drug-study news",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Acting on one study",
+   "quote": "One study can mislead (\"1 chance out of 20\" flukes, spin); wait for three or four studies that agree",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA5 (untested): 50% pullback entry after big news bar",
+   "timeframe": "5-minute",
+   "context": "Bar >= 3x R20 closing in its outer third",
+   "entry": "Limit in big bar's direction at its 50% level, live 6 bars",
+   "stop": "1 tick beyond big bar's far end",
+   "exit": "Big bar's extreme (variant 2R)",
+   "avoid": "Untested; overlaps B50/B8",
+   "quote": "After a bar ≥ 3 × R20 (O) that closes in\n  its outer third, place a limit with that bar's direction at its 50% level, live 6 bars (O). Stop\n  1 tick beyond the big bar's far end; target the big bar's extreme (variant 2R).",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No signal on news bar / no stop entry beyond big late bar",
+   "timeframe": "5-minute",
+   "context": "Existing rules F11/F40/F85",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on news bar or chasing a big bar",
+   "quote": "Our F11/F40 (no stop entry beyond a big late bar) and F85 (no signal on the news\n  bar) already encode this.",
+   "id": "courses-brooks-trading-course-site-ask-al-remdesivir-antiviral-drug-news-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/remdesivir-antiviral-drug-news.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

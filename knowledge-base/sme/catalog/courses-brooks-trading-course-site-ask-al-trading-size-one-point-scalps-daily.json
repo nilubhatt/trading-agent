@@ -1,0 +1,97 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md",
+ "hash": "67416315a205e4df",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:46:49+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase; bar-number list lacks explanation of context, stops and targets. No stop rules or win-rate figures given. B40, B92 and measurement #7 are referenced but not defined here. Training-the-eye guidance is vague.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Few large 1-point scalps a day is very hard",
+   "timeframe": "intraday (Emini, 5-min)",
+   "context": "Trader aiming for one or two 1-point scalps daily with large size",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on only 1-2 large-size scalps per day",
+   "quote": "\"really hard to do\"; he knew one trader who did it (25 contracts, tick divergences, aiming for $1,000 a\n  day).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-size-one-point-scalps-daily-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Smaller size, more high-win-rate trades",
+   "timeframe": "intraday (Emini, 5-min)",
+   "context": "Many scalp opportunities exist each day",
+   "entry": "Repeatedly apply a high-win-rate approach; take 5, 10 or 20 trades a day",
+   "stop": "",
+   "exit": "Target total 10-15 points/day with 3-4 contracts",
+   "avoid": "",
+   "quote": "There are many more than one or two 1-point scalps a day; better to trade 3–4 contracts and try\n  to make 10–15 points, applying a high-win-rate approach repeatedly.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-size-one-point-scalps-daily-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit fades of closes/bars in trading ranges (example list)",
+   "timeframe": "5-minute",
+   "context": "Trading range day; example from Apr 11 2016 Emini session",
+   "entry": "Sell the 15 and 16 closes, above 19; buy above 28, below 31; maybe 40 and 41 closes; sell at 48 and above 49, at 68 and above 71 (bar numbers)",
+   "stop": "Not specified",
+   "exit": "Scalp (about 1 point in Emini)",
+   "avoid": "",
+   "quote": "His list for that day: sell the 15 and 16 closes, above 19; buy above 28, below 31; maybe the 40 and 41\n  closes; sell at 48 and above 49, at 68 and above 71.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-size-one-point-scalps-daily-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Emini 1-point scalps likely don't clear ETF costs",
+   "timeframe": "5-minute",
+   "context": "Notes' interpretation: 1 Emini point is ~0.02-0.05% move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tiny scalps on ETFs until cost test (measurement #7) passes",
+   "quote": "Emini 1-point scalps are ~0.02–0.05% moves; on ETFs with spread and slippage they are unlikely to clear\n  costs (measurement #7 decides).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-size-one-point-scalps-daily-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range limit scalps gated by cost test",
+   "timeframe": "5-minute",
+   "context": "Trading ranges; same as rules B40/B92",
+   "entry": "Limit fades of closes/bars in ranges",
+   "stop": "",
+   "exit": "",
+   "avoid": "Deploying before #7 cost test",
+   "quote": "Limit scalps in ranges: same as B40 / B92 (gated by #7 cost test).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-size-one-point-scalps-daily-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-size-one-point-scalps-daily.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

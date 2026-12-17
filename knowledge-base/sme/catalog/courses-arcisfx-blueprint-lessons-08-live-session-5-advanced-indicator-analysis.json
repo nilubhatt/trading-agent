@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+ "hash": "03216d14dc5f6b78",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:23:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stop or target rule shown for the setup. MACD signal length, Bollinger MA length and VWMA length not shown. Spoken commentary not captured. No test results reported. The intraday adaptation is the note-taker's proposal, not taught or tested. Citations (Chande, Sweeney and Lee 2007) unverified. Only example was a gold daily chart.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "HTF divergence + LTF oscillator timing at key level",
+   "timeframe": "daily/weekly divergence; 1H/4H timing",
+   "context": "Divergence between price and RSI/stochastic/MACD on daily/weekly, sitting at a key level (S/R zone, trend line, Fib 38.2–78.6, Bollinger band)",
+   "entry": "Wait for lower-timeframe oscillator to reach opposite extreme (oversold for long, overbought for short), then enter",
+   "stop": "Not specified in source",
+   "exit": "Not specified in source",
+   "avoid": "",
+   "quote": "Lower timeframe (1H or 4H): wait for the oscillator to reach the opposite extreme (oversold for a long, overbought for a short).",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Divergence first, oscillator timing second",
+   "timeframe": "longer-term for divergence, shorter-term for timing",
+   "context": "Relying only on overbought/oversold is risky in trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using OB/OS readings alone in trends",
+   "quote": "His claim: relying only on overbought/oversold readings is risky in trends.",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Don't fade overbought in a strong trend",
+   "timeframe": "any",
+   "context": "Strong trends; overbought may mean momentum not reversal",
+   "entry": "Use oscillators as timing tool in trend direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling on overbought in strong trends (cited as underperforming; citations unverified)",
+   "quote": "selling on overbought underperforms in strong trends; use oscillators as a timing tool in the direction of the trend. (We have not verified these citations.)",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stochastic settings",
+   "timeframe": "daily/weekly divergence; 1H/4H timing",
+   "context": "Stochastic 14/7/3",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stochastic | **14 / 7 / 3** | Divergence on daily/weekly; timing on 1H/4H overbought/oversold",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "RSI 14 divergence definition",
+   "timeframe": "daily/weekly; 1H timing",
+   "context": "RSI 14, 70/30 levels",
+   "entry": "Bearish: price higher high, RSI lower high; bullish: price lower low, RSI higher low; for longs wait for 1H RSI oversold",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bearish: price higher high, RSI lower high; bullish: price lower low, RSI higher low); then wait for 1H RSI oversold (for longs) before entering",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bollinger third touch with divergence",
+   "timeframe": "daily/weekly",
+   "context": "Bollinger 2 SD (MA length not shown); divergence near band adds weight",
+   "entry": "Third touch of a band with divergence used to time entries/exits (his claim)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "he says institutions use the \"third touch\" of a band with divergence to time entries and exits",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "VWMA divergence with 1H stochastic timing for shorts",
+   "timeframe": "daily/weekly; 1H",
+   "context": "Price diverging from VWMA (length not shown)",
+   "entry": "Short timed with 1H stochastic overbought",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Price diverging from VWMA on daily/weekly; then time with 1H stochastic overbought for shorts",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Intraday scaled-down divergence (notes' proposal, untested)",
+   "timeframe": "15m/1H divergence; 1m/5m timing",
+   "context": "Intraday levels: prior day high/low, opening range, VWAP",
+   "entry": "Stochastic 14/7/3 or RSI 14 on 1m/5m reaching opposite extreme at level",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Same logic scales down: divergence on 15m/1H, timing on 1m/5m stochastic 14/7/3 or RSI 14, at intraday levels (prior day high/low, opening range, VWAP).",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Use VWAP intraday instead of VWMA",
+   "timeframe": "intraday",
+   "context": "Notes suggest testing both",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "VWAP (not VWMA) is the more natural intraday equivalent for ETFs; worth testing both.",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Multi-day swing version flagged for Nil",
+   "timeframe": "daily/weekly",
+   "context": "As taught it is a multi-day hold; intraday use changes timeframes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Using it intraday means changing timeframes; that's a choice for Nil",
+   "id": "courses-arcisfx-blueprint-lessons-08-live-session-5-advanced-indicator-analysis-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/08-live-session-5-advanced-indicator-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

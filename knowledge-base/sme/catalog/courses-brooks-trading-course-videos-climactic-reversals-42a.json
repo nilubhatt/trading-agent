@@ -1,0 +1,418 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+ "hash": "0a1fda9d94209eb9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:05:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; M50-M53 are planned measurements only. The Forex pair and bar size are unknown, and the charts were not seen. Brooks gives few explicit entries and no stops or targets for his micro double top short. Thresholds such as 12 bars, 0.5x R20, 55%, and CR midpoint targets are the note authors' choices, not Brooks's. 'Bad follow-through' and 'weak' are only loosely defined by Brooks. The source flags a contradiction: B60 (fade big-down-big-up) versus B71 (buy the breakout above a failed sell climax).",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Climactic reversal definition",
+   "timeframe": "intraday (bar size not stated)",
+   "context": "Brooks defines a climactic reversal as a failed breakout.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a failed breakout",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak breakout leads to trading range",
+   "timeframe": "intraday",
+   "context": "A weak breakout means a trading range soon. A breakout that succeeds becomes a measuring gap; one that fails becomes an exhaustion gap.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "will soon evolve into a trading range",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most climaxes are minor",
+   "timeframe": "intraday",
+   "context": "A climax is any acceleration, i.e. any big trend bar. A sell climax usually does not produce a bull trend, and a buy climax usually does not produce a bear trend.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most climaxes are minor and just lead to trading ranges or small reversals",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Counter-trend limit-order profits = weak trend",
+   "timeframe": "intraday",
+   "context": "In a bear trend, bulls make money buying with limit orders below bars' lows. That means the trend is not strong. Mirror this for bull trends.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-trend swing expectations when the other side profits on limit orders",
+   "quote": "it increases the chances that the market is evolving into a trading range or at least a pullback",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Early small overlapping bars = trading range session",
+   "timeframe": "intraday, early session",
+   "context": "Signs early in the session: many small bars, many reversals, and no consecutive big bars. These raise the odds of trading range price action for the rest of the session.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Whenever you see a lot of small bars and a lot of reversals",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Small early range expected to expand",
+   "timeframe": "intraday",
+   "context": "His example early range was 15-20 pips, about half a typical day. Near the start of the day the range is expected to grow by breaking out up, down, or both.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "about half the size of a typical day, maybe less",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Short after bull channel: strong bear bar + micro double top",
+   "timeframe": "intraday",
+   "context": "Treat a bull channel as a bear flag and look for a reversal down.",
+   "entry": "Short after a strong bear bar followed by a micro double top (the prior high and the bull bar)",
+   "stop": "not stated",
+   "exit": "not stated; the sell-off lacked consecutive big bear bars, so he expected a bear leg in a trading range day",
+   "avoid": "Expecting a big bear trend day without consecutive big bear bars closing on their lows",
+   "quote": "a strong bear bar then a micro double top (that high and the bull bar) is a short.",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Repeated breakouts with bad follow-through = trading range day",
+   "timeframe": "intraday",
+   "context": "Repeated breakout bars below a channel, each followed by bad follow-through, point to a bear leg in a trading range day rather than a trend day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "usually does not happen if this is the start of a bear trend day",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range days have deep pullbacks",
+   "timeframe": "intraday",
+   "context": "On a trading range day, expect a deep pullback from wherever the current leg ends.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "wherever the bottom of this leg is there probably will be a deep pullback",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big down, big up = trading range, not trend",
+   "timeframe": "intraday",
+   "context": "A big bear breakout bar followed by a reversal above the breakout point is a climactic reversal. That usually means a trading range with deep pullbacks, not a bull trend.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a bull trend after a climactic reversal when the follow-up bars disappoint",
+   "quote": "A big down, big up pattern usually results in a trading range",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measuring gap measured move",
+   "timeframe": "intraday",
+   "context": "Five consecutive bull bars about 10-15 bars into a trend left a gap above the breakout point. Price then went up about one measured move.",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move = open of the first breakout bar to the close of the final breakout bar, projected from that close",
+   "avoid": "",
+   "quote": "based upon the open of the first bar [to the] close of the final bar of the breakout",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Late big breakout bar is usually the end of the move",
+   "timeframe": "intraday",
+   "context": "Beginners bet a late big breakout bar starts a swing. Brooks gives at least a 60% chance it is at or near the end of the move. Weak bulls buy the close and weak bears cover; strong bears sell it.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the close of a late big breakout bar",
+   "quote": "really high probability, well at least 60% chance that it's at or near the end of the move",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Nobody left to buy after late climax",
+   "timeframe": "intraday",
+   "context": "Once weak bears have covered and weak bulls have bought, strong bulls buy only pullbacks. A further measured move is possible but less probable.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The market can't go up, it has to go sideways to down",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax breakout bar (CBB) definition (Ours)",
+   "timeframe": "5-min",
+   "context": "Big bar = range >= 2.0x R20. Breakout point = the prior bar's low (bear CBB) or high (bull CBB). Gap = breakout point - CBB close. Late = 5th+ consecutive same-direction trend bar, or trend context >= 10 bars old.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a big bar that is a good trend bar and closes beyond the extreme of the prior 20 bars",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B60 Fade inside big-down-big-up range (Ours, untested)",
+   "timeframe": "5-min",
+   "context": "After an M53 pattern: a bear CBB, then within 3 bars a bull bar closing above the high of the bar before the CBB. CR = combined range of the CBB and the reversal bar.",
+   "entry": "In bars +2 to +24, when price is within 0.25x R20 of a CR extreme, take a good signal bar back toward the middle; stop entry 1 tick beyond it. Max 2 trades per pattern.",
+   "stop": "1 tick beyond the CR extreme",
+   "exit": "CR midpoint; variant 2R",
+   "avoid": "Conflicts with B71 (buy breakout above a failed sell climax); test both",
+   "quote": "Stop: 1 tick beyond the CR extreme (X10). Target: CR midpoint",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B61 Fade the late climax bar at its close (Ours, gated)",
+   "timeframe": "5-min",
+   "context": "A late CBB in trend context: >= 14 of the last 20 closes on the trend side of the EMA.",
+   "entry": "Enter against the CBB at its close, with no signal bar",
+   "stop": "CBB close +/- its body height (beyond the measuring-gap target)",
+   "exit": "CBB open; variant 1R; time exit after 12 bars",
+   "avoid": "Do not use unless M51 >= 55% on design years",
+   "quote": "Only if M51 ≥ 55% on design years (Ours).",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "X50 Exhaustion-gap exit (Ours, variant)",
+   "timeframe": "5-min",
+   "context": "For with-trend positions entered on or just after a CBB (B12, B20, B41, B8).",
+   "entry": "",
+   "stop": "1 tick back through the CBB's breakout point for the first 6 bars; after that, the rule's normal stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "exit at a stop 1 tick back through the CBB's breakout point while it holds",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "X42b take profit at late CBB close (Ours)",
+   "timeframe": "5-min",
+   "context": "While in a trade, a late CBB forms in the trade's favour.",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profit at the close of a late CBB in the trade's favour",
+   "avoid": "Waits for M51",
+   "quote": "Take profit at the close of a late CBB in the trade's favour",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "F50 Weak-trend block (Ours, filter variant)",
+   "timeframe": "5-min",
+   "context": "CLS (M52) = share of the last 10 trend bars that broke the prior bar's low and then saw price rise >= 0.5x R20 above that low within 3 bars. Mirror for bull trends.",
+   "entry": "When CLS >= 0.5, block with-trend stop entries (B8, B12, B20 re-entries, B41); allow B13/B40 fades",
+   "stop": "",
+   "exit": "Cap with-trend targets at 1R",
+   "avoid": "",
+   "quote": "When M52's CLS ≥ 0.5 (Ours), block new with-trend stop entries",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "F51 Repeated bad follow-through = TR day (Ours, filter variant)",
+   "timeframe": "5-min",
+   "context": "Over the last 12 bars, count bars that make a new 20-bar extreme as a good trend bar and are followed by a doji or by a bar closing back past their midpoint.",
+   "entry": "If the count is >= 3, block breakout entries in that direction for the rest of the day; allow B13/B60 fades",
+   "stop": "",
+   "exit": "Cap swing targets at 1R",
+   "avoid": "",
+   "quote": "If ≥ 3 (Brooks: three in a row, 4:58), treat",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "M30b TR-open classifier variant (Ours)",
+   "timeframe": "5-min, bars 1-12",
+   "context": "Classify the open as trading range when all hold: >= 7 colour changes in bars 1-12, no two consecutive bars >= 1.5x R20, and Range(1..12) <= 0.5x the 20-day median daily range.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Variant M30b (Brooks 3:15–3:42): alternation score = colour",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Source limits: charts unseen, Forex, no test results",
+   "timeframe": "",
+   "context": "Notes come from the transcript only; the chart was Forex with the pair and bar size unknown. M50-M53 are planned measurements with no results reported.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the charts were not seen",
+   "id": "courses-brooks-trading-course-videos-climactic-reversals-42a-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/climactic-reversals-42a.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

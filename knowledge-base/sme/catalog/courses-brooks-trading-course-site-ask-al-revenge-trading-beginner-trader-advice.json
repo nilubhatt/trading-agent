@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+ "hash": "d84f1b5416dc00af",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:28:49+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete setup details; the bar 61 chart example lacks context (instrument, timeframe, why the short was mediocre). No test results; QB4 is untested and whether a loss-count cut adds edge is unknown.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Edge is small; impaired state erases it",
+   "timeframe": "any",
+   "context": "Applies to every trader, not just beginners",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when not at your best (headache, worry, distraction)",
+   "quote": "Since \"your edge is always going to be small\", anything that hurts your state (headache, worry, distraction) can erase it.",
+   "id": "courses-brooks-trading-course-site-ask-al-revenge-trading-beginner-trader-advice-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't trade when not at your best",
+   "timeframe": "any",
+   "context": "Sitting out is acceptable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading while impaired; missing two hours or two days is fine",
+   "quote": "When not at your best, don't trade; missing two hours or two days is fine.",
+   "id": "courses-brooks-trading-course-site-ask-al-revenge-trading-beginner-trader-advice-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Revenge trade after losses",
+   "timeframe": "intraday",
+   "context": "After three losses in a session",
+   "entry": "Only take a trade you normally take and manage well",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking a mediocre trade (e.g. short below a bar) hoping for a huge trend day to recover all losses",
+   "quote": "after three losses, taking a mediocre short below bar 61 hoping for a huge bear trend day to recover everything is the worst thing to do; take it only if it is a trade you normally take and manage well.",
+   "id": "courses-brooks-trading-course-site-ask-al-revenge-trading-beginner-trader-advice-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Don't trade in the rearview mirror",
+   "timeframe": "any",
+   "context": "Prior losses should not influence current decisions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Dwelling on earlier losses; pushing beyond what you do consistently",
+   "quote": "Dwelling on earlier losses is \"trading in the rearview mirror\".",
+   "id": "courses-brooks-trading-course-site-ask-al-revenge-trading-beginner-trader-advice-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No loosening after losses (bot equivalent, interpretation)",
+   "timeframe": "any",
+   "context": "Source's own interpretation, not Brooks; a code-review check rather than strategy rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Loosening setup quality, size or target after losses",
+   "quote": "no loosening of setup quality, size or target after losses. That is a code-review check rather than a strategy rule.",
+   "id": "courses-brooks-trading-course-site-ask-al-revenge-trading-beginner-trader-advice-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB4 guardrail after 3 losers (untested)",
+   "timeframe": "intraday",
+   "context": "Untested candidate; should be compared against no guardrail; daily loss cut should be tested, not assumed to add edge",
+   "entry": "After 3 losing trades in a day, only core tested setups at normal size",
+   "stop": "",
+   "exit": "",
+   "avoid": "New setup types or size increases for rest of day",
+   "quote": "after 3 losing trades in a day, allow only setups from the core tested list at normal size, no new setup types and no size increase for the rest of the day (compare against no guardrail).",
+   "id": "courses-brooks-trading-course-site-ask-al-revenge-trading-beginner-trader-advice-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/revenge-trading-beginner-trader-advice.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

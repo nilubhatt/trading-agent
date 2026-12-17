@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+ "hash": "2812bb661c91b116",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:41:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete entry triggers, stop distances, scale-in sizes, or exit targets given. The 90% profitable claim has no data (Al's own 'probably'). How to identify the 10% high-probability bars is not described; bars 25-27 referenced without chart. References B40, B85b, F55 P1/P2 are undefined in this source. Brooks' content is paraphrased, not verbatim.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Limit-order entries need wide stop, scaling in, high probability",
+   "timeframe": "5-minute (source discusses intraday bars)",
+   "context": "Buying/selling with limit orders",
+   "entry": "Limit orders, scaling in",
+   "stop": "Wide stop, so risk is large",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "With limit orders he usually uses a wide stop and scales in, so risk is large;\n  that is justified only by high probability, which scaling in creates.",
+   "id": "courses-brooks-trading-course-site-ask-al-structuring-limit-stop-order-trades-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "~90% of bars tradable either way; ~10% only one direction",
+   "timeframe": "intraday bars",
+   "context": "Example day: 3 of 81 bars (~4%) gave very high (>60%) confidence",
+   "entry": "On ~10% of bars (e.g. his bars 25-27) only buying worked",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On about 90% of bars you can buy or sell at any instant and make money if structured well; about 10%\n  of bars (e.g. his bars 25–27) only buying works.",
+   "id": "courses-brooks-trading-course-site-ask-al-structuring-limit-stop-order-trades-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Rule of thumb: 10% of bars have >=60% directional probability",
+   "timeframe": "next few bars",
+   "context": "Other 90% of bars: bull or bear probability 40-60%, so either side can be structured",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rule of thumb: about 10% of bars have ≥ 60% probability of direction over the next few bars; on the\n  other 90% he is never sure it is above 60%, sometimes only 40%.",
+   "id": "courses-brooks-trading-course-site-ask-al-structuring-limit-stop-order-trades-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Claimed 90% win rate for managed trades is untested",
+   "timeframe": "intraday",
+   "context": "Claim relies on wide stops plus scale-ins; notes treat it as untested and likely cost-sensitive",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not rely on the 90% figure without testing; only pre-budgeted scale-in allowed",
+   "quote": "treat his 90% as untested and likely cost-sensitive",
+   "id": "courses-brooks-trading-course-site-ask-al-structuring-limit-stop-order-trades-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Only pre-budgeted scale-ins allowed",
+   "timeframe": "5-minute",
+   "context": "Interpretation for ETF code (B40, B85b)",
+   "entry": "Scale-in only within a pre-set budget",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unbudgeted scale-ins",
+   "quote": "our pre-budgeted scale-in\n  (B40, B85b) is the only form we allow",
+   "id": "courses-brooks-trading-course-site-ask-al-structuring-limit-stop-order-trades-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Testable prior: ~10% of bars should be >=60% predictable",
+   "timeframe": "5-minute",
+   "context": "Notes propose measuring share of bars with >=60% 1-bar or few-bar predictability (e.g. P1 bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 10% / 90% split is a measurable prior",
+   "id": "courses-brooks-trading-course-site-ask-al-structuring-limit-stop-order-trades-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/structuring-limit-stop-order-trades.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+ "hash": "8b6d0df471f96876",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:42:34+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No entry setups given; 'Always In' not defined here; chart referenced not shown; Emini point targets not translated to ETFs except KB's 0.20% interpretation; QB20 and Always-In exit are untested; short-side pullback definition not stated; scaling method details not confirmed.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Swing trade definition: target >= 2x risk plus two legs",
+   "timeframe": "intraday (5-min bars implied, ~10 bars)",
+   "context": "Distinguishes swing from scalp; profit objective at least 2x initial or actual risk AND expectation of at least two legs, perhaps 10 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Target at least 2R; expect at least two legs",
+   "avoid": "Calling a quick 2R exit a swing; 2x actual risk can come in seconds",
+   "quote": "Minimum: a trade whose profit objective is at least two times the risk (initial or actual). That alone isn't enough, since 2x actual risk can come in seconds; a swing also expects at least two legs, perhaps 10 bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Example: 2x tight risk is still a scalp",
+   "timeframe": "",
+   "context": "Buy 1 tick above bar, stop 1 tick below, actual risk 3 ticks",
+   "entry": "1 tick above a bar",
+   "stop": "1 tick below the bar",
+   "exit": "Exiting at 6 ticks (2x) is still a scalp",
+   "avoid": "",
+   "quote": "Example: buy one tick above a bar, stop one tick below, actual risk 3 ticks; exiting at 6 ticks is still a scalp.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Emini swing minimum target",
+   "timeframe": "intraday",
+   "context": "Emini futures (not in ETF list); usual minimum 4 points, at least two legs, accept at least one pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target 4 Emini points, or hold until market turns Always In the other way",
+   "avoid": "",
+   "quote": "For the Emini: usual minimum target 4 points, at least two legs, accepting at least one pullback. Alternatively hold until the market turns Always In the other way.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing traders allow one pullback, not two",
+   "timeframe": "intraday",
+   "context": "Swing management vs scalping; scalpers want no pullback or a very brief one",
+   "entry": "",
+   "stop": "",
+   "exit": "Tolerate first pullback; exit on the second",
+   "avoid": "Scalpers should not hold through pullbacks",
+   "quote": "\"Swing traders will allow one pullback, but not two\"; scalpers want no pullback or a very brief one.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Scaling in acceptable if stop accepted",
+   "timeframe": "",
+   "context": "Scale-in traders usually comfortable reading price action; income averaging is a form of scaling in",
+   "entry": "Scale into pullbacks",
+   "stop": "Must accept the stop and accept it being hit sometimes",
+   "exit": "",
+   "avoid": "Specific 2-point-above-stop last add was not confirmed by Brooks",
+   "quote": "any method is fine if you accept the stop and don't mind it being hit sometimes. He did not confirm the specific 2-point method.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QB20 candidate: second-pullback swing exit (untested, KB interpretation)",
+   "timeframe": "5-min bars",
+   "context": "Exit rule for swing variants; interpretation, not Brooks; untested",
+   "entry": "Any swing entry (not specified)",
+   "stop": "After second pullback, stop 1 tick below that pullback bar's low (longs)",
+   "exit": "Pullback = bar with low below prior bar's low after a new high since entry; on 2nd pullback exit on stop; minimum target 2R / 0.20% of price",
+   "avoid": "",
+   "quote": "on the second such pullback, exit on a stop 1 tick below that pullback bar's low; minimum target remains 2R / 0.20% of price.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: hold until Always In reverses (untested)",
+   "timeframe": "intraday",
+   "context": "Same as X81/X41 family per KB notes; untested",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit when market turns Always In the opposite direction",
+   "avoid": "",
+   "quote": "Hold until Always In reverses: same as X81 / X41 family. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-trading-definition-and-discussio-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-trading-definition-and-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

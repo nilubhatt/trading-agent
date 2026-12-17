@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+ "hash": "6f488335cd2254e6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:28:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All rules are marked untested candidates; no test results reported. Notes are paraphrased; from ~11:00 condensed, with caption gaps around 05:39, 07:35, 09:12-09:16, 10:10-10:15, 10:55-10:58, 11:06-11:08. 'Strong breakout', 'big trend bar', 'credible' top are not quantified. Exact stop for breakout-close entry and scale-in add rules are vague. Mostly framed for shorts (AIS); long mirror implied. MA type (MA vs EMA) and period not specified. R20 not defined in source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trade only the Always In direction",
+   "timeframe": "5-min",
+   "context": "Always In direction judged by comparing strength of recent legs",
+   "entry": "Any with-trend entry: at market, on closes, below/above bars, any flag",
+   "stop": "Same stop whatever the entry",
+   "exit": "",
+   "avoid": "Counter-trend trades",
+   "quote": "Once the direction is known, trade only that way, \"for any reason\": at the market, on closes, below or above bars, or on any flag. The stop is the same whatever the entry",
+   "id": "courses-brooks-trading-course-lessons-13b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial and trailing stop to major swings",
+   "timeframe": "5-min",
+   "context": "In an Always In position",
+   "entry": "",
+   "stop": "Initial beyond most recent breakout or leg; after each strong breakout to new extreme, trail to most recent major higher low / lower high",
+   "exit": "Stopped out",
+   "avoid": "Trailing to minor swings",
+   "quote": "the initial stop goes beyond the most recent breakout or leg. After each strong breakout to a new extreme, trail it to the most recent *major* higher low or lower high.",
+   "id": "courses-brooks-trading-course-lessons-13b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Definition of major swing",
+   "timeframe": "5-min",
+   "context": "Stop placement",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A swing becomes major when a strong breakout to a new extreme follows it",
+   "id": "courses-brooks-trading-course-lessons-13b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "3-bar climax trail in AIS",
+   "timeframe": "5-min",
+   "context": "Always In Short; candidate rule, untested",
+   "entry": "",
+   "stop": "After 3 consecutive bear bars closing on their lows, trail stop to above that run's high",
+   "exit": "",
+   "avoid": "",
+   "quote": "In AIS, after 3 consecutive bear bars closing on their lows, trail it to above that run's high.",
+   "id": "courses-brooks-trading-course-lessons-13b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop levels are magnets",
+   "timeframe": "5-min",
+   "context": "Pullbacks in trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stop levels are magnets. Pullbacks get pulled toward them, and the side in control defends them. Failed tests of the stop make a higher or lower low and the trend resumes",
+   "id": "courses-brooks-trading-course-lessons-13b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold, don't scalp; re-entry",
+   "timeframe": "5-min",
+   "context": "In an Always In trade",
+   "entry": "If exited, re-enter on next strong with-trend signal bar",
+   "stop": "",
+   "exit": "Stop or credible opposite setup",
+   "avoid": "Exiting and re-entering repeatedly (scalping)",
+   "quote": "Most traders do better staying in until the stop or a credible opposite setup than exiting and re-entering. If you did exit, re-enter on the next strong with-trend signal bar",
+   "id": "courses-brooks-trading-course-lessons-13b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit only on credible top/bottom",
+   "timeframe": "5-min",
+   "context": "Holding trend position",
+   "entry": "",
+   "stop": "",
+   "exit": "Late triangle/final flag, wedge or double bottom with second-entry signal bars, or wedge at measured-move target",
+   "avoid": "Exiting on minor tops/bottoms; H&S bottom after only 6-7 bars down is low-probability buy",
+   "quote": "Exit on a credible top or bottom, not on minor ones. Examples are a late triangle or final flag, a wedge or double bottom with second-entry signal bars, or a wedge at the measured-move target.",
+   "id": "courses-brooks-trading-course-lessons-13b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip H&S buys after short selloffs",
+   "timeframe": "5-min",
+   "context": "Selloff of 7 bars or fewer; candidate, untested",
+   "entry": "Prefer double-bottom higher low",
+   "stop": "",
+   "exit": "",
+   "avoid": "Head and shoulders reversal buys after selloffs <=7 bars",
+   "quote": "Skip head and shoulders reversal buys after selloffs of 7 bars or fewer. Prefer the double-bottom higher low.",
+   "id": "courses-brooks-trading-course-lessons-13b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Moving-average clues",
+   "timeframe": "5-min",
+   "context": "Trend with MA/EMA",
+   "entry": "Rallies to MA or ~50% are sell zones (in bear trend)",
+   "stop": "",
+   "exit": "Shrink targets after MA gap bar",
+   "avoid": "Expect trading range once a bar is fully on other side of EMA",
+   "quote": "a gap bar means little trend is left. A bar fully on the other side of the MA means a trading range is coming. Rallies to the MA or about 50% are sell zones",
+   "id": "courses-brooks-trading-course-lessons-13b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell AIS breakout bar close",
+   "timeframe": "5-min",
+   "context": "Always In Short breakout bar closing in its bottom 20%; candidate, untested",
+   "entry": "Sell close of breakout bar in small size, or wait for first pullback; plan one pullback add",
+   "stop": "Beyond breakout (stop same as Always In stop; exact level not specified here)",
+   "exit": "Test target 0.5 x R20 lower before breakout high",
+   "avoid": "Sizing so total risk incl. adds exceeds one normal unit",
+   "quote": "Sell the close of an AIS breakout bar closing in its bottom 20%, sized so that it plus one pullback add risks one normal unit. Test P(0.5 x R20 lower before the breakout high) >= 60%.",
+   "id": "courses-brooks-trading-course-lessons-13b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "~60% for at least a little lower after breakout",
+   "timeframe": "5-min",
+   "context": "After bear breakout close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks gives at least about 60% for \"at least a little lower\"",
+   "id": "courses-brooks-trading-course-lessons-13b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Set AIS on biggest bear bar of 20",
+   "timeframe": "5-min",
+   "context": "Candidate rule, untested",
+   "entry": "AIS when biggest bear bar of 20 closes below 10-20 bar low and has bear follow-through bar",
+   "stop": "",
+   "exit": "Expect at least a second leg down",
+   "avoid": "",
+   "quote": "Set AIS when the biggest bear bar of 20 closes below the 10-20 bar low and has a bear follow-through bar. Expect at least a second leg down.",
+   "id": "courses-brooks-trading-course-lessons-13b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Reversals need consecutive big trend bars",
+   "timeframe": "5-min",
+   "context": "Possible flip of Always In direction",
+   "entry": "Fade failed reversal: sell its close and the failed breakout (in bear)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Flipping on a single reversal bar followed by an opposite bar",
+   "quote": "A reversal needs consecutive big trend bars. A strong reversal bar with poor follow-through usually fails, and bears sell its close and the failed breakout. Even near 50/50, the old direction keeps a slight edge",
+   "id": "courses-brooks-trading-course-lessons-13b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rally without 2 big bull bars stays AIS",
+   "timeframe": "5-min",
+   "context": "Rally under major lower high; candidate, untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Flipping to AIL on a disappointing pullback",
+   "quote": "A rally under the major lower high without 2 consecutive big bull bars stays AIS. A disappointing pullback does not flip AIL.",
+   "id": "courses-brooks-trading-course-lessons-13b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measured-move profit target",
+   "timeframe": "5-min",
+   "context": "Short position; candidate, untested",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits at breakout-height measured move, especially at wedge bottom",
+   "avoid": "",
+   "quote": "Take short profits at the breakout-height measured move, especially at a wedge bottom.",
+   "id": "courses-brooks-trading-course-lessons-13b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Short bounce after wedge bottom is insufficient correction",
+   "timeframe": "5-min",
+   "context": "After wedge bottom",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a 5-6 bar bounce after a wedge bottom is too short a correction",
+   "id": "courses-brooks-trading-course-lessons-13b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/13B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

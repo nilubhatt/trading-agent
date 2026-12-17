@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+ "hash": "2cc81b50c8e26dac",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:43:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown, so bar numbers (B16-B20) lack context; no market context, instrument, or timeframe stated. Ticks are futures-style units, no ETF conversion. Which risk to use in expectancy formula unanswered. Position sizing itself not actually addressed despite title. Trailing-stop interpretation is the notes' own, not Brooks. All candidate rules untested. Audio possibly excerpted.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Open profit is your money; manage from current price",
+   "timeframe": "intraday",
+   "context": "Holding a large open profit",
+   "entry": "",
+   "stop": "",
+   "exit": "Decide based on current price and current price action, not entry price",
+   "avoid": "Treating open profit as 'the market's money'",
+   "quote": "once it is in your account \"every tick is yours\". \"All that matters is the current price and the current price action\", not where you entered.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-position-sizing-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Actual risk vs initial risk",
+   "timeframe": "5-minute (chart bars, unspecified)",
+   "context": "After subsequent bars close, a tighter stop level becomes evident",
+   "entry": "",
+   "stop": "Initial stop above signal bar high (bar 17); after bar 19 closed, only 1 tick above bar 18 high needed",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial risk is above the 17 high, but actual risk is smaller: after bar 19 closed, traders saw they only needed to risk 1 tick above the 18 high.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-position-sizing-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Profit target at 2x actual risk",
+   "timeframe": "intraday bars (chart not shown)",
+   "context": "Countertrend short; actual risk agreed on by traders",
+   "entry": "Short at B16 close (stop ~8 ticks higher) or below B17 (actual risk 5 ticks)",
+   "stop": "~8 ticks above for B16 close entry; 5 ticks actual risk for B17 entry",
+   "exit": "Take some or all off at 2x risk: 16 ticks for 8-tick risk; ~10 ticks for 5-tick risk",
+   "avoid": "",
+   "quote": "Sold the B16 close with a stop ~8 ticks higher: at 16 ticks profit (2x), take some or all off. Sold below B17 with actual risk 5 ticks: take some profit around 10 ticks.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-position-sizing-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Actual risk more important than initial risk",
+   "timeframe": "intraday",
+   "context": "Setting targets from risk",
+   "entry": "",
+   "stop": "",
+   "exit": "Base targets on actual risk",
+   "avoid": "",
+   "quote": "Setting targets from risk is sound math, and \"Actual risk is more important than initial risk\" because traders agree on it.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-position-sizing-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tighten stop after confirming bars",
+   "timeframe": "intraday bars",
+   "context": "Short in progress, after bars B19-B20",
+   "entry": "",
+   "stop": "Tighten stop (trail beyond latest confirmed bar extreme, per notes' interpretation)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Tightening the stop after B19-B20 makes sense.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-position-sizing-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candidate rules untested",
+   "timeframe": "",
+   "context": "Knowledge base notes (interpretation, not Brooks)",
+   "entry": "",
+   "stop": "Tighten to beyond latest confirmed bar (X40/X70)",
+   "exit": "Targets at 2x actual risk (X80a/b)",
+   "avoid": "",
+   "quote": "Targets at 2 x actual risk: same as X80a/b. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-management-position-sizing-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-management-position-sizing.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

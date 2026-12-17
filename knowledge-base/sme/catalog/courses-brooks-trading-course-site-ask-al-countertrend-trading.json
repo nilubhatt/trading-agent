@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+ "hash": "da6d53cf675f0a15",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:22:44+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Single Emini example with bar numbers only; no chart, no test results. 'Surprise bar' defined only in rules.md (not included). Measured-move basis not specified. QA19 untested; R20, B40 and other referenced rule IDs not defined here. Exact fade entry location and position sizing unspecified.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Surprise bull bars warn against selling a bull trend",
+   "timeframe": "intraday (Emini 5-min chart in source)",
+   "context": "Bull trend; trader repeatedly shorting near highs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Be cautious selling after 1-3 surprise bull bars; after bars 34-35 better to look to buy",
+   "quote": "after one, two or three of them, especially bar 34, be cautious about selling",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull bars closing on highs show buying pressure",
+   "timeframe": "intraday",
+   "context": "Earlier bull bars (8, 9, 12, 14, 17, 19) closed on their highs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Earlier bull bars closing on their highs (8, 9, 12, 14, 17, 19) showed strong buying pressure.",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fading a strong trend with scale-in (if fading anyway)",
+   "timeframe": "intraday",
+   "context": "Long bull trend following a bear trend; fading kept losing at each prior high",
+   "entry": "Small size short; sell more below a later bear bar",
+   "stop": "Wide; minimum at least a measured move up, slightly above the MM top",
+   "exit": "At midpoint of the two entries, or first entry at a profit",
+   "avoid": "Fading was losing repeatedly in this context; source vague on alternatives",
+   "quote": "If fading anyway: small size, wide stops; the minimum stop at least a measured move up",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade very small, wide stops, scale in",
+   "timeframe": "intraday",
+   "context": "Countertrend or scale-in trading",
+   "entry": "When adding to a long, add above a bull bar at least a couple of scalp sizes below first entry (Emini scalp = 1 point)",
+   "stop": "Wide",
+   "exit": "",
+   "avoid": "",
+   "quote": "Takeaway: trade \"smaller than what you think small is\", wide stops, scale in",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scale-in bears covering drove the breakout",
+   "timeframe": "intraday",
+   "context": "Breakeven limit orders did not fill as price broke out; bulls who bought bar-24 close with wide stops and added at bar 31 did fine",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakeven limit orders that did not fill as price broke out; scale-in bears covering drove the move.",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA19 surprise-bar count filter (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "Count surprise bars in one direction since the day's opposite extreme",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Once >= 2 (variants >= 1, >= 3), block fades against that direction for rest of day unless a surprise bar forms the other way",
+   "quote": "Once ≥ 2 (B \"one, two, or three\"; variant ≥ 1, ≥ 3), block fades against that direction",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in spacing >= 2 scalp sizes (ETF interpretation)",
+   "timeframe": "5-minute",
+   "context": "Interpretation: matches B40 variant spacing 1.0 x R20 if 1R ≈ 0.5 x R20",
+   "entry": "Add at spacing >= 1.0 x R20 from first entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Scale-in spacing ≥ 2 scalp sizes: same as B40 variant spacing 1.0 × R20.",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Measured-move fade stops far wider than default",
+   "timeframe": "5-minute",
+   "context": "Interpretation for ETF code",
+   "entry": "",
+   "stop": "At least a measured move away",
+   "exit": "",
+   "avoid": "Only feasible as a pre-budgeted scale-in",
+   "quote": "A fade's stop at least a measured move away implies far wider stops than our signal-bar default; only",
+   "id": "courses-brooks-trading-course-site-ask-al-countertrend-trading-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/countertrend-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

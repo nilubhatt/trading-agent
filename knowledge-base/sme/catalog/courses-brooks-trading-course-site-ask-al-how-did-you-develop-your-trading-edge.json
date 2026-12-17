@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md",
+ "hash": "80c1943dd4909b2d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:24:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete entry triggers, stop levels, targets or bar counts for the counter-trend channel sell; 'swings big enough' undefined. Charts not described. Source's own note: late-day reduction is a human limit, last-hour question is empirical for a bot; candidate rule (cf. B91/B97) untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Stop placement is the most important thing",
+   "timeframe": "any",
+   "context": "Any trade, with or against trend",
+   "entry": "Only if the trade makes sense on risk/reward and management",
+   "stop": "Correct stop placement is the priority",
+   "exit": "",
+   "avoid": "Trades where the math does not work or the stop is wrong",
+   "quote": "most of all, stop placement, which he calls the most important thing in trading",
+   "id": "courses-brooks-trading-course-site-ask-al-how-did-you-develop-your-trading-edge-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Counter-trend sell in broad stair-stepping bull channel",
+   "timeframe": "intraday (unspecified)",
+   "context": "Bull channel with swings big enough, stair-steps with pullbacks beyond breakout points",
+   "entry": "Sell (short) in the bull channel; exact trigger not given",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Swings too small to make risk/reward work",
+   "quote": "selling in a bull channel when swings are big enough and it stair-steps with pullbacks beyond breakout points",
+   "id": "courses-brooks-trading-course-site-ask-al-how-did-you-develop-your-trading-edge-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sell-the-close bulls exit pattern",
+   "timeframe": "late session",
+   "context": "Bulls who bought into the close",
+   "entry": "",
+   "stop": "",
+   "exit": "Usually exit below a bear bar, sometimes below a bull bar; then everyone is flat",
+   "avoid": "",
+   "quote": "Usually exit below a bear bar, sometimes even below a bull bar; then everyone is flat.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-did-you-develop-your-trading-edge-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Be very selective in the last hour",
+   "timeframe": "last hour of session",
+   "context": "Late day; human fatigue reduces edge vs computers",
+   "entry": "Only trade when confident of a good edge",
+   "stop": "",
+   "exit": "",
+   "avoid": "Marginal trades late in the day",
+   "quote": "in the last hour he is very selective. Computers don't tire, so any edge he has over them late in the day is smaller and may not exist",
+   "id": "courses-brooks-trading-course-site-ask-al-how-did-you-develop-your-trading-edge-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade only with confident edge",
+   "timeframe": "any",
+   "context": "",
+   "entry": "Only when confident of a good edge",
+   "stop": "",
+   "exit": "",
+   "avoid": "Low-confidence setups",
+   "quote": "I only want to trade when I'm confident that I have a good edge",
+   "id": "courses-brooks-trading-course-site-ask-al-how-did-you-develop-your-trading-edge-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-did-you-develop-your-trading-edge.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

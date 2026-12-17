@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md",
+ "hash": "8e68707fde9b63f1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:45:33+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No percentages or test results given; chart not shown. Criteria for recognizing range days from bar 1, what counts as 'immediate follow-through', scalp target size, stop placement, and what defines a 'swing phase' are unspecified. Candidate rules (F51, F55, X75) are untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trading range breakouts usually fail",
+   "timeframe": "intraday (5-min chart implied)",
+   "context": "Trading range day with strong bars both ways that each look like a new trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating strong-looking breakout bars inside a range day as new trends",
+   "quote": "He too entered early on each breakout but automatically scalped part because breakouts usually fail",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-breakout-failures-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Switch to scalping once odds favour range action",
+   "timeframe": "intraday",
+   "context": "Odds favour trading range price action (could be known from bar 1 or only later, e.g. bar 27)",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp most or all of the position; swing only a small part or none",
+   "avoid": "Looking for swings until a swing phase appears",
+   "quote": "Once the odds favour range action (whether at bar 1 or bar 27), stop looking for swings or swing only a small part; scalp most or all; resume swinging only when a swing phase appears.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-breakout-failures-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Never buy high, never sell low in ranges; enter early",
+   "timeframe": "intraday",
+   "context": "Trading range day, breakout attempts",
+   "entry": "Enter early enough in the breakout to scalp part; do not buy near range top or sell near range bottom",
+   "stop": "",
+   "exit": "Exit quickly if the breakout bar gets no immediate follow-through",
+   "avoid": "Buying high / selling low",
+   "quote": "\"I never buy high, and I never sell low\"; enter early enough to scalp part; if the breakout bar gets no immediate follow-through, exit quickly.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-breakout-failures-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Hope traps traders; reversals come fast on range days",
+   "timeframe": "intraday",
+   "context": "Range days with failed breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit fast rather than hoping",
+   "avoid": "Holding failed breakouts in hope",
+   "quote": "Hope traps traders, which is why reversals on such days come fast.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-breakout-failures-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight range identified after bars 14-28 in example",
+   "timeframe": "intraday",
+   "context": "Example day: expected range from bar 1; tight range called after bars 14-28",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He expected range price action from bar 1 and called a tight range after bars 14-28.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-range-breakout-failures-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-range-breakout-failures.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

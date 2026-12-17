@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+ "hash": "e6a4bbbaa6ff8381",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:03:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Brooks gives no test results; HM9 and HM10 are untested interpretations by the KB author. 'Good bull signal bar' undefined. Example is Forex, not ETFs. HM10 blocked pending conflict-7 decision. Variant trigger 1.5 is the author's own option.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trade 50-75% smaller than your 'I don't care' size",
+   "timeframe": "any",
+   "context": "Beginners extrapolate small gains and trade too big",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Exiting early out of fear of what the stop would cost means size is too big",
+   "quote": "Find your **\"I don't care\" size** and trade **50-75% smaller**; increase slowly; back off if you\n  went too fast.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-position-size-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size set by distance to protective stop",
+   "timeframe": "any",
+   "context": "Entry price irrelevant; only stop location matters. Matches system rule shares = floor($100/(entry-stop))",
+   "entry": "",
+   "stop": "Protective stop defines risk",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Size is set by the distance to the protective stop**, in ticks/pips; the entry price is irrelevant,\n  only where the stop is.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-position-size-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks worked sizing example (Forex)",
+   "timeframe": "intraday",
+   "context": "Normal $100k risking 20 pips; breakout with 40-pip stop -> half size $50k; after +40 pips no pullback, stop 80 pips away -> cut to 25% ($25k)",
+   "entry": "Half size when stop is twice normal distance",
+   "stop": "Unmoved below breakout bottom",
+   "exit": "Take partial profits when risk-to-stop doubles",
+   "avoid": "",
+   "quote": "risking 80 when you normally risk 20, take profits to cut to **25%** of normal\n  size (sell half of the $50,000, keep **$25,000**).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-position-size-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM9 Constant open-risk scale-out (untested)",
+   "timeframe": "5m",
+   "context": "Exit set for swing entries (bench, B20, B41); ~$100 initial risk; stop never moves",
+   "entry": "Any swing entry per bench/B20/B41",
+   "stop": "Initial stop, never moved",
+   "exit": "At each bar close, if (close-stop)xshares >= 2x$100 (variant 1.5), sell at next open enough to bring open risk to <= $100 (ladder ~+1R, +3R, +7R); rest by opposite signal or 15:55; compare with X55",
+   "avoid": "Untested; paper test first",
+   "quote": "If open risk ≥ 2 x $100 (B: in his example\n  the stop distance doubled from 40 to 80 pips on the same size and he cut the size in half; trigger\n  multiple 2.0 B, variant 1.5 O), sell at the\n  next bar's open enough shares to bring open risk back to ≤ $100.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-position-size-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM10 Re-add on new with-trend signal with moved common stop (untested)",
+   "timeframe": "5m",
+   "context": "Holding a long reduced by HM9, after pullback >= 3 bars a good bull signal bar appears; mirror for shorts",
+   "entry": "Buy stop 1 tick above signal bar; size add so total risk from new stop <= $100 (units above new stop count 0)",
+   "stop": "Whole position stop moved to 1 tick below signal bar",
+   "exit": "",
+   "avoid": "Skip if new stop below original stop; conflicts with rules.md conflict 7, needs decision before testing",
+   "quote": "move the stop of the whole position to 1 tick below that\n  signal bar; size the add so total risk from the new stop is ≤ $100",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-position-size-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Priorities: do the right thing first",
+   "timeframe": "any",
+   "context": "Successful traders focus on process; money follows; don't worry about big profits",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Priorities of successful traders: first doing the right thing all day, second making money (which\n  follows), third big profits, which they don't worry about.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-position-size-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

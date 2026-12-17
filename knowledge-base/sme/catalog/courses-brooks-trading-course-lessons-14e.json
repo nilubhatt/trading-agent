@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+ "hash": "1620ef580832c19d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:30:42+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; no test results reported. Stops/targets for the tight-channel flag, 20 gap bar and MAG setups not specified. Late pullback timing given for Emini (11:00-11:30) and 3-5 hours in, not ETF-specific. Chart references approximate; examples are Emini/forex, not the listed ETFs.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Tight channel = higher-timeframe breakout; trade with trend only",
+   "timeframe": "5-minute (15-min view)",
+   "context": "Unclear whether market is still in breakout or tight channel, or whether channel is tight or broad",
+   "entry": "With-trend only",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades when in doubt",
+   "quote": "When it's unclear whether the market is still in the breakout or already in a tight channel, or whether a channel is tight or broad, assume the stronger case and trade only with the trend",
+   "id": "courses-brooks-trading-course-lessons-14e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed reversal in tight channel becomes with-trend flag",
+   "timeframe": "5-minute",
+   "context": "Tight channel; major lower highs (bear) keep forming",
+   "entry": "Stop order beyond the prior bar once the reversal attempt fails",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Reacting to minor lower highs while major ones keep forming",
+   "quote": "In a tight channel, expect every reversal attempt to fail and become a with-trend flag. Enter on a stop beyond the prior bar once the reversal fails.",
+   "id": "courses-brooks-trading-course-lessons-14e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Broad channel traded as sloped range (BLSHS)",
+   "timeframe": "5-minute",
+   "context": "Broad channel",
+   "entry": "Buy low, sell high, short; with-trend easier",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A broad channel is a sloped trading range traded BLSHS. Counter-trend trades are optional there and with-trend is easier.",
+   "id": "courses-brooks-trading-course-lessons-14e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Small pullback trend definition",
+   "timeframe": "5-minute",
+   "context": "Pullbacks 1-4 bars, smaller than half an average bar or under 2-3x smallest scalp; no consecutive big counter-trend bars; usually at least one real gap plus body gaps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pullbacks last 1-4 bars and are less than half an average bar, or under 2-3 times the smallest scalp",
+   "id": "courses-brooks-trading-course-lessons-14e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Gaps prove SP trend despite weak-looking bars",
+   "timeframe": "5-minute",
+   "context": "Trend shows dojis, tails, bear bars, looks like a range leg, but has a gap",
+   "entry": "Assume SP trend (higher-timeframe breakout), often reaches measured move",
+   "stop": "",
+   "exit": "Measured move often reached",
+   "avoid": "Reading it as a trading-range leg",
+   "quote": "Once a gap appears, even an unimpressive one, assume an SP trend, which is a higher-timeframe breakout and often reaches a measured move",
+   "id": "courses-brooks-trading-course-lessons-14e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't fade until pullback body overlaps breakout point",
+   "timeframe": "5-minute",
+   "context": "Trend with open gaps / body gaps (no stairs)",
+   "entry": "After a pullback body overlaps a prior breakout-point bar, only counter-trend scalps at new extremes",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Counter-trend limit/scale-in entries while gaps or body gaps remain open",
+   "quote": "Don't fade until a pullback overlaps a breakout point, and not while body gaps remain",
+   "id": "courses-brooks-trading-course-lessons-14e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-day larger pullback in SP trend (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "SP bull day after bar 36 (3-5 hours in); first pullback at least 1.5x the leg's largest earlier pullback",
+   "entry": "Buy stop above first bull signal bar after the pullback",
+   "stop": "Below the pullback low",
+   "exit": "Day's high or the close",
+   "avoid": "Untested candidate rule",
+   "quote": "In an SP bull day after bar 36, take the first pullback that is at least 1.5 times the leg's largest earlier pullback. Buy a stop above the first bull signal bar, with the stop below the pullback low and a target at the day's high or the close.",
+   "id": "courses-brooks-trading-course-lessons-14e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late pullback size examples",
+   "timeframe": "intraday",
+   "context": "Late pullback usually 1.5-2x earlier ones, usually fails, trend resumes to new extremes into close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Examples: 14 then 31 ticks; USDCAD 13/17/22 pips in a 115-pip rally; EURUSD 17/19/14 pips in a 140-pip fall",
+   "id": "courses-brooks-trading-course-lessons-14e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "20 gap bar buy",
+   "timeframe": "5-minute",
+   "context": "20+ bars with lows above the MA in bull trend",
+   "entry": "Buy first MA touch (limit at EMA+1 tick) or first bear close below the MA",
+   "stop": "Not specified",
+   "exit": "Trend high",
+   "avoid": "After 20+ bar endless pullback / buy climax where market is neutral (these buys failed)",
+   "quote": "after 20+ bars above the MA, bulls buy the first MA touch and the first bear close below it (20 gap bar buy)",
+   "id": "courses-brooks-trading-course-lessons-14e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Moving average gap bar (MAG) buy",
+   "timeframe": "5-minute",
+   "context": "Bull trend; in a 2-3 hour trend, the rally after gap bars is usually the final rally before major reversal attempt",
+   "entry": "Buy stop above first moving average gap bar",
+   "stop": "Not specified",
+   "exit": "Test of the high",
+   "avoid": "Weak after 20-bar or longer endless pullback",
+   "quote": "bulls buy a stop above the first moving average gap bar",
+   "id": "courses-brooks-trading-course-lessons-14e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late biggest bull bar exhaustion",
+   "timeframe": "5-minute",
+   "context": "Surprise biggest bull bar 30-50 bars into trend",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits (candidate: exit half), expect a range",
+   "avoid": "",
+   "quote": "a surprise biggest bull bar 30-50 bars in raises exhaustion risk: take profits and expect a range",
+   "id": "courses-brooks-trading-course-lessons-14e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Buy climax vs SP trend",
+   "timeframe": "5-minute",
+   "context": "Strong-bar parabolic wedge is a climax, not SP trend; after 20+ bar endless pullback market is neutral",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "MA buys (close-below-MA, MAG, 20 gap bar) after climax and endless pullback",
+   "quote": "After a 20+ bar endless pullback the market was neutral, and the close-below-MA, MAG and 20-gap-bar buys all failed",
+   "id": "courses-brooks-trading-course-lessons-14e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Raise stop after new strong breakout",
+   "timeframe": "5-minute",
+   "context": "New strong breakout with 3-5 bars follow-through",
+   "entry": "",
+   "stop": "Raise the stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "X70 (\"new strong breakout, raise the stop\") matches bl-14E-039, which adds a follow-through condition (3-5 bars).",
+   "id": "courses-brooks-trading-course-lessons-14e-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Far stop means smaller position",
+   "timeframe": "any",
+   "context": "Wider stop gives higher probability",
+   "entry": "",
+   "stop": "Wide",
+   "exit": "",
+   "avoid": "",
+   "quote": "our risk budget sets the size, so a far stop means a smaller position.",
+   "id": "courses-brooks-trading-course-lessons-14e-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big breakout measured-move odds",
+   "timeframe": "any",
+   "context": "From 14B",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Quick profits in tight channel",
+   "quote": "a big breakout has about 60% odds of a measured move (bl-14B-016)",
+   "id": "courses-brooks-trading-course-lessons-14e-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

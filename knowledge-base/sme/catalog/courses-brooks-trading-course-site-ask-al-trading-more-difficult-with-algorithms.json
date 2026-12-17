@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+ "hash": "4de52f8f3f795652",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:45:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Q&A; no stops, exact entry triggers, bar definitions of 'big bull bar', 'near the top', 'strong trend' or 'tight midday' given. Range sell guidance ambiguous ('sell bars or the close'). Filter codes F80, F11, B41, F55, F81 referenced but not defined here. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Profit goal benchmark: 10% per year",
+   "timeframe": "yearly",
+   "context": "Own account performance target",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "10% a year, every year, in your own account is fund-manager quality.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Daily points captured vs day's range",
+   "timeframe": "daily",
+   "context": "Benchmark points captured per day against the day's range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "minimum goal\n  half the range (5); equal to the range (10) is good; twice the range (20) happens occasionally.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Set a per-trade goal and take it",
+   "timeframe": "intraday",
+   "context": "Aim for consistency over maximizing each trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at the preset profit goal; accept often leaving money on the table",
+   "avoid": "",
+   "quote": "sets a goal per trade and takes it; often exits with less than\n  was possible.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sell high, not low hoping for a trend",
+   "timeframe": "intraday",
+   "context": "Avoid trades that cause inconsistency",
+   "entry": "Sell near highs rather than low",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling low hoping a trend develops",
+   "quote": "do not sell low hoping for a trend, sell high",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Do not buy big bull bars near the top",
+   "timeframe": "5-minute",
+   "context": "Near top of range or move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying big bull bars near the top",
+   "quote": "do not buy big bull bars near the top",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading range: sell bull bars/closes or reversal down",
+   "timeframe": "5-minute",
+   "context": "Trading range market (near top implied)",
+   "entry": "Sell bull bars or the close, or look for a reversal down",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in a trading range sell bars or the close, or look for a\n  reversal down",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Buy closes only in strong trend",
+   "timeframe": "5-minute",
+   "context": "Only after a strong trend has developed",
+   "entry": "Buy bar closes",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying closes before a strong trend exists",
+   "quote": "buy closes only once a strong trend develops.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sit out quiet tight midday",
+   "timeframe": "5-minute",
+   "context": "Quiet tight midday trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading during quiet tight midday; accept long stretches of doing nothing",
+   "quote": "Removing bad trades means long stretches of doing nothing, e.g. a quiet tight midday.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Algorithms make trading harder but trades remain",
+   "timeframe": "",
+   "context": "Computer-dominated markets",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "even with computers dominating there will always be\n  reasonable trades and a living to be made.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Report metric: points captured / day's range",
+   "timeframe": "daily",
+   "context": "Interpretation by notes author for 5-minute ETF code",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Points captured / day's range\" is a useful report metric next to R-multiples (benchmark ≥ 0.5).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-more-difficult-with-algorithms-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-more-difficult-with-algorithms.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

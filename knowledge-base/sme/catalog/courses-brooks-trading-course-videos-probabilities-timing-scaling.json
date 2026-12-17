@@ -1,0 +1,378 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+ "hash": "c4dda20ec45aae5a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:10:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The charts were not seen; only the transcript was read, so slide-referenced bars are lost. Examples are the Emini and weekly EURUSD, not these ETFs. Most numeric thresholds (R20 multiples, bar counts, windows) are the note-writers' own choices, not Brooks'. Brooks' 60% figure is a convention, not measured. The source reports no test results; M80-M82, B90-B92, X80, X81, F80 and F81 are untested proposals.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "60/40 rule: most setups work 40-60% of the time",
+   "timeframe": "any",
+   "context": "Applies outside strong breakouts. Brooks says the 60% figure is a convention and is usually closer to 50/50.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Does not apply during fast breakouts.",
+   "quote": "Nothing works all of the time, everything works some of the time",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "5% strong breakout / 95% two-sided",
+   "timeframe": "intraday",
+   "context": "5% of the time there is a clear strong breakout; then he only wants to trade with it. 95% of the time there is a profitable way to both buy and sell. 37AB says 10%/90%.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "5% of the time the market's in a strong breakout up or down and the direction is",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Unclear probability: target 2x actual risk",
+   "timeframe": "any",
+   "context": "If a trade probably works (~60%), aim for at least 1x risk. If unsure (40-50%), aim for 2x risk. At 40% win rate with a 2x target the trader's equation is still positive.",
+   "entry": "",
+   "stop": "",
+   "exit": "Profit limit at 2x actual risk when unsure; 1x when confident.",
+   "avoid": "",
+   "quote": "Whenever the probability is not clear, which is most of the time, go for a profit that's two times",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Base targets on actual risk, not initial risk",
+   "timeframe": "any",
+   "context": "Actual risk = ticks needed to not have been stopped out once the market moves your way. The source's notes (Ours) keep position sizing on the initial stop (~$100).",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = entry + k x actual risk; actual risk is recomputed at each bar close (Ours: entry - lowest low since entry + 1 tick).",
+   "avoid": "",
+   "quote": "and I always base profit targets on my actual risk",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum scalp 10 cents in ETFs",
+   "timeframe": "intraday",
+   "context": "Even if actual risk is 1 tick, do not scalp for 2 ticks. Minimum is 1 point in the Emini and 10 cents in stocks/ETFs. The notes (Ours) also floor targets at the cost floor.",
+   "entry": "",
+   "stop": "",
+   "exit": "Target at least $0.10 beyond entry.",
+   "avoid": "",
+   "quote": "than 10 cents in stocks or ETFs",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit-taking clusters at 1x and 2x actual risk",
+   "timeframe": "5-min",
+   "context": "Brooks claims computers take profits based on actual risk. The notes list this as untested measurement M80.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "You'll find a lot of profit taking at one and two times actual risk… computers are taking profits",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry reversal, target 1x actual risk (B90)",
+   "timeframe": "5-min",
+   "context": "After a new 20-bar low (Ours). First bull signal S1 is low probability: target 2R, stop wider (lower of S1 low and new low - 0.5xR20). If S1 fails, a second good bull signal bar S2 within 10 bars, with low >= new low - 0.25xR20, raises probability to ~60%.",
+   "entry": "Buy stop 1 tick above S2.",
+   "stop": "1 tick below the lowest low since the new low.",
+   "exit": "1x actual risk, floor $0.10. Variants: measured move of S2 height; 2R.",
+   "avoid": "",
+   "quote": "Second-entry reversal, target 1× actual risk.",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take at least half off at 2x actual risk",
+   "timeframe": "any",
+   "context": "The other side always has a valid case. Swing the rest only if the setup can produce a big swing. In a bear trend, longs are scalps only: take at least half, probably all, at 2x actual risk.",
+   "entry": "",
+   "stop": "",
+   "exit": "Half off at 2x actual risk, remainder trailed.",
+   "avoid": "Swinging the whole position.",
+   "quote": "Whenever you have a reward two times your actual risk you should always take off at least half,",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks swing scale-out (Emini)",
+   "timeframe": "intraday",
+   "context": "Half off at 2 points, 25% more at 4 points, all out at 10 points, since everyone takes profits around 10-11 points. The notes' (Ours) ETF conversion: 1x/2x/5x R20.",
+   "entry": "",
+   "stop": "",
+   "exit": "Half at 2 pts, 25% at 4 pts, all out at 10 pts.",
+   "avoid": "",
+   "quote": "I'll take half off at let's say two points… 25% more at four",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners enter with stops or market orders only",
+   "timeframe": "any",
+   "context": "Beginners should trade 1 unit, aim for 2x risk, be very selective, and use the I-don't-care size.",
+   "entry": "Stop or market orders, not limits.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit entries; trading two of anything.",
+   "quote": "Beginners \"should only enter either with stops or market orders… should not be entering with limit",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop trading stop entries in overlapping/reversing markets",
+   "timeframe": "5-min",
+   "context": "Applies when the chart shows overlapping bars, prominent tails and many reversals.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade stop entries until the market's character changes, even if that means the rest of the day.",
+   "quote": "When the chart shows \"lots of overlapping bars, prominent tails, lots of reversals\", \"stop orders are",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tight trading range: edge scalp, limit-order market (B92/F81)",
+   "timeframe": "5-min",
+   "context": "TTR, defined over the last 12 bars (Ours): span <= 3xR20, >= 8 bars overlapping the prior bar by >= 50%, >= 6 bars with body < 40%. Stop entries are blocked until a bar closes >= 0.5xR20 beyond the span.",
+   "entry": "Small bull bar (range <= 0.75xR20, close in top half, low in bottom 25% of the TTR): buy stop 1 tick above it, rarely. Mirror at the top. Experienced traders buy limit below the prior bar's low and sell limit above its high.",
+   "stop": "1 tick below the TTR low.",
+   "exit": "1R, at least $0.10.",
+   "avoid": "Other stop entries inside the TTR. Scaling in for beginners.",
+   "quote": "This is not a stop-order market, it's a limit-order market",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "High-2 / low-2 exit (X81)",
+   "timeframe": "5-min",
+   "context": "Short position: after two pushes down there are two reversals up; assume you are wrong. Mirror for longs on a low 2.",
+   "entry": "Optional: reverse into a long (variant X81b, 1R scalp).",
+   "stop": "",
+   "exit": "Exit the short 1 tick above the high of the bar where the high 2 triggers.",
+   "avoid": "",
+   "quote": "if ever I take a position, a short, and a high 2 triggers, I exit my short",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Low 2 short in a bear trend",
+   "timeframe": "5-min",
+   "context": "Bear trend, trader flat. Low 2s are reliable because most bulls exit when a low 2 triggers.",
+   "entry": "Short when the low 2 triggers.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If I were flat and a low 2 triggers in a bear, I very often go short",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Favour trades with the channel direction",
+   "timeframe": "5-min",
+   "context": "Channel up: concentrate on buys. Falling channel with a falling EMA and most bars below it: concentrate on sells.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A channel up is still two-sided, but \"try hard to take the buys and not worry so much about the",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Premise check: exit when the trend thesis fails",
+   "timeframe": "5-min",
+   "context": "Short taken on a strong-bear-channel thesis, followed by repeated reversals up.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit the short when there is too much two-sided trading.",
+   "avoid": "",
+   "quote": "reversal up: \"we're getting way too much two-sided trading to be holding shorts\"",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid the middle third of the prior leg in trading ranges (F80)",
+   "timeframe": "5-min",
+   "context": "Trading range. Prior leg = last completed k=2 swing. The market spends most of its time in the middle, so you mostly wait.",
+   "entry": "Look to buy below the middle third; look to sell above it.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buys above the lower third and sells below the upper third, unless able to scale in.",
+   "quote": "I look at the prior leg and I try not to take trades in… the",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in is not for beginners",
+   "timeframe": "any",
+   "context": "Brooks scales in daily but says it takes much practice. His tight-range example risks 4-5 Emini points; the position is scratched at average price if both units fill during a big bear bar. The notes (Ours) say scaling in conflicts with the $100 risk guardrails.",
+   "entry": "",
+   "stop": "",
+   "exit": "Scratch: exit at average entry if both units fill during a bar >= 2xR20 against the trade (X31c, Ours).",
+   "avoid": "Adding to losing positions.",
+   "quote": "\"traders starting out cannot scale in\"",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit buy under a bad sell signal bar in a weak bear channel (B91)",
+   "timeframe": "5-min",
+   "context": "Weak bear channel with overlap: close below the 20 EMA, and >= 2 of the last 3 breaks below a swing low reversed (closed back above or lower tail >= 40%) (Ours). Right after a new 20-bar low, an inside bar with a bull body forms.",
+   "entry": "Buy limit at that bar's low, valid 3 bars (Ours).",
+   "stop": "Low minus the largest recent overshoot below a prior low, minus 1 tick; variant: 1 tick below the signal bar.",
+   "exit": "20 EMA or 2R, whichever comes first.",
+   "avoid": "Shorting below a bull inside bar. Skip in P1/P2 strong trends (F55).",
+   "quote": "A bull inside bar at the low \"is a terrible signal bar for a short… I would never short below the",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "First pullback to the EMA in a strong bull trend",
+   "timeframe": "5-min",
+   "context": "Reasonably strong bull trend. Which moving average is used does not matter.",
+   "entry": "Calm, two-sided pullback: limit buy at the EMA. Sharp reversal: wait a few bars (Ours: 3) for a signal bar.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit buys into sharp reversals (Ours: a bear bar >= 1.5xR20).",
+   "quote": "EMA: in a reasonably strong bull trend \"the first pullback to the moving average, there are always",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day-type cues from the first bars",
+   "timeframe": "5-min",
+   "context": "TR day: small first bar with tails; prior 5 days TR; first 3-4 bars dojis with 2-3 reversals; first 10-15 bars a TTR. Bull trend day: big gap up above resistance plus 2 bull trend bars closing on highs. Bear trend day: 3 TR days, then first 4 bars big bear bars closing on lows. Untested (M81).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a small first bar with prominent tails → TR",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "A failed long makes the short better; surprises get a second push",
+   "timeframe": "any",
+   "context": "After a long triggers and reverses, bulls are trapped. Do not buy a weak bull bar after two big bear bars.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a small-bodied bull bar with a top tail after big bear bars or 5 consecutive bear bars.",
+   "quote": "After a long triggers and fails, the short is better: \"once that long triggers I know there are bulls",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Volume is deceptive",
+   "timeframe": "1-min",
+   "context": "Brooks uses volume only for outliers, e.g. a 1-min SPY bar over 1M shares vs 200-300k, and for divergence across micro-wedge pushes.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Volume: \"deceptive and misleading\" in the Emini;",
+   "id": "courses-brooks-trading-course-videos-probabilities-timing-scaling-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/probabilities-timing-scaling.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+ "hash": "a251484f5b89dafd",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:46:26+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "QA17 is untested; no test results reported. 'Bear P3', 'R20', F14, X87, B42 are referenced but not defined in this source. Original commentary was on an unspecified market (likely Emini), not these ETFs. No exit/stop details for the MA-break buy or lower-high target ladder; 'strong break' undefined.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "QA17: sell close of big bull bar below EMA in bear channel (untested)",
+   "timeframe": "5-minute",
+   "context": "Bear channel: bear P3 or >=14 of last 20 closes below the EMA",
+   "entry": "Bull trend bar with range >=1.5x R20 closing below the EMA; sell at its close. Mirror (buy big bear bar above EMA) in bull channels",
+   "stop": "1 tick above the signal bar's high",
+   "exit": "Target 1R; variant 2R",
+   "avoid": "Untested candidate; paper-test first",
+   "quote": "a bull trend bar with range ≥ 1.5 × R20 (O) closing below the EMA\n  → sell at its close. Stop 1 tick above its high (O). Target 1R (B \"at least for a scalp\"); variant 2R.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bears sell big bull bars below MA in bear channel",
+   "timeframe": "5-minute",
+   "context": "Bear channel, price below MA",
+   "entry": "Sell close of big bull trend bar below MA",
+   "stop": "",
+   "exit": "At least a scalp",
+   "avoid": "",
+   "quote": "In a bear channel, bears sell every close of a big bull trend bar below the MA, at least for a scalp.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Do not buy just under an EMA that has rejected for hours; buy strong break above",
+   "timeframe": "5-minute",
+   "context": "Bulls failing at the MA for ~3 hours",
+   "entry": "Buy only on a strong break above the MA",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying just below the MA after long stretches of failure there",
+   "quote": "After\n  3 hours of bulls failing at the MA he was hesitant to buy just under it; buy on a strong break above.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak sell-off in range = one bear leg, don't sell",
+   "timeframe": "5-minute",
+   "context": "Weak sell-off likely forming a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling a weak sell-off that is likely just one leg of a trading range needing a bull leg too",
+   "quote": "Would not sell: weak sell-off, likely one bear leg of a trading range which needs a bull leg too.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Target ladder: prior lower highs in bear channel",
+   "timeframe": "5-minute",
+   "context": "Reversal up from bear channel (mirror: prior higher lows in bull channel)",
+   "entry": "",
+   "stop": "",
+   "exit": "Each prior lower high in turn as successive targets",
+   "avoid": "",
+   "quote": "Targets in a bear channel: each prior lower high in turn.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed bear breakout plus repeated bull failures -> expected break above MA ~10 bars",
+   "timeframe": "5-minute",
+   "context": "Bear breakout failed; bulls failed 4-5 times (each 1-3 bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "Expected move above MA lasting about 10 bars",
+   "avoid": "",
+   "quote": "the bear breakout failed and bulls had failed\n  4–5 times (each failure lasting 1–3 bars), so he expected a break above the MA lasting about 10 bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double-bottom bear breakout plus failed breakout = wedge (three pushes)",
+   "timeframe": "5-minute",
+   "context": "Bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Small reversals without follow-through (bars 20, 29, 31, 38 example)",
+   "quote": "Double-bottom bear breakout plus failed breakout = three pushes (wedge).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap above prior bar = subtle sign of bulls taking over",
+   "timeframe": "5-minute",
+   "context": "Bear channel losing control",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A gap\n  (bar-39 low above the bar-37 high) would be a subtle sign bulls are taking over.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Frequent view changes = no direction; wait",
+   "timeframe": "intraday",
+   "context": "Trader changing mind repeatedly",
+   "entry": "Trade only reliable setups",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when the market lacks direction",
+   "quote": "Changing his mind (even several times a minute) means the\nmarket \"lacks direction\"; trade only reliable setups, otherwise wait.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Most breakouts fail",
+   "timeframe": "5-minute",
+   "context": "Trading range / market reversing every 2-3 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming any single breakout attempt will succeed",
+   "quote": "The market often reverses every 2–3\nbars; one breakout attempt will eventually succeed but any one probably fails.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-commentary-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-commentary.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

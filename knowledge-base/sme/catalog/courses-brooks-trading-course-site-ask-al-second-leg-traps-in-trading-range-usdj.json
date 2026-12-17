@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md",
+ "hash": "9adce384d2f2a115",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:30:17+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Example is USDJPY forex, not the ETFs; chart not shown. No exact entry, stop, target or probability given. 'Range top' and 'prior high' are not defined precisely. The fade setup is the knowledge base's interpretation, not Brooks'. Rule QB6 and filter F1 are defined in another file, not this one. Untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Bulls can only achieve a range unless price clears prior high",
+   "timeframe": "5-minute",
+   "context": "Late bear trend that has become a broad bear channel or trading range (two pushes down, double bottom, triangle-like)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a bull breakout below the prior high as a trend reversal",
+   "quote": "Unless price gets above the prior high, bulls can achieve only a range.",
+   "id": "courses-brooks-trading-course-site-ask-al-second-leg-traps-in-trading-range-usdj-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second leg trap in a trading range (fade failed second leg)",
+   "timeframe": "5-minute (with 60-minute moving average reference)",
+   "context": "Broad bear channel/range; one leg up, pullback, then a strong-looking second leg that fails below the range top",
+   "entry": "Not specified by Brooks; our interpretation: fade the second leg that stays below range top, especially at the 60-minute EMA with weak follow-through",
+   "stop": "Not specified (implicitly above range top / prior high)",
+   "exit": "Not specified",
+   "avoid": "Buying the second leg before price clears the range top",
+   "quote": "One leg up, pullback, then a strong-looking second leg that failed below the range top: a \"second leg trap\"; suspect a trap until price clears the range top.",
+   "id": "courses-brooks-trading-course-site-ask-al-second-leg-traps-in-trading-range-usdj-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't buy close of weak bar at 60-minute MA",
+   "timeframe": "5-minute",
+   "context": "Bull leg reaching the 60-minute moving average inside a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the close of a bar at the 60-minute MA with poor follow-through and a lower low",
+   "quote": "Warning: the bar at the 60-minute moving average had poor follow-through and a lower low; he would not have bought its close.",
+   "id": "courses-brooks-trading-course-site-ask-al-second-leg-traps-in-trading-range-usdj-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trapped bulls' breakeven exits push price down",
+   "timeframe": "5-minute",
+   "context": "After a failed second leg, trapped bulls place limit exits near breakeven, some scaling in ~10 pips lower",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bulls who did then placed limit exits near breakeven (some adding about 10 pips lower to improve their average); clustered exits pushed price down.",
+   "id": "courses-brooks-trading-course-site-ask-al-second-leg-traps-in-trading-range-usdj-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No probability given; candidate rule untested",
+   "timeframe": "",
+   "context": "Source says the trap was higher probability than assumed but gives no number; candidate rule (QB6 + 60-minute EMA filter) is untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same as QB6 (from advice-on-2nd-leg-traps.md), with F1 (60-minute EMA) as a confluence filter. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-second-leg-traps-in-trading-range-usdj-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/second-leg-traps-in-trading-range-usdjpy.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

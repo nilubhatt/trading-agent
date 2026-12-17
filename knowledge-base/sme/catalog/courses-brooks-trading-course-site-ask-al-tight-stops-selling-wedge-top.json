@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+ "hash": "522b66ff12b41bea",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:42:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of a futures (ticks/points) example; no profit target or exit for the scalp is given. The 70%/<50% figures are Brooks's estimates, not test results. QA15 is untested; R20, B1, B4, B53, X20 and conflict #1 are referenced but not defined here. Tick-to-ETF translation (0.25 x R20) is the notes' own interpretation.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Wedge top / low 4 second-entry short (bar 68 example)",
+   "timeframe": "5-minute",
+   "context": "Wedge top (two legs, three pushes up), a kind of low 4; second-entry short after a breakout above a final flag (entry zone bars 64-67)",
+   "entry": "Sell 1 tick below a small (3-tick) signal bar",
+   "stop": "Not 1 tick above; Brooks uses 3-4 ticks, sometimes 2-3 points above the signal bar",
+   "exit": "Scalp (target not specified)",
+   "avoid": "Avoid a 1-tick stop on a tiny signal bar (about 70% stop-out chance)",
+   "quote": "a wedge top (two legs, three pushes up), a kind of low 4 short; also\n  a second-entry short after a breakout above a final flag (entry zone 64–67).",
+   "id": "courses-brooks-trading-course-site-ask-al-tight-stops-selling-wedge-top-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Very small risk usually means low probability",
+   "timeframe": "5-minute",
+   "context": "Tiny signal bar giving 5 ticks total risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop just 1 tick beyond a small signal bar",
+   "quote": "Very small risk usually means low probability: the market often triggers\n  the short, runs 1 tick through the stop (\"stops out the dummies\"), then falls.",
+   "id": "courses-brooks-trading-course-site-ask-al-tight-stops-selling-wedge-top-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop-out estimates by stop distance",
+   "timeframe": "5-minute",
+   "context": "Brooks's estimate, not a tested result",
+   "entry": "",
+   "stop": "1-tick stop: ~70% stopped; 4-6 ticks: less than 50-50",
+   "exit": "",
+   "avoid": "",
+   "quote": "With a 1-tick stop\n  he estimates about a 70% chance of being stopped out; with 4–6 ticks, less than 50–50.",
+   "id": "courses-brooks-trading-course-site-ask-al-tight-stops-selling-wedge-top-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Probability of move above signal bar after trigger",
+   "timeframe": "5-minute",
+   "context": "After the short triggers",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At least 50–50 that a trigger is followed by a move above 68, then maybe 50–50 it comes back down.",
+   "id": "courses-brooks-trading-course-site-ask-al-tight-stops-selling-wedge-top-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA15 wider stop for small signal bars (untested)",
+   "timeframe": "5-minute",
+   "context": "Signal bar range < 0.75 x R20; apply to B1, B4, B53",
+   "entry": "Same as base setup",
+   "stop": "0.25 x R20 beyond signal bar instead of 1 cent; size on the wider risk",
+   "exit": "",
+   "avoid": "",
+   "quote": "For signal bars with range < 0.75 × R20 (O), place the stop\n  beyond the signal bar by 0.25 × R20 (O, for B \"four to six ticks\") instead of 1 cent; size on the wider\n  risk.",
+   "id": "courses-brooks-trading-course-site-ask-al-tight-stops-selling-wedge-top-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fixed-dollar sizing absorbs wider stop",
+   "timeframe": "any",
+   "context": "Fixed risk per trade",
+   "entry": "",
+   "stop": "Wider buffer reduces share count, not dollar risk",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fixed-dollar sizing makes a wider buffer cost shares, not dollars.",
+   "id": "courses-brooks-trading-course-site-ask-al-tight-stops-selling-wedge-top-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tight-stops-selling-wedge-top.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+ "hash": "cba63bf7d26f633f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:22:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of an Emini Q&A; point-based targets (1/2/4 pts) not translated to ETFs. No precise definitions of tight vs broad channel beyond the Q5 test, 'strong breakout', 'magnet', or profit targets for most setups. Claimed percentages (90/10%, 40-60%) are Al's estimates, not test results. QA6/QA7 are untested; references F55, P1/P2, B9, B90, B14, X60, X65, R20 are defined elsewhere.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Setup frequency on Emini 5-min day session",
+   "timeframe": "5-minute",
+   "context": "Emini day session = 81 five-minute bars",
+   "entry": "",
+   "stop": "",
+   "exit": "~40 setups/day for 1-pt scalps, ~20 for 2-pt, 2-5 for 4-pt trades",
+   "avoid": "",
+   "quote": "Emini day session = 81 five-minute bars. He sees about 40 reasonable setups a day for 1-point scalps,",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing definition",
+   "timeframe": "5-minute",
+   "context": "Swing = at least 4 points, at least 2 legs, at least 10 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A swing = at least 4 points, at\n  least 2 legs, at least 10 bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trader's Equation",
+   "timeframe": "any",
+   "context": "A system needs entry, stop, target and probability; trade only if probability x reward > (1 - probability) x risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging risk-reward without probability",
+   "quote": "Risk-reward is meaningless unless you also think about probability.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most bars are 40-60% coin flips; ~10% are strong breakouts",
+   "timeframe": "5-minute",
+   "context": "~90% of bars: probability of profitable buy or sell 40-60%; ~10% of bars are strong breakouts",
+   "entry": "On strong breakouts trade only with the breakout",
+   "stop": "Accept a bigger stop",
+   "exit": "Often a relatively small profit",
+   "avoid": "Trading against strong breakouts",
+   "quote": "About 10% of bars are\n  strong breakouts: trade only with them, accept a bigger stop, often take a relatively small profit.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Direction by market phase",
+   "timeframe": "5-minute",
+   "context": "Tight bull channel: only buy (tight bear: only sell). Broad bull: sell new highs, buy pullbacks. Broad bear: buy new lows, sell rallies to ~50% of prior down leg. Trading range: buy low, sell high, scalp",
+   "entry": "Per phase as listed",
+   "stop": "",
+   "exit": "Scalp in trading ranges",
+   "avoid": "Counter-trend trades in tight channels",
+   "quote": "Tight bull channel: only buy (tight bear: only sell). Broad bull channel: sell new highs, buy\n  pullbacks. Broad bear channel: buy new lows, sell rallies to about 50% of the prior down leg.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Measured-move breakout targets",
+   "timeframe": "5-minute",
+   "context": "After fast breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "Targets: leg 1 = leg 2, breakout height, prior range height, gaps (broadly defined)",
+   "avoid": "",
+   "quote": "Breakout targets by measured moves: leg 1 =\n  leg 2, breakout height, prior range height, gaps (broadly defined).",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight-channel test: would the fade have lost?",
+   "timeframe": "5-minute",
+   "context": "Bull leg; check if a bear selling a prior high 3-4 bars earlier would have lost; if yes the channel is tight",
+   "entry": "Buy only (with-trend only) when tight",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling in a possibly tight channel",
+   "quote": "Test: would a bear who sold a prior high\n  from 3 or 4 bars earlier have lost? If yes, the channel is tight; only buy.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Very tight 5-min channel = 15-min breakout",
+   "timeframe": "5-minute",
+   "context": "Very tight 5-minute channel",
+   "entry": "Trade it like a breakout, with trend",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A very tight 5-minute channel is a 15-minute breakout, so trade it like a breakout.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop width trade-off",
+   "timeframe": "any",
+   "context": "Tight stop: better risk/reward, lower probability; wide stop: reverse; both can work",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Tight stop: better risk/reward, lower probability; wide stop: the reverse; both can work.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second entry after strong leg reverses",
+   "timeframe": "5-minute",
+   "context": "Strong leg reverses; in ranges market often breaks support/resistance before reversing",
+   "entry": "Wait for second entry, e.g. micro double top/bottom",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking the first reversal entry after a strong leg",
+   "quote": "After a strong leg reverses, wait for a\n  second entry (e.g. micro double top/bottom).",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Scale-in at uncertain channel/range turn",
+   "timeframe": "5-minute",
+   "context": "Unsure where a broad channel or range turns",
+   "entry": "Small first entry, scale in",
+   "stop": "Wide, often beyond a measured-move projection",
+   "exit": "",
+   "avoid": "Not for beginners",
+   "quote": "When unsure where a broad channel or range turns: small\n  first entry, wide stop (often beyond a measured-move projection), scale in. Not for beginners.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Max 2% account risk per trade",
+   "timeframe": "any",
+   "context": "Includes scale-ins",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "If it cannot fit, skip or go smaller",
+   "quote": "No more than 2% of the account on any trade, scale-ins included; if it cannot fit, skip or go smaller.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High-confidence larger-size second/third entry",
+   "timeframe": "5-minute",
+   "context": "Market reversed down 2-3 times at very important combined resistance, strong selling pressure, strong sell signal bar, magnet below",
+   "entry": "Bigger size on second/third entry after earlier strong signals failed; no scale-in",
+   "stop": "Just above the signal bar",
+   "exit": "Magnet below (target not specified further)",
+   "avoid": "Using bigger size without high confidence",
+   "quote": "Then no scale-in; stop just\n  above the signal bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA6 tight-channel test (untested)",
+   "timeframe": "5-minute",
+   "context": "In bull leg, simulate shorts 1 tick below swing highs of last 3-4 bars, stop above them",
+   "entry": "If every such short stopped within 3 bars, mark tight: buys only",
+   "stop": "",
+   "exit": "",
+   "avoid": "Untested; compare with P2 definition",
+   "quote": "if\n  every such short would have been stopped (price went above its high) within 3 bars (O), mark the\n  channel tight → allow buys only (F55 P2 gate).",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA7 sizing variant (untested)",
+   "timeframe": "5-minute",
+   "context": "Second/third entries at same level (B9 score >= 2, or second+ reversal within 0.5 x R20 of same high/low)",
+   "entry": "Risk $100 on second/third entries; $50 on first entries",
+   "stop": "Signal bar",
+   "exit": "",
+   "avoid": "Untested",
+   "quote": "Risk $100 only on second/third entries at the same level (B9 score\n  ≥ 2, or the second+ reversal within 0.5 × R20 (O) of the same high/low); risk $50 on first entries.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-interview-part-1-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-interview-part-1.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

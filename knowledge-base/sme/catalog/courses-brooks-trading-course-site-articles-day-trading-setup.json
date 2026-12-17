@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+ "hash": "e1f9e7185ae247e6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete entry, stop, or exit rules are given; the always-in stop entries are only shown in unseen chart images. No test results are reported. F1 and A12 are referenced but not defined here. Whether to use the provisional or the completed 60-minute EMA value is left as variants.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Time matters as much as price: early bull bars in a bear flag",
+   "timeframe": "5-minute",
+   "context": "Bear trend with a few bars drifting up (bear flag)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating the first 5-10 bars of a bull move out of a bear flag as a reversal; bull trend confirmed only by a strong upside breakout",
+   "quote": "the first **5–10** bars\n  of that bull move are often weak and more likely still part of the bear flag; early on, bear\n  resumption is more likely than reversal. The bull trend is confirmed only by a strong upside breakout.",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Plot 20-bar EMA and 60-minute 20-bar EMA on 5-minute chart",
+   "timeframe": "5-minute",
+   "context": "Market often treats both EMAs as support and resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "15-minute EMA adds little; avoid cluttered charts",
+   "quote": "on the 5-minute chart he also plots the **20-bar EMA of the\n  60-minute chart**, because the market often treats both as support and resistance.",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid very small time frames",
+   "timeframe": "5-minute",
+   "context": "Too little time to think on small time frames",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any chart with more than 20 bars per hour",
+   "quote": "Start with the 5-minute\n  chart and avoid any chart with more than **20 bars per hour**.",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60-minute EMA computation on 5-minute bars",
+   "timeframe": "5-minute",
+   "context": "EMA factor 2/(L+1), L=20; seeded with 240-bar average; updates only on hourly boundaries (x:30 Pacific = 10:30, 11:30 ET... from the open) with a provisional value in between",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the **60-minute** EMA is seeded with a 240-bar average and updated only on hourly boundaries",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trade frequency on day-session 5-minute chart",
+   "timeframe": "5-minute",
+   "context": "Day session preferred; overnight is long tight ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He sees about **50** trades a day on the day-session\n  5-minute chart.",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily-chart SMAs as support/resistance",
+   "timeframe": "daily",
+   "context": "50-, 100-, 150-, 200-bar SMAs often act as support/resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rarely used for decisions",
+   "quote": "they often act as\n  support and resistance but he rarely uses them for decisions.",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Markets are fractal",
+   "timeframe": "any",
+   "context": "Trade all time frames the same way",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Markets are fractal: without labels you cannot tell a 5-minute from a monthly chart, so trade all time\n  frames the same way.",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Profitable long and short nearly always exist",
+   "timeframe": "5-minute",
+   "context": "Many reasonable stop entries from always-in view; not every bar is an entry",
+   "entry": "Stop entries in always-in direction (details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading outside your comfort zone",
+   "quote": "There is usually a profitable long and a profitable short at nearly every moment (institutions trade\n  all day).",
+   "id": "courses-brooks-trading-course-site-articles-day-trading-setup-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+ "hash": "b991e8697bf20241",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:07:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts not seen; market and bar size unnamed; many definitions depended on slides. Brooks gives no stops for most ideas; stops, thresholds (24 bars, 40% retrace, 2.0×R20 SBO, range ≥8 bars) are the note-writers' own. 60/40 and 75% figures are Brooks's claims, untested on ETFs (M60–M63 pending). Leg 1 endpoint ambiguous.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Measured move definition",
+   "timeframe": "intraday (bar size not stated in video)",
+   "context": "Market cycle alternates trends and trading ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"The measured move is the market going as far as it did when it was doing something before.\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Leg 1 = leg 2 target after strong breakout pullback",
+   "timeframe": "intraday",
+   "context": "Fairly strong breakout, then pullback; traders expect a second leg about the size of the first",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits around pullback low + leg 1 size",
+   "avoid": "Leg 1 end point is ambiguous; may only be a leg in a range if still below prior high with range price action",
+   "quote": "\"whenever there's a breakout and it's fairly strong, traders will look for a second leg\n  up\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Leg 1 = leg 2 is a minimum goal",
+   "timeframe": "intraday",
+   "context": "After a deep pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "Market may continue much further than target",
+   "avoid": "",
+   "quote": "\"the leg one, leg two measured move target is the minimum goal after a deep pullback\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Second leg falling short",
+   "timeframe": "intraday",
+   "context": "Second leg did not reach target; bulls exited lower and final bulls gave up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in one example the second leg \"did not quite reach\" the target",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Spike and channel / bad follow-through means range leg",
+   "timeframe": "intraday",
+   "context": "Spike, pullback, channel (often wedge); channel is weaker and expected to evolve into a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Repeated bull bar then bad follow-through: treat rally as leg in a trading range, not start of big trend",
+   "quote": "\"bull bar, bad follow-through; bull bar, bad\n  follow-through\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull channel breaks down 75% (Brooks claim)",
+   "timeframe": "intraday",
+   "context": "Bull channel treated as bear flag; untested claim (M62 measurement)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "you expect [it] to [have a bear] breakout 75% of the time and an\n  evolution into a trading range",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout measured move odds 60/40",
+   "timeframe": "intraday",
+   "context": "Strong breakout early in a trend; height = open of first bar to close of last breakout bar (1-4 bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60% chance if there's going to be one it'll be up; 40% chance it'll break below the bottom of\n  the bull leg",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the close of a strong two-bar bull breakout",
+   "timeframe": "intraday",
+   "context": "Strong bull breakout of very big bull bars",
+   "entry": "Buy the close of the breakout",
+   "stop": "Not stated by Brooks",
+   "exit": "Measured move: open of first bar to close of second bar projected up; bulls took profits there and bears shorted",
+   "avoid": "",
+   "quote": "\"60% chance we're going to get a measured move up, 40% chance [it]\n  will reverse down… but the math is very good for buying; traders will buy that close\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take profits at measured move target when weakening",
+   "timeframe": "intraday",
+   "context": "With-trend position, rally weakening",
+   "entry": "",
+   "stop": "",
+   "exit": "Full or partial profits at measured-move target; mirror for bear",
+   "avoid": "",
+   "quote": "\"especially when the rally is weakening like this, traders should take\n  full or partial profits at an obvious resistance level like a measured move target\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed strong breakout -> measured move other way",
+   "timeframe": "intraday",
+   "context": "Strong bull breakout then strong bear reversal with 2-4 consecutive bear bars",
+   "entry": "Notes' B70: sell stop 1 tick below bottom of breakout after >=2 consecutive bear bars closing bottom third within 24 bars",
+   "stop": "Notes' B70: 1 tick above highest high since breakout",
+   "exit": "First target bottom of bull breakout, then measured move down (bottom - H); variant 2R",
+   "avoid": "At bottom of breakout watch for bounce (support)",
+   "quote": "you've got to be thinking that the first target is the bottom of the bull\n  breakout, and then possibly a measured move down",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trading-range height target",
+   "timeframe": "intraday",
+   "context": "Breakout from range with strong follow-through = probable measuring gap; computers place limit orders at target",
+   "entry": "",
+   "stop": "",
+   "exit": "Range height projected from breakout; bulls take profits, bears scalp there",
+   "avoid": "",
+   "quote": "\"A lot of computers calculated that target and had limit orders waiting to take profits there\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Middle-of-range projection is minor",
+   "timeframe": "intraday",
+   "context": "Range middle often the middle of a move; project prior leg from range middle",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Minor; most computers ignore it",
+   "quote": "\"In general this type of measured move is minor; most computers do not pay attention to it\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout above failed sell climax (breakout mode)",
+   "timeframe": "intraday",
+   "context": "Strong bear breakout with bad follow-through; failed attempts above climax high form H&S bottom vs double top/triangle",
+   "entry": "Buy stop above double top/triangle (above sell climax high); bears sell stop below right shoulder",
+   "stop": "Notes' B71: 1 tick below lowest low since the SBO",
+   "exit": "Measured move up based on height of bear body; reversed down strongly there",
+   "avoid": "",
+   "quote": "\"Bulls will\n  buy on a stop above the double top or above the triangle and bears will sell on a stop below the\n  right shoulder\"",
+   "id": "courses-brooks-trading-course-videos-measured-moves-20ab-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/measured-moves-20ab.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

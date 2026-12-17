@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+ "hash": "3ae95b1ebde11efb",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:26:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "X ticks/ATR and N bars for the pullback are unspecified; trailing method undefined; no profit target; volume spike threshold not defined; no test results; examples are FX/nat gas on daily/4H, not the agent's ETFs on 5m; spoken commentary not captured; pattern detail deferred to lesson 7.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "BOPB intraday (Breakout of Pattern + PullBack)",
+   "timeframe": "5m",
+   "context": "Defined level: prior day high/low, opening range high/low, trend line, or pattern boundary",
+   "entry": "Breakout = 5m close beyond level (optionally volume spike); wait for return within X ticks/ATR of level within N bars that holds (no close back through); enter in breakout direction",
+   "stop": "Just beyond the level on the other side; size so risk ≈ $100",
+   "exit": "Trail once ahead",
+   "avoid": "Invalid if price closes back through the level",
+   "quote": "Wait for price to return within X ticks/ATR of the level within N bars and hold (no close back through).",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait for pullback to breakout level",
+   "timeframe": "any",
+   "context": "After a breakout of support, resistance or trend line",
+   "entry": "Enter on pullback to breakout level, not on the breakout itself",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "wait for the pullback to the breakout level** — a safer entry with better risk management.",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "False-breakout fade after failed BOPB",
+   "timeframe": "5m",
+   "context": "BOPB breakout where price closes back through the level",
+   "entry": "Close back through the level becomes a fade signal (details in lesson 7)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fails/invalidates if price closes back through the level (that becomes a false-breakout fade signal, lesson 7).",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wedges predict reversal breakouts",
+   "timeframe": "any",
+   "context": "Rising wedge → likely downward reversal; falling wedge → upward reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Rising wedge** → likely downward reversal; **falling wedge** → upward reversal. Both are consolidations that predict a breakout.",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Megaphone breakouts strong",
+   "timeframe": "any",
+   "context": "Higher highs and lower lows with increasing volatility",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "higher highs and lower lows; increasing volatility; breakouts from it are often strong and directional.",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Megaphone top warns of UNG reversal",
+   "timeframe": "4H example; noted for intraday",
+   "context": "Megaphone at top of a rally; nat gas example: reject upper line ~2.75, fall to lower ~2.42, weak bounce, break down",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Megaphone top as a warning of reversal for UNG.",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Triangles are continuation patterns",
+   "timeframe": "any",
+   "context": "Ascending = bullish breakout, descending = bearish breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Ascending/descending triangles:** continuation patterns (bullish/bearish breakout).",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Head and shoulders neckline break",
+   "timeframe": "any",
+   "context": "Three peaks, higher middle; neckline break = trend reversal; volume rising on neckline break (inverse H&S)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "three peaks, higher middle; neckline break = trend reversal. Investopedia's inverse H&S image notes **volume rising as price breaks the neckline**.",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel break with retest example",
+   "timeframe": "daily",
+   "context": "USDZAR rising channel broken down, retest of broken line from below, then continuation lower",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a rising channel broken downward, with a retest of the broken channel line from below, then continuation lower.",
+   "id": "courses-arcisfx-blueprint-lessons-20-swing-trading-blueprint-pre-record-4-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/20-swing-trading-blueprint-pre-record-4.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

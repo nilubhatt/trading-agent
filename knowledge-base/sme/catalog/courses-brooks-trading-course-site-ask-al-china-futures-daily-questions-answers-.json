@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+ "hash": "15c8fb5ddef69832",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:22:26+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased transcript. No entry or stop setups given. 'Opposite signal' is not defined. Gold/oil levels are 2017 historical and daily-context only. The 'Ours' and 'Candidate rules' sections are KB-author interpretations (X80, X55, R20 refs) with no test results reported.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Scalp exit at preset target",
+   "timeframe": "intraday",
+   "context": "Scalp trades",
+   "entry": "",
+   "stop": "",
+   "exit": "Target fixed before entry; exit when hit",
+   "avoid": "",
+   "quote": "Scalp: target fixed before entry, exit when hit.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing target at 2x actual risk, partials, hold runner",
+   "timeframe": "intraday (5-minute)",
+   "context": "Swing trades; actual risk = largest pullback after entry, not initial stop distance (e.g. 3-4 ticks if pullback was only 2-3 ticks)",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum goal 2x actual risk; partial profits at 2, 3 or 4x actual risk; hold rest until an opposite signal or session end",
+   "avoid": "",
+   "quote": "Swing: minimum goal at least 2 × actual risk (not\n  initial risk; if the market pulled back only 2–3 ticks after entry, actual risk may be 3–4 ticks);",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold runner until premise fails or close",
+   "timeframe": "intraday",
+   "context": "Remainder after partials",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit on opposite signal or at session end",
+   "avoid": "",
+   "quote": "holds the rest until the premise fails (an\n  opposite signal) or the session ends.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scalping requires very high win rate",
+   "timeframe": "intraday",
+   "context": "Scalps have poor risk/reward",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Beginners should not scalp; they need big rewards and should hold until trend premise fails",
+   "quote": "Beginners cannot scalp: scalping needs 70%, 80% or 90% win rates with poor risk/reward.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade 'I don't care' size; never hope",
+   "timeframe": "any",
+   "context": "Psychology",
+   "entry": "",
+   "stop": "",
+   "exit": "Get out when the premise is gone",
+   "avoid": "Hoping; TV tips",
+   "quote": "get out when the premise is gone and \"never hope\"; trade \"I don't care\" size; ignore TV tips.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Typical trade duration",
+   "timeframe": "intraday",
+   "context": "Al's own trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "His trades\n  usually last 5 minutes to an hour (occasionally 10–20 seconds).",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Markets look the same across instruments and eras",
+   "timeframe": "5-minute",
+   "context": "Price action driven by human behaviour; charts look alike once scales removed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Hang Seng 5-minute charts look like US charts once scales\nare removed.",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax often pulls back ~50% then ranges",
+   "timeframe": "daily",
+   "context": "After a buy climax (gold 2011): ~half given back, ~5 years ranging; trade swings inside range (2017 view, historical)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a climax often pulls back about 50% then goes sideways a long time",
+   "id": "courses-brooks-trading-course-site-ask-al-china-futures-daily-questions-answers--08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/china-futures-daily-questions-answers-2.md",
+   "instruments": [
+    "GLD"
+   ]
+  }
+ ]
+}

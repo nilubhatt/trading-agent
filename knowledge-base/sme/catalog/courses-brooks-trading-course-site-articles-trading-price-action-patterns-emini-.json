@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-patterns-emini-open.md",
+ "hash": "32350a19fa618618",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only the announcement and topic list were read; the video was not watched. No entry, stop or exit details, no definition of 'the open', no description of the opening patterns, and no explanation of why daily charts matter. The 20%/80% figures are stated without sample, instrument or period. Source is about the Emini, not the listed ETFs, and has no test results.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Share of days that trend from the first bar",
+   "timeframe": "intraday (open)",
+   "context": "Brooks claim from webinar topic list; no test data given",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**20% of days trend from the first bar**",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-patterns-emini--01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-patterns-emini-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Share of opens with reversals",
+   "timeframe": "intraday (open)",
+   "context": "Brooks claim from webinar topic list; no test data given",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**80% of opens have reversals**",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-patterns-emini--02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-patterns-emini-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Price action applies to any instrument, chart or timeframe",
+   "timeframe": "any",
+   "context": "Everything needed is on the chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Price action = any representation of price movement, any instrument, chart type or time frame; no\n  secrets, everything is on the chart.",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-patterns-emini--03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-patterns-emini-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Figures already covered by existing rules",
+   "timeframe": "intraday (open)",
+   "context": "Maps to rules.md measurement #3 and candidate rules B20 (trend from open) and B21 (opening reversal); untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "None new: **same as B20** (trend from the open) and **B21** (opening reversal).",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-patterns-emini--04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-patterns-emini-open.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

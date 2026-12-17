@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+ "hash": "b30f853771ebb4f4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:04:33+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; read from transcript only, Emini S&P not the listed ETFs. Setups are discretionary ('flexible', 'look to the left') with no exact definitions for swing size, Double Bottom tolerance, big bar, or channel tightness; rules.md holds the chosen definitions but is not included. Stops/targets for failed wedge, triangle, and oo setups not given. No test results reported; testing on 2016-2024 is planned, not done.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Stop entry beyond signal bar",
+   "timeframe": "5-minute",
+   "context": "Bull signal bar preferably closing near its high (bear bar closing near its low for shorts)",
+   "entry": "Buy stop 1 tick above signal bar high; sell stop 1 tick below bear signal bar low",
+   "stop": "Just beyond the signal bar",
+   "exit": "Target at least 2x risk",
+   "avoid": "",
+   "quote": "Buy on a stop **1 tick above the high** of a bull signal bar, \"preferably one that is closing near\n  its high\"; sell on a stop 1 tick below a bear bar \"closing near its low\".",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum 2:1 reward to risk",
+   "timeframe": "any",
+   "context": "Every trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Profit target at least twice the risk",
+   "avoid": "",
+   "quote": "\"At a minimum, you should always be trying to go for a profit that is at least twice your risk.\"",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Structure every trade and know what makes it wrong",
+   "timeframe": "any",
+   "context": "Define size, target, risk, probability, invalidation",
+   "entry": "",
+   "stop": "",
+   "exit": "Sometimes exit early",
+   "avoid": "",
+   "quote": "Structure every trade: position size, target, risk, probability, and know what would make the\n  plan wrong. \"You should get out early sometimes.\"",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit failed buy on opposite signal",
+   "timeframe": "5-minute",
+   "context": "Long fails, e.g. an outside bar turns it",
+   "entry": "",
+   "stop": "",
+   "exit": "Get out below the bar that turned it; opposite signal is the exit",
+   "avoid": "",
+   "quote": "A buy that fails: get out below the bar that turned it (his example: below an outside bar),\n  \"because at this point there's a sell\". The opposite signal is the exit.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wedge definition and line drawing",
+   "timeframe": "5-minute",
+   "context": "Wedge = channel with 3+ pushes; draw line from point 1 through point 2 or 3, choosing the line with an overshoot, not undershoot",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Lines that undershoot",
+   "quote": "Draw the line from Point 1 through Point 2 or Point 3. \"Choose the line where there's an\n  overshoot… I don't want lines that undershoot.\"",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rising Wedge top reversal short",
+   "timeframe": "5-minute",
+   "context": "Rising Wedge, top line drawn; price at top of channel",
+   "entry": "Sell reversal down from channel top, especially below a bear bar closing on its low",
+   "stop": "Just beyond signal bar (general rule)",
+   "exit": "At least 2x risk (general rule)",
+   "avoid": "If tight channel continues with no reversal below bear bar (parabolic, see failed wedge)",
+   "quote": "On a rising Wedge he often draws only the top line and sells a reversal down from the top of the\n  channel, \"especially below a bear bar closing on its low\".",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed Wedge top (parabolic wedge) buy",
+   "timeframe": "5-minute",
+   "context": "Market keeps going up in tight channel; no reversal below the bear bar",
+   "entry": "Buy above the high of the bar, betting the Wedge Top failed",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "",
+   "quote": "Parabolic Wedge: if the market keeps going in a tight channel and there is no reversal below the\n  bear bar, the Wedge has failed: \"buy above the high of this bar, betting that the Wedge Top has\n  failed\".",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge bottom + Micro Double Bottom long",
+   "timeframe": "5-minute",
+   "context": "Wedge of three legs down in channel, breakout below channel, reversal up, Micro Double Bottom (two lows within 2-4 bars)",
+   "entry": "Buy stop 1 tick above high of a bull bar closing on its high, second bull bar in a row",
+   "stop": "Below the signal bar",
+   "exit": "Target at least 2x risk",
+   "avoid": "",
+   "quote": "A Wedge (three legs down in a channel) → a breakout below the channel → a reversal up → a Micro\nDouble Bottom (two lows within 2–4 bars) → a bull bar closing on its high, the second bull bar in a\nrow",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double tops/bottoms rarely perfect",
+   "timeframe": "5-minute",
+   "context": "Second test can exceed (lower low DB) or fall short (higher low DB) of first; look left for context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "They are \"rarely perfect\". The second test can go beyond the first (Lower Low Double Bottom) or\n  fall short of it (Higher Low Double Bottom); the same for tops.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confluence of patterns raises probability",
+   "timeframe": "5-minute",
+   "context": "Wedge + Double Top + Micro Double Top at same place",
+   "entry": "More inclined to take the short",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Several patterns lining up raise the probability.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double Top bear flag and Major Trend Reversal",
+   "timeframe": "5-minute",
+   "context": "DT bear flag = failed rally near prior high; big higher low DB above bear trend low can be MTR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big Higher Low Double Bottom above the low of a bear trend can be a **Major Trend Reversal**.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Expanding triangle fifth point sell",
+   "timeframe": "5-minute",
+   "context": "Expanding triangle with five points and false breakouts both ways",
+   "entry": "Sell below the bar at the fifth point",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "",
+   "quote": "Contracting triangles, and expanding triangles with five points and false breakouts in both\n  directions. In his example: \"Sell below that bar\" at the fifth point.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull surprise rally",
+   "timeframe": "5-minute",
+   "context": "Three bull bars in a row, little overlap, closing on highs = strong buying; tends to see higher prices after",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Three bull bars in a row with little overlap, closing on their highs, mean \"sustained, strong\n  buying\". A \"bull surprise rally… tends to have higher prices\" after it.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Outside-outside (oo) breakout mode",
+   "timeframe": "5-minute",
+   "context": "oo pattern; especially good sell when below the 20-bar EMA",
+   "entry": "Buy above the pattern / sell below it; below MA sell or sell first pullback",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "",
+   "quote": "\"OO pattern below the Moving Average… especially good sell… or sell the first pullback.\"",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Daily chart markup routine",
+   "timeframe": "5-minute",
+   "context": "Each day: draw lines, highlight special bars, draw entry boxes, add reasons, repeat for months",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At the end of each day, mark up that day's chart so\nthat, after months of practice, the same patterns are recognised in real time.",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ignore price level and time of day",
+   "timeframe": "any",
+   "context": "Same approach for every market and timeframe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "says he does not pay attention to\nthe price level or the time of day when spotting patterns (5:06).",
+   "id": "courses-brooks-trading-course-videos-5-steps-to-finding-todays-trades-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/5-steps-to-finding-todays-trades.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

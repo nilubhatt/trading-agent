@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+ "hash": "709ad1d4d59c8cb1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:23:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is Forex-focused Q&A; chart images not seen. No entries, stops or exits given for the chart reads (three pushes, wedge, second leg); the 60% second-leg estimate is a single daily-chart opinion, not a tested result. Q5 has no answer. The per-symbol cent floor for other ETFs (UNG, XLF) is the knowledge base's interpretation, not Brooks, and is untested; R20 is not defined in the source.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Same price action across markets",
+   "timeframe": "any",
+   "context": "Forex vs Emini; the same big banks and funds trade both",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Not in any important way: the same big banks and funds trade both, and both reflect rational human behaviour, so the charts trade alike.",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Support and resistance still work in Forex",
+   "timeframe": "any",
+   "context": "Forex commentary leans on fundamentals, which Al dismisses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Forex commentary leans on fundamentals he dismisses; support and resistance still work.",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum scalp of 10 ticks/cents",
+   "timeframe": "intraday",
+   "context": "Scalping; costs similar to futures",
+   "entry": "",
+   "stop": "",
+   "exit": "Target at least 10 ticks/pips; in SPY about $0.10 (= 1 ES point)",
+   "avoid": "Scalps smaller than 10 ticks",
+   "quote": "He would not trade Forex or a stock for less than 10 pips or ticks. A 1-point ES scalp equals about 10 ticks in SPY",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sideways small-range markets need scalping with limit orders",
+   "timeframe": "intraday",
+   "context": "Market sideways in small ranges most of the day (EURUSD example: 30-50 pips)",
+   "entry": "Limit orders",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "",
+   "quote": "EURUSD is often sideways with 30 to 50 pip ranges most of the day, so you must scalp, and it is a strong limit-order market.",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second leg after climactic bull reversal",
+   "timeframe": "daily",
+   "context": "After a big climactic bull reversal day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expect a possible month of sideways first because the day was climactic",
+   "quote": "After the big bull reversal on Dec 3 he gave a \"60 percent chance\" of a second leg up, possibly only after a month sideways because the day was climactic.",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Three pushes down with strong bull bars = buyers below",
+   "timeframe": "60-minute",
+   "context": "Three pushes down where the bull bars close near their highs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60-minute three pushes down with three bull bars closing near their highs (buyers below)",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wedge in tight channel gives minor reversal; small gaps tend to be tested",
+   "timeframe": "240-minute",
+   "context": "Wedge inside a tight channel; gap left by a reversal bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "240-minute wedge in a tight channel (probably a minor reversal); a one-pip gap left by the reversal bar that he expected to be tested.",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: SPY target floor (KB interpretation, untested)",
+   "timeframe": "5-minute",
+   "context": "Knowledge-base note, not Brooks; same as X80",
+   "entry": "",
+   "stop": "",
+   "exit": "Target floor max($0.10, 0.5 x R20)",
+   "avoid": "",
+   "quote": "Minimum scalp target 10 ticks ($0.10) in SPY: same as X80 (its floor max($0.10, 0.5 x R20)). untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-forex-trading-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/forex-trading.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

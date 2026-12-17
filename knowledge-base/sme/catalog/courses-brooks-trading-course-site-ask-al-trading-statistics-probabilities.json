@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+ "hash": "9dfd63b99d34edc2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:47:06+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Every percentage is Brooks's subjective, untested guideline; none come with sample sizes. Stops and targets are not given for the channel and wedge fade ideas. The January seasonality figure is garbled in the transcript. 'Strong breakout', 'reasonable wedge' and 'good signal bar' are not defined. QA27 is untested; it is a derived candidate rule, not a stated Brooks setup. Its 10-bar and 2R parameters are marked (O), i.e. chosen by the notes, not by Brooks. Codes B95, B80b, B90 and P1 refer to other notes not included in this source.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Brooks's probabilities are mostly untested subjective guidelines",
+   "timeframe": "any",
+   "context": "Brooks says he uses no software; his percentages come from trusted commentators, some self-testing, and subjective judgment",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating his percentages as tested statistics",
+   "quote": "His trading probabilities are mostly subjective guidelines, not tested",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Test each Brooks percentage before use",
+   "timeframe": "5-minute",
+   "context": "Notes' interpretation: treat the percentages as his untested guidelines and test each one",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Analyst should treat Brooks's percentages as **his untested guidelines** (his own words here) and\n  test each.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Calendar patterns not traded",
+   "timeframe": "daily",
+   "context": "Brooks calls January/holiday seasonality trader lore that he never trades. After a strong 2-4 day bull trend he expects about 1.5 days down, which he calls 'fun' facts. The January figure is garbled in the transcript",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading seasonality",
+   "quote": "Calendar patterns (January, holidays) are trader lore he never trades",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel breakout reversal ~70% (untested guideline)",
+   "timeframe": "any",
+   "context": "Breakout below a channel: 30% chance of success, 70% chance of reversing within a few bars back to the top of the channel",
+   "entry": "Fade the failed breakout back toward the other side of the channel (maps to B95)",
+   "stop": "Not stated",
+   "exit": "Top of the channel",
+   "avoid": "",
+   "quote": "a breakout below a channel has a\n  30% chance of succeeding and a 70% chance of reversing within a few bars back to the top of the channel",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most probabilities ~40-60%; strong breakouts ~80% follow-through",
+   "timeframe": "any",
+   "context": "Untested guideline. The notes say the ~80% figure refers to follow-through, a different event from the 60% figure for a full measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most things are about 40–60%. Strong breakouts have roughly 80%\n  follow-through.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wedge/parallel-channel breakouts fail >60%",
+   "timeframe": "any",
+   "context": "For reasonable wedges or channels within parallel lines, more than 60% of breakout attempts fail and reverse",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying/selling the breakout of a wedge",
+   "quote": "For reasonable wedges, or channels within parallel lines, more than 60% of breakout\n  attempts fail and reverse.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bear wedge break reversal timing",
+   "timeframe": "60-minute",
+   "context": "A break below a bear wedge reverses about 70% of the time; reversal usually comes within 1-5 bars (the example took about 10)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a break below the bottom has about a 70% chance of reversing rather than\n  starting a new leg; reversals usually come within 1–5 bars",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Micro channel: first breakout fails, second works",
+   "timeframe": "any",
+   "context": "After about 10 bars in a row in a micro channel. After 11 bars without a pullback (60-minute), the first reversal down is likely bought, but a trading range soon follows",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading the first breakout",
+   "quote": "after about 10 bars in a row in a micro channel, the first breakout is usually sold, the\n  second usually bought.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trading range: no buying highs or selling lows",
+   "timeframe": "any",
+   "context": "Inside a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying at highs or selling at lows of the range",
+   "quote": "In a trading range, do not buy highs or sell lows.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Monthly: 33 months without touching the MA",
+   "timeframe": "monthly",
+   "context": "Happened only twice in 50 years (counted by hand). Both ran further (~36 and ~44 bars), then corrected ~20-22% and ~37%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "33 months without touching the MA happened only twice in 50 years",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA27 second break of a >=10-bar micro channel (untested)",
+   "timeframe": "5-minute",
+   "context": ">=10 consecutive bars with no low below the prior low (bull; mirror for bear). The first break below a prior bar's low is ignored or bought",
+   "entry": "On the second such break within 10 bars, after a good bear signal bar, sell on the stop",
+   "stop": "Above the micro-channel high",
+   "exit": "Start of the last 10-bar run, or 2R",
+   "avoid": "Not stated; marked untested",
+   "quote": "on the second such break within 10 bars (O), after a good bear signal bar, sell on the\n  stop. Stop above the micro-channel high. Target: the start of the last 10-bar run or 2R (O).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-statistics-probabilities-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-statistics-probabilities.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

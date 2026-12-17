@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+ "hash": "fd54228c4c64a0d3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:09:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown, so bar 20-22 details unverifiable. Brooks gives no explicit entry trigger, stop, or target for the trap short. QB6 and codeable context are the knowledge base's own interpretation, untested; R20 and B70/B95 are undefined here. No test results reported.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Second-leg trap short at top of yesterday's range",
+   "timeframe": "intraday (5-min implied)",
+   "context": "Price at top of yesterday's range, probably in breakout mode, room down to 60-min EMA and yesterday's close",
+   "entry": "Short the rally (bars 20-22 in unseen chart); exact trigger not given",
+   "stop": "Not specified",
+   "exit": "Bears likely get only sideways since bars 20-21 closed on highs; targets 60-min EMA / yesterday's close as room",
+   "avoid": "Not specified",
+   "quote": "Bars 20-22 could have been a trap and a short was reasonable: price was at the top of yesterday's range, \"probably in breakout mode\" (a move of double the range up or down), with room down to the 60-minute EMA and yesterday's close.",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull bars closing on highs limit bear follow-through",
+   "timeframe": "intraday",
+   "context": "Fading strong bull bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect sideways rather than a big drop",
+   "avoid": "",
+   "quote": "Because bars 20 and 21 closed on their highs, bears would most likely get only sideways.",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Traps look big and strong",
+   "timeframe": "any",
+   "context": "Evaluating strong breakout bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Traps are usually big and look especially strong.",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "50 bars into bear trend, bulls must exceed bear leg top",
+   "timeframe": "intraday",
+   "context": "About 50 bars into a bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating rally as reversal unless it gets above the top of the bear leg; otherwise may be second-leg trap in range/broad bear channel",
+   "quote": "about 50 bars into a bear trend, bulls must do more, they must get above the top of the bear leg; otherwise the rally may be a second-leg trap in a range or broad bear channel",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trap vs breakout decided by context",
+   "timeframe": "any",
+   "context": "Inside channel/range: big breakout more likely trap; clearly above all resistance: more likely measuring gap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Very climactic signal bar may be exhaustion climax",
+   "quote": "Inside a channel or trading range, a big breakout is more likely a trap; when price is clearly above all resistance, a big bull breakout is more likely a measuring gap than an exhaustion gap.",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QB6 failed bull breakout fade after 50-bar bear trend (untested, interpretation)",
+   "timeframe": "5-min bars",
+   "context": ">=50 bars of bear trend (price below EMA most of last 50 bars); bull breakout bar >=1.5x R20, close in top 20%, not exceeding start of most recent bear leg",
+   "entry": "Sell at first bar closing below breakout bar's midpoint",
+   "stop": "1 tick above breakout high",
+   "exit": "Target breakout bar's low",
+   "avoid": "Breakout that exceeds start of the recent bear leg; untested, paper-test first. Mirror for bull trends",
+   "quote": "QB6 (untested): after >= 50 bars of a bear trend (price below EMA for most of the last 50 bars), a strong bull breakout bar (>= 1.5 x R20, close in top 20%) that does not exceed the start of the most recent bear leg is sold at the first bar that closes below its midpoint",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fade failed strong breakout inside range (untested)",
+   "timeframe": "intraday",
+   "context": "Strong breakout failing inside a trading range",
+   "entry": "Fade the failed breakout; details not given",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Untested",
+   "quote": "Fade a strong breakout that fails inside a range: close to B70 (failed strong breakout) and B95. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-advice-on-2nd-leg-traps-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/advice-on-2nd-leg-traps.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

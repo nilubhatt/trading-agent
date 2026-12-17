@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/going-for-points-vs-structured-good-trades.md",
+ "hash": "f3af9e18b46136b4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:24:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a summary of a Q&A; no specific setups, entries or stops. Bar numbers refer to an unshown chart. No monthly target given. How scalpers exceed the daily range (multiple round trips) is not explained. Note's own interpretation (0.5x range as a P&L yardstick) is not Brooks' rule and no candidate rules are given.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No point/money goal; judge trades by process",
+   "timeframe": "any",
+   "context": "Beginners setting daily/monthly targets",
+   "entry": "Take only trades that make sense",
+   "stop": "",
+   "exit": "Manage the trade well",
+   "avoid": "Chasing a points goal, which leads to missed good trades and bad trades taken",
+   "quote": "No point goal: \"points is another word for money\", and chasing it leads to missed good trades and bad trades taken. Ask \"Did I take a trade that made sense?\" and did I manage it well.",
+   "id": "courses-brooks-trading-course-site-ask-al-going-for-points-vs-structured-good-tr-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/going-for-points-vs-structured-good-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most bars are in channels or ranges",
+   "timeframe": "intraday (example: 81 bars)",
+   "context": "About 90% of bars are channels/ranges, about 10% strong breakouts (e.g. 3-4 strong breakout bars of 81)",
+   "entry": "In ranges, can scale in",
+   "stop": "",
+   "exit": "In ranges, scale out and manage to a small profit",
+   "avoid": "",
+   "quote": "About 90% of bars are in channels or ranges and about 10% are strong breakouts (e.g. 3-4 strong breakout bars of 81); in ranges you can scale in and out and manage to a small profit.",
+   "id": "courses-brooks-trading-course-site-ask-al-going-for-points-vs-structured-good-tr-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/going-for-points-vs-structured-good-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily benchmarks vs average daily range",
+   "timeframe": "daily",
+   "context": "Good traders' daily capture relative to average daily range",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing trader: about 0.5x average daily range per day (e.g. 12-point range); scalper: 1.5-2x average daily range",
+   "avoid": "",
+   "quote": "a swing trader with a 12-point average range aims for about half of it per day; a scalper aims for 1.5-2 times the average range. No monthly figure given.",
+   "id": "courses-brooks-trading-course-site-ask-al-going-for-points-vs-structured-good-tr-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/going-for-points-vs-structured-good-trades.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

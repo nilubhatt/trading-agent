@@ -1,0 +1,538 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+ "hash": "c96f83d76e84341f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:09:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; many chart-pointing instructions dropped. Source charts are Emini S&P 5-min, not the ETFs. Probabilities (20%/80%/50%) are Brooks' claims, not tested on our data; M10-M12 measurements proposed but no results reported. All numeric thresholds in B20/B21/F10-F15/X10-X12 are the notes' own (Ours), untested. Parabolic wedge, climax, 'big bar', 'strong' are discretionary/vague. Second-entry ~60% (other video) vs 50% here unresolved. Brooks' 2-3% risk differs from system's $100 fixed risk.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trend from the open is rare (~20% of days)",
+   "timeframe": "5-min (Emini S&P)",
+   "context": "Brooks base rate: an all-day trend from the open happens about once a week",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "once a week, 20% of the days",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of days have an opening reversal",
+   "timeframe": "5-min, first 60-90 min (bars 1-12 to 1-18)",
+   "context": "Test of support/resistance then reversal that often becomes the day's high or low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "of days there's a test of support or resistance in the first 90 minutes and you get a reversal",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong opens reverse ~50%, half of reversals fail",
+   "timeframe": "5-min open",
+   "context": "No matter how strong the opening move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "it's going to reverse 50% of the time and 50% of the time the reversal will fail and the",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Patterns are near coin flips; be ready to reverse",
+   "timeframe": "any",
+   "context": "Most patterns work 40-60%; trade the opposite way when a pattern fails",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most patterns work 40 to 60 percent of the time",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Every day tests a level on the open",
+   "timeframe": "5-min open",
+   "context": "Yesterday's/last week's/last month's high or low; market often tests and reverses from just beyond yesterday's high/low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Every day likes to test something on the open\": yesterday's low, last",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gap definition",
+   "timeframe": "daily/5-min",
+   "context": "Gap down = open below yesterday's close OR below the 20-bar EMA; gap up mirror",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "today's open \"either below yesterday's close or below the moving average\"",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Enter on stops after strong signal bar",
+   "timeframe": "5-min",
+   "context": "Bar closing on its extreme = higher probability; big-tail doji = poorer signal",
+   "entry": "Stop entry beyond a strong signal bar; sell below a bar closing below its midpoint, esp. near its low",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji signal bars with big tails",
+   "quote": "after a strong signal bar. A bar with a big tail is a doji and a poorer signal;",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sell below bar only if it closes below midpoint",
+   "timeframe": "5-min",
+   "context": "With-trend entries after strong bars; also allowed on bar close or stop beyond prior bar",
+   "entry": "Sell below bar closing below its midpoint, especially near its low",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the prior bar (4:48, 5:06, 10:35). A sell below a bar is acceptable \"if the bar closes below its",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Protective stop at swing extreme, not signal bar",
+   "timeframe": "5-min",
+   "context": "Reversal entries; same stop for 1st-4th entries",
+   "entry": "",
+   "stop": "Just beyond the bottom (buy) / top (sell) of the reversal swing",
+   "exit": "",
+   "avoid": "",
+   "quote": "It doesn't matter which of these entries you take, the stop is the same",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Profit target ~2x actual risk",
+   "timeframe": "any",
+   "context": "Swing = profit at least 2x initial stop; less is a scalp",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target about 2R",
+   "avoid": "",
+   "quote": "Minimum target about 2× actual risk",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reward/risk vs win rate",
+   "timeframe": "any",
+   "context": "2R profitable at 40% wins; 3-4R at 30%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reward ≥ 2× risk is profitable at 40% wins;",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Premise exit",
+   "timeframe": "any",
+   "context": "Trade not behaving as expected",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit regardless of profit or loss",
+   "avoid": "",
+   "quote": "If the trade is not doing what was expected, exit, profit or loss",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bar-series measured move target",
+   "timeframe": "5-min open",
+   "context": "Strong series of trend bars on open followed by pause bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = distance from open of first series bar to close (or low) of last bar, projected from the last bar",
+   "avoid": "",
+   "quote": "a measured move down from the open of the first bar of the series to the close or low",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't chase a big bar late in a leg",
+   "timeframe": "5-min",
+   "context": "After 4-5 bars of a sell-off, a very big bar likely brings profit-taking",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling below a very big bar late in a leg (mirror for buys)",
+   "quote": "get a very big bar you're probably going to get profit-taking, so I typically do not sell below",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early disappointment exit",
+   "timeframe": "5-min",
+   "context": "Long whose entry bar becomes a bear bar followed by another bear bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit below a bear bar closing on its low",
+   "avoid": "",
+   "quote": "your entry bar became a bear bar and then… another bear bar",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit trend-from-open on top/bottom signs",
+   "timeframe": "5-min",
+   "context": "Hold trend-from-open until reason to suspect trend ended, often final hour",
+   "entry": "",
+   "stop": "",
+   "exit": "Parabolic wedge top or micro double top then a bear bar (mirror)",
+   "avoid": "",
+   "quote": "a reason to suspect that the strong trend has ended",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend from the open (bull)",
+   "timeframe": "5-min, first bars",
+   "context": "Rare (~20%) trend-from-open day",
+   "entry": "Buy stop 1 tick above a big bull bar closing on its high; keep buying above bull bars closing on highs; re-enter after profits",
+   "stop": "Swing extreme (day's opposite extreme) per Brooks stop rule",
+   "exit": "Bar-series measured move; exit on parabolic wedge/micro double top",
+   "avoid": "",
+   "quote": "a couple bars, one of them being a big bull bar closing on its high",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend from the open (bear)",
+   "timeframe": "5-min, first bars",
+   "context": "First two bear bars, one or both with decent bodies closing near low",
+   "entry": "Sell closes or sell 1 tick below prior bar's low while trend reasonably strong",
+   "stop": "Top of swing",
+   "exit": "Bar-series measured move",
+   "avoid": "",
+   "quote": "the first two bear bars with one or both having decent sized bodies and closing near",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap down, buy climax, reversal down",
+   "timeframe": "5-min, first 60-90 min",
+   "context": "Gap down then strong rally = buy climax, up to EMA or above yesterday's high",
+   "entry": "Sell below bear bar after wedge rally to EMA / failed breakout + micro double top; or second-entry sell; prefer bear bar closing below midpoint/on low",
+   "stop": "Above the top of the swing",
+   "exit": "Shorts exit above a bull bar or on second-entry reversal up; day often becomes trading range",
+   "avoid": "Doji sell bars with prominent tails",
+   "quote": "wedge rally (three pushes) to the EMA, a failed breakout above it (two-legged trap)",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No bear bar in first 9 bars = strong bear trend unlikely",
+   "timeframe": "5-min open",
+   "context": "Reversal down after such an open is a bull flag or sell-off into a trading range; rally later",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a strong bear trend",
+   "quote": "No bear bar for the first nine bars – strong buying",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Flip from failed short (buy climax becomes bull flag)",
+   "timeframe": "5-min",
+   "context": "Short after buy climax; market tests yesterday's low and trends up",
+   "entry": "After 3 bear bars, a bull bar closing on its high: exit shorts and buy; then buy above each bull bar closing near high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Getting married to a position",
+   "quote": "after three bear bars, a bull bar closing on its high",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap down, sell climax, reversal up",
+   "timeframe": "5-min, first 60-90 min",
+   "context": "Sell climax after gap down, often at support (yesterday's/last week's low, daily gap bottom); loss of momentum",
+   "entry": "Prefer second reversal up (esp. ii or micro double bottom) or bull bar closing on high; buy above iii (triangle)",
+   "stop": "Below the bottom of the reversal",
+   "exit": "2R; later buy bull flag (cup and handle) or higher low",
+   "avoid": "First weak buy bar after 2-4 big bear bars closing near lows",
+   "quote": "\"most bulls are not going to buy this reversal up after four strong bear bars\", but will buy a",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shrinking bear bodies = loss of momentum",
+   "timeframe": "5-min",
+   "context": "At reversal from below yesterday's low",
+   "entry": "Buy above the bull bar; higher probability after two consecutive bull bars closing on highs with second body bigger",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "smaller body, smaller body, and now we got a bull",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal after long tight channel is minor",
+   "timeframe": "5-min",
+   "context": "Usually a test down before a major reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a major reversal on first buy after a long tight bear channel",
+   "quote": "First reversal after a long tight channel is minor.",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-24",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Dominant reversal sets day type",
+   "timeframe": "5-min",
+   "context": "Big reversal is likely the day's low; day goes sideways or up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting return to the low",
+   "quote": "Whenever you get a big reversal like that it's the dominant",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-25",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big sell-off then reversal = trading range day",
+   "timeframe": "5-min",
+   "context": "Reversal to new high won't get much above earlier high; close around the open",
+   "entry": "",
+   "stop": "",
+   "exit": "Cap long targets near earlier high",
+   "avoid": "",
+   "quote": "you're not going to get much above the earlier high",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-26",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell climax reversal that becomes bear flag",
+   "timeframe": "5-min",
+   "context": "Weak reversal up: small signal/entry bars, bad follow-through, small breakout",
+   "entry": "Bears sell below bear bars closing near lows",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying weak reversals in a bear trend",
+   "quote": "Warning signs: \"signal bar not big, the entry bar not big, bad follow-through… breakout not big…",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-27",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak bear trend = bear leg in trading range",
+   "timeframe": "5-min",
+   "context": "Prominent tails, bad follow-through, dojis",
+   "entry": "Look for reversals at the bottom",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weak bear trends: lots of prominent tails, bad follow-through, dojis → \"more like a bear leg and a",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-28",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "EMA location filter",
+   "timeframe": "5-min",
+   "context": "Prefer buys just above EMA or fairly far below; more inclined to buy when first getting above EMA after being below all day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buy setups right below the EMA, esp. after 2-4 hours failing at it (context can override)",
+   "quote": "\"I'm always suspicious if I see a buy setup right below the moving average\"; he",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-29",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks' own risk per trade",
+   "timeframe": "any",
+   "context": "His personal practice",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Risk 2%, maybe 3% of the account per trade, never 5% (51:13–51:28).",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-30",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners: swing trades only",
+   "timeframe": "5-min",
+   "context": "One to three trades a day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beginners: swing trades only, \"one, two or three trades a day\"",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-31",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening window maps to bars 1-18",
+   "timeframe": "5-min",
+   "context": "Notes' interpretation: 09:30 ET start",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"first 60–90 minutes\" = bars 1–12 to 1–18 (closing 10:30–11:00 ET)",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-32",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B21 candidate: opening climax reversal (coded, untested)",
+   "timeframe": "5-min, climax ending bars 3-24",
+   "context": "Gap day; >=3 trend bars (>=2 good signal bars), move >=2xR20, extreme within 0.5xR20 of EMA/prior day/week/month high-low (thresholds Ours)",
+   "entry": "Stop entry 1 tick beyond opposite good signal bar; variant second entry only",
+   "stop": "1 tick beyond climax extreme",
+   "exit": "2R; variant capped at day's opposite extreme",
+   "avoid": "Filters: skip first reversal after strong run (F10), EMA location (F14)",
+   "quote": "B21. Opening climax reversal (patterns 1 and 3).",
+   "id": "courses-brooks-trading-course-videos-patterns-on-the-open-33",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

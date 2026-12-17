@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+ "hash": "fa299202b3137161",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:25:19+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrase of an Emini Q&A, not ETF-tested. No quantitative test results; QA1 untested. 'Far below the moving average' undefined (which MA, how far). 'Big bear bars' not sized. Wider real stop vs signal-bar stop sizing conflict resolved only by the notes' interpretation (X1 as exit). Bar numbers refer to an unseen chart.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Price-action stop below signal bar",
+   "timeframe": "5-minute (source: Emini)",
+   "context": "No fixed point/dollar stop; stop based on bar lows",
+   "entry": "Buy above a bar",
+   "stop": "Below that bar (or below a nearby later bar, e.g. above 9 stop below 10)",
+   "exit": "",
+   "avoid": "",
+   "quote": "buy above a\n  bar, exit below that bar",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Swing trade with 2R and two legs",
+   "timeframe": "5-minute (source: Emini)",
+   "context": "Bull signal bar; Al would not buy far below the moving average",
+   "entry": "Buy above bull signal bar; may scale in above later bull signal bars",
+   "stop": "Below signal bar initially; wider 'real' stop below last week's low",
+   "exit": "Target at least 2x risk, hold an hour or two, expect at least two legs; or exit after a couple of big bear bars closing on their lows",
+   "avoid": "Buying many bull bars that are far below the moving average; scalping 2 points",
+   "quote": "swing rather than scalp 2 points; reward at least 2 × risk; hold an hour or two and expect at\n  least two legs",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit after two big opposite bars on extremes",
+   "timeframe": "5-minute (source: Emini)",
+   "context": "In a long swing already in profit",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit after a couple of big bear bars closing on their lows (or below last week's low)",
+   "avoid": "",
+   "quote": "he would exit below last week's low or after a couple of big bear\n  bars closing on their lows",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Repeated stop-outs mean trend is the other way",
+   "timeframe": "intraday",
+   "context": "Multiple buys getting stopped out",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Further entries in the direction that keeps getting stopped",
+   "quote": "If you buy above 3 and get stopped, then buy above 10 and keep getting stopped, the market is probably\n  in a bear trend and the trade is not worth taking.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA1 side lockout after two failed attempts (untested)",
+   "timeframe": "5-minute",
+   "context": "Per ETF per day; candidate rule, untested, to run on bench B4, B8, B12, B21",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "After 2 stopped-out trades same direction (stop hit, not target/time), block that direction rest of day",
+   "quote": "after 2 stopped-out\n  trades in the same direction (stop hit, not target or time), block further entries that way for the\n  rest of the day.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Don't rush the open at full size",
+   "timeframe": "open",
+   "context": "Opening bars can be very large",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering full size at the open; a bar can become 20 points tall after entry",
+   "quote": "Do not rush the open; a bar can turn out to be 20 points tall after you\n  entered full size; 1–3 Micros would have been better.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Walmart trade: set bracket and walk away",
+   "timeframe": "intraday",
+   "context": "Mapped to X65 hold-and-walk-away bracket",
+   "entry": "Enter and place stop",
+   "stop": "Placed at entry",
+   "exit": "Leave for hours",
+   "avoid": "",
+   "quote": "\"Walmart trade\": enter, place stop, walk away; returning hours later the market is often higher and\n  recovers earlier losses.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small size until consistently profitable; scale-ins pre-budgeted",
+   "timeframe": "any",
+   "context": "Sizing; system keeps $100 initial risk on signal-bar stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Raising size before months of steady growth; un-budgeted scale-ins",
+   "quote": "trade a quarter of the size that feels small until consistently profitable; cut bad\n  trades",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Example result",
+   "timeframe": "5-minute (Emini)",
+   "context": "Al's chart example",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In his example the stop was never hit and the move ran about 30 points.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-many-points-to-risk-per-trade-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-many-points-to-risk-per-trade.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

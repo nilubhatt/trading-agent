@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+ "hash": "d7ab6f0e584b2a47",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:24:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart with bar numbers not shown, so the bar 39/54 setup conditions are unknown. Examples are Emini points; ETF translation (0.20%) is the notes' interpretation. 'Appropriate stop' and 'swing-sized stop' are not quantified. No test results; all candidate rules untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Price action without indicators",
+   "timeframe": "5-minute",
+   "context": "Brooks took ~10 years to become consistently profitable after over-studying commentary and indicators that didn't match charts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Indicators (e.g. stochastic divergences at tops while prices kept rising), even moving averages",
+   "quote": "He removed all indicators, even moving averages, studied bare bars, and did about 10,000 hours of backtesting, which built confidence to act on reads that looked wrong",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No need to take every pattern",
+   "timeframe": "5-minute",
+   "context": "Brooks sees 40-50 trades a day on the 5-minute Emini chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He sees 40-50 trades a day on the 5-minute Emini chart; you need neither all patterns nor 40 trades.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bracket order with fixed limit target, walk away",
+   "timeframe": "5-minute",
+   "context": "Example on Emini chart (bars not shown); sell bar 39, buy bar 54",
+   "entry": "Sell at signal bar (bar 39), or buy bar 54 at its high or close",
+   "stop": "Above the sell signal bar (for the short)",
+   "exit": "Limit 4 points away (notes equate to ~0.20%); walk away ~half an hour",
+   "avoid": "",
+   "quote": "sell bar 39 with a stop above and a limit 4 points lower, walk away for half an hour; buy bar 54 at its high or close with a 4-point limit; 8 points from two trades",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Tight stops in quiet tight ranges",
+   "timeframe": "intraday",
+   "context": "Quiet tight trading ranges look safer but have lower probability",
+   "entry": "",
+   "stop": "Use a swing-sized stop, not a tight one",
+   "exit": "Scalping with a swing stop is possible, especially scaling in",
+   "avoid": "Tight stops in tight ranges; alternatively trade smaller or wait",
+   "quote": "quiet tight ranges look safer but have lower probability; tight stops there are \"deadly\"; use a swing-sized stop (scalping with it is possible, especially scaling in), or trade smaller, or wait",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade management is key",
+   "timeframe": "",
+   "context": "Experienced trader can make money about 90% of the time buying or selling because he structures and manages trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"trade management is the key to making a lot of money\"",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginner trade management rules",
+   "timeframe": "",
+   "context": "Beginners",
+   "entry": "Be selective, trade very small",
+   "stop": "Use the appropriate stop",
+   "exit": "Take at least half off at about twice actual risk",
+   "avoid": "Starting a swing and turning it into a scalp",
+   "quote": "be selective, trade very small, use the appropriate stop, don't start a swing and turn it into a scalp, take at least half off at about twice actual risk",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Easier starting setups",
+   "timeframe": "",
+   "context": "Beginners",
+   "entry": "Major trend reversals and pullbacks in trends",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a pullback is a reversal too quickly; scaling in and options not required",
+   "quote": "Major trend reversals and pullbacks in trends are easier starts; don't assume a pullback is a reversal too quickly.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candidate rules untested",
+   "timeframe": "",
+   "context": "4-point bracket, half off at 2x risk, swing stop in tight ranges listed as candidate rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bracket with a 4-point (0.20%) limit target, walk away: same as B75 / X65. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-how-long-before-consistently-profitabl-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/how-long-before-consistently-profitable.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

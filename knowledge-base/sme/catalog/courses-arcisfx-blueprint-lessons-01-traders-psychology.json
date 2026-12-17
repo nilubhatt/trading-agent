@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+ "hash": "07f983ec63e05dc8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:21:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Psychology lesson only; no setups, chart rules or test results. Third book title, most grounding exercise steps and start of part 4 (risk) not seen; spoken asides not captured.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Stick to the plan",
+   "timeframe": "any",
+   "context": "Fear and greed control",
+   "entry": "Entries set in advance",
+   "stop": "Risk per trade and maximum loss set in advance",
+   "exit": "Exits set in advance",
+   "avoid": "Changing the plan mid-trade",
+   "quote": "Stick to the plan: entries, exits, risk per trade and maximum loss set in advance; no\n   changes mid-trade.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Per-trade risk cap 1–2%",
+   "timeframe": "any",
+   "context": "Position sizing",
+   "entry": "",
+   "stop": "Risk no more than 1–2% of capital per trade",
+   "exit": "",
+   "avoid": "Risking more than 2% of capital on one trade",
+   "quote": "Risk no more than 1–2% of capital on any single trade, so a run of losses can't do serious\n  damage.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Set realistic goals",
+   "timeframe": "any",
+   "context": "Greed control",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Chasing big gains",
+   "quote": "Set realistic goals: greed comes from chasing big gains; aim for steady, consistent profits.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Accept losses",
+   "timeframe": "any",
+   "context": "Fear after losing streaks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Accept losses: fear follows losing streaks; losses are part of the game.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Freedom of indifference",
+   "timeframe": "any",
+   "context": "Once risk and size are controlled, single outcomes stop mattering emotionally",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "once risk and size are under control, single outcomes stop\n  mattering emotionally.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Consistency over perfection",
+   "timeframe": "any",
+   "context": "Nobody wins every trade; play probabilities",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Consistency over perfection: nobody wins every trade; play probabilities.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "5-4-3-2-1 grounding reset",
+   "timeframe": "before or during session",
+   "context": "When overwhelmed: pause, breathe, name things seen etc.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A reset before or during a session.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Agent risk already within cap",
+   "timeframe": "any",
+   "context": "$100 stop on $100k = 0.1%, inside the 1–2% cap; fixed pre-entry plan already how the agent works",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The agent's $100 stop on $100k is 0.1%, well inside.",
+   "id": "courses-arcisfx-blueprint-lessons-01-traders-psychology-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/research/patterns/filings-rules.md",
+ "hash": "ad1a85c66729922d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:29:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Written before data was fetched: no test results reported for I1-I5. No stops, sizing, or cost assumptions given. Short-side specifics only mentioned as tested by scan. Congress data integration pending API key; no rules defined for it.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "I1 high insider purchase count day",
+   "timeframe": "intraday session, daily signal",
+   "context": "Count of companies with insider open-market purchases (Form 4 P) on last filing day in top fifth of trailing 250 filing days",
+   "entry": "Long 09:35 (short side also tested)",
+   "stop": "Not specified",
+   "exit": "15:55",
+   "avoid": "Not specified; untested hypothesis",
+   "quote": "companies with insider purchases on the last filing day in the top fifth of the trailing 250 filing days",
+   "id": "research-patterns-filings-rules-01",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "I2 low insider purchase count day",
+   "timeframe": "intraday session, daily signal",
+   "context": "Same count in bottom fifth of trailing 250 filing days",
+   "entry": "Long 09:35 (short side also tested)",
+   "stop": "Not specified",
+   "exit": "15:55",
+   "avoid": "Not specified; untested hypothesis",
+   "quote": "the same count in the bottom fifth",
+   "id": "research-patterns-filings-rules-02",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "I3 high insider buy dollar ratio",
+   "timeframe": "intraday session, daily signal",
+   "context": "Insider $ bought/(bought+sold) over last 5 filing days in top fifth of trailing 250",
+   "entry": "Long 09:35 (short side also tested)",
+   "stop": "Not specified",
+   "exit": "15:55",
+   "avoid": "Not specified; untested hypothesis",
+   "quote": "insider dollars bought / (bought + sold) over the last 5 filing days in the top fifth of the trailing 250",
+   "id": "research-patterns-filings-rules-03",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "I4 low insider buy dollar ratio",
+   "timeframe": "intraday session, daily signal",
+   "context": "Same ratio in bottom fifth of trailing 250",
+   "entry": "Long 09:35 (short side also tested)",
+   "stop": "Not specified",
+   "exit": "15:55",
+   "avoid": "Not specified; untested hypothesis",
+   "quote": "that ratio in the bottom fifth",
+   "id": "research-patterns-filings-rules-04",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "I5 insider buying spree",
+   "timeframe": "intraday session, daily signal",
+   "context": "Mean companies buying over last 5 filing days >= 2x median of prior 60 filing days",
+   "entry": "Long 09:35 (short side also tested)",
+   "stop": "Not specified",
+   "exit": "15:55",
+   "avoid": "Not specified; untested hypothesis",
+   "quote": "buying spree: mean companies buying over the last 5 filing days >= 2x the median of the 60 before",
+   "id": "research-patterns-filings-rules-05",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No look-ahead on filings",
+   "timeframe": "daily",
+   "context": "SEC Form 4 data downloaded quarterly",
+   "entry": "Use each filing only from the session after its filing day",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using filing on its filing day",
+   "quote": "each filing is used only from the session after its filing day",
+   "id": "research-patterns-filings-rules-06",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Prior expectation: insider effect is multi-week, not intraday",
+   "timeframe": "weeks to months",
+   "context": "Published work finds aggregate insider buying effect over weeks/months; flat-by-close likely gives weak/no result",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Multi-day version requires Nil's decision",
+   "quote": "published work on aggregate insider buying finds an effect over weeks\nand months, not within one session, and we stay flat by the close. A weak or no result is likely",
+   "id": "research-patterns-filings-rules-07",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "13F fund holdings too delayed for intraday",
+   "timeframe": "quarterly",
+   "context": "13F arrives up to 45 days after quarter end",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not used for intraday",
+   "quote": "fund holdings (13F) arrive up to 45 days after each quarter",
+   "id": "research-patterns-filings-rules-08",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Congress trades: use report date",
+   "timeframe": "daily",
+   "context": "Quiver Quant data (trial, needs stored key); disclosure lags trade up to 45 days",
+   "entry": "First usable day is the report date, not trade date",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using trade date",
+   "quote": "disclosure can lag the trade by\nup to 45 days, so the report date (not the trade date) is the first day we may use it",
+   "id": "research-patterns-filings-rules-09",
+   "source": "knowledge-base/research/patterns/filings-rules.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

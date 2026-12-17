@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-patterns-on-the-open.md",
+ "hash": "3ef218a885e435c0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Page is only an announcement/outline; entry, stop and exit details not given (video and slides not read). Patterns listed only for gap-down days; gap-up versions not mentioned. No test results; the 20/80 split's source data not described. Candidate rules untested.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Open: 20% trend days vs 80% reversal days",
+   "timeframe": "intraday, first 90 minutes",
+   "context": "Session open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**20%** of days trend from the open; **80%** of days have a reversal on the open, within the first\n  **90 minutes**.",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-patterns-on-the-o-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap down then buy climax / sell climax and their failed forms",
+   "timeframe": "intraday open",
+   "context": "Gap-down open followed by a buy or sell climax; failed version becomes a breakout in the climax direction",
+   "entry": "Not specified on page",
+   "stop": "Not specified on page",
+   "exit": "Not specified on page",
+   "avoid": "",
+   "quote": "Four named patterns: (1) gap down, then a buy climax; (2) gap down, buy climax that fails (bull\n  breakout); (3) gap down, then a sell climax; (4) gap down, sell climax that fails (bear breakout).",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-patterns-on-the-o-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Notes map patterns to existing rules B21 and B15b",
+   "timeframe": "intraday open",
+   "context": "Knowledge-base cross-reference; no new candidate rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**B21** (opening climax reversal on gap days) and **B15b** (failed reversal → resumption beyond the climax extreme)",
+   "id": "courses-brooks-trading-course-site-articles-futures-io-webinar-patterns-on-the-o-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/futures-io-webinar-patterns-on-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/paper-trading-a-simulated-account.md",
+ "hash": "931049339809a335",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:27:30+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No trading setups, entries, stops or test results. The source is about methodology and psychology only. The cost comment refers to CFDs/Forex, not ETFs, and gives no spread figures. The logging rule is the knowledge base's own interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "risk",
+   "name": "Self-deception in paper/sim trading",
+   "timeframe": "any",
+   "context": "Simulated account trading; easy to dismiss losers as trades that shouldn't have been taken and to excuse early exits",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Excluding losing trades or excusing early exits after the fact",
+   "quote": "it's just really easy to lie to yourself",
+   "id": "courses-brooks-trading-course-site-ask-al-paper-trading-a-simulated-account-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/paper-trading-a-simulated-account.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Real money is more honest than sim",
+   "timeframe": "any",
+   "context": "Brooks prefers tiny real-money size (Forex 10,000 units, 10 pips = $10) over paper trading for beginners",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Real money is more honest (\"The dollars are truth\")",
+   "id": "courses-brooks-trading-course-site-ask-al-paper-trading-a-simulated-account-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/paper-trading-a-simulated-account.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "CFD spreads too big for day trading",
+   "timeframe": "intraday vs daily",
+   "context": "S&P CFDs: bid-ask spread too large for day trading; reasonable only for daily-chart traders; small-trader access expected to cost more spread",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Day trading instruments with wide bid-ask spreads",
+   "quote": "CFD bid-ask spreads are too big for day trading; reasonable only for daily-chart traders.",
+   "id": "courses-brooks-trading-course-site-ask-al-paper-trading-a-simulated-account-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/paper-trading-a-simulated-account.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Immutable trade log with realistic costs (site interpretation, not Brooks)",
+   "timeframe": "any",
+   "context": "Program paper trading: self-deception shows up as dropped trades, optimistic fills, post-hoc rule edits",
+   "entry": "Log every signal and fill",
+   "stop": "",
+   "exit": "",
+   "avoid": "Excluding trades after the fact; omitting spread/slippage",
+   "quote": "Every signal and fill must be logged and none excluded after the fact; costs (spread, slippage) must be charged as if real.",
+   "id": "courses-brooks-trading-course-site-ask-al-paper-trading-a-simulated-account-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/paper-trading-a-simulated-account.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+ "hash": "2109324e0559bcf6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:24:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; only spoken words kept, so bar-level pattern details are missing. Data is Emini S&P (81 bars), not the ETFs; no ETF-specific results. Percentages are Brooks's claims, not tested results; M20-M23 measurements not yet run. Many thresholds (EMA tolerance, 0.35-0.65 depth band, TR-context definition, big-bar definition, ATR multiples) are the notes' own interpretations. 'Rally that began yesterday' undefined by Brooks. Breakout-mode measured-move size and many stops/targets (18-bar, closes entries, second-entry short) unspecified.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Strong opening breakouts reverse about half the time",
+   "timeframe": "5-min, open",
+   "context": "Very strong breakout on the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fifty percent of the time you'll see a very strong breakout on the open",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Chance the day's high/low is already in, by bar",
+   "timeframe": "5-min",
+   "context": "Emini, 81 bars/day. Bar 1 20%, bar 7 50% (10:00 ET report), bar 12 70%, bar 15 ~80%, bar 18 90%, bar 23/30 >90%, bar 80 99.9%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bar 12 (end of the first hour): 70% (3:39).",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily tails usually made early",
+   "timeframe": "daily / 5-min",
+   "context": "Bull day with bottom tail: low early 90%. Big bear day with top tail: early rally that reversed 90%. Small bottom tail on big bear day: late small reversal 90%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "90% of the time this tail came early in the day",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading-range daily context: fade middle-third rally back to the open (B31)",
+   "timeframe": "5-min, bars 27-52; daily context",
+   "context": "Daily chart sideways (small days, tails, dojis, alternating). Brooks: 60-70% chance late test of open. Ours: TR context = >=5 of last 10 daily bodies <=40% of range or >=6 direction alternations; day high >=0.5x daily ATR(20) above open",
+   "entry": "Good bear signal bar within 0.5x R20 of day's high; sell stop 1 tick below it",
+   "stop": "1 tick above day's high",
+   "exit": "Target the day's 09:30 open; variant 2R. One trade/day/ETF",
+   "avoid": "Buying the rally/high on TR-context days; only on TR-context days",
+   "quote": "In bars 27–52, if the high of the day so far is ≥ 0.5 × daily ATR(20) above the 09:30",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sell middle-third rallies in TR context",
+   "timeframe": "5-min",
+   "context": "Trading-range daily chart; mirror for sell-offs",
+   "entry": "Sell a reversal down instead of buying the rally",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any rally in the middle third of the day",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big trend day after tight range → reversal next day",
+   "timeframe": "daily / 5-min",
+   "context": "Tight range for a couple of weeks then big bear day: likely two-day trading range, not new bear trend",
+   "entry": "Next day look for an early buy setup (mirror)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "expect a reversal and… look for an early buy setup",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Inertia after runs of trend days",
+   "timeframe": "daily / 5-min, early bars",
+   "context": "Four consecutive bull days closing above midpoints: expect close above open. Mirror: 4 of past 6 bear days → sell early rally",
+   "entry": "Buy early sell-offs expecting reversal up; better buy is second reversal up above the bull bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bull days usually put their lows in early",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Daily inertia filter (F20)",
+   "timeframe": "5-min bars 1-24; daily",
+   "context": ">=3 of last 4 daily bars bull days → only longs bars 1-24; >=4 of last 6 bear days → only shorts. TR context: cap counter-move targets at open ±0.25x R20, block 18-bar breakout entries",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If ≥ 3 of the last 4 daily bars are bull days (close above midpoint), allow",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout mode on the open",
+   "timeframe": "5-min, after ~10 bars, within first 1-2 hours",
+   "context": "Reversal down from new high of day and reversal up from new low of day; most days have early trading range lasting an hour+",
+   "entry": "Buy above the high / sell below the low",
+   "stop": "Long stop below the low; short stop above the high",
+   "exit": "Measured move",
+   "avoid": "Pattern lasting ~3 hours or forming around bar 30; variant: pattern complete by bar 24, breakout by bar 36",
+   "quote": "I want the breakout mode to be in the first hour or two not the 30th bar of the",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "18-bar range breakout",
+   "timeframe": "5-min, bars 1-18",
+   "context": "Break above 18-bar high: 90% market won't fall below low of day; bull trend or trading range day",
+   "entry": "Buy, and buy sell-offs as bear legs in a range; around bars 16-20 sell reversal down near high / buy reversal up near low",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Break above the 18-bar high: 90% the market won't fall below the low of the day;",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed 18-bar breakout then break of other side",
+   "timeframe": "5-min",
+   "context": "New high, failed breakout above 18-bar range, then breakout below it",
+   "entry": "Sell rallies",
+   "stop": "",
+   "exit": "Maybe measured move down based on initial range height",
+   "avoid": "",
+   "quote": "90% chance we're not going back up",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Opening bar count rules out opposite trend day",
+   "timeframe": "5-min, bars 1-6",
+   "context": "3-5 big bull bars on the open (gap up, down, or sideways) → not a bear trend day; look to buy early (stop above bull bar, small pullback bar, or high 2). Mirror: 3-6 bear bars early even with gap up → bear trend or trading range day. Ours: big = body >=50%, range >=1.0x R20",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorts targeting >1R before bar 18 when >=3 big bull bars (F21)",
+   "quote": "not likely to be a bear trend day",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entering on closes after consecutive trend bars",
+   "timeframe": "5-min, open",
+   "context": "By third bear close bears sell closes; gap down: sell close of 2nd good bear bar; after 2nd-4th bull bar buy closes; big bull bar after big gap down: buy its close or next bar with even tiny bull body",
+   "entry": "At bar close",
+   "stop": "",
+   "exit": "If rally, sell more higher and exit first short at breakeven",
+   "avoid": "",
+   "quote": "By the third close a lot of bears will start selling closes",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong open usually goes sideways",
+   "timeframe": "5-min",
+   "context": "After very strong opening move most days go sideways; about half the time for several hours; resumption/reversal at end of day or next day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most days go sideways",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy climaxes vs small pullback bull trend",
+   "timeframe": "5-min",
+   "context": "Series of bull bars with bad follow-through → trading range; but pullbacks staying above breakout point (negative gaps) → strong bull, goes higher",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a small pullback bull trend day",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final flag exit (X20)",
+   "timeframe": "5-min, after bar 48",
+   "context": "Trading range late in strong trend is probably final flag; breakout likely fails. Ours: >=70% closes on trend side of EMA, >=6 overlapping bars in range <=1.5x R20",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits: exit at close of first bar closing beyond the range in trend direction",
+   "avoid": "",
+   "quote": "probably the final bull flag",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Three bear bars closing on lows",
+   "timeframe": "5-min",
+   "context": "Bears sell for at least a scalp; ends bull premise",
+   "entry": "Sell after three consecutive bear bars closing on their lows",
+   "stop": "",
+   "exit": "At least a scalp",
+   "avoid": "",
+   "quote": "once there are three consecutive bear bars closing on their lows",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second reversal up from tight bear channel / parabolic wedge",
+   "timeframe": "5-min",
+   "context": "Tight bear channel, three pushes down (parabolic wedge); first reversal minor; second reversal (higher low) 40% chance big bull trend; good buy signal bar",
+   "entry": "Buy second reversal up",
+   "stop": "",
+   "exit": "At least a couple legs up",
+   "avoid": "Treating first reversal from tight channel as major",
+   "quote": "The first reversal up from a tight channel [is] probably minor but if you then get a second",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trading ranges have both buy and sell signals",
+   "timeframe": "5-min",
+   "context": "After strong bear trend from open then range: more likely bear flag and resumption",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "always [has] both good buy signals and good sell signals",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening flag at the EMA after gap (B30)",
+   "timeframe": "5-min, signal bars 6-30",
+   "context": "Gap up, rally to H, pullback >=3 bars stalling at EMA, ~50% of rally that began yesterday (Ours band 0.35-0.65 from prior-day low); double bottom or wedge bull flag (3 pushes) with good buy signal bar",
+   "entry": "Buy stop 1 tick above good bull signal bar",
+   "stop": "1 tick below pullback low L",
+   "exit": "Measured move = wedge/flag height added to breakout; variant 2R",
+   "avoid": "If first reversal follows 4 strong bear bars not quite at EMA, wait for second signal",
+   "quote": "Stop: 1 tick below L (Brooks \"stop is below the low\")",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening low near 50% of prior rally",
+   "timeframe": "5-min / daily",
+   "context": "Low of day usually ~50% of the rally that began yesterday",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Usually the low of the day is around 50% of the",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Double top / wedge bear flag at EMA after gap down",
+   "timeframe": "5-min, open",
+   "context": "Gap down, sell-off, two rallies just below EMA, ~50% pullback of sell-off since yesterday; possible high of day; third push with decent sell signal bar = wedge bear flag",
+   "entry": "Sell below the bull bar, or sell close of bear breakout follow-through bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Traders sell below the bull bar, or wait for a",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry short at yesterday's high (low 2)",
+   "timeframe": "5-min",
+   "context": "Strong rally above yesterday's high/major resistance; first reversal looks weak; micro double top",
+   "entry": "Sell below bear bar / bull bar on second reversal down",
+   "stop": "",
+   "exit": "Possible high of day, swing down",
+   "avoid": "First entry when move into reversal looks too strong",
+   "quote": "a higher probability short",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry buy after big gap down below yesterday's low",
+   "timeframe": "5-min",
+   "context": "Reversal up after gap below yesterday's low; weak first signal bar (small body, tail) in tight channel → wait; double bottom with low two days ago, micro double bottom, wedge add probability",
+   "entry": "Second or third entry buy above a good bull bar",
+   "stop": "A little below low of day",
+   "exit": "Swing up",
+   "avoid": "",
+   "quote": "hoping for a swing up",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-24",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reversal days end as trading range days",
+   "timeframe": "5-min / daily",
+   "context": "Hard time getting above earlier high; usually close around earlier high or not far above open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most reversal days end up as trading range days",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-25",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Research only, no live change",
+   "timeframe": "",
+   "context": "All candidates go to trial log and research ladder; ~20 trials added; M20-M23 are measurements",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing here changes live trading.",
+   "id": "courses-brooks-trading-course-videos-trading-the-open-tradersexpo-26",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-the-open-tradersexpo.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

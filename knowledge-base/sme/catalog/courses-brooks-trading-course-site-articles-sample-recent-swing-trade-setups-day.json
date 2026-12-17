@@ -1,0 +1,42 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/sample-recent-swing-trade-setups-day-traders.md",
+ "hash": "dae5770a4e60ca02",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:05:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The teaching content (annotated charts) is in an embedded iSpring player not captured by the text fetch. No setups, entries, stops, exits, or test results are readable. Source states 'Nothing codeable in the readable text' and candidate rules: None. Instruments are Emini futures, not the listed ETFs; applied as 'any'.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Daily setups sampler: annotated 5-min Emini charts for swing setups",
+   "timeframe": "5-minute",
+   "context": "End-of-day annotated Emini charts showing factors to weigh before taking a swing setup; Volume 11 sampled; full set April 5, 2019 to February 28, 2023 for course members.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He has been publishing more detailed versions of his end-of-day 5-minute Emini charts to show which",
+   "id": "courses-brooks-trading-course-site-articles-sample-recent-swing-trade-setups-day-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/sample-recent-swing-trade-setups-day-traders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Highlighted opening pattern labels match Encyclopedia headings",
+   "timeframe": "5-minute",
+   "context": "Yellow highlighted text names the main pattern on the open; could serve as a labelled example set for checking detectors (B11–B31) if the presentation can be opened.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Yellow highlighted text in the charts names the main pattern on the open; each name matches a heading",
+   "id": "courses-brooks-trading-course-site-articles-sample-recent-swing-trade-setups-day-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/sample-recent-swing-trade-setups-day-traders.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

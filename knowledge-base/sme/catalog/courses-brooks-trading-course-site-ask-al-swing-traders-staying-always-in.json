@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+ "hash": "ba756aee5c99605a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:42:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown; bar numbers (11, 48, 50, 52, 55, 56, 68) cannot be mapped to specific patterns. No timeframe, instrument, or numeric definition of 'strong' vs 'logical' reversal or of a breakout zone given. No test results; candidate rules are explicitly untested and are knowledge-base interpretation, not Brooks. Brooks notes his frequent-reversal style relies on watching every tick.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Two coherent Always In swing approaches; avoid in-between",
+   "timeframe": "intraday (5-min implied, not stated)",
+   "context": "Staying with Always In direction until it clearly changes",
+   "entry": "Either take every logical reversal, or take only strong reversals",
+   "stop": "If taking only strong ones: wide stops, trailed above each lower high (for shorts)",
+   "exit": "Frequent-reversal style exits on each logical reversal; wide style exits only on clear reversal (e.g. above bar 68 in example)",
+   "avoid": "Entering late, giving some but not enough room, and exiting late (buying high, selling low)",
+   "quote": "Either you're taking all of those or you're using the wide stops.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Middle-of-the-road management buys high and sells low",
+   "timeframe": "intraday",
+   "context": "Hybrid of late entry, partial room and late exit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Hybrid management between tight and wide styles",
+   "quote": "\"The worst thing to do is be in-between\": entering late, giving some but not enough room and exiting late means buying high and selling low.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit swing short at first reversal or hold to swing stop; never exit inside breakout zone",
+   "timeframe": "intraday (bar-based)",
+   "context": "Short entered at close of a bear breakout bar (example: bar 50 close, stop above bar 48)",
+   "entry": "Short at close of bear breakout bar",
+   "stop": "Above the breakout origin bar (bar 48 in example)",
+   "exit": "Either exit above the first reversal bar (bar 52 in example) or hold with original stop and wait",
+   "avoid": "Exiting on bull bars inside the bear breakout zone (bars 48-50) = buying back in a sell zone",
+   "quote": "For a swing short from the 50 close he would exit above bar 52 (the first reversal) or else hold with the stop above 48 and wait; exiting around 56 inside the 48-50 bear breakout zone is buying back in a sell zone.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks watches the lowest close of a bear breakout and next few bars",
+   "timeframe": "intraday",
+   "context": "Managing bear breakout trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He watches the lowest close of a bear breakout and the next few bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QB8 two-state swing exit for breakout-close entries (untested, interpretation)",
+   "timeframe": "intraday",
+   "context": "Entry at close of a breakout bar; knowledge-base interpretation, not Brooks; untested",
+   "entry": "At breakout bar close",
+   "stop": "1 tick beyond first opposite signal bar forming within 3 bars of entry; if it never triggers, swing stop beyond breakout's origin",
+   "exit": "First-opposite-signal stop, else swing stop, 2R target, or 15:55 time exit",
+   "avoid": "Discretionary exits in between the two states",
+   "quote": "QB8 (untested): two-state swing exit for breakout-close entries: exit on a stop 1 tick beyond the first opposite signal bar that forms within 3 bars of entry; if that bar never triggers, the only exit is the swing stop beyond the breakout's origin (or 2R / 15:55)",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop beyond each new lower high (untested candidate)",
+   "timeframe": "intraday",
+   "context": "Swing short in Always In bear trend; same as X41 (mirror)/X70",
+   "entry": "",
+   "stop": "Trail above each lower high",
+   "exit": "Stopped out on reversal above a lower high",
+   "avoid": "",
+   "quote": "Trail the stop beyond each new lower high: same as X41 (mirror) / X70. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Test exit families as coherent extremes (research design, interpretation)",
+   "timeframe": "any",
+   "context": "Backtest design",
+   "entry": "",
+   "stop": "",
+   "exit": "Tight: first opposite signal; wide: trailing swing stop",
+   "avoid": "Hybrid exit schemes treated with suspicion",
+   "quote": "test exit families as coherent extremes (tight: first opposite signal; wide: trailing swing stop), and treat hybrids with suspicion.",
+   "id": "courses-brooks-trading-course-site-ask-al-swing-traders-staying-always-in-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/swing-traders-staying-always-in.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

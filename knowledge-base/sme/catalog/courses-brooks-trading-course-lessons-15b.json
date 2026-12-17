@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+ "hash": "fdacd304a42cc262",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:41:34+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Candidate rules are untested. Fade setup has no profit target. 75% wedge-bottom breakout (bl-15B-027) mentioned without detail. Minimum target value only via rules.md X80 (max($0.10, 0.5×R20)). Several caption gaps and condensed notes after 07:30; chart examples approximate. 'Near the EMA' undefined numerically.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Follow-through bar definition",
+   "timeframe": "5-min",
+   "context": "Any breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The breakout bar is the first trend bar. The follow-through bar is the next bar, or sometimes the second to fourth (bl-15B-005).",
+   "id": "courses-brooks-trading-course-lessons-15b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum breakout confirmation",
+   "timeframe": "5-min",
+   "context": "Bar after breakout bar",
+   "entry": "Next bar is a trend bar in breakout direction, or at least has no opposite body",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The minimum confirmation is that the next bar is a trend bar in the breakout's direction, or at least has no opposite body",
+   "id": "courses-brooks-trading-course-lessons-15b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong follow-through implies measuring gap",
+   "timeframe": "5-min",
+   "context": "Follow-through bar closes on its extreme and beyond breakout bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move more likely",
+   "avoid": "",
+   "quote": "A strong follow-through bar, one closing on its extreme and beyond the breakout bar, makes a measuring gap and a measured move more likely",
+   "id": "courses-brooks-trading-course-lessons-15b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Single bear bar out of bull channel → range",
+   "timeframe": "5-min",
+   "context": "Bull channel broken by one bear bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat as reversal",
+   "quote": "One bear bar out of a bull channel usually leads to a trading range, not a reversal",
+   "id": "courses-brooks-trading-course-lessons-15b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed bear breakout = High 1 bull flag",
+   "timeframe": "5-min",
+   "context": "Bear breakout without follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Without follow-through, the breakout has failed. A failed bear breakout is also a High 1 bull flag breakout",
+   "id": "courses-brooks-trading-course-lessons-15b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of reversal attempts fail",
+   "timeframe": "any",
+   "context": "Trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trends always try to reverse, and about 80% of attempts fail",
+   "id": "courses-brooks-trading-course-lessons-15b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade unconfirmed counter-trend bar at MA (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Established trend; counter-trend trend bar closing near EMA; bull-trend version bear bar ≥1.0×R20",
+   "entry": "Bear trend: sell close of bull trend bar near EMA; bull trend: buy close of bear trend bar near EMA",
+   "stop": "Exit at a loss if next bar follows through",
+   "exit": "Not specified",
+   "avoid": "Breakout bar followed by follow-through",
+   "quote": "In a bull trend, buy the close of a bear trend bar of at least 1.0 × R20 closing near the EMA.",
+   "id": "courses-brooks-trading-course-lessons-15b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trapped traders stay out",
+   "timeframe": "5-min",
+   "context": "After failed breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trapped traders then stay out for several bars",
+   "id": "courses-brooks-trading-course-lessons-15b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Close entry vs stop entry trade-off",
+   "timeframe": "5-min",
+   "context": "Reversal entries",
+   "entry": "Buy opposite bar's close (lower probability, smaller risk) or stop above reversal bar (slightly higher probability, more risk)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A stop entry above the reversal bar: slightly higher probability, more risk.",
+   "id": "courses-brooks-trading-course-lessons-15b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60% measured move after good breakout",
+   "timeframe": "5-min",
+   "context": "Good context, good breakout, good follow-through from trading range",
+   "entry": "After breakout bar plus same-side follow-through bar",
+   "stop": "",
+   "exit": "Target range height",
+   "avoid": "Bad context or no follow-through",
+   "quote": "Good context, a good breakout and good follow-through give about a 60% chance of a measured move based on the range height",
+   "id": "courses-brooks-trading-course-lessons-15b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakouts can begin small",
+   "timeframe": "5-min/higher",
+   "context": "Ordinary bars, doji follow-through; tight micro channel is 1-3 big bars on higher TF",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The bars can be ordinary and the follow-through a doji",
+   "id": "courses-brooks-trading-course-lessons-15b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily gaps and reversals are breakouts",
+   "timeframe": "daily/any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every reversal is a breakout of something (bl-15B-030). Every daily gap is a breakout",
+   "id": "courses-brooks-trading-course-lessons-15b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong-breakout buy-the-close",
+   "timeframe": "5-min",
+   "context": "Buy-the-close trend; candidate: run of ≥3 consecutive bull trend bars",
+   "entry": "Buy any bull close; scale-ins pre-sized",
+   "stop": "Below bottom of the leg",
+   "exit": "Hold while premise holds; target 1× actual risk with a minimum",
+   "avoid": "Scalping; total risk above one ordinary trade",
+   "quote": "In a buy-the-close trend, buy any bull close, with the stop below the bottom of the leg",
+   "id": "courses-brooks-trading-course-lessons-15b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Small size due to far stop",
+   "timeframe": "5-min",
+   "context": "Strong breakout management",
+   "entry": "",
+   "stop": "Far stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "The stop is far, so trade small, at an \"I don't care\" size",
+   "id": "courses-brooks-trading-course-lessons-15b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in total risk cap",
+   "timeframe": "5-min",
+   "context": "Scaling into strong breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size scale-ins so the total loss is no bigger than usual",
+   "id": "courses-brooks-trading-course-lessons-15b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Time pressure is risk",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Time pressure counts as risk",
+   "id": "courses-brooks-trading-course-lessons-15b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second leg after gap bars (candidate)",
+   "timeframe": "5-min",
+   "context": "Bear trend with ≥3 bars entirely below EMA",
+   "entry": "Sell first pullback to EMA (first MA touch)",
+   "stop": "Not specified",
+   "exit": "Expect second leg",
+   "avoid": "",
+   "quote": "A bear trend with 3 or more bars entirely below the EMA gets a second leg after the first pullback to the EMA.",
+   "id": "courses-brooks-trading-course-lessons-15b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull reversal needs another big bull bar",
+   "timeframe": "5-min",
+   "context": "Bear trend reversal attempt",
+   "entry": "Only after one more big bull bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Single bull bar",
+   "quote": "A bull reversal in a bear trend needs one more big bull bar",
+   "id": "courses-brooks-trading-course-lessons-15b-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

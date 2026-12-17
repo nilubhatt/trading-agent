@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/14-natural-gas-hedging-strategy.md",
+ "hash": "ec251e6b59e9bad0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:24:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes are from on-screen frames only; the spoken explanation was not captured. No stop placement, position sizing, exit rules beyond the resistance target, zone-definition method, or test results are given. Price levels refer to natural gas futures, not UNG. Chop-trading rules are not detailed.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Three-step response when a trade goes against you",
+   "timeframe": "1H-4H (swing)",
+   "context": "Trade moving against the position; shown as on-screen overlay",
+   "entry": "Pause the trade by hedging rather than closing, re-evaluate, then trade the clear direction",
+   "stop": "None; the hedge replaces a stop",
+   "exit": "Unspecified",
+   "avoid": "Notes say the hedge-instead-of-stop conflicts with the agent's hard $100 stop",
+   "quote": "1. **Pause the trade** (by hedging, not closing it).\n  2. **Re-evaluate.**\n  3. **Trade in the clear direction.**",
+   "id": "courses-arcisfx-blueprint-lessons-14-natural-gas-hedging-strategy-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/14-natural-gas-hedging-strategy.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Hedging zone with two triggers (natural gas example)",
+   "timeframe": "1H-4H, Dec 2023 natural gas futures",
+   "context": "Downtrend under four MAs; green demand zone ~2.69-2.86, resistance ~2.99, support ~2.50",
+   "entry": "Long taken in zone; on break below, short hedge at bottom of zone; long trigger at top of zone",
+   "stop": "Not specified",
+   "exit": "If price rallies back through zone: lift hedge, keep long, target upper resistance (~2.99)",
+   "avoid": "Requires holding long and short simultaneously; notes flag it as swing-only and not usable under the agent's rules as is",
+   "quote": "when price breaks below, a short hedge is opened at the bottom of the zone (red arrow), with a long trigger at the top of the zone (green arrow)",
+   "id": "courses-arcisfx-blueprint-lessons-14-natural-gas-hedging-strategy-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/14-natural-gas-hedging-strategy.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Chop inside zone: trade between the two triggers",
+   "timeframe": "1H-4H",
+   "context": "Price chopping inside the hedging zone before choosing a direction",
+   "entry": "Trade between the top and bottom triggers of the zone",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "price chops inside the zone (trade between the two triggers) before choosing a direction",
+   "id": "courses-arcisfx-blueprint-lessons-14-natural-gas-hedging-strategy-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/14-natural-gas-hedging-strategy.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Codable variant: zone breakout straddle without dual positions",
+   "timeframe": "intraday (5-min suggested by notes' system context)",
+   "context": "A zone with a breakout trigger above and below",
+   "entry": "Trade whichever side breaks first, holding only one side",
+   "stop": "Not specified (agent's $100 hard stop applies per notes)",
+   "exit": "Not specified",
+   "avoid": "Holding both sides at once",
+   "quote": "The two-trigger idea (a zone with a breakout trigger above and below, trade whichever breaks) is codable as a range-breakout / straddle-style entry without holding both sides at once.",
+   "id": "courses-arcisfx-blueprint-lessons-14-natural-gas-hedging-strategy-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/14-natural-gas-hedging-strategy.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+ "hash": "1ecf6922a5ef8c3f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:10:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart not shown, so bar references (1, 19, 22) cannot be verified. Wedge bottom entry trigger, stop placement, and targets are not specified. No test results; candidate rules are marked untested. Dollar figures refer to futures contracts and a $5,000 account, not the $100k paper account or ~$100 risk budget.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Fear means caring too much about the money",
+   "timeframe": "any",
+   "context": "Trader freezes and won't take trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fear means you care too much about the money; \"you have to get to the point that you do not care\".",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait when required stop risk is too large for the account",
+   "timeframe": "any",
+   "context": "Example: buying above bar 1 with stop below risks ~$400/contract, inappropriate for a $5,000 account",
+   "entry": "Only take trades whose structurally required stop fits the risk budget",
+   "stop": "Stop placed where the setup requires (e.g. below signal bar)",
+   "exit": "",
+   "avoid": "Trades needing $300-500 per contract stops when that is too big for the account",
+   "quote": "if required stops are $300-500 a contract, wait.",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Paralysis is appropriate when risk is too big",
+   "timeframe": "any",
+   "context": "Risk per trade too large relative to account",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking trades whose risk is too big",
+   "quote": "\"It's appropriate to be paralyzed and fearful\" when the risk is too big.",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trade smaller instruments such as XLE to build experience",
+   "timeframe": "any",
+   "context": "Small accounts; cheaper ETFs allow small risk per trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trade smaller instruments (Forex ~10,000 units; stocks or cheaper ETFs such as XLE); $12-13 a trade builds experience.",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge bottom low-risk buy",
+   "timeframe": "intraday bars (chart not shown)",
+   "context": "Wedge bottom after a selloff; example bar 22",
+   "entry": "Buy at the wedge bottom (exact trigger not given)",
+   "stop": "Not specified (implied small risk)",
+   "exit": "Not specified",
+   "avoid": "Note: low-risk but lower probability",
+   "quote": "bar 22, a wedge bottom, was a low-risk buy but lower probability; most low-risk trades are low probability.",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid shorting after many bull bars when an early low of day is likely",
+   "timeframe": "intraday bars (chart not shown)",
+   "context": "Example: shorting below bar 19 with many bull bars and likely early low of day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting below a bar when there are many bull bars and the low of day is likely already in early",
+   "quote": "shorting below bar 19 was unattractive (many bull bars, an early low of day likely)",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wait for setups that need little risk",
+   "timeframe": "any",
+   "context": "Beginners / small accounts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Wait for setups that need little risk.",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip rather than shrink the stop (note-taker interpretation)",
+   "timeframe": "any",
+   "context": "Interpretation by notes author, not Brooks; untested",
+   "entry": "",
+   "stop": "Never shrink the structurally correct stop to fit budget",
+   "exit": "",
+   "avoid": "Trades where the correct stop exceeds the risk budget",
+   "quote": "Supports a hard rule: when the structurally correct stop exceeds the risk budget, skip; never shrink the stop to fit.",
+   "id": "courses-brooks-trading-course-site-ask-al-beginners-starting-out-paralyzed-afrai-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/beginners-starting-out-paralyzed-afraid.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

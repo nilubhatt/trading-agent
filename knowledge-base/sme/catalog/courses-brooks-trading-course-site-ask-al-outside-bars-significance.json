@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+ "hash": "25a5f2878204f61b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:27:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Q&A on specific chart examples (not shown). No stops, targets, sizing or test results given; probability only 'better than a 50/50 chance'. 'Good context' and 'good signal bar' are defined only by examples; details referenced to rules B57 and B14 not included here. Instrument is not stated (likely Emini), so applicability to the ETFs is the note's own interpretation.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Outside bars matter only in good context",
+   "timeframe": "5-minute (source charts intraday)",
+   "context": "Any outside bar; meaning depends on surrounding context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating an outside bar as meaningful by itself",
+   "quote": "\"They only have meaning if the context is good.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Outside bar after a good signal bar is just the entry bar",
+   "timeframe": "5-minute",
+   "context": "Prior bar is a logical buy signal bar",
+   "entry": "Outside bar acts as the entry bar for the prior signal bar (same as rule B57)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the prior bar is a logical buy signal bar, the\n  outside bar is simply the entry bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Outside bar inside tight range means nothing",
+   "timeframe": "5-minute",
+   "context": "Bar 29 example: tight range within a very strong bull trend; it mattered only as a big bear bar closing near its low, a reversal attempt traders would buy",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reading significance into outside bars inside a tight range",
+   "quote": "Bar 29: inside a tight range, so as an outside bar it means nothing; it matters as a big bear bar\n  closing near its low in a very strong bull trend, a reversal attempt traders would buy.",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Outside bar unimportant without good signal bar",
+   "timeframe": "5-minute",
+   "context": "Bar 5 example: prior bar 4 was a weak buy signal bar; a close on its high (bar 4 or 5) would have made it matter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying outside bar when prior bar did not close strongly",
+   "quote": "Bar 5: unimportant because bar 4 was not a good buy signal bar (had 4, or 5 itself, closed on its high,\n  it would matter).",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second entry after failed break below yesterday's low at range bottom",
+   "timeframe": "5-minute intraday with daily context",
+   "context": "Bottom of a three-day range after a strong bull trend; failed low 2; expanding triangle",
+   "entry": "Buy second entry after a failed break below yesterday's low (same as rule B14)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Bar 7: failed low 2, expanding triangle, second entry after a failed break below yesterday's low, at the\n  bottom of a three-day range after a strong bull trend: \"better than a 50/50 chance\" of going higher.",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Outside bars can fail even in good context",
+   "timeframe": "5-minute",
+   "context": "Examples: prior week's bar 26; bar 8 failed second breakout despite good context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Outside bars do not always work (a prior week's bar 26; bar 8's failed second breakout despite good\n  context): \"nothing is a hundred percent.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No standalone outside-bar setup in code",
+   "timeframe": "5-minute",
+   "context": "Interpretation for ETF code",
+   "entry": "Use outside bar only as entry bar after good signal bar (B57) or count as big trend bar by close in bar strength",
+   "stop": "",
+   "exit": "",
+   "avoid": "Outside bars as setups on their own",
+   "quote": "Do not treat outside bars as setups on their own; only as entry bars after a good signal bar (B57) or as\n  big trend bars by close (counted in bar strength).",
+   "id": "courses-brooks-trading-course-site-ask-al-outside-bars-significance-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/outside-bars-significance.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

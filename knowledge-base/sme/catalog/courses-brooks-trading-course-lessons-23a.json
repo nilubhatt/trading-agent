@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+ "hash": "6cdbda61d4cc5cc1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:45:45+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All rules are marked untested candidates; no test results given. No stop placement or profit targets specified beyond 'two legs' or '10+ bars sideways to down'. 'Tight', 'strong', 'little pullback' and 'climax' are not quantified. Trading range threshold is vague (10 vs 20 bars). Source is a paraphrase; some captions (15:58-16:02, 18:39-18:41) only partly caught. No instrument-specific guidance.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Final flag definition",
+   "timeframe": "5-minute",
+   "context": "Trend is a series of flags; final flag is last pullback before reversal, a small trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A trend is a series of flags (pullbacks). The final flag is the last one; its breakout is the trend's last push before a reversal. It is itself a small trading range, and any leg, even one inside a range, can end this way",
+   "id": "courses-brooks-trading-course-lessons-23a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Final flag known only in hindsight",
+   "timeframe": "5-minute",
+   "context": "Real time: look for features that raise odds",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "You only know a flag was final in hindsight. In real time you look for features that raise the odds",
+   "id": "courses-brooks-trading-course-lessons-23a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final bull flag warning features",
+   "timeframe": "5-minute",
+   "context": "Trend 20+ bars old; series of buy climaxes with little pullback; sideways/horizontal flag; just below resistance (measured-move target or channel top). Bear side mirrored",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying breakouts of such flags",
+   "quote": "Warning features for a final bull flag: the trend is late (20+ bars), there is a series of buy climaxes with little pullback, the flag is sideways or horizontal (a trading range), and it sits just below resistance such as a measured-move target or the channel top.",
+   "id": "courses-brooks-trading-course-lessons-23a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell failed breakout of late-trend final flag",
+   "timeframe": "5-minute",
+   "context": "20+ bar bull leg; High 2, tight trading range or triangle just below resistance",
+   "entry": "Sell the failed upside breakout of that flag (mirror for bear)",
+   "stop": "Not specified",
+   "exit": "Expect trading range or reversal; target not specified",
+   "avoid": "",
+   "quote": "bl-23A-032: In a 20+ bar bull leg, a High 2, tight trading range or triangle that forms just below resistance often becomes the final flag. Sell its failed upside breakout.",
+   "id": "courses-brooks-trading-course-lessons-23a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Typical final-flag sequence",
+   "timeframe": "5-minute",
+   "context": "20+ bar trend, then H2/tight TR/triangle below resistance, breakout vacuumed to target, then failure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The usual sequence: a 20+ bar trend, then a High 2, tight trading range or triangle just below resistance, then a breakout that is \"vacuumed\" to the target, then failure and a trading range or reversal",
+   "id": "courses-brooks-trading-course-lessons-23a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop buying breakout of sideways flag after 20+ bar trend",
+   "timeframe": "5-minute",
+   "context": "Sideways flag of 10+ bars after 20+ bar trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying its breakout",
+   "quote": "bl-23A-005: A sideways flag of 10 or more bars that forms after a 20+ bar trend counts as a possible final flag. Stop buying its breakout.",
+   "id": "courses-brooks-trading-course-lessons-23a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "20+ bar pullback is ~50/50",
+   "timeframe": "5-minute",
+   "context": "Pullback lasting ~20 bars becomes a trading range (Brooks also says 10-20 bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Once a pullback lasts about 20 bars it is a trading range. The odds of reversal and resumption are then roughly equal, and 80% of range breakouts fail",
+   "id": "courses-brooks-trading-course-lessons-23a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fade trading range breakouts",
+   "timeframe": "5-minute",
+   "context": "Breakouts from trading ranges; 80% fail (untested candidate rule)",
+   "entry": "Favour fading the breakout",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "bl-23A-030: 80% of breakouts from trading ranges fail. Favour fading them.",
+   "id": "courses-brooks-trading-course-lessons-23a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Block breakout buys after buy climaxes",
+   "timeframe": "5-minute",
+   "context": "Series of buy climaxes with little pullback; expect 10+ bar, 2+ leg correction",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakout buys",
+   "quote": "bl-23A-025 / -028: A series of buy climaxes with little pullback makes a correction of 10 or more bars and two or more legs likely. Block breakout buys.",
+   "id": "courses-brooks-trading-course-lessons-23a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge top / ii at measured-move target short",
+   "timeframe": "5-minute",
+   "context": "Wedge top or ii at measured-move target after possible final flag",
+   "entry": "Sell below the ii low",
+   "stop": "Not specified",
+   "exit": "Expect 10+ bars sideways to down",
+   "avoid": "",
+   "quote": "bl-23A-021 / -023: A wedge top or ii at a measured-move target after a possible final flag points to 10 or more bars sideways to down. Sell below the ii low.",
+   "id": "courses-brooks-trading-course-lessons-23a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed final-flag breakout HL/LH reversal",
+   "timeframe": "5-minute",
+   "context": "Suspected final flag; breakout fails before new trend extreme",
+   "entry": "Enter reversal at the resulting higher low (bear trend) or lower high (bull trend)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "bl-23A-010: A breakout from a suspected final flag that fails before reaching a new extreme is a higher-low (or lower-high) reversal entry.",
+   "id": "courses-brooks-trading-course-lessons-23a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip first counter-trend signal, take second entry",
+   "timeframe": "5-minute",
+   "context": "After 3-4 strong trend bars",
+   "entry": "Second counter-trend entry only",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "First counter-trend signal",
+   "quote": "bl-23A-022 / -047: Skip the first counter-trend signal after 3-4 strong trend bars and take the second entry.",
+   "id": "courses-brooks-trading-course-lessons-23a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal from strong trend becomes flag",
+   "timeframe": "5-minute",
+   "context": "After 5 consecutive trend bars, tight channel or strong breakout; expect second leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading the first reversal",
+   "quote": "bl-23A-007 / -009 / -034: After 5 consecutive trend bars, a tight channel or a strong breakout, expect the first reversal to become a flag, followed by a second leg.",
+   "id": "courses-brooks-trading-course-lessons-23a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Quick profits when final flag suspected",
+   "timeframe": "5-minute",
+   "context": "Current flag fits final-flag checklist",
+   "entry": "Look for the reversal trade",
+   "stop": "",
+   "exit": "Take quick profits on with-trend trades",
+   "avoid": "",
+   "quote": "When a final flag is suspected, take quick profits on with-trend trades and look for the reversal trade",
+   "id": "courses-brooks-trading-course-lessons-23a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measured move projection locates final flags",
+   "timeframe": "5-minute",
+   "context": "Project measured move from breakout to find resistance/support",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bl-23A-018 / -035 / -043: Project the measured move from the breakout to find the resistance or support where final flags tend to form.",
+   "id": "courses-brooks-trading-course-lessons-23a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second reversal up at support after final bear flag",
+   "timeframe": "5-minute",
+   "context": "At support after possible final bear flag",
+   "entry": "Buy the second reversal up",
+   "stop": "Not specified",
+   "exit": "Expect two legs up",
+   "avoid": "",
+   "quote": "bl-23A-039 / -041: At support after a possible final bear flag, a second reversal up is a buy for two legs.",
+   "id": "courses-brooks-trading-course-lessons-23a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

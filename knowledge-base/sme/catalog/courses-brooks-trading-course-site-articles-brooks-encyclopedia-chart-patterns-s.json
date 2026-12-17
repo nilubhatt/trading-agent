@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/brooks-encyclopedia-chart-patterns-sampler.md",
+ "hash": "e438c8e96faf0452",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Only the product description was readable; the sampler slides were not fetched, so no specific patterns, entries, stops, exits or test results are given. No candidate rules listed.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Four versions per Brooks pattern",
+   "timeframe": "any",
+   "context": "Brooks classifies swing-trade patterns into buy, sell, failed buy, failed sell versions; ~100 basic patterns x 4 = ~400 sections",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "each pattern has four versions: buy, sell, failed buy,\n  failed sell",
+   "id": "courses-brooks-trading-course-site-articles-brooks-encyclopedia-chart-patterns-s-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/brooks-encyclopedia-chart-patterns-sampler.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Recognise pattern then study what may follow",
+   "timeframe": "any",
+   "context": "Identify what the market is doing, then look at examples of that pattern to see likely continuation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Use: recognise what the market is\n  doing, then look at examples of that pattern to see what may follow.",
+   "id": "courses-brooks-trading-course-site-articles-brooks-encyclopedia-chart-patterns-s-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/brooks-encyclopedia-chart-patterns-sampler.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test failed versions only where Brooks names them",
+   "timeframe": "any",
+   "context": "Research design idea (not a trading rule): test setups in all four versions, but limit to cases where Brooks names the failed form to avoid multiplying trial count",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Applying four-version testing to every setup (inflates number of trials)",
+   "quote": "applying it everywhere would multiply the trial count, so only do it where Brooks names the\n  failed form.",
+   "id": "courses-brooks-trading-course-site-articles-brooks-encyclopedia-chart-patterns-s-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/brooks-encyclopedia-chart-patterns-sampler.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

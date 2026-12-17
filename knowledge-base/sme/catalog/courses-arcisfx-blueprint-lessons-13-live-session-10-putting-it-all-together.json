@@ -1,0 +1,172 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+ "hash": "b62c7c0ab9ba0645",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:24:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Section 4 and spoken commentary not captured. 'The Triple Surge' pattern undefined. No test results reported. Source is a swing-trading system (weekly/daily/4H/1H) for forex/CFDs; intraday timeframe mapping and the 5/13 EMA rule are the note-taker's untested proposals. Fourth MA (20?) unresolved. BOPB pullback depth, 'near a level' distance, take-profit placement, and trailing method are not specified numerically. Hedging approach not compatible with hard stops.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Multi-timeframe structure (weekly/daily-4H/1H)",
+   "timeframe": "weekly, daily, 4H, 1H (notes map to daily, 15m/1H, 1m/5m intraday)",
+   "context": "Weekly for long-term direction and major S/R; daily/4H confirm trend and find setups; 1H refines entries/exits",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Higher timeframe (his weekly → our daily) for bias and levels.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "EMA 5/13 crossover + engulfing in HTF trend near level (to test)",
+   "timeframe": "entry on 1m/5m; setup 15m/1H; bias daily",
+   "context": "Higher-timeframe trend aligned per 50/100/200 SMA; price near a level",
+   "entry": "EMA 5/13 crossover on entry timeframe confirmed by an engulfing candle, in HTF trend direction",
+   "stop": "Invalidation set before entry; mapped to fixed $100 stop",
+   "exit": "Trail stop once ahead; partials at Fib extension 1.272/1.618 or Bollinger reversal",
+   "avoid": "Against the higher-timeframe trend; untested — notes call it a rule to test",
+   "quote": "**Concrete entry rule to test:** EMA 5/13 crossover on the entry timeframe, confirmed by an engulfing candle, in the direction of the higher-timeframe trend (50/100/200 SMA alignment), near a level.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "BOPB (breakout of pattern + pullback)",
+   "timeframe": "his daily/4H setups, 4H/1H entry timing",
+   "context": "Pattern such as channel, triangle, head-and-shoulders, flag identified on setup timeframe",
+   "entry": "Breakout of pattern, then enter on pullback (or candlestick confirmation)",
+   "stop": "Clear invalidation level set before entering",
+   "exit": "Predefined take-profit or when setup invalidated",
+   "avoid": "",
+   "quote": "Entries via **BOPB** (breakout of pattern + pullback) or candlestick confirmation; set clear invalidation levels **before** entering.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trailing stop and partial profits",
+   "timeframe": "any",
+   "context": "Trade moving in your favour",
+   "entry": "",
+   "stop": "Move stop to lock in profit as trade moves in favour",
+   "exit": "Partial profits at Fibonacci extensions or Bollinger Band reversals",
+   "avoid": "",
+   "quote": "**Trailing stops:** move the stop to lock in profit as the trade moves in your favour; **take partial profits at Fibonacci extensions or Bollinger Band reversals.**",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit at target or invalidation",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at predefined take-profit or when setup invalidated",
+   "avoid": "",
+   "quote": "Exit at predefined take-profit or when the setup is invalidated.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Don't stack correlated bets",
+   "timeframe": "any",
+   "context": "Long SPY + QQQ + XLK at once counts as one big long; cap correlated exposure in risk gate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Multiple simultaneous same-direction trades in correlated ETFs",
+   "quote": "Correlation rule: don't stack the same bet (e.g. long SPY + QQQ + XLK at once counts as one big long). Good for the risk gate: cap correlated exposure.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Indicator set",
+   "timeframe": "any",
+   "context": "50/100/200 SMA for trend and dynamic S/R; Fib 38.2/50/61.8/78.6; Bollinger 2.5 or 3 deviations for extremes; stochastic/RSI divergence and OB/OS for confirmation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MAs 50/100/200 SMA for trend and dynamic S/R; Fib 38.2/50/61.8/78.6; Bollinger at 2.5 or 3 deviations for extremes; stochastic/RSI divergence and overbought/oversold for confirmation.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Check high-impact news before trading",
+   "timeframe": "pre-session",
+   "context": "Economic calendar for high-impact events; COT for institutional sentiment",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Economic calendar (MyFXBook) for high-impact events; COT for institutional sentiment.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Hedging instead of stops conflicts with hard stops",
+   "timeframe": "swing",
+   "context": "Source uses hedges (open short hedge if long dips below key level) instead of stop loss; notes say this doesn't fit hard stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Hedging in place of stops for the agent",
+   "quote": "hedging doesn't fit our hard stops.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Journal every trade",
+   "timeframe": "post-session",
+   "context": "Record reasons for entries/exits; review failed setups",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Journal every trade (including reasons for hedging/exiting); review failed setups; refine from lessons and changing conditions.",
+   "id": "courses-arcisfx-blueprint-lessons-13-live-session-10-putting-it-all-together-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/13-live-session-10-putting-it-all-together.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

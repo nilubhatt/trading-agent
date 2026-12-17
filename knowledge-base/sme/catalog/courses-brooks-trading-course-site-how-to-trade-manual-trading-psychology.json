@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+ "hash": "1706446d43fdb0a9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:03:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete entry/stop chart rules; Major Trend Reversal not defined here. Probabilities (40%, 60%, 90%) are Brooks' estimates, not test results. Examples are Emini and EURUSD, not the ETFs. Candidate rules are explicitly untested; references (B5, X65, #7, #15) are defined elsewhere. Cost impact on 2R arithmetic not quantified.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Swing trade by default with target >= 2x risk",
+   "timeframe": "intraday",
+   "context": "Most traders, especially beginners; ~90% of trades have 40-60% probability",
+   "entry": "",
+   "stop": "",
+   "exit": "Target at least twice the potential loss",
+   "avoid": "",
+   "quote": "**Most traders, especially beginners, should only swing trade**: a target at least **twice** the\n  potential loss.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Probability distribution of trades",
+   "timeframe": "",
+   "context": "Basis for 2x reward being mathematically sound",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About **90%** of trades have a probability between **40% and 60%**, so ≥ 2x reward is\n  mathematically sound.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Emini 2-point stop / 4-point target 40/40/20 split",
+   "timeframe": "intraday",
+   "context": "Emini example",
+   "entry": "",
+   "stop": "2 points",
+   "exit": "4-point target",
+   "avoid": "",
+   "quote": "about **40%** of trades make 4+ points, about\n  **40%** lose 2 points, the other **20%** are small wins and losses that roughly offset → positive\n  Trader's Equation.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't manage a swing as a scalp",
+   "timeframe": "intraday",
+   "context": "Swing trade planned with large target",
+   "entry": "",
+   "stop": "Planned stop (e.g. 20 pips)",
+   "exit": "Hold to planned target (e.g. 100 pips); taking small profit (10 pips) early loses over time",
+   "avoid": "Early profit-taking on swing setups",
+   "quote": "short what looks like a strong top planning a **100-pip**\n  target with a **20-pip** stop, but always take **10 pips**: over time this loses.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Only scalp at >= 60% probability",
+   "timeframe": "intraday",
+   "context": "Scalp = reward about equal to risk; typical swing setup succeeds ~40%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Risking 10 to make 10 on a ~40% swing setup",
+   "quote": "**Only scalp when the probability is 60% or higher.**",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Typical swing success rate ~40%",
+   "timeframe": "",
+   "context": "A long or short swing rarely has less than 40% chance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A typical swing setup succeeds about **40%** of the time; risking 10 to make 10 on it loses.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Large-reward trades profitable at 40% win rate",
+   "timeframe": "",
+   "context": "Reward >= 2x risk, managed well",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "managed well with reward ≥ **2x** risk, make money even while losing **60%** of trades.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in by beginners",
+   "timeframe": "intraday",
+   "context": "Adding to a 'pullback' that is really a reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unplanned scaling in; losses grow far beyond plan",
+   "quote": "Beginners who scale in usually scale into the wrong\n  trades (adding to a \"pullback\" that is really a reversal), and losses grow far beyond plan.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Position size: 'I don't care' size then 50-75% smaller",
+   "timeframe": "",
+   "context": "Position sizing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trade an \"I don't care\" size, then **50-75% smaller**",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs risk/reward trade-off",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Higher probability always costs something: more risk or less reward.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Major Trend Reversals as starting setup",
+   "timeframe": "",
+   "context": "Beginners swing trading",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Major Trend Reversals** are a good place to start.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate gate for 1R variants (untested)",
+   "timeframe": "5-minute",
+   "context": "Interpretation by notes authors, not Brooks; untested",
+   "entry": "Run 1R variant only if host setup's P(+1R before -1R) >= 60% after costs on design years",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a 1R variant is run only if its host setup's measured P(+1R before -1R) is ≥ 60%\n  after costs on design years.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Break-even win rate at 2R",
+   "timeframe": "",
+   "context": "Notes' interpretation; before costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "at 2R a win rate just over 33% breaks even before costs;\n  he expects about 40% plus scratches.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-psychology-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-psychology.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

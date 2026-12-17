@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+ "hash": "ae4e1835b7c69dd0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:25:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No exit/target rules, no win rates or test results. Divergence confirmation signal is vague. Examples are EURUSD/BTCUSD daily/4H, not the agent's ETFs; intraday adaptation (15m divergence, 5m trigger) is the note-taker's suggestion. Spoken commentary and section 4 onward not captured; 'hedge' as stop alternative is unexplained; One Up–One Down pattern defined only loosely.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Risk management is number one priority",
+   "timeframe": "any",
+   "context": "General framing from the course foreword",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading without risk management",
+   "quote": "**Risk management is the number one priority** (\"trading without it is speeding without brakes\").",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Application skill over patterns",
+   "timeframe": "any",
+   "context": "Patterns/indicators are the easy part; skill is knowing when/how to apply them alone and combined",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The skill is knowing when and how to apply them alone and in combination.",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bearish RSI/stochastic divergence",
+   "timeframe": "shown on 4H/daily; notes suggest 15m divergence with 5m trigger",
+   "context": "Price making higher highs (e.g. inside a rising channel) while RSI and stochastic make lower highs",
+   "entry": "Only after confirming price action or another signal (not specified exactly)",
+   "stop": "Beyond key levels",
+   "exit": "Not specified",
+   "avoid": "Strong trends, where divergence can produce false reversals",
+   "quote": "divergence in a strong trend can produce false reversals; wait for confirming price action or another signal, and put the stop beyond key levels",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Indicator panel used",
+   "timeframe": "daily/4H",
+   "context": "RSI with 70/30 bands, divergence detection and Bollinger bands on RSI; stochastic; MACD; four MAs; demand zones after MSBs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**RSI (bands 70/30, with a divergence-detection option and Bollinger bands on the RSI)**, **stochastic**, **MACD**",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candle-close confirmation",
+   "timeframe": "any (signals only on closed bars)",
+   "context": "Candlestick pattern signals",
+   "entry": "Act only after the signal candle fully closes",
+   "stop": "Just below the pattern (or hedge)",
+   "exit": "",
+   "avoid": "Premature entries before close, which create false signals",
+   "quote": "Rule: **wait for the candle to fully close** before acting; premature entries create false signals. **Stop just below the pattern** (or hedge).",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candlestick reversal patterns",
+   "timeframe": "any; shown on BTC 4H",
+   "context": "Engulfing, piercing (2nd closes above midpoint of 1st bearish candle), inverted hammer in downtrend, hanging man in uptrend, morning/evening star, island reversal, abandoned baby; example: engulfing at MA after pullback then continuation",
+   "entry": "After the pattern candle fully closes",
+   "stop": "Just below the pattern",
+   "exit": "Not specified",
+   "avoid": "Acting before candle close",
+   "quote": "Piercing (bullish two-candle pattern; second closes above the midpoint of the first bearish candle).",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Marching soldier continuation",
+   "timeframe": "any",
+   "context": "Consecutive candles of similar range indicate trend strength/continuation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Marching soldier\" (consecutive candles of similar range: trend strength/continuation).",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend line validity: 3+ touches",
+   "timeframe": "any",
+   "context": "Line connects at least two highs/lows; valid with at least three touches; combine with RSI, stochastic, MACD",
+   "entry": "",
+   "stop": "Below the trend line (or hedge) in case of break",
+   "exit": "",
+   "avoid": "Forcing lines to fit your bias; false breakouts",
+   "quote": "Connects at least two highs or lows; **a valid trend line has at least three touches.** Combine with RSI, stochastic, MACD.",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend line stop and no bias fitting",
+   "timeframe": "any",
+   "context": "Trading off trend lines",
+   "entry": "",
+   "stop": "Below the trend line",
+   "exit": "",
+   "avoid": "Forcing lines to fit bias",
+   "quote": "Don't force lines to fit your bias. Stop below the trend line (or hedge) in case of a break.",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "S/R combined with confirmation",
+   "timeframe": "any",
+   "context": "Horizontal support/resistance zones where price reverses or breaks out; combine with candle patterns or divergence",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Key zones where price reverses or breaks out; combine with candlestick patterns or divergence for higher probability.",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size so structural stop equals ~$100",
+   "timeframe": "intraday 5m",
+   "context": "Note-taker's adaptation for the agent",
+   "entry": "",
+   "stop": "Just beyond the signal candle/pattern",
+   "exit": "",
+   "avoid": "",
+   "quote": "size the position so the structural stop equals ~$100",
+   "id": "courses-arcisfx-blueprint-lessons-17-swing-trading-essentials-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/17-swing-trading-essentials.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+ "hash": "574ee07d802f1122",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:24:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from frames only; spoken commentary and the indices quirks/tips section not captured. No concrete entry/stop/exit levels, RSI thresholds, ATR multiples or test results. 'Agent mapping' items are note-taker interpretations, not stated by the course. Market-hours peak times not specified for US ETFs.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Liquidity first",
+   "timeframe": "any",
+   "context": "Instrument selection",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Illiquid instruments",
+   "quote": "trade liquid instruments for tighter spreads, better fills and more reliable chart patterns.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size to instrument volatility",
+   "timeframe": "any",
+   "context": "Some instruments swing wildly, some are stable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "some swing wildly, some are stable; adjust position size and risk to match.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "US dollar correlation",
+   "timeframe": "any",
+   "context": "USD moves commodities; trade with bigger picture in mind",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the US dollar moves commodities and forex; trade with the bigger picture in mind.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Indices trend well",
+   "timeframe": "any",
+   "context": "Very liquid; move with macro events and earnings season; trend especially in strong bull/bear markets",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "very liquid; move with macro events and earnings season; **trend well, especially in strong bull or bear markets.**",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Earnings gap risk",
+   "timeframe": "any",
+   "context": "Individual stocks: big gaps around earnings; check earnings calendar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Earnings windows",
+   "quote": "big gap risk around earnings; beware meme-stock pump-and-dumps. Always check the earnings calendar.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Precious metals personality",
+   "timeframe": "4H/daily",
+   "context": "Rally in uncertainty; tied to USD and rates; gold trends well; react to inflation data and geopolitics",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**gold trends well, silver is more volatile with wild swings**; both react to inflation data and geopolitics.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gold trend with RSI timing",
+   "timeframe": "4H/daily for swing; smaller timeframes for RSI",
+   "context": "Gold trending",
+   "entry": "Watch RSI overbought/oversold on smaller timeframes (thresholds not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Use 4H and daily for swing trading gold; watch RSI overbought/oversold on smaller timeframes",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Agent mapping: indices trend/breakout",
+   "timeframe": "intraday",
+   "context": "Note-taker's mapping of personalities to strategy",
+   "entry": "Trend-following / breakout (unspecified)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**SPY/QQQ/IWM:** trend-following / breakout (his \"indices trend well\").",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Agent mapping: GLD pullback",
+   "timeframe": "intraday",
+   "context": "Trend-following",
+   "entry": "Pullback entries; RSI extremes on small timeframes for timing",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**GLD:** trend-following with pullback entries; RSI extremes on small timeframes for timing.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Agent mapping: UNG/XLE mean reversion",
+   "timeframe": "intraday",
+   "context": "Range/mean-reversion per lesson 11",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**UNG/XLE:** range/mean-reversion (lesson 11).",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "UNG",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "XLK/XLF news risk windows",
+   "timeframe": "intraday",
+   "context": "Earnings season and macro news; XLF around rate decisions/CPI",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Earnings, rate decisions, CPI",
+   "quote": "**XLK/XLF:** earnings season and macro news (XLF around rate decisions/CPI) as risk windows.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "ATR sizing per instrument",
+   "timeframe": "intraday",
+   "context": "Volatility-based sizing; size UNG smaller",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Volatility-based sizing (ATR) per instrument, consistent with \"size UNG smaller\".",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Calendar filter",
+   "timeframe": "intraday",
+   "context": "Earnings/economic calendar filter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scheduled events",
+   "quote": "Earnings/economic calendar filter again.",
+   "id": "courses-arcisfx-blueprint-lessons-12-live-session-9-personalities-of-instruments-13",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/12-live-session-9-personalities-of-instruments.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+ "hash": "5dd5516b8577b169",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:29:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased garbled transcript referring to a specific chart (bar numbers) not provided. Points are Emini points; no conversion to ETF prices given. 'Strong breakout' not defined quantitatively; measured-move basis not specified. No test results; the 60-70% figure is Brooks's estimate, flagged as testable. Internal codes (B41, X12, X65, F55, X32a, #7) are not defined here. Short-side mirror not explicitly stated.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Buy close of strong breakout, target measured move",
+   "timeframe": "5-minute (source chart, Emini)",
+   "context": "After a strong breakout (two strong bars, his bars 8-9); occurs at least three times a week",
+   "entry": "Buy the close of the second strong breakout bar (bar 9)",
+   "stop": "Below the first breakout bar (bar 8)",
+   "exit": "Limit order at the measured-move top, where many take profits; leave it as a bracket",
+   "avoid": "Do not take this for only a 1-point scalp",
+   "quote": "Trade: buy the bar-9 close, stop below bar\n  8, limit at the measured-move top (where many take profits), then \"go to Walmart and come back in a\n  couple hours.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout measured-move probability",
+   "timeframe": "5-minute",
+   "context": "After a strong breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a strong breakout (his bars 8–9): about a 60–70% chance of reaching the measured-move top before\n  the measured-move bottom. Occurs at least three times a week.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Do not scalp strong breakout bar closes",
+   "timeframe": "intraday",
+   "context": "Strong breakout bars have high probability of reaching a measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "Target the measured move instead of 1 point",
+   "avoid": "Buying the close of a strong breakout bar for a 1-point scalp",
+   "quote": "It \"does not make sense\" to buy the close of a strong breakout bar for a 1-point scalp, because such\n  setups have a high probability of reaching a measured move.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Limit scalping to rare high-probability setups",
+   "timeframe": "intraday",
+   "context": "Most traders do some scalping and swinging",
+   "entry": "Only one or two high-probability scalps a day",
+   "stop": "",
+   "exit": "",
+   "avoid": "Planning to scalp frequently",
+   "quote": "Do not plan on scalping unless only one or two high-probability scalps a\n  day.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalp rules: 2+ points, with-trend, few trades",
+   "timeframe": "intraday",
+   "context": "If scalping",
+   "entry": "With-trend only",
+   "stop": "",
+   "exit": "Target at least 2 points (Emini)",
+   "avoid": "Counter-trend limit-order trades; many trades",
+   "quote": "If scalping: at least 2 points, few trades, with-trend only, no counter-trend limit trades.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "1-point scalping needs very high win rate",
+   "timeframe": "intraday",
+   "context": "Tiny-target scalping",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "1-point scalping; most traders cannot do it",
+   "quote": "1-point scalping needs 80–90% winners; most cannot do it and successful scalpers mostly also swing.",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing goal: one 4-point trade a day",
+   "timeframe": "5-minute",
+   "context": "Several reasonable swing setups a day",
+   "entry": "E.g. buy above a signal bar or on a close above a prior level",
+   "stop": "Wide stop below an earlier swing low",
+   "exit": "About 4 points (Emini)",
+   "avoid": "",
+   "quote": "Swings: several reasonable ones a day; a goal of one 4-point trade a day is realistic (e.g. buy above\n  bar 36 or the close above 45 with a wide stop below 13 or 18).",
+   "id": "courses-brooks-trading-course-site-ask-al-scalp-swing-supplement-income-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scalp-swing-supplement-income.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

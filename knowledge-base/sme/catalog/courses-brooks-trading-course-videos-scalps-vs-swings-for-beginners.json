@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+ "hash": "31b7e03279754ac9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:21:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; bar-numbered examples unverifiable. Context quality ('good-looking context') is vague in Brooks; EMA condition and decent-bar thresholds are the notes' own. Swing size 0.20% is a translation from Emini points. No test results reported; 90%-of-days claim is untested. Stop placement for sell-the-close variant ('a recent bar's high') is unspecific.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Beginners should swing trade, not scalp",
+   "timeframe": "intraday",
+   "context": "Trader not yet consistently profitable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalping and scaling in/out as a beginner",
+   "quote": "Beginners \"are going to lose money if they focus on scalps because of the risk reward situation\"",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in done wrong loses fast",
+   "timeframe": "intraday",
+   "context": "Scalping usually requires scaling in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in and out in pieces without experience",
+   "quote": "scaling in and out in pieces makes decisions too\n  fast and complicated; done wrong, \"it's a sure way to lose money really fast\"",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B75 one bracket swing a day in first two hours",
+   "timeframe": "5-min",
+   "context": "Signal bars in bars 1-24 (variant 1-12); side = side with more good signal bars so far (F21c); tie -> first trigger wins",
+   "entry": "Stop entry 1 tick beyond first good signal bar on chosen side",
+   "stop": "1 tick beyond signal bar's other end",
+   "exit": "Limit at entry +/- swing size (0.20% of price; variant 2R); else 15:55; no discretionary exit",
+   "avoid": "Skip if risk > swing size; one trade per day per ETF",
+   "quote": "**B75. One bracket swing a day in the first two hours.** Signal bars in bars 1–24 (Brooks \"first\n  hour or two\"; variant bars 1–12).",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Beginner daily four-point plan",
+   "timeframe": "5-min",
+   "context": "Look for at least one swing daily in first hour or two",
+   "entry": "Buy above signal bar, or sell close of a bear bar",
+   "stop": "Below signal bar (long); above a recent bar's high (short)",
+   "exit": "Limit order for 4 Emini points profit, then leave",
+   "avoid": "",
+   "quote": "buy above the signal bar, stop below it, \"put\n  a limit order to take a four-point profit and then come back in an hour\"",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing size definition",
+   "timeframe": "intraday",
+   "context": "Emini minimum swing 4 points; notes translate to 0.20% of price",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"My minimum definition of a swing trade in the Emini is four points\"",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pick side by count of good signal bars (F21c)",
+   "timeframe": "5-min",
+   "context": "Bars 1-24: count good bull vs good bear signal bars; trade only side with higher count",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter side, e.g. early shorts after good bull signal bars",
+   "quote": "Count good bull and good bear signal bars from bar 1 to the current bar\n  (bars 1–24); allow only the side with the higher count",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "X65 pure bracket exit",
+   "timeframe": "intraday",
+   "context": "Exit-set variant on any entry",
+   "entry": "",
+   "stop": "Only original stop",
+   "exit": "Only stop, target or 15:55; opposite-signal early exit off",
+   "avoid": "Exiting early with small profit or small loss",
+   "quote": "if you can't stop yourself \"exiting with a one-point profit or with a\n  six-tick loss when the market goes against you\", go for a walk",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "F65 swing quality gate",
+   "timeframe": "5-min",
+   "context": "Good signal bar (close top/bottom third, body>=40%) and price on trade's side of EMA",
+   "entry": "",
+   "stop": "",
+   "exit": "Target >=2R only if gate passes; decent bar (close top/bottom half, body>=20%) only 1R target",
+   "avoid": "Conflicts with F56; test both",
+   "quote": "on the swing I'm looking for a good-looking signal bar in a\n  good-looking context",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Claim: 90% of days have early swing",
+   "timeframe": "5-min",
+   "context": "Brooks claim, untested; M65 to measure share of days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"90% of the days have a reasonable swing trade in the first hour or two\"",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Take reasonable setup rather than wait for breakout",
+   "timeframe": "5-min",
+   "context": "Setup and context look reasonably good",
+   "entry": "Take the trade",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "it's usually better just to go ahead and take\n  the trade",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalp win rates and sizes",
+   "timeframe": "intraday",
+   "context": "90% winners mostly 1-3 points; pieces approx equal swing total at higher probability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"The little pieces add up to about the same as the swing trade; they can add up to more and the\n  probability is higher\"",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "ETF scalp cost hurdle",
+   "timeframe": "intraday",
+   "context": "1R scalp needs ~70-80% win rate after spread (notes' own reading)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalps on ETFs",
+   "quote": "a 1R scalp needs a win rate near\n  70–80% after spread (M31), so swings are the default for us anyway",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy/sell the close as beginner option",
+   "timeframe": "5-min",
+   "context": "Occasional trade for not-yet-profitable traders",
+   "entry": "Buy the close / sell the close of a bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "maybe [taking] an occasional buy the\n  close, sell the close bar, which is actually a pretty good way to trade",
+   "id": "courses-brooks-trading-course-videos-scalps-vs-swings-for-beginners-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalps-vs-swings-for-beginners.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

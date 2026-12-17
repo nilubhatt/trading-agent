@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-course-update-support-resistance-trading-breakouts.md",
+ "hash": "ab16cebb1ecc0dbe",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:44:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is mostly course logistics; the sample videos on support/resistance and trading breakouts were not viewed, so no setup entries, stops or exits are given. The 1-minute wedge climax note gives no entry/stop/target details or size of the 'small reversal'. Volume guidance is stated for ES/Forex, not tested on ETFs.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Momentum concepts are central even if word not used",
+   "timeframe": "any",
+   "context": "Breakouts, exhaustion, measuring gaps, buy/sell vacuums, buying/selling pressure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Momentum: he rarely uses the word, but breakouts, exhaustion, measuring gaps, buy/sell vacuums and buying/selling pressure are all momentum concepts and central to the course.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-course-update-support-resistan-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-course-update-support-resistance-trading-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ignore volume for most traders",
+   "timeframe": "intraday",
+   "context": "ES (Emini); huge volume almost always comes with a big bar and clear context; Forex has no volume and trades fine",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Letting volume become an excuse to skip an obvious setup",
+   "quote": "Volume: most traders should ignore volume in ES",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-course-update-support-resistan-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-course-update-support-resistance-trading-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Volume focus as distraction",
+   "timeframe": "intraday",
+   "context": "Focusing on volume can stop a trader from taking an obvious setup",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using volume as a filter that overrides clear price-action setups",
+   "quote": "focusing on volume becomes \"a distraction and an excuse\" not to take an obvious setup",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-course-update-support-resistan-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-course-update-support-resistance-trading-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "1-minute wedge climax with volume/tick divergence",
+   "timeframe": "1-minute",
+   "context": "Wedge top or bottom climax on 1-minute chart showing volume and tick divergence",
+   "entry": "",
+   "stop": "",
+   "exit": "Only a small reversal often follows",
+   "avoid": "",
+   "quote": "he mentions it only when a 1-minute wedge top/bottom climax shows volume and tick divergence (a small reversal often follows)",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-course-update-support-resistan-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-course-update-support-resistance-trading-breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

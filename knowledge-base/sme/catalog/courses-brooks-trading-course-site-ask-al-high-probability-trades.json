@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+ "hash": "7a1cd31bfa8b270e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:24:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a paraphrased Q&A about one futures session (points, bar numbers); it does not define 'sharp reversal' or 'gap bar' objectively. The 12-point risk is not stated as the distance to the bar's low; that link is the KB's own interpretation. QA8, F1, X12 and R20 are referenced but not defined here. No test results are given; QA8b is marked untested. Probabilities (60-70%) are Al's estimates, not measured. The source does not say whether this applies to shorts or to specific ETFs.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Buy the close of a sharp reversal at major support (Q1, bar 62)",
+   "timeframe": "5-minute (with daily and 60-minute support)",
+   "context": "Sharp reversal after a fast decline; low at critical daily support and at the bottom of a 60-minute channel; gap bars can signal major reversals",
+   "entry": "Buy the close of the reversal bar with a mechanical 'hit the button' entry, not waiting for a pullback",
+   "stop": "Risk was about 12 points (the source's 'risk to the low' is an interpretation)",
+   "exit": "Reward at least equal to risk; about 70% chance of some measured move",
+   "avoid": "",
+   "quote": "The buy at bar 62: about a 70% chance of some measured move; buying the close risked about 12 points",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "60-70% probability with reward >= risk is a good trade",
+   "timeframe": "intraday",
+   "context": "Trade where reward is at least equal to risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "for at least as much reward; at 60–70% that is a good trade",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fast reversals need a mechanical entry",
+   "timeframe": "intraday",
+   "context": "Sharp reversal after a fast decline is hard for beginners",
+   "entry": "Enter mechanically instead of waiting for a pullback",
+   "stop": "",
+   "exit": "",
+   "avoid": "Waiting for a pullback",
+   "quote": "a sharp reversal after\n  a fast decline needs a mechanical \"hit the button\" entry, not waiting for a pullback",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Close entries easier than mid-bar; market orders when unsure in fast bars",
+   "timeframe": "intraday",
+   "context": "Choosing an entry method",
+   "entry": "Prefer bar-close entries (they can be anticipated a few minutes into the bar); use market orders when unsure in fast bars",
+   "stop": "A proper stop matters more than the entry method",
+   "exit": "An adequate target",
+   "avoid": "",
+   "quote": "Entry method matters less than a proper stop and an\n  adequate target",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "How the 62-65 spike was traded",
+   "timeframe": "5-minute",
+   "context": "Spike after the bar-62 reversal",
+   "entry": "Bought at 62; 2-point scalps such as the 63 close aiming for 4; bought the 69 low",
+   "stop": "",
+   "exit": "Made 4-5 points on 62; about 2 points on the 69 low",
+   "avoid": "",
+   "quote": "Bought at 62 (made 4–5 points), then 2-point scalps (63 close aiming for 4), bought the 69 low for about\n  2",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Stop trading when tired",
+   "timeframe": "intraday",
+   "context": "Fatigue late in the session",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when not at your best; a small edge disappears",
+   "quote": "skipped later because he was tired: a small edge vanishes when you are not at your best",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA8b close entry on sharp reversal at major support (untested candidate)",
+   "timeframe": "5-minute, bars 7-66",
+   "context": "Reversal bar's low within 0.5 x R20 of the prior day's low or the 60-minute EMA (F1 levels)",
+   "entry": "At the close of the reversal bar",
+   "stop": "Below the reversal bar's low",
+   "exit": "Target 1R and a measured move (X12)",
+   "avoid": "Untested; paper-trade first",
+   "quote": "bars 7–66, the reversal bar's low within 0.5 × R20 (O) of the prior day's low or the 60-minute EMA (F1\n  levels); enter at the close; stop below the low; target 1R and measured move (X12)",
+   "id": "courses-brooks-trading-course-site-ask-al-high-probability-trades-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/high-probability-trades.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

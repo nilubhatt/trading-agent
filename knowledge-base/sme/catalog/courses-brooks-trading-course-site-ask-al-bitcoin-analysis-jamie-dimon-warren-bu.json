@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bitcoin-analysis-jamie-dimon-warren-buffett.md",
+ "hash": "39bbcc43a3612210",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:10:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Bitcoin weekly-chart Q&A, not intraday ETF material. No specific stops, targets, bar counts or test results given. MA type/length not stated. Wedge bull flag and expanding triangle mentioned without rules. Exact multi-line quotes may not match if line breaks are normalized.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Buy pullbacks, don't chase rallies in a bull trend",
+   "timeframe": "weekly (source example); notes map it to 5-minute",
+   "context": "Bull trend; buying at the high would need a far stop (about 30% away in the Bitcoin example)",
+   "entry": "Wait for a pullback; buy above a bull bar near the moving average",
+   "stop": "Not specified beyond noting a far stop when buying high is too much risk",
+   "exit": "Not specified",
+   "avoid": "Buying high after a rally when the needed stop is too far",
+   "quote": "In a bull trend, buy pullbacks rather than chase rallies; buying\n  high needed a stop about 30% away, too much risk. Wait, or buy above a bull bar near the moving\n  average.",
+   "id": "courses-brooks-trading-course-site-ask-al-bitcoin-analysis-jamie-dimon-warren-bu-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bitcoin-analysis-jamie-dimon-warren-buffett.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy above a bull bar near the MA (B50 equivalent)",
+   "timeframe": "5-minute (per notes' interpretation)",
+   "context": "Bull trend, pullback to the moving average",
+   "entry": "Buy above a bull bar near the MA",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Chasing when stop would be far",
+   "quote": "Buy above a bull bar near the MA in a bull trend: same as B50.",
+   "id": "courses-brooks-trading-course-site-ask-al-bitcoin-analysis-jamie-dimon-warren-bu-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bitcoin-analysis-jamie-dimon-warren-buffett.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pullback below bottom of bull trend often becomes trading range",
+   "timeframe": "weekly (source example)",
+   "context": "After three legs up with pullbacks, price pulls back below the bottom of the bull trend",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "a pullback below the bottom of a bull trend\n  usually becomes a trading range after a reversal up.",
+   "id": "courses-brooks-trading-course-site-ask-al-bitcoin-analysis-jamie-dimon-warren-bu-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bitcoin-analysis-jamie-dimon-warren-buffett.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Source is not intraday",
+   "timeframe": "n/a",
+   "context": "Bitcoin weekly analysis; portable idea maps to B50 / B4-at-EMA and F11 no-chase",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Not an intraday page.",
+   "id": "courses-brooks-trading-course-site-ask-al-bitcoin-analysis-jamie-dimon-warren-bu-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/bitcoin-analysis-jamie-dimon-warren-buffett.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

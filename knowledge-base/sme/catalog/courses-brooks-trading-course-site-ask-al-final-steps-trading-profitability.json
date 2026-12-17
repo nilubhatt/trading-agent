@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+ "hash": "d17a867e8fa5599e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:23:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a short paraphrase of a transcript. 'Strong' is not defined. The bars 20-30 example does not say what triggers the reversal or how the measured move is measured. No test results or win rates are reported, apart from the qualitative ~60% probability framing. References to F55, F80, F51, X60, X12, X10 and B5 point to internal rules that are not defined in this source.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Trade only with strong trend direction",
+   "timeframe": "intraday (5-minute per notes)",
+   "context": "Market looks strong and is moving clearly in one direction",
+   "entry": "If strong and rising, only buy; if strong and falling, only sell",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades in strong phases",
+   "quote": "if the market looks strong and is rising, only buy; if strong and falling, only sell.",
+   "id": "courses-brooks-trading-course-site-ask-al-final-steps-trading-profitability-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Recurring loss causes",
+   "timeframe": "intraday",
+   "context": "Al's study of his own losing trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the top or selling the bottom of trading ranges; picking tops in strong bull breakouts; betting on regression to the mean; expecting breakouts to fail",
+   "quote": "buying the top and selling the bottom of trading ranges, picking\n  tops in strong bull breakouts, betting on regression to the mean, expecting breakouts to fail",
+   "id": "courses-brooks-trading-course-site-ask-al-final-steps-trading-profitability-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Reversal up with measured-move target",
+   "timeframe": "5-minute",
+   "context": "Reversal up forming around bars 20-30; bulls' probability about 60%",
+   "entry": "Buy the reversal up around bars 20-30",
+   "stop": "Below the bar 20 low (swing extreme)",
+   "exit": "Measured-move target, roughly equal in size to the risk below bar 20",
+   "avoid": "",
+   "quote": "buy the reversal up around bars 20–30 with the stop below bar 20, expecting a measured move.",
+   "id": "courses-brooks-trading-course-site-ask-al-final-steps-trading-profitability-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "60% probability makes measured move likely",
+   "timeframe": "intraday",
+   "context": "After a reversal entry with a swing stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Once the bulls' probability is about 60%, the risk to below bar 20 is about equal to the expected\n  measured-move gain, so the measured move is likely.",
+   "id": "courses-brooks-trading-course-site-ask-al-final-steps-trading-profitability-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most days offer follow-through",
+   "timeframe": "intraday",
+   "context": "General observation on daily price action",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Something usually happens on most days that\n  suggests follow-through and probably a measured move.",
+   "id": "courses-brooks-trading-course-site-ask-al-final-steps-trading-profitability-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Read bars directly instead of trusting the industry",
+   "timeframe": "any",
+   "context": "Al's path to profitability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Curve-fit indicator software, non-trading tutors, conferences",
+   "quote": "After about ten years he threw it all out, printed charts daily and asked why each bar\n  formed.",
+   "id": "courses-brooks-trading-course-site-ask-al-final-steps-trading-profitability-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/final-steps-trading-profitability.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

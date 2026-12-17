@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/discipline/README.md",
+ "hash": "8a75d4d6d89ff1a3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:25:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No entry/exit setups; this is a process/audit document. 'Usual' levels for risk and trade counts are not defined numerically. No test results reported for spike entries, afternoon trades, or cutting winners. Allowed ranges for settings (check 6) not specified.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Auditor cannot change settings or risk gate",
+   "timeframe": "nightly review",
+   "context": "Discipline auditor is plain code; validator stays in charge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Auditor never accepts changes, edits settings, or touches $100/trade, 1% daily stop, 10% drawdown halt",
+   "quote": "It can **never** accept a change, edit the settings, or touch the risk gate and guardrails",
+   "id": "discipline-readme-01",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Held changes not applied",
+   "timeframe": "nightly review",
+   "context": "Auditor can hold back a review-agent change before testing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Held change not applied that night; logged as held with reason",
+   "quote": "A held change is not applied that night and is written to the change log as \"held\" with the reason.",
+   "id": "discipline-readme-02",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Revenge sizing flag",
+   "timeframe": "per session",
+   "context": "One of last 3 sessions lost money; needs 3 sessions history",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Risk per trade 25% above usual, or trades/day 50% above usual and at least 2 more",
+   "quote": "Risk per trade 25% above its usual level, or trades per day 50% above usual (and at least 2 more), when one of the last 3 sessions lost money.",
+   "id": "discipline-readme-03",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overtrading after strong morning",
+   "timeframe": "intraday",
+   "context": "Morning = entries before noon ET; strong = morning net >= $200",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Afternoon trade count above usual afternoon count on normal days is flagged; running P&L of such trades tracked",
+   "quote": "Morning = entries before noon ET. Strong = morning net of $200 or more. Counts afternoon trades against the usual afternoon count on normal days",
+   "id": "discipline-readme-04",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Spike entries",
+   "timeframe": "1-minute",
+   "context": "Entry right after a 1-min bar with range >= 3x median range of prior 30 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Flagged and tracked separately to learn if they help or hurt (no result reported)",
+   "quote": "Entries taken right after a 1-minute bar at least 3 times the median range of the 30 bars before it.",
+   "id": "discipline-readme-05",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cutting winners measurement",
+   "timeframe": "intraday to close",
+   "context": "For winning trades, dollars price kept moving favorably after exit until close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "This is the most the trade could have made, not a sure thing.",
+   "id": "discipline-readme-06",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Recency bias hold",
+   "timeframe": "review window",
+   "context": "Settings change proposals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Hold change unless >=20 live paper trades in group/account, >=5 sessions since last accepted change in scope, and evidence beyond today's trades",
+   "quote": "A change needs at least 20 live paper trades in its group (or account) over the review window, at least 5 sessions since the last accepted change in that scope, and evidence beyond today's trades.",
+   "id": "discipline-readme-07",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rule drift hold",
+   "timeframe": "20 sessions",
+   "context": "Settings change proposals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Hold a 3rd consecutive change pushing one setting the same way, or a move over half its allowed range within 20 sessions",
+   "quote": "A change that would make 3 changes in a row pushing one setting the same way, or move it more than half its allowed range within 20 sessions.",
+   "id": "discipline-readme-08",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Manual overrides logged and replayed",
+   "timeframe": "daily",
+   "context": "Any pause, resume, signing settings, clearing drawdown halt, manual Alpaca action",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On a day with an override, the day is replayed from its saved bars without the override and the email compares the two.",
+   "id": "discipline-readme-09",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Settings change only after paper results",
+   "timeframe": "first weeks",
+   "context": "Early paper trading: check 5 holds all changes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Settings change only once real paper results back the change.",
+   "id": "discipline-readme-10",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pause behavior",
+   "timeframe": "runner checks every minute",
+   "context": "Human-only pause, e.g. before CPI at 8:30",
+   "entry": "No new trades or TradingView entries while paused",
+   "stop": "Stops still run",
+   "exit": "Exits and TradingView exits still go through",
+   "avoid": "",
+   "quote": "Pause also refuses new TradingView entries; TradingView exits still go through.",
+   "id": "discipline-readme-11",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Thresholds only by Nil-deployed code",
+   "timeframe": "",
+   "context": "Constants in discipline.py",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Nightly review cannot change thresholds",
+   "quote": "only a code change that Nil deploys can change them. The nightly review can't.",
+   "id": "discipline-readme-12",
+   "source": "knowledge-base/discipline/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

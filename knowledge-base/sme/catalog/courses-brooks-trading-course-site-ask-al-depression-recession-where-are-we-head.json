@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/depression-recession-where-are-we-heading.md",
+ "hash": "ecac030931a2bcb0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:22:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a 2020 macro opinion with no entries, stops, exits or test results. 'Extreme buy climax' is not defined quantitatively; refers to F20 and late-2017 posts not included here. The macro forecasts (depression, 60% loss) are historical opinion, not tradable rules.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "After extreme higher-timeframe buy climaxes, expect trading range with many reversals",
+   "timeframe": "daily/weekly/monthly context",
+   "context": "Extreme buy climaxes on daily, weekly and monthly charts; source applies it as trading-range daily context (F20)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after extreme higher-timeframe climaxes,\n  expect trading-range behaviour (many reversals), which is our trading-range daily context (F20).",
+   "id": "courses-brooks-trading-course-site-ask-al-depression-recession-where-are-we-head-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/depression-recession-where-are-we-heading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Market ahead of fundamentals cannot be measured",
+   "timeframe": "daily/weekly/monthly",
+   "context": "Judgment from charts only; confirmed years later; extreme buy climaxes make 'too far, too fast' more likely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "You cannot measure it; it is an assumption from charts, confirmed only years later.",
+   "id": "courses-brooks-trading-course-site-ask-al-depression-recession-where-are-we-head-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/depression-recession-where-are-we-heading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "2020 macro view: lower prices, then possible major trend reversal and trading range",
+   "timeframe": "60-minute/higher",
+   "context": "April 2020 historical opinion; expected test of last week's 60-minute low or a bit below, then perhaps major trend reversal and trading range; months of trading range expected",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Expected lower prices first (last week's 60-minute low or a bit below), then perhaps a major trend\n  reversal and a trading range.",
+   "id": "courses-brooks-trading-course-site-ask-al-depression-recession-where-are-we-head-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/depression-recession-where-are-we-heading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Macro view not codeable intraday; no new rules",
+   "timeframe": "5-minute",
+   "context": "Source notes only portable idea is TR daily context, same as F20",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "None new (TR daily context after climaxes: same as F20's context).",
+   "id": "courses-brooks-trading-course-site-ask-al-depression-recession-where-are-we-head-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/depression-recession-where-are-we-heading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

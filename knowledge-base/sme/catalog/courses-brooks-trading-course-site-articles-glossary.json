@@ -1,0 +1,586 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+ "hash": "68e920483d368435",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:04:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Glossary only: definitions, no complete setups with stops/exits or test results. Many numbers are Emini-specific (points, ticks) and are not translated to ETF prices beyond the QQQ 10-cent example. 'Good context', 'strong', 'clear breakout' are undefined. Probabilities are Brooks's estimates, not tested results; rules.md definitions take precedence for testing.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Brooks probability words as numbers",
+   "timeframe": "any",
+   "context": "Reading Brooks text: likely/probably/usually = at least 60%; unlikely = at most 40%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "at least 60% certain. **Unlikely**: at most 40% certain.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "20 moving average gap bars (20GB)",
+   "timeframe": "intraday bars, 20-bar EMA",
+   "context": "20+ consecutive bars not touching the 20-bar EMA; the first touch afterwards often leads to a test of the trend's extreme",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "twenty or more bars in a row that never touch the moving average;",
+   "id": "courses-brooks-trading-course-site-articles-glossary-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First moving average gap bar",
+   "timeframe": "intraday bars, 20-bar EMA",
+   "context": "First bar not touching the MA in a strong trend often leads to a test of the trend's extreme",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "strong trend often leads to a test of the trend's extreme.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Barbwire: wait",
+   "timeframe": "intraday bars",
+   "context": "3+ mostly overlapping bars, at least one doji",
+   "entry": "Wait for a clear breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading inside barbwire",
+   "quote": "three or more mostly overlapping bars, at least one a doji; wait for a clear breakout.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big up, big down confusion (BUBDC/BDBUC)",
+   "timeframe": "intraday bars",
+   "context": "Big bar one way followed by big bar the other way with confusion: trading range likely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "big confusion, so a trading range is likely.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout mode: first breakout often reverses",
+   "timeframe": "intraday bars",
+   "context": "Setup (often a range) where breakout either way should follow through about equally",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "equally; the first breakout often reverses.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout pullback",
+   "timeframe": "intraday bars",
+   "context": "After a breakout, a small pullback of about 1–5 bars",
+   "entry": "Setup for the breakout to resume (exact trigger not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a small pullback of about 1–5 bars after a breakout, a setup for the breakout",
+   "id": "courses-brooks-trading-course-site-articles-glossary-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy/sell climax",
+   "timeframe": "intraday bars",
+   "context": "One or more big trend bars closing near their extremes; usually followed by a pause or reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "one or more big trend bars closing near their extremes; usually",
+   "id": "courses-brooks-trading-course-site-articles-glossary-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Climax usually reverses into a range",
+   "timeframe": "any",
+   "context": "A move too far too fast reverses, usually into a trading range rather than opposite trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a move that went too far too fast and reverses, usually into a trading range rather than an",
+   "id": "courses-brooks-trading-course-site-articles-glossary-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the close / sell the close trend",
+   "timeframe": "intraday bars",
+   "context": "Two or more trend bars closing near their extremes, in good context",
+   "entry": "At the closes or beyond the bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Without good context (undefined)",
+   "quote": "their extremes; in good context traders enter at the closes or beyond the bars.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Countertrend trading loses for most",
+   "timeframe": "any",
+   "context": "Trades against the always-in direction",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades; countertrend scalps usually a mistake",
+   "quote": "a trade against the always-in direction; a losing approach for most traders.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Directional probability ~50%",
+   "timeframe": "any",
+   "context": "Chance price moves X one way before X the other is about 50% for equal distances",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the chance price moves X one way before X the other way; about 50% for",
+   "id": "courses-brooks-trading-course-site-articles-glossary-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed failure",
+   "timeframe": "intraday bars",
+   "context": "A failed breakout that itself fails; original breakout resumes; more reliable second signal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a failed breakout that itself fails, so the original breakout resumes; a more",
+   "id": "courses-brooks-trading-course-site-articles-glossary-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalp targets need overshoot to fill",
+   "timeframe": "intraday",
+   "context": "Limit target fills usually need a bit more than the target: ~12 cents for a 10-cent QQQ target",
+   "entry": "",
+   "stop": "",
+   "exit": "Allow price to exceed target slightly for fill",
+   "avoid": "",
+   "quote": "~6 ticks for a 4-tick Emini target, ~12 cents for a 10-cent",
+   "id": "courses-brooks-trading-course-site-articles-glossary-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Final flag",
+   "timeframe": "intraday bars",
+   "context": "Sideways pause late in a trend; its with-trend breakout often fails and reverses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "usually a sideways pause late in a trend; its with-trend breakout often fails and",
+   "id": "courses-brooks-trading-course-site-articles-glossary-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "FOMC timing",
+   "timeframe": "intraday",
+   "context": "Fed rate announcement at 14:00 ET",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the Federal Reserve's rate meeting and 14:00 ET announcement.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "ii / iii breakout mode",
+   "timeframe": "intraday bars",
+   "context": "2-3 consecutive inside bars at end of a leg = breakout mode; iii somewhat more reliable; bodies-only ii less reliable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "two / three consecutive inside bars; breakout mode at the end of a leg; iii somewhat more",
+   "id": "courses-brooks-trading-course-site-articles-glossary-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Minor trend reversal odds",
+   "timeframe": "intraday bars",
+   "context": "Minor reversal usually becomes a pullback or range; about 20% become an opposite trend; after ~20 bars may be a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a small reversal that usually becomes a pullback or range; about 20% grow",
+   "id": "courses-brooks-trading-course-site-articles-glossary-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Major trend reversal",
+   "timeframe": "intraday bars",
+   "context": "Breaks the trend channel then tests the old extreme; tops are double tops, bottoms double bottoms",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a reversal that breaks the trend channel and tests the old extreme; tops are",
+   "id": "courses-brooks-trading-course-site-articles-glossary-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Midday reversal timing",
+   "timeframe": "5-minute",
+   "context": "Reversal mid-session, sometimes around bar 40–41",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a reversal in the middle of the session, sometimes around bar 40–41.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening reversal window",
+   "timeframe": "intraday",
+   "context": "Reversal in roughly the first 60–90 minutes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a reversal in roughly the first hour (60–90 minutes).",
+   "id": "courses-brooks-trading-course-site-articles-glossary-21",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Surprise bar second leg",
+   "timeframe": "intraday bars",
+   "context": "Unexpectedly big trend bar usually followed by at least a small second leg, mostly affecting next 5–20 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "an unexpectedly big trend bar; usually followed by at least a small second leg, mostly",
+   "id": "courses-brooks-trading-course-site-articles-glossary-22",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Dominant feature",
+   "timeframe": "intraday",
+   "context": "Huge surprise bar tends to set direction for rest of day or longer",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a huge surprise bar that tends to set the direction for the rest of the day, or",
+   "id": "courses-brooks-trading-course-site-articles-glossary-23",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trader's equation",
+   "timeframe": "any",
+   "context": "Take a trade only if P × reward > (1 − P) × risk; if unsure assume 40–50% and aim for 2 × reward",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades where equation unclear or barely positive, or odds 50% or less (risky)",
+   "quote": "take a trade only if probability × reward beats (1 − probability) × risk; if",
+   "id": "courses-brooks-trading-course-site-articles-glossary-24",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing trade profile",
+   "timeframe": "intraday",
+   "context": "Held through pullbacks; usually reward ≈ 2 × risk with 40–50% odds (Emini 4+ points)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a trade held through pullbacks; for the Emini, 4+ points, usually reward ≈ 2 × risk with",
+   "id": "courses-brooks-trading-course-site-articles-glossary-25",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ten bars, two legs",
+   "timeframe": "intraday bars",
+   "context": "Minimum expected correction after a reversal: ~10 bars and two legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the minimum expected correction after a reversal: about 10 bars and two legs.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-26",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Triangle breakout odds",
+   "timeframe": "intraday bars",
+   "context": "Range with 5+ reversals; ~50% odds of breakout either way",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a range with 5+ reversals; roughly 50% odds of a breakout either way.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-27",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wedge flag: first signal",
+   "timeframe": "intraday bars",
+   "context": "Three-push wedge pullback in a trend",
+   "entry": "Take the first signal (with trend)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a wedge-shaped three-push pullback in a trend; taken on the first signal since it is with",
+   "id": "courses-brooks-trading-course-site-articles-glossary-28",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wedge reversal: second signal",
+   "timeframe": "intraday bars",
+   "context": "Wedge against the trend",
+   "entry": "Second signal usually safer unless wedge very strong",
+   "stop": "",
+   "exit": "",
+   "avoid": "First signal of a weak counter-trend wedge",
+   "quote": "a wedge against the trend; a second signal is usually safer unless the wedge is very",
+   "id": "courses-brooks-trading-course-site-articles-glossary-29",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Tight trading range",
+   "timeframe": "intraday bars",
+   "context": "2+ heavily overlapping bars; swings too small for stop entries to profit; limit-order market",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop entries in a TTR",
+   "quote": "two or more heavily overlapping bars whose swings are too small for stop",
+   "id": "courses-brooks-trading-course-site-articles-glossary-30",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small pullback trend",
+   "timeframe": "intraday bars",
+   "context": "Strong trend with pullbacks of only 1–3 bars; tight range over 10 bars can qualify if shallow",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a strong trend with pullbacks of only 1–3 bars; a tight range",
+   "id": "courses-brooks-trading-course-site-articles-glossary-31",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Exhaustion gap",
+   "timeframe": "intraday bars",
+   "context": "Unusually big trend bars late in a trend usually followed by at least a minor reversal; known only in hindsight",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "unusually big trend bars late in a trend, usually followed by at least a minor",
+   "id": "courses-brooks-trading-course-site-articles-glossary-32",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Shrinking stairs",
+   "timeframe": "intraday bars",
+   "context": "3+ trending extremes with each breakout smaller: fading momentum",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "three or more trending extremes where each new breakout is smaller; momentum is",
+   "id": "courses-brooks-trading-course-site-articles-glossary-33",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ignore news",
+   "timeframe": "any",
+   "context": "Brooks says news has no trading value",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading on news",
+   "quote": "Brooks says it has no trading value and should be ignored.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-34",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ETF tick size",
+   "timeframe": "any",
+   "context": "Tick = 1 cent for most ETFs; Emini numbers (0.25) must be translated",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "1 cent for most stocks and ETFs, 0.25 for the Emini.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-35",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No Globex data",
+   "timeframe": "any",
+   "context": "Overnight Globex highs/lows not available in regular-session ETF data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "available in our regular-session ETF data.",
+   "id": "courses-brooks-trading-course-site-articles-glossary-36",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/glossary.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+ "hash": "7687a9dacb4e4df9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:46:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of a single-day transcript. QA8 and QA9 are untested; no test results reported. Stop and exit for the breakout-close buy are not given. Brooks's 60-70% is a discretionary estimate, not a measured statistic. R20, B21, B65, B95/B96, F81, X10 references are defined elsewhere. Original examples were Emini, EUR/USD and gold, not the ETFs.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Close entry on big early reversal bar (QA8, B21 variant)",
+   "timeframe": "5-minute",
+   "context": "Opening climax reversal (B21) near start of day; reversal bar is good trend bar, range >= 1.5x R20, in bars 3-12",
+   "entry": "Enter at close of the reversal bar instead of on a stop beyond it",
+   "stop": "1 tick beyond the climax extreme",
+   "exit": "Targets 1R (scalp) and 2R",
+   "avoid": "Untested; to be tested against B21 stop entry",
+   "quote": "if the reversal bar is a good trend bar with\n  range ≥ 1.5 × R20 (O) in bars 3–12 (B \"near the start of the day\"; bars O), enter at its close instead\n  of on the stop. Stop 1 tick beyond the climax extreme (X10). Target 1R (scalp) and 2R. Brooks: 60–70%.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks probability estimate for close entry on bar-8 reversal",
+   "timeframe": "5-minute",
+   "context": "Early-day big reversal spike example (Sep 6, 2016 Emini)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Waiting for confirmation leaves less room, but the probability was \"at least 60%, maybe 70%\".",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Look for setups and trapped traders, not volume",
+   "timeframe": "5-minute",
+   "context": "Brooks never looks at volume",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He looks for setups and trapped traders: bar 7, a 7-bar bull micro channel inside a tight trading\n  range, looked like a sucker buy for weak longs.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late bull micro channel inside tight range traps buyers",
+   "timeframe": "5-minute",
+   "context": "Tight trading range with late micro channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a late bull micro channel inside a tight range",
+   "quote": "A late bull micro channel inside a tight range is a trap for buyers (F81 TTR blocks it).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy close of strong breakout",
+   "timeframe": "5-minute",
+   "context": "Strong breakout bar (example near bar 28)",
+   "entry": "Buy the close of the strong breakout bar",
+   "stop": "Not stated",
+   "exit": "At least a scalp; swing if held",
+   "avoid": "",
+   "quote": "Later, buying the close of\n  the strong breakout near bar 28 gave at least a scalp, a swing if held.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Room-to-target filter (QA9)",
+   "timeframe": "5-minute",
+   "context": "Little room remains to a magnet (day's low/high or measured-move target)",
+   "entry": "Only take the opposite side when little room remains",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip any entry whose distance to the day's opposite extreme (for a short, the day's low) is < 1R; untested",
+   "quote": "skip any bench entry whose distance to the day's opposite extreme (for a short,\n  the day's low) is < 1R. Basis Q2.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks took only buys near target",
+   "timeframe": "5-minute",
+   "context": "Trading day example: scalps both ways",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "when little room\n  remained to the bar-34 low target he took only buys.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-extended-discussion-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-extended-discussion.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

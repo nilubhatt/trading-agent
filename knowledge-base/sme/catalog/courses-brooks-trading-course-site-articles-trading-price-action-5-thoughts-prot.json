@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-5-thoughts-protective-stops.md",
+ "hash": "1bb710c930a6cb27",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:06:26+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Outline only; the 1:04 video was not watched. No specific stop distances, bar counts, or examples of price-action stops are given. 'Being reasonable' is undefined. No test results reported; no new candidate rules. The quotes for the mental-stops, stop-choices, and wide-stops items are copied with the source's original line breaks, so they may fail an exact-match check if line breaks are normalized.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Every trade needs a protective stop, preferably price-action based",
+   "timeframe": "any",
+   "context": "General stop placement",
+   "entry": "",
+   "stop": "Protective stop on every trade; price-action-based stops preferred",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every trader needs protective stops; for most, stops based on price action are best.",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-5-thoughts-prot-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-5-thoughts-protective-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Never use mental stops",
+   "timeframe": "any",
+   "context": "Stops protect the trader from himself",
+   "entry": "",
+   "stop": "Use actual (hard) stops, not mental stops",
+   "exit": "",
+   "avoid": "Mental stops",
+   "quote": "(1) Stops protect you from yourself. (2) There are many kinds of stops; he prefers price-action stops.\n  (3) Never use mental stops.",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-5-thoughts-prot-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-5-thoughts-protective-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops raise risk",
+   "timeframe": "any",
+   "context": "Choosing stop width; being reasonable is key",
+   "entry": "",
+   "stop": "Wide stops can work but increase risk per trade",
+   "exit": "",
+   "avoid": "",
+   "quote": "(4) Being reasonable is the key. (5) Wide stops can work but raise risk.",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-5-thoughts-prot-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-5-thoughts-protective-stops.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop choices in rules.md: signal-bar stop default vs swing-extreme stop (X10)",
+   "timeframe": "5-minute",
+   "context": "Internal design note; wider stop gives higher win rate but more risk (conflict 1 / measurement #27)",
+   "entry": "",
+   "stop": "Default: signal-bar stop; alternative X10: swing-extreme stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "signal-bar stop (default)\n  vs swing-extreme stop (X10). Point 5 is rules.md conflict 1 / measurement #27 (wider stop, higher win\n  rate, more risk).",
+   "id": "courses-brooks-trading-course-site-articles-trading-price-action-5-thoughts-prot-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/trading-price-action-5-thoughts-protective-stops.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

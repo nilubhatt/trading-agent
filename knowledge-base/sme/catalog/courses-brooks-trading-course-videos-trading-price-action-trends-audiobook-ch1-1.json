@@ -1,0 +1,1050 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+ "hash": "42a702e60dc22f51",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:24:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a second-hand audiobook transcript; charts/figures not seen and captions garbled. Most Brooks probabilities ('usually', 'likely') are qualitative (>=60%) and untested on ETFs; no test results reported. Tick-based numbers are Emini-specific. Candidate rules (B50-B57, X40-X42, F40-F44, M40-M45) are the note-writer's interpretations with own thresholds, not yet tested. Many setups lack explicit stops/targets in Brooks's words (e.g. MA gap bar, micro double bottom, trading-range fades).",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Baseline odds ~50/50",
+   "timeframe": "intraday",
+   "context": "Most of the session; spike phases can reach 70%+ continuation for a few bars, only once or twice a day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most of the day the odds of moving X up before X down are about 50/50; sometimes 60/40.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trader's equation",
+   "timeframe": "any",
+   "context": "Scalpers with stop > target need 70%+ win rate; most should not risk more than target",
+   "entry": "Only if reward >= risk and confidence >= 60%",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop larger than target",
+   "quote": "Take a trade if reward ≥ risk and you are ≥ 60% confident",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing win rate",
+   "timeframe": "intraday",
+   "context": "Swings for >=2R; strong breakouts can give >=60%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Swing trades for ≥ 2R win only 40–50% of the time, a few per day",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reliable patterns fail ~40%",
+   "timeframe": "any",
+   "context": "Failed patterns often evolve into larger patterns",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reliable patterns fail about 40% of the time",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong trend bar definition",
+   "timeframe": "5-min",
+   "context": "Body >= median body of last 5-10 bars, opens near one end, closes near other, closes beyond closes/highs of several prior bars, small tails; very large bar after long move may be exhaustion",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "body at least as big as the median body of the last 5–10",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Climax ends at first pause",
+   "timeframe": "5-min",
+   "context": "Pause = small bar with tail, inside bar, doji or opposite bar; climactic reversal needs climax then opposite breakout bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a small bar with a tail, an inside bar, a doji or an",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed bear spike in bull trend",
+   "timeframe": "5-min",
+   "context": "Bull trend, bear spike appears; watch next bar",
+   "entry": "Buy if next bar closes bullish (reversal failed)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Next bar is big bear trend bar (confirms reversal)",
+   "quote": "a bull close means the reversal failed, buy.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sell climax correction",
+   "timeframe": "5-min",
+   "context": "Large bear trend bar after 30+ bar bear trend with little pullback, at support",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect correction of >=2 legs, 10 bars, poking above EMA",
+   "avoid": "",
+   "quote": "trend with little pullback, at support, is a sell vacuum; expect a correction of at least 2 legs",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exhaustion bar",
+   "timeframe": "5-min",
+   "context": "Unusually large trend bar in trend of 10+ bars; big bull bar after 5-10 bull bars = buy climax",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect correction >=10 bars",
+   "avoid": "",
+   "quote": "an unusually large trend bar in a trend of 10+ bars → correction of",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Consecutive climaxes",
+   "timeframe": "5-min",
+   "context": "Second consecutive climax; strong trends often don't correct until second climax; third is unusual with high odds of 2-leg >=10-bar correction",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect 2-leg correction past EMA lasting >=1 hour",
+   "avoid": "",
+   "quote": "two-legged correction that penetrates the moving average and lasts at least an hour",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Parabolic move is buy climax",
+   "timeframe": "5-min",
+   "context": "Bar highs slope keeps increasing; correction usually 2 legs, >=10 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bar highs whose slope keeps increasing (trend channel",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakout without follow-through",
+   "timeframe": "5-min",
+   "context": "Bar after breakout closes near its low = failed breakout; experienced traders want 2nd/3rd trend bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Believing breakout after weak follow-through bar",
+   "quote": "if the bar after a breakout bar closes near",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout follow-through patterns",
+   "timeframe": "5-min",
+   "context": "After break of significant high: higher highs/lows = continuation; breakout bar, small inside bar, then bar below inside low = failure odds rise considerably",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "higher lows and highs mean higher prices are likely; a breakout bar, then a small inside bar, then a",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Collapse after quiet range",
+   "timeframe": "5-min",
+   "context": "Quiet range, ~14:00 ET two big non-overlapping bear bodies",
+   "entry": "Short close of second bear bar",
+   "stop": "Above signal bar; after another strong bear bar move to breakeven/above that bar",
+   "exit": "Hold to close; measured move = open/high of first spike bar to close/low of last",
+   "avoid": "",
+   "quote": "short the close of the second, stop above the signal bar",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend resumption day",
+   "timeframe": "5-min",
+   "context": "Strong trend on open then tight range for several hours; counter-trend false breakout 14:00-15:00 ET traps traders",
+   "entry": "With-trend after failed counter breakout",
+   "stop": "",
+   "exit": "Swing into the close",
+   "avoid": "",
+   "quote": "traps traders and is \"a great swing setup\" into the close.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Spike and channel",
+   "timeframe": "5-min",
+   "context": "Channel start usually tested within a day or two; channels often end on third push then 2-leg move back; trend channel line overshoot usually fails within ~5 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "treat a bull channel as a bear flag; a rare breakout above the trend channel line usually fails",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Moving-average gap bar",
+   "timeframe": "5-min",
+   "context": "Strong bull trend; pullback bar entirely below 20 EMA (mirror in bear)",
+   "entry": "Buy for test of trend high",
+   "stop": "",
+   "exit": "Target trend high; test is often final leg, reversal from it usually >=2 legs, >=10 bars",
+   "avoid": "",
+   "quote": "a pullback bar entirely below the EMA is a buy for a test of the trend high",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "20-gap bar first EMA test",
+   "timeframe": "5-min",
+   "context": ">=20 consecutive bars not touching EMA; first test of EMA",
+   "entry": "Buy close of first small bear bar closing 1-2 ticks below EMA, or buy above its high",
+   "stop": "",
+   "exit": "After first new high market usually pulls back and retests high",
+   "avoid": "",
+   "quote": "buy the close of the first small bear bar closing 1–2 ticks below the EMA, or buy above its high",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend-from-open stop management",
+   "timeframe": "5-min",
+   "context": "Trend from the open",
+   "entry": "",
+   "stop": "Below low of day until higher low forms, then trail below higher lows",
+   "exit": "Hold to close",
+   "avoid": "",
+   "quote": "keep the initial stop below the low of the day until a",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't fade first pullback of trend from open",
+   "timeframe": "5-min",
+   "context": "Trend from the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling first pullback; test of high usually comes within a few bars",
+   "quote": "is almost always followed by a test of the high within a few",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No counter-trend in tight channel",
+   "timeframe": "5-min",
+   "context": "Strong bull tight channel; first breakout above a tight bear channel usually reverses in 1-2 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling without prior trend-line break",
+   "quote": "don't sell a strong bull in a tight channel without a prior",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trapped counter-trend traders",
+   "timeframe": "5-min",
+   "context": "Strong bear trend, first pullback bull bar fails",
+   "entry": "Sell 1 tick below failed bull bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "so sell 1 tick below the failed bull bar, where the trapped longs exit",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final flag scalp only",
+   "timeframe": "5-min",
+   "context": "Tight range after 10+ trend bars, or barbwire after long trend",
+   "entry": "With-trend breakout",
+   "stop": "",
+   "exit": "Scalp only",
+   "avoid": "Swinging the breakout",
+   "quote": "often becomes the final flag; take the with-trend breakout only as a scalp.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Measured move needs confluence",
+   "timeframe": "5-min",
+   "context": "MM = open of first spike bar to close of last, from close or first pullback top; or broken range height",
+   "entry": "Counter-trend only with channel overshoot or final flag too",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend at measured move alone",
+   "quote": "move alone is not enough; with a trend channel overshoot or a final flag",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-24",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Tight range breakouts fail",
+   "timeframe": "5-min",
+   "context": "Tight ranges are magnets; tight range just below EMA usually breaks down",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting breakouts from tight ranges",
+   "quote": "breakouts from them usually fail",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-25",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small opening range",
+   "timeframe": "5-min",
+   "context": "Opening range < ~1/3 average daily range",
+   "entry": "Wait for breakout of whole range",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "if the opening range is less than about 1/3 of an average day's range, wait for",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-26",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade always-in direction",
+   "timeframe": "intraday",
+   "context": "Most traders",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most traders should trade only in the always-in direction",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-27",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final hour filter",
+   "timeframe": "intraday",
+   "context": "Last hour",
+   "entry": "Only strong setups",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "trade only if both you and the setup are strong",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-28",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginner filter",
+   "timeframe": "5-min",
+   "context": "Beginners; reversals need stronger signal bars",
+   "entry": "With trend, signal bar is trend bar in trade direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "only with trend, and only with a signal bar that is a trend bar in the trade's",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-29",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend minimum",
+   "timeframe": "5-min",
+   "context": "Strong trend-line break then test of extreme with strong reversal bar; second entries safest",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "High 2 without earlier strength",
+   "quote": "a strong trend-line break first, then a test of the extreme with a strong",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-30",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early entries cost",
+   "timeframe": "5-min",
+   "context": "Entering before bar close wins a tick but loses ~8 ticks once or twice a day; in strong trends enter counter-trend only on stop beyond closed bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "you need about eight early entries to work … for every one that does not",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-31",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entry offset for stocks",
+   "timeframe": "5-min",
+   "context": "1-tick traps common",
+   "entry": "Stop a couple of ticks beyond signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "put the entry stop a couple of ticks beyond the signal bar, because 1-tick traps are",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-32",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversal bar quality",
+   "timeframe": "5-min",
+   "context": "Better: opens near/below prior close, closes above open and prior close, lower tail 1/3-1/2, small upper tail, little overlap, closes above closes/highs of >1 prior bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Minimum: a bull body, or a close above the midpoint.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-33",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overlap and doji reversal bars",
+   "timeframe": "5-min",
+   "context": "Heavy overlap = trading range; large doji not a signal; small reversal bars riskier; nothing to reverse in tight range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Overlapping or large doji reversal bars",
+   "quote": "trading range, not a reversal. A large doji is not a signal.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-34",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overlapping big bars at EMA",
+   "timeframe": "5-min",
+   "context": "3+ relatively large overlapping bars on EMA; bull reversal ~60% trap; range breakouts of big tailed bars usually fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakouts from this cluster",
+   "quote": "whenever there are three or more overlapping relatively large bars sitting on the moving",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-35",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Doji entry bar",
+   "timeframe": "5-min",
+   "context": "Entry bar is doji; doji inside bar after signal shows no urgency",
+   "entry": "Skip unless setup strong",
+   "stop": "Keep beyond signal bar, don't tighten to doji",
+   "exit": "Or exit near breakeven",
+   "avoid": "",
+   "quote": "skip unless the setup is strong. If the entry bar is a doji, exit near breakeven or keep the stop",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-36",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Midday doji near EMA",
+   "timeframe": "5-min",
+   "context": "13:00-14:00 ET; dojis mid-range by flat EMA not signals; dojis never good counter to strong trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Small doji signal near EMA 13:00-14:00 ET",
+   "quote": "Small doji near the EMA between 10:00 and 11:00 PST (13:00–14:00 ET) has a very high failure rate",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-37",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Two-bar reversal",
+   "timeframe": "5-min",
+   "context": "Opposite trend bars of similar size",
+   "entry": "If overlap >~75%, enter beyond both bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "At EMA among 3+ large overlapping bars unless strong trend; large two-bar reversals (entry far from extreme)",
+   "quote": "overlaps more than about 75% of the prior bar, treat it as a two-bar pattern and enter beyond both",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-38",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Three-bar = 15-min reversal",
+   "timeframe": "5-min",
+   "context": "Aligned to quarter-hour boundaries; more reliable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "when aligned to the :00/:15/:30/:45 boundaries",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-39",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Inside bar after big breakout bar",
+   "timeframe": "5-min",
+   "context": "Opposite-colored inside bar favors reversal, with-trend inside bar continuation",
+   "entry": "OCO both sides; if counter order fills and fails, double the with-trend order",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "reversal more likely, a with-trend inside bar continuation. With OCO orders, if the counter order",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-40",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Micro double bottom/top",
+   "timeframe": "5-min",
+   "context": "Two bars with (nearly) same low; in bull spike pullback buy above",
+   "entry": "In bear spike sell below",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a bear spike it is a one-bar flag: sell below.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-41",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Two-bar double top in strong bull",
+   "timeframe": "5-min",
+   "context": "Strong bull, identical highs (failed double top); mirror in bears",
+   "entry": "Buy 1 tick above",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "identical highs → buy 1 tick above (it",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-42",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't short first bear bar after long bull run",
+   "timeframe": "5-min",
+   "context": "Strong bull: short only below strong bear bar; after 7 bull bars first reversal rarely goes far",
+   "entry": "Buying above that bear bar reasonable",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting below bull bar or first bear bar after 11 bull bars",
+   "quote": "11 consecutive bull bars don't short below the first bear bar",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-43",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading-range fades",
+   "timeframe": "5-min",
+   "context": "Defined range",
+   "entry": "Short two-legged spike to slightly new high; buy two-legged selloff below earlier swing low; fade only small bars at extremes",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in a defined range, short a two-legged",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-44",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bull channel limit buys",
+   "timeframe": "5-min",
+   "context": "Strong bull channel",
+   "entry": "Buy limits at/below prior bar low",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in a strong bull channel, buy limits at or below the",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-45",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Outside bar breakouts",
+   "timeframe": "5-min",
+   "context": "Outside bar closing mid-bar = one-bar range; exceptions: prior bar a good signal bar, or first leg of reversal from strong trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering breakout of large 5-min outside bar",
+   "quote": "5-minute outside bar is \"almost always unwise\", especially if it is large (distant stop).",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-46",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Outside bar in first reversal leg",
+   "timeframe": "5-min",
+   "context": "Reversal from strong trend; acts like strong trend bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "There will usually be two legs up from the bottom of the outside bar",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-47",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Outside bar then small inside bear bar",
+   "timeframe": "5-min",
+   "context": "Small inside bear bar near outside bar's high",
+   "entry": "Short",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "great short with minimal risk",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-48",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wait when uncertain",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Whenever a trader is uncertain about what to do, the best decision is to wait",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-49",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Close-based management",
+   "timeframe": "5-min",
+   "context": "Don't tighten stop on unclosed bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Strong closes on entry bar and next 1-2: swing more; weak: scalp more",
+   "avoid": "",
+   "quote": "strong closes on the entry bar and the next bar or two → swing more, weak closes →",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-50",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size by needed stop",
+   "timeframe": "5-min",
+   "context": "Strong setup needing wider stop than usual (3 vs 2 points)",
+   "entry": "Half size",
+   "stop": "Wider stop",
+   "exit": "Swing half",
+   "avoid": "",
+   "quote": "trade half size and swing half, rather than skip it.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-51",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY mirrors Emini",
+   "timeframe": "5-min",
+   "context": "Inverse chart can expose bad reads",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY looks almost identical to the Emini and sometimes clearer",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-52",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Triple-witching SPY gap",
+   "timeframe": "daily",
+   "context": "Quarterly expiration days; price adjustment gap, then tick for tick",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reading the gap as real",
+   "quote": "On triple-witching days SPY can gap much more than the Emini because of a price",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-53",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second entries better",
+   "timeframe": "5-min",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A second entry is almost always more likely to result in a profitable trade than a first entry.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-54",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Good fill, bad trade",
+   "timeframe": "5-min",
+   "context": "Second entry at better price than first",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Suspect trap",
+   "quote": "be suspicious that it might be a trap",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-55",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip first counter-trend entry after strong run",
+   "timeframe": "5-min",
+   "context": "After ~4 consecutive trend bars or 2-3 large ones; after six bars without bullish close wait for second long",
+   "entry": "Wait for second entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "First counter-trend entry",
+   "quote": "Don't take the first counter-trend entry after about 4 consecutive trend bars or 2–3",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-56",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late entry in strong trend",
+   "timeframe": "5-min",
+   "context": "4+ consecutive non-climactic bull trend bars; or would still hold earlier swing (use swing size and same wider stop)",
+   "entry": "Buy small position at market",
+   "stop": "",
+   "exit": "",
+   "avoid": "Climactic (too large) bars",
+   "quote": "bull trend bars that are not too large (not climactic), buy at least a small position at the market",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-57",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First hour extreme and gap days",
+   "timeframe": "intraday",
+   "context": "First hour double top/bottom flags often flip; take both and swing part",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "One extreme usually forms in the first hour.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-58",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Large gaps lead to trend days",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Large gap openings often lead to trend days.",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-59",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop to entry bar, partials",
+   "timeframe": "5-min",
+   "context": "After entry bar closes",
+   "entry": "",
+   "stop": "Move from signal bar to entry bar, then breakeven",
+   "exit": "Partial profits, let rest run; a couple trades a week run 4x target",
+   "avoid": "",
+   "quote": "once the entry bar closes, move the stop from the signal bar to",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-60",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "62% pullback not reliable",
+   "timeframe": "5-min",
+   "context": "First pullback in new trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit order at 62%",
+   "quote": "The first pullback in a new trend often retraces ~62%, but not",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-61",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Time conversion",
+   "timeframe": "intraday",
+   "context": "Book times PST; 11:00 PST = 14:00 ET",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "times in the book are PST, so add 3 hours for ET",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-62",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Ticks don't transfer to ETFs (Ours)",
+   "timeframe": "5-min",
+   "context": "Notes' interpretation: express in R20, 1 cent entry offset",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks's 1-tick traps, 5-tick failures and 6-ticks-for-4 are Emini",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-63",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B50 20-gap bar (Ours candidate)",
+   "timeframe": "5-min",
+   "context": "Bull trend context, >=20 bars lows above EMA",
+   "entry": "Close of first bar <=0.1xR20 below EMA if small bear bar, or buy stop above its high valid 3 bars",
+   "stop": "1 tick below pullback low",
+   "exit": "Trend high; variant 2R",
+   "avoid": "",
+   "quote": "The first bar that trades at or below the EMA:",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-64",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B55 afternoon trend resumption (Ours candidate)",
+   "timeframe": "5-min",
+   "context": "Bars 1-12 move >=3xR20, bars 13-54 range <=50% of move",
+   "entry": "Stop 1 tick beyond range in morning direction, bars 43-66",
+   "stop": "1 tick beyond other side of range",
+   "exit": "Hold to 15:55; variant 2R",
+   "avoid": "",
+   "quote": "a breakout of the bars 13–54 range in",
+   "id": "courses-brooks-trading-course-videos-trading-price-action-trends-audiobook-ch1-1-65",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/trading-price-action-trends-audiobook-ch1-12.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

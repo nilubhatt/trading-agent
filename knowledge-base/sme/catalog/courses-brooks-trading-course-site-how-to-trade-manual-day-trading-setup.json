@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+ "hash": "ff310ed1112f0a5c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:01:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart images not seen. 'Good'/'decent' signal bar and P1 series definitions live in rules.md/F65, not here. HM8 untested; to be compared against 2R random-entry baseline. Projected EMA formula is the notes' interpretation. No test results reported.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Two 20-bar EMAs on 5-minute chart",
+   "timeframe": "5-minute",
+   "context": "Solid line = 20-bar EMA of 5-min chart; dashed = 20-bar EMA of 60-min chart drawn on the 5-min chart; 15-min EMA adds little",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Plotting a 15-minute EMA (clutter)",
+   "quote": "solid = 20-bar EMA of the 5-minute chart; dashed = 20-bar\n  EMA of the **60-minute** chart drawn on the 5-minute chart",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "20-bar EMA as support/resistance",
+   "timeframe": "5-minute",
+   "context": "Market often treats the 20-bar EMA as support/resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 20-bar EMA is used because the market often treats it as support/resistance.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Time as well as price; early bull trend looks like bear flag",
+   "timeframe": "5-minute",
+   "context": "In a bear trend a brief up-drift is usually a bear flag that resumes down; a bear flag can grow into a bull breakout, first 5-10 bars of the bull trend often weak",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating early reversal bars as confirmed; covered by first-reversal-fails / second-entry rules",
+   "quote": "the first 5 to 10 bars of a bull trend are often weak\n  and still look like part of the bear flag.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bar frequency limit",
+   "timeframe": "5-minute",
+   "context": "Avoid charts with more than 20 bars per hour; ~50 trades/day on Emini 5-min day session; ETF trade count limited by cost measurement #7 and max-trades caps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Charts faster than 20 bars/hour",
+   "quote": "Avoid charts with more than **20 bars per hour**; 5-minute is a good start.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day-session charts preferred",
+   "timeframe": "5-minute",
+   "context": "Day-session charts give more accurate trend lines than 24-hour charts (no overnight dead time)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "24-hour charts for trend lines",
+   "quote": "Prefers day-session charts over 24-hour ones because his trend lines are more accurate without\n  overnight dead time",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60-minute EMA implementation for ETFs",
+   "timeframe": "5-minute",
+   "context": "EMA length 20, alpha 2/21; update on 5-min bars ending 10:30,11:30,12:30,13:30,14:30,15:30 ET and 16:00 close; between updates project EMA_proj = prev60EMA + alpha x (close - prev60EMA); seed from history, carry across days (interpretation)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Between updates, project: EMA_proj = prev60EMA + alpha x (current close - prev60EMA), alpha =\n  2/21",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always-In view; don't trade every bar",
+   "timeframe": "5-minute",
+   "context": "Reasonable stop entries exist on many bars from Always-In view; match methods to market-cycle phase and personality",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading every bar",
+   "quote": "Individuals should not trade every bar. Match entry\n  and exit methods to the market-cycle phase and to your personality.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM8 Always-In with-trend stop entries (untested)",
+   "timeframe": "5-minute, bars 2-66",
+   "context": "Always-In long from close of a bull P1 series until a bear P1 series closes (mirror for short)",
+   "entry": "Buy stop 1 tick above each good bull signal bar while Always-In long (mirror short); one position at a time, max 3 entries/day per ETF",
+   "stop": "1 tick below the signal bar",
+   "exit": "Target 2R; opposite-signal exit; flat at 15:55",
+   "avoid": "Outside bars 2-66; variant HM8b (decent signal bars, 1R) only if passing cost measurement #7",
+   "quote": "While Always-In long, in bars\n  2-66: buy stop 1 tick above each good bull signal bar; stop 1 tick below it; target 2R (B default);\n  opposite-signal exit and 15:55.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily SMAs rarely used",
+   "timeframe": "daily",
+   "context": "50/100/150/200-bar SMAs on daily/weekly/monthly rarely used for decisions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Daily/weekly/monthly: 50-, 100-, 150-, 200-bar SMAs, rarely used for decisions.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-day-trading-setup-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/day-trading-setup.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

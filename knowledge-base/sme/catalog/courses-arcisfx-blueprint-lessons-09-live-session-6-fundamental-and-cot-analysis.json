@@ -1,0 +1,323 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+ "hash": "fe29df3b7a06417c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:23:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes come from on-screen frames only; spoken commentary not captured. Economic reports 6–8 only partly seen. Checklist steps 4–14 largely missing. No entries/stops/exits with numbers for any setup; no test results. COT strategies and 'position ahead of hikes' are swing ideas; whether to use COT as daily bias is flagged for Nil. MA 20/50/100/200 identity to be confirmed in lesson 31. No definition of 'extreme' positioning or of when post-release volatility has 'settled'.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "COT report participant groups",
+   "timeframe": "weekly",
+   "context": "Weekly CFTC futures open-interest report split into commercials, non-commercials, non-reportables",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Commercials (hedgers):** often trade against the trend to hedge.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Speculators follow trends; small traders contrarian",
+   "timeframe": "weekly",
+   "context": "Non-commercials tend to follow trends; non-reportables used as contrarian signal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Non-reportables (small traders):** often used as a contrarian signal.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Markets said to react well to COT",
+   "timeframe": "weekly",
+   "context": "Crude oil (WTI), gold, EUR/USD, S&P 500 futures, US Treasuries",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Five markets he says react well to COT: crude oil (WTI), gold, EUR/USD, **S&P 500 futures**, US Treasury bonds.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "GLD",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Extreme spec longs in S&P 500 futures",
+   "timeframe": "weekly/daily bias",
+   "context": "Speculators at extreme long positions in S&P futures",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "S&P 500: when speculators reach extreme long positions, it may indicate an overheated market and downside risk or a need to hedge.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ways to read COT",
+   "timeframe": "weekly",
+   "context": "Spec extremes can mark tops/bottoms; commercials vs speculators signal reversal; non-commercials adding with trend supports trend; rising OI confirms trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "extremes (very large spec long/short) can mark tops/bottoms; commercials positioned against speculators can signal a reversal; non-commercials adding with the trend supports trend-following; rising open interest confirms trend strength.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "COT contrarian / divergence swing bias",
+   "timeframe": "weekly (swing); intraday only as background bias",
+   "context": "Crowded speculator positions with commercials heavy on the other side, or spec positioning diverging from price",
+   "entry": "Fade crowded speculator side; no precise trigger given",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not an intraday signal per notes",
+   "quote": "Strategy: contrarian against crowded speculator positions when commercials are heavy on the other side; or look for divergence between speculator positioning and price to time swing entries.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "GLD",
+    "XLE",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trade NFP surprise after volatility settles",
+   "timeframe": "intraday post-release",
+   "context": "Non-farm payrolls release",
+   "entry": "After initial volatility settles, in direction of the surprise",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Entering during initial volatility",
+   "quote": "**Non-farm payrolls:** enter after the initial volatility settles, in the direction of the surprise.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hot CPI → equity shorts",
+   "timeframe": "post-release",
+   "context": "CPI hotter than expected",
+   "entry": "Consider shorts in stocks",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "**CPI:** hotter than expected → consider shorts in stocks; inflation pushes rates up, weighing on equities.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Strong retail sales → equity longs",
+   "timeframe": "post-release",
+   "context": "Retail sales stronger than expected",
+   "entry": "Longs in equities",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "**Retail sales:** stronger than expected → longs in equities.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Unexpected unemployment rise → equity shorts or safe havens",
+   "timeframe": "post-release",
+   "context": "Unemployment rises unexpectedly; notes mention bonds as safe haven (GLD not named)",
+   "entry": "Shorts in equities or longs in safe havens",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "unemployment is one: unexpected rise → shorts in equities or longs in safe havens such as bonds.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "GDP beat confirms bullish trend",
+   "timeframe": "post-release",
+   "context": "GDP beat",
+   "entry": "Trade in direction of the move",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**GDP:** a beat can confirm a bullish trend; trade in the direction of the move.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "PPI leads CPI; strong PMI supports equities",
+   "timeframe": "daily",
+   "context": "Rising PPI → inflation pressure/rate hikes; strong manufacturing PMI supportive of stocks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**PPI:** leading indicator of CPI; rising PPI → expect inflation pressure and rate hikes.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Economic calendar filter",
+   "timeframe": "intraday",
+   "context": "Scheduled CPI, NFP, FOMC, PPI, retail sales; EIA nat gas storage for UNG",
+   "entry": "Optionally trade post-release move after first volatility settles",
+   "stop": "",
+   "exit": "",
+   "avoid": "Opening new trades just before the releases, or adjust size",
+   "quote": "**Economic calendar filter:** don't open new trades just before CPI, NFP, FOMC, PPI, retail sales; optionally trade the post-release move after the first volatility settles.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-13",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLF",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "COT only a background bias intraday",
+   "timeframe": "weekly/daily",
+   "context": "COT is weekly data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using COT as an intraday signal",
+   "quote": "**Daily bias input:** COT is weekly, so only a background bias (e.g. extreme spec positioning in S&P futures, gold, crude, natural gas) — not an intraday signal.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-14",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Moving averages 20/50/100/200 template",
+   "timeframe": "any",
+   "context": "TradingView template also has Fibonacci retracements and Bollinger Bands; MAs likely default trend filter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "key moving averages 20, 50, 100 and 200",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-15",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Alerts at S/R and round numbers",
+   "timeframe": "any",
+   "context": "Mark support, resistance, order blocks; set alerts there",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Set alerts at key S/R zones and round numbers so you don't watch charts all day.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-16",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't move targets impulsively",
+   "timeframe": "any",
+   "context": "Exit management",
+   "entry": "",
+   "stop": "",
+   "exit": "Stick to planned targets unless clear technical signals say otherwise",
+   "avoid": "Impulsive target changes",
+   "quote": "Exits: don't move exit targets impulsively; stick to the plan unless clear technical signals say otherwise.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-17",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Post-trade review",
+   "timeframe": "after each trade",
+   "context": "Review what worked/failed, emotions, hedge performance, setup/timing; annotate charts; analyse failed setups",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Step 15, post-trade: review what worked, what didn't, emotions, hedge performance, and setup/timing.",
+   "id": "courses-arcisfx-blueprint-lessons-09-live-session-6-fundamental-and-cot-analysis-18",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/09-live-session-6-fundamental-and-cot-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

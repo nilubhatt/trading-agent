@@ -1,0 +1,314 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+ "hash": "0b5823b805a5e27b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:42:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are explicitly untested; no test results reported. Stops/targets missing for several entries (2nd bear close buy, bear-side sells, triangle fade). 'Urgency', 'supportive context', 'micro gaps', 'several levels' not quantified. Weak bear breakout slide only partly read. Chart examples placed approximately. 60/40 and 80% figures are Brooks' estimates, not measured.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Most outcomes are 40-60%; expect surprises",
+   "timeframe": "5-min",
+   "context": "Any breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most outcomes are only 40-60% likely (bl-15D-002).",
+   "id": "courses-brooks-trading-course-lessons-15d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull flag breakout bar closing above 5-6 bars ~60%",
+   "timeframe": "5-min",
+   "context": "Bull flag breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bull flag breakout bar closing above 5-6 bars is about a 60% bet (bl-15D-004), yet the flag broke down instead, the 40% case (bl-15D-005).",
+   "id": "courses-brooks-trading-course-lessons-15d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Late follow-through; opposite bar lowers odds",
+   "timeframe": "5-min",
+   "context": "After a breakout bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Follow-through can come 1-2 bars late, but a bull bar right after a bear breakout lowers its odds (bl-15D-006).",
+   "id": "courses-brooks-trading-course-lessons-15d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Surprise traps traders, second leg likely",
+   "timeframe": "5-min",
+   "context": "After a surprise move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A surprise traps bears out and bulls in, so a second leg is likely (bl-15D-008, -009).",
+   "id": "courses-brooks-trading-course-lessons-15d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range second-leg trap fade (untested candidate)",
+   "timeframe": "5-min",
+   "context": "Trading range; look to the left to confirm range; strong second leg beyond range edge",
+   "entry": "Stop order beyond the breakout bar when no follow-through bar closes beyond the edge, or an opposite trend bar follows",
+   "stop": "Beyond the breakout extreme",
+   "exit": "Range middle; expect two legs back",
+   "avoid": "Strong breakout with strong follow-through beyond the range",
+   "quote": "In a 5-min trading range, a second-leg breakout beyond the range edge with no follow-through bar closing beyond the edge, or with an opposite trend bar next, is faded. Enter on a stop beyond that bar; stop beyond the breakout extreme; target the range middle.",
+   "id": "courses-brooks-trading-course-lessons-15d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second leg in range usually a trap",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Unless there is a strong breakout and strong follow-through beyond the range, expect it to fail (bl-15D-013, -019).",
+   "id": "courses-brooks-trading-course-lessons-15d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed breakout at range edge gives good signal bar",
+   "timeframe": "5-min",
+   "context": "Range edges; buy low sell high",
+   "entry": "Signal bar, often micro double bottom/top",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high and selling low in ranges",
+   "quote": "A failed breakout at a range edge usually gives a good signal bar, often a micro double bottom or top (bl-15D-017).",
+   "id": "courses-brooks-trading-course-lessons-15d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Strong breakout checklist",
+   "timeframe": "5-min",
+   "context": "Judging breakout strength; more signs = more likely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Weak signs: mirror image, incl. climax bar late in a channel",
+   "quote": "Strong: big body with small tails and high volume (bl-15D-021); breaks several levels (-022); urgency (-023); 2-3 follow-through bars (-024); a 5-10 bar spike (-025); micro gaps (-026); supportive context (-027); first pullback late and shallow (-028)",
+   "id": "courses-brooks-trading-course-lessons-15d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Climax bar late in channel = weak",
+   "timeframe": "5-min",
+   "context": "Late in a channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a late big bar as strength",
+   "quote": "Weak: the mirror image (bl-15D-030 to -034), including a climax bar late in a channel (bl-15D-031).",
+   "id": "courses-brooks-trading-course-lessons-15d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed breakout becomes flag or reversal",
+   "timeframe": "5-min",
+   "context": "Every trend bar is a breakout; every tail a failed breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A failed breakout becomes either a flag or a reversal (bl-15D-042). Being able to tell which gives an edge (bl-15D-043).",
+   "id": "courses-brooks-trading-course-lessons-15d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "First pullback after strong bull spike (untested candidate)",
+   "timeframe": "5-min",
+   "context": "3+ consecutive bull bars closing above midpoints, 2+ bodies >= 1.5x R20",
+   "entry": "Buy stop 1 tick above each pullback bar's high, moved down each bar until filled",
+   "stop": "Below the pullback low",
+   "exit": "Measured move: first breakout bar open to last strong close",
+   "avoid": "",
+   "quote": "After 3+ consecutive bull bars closing above their midpoints (2+ bodies ≥ 1.5 × R20), place a buy stop 1 tick above each pullback bar's high, moving it down each bar until filled. Stop below the pullback low; target the measured move from bl-15D-045.",
+   "id": "courses-brooks-trading-course-lessons-15d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measured move definition",
+   "timeframe": "5-min",
+   "context": "Strong bull breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = first breakout bar open to last strong close, projected",
+   "avoid": "",
+   "quote": "The measured move is taken from the first breakout bar's open to the last strong close (bl-15D-045).",
+   "id": "courses-brooks-trading-course-lessons-15d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the 2nd small bear close (untested candidate)",
+   "timeframe": "5-min",
+   "context": "First pullback of a strong bull breakout",
+   "entry": "Buy close of 2nd consecutive bear bar if both bodies smaller than average breakout bull body",
+   "stop": "",
+   "exit": "",
+   "avoid": "Either bear body larger than average breakout bull body",
+   "quote": "In the first pullback of a strong bull breakout, buy the close of the 2nd consecutive bear bar if both bear bodies are smaller than the average breakout bull body; skip if either is larger.",
+   "id": "courses-brooks-trading-course-lessons-15d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell failed bull breakout / weak rally",
+   "timeframe": "5-min",
+   "context": "Bull breakout fails; trapped bulls exit; weak rally assumed bear flag",
+   "entry": "Sell at market or closes of bear bars and small bull bars; or sell stop below each bar re-placed until filled",
+   "stop": "",
+   "exit": "Measured move down",
+   "avoid": "",
+   "quote": "In a weak rally, assume a bear flag and re-place the sell stop below each bar until filled (bl-15D-057).",
+   "id": "courses-brooks-trading-course-lessons-15d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge top after spike and channel (untested candidate)",
+   "timeframe": "5-min",
+   "context": "Spike and channel ending in a wedge, third push",
+   "entry": "Sell 1 tick below bear signal bar at third push",
+   "stop": "Above the wedge high",
+   "exit": "Bottom of the channel",
+   "avoid": "",
+   "quote": "A bear signal bar at the third push: sell 1 tick below it, stop above the wedge high, target the bottom of the channel.",
+   "id": "courses-brooks-trading-course-lessons-15d-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late triangle breakout fade (untested candidate)",
+   "timeframe": "5-min",
+   "context": "Bear trend of 20+ bars, contracting triangle",
+   "entry": "Buy the failed downside breakout",
+   "stop": "",
+   "exit": "Triangle middle",
+   "avoid": "",
+   "quote": "In a bear trend of 20+ bars, a contracting triangle's downside breakout is expected to reverse to the triangle's middle. Prefer buying the failed breakout.",
+   "id": "courses-brooks-trading-course-lessons-15d-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakout strength score (to test)",
+   "timeframe": "5-min",
+   "context": "Score breakout bars vs 60/40 baseline",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Test whether a high score lifts P(measured move) above the 60/40 baseline.",
+   "id": "courses-brooks-trading-course-lessons-15d-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Volume data may be unreliable",
+   "timeframe": "5-min",
+   "context": "Volume 10-20x is a strength sign",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "volume 10-20x (bl-15D-021); our 5-min data may lack reliable volume.",
+   "id": "courses-brooks-trading-course-lessons-15d-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict with B70 failed-SBO sell",
+   "timeframe": "5-min",
+   "context": "B70 sells after >=2 bear bars; conflicts with buying small bear closes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "B70's trigger should require the bear bars to be large relative to the breakout bars (bl-15D-050, -054), or the two rules will trade against each other.",
+   "id": "courses-brooks-trading-course-lessons-15d-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

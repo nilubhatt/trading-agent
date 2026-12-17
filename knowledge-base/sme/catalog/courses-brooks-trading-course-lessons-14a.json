@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+ "hash": "22ac046d631c088d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:29:30+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased notes of a video; candidate rules explicitly untested. 'Strong breakout', 'decent bull bars', 'big bull bars', 'major' are not quantified. Middle-third setup lacks a defined profit target beyond 'new highs'. 75% figure is Brooks's claim, not a test result. Chart examples only approximately described. Signal-bar variants (bear bar, bear/doji, any) listed without results.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trend definition: channel, major trend only",
+   "timeframe": "any",
+   "context": "A trend moves mostly one way inside a trend line and a trend channel line; 'trend' means a major trend, at most 1-2 per chart; smaller moves are swings or legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A trend moves mostly one way and always sits in a channel: a trend line on one side, a trend channel line on the other.",
+   "id": "courses-brooks-trading-course-lessons-14a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop beyond last major swing, not minor",
+   "timeframe": "5m",
+   "context": "With-trend swing position; a higher low (lower high) is major only if followed by a very strong breakout, usually to a new extreme",
+   "entry": "",
+   "stop": "Long: below most recent major higher low. Short: above major lower high. Never at a minor swing.",
+   "exit": "",
+   "avoid": "Stops at minor swings get hit and then the trend resumes",
+   "quote": "The bull swing stop goes below the most recent major higher low, which is often far away. A higher low is major only if a very strong bull breakout followed it, usually to a new high.",
+   "id": "courses-brooks-trading-course-lessons-14a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail only after strong new extreme",
+   "timeframe": "5m",
+   "context": "Open with-trend position",
+   "entry": "",
+   "stop": "Raise bull stop only after a new high with a couple of decent bull bars (esp. after failed bear breakout); lower bear stop only after strong break to new low with big bear bars closing on their lows",
+   "exit": "",
+   "avoid": "Trailing to every minor swing",
+   "quote": "raise the bull stop only after a new high with a couple of decent bull bars, especially after a failed bear breakout. Lower the bear stop only after a strong break to a new low with big bear bars closing on their lows",
+   "id": "courses-brooks-trading-course-lessons-14a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Graded meaning of swing breaks",
+   "timeframe": "5m",
+   "context": "Break below minor HL: trend usually continues in broader, flatter channel. Break below major HL: bull premise over, trading range or less often bear trend. Bears need at least small double top and usually a major trend reversal.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting an immediate opposite trend after a strong trend breaks",
+   "quote": "Below a major higher low the bull premise is over and the market is a trading range, or less often a bear trend. A strong trend usually becomes a range first",
+   "id": "courses-brooks-trading-course-lessons-14a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Short exit on close above major lower high",
+   "timeframe": "5m",
+   "context": "Short position in bear trend",
+   "entry": "",
+   "stop": "Above major lower high",
+   "exit": "Exit on a close above the major lower high",
+   "avoid": "Widening the stop",
+   "quote": "For shorts, a close above the major lower high means exit, not widen the stop",
+   "id": "courses-brooks-trading-course-lessons-14a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broad bull channel: buy middle-third pullback",
+   "timeframe": "5m",
+   "context": "Broad bull channel (P3) while major higher low holds; selloffs, even brief Always In Short, usually fail",
+   "entry": "Buy pullbacks into middle third of last leg; buy close of bear bar there",
+   "stop": "Below the major higher low",
+   "exit": "Take profits at new highs",
+   "avoid": "",
+   "quote": "Bulls buy pullbacks into the middle third of the last leg and buy bear closes there. Bulls take profits at new highs and bears sell new highs with limit orders, which is what makes the channel broad",
+   "id": "courses-brooks-trading-course-lessons-14a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broad bull channel: sell limit at new high",
+   "timeframe": "5m",
+   "context": "P3 broad bull channel after a new high has already failed once (candidate rule, untested)",
+   "entry": "Sell limit at the next new high",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a P3 bull channel, after a new high has already failed once, sell limit at the next new high.",
+   "id": "courses-brooks-trading-course-lessons-14a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear trend: sell weak rallies below major lower high",
+   "timeframe": "5m",
+   "context": "Broad bear channel; market may turn briefly Always In Long but rallies usually fail below the major lower high",
+   "entry": "Sell rallies lacking 2 consecutive big bull trend bars that have not closed above the major lower high, even 15-bar rallies",
+   "stop": "Above the major lower high",
+   "exit": "",
+   "avoid": "Rally with consecutive big bull bars or close above major lower high",
+   "quote": "In a bear trend, sell rallies with no 2 consecutive big bull trend bars that have not closed above the major lower high. Stop above that high.",
+   "id": "courses-brooks-trading-course-lessons-14a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Channel drawing",
+   "timeframe": "any",
+   "context": "Keep redrawing; build lower line as parallel through lowest bar between two tops",
+   "entry": "Buy near channel bottom",
+   "stop": "",
+   "exit": "Sell near channel top",
+   "avoid": "Requiring an exact touch",
+   "quote": "Build the lower line as a parallel through the lowest bar between two tops. Buy near the bottom and sell near the top, and do not require an exact touch",
+   "id": "courses-brooks-trading-course-lessons-14a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% of bear channel bottom breaks reverse up",
+   "timeframe": "any",
+   "context": "Break below bottom of a bear channel (Brooks figure, not tested here)",
+   "entry": "",
+   "stop": "",
+   "exit": "Target: channel top or top of most recent sell climax",
+   "avoid": "",
+   "quote": "75% of breaks below the bottom of a bear channel reverse up to the channel top or the top of the most recent sell climax.",
+   "id": "courses-brooks-trading-course-lessons-14a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First break of tight channel gives range",
+   "timeframe": "5m",
+   "context": "First break of a tight (P2) channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Cap counter-trend targets",
+   "avoid": "Expecting an opposite trend",
+   "quote": "The first break of a tight bear channel usually gives a minor reversal and a range or bear flag, not a bull trend",
+   "id": "courses-brooks-trading-course-lessons-14a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/14A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

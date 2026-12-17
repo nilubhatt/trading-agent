@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+ "hash": "854fd0a61baf2a41",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No numeric drawdown expectations by stage despite the title. 'Relevant high' for the stop is undefined; long-side stop not stated. Tick-based scratch values are from futures and not translated to ETF prices. How to recognise a 'mistake' quickly is not specified. Candidate rules in the source are marked untested; the 'Ours' section is the KB author's interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Per-trade risk cap 1-2% of account",
+   "timeframe": "any",
+   "context": "Account-level sizing guideline",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Risking more than 2% of account on one trade",
+   "quote": "Risk no more than 1 or 2% of the account per trade.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-trading-drawdowns-to-expect-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Beginners lose for years; mistakes fade after repetition",
+   "timeframe": "multi-year",
+   "context": "Trader development / expected drawdowns",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beginners lose most of the time for several years; after making a mistake about 20 times they make it less.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-trading-drawdowns-to-expect-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Definition of a blown account",
+   "timeframe": "any",
+   "context": "Even large managers have blown accounts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"blown\" means too little margin left to trade your style",
+   "id": "courses-brooks-trading-course-site-ask-al-what-trading-drawdowns-to-expect-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Drawdown depends on discipline",
+   "timeframe": "any",
+   "context": "Psychology",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Repeating known mistakes",
+   "quote": "Drawdown depends on how determined you are to stop doing stupid things.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-trading-drawdowns-to-expect-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Quick scratch on a recognised mistake",
+   "timeframe": "intraday",
+   "context": "Trade immediately recognised as a mistake",
+   "entry": "",
+   "stop": "Accept a small 2-3 tick (up to 3-5 tick) loss rather than staying in",
+   "exit": "Exit within ~15 seconds, often by limit at breakeven, 1 tick profit, or 2-3 tick loss",
+   "avoid": "Staying in a trade known to be a mistake",
+   "quote": "exits \"within 15 seconds\", often with a limit at breakeven, one tick profit, or a 2-3 tick loss, accepting 3-5 ticks rather than staying in",
+   "id": "courses-brooks-trading-course-site-ask-al-what-trading-drawdowns-to-expect-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid mistakes of omission",
+   "timeframe": "intraday",
+   "context": "Chart clearly signals long or short",
+   "entry": "Take the trade in the direction the chart clearly indicates",
+   "stop": "Above the relevant high (for a short)",
+   "exit": "",
+   "avoid": "Size too large to accept the stop-out",
+   "quote": "Mistakes of omission matter too: not being short or long when the chart clearly says so; take it with the stop above the relevant high and a size small enough to accept the stop-out.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-trading-drawdowns-to-expect-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-trading-drawdowns-to-expect.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

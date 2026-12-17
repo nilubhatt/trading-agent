@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md",
+ "hash": "64a66e41faf37e10",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:23:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to a chart not shown, so exact patterns cannot be reconstructed. No stops, targets, risk sizing or test results are given; 'weak follow-through' and 'strong leg' are not defined numerically. The file's own candidate rules (weak rally to prior low/EMA sell; skip with-trend stop entries after weak follow-through) are interpretation by the knowledge-base authors, cross-referenced to B4b/F31/F51/F70, and marked untested.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Don't sell below bars on weak bear follow-through",
+   "timeframe": "intraday (chart bars, likely 5-min)",
+   "context": "Market trending down but with weak follow-through on successive bear bars",
+   "entry": "None: skip the sell stop below the bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling at new lows below bars when follow-through is weak; Al suspects more buyers than sellers there",
+   "quote": "No: the market trends down but with weak follow-through (bars 28, 30, 32, 33); \"I suspect more buyers than sellers below 33.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-doing-right-thing-vs-making-money-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No high 2 buy in that context",
+   "timeframe": "intraday",
+   "context": "Same weak bear trend (around bar 32)",
+   "entry": "None: Al declines the high 2 buy above bar 32",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the high 2 above bar 32 in this bear context",
+   "quote": "**Q2. Buy the high 2 above 32?** [trends, reversals]\nNo.",
+   "id": "courses-brooks-trading-course-site-ask-al-doing-right-thing-vs-making-money-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell weak rally to prior low and moving average",
+   "timeframe": "intraday",
+   "context": "Bear trend; a weak 4-5 bar rally back up toward an earlier swing low (bar 15 low) and the moving average",
+   "entry": "Sell near the prior low and the moving average",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "If the rally looks like a strong earlier leg, prefer buying a pullback instead of selling",
+   "quote": "if it is a weak 4-5 bar rally like bars 21-25, he would be much more interested in selling near the 15 low and the moving average",
+   "id": "courses-brooks-trading-course-site-ask-al-doing-right-thing-vs-making-money-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong rally: buy pullback instead",
+   "timeframe": "intraday",
+   "context": "Rally toward the prior low looks like a strong earlier leg",
+   "entry": "Buy a pullback (details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling near the prior low when the rally is strong",
+   "quote": "if it looks like a strong earlier leg he would rather buy a pullback",
+   "id": "courses-brooks-trading-course-site-ask-al-doing-right-thing-vs-making-money-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Do the right thing, be selective on hard days",
+   "timeframe": "any",
+   "context": "Hard day with few good trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging by points counted; forcing trades on difficult days",
+   "quote": "\"my goal is to try to do the right thing\", not counting points. A hard day with few trades: be patient and selective.",
+   "id": "courses-brooks-trading-course-site-ask-al-doing-right-thing-vs-making-money-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/doing-right-thing-vs-making-money.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+ "hash": "65ea2e323c23570f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:44:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is a paraphrased Q&A with no concrete setup: no entry triggers, stops, targets, or bar counts. It does not define how to measure 'converging' support/resistance. It references B9 and F1 without defining them. The 'buying certain lows/closes in that session' example is unspecified. No test results are reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Think like every participant on every tick",
+   "timeframe": "any",
+   "context": "On each tick, ask what bulls, bears, swing traders and scalpers will do, weighing probability, risk and reward; computers do the same, faster",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "on every tick ask what bulls, bears, swing traders and scalpers will do,\n  weighing probability, risk and reward; computers do the same, faster.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-buying-selling-pressure-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Watch converging support/resistance and higher-timeframe context",
+   "timeframe": "60-minute, daily, weekly, monthly for context",
+   "context": "Levels matter most where several support/resistance levels converge; check higher-timeframe charts for context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Watch support and resistance,\n  especially where several converge, and context on 60-minute, daily, weekly, monthly charts.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-buying-selling-pressure-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs reward trade-off",
+   "timeframe": "any",
+   "context": "A large reward relative to risk means low probability. High-probability trades usually have a distant stop and little reward left",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "High\n  probability trades usually have a distant stop and little reward left",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-buying-selling-pressure-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Put spread example of the trade-off",
+   "timeframe": "options",
+   "context": "Paid $1.50 for a $5 spread: $3.50 possible gain, more than 2x risk, so the seller gets the high probability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "his put spread: $1.50 cost on a $5\n  spread, $3.50 possible gain, more than 2× risk, but the seller gets the high probability",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-buying-selling-pressure-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Imagine being both long and short; stay objective",
+   "timeframe": "any",
+   "context": "Constantly picture what you would do if long and if short. Act on what most longs and shorts would do",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Emotional entries",
+   "quote": "Constantly imagine what you would do if long and if short; act on what most longs and shorts would do;\n  stay objective, avoid emotional entries.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-buying-selling-pressure-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Judge setups on expectancy (note's interpretation)",
+   "timeframe": "5-minute",
+   "context": "This is the note-writer's interpretation, not Al's words. Judge each setup on expectancy, not on win rate or R alone. Links to confluence of levels (B9) and multi-timeframe levels (F1)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "each setup must be judged on expectancy, not win rate or R\n  alone",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-buying-selling-pressure-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-buying-selling-pressure.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

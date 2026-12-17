@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/README.md",
+ "hash": "af37beba42869356",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:21:07+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Index file only; contains no setups, entries, stops, exits, or test results. Actual content lives in the course folders and rules.md. How to adapt the swing Blueprint to intraday is unresolved (Nil's decision).",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "ArcisFX Blueprint reading status",
+   "timeframe": "",
+   "context": "Course index: ArcisFX Swing Trading Blueprint in arcisfx-blueprint/; lessons 1-30 read, 31-37 unlock from Dec 19",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Read: lessons 1–30 (31–37 unlock from Dec 19)",
+   "id": "courses-readme-01",
+   "source": "knowledge-base/courses/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks Trading Course status",
+   "timeframe": "",
+   "context": "Al Brooks free YouTube videos being read; testable rules collected in rules.md",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Free YouTube videos being read; testable rules in `rules.md`",
+   "id": "courses-readme-02",
+   "source": "knowledge-base/courses/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Per-lesson note template",
+   "timeframe": "",
+   "context": "Each lesson note should cover idea, setups, entry, stop, exit, timeframe, indicators, risk rules, and fit to the intraday flat-by-close ETF plan",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "For each lesson: the idea, setups, entry, stop, exit, timeframe, indicators, risk rules, and\nhow it fits our intraday, flat-by-the-close ETF plan.",
+   "id": "courses-readme-03",
+   "source": "knowledge-base/courses/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Blueprint is multi-day swing, not intraday",
+   "timeframe": "multi-day",
+   "context": "Adapting the swing course to flat-by-the-close is an open decision for Nil",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not assume Blueprint setups transfer to intraday without Nil's decision",
+   "quote": "the Blueprint is a swing\n(multi-day) course; how to adapt it to flat-by-the-close is an open decision for Nil.",
+   "id": "courses-readme-04",
+   "source": "knowledge-base/courses/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

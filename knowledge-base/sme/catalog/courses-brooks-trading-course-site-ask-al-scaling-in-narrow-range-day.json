@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md",
+ "hash": "f3ef5d12203d6246",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:29:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Transcript is garbled and paraphrased; points are ES-futures based, no stated definition of 'small range day', no stop size for scale-ins, no test results. QA10 and spacing mapping to R20 are the note-writer's interpretation, untested. 'Gap bar at 29' meaning unclear.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Exit after three opposite bars against position",
+   "timeframe": "5-minute",
+   "context": "Holding a short after a top (or long after a bottom); three consecutive bars form against the trade",
+   "entry": "",
+   "stop": "",
+   "exit": "When three bull bars appear against a short (or three bear bars against a long), stop hoping and get out",
+   "avoid": "Holding on in hope of a return; with a gap bar he would not have held that long",
+   "quote": "When you see\n  three bull bars against your short, stop hoping for it to come back.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-narrow-range-day-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Three bars signal reversal",
+   "timeframe": "5-minute",
+   "context": "After a top, three bear bars suggest reversal; after a bottom, three bull bars do",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a top, three bear bars make you think reversal; after a bottom, three bull bars do.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-narrow-range-day-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in spacing equals scalp size on small-range days",
+   "timeframe": "5-minute",
+   "context": "Narrow/small-range day, scaling into a fade (e.g. selling above a prior bar high)",
+   "entry": "Add at the same spacing as the scalp target (Brooks: 1 point, not 2); source's interpretation: B40 uses 0.5 x R20 spacing, variant 1.0",
+   "stop": "",
+   "exit": "If the trade disappoints, try to exit the whole position at breakeven",
+   "avoid": "Wider spacing (2 points) on small-range days",
+   "quote": "On a small-range day he scales in at the same spacing as his scalp (1 point), not 2 points; if the\n  trade disappoints he tries to exit the whole position at breakeven.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-narrow-range-day-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trapped test: missed breakeven limit",
+   "timeframe": "5-minute",
+   "context": "Losing or scaled-in trade with limit orders to exit at breakeven or small loss",
+   "entry": "",
+   "stop": "",
+   "exit": "If exit limits keep missing by a tick or two, you are trapped: exit at market and look to re-enter (sell again higher)",
+   "avoid": "Waiting for midpoint of a 2-point scale-in; those traders exited much worse",
+   "quote": "if limit orders to get out at breakeven or a small loss keep missing by a tick or two\n  (his example: unfilled at 32, then at 33), you are trapped: exit (above 33) and look to sell again\n  higher.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-narrow-range-day-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QA10 Missed-breakeven exit (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "Losing trade or pre-budgeted scale-in; untested, variant of X75; to run on B40, B85b, bench",
+   "entry": "",
+   "stop": "",
+   "exit": "Rest limit at entry/average price; if two separate bars come within 0.1 x R20 of it without filling, exit at market at close of the second bar",
+   "avoid": "",
+   "quote": "if two separate bars come within 0.1 × R20 (O; B \"a tick or\n  two\") of it without filling, exit at market at the close of the second.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-narrow-range-day-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-narrow-range-day.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

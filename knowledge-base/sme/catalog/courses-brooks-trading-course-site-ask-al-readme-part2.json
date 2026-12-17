@@ -1,0 +1,634 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+ "hash": "60adffacc968fee3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:09:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is an index/README; it gives one-line gists only, not full setups. Most entries lack exact entry/stop/exit definitions; details live in the per-post files not provided. Chart images were not viewed, so bar references are unverified. Figures are Brooks's estimates for ES/stocks/forex, not tested on these ETFs. Candidate rules QB1-QB28 are the note-writers' untested proposals (several truncated) and reference rules.md ids (B40, F51, F81, etc.) not defined here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Breakout vs reversal failure rates by day type",
+   "timeframe": "intraday",
+   "context": "Trading range day vs trend day; Brooks calls these guides, not rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying/selling breakouts on range days; fading on trend days",
+   "quote": "Trading range day: about 80% of breakouts fail; trend day: about 80% of reversals fail",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "50% pullback with-trend odds",
+   "timeframe": "intraday",
+   "context": "Trend in progress, pullback retraces ~50%",
+   "entry": "With-trend entry at the ~50% pullback",
+   "stop": "1:1 stop",
+   "exit": "New trend extreme",
+   "avoid": "",
+   "quote": "With-trend entry at a ~50% pullback in a trend: about 60% chance of a new extreme before a 1:1 stop.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Major trend reversal outcome split",
+   "timeframe": "intraday",
+   "context": "MTR taken as a swing trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing target (MTRs pay only as swings per notes)",
+   "avoid": "1R targets on MTRs per notes",
+   "quote": "Major trend reversal taken as a swing: about 60% no money, about 40% a real swing.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measured move after strong breakout",
+   "timeframe": "intraday",
+   "context": "Strong breakout with good follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured-move target",
+   "avoid": "",
+   "quote": "Strong breakout with good follow-through: often about 60% chance of a measured move.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most bars are channels or ranges",
+   "timeframe": "intraday",
+   "context": "Market structure prior",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 10% of bars/day are strong breakouts, about 90% channels or ranges.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early-session swing frequency",
+   "timeframe": "first 1-2 hours",
+   "context": "About 90% of days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 90% of days have a reasonable swing in the first hour or two.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Required win rates by risk/reward",
+   "timeframe": "intraday",
+   "context": "1:1 needs ~60%; 4:1 risk-to-reward without scale-in ~90%; minimum-profit scalping ~90%; 60-70% with min profits often breakeven",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Wide stop with small target unless win rate ~90%",
+   "quote": "1:1 trades need about 60% winners; 4:1 risk/reward without scale-in needs about 90%",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum target sizes",
+   "timeframe": "intraday",
+   "context": "Planned targets",
+   "entry": "",
+   "stop": "",
+   "exit": "Min target 1 ES point / 10 cents stocks; min swing 4 ES points",
+   "avoid": "Targets below the minimum",
+   "quote": "Minimum planned target: 1 ES point, 10 cents in stocks, 10 pips in Forex; minimum swing 4 ES points.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ES to SPY conversion",
+   "timeframe": "any",
+   "context": "Translating ES point figures to SPY",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "1 ES point = ~10 SPY ticks",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always some reversal chance",
+   "timeframe": "any",
+   "context": "At any moment",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At any moment assume at least a 20-30% chance the next bar starts a reversal.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk per trade and scratching mistakes",
+   "timeframe": "intraday",
+   "context": "Position sizing",
+   "entry": "",
+   "stop": "",
+   "exit": "Scratch a mistaken entry within 15 seconds",
+   "avoid": "",
+   "quote": "Risk 1-2% per trade; scratch mistakes within 15 seconds",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "1-tick stops beyond tight ranges lose",
+   "timeframe": "intraday",
+   "context": "Tight trading range",
+   "entry": "",
+   "stop": "3-6 tick buffer beyond range extreme, or add at the low",
+   "exit": "",
+   "avoid": "Stop 1 tick beyond a tight range",
+   "quote": "Stops 1 tick beyond a tight range lose; use 3-6 tick buffer or add at the low",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Leg stop over per-bar trail",
+   "timeframe": "intraday",
+   "context": "Trade management (except late microchannels per notes)",
+   "entry": "",
+   "stop": "Beyond the whole leg",
+   "exit": "",
+   "avoid": "Per-bar trailing stops as default",
+   "quote": "a stop beyond the whole leg usually beats a per-bar trail",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Movement-based time stop",
+   "timeframe": "intraday",
+   "context": "After entry",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at breakeven if entry bar plus 2-3 bars disappoint, or a tight range forms",
+   "avoid": "Rigid clock exits",
+   "quote": "No clock stop; exit at breakeven if entry bar + 2-3 bars disappoint or a tight range forms",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide stop as catastrophe stop",
+   "timeframe": "intraday",
+   "context": "Holding a wide stop",
+   "entry": "",
+   "stop": "Wide stop only as catastrophe stop",
+   "exit": "Exit earlier on 3 bear bars or other opposite evidence (long)",
+   "avoid": "",
+   "quote": "Wide stop = catastrophe stop; exit earlier on 3 bear bars / opposite evidence",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing traders: all reversals or wide stops",
+   "timeframe": "intraday",
+   "context": "Always In swing trading",
+   "entry": "",
+   "stop": "Either take every reversal or hold wide stop",
+   "exit": "",
+   "avoid": "The in-between approach",
+   "quote": "Take all reversals or hold wide stops; never the in-between",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-day trade restriction",
+   "timeframe": "late session",
+   "context": "End of day",
+   "entry": "Only stop entries or quick scalps",
+   "stop": "",
+   "exit": "",
+   "avoid": "Wide-stop and scale-in trades late",
+   "quote": "Avoids wide-stop/scale-in trades late; only stop entries or quick scalps",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Two-legged pullback to EMA",
+   "timeframe": "intraday",
+   "context": "Trend; pullbacks tradable for a living; ranges hardest",
+   "entry": "With-trend after a two-legged pullback to the EMA (details not given here)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading ranges",
+   "quote": "Yes; two-legged pullback to EMA is better; MTR ~40% real swing; ranges hardest",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-leg trap",
+   "timeframe": "intraday",
+   "context": "Trading range or broad channel; one example at 60-min EMA below range top",
+   "entry": "Fade a strong second leg that stays below the prior leg top (details vague)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong second leg in a range/broad channel that stays below the leg top is often a trap",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Capitulation bar at end of weak channel",
+   "timeframe": "intraday",
+   "context": "Weak channel ending in a big counter-trend bar",
+   "entry": "Strong side buys/sells the big counter bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big counter bar at end of weak channel = capitulation; strong side buys it",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late big bar = exhaustion",
+   "timeframe": "5-min bars",
+   "context": "Big bar late in a 20-30 bar trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering with trend on the late big bar",
+   "quote": "Big bar late in a 20-30 bar trend is exhaustion more likely; ~10 bars sideways-up",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-21",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-up open, two bear bars",
+   "timeframe": "opening",
+   "context": "Gap-up open (Nike example)",
+   "entry": "Sell closes after 2 bear bars",
+   "stop": "Wide stop (scalp math discussed)",
+   "exit": "Measured move of the bodies",
+   "avoid": "",
+   "quote": "Gap-up open, 2 bear bars -> sell closes, MM of bodies; scalp math with wide stops",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-22",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip very quiet tight ranges",
+   "timeframe": "intraday",
+   "context": "Very quiet tight range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading very quiet tight ranges",
+   "quote": "Why the Emini; skip very quiet tight ranges; manipulation can't last",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-23",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "When to scale in at fixed intervals",
+   "timeframe": "intraday",
+   "context": "Tight ranges or strong breakouts only",
+   "entry": "Otherwise add on a stop beyond a signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fixed-interval adds elsewhere",
+   "quote": "Fixed-interval adds only in tight ranges/strong breakouts; else add on a signal bar stop",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-24",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range likely: scalp most",
+   "timeframe": "intraday",
+   "context": "Once a trading range is likely",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp targets; exit fast if no follow-through",
+   "avoid": "",
+   "quote": "Once range likely, scalp most; exit fast without follow-through",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-25",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit-order (range) day fades",
+   "timeframe": "intraday",
+   "context": "Range day; volume irrelevant",
+   "entry": "Fade big bars",
+   "stop": "Keep stops",
+   "exit": "",
+   "avoid": "",
+   "quote": "Volume irrelevant; limit-order (range) days: fade big bars, keep stops",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-26",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-day all-day limit scalps",
+   "timeframe": "intraday",
+   "context": "Range days; 60% MM after strong breakout",
+   "entry": "Limit order scalps all day",
+   "stop": "",
+   "exit": "1-point scalps",
+   "avoid": "",
+   "quote": "Range days: all-day 1-point limit scalps; 60% MM after strong breakout",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-27",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing definition",
+   "timeframe": "intraday",
+   "context": "Swing trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Target >= 2x risk, >= 2 legs; exit on second pullback",
+   "avoid": "",
+   "quote": "Swing = target >= 2x risk and >= 2 legs; allow one pullback, not two",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-28",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range day partial profits",
+   "timeframe": "intraday",
+   "context": "Range day",
+   "entry": "",
+   "stop": "",
+   "exit": "Half off at 2 ES points; protect near-winners",
+   "avoid": "Letting a near-winner turn into a loss",
+   "quote": "Range day: half off at 2 points, don't let a near-winner turn into a loss",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-29",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No buying new lows while gaps open",
+   "timeframe": "intraday",
+   "context": "After bear breakout with gap open",
+   "entry": "",
+   "stop": "Wider stop = fewer stop-outs",
+   "exit": "",
+   "avoid": "Buying new lows while gaps remain open",
+   "quote": "Don't buy new lows while gaps are open; wider stop fewer stop-outs; limit fill tactics",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-30",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "HTF context of 5-min breakouts",
+   "timeframe": "5-min vs 60-min",
+   "context": "5-min bull breakout may be a 60-min bear flag",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Why institutions fade breakouts; 5-min breakout can be 60-min bear flag",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-31",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets from actual risk",
+   "timeframe": "intraday",
+   "context": "Trade management",
+   "entry": "",
+   "stop": "",
+   "exit": "Set targets from actual risk, not initial risk",
+   "avoid": "",
+   "quote": "Targets from actual risk, not initial risk",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-32",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip if correct stop too big",
+   "timeframe": "intraday",
+   "context": "Correct stop exceeds account risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades whose correct stop is too big; low risk implies low probability",
+   "quote": "If correct stop is too big for the account, skip; low risk = low probability",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-33",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop where premise fails; most shouldn't scale in",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "Where the premise fails",
+   "exit": "",
+   "avoid": "Scaling in for most traders",
+   "quote": "Stop where premise fails; most traders shouldn't scale in",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-34",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Emotional discipline",
+   "timeframe": "any",
+   "context": "Edge is small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when not at your best; trades you normally wouldn't take",
+   "quote": "Edge is small; don't trade when not at your best; never take trades you normally wouldn't",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-35",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Backtesting/automation skepticism",
+   "timeframe": "any",
+   "context": "Brooks: backtested ideas lose, algos change every 2-3 days, outsized wins distort",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Systems dependent on one big win",
+   "quote": "Backtested ideas lose; algos change every 2-3 days; one big win can make a system",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-36",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Paper trading self-deception",
+   "timeframe": "any",
+   "context": "Simulated accounts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sim invites self-deception; tiny real size better; CFD spreads too wide",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-37",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate QB18 late-session restriction (untested)",
+   "timeframe": "5-min bars",
+   "context": "After bar 66 (15:00)",
+   "entry": "Stop-entry, single-unit only",
+   "stop": "",
+   "exit": "1R target",
+   "avoid": "Limit and scale-in setups",
+   "quote": "after bar 66 (15:00) allow only stop-entry, single-unit trades with a 1R target; block limit and scale-in setups.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-38",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate QB12 quiet-regime gate (untested)",
+   "timeframe": "5-min bars",
+   "context": "Day range <= 50% of 20-day avg daily range, no trend phase",
+   "entry": "Allow 4:1 risk-to-target scalps only then",
+   "stop": "",
+   "exit": "",
+   "avoid": "Wide-stop scalps otherwise",
+   "quote": "quiet-regime gate for wide-stop scalps: allow 4:1 risk-to-target scalps only when the day's range so far is <= 50% of the 20-day average daily range and no trend phase (F55 P1/P2) is on.",
+   "id": "courses-brooks-trading-course-site-ask-al-readme-part2-39",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/README-part2.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

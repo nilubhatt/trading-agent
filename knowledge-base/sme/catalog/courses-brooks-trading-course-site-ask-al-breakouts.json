@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+ "hash": "2bacf9a6f02b9767",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:21:21+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stop sizes, profit targets, or test results given. Bar-size prediction question not answered. Exact definitions of 'acceptable' pullback, 'reversal signal', and the MA type (60-minute MA vs EMA) are vague. Source is a paraphrase of futures trading-room examples, not ETF-specific. Cross-references (X70, B1, B3, B90, QA5) not defined here.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Scalp breakout: exit quickly if market comes back",
+   "timeframe": "intraday (5-min)",
+   "context": "Bought a breakout as a scalp",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit quickly if the market comes back; or scale in if the pullback looks acceptable",
+   "avoid": "",
+   "quote": "Scalp: he does not want the market to come back; exits quickly, or scales in if the pullback looks\n  acceptable.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing breakout: hold while pullbacks stay above last breakout leg low",
+   "timeframe": "intraday (5-min)",
+   "context": "Bull trend, long swing after breakout",
+   "entry": "",
+   "stop": "Structural trailing stop below the start/low of the most recent strong breakout leg up",
+   "exit": "Long premise holds while each pullback stays above the prior strong leg up; may exit earlier on a reversal signal (e.g. possible major trend reversal short)",
+   "avoid": "",
+   "quote": "in a bull trend the long premise holds while each\n  pullback stays above the prior strong leg up (the most recent breakout low).",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always In Long while above bottom of last leg up",
+   "timeframe": "intraday",
+   "context": "Bull trend even with a reversal signal present",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the market\n  is still Always In Long while price stays above the bottom of the last leg up.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-morning wedge bull flag + micro double bottom (bar 61)",
+   "timeframe": "5-min",
+   "context": "Late morning, wedge bull flag plus micro double bottom, room up to the 60-minute MA",
+   "entry": "Usually a limit for a small (2-tick) pullback; if it doesn't fill and price runs 3-4 ticks, buy at market quickly to avoid being trapped out",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Minor reversal in a tight bear channel (bar 28); small second leg on a range day (bar 38) — these failed",
+   "quote": "Bar 61: a late-morning wedge bull flag plus micro double bottom with room to the 60-minute MA.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Missed limit: buy at market, decide quickly",
+   "timeframe": "intraday",
+   "context": "Limit for 2-tick pullback did not fill and price went up 3-4 ticks",
+   "entry": "Buy at market for fear of being trapped",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "His\n  limit for a 2-tick pullback did not fill (price went up 3–4 ticks), so he bought at market for fear of\n  being trapped; decide quickly. Usually he buys with limits.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy above big bull reversal bar at MA in bull trend",
+   "timeframe": "5-min",
+   "context": "Bull trend, big bull reversal bar at the MA (limit-order bar, scalpers selling above)",
+   "entry": "Buy above the bar (bar 58); alternative: limit order to buy a 50% pullback of the bar",
+   "stop": "Wide stop needed (size not specified)",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "In a bull trend at the MA,\n  buying above bar 58 usually profits but needs a wide stop; alternative: a limit to buy a 50% pullback\n  of the bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second buy setup: bar closing on its high at the MA",
+   "timeframe": "5-min",
+   "context": "Bull trend after big bull reversal bar at the MA",
+   "entry": "Buy the second setup bar closing on its high at the MA",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Bar 61 closing on its high at the MA was a second buy setup, higher probability than\n  buying above 58.",
+   "id": "courses-brooks-trading-course-site-ask-al-breakouts-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/breakouts.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

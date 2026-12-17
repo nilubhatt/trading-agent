@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+ "hash": "62817680b6f8fa3f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:41:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased lesson; all candidate rules untested. Stops largely unspecified (only reference to stop beyond leg extreme via other rules). Chart examples placed approximately. Terms P1/P4, R20, Always In Long, High 2 defined elsewhere. No ETF-specific or test results reported.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Definition of a breakout",
+   "timeframe": "5-min",
+   "context": "Any chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakout is one trend bar or a run of trend bars, a move beyond some support or resistance: the prior bar's high or low, a lower high, a trend line, the moving average, a range edge. What exactly is broken doesn't matter",
+   "id": "courses-brooks-trading-course-lessons-15a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout strength factors",
+   "timeframe": "5-min",
+   "context": "Judging breakout strength: more levels cleared, bigger bars closing near extreme, consecutive trend bars, strong bars to the left",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bigger bars closing nearer their extreme (bl-15A-027)",
+   "id": "courses-brooks-trading-course-lessons-15a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% rule (inertia)",
+   "timeframe": "5-min",
+   "context": "Trading range/channel: ~80% of breakouts fail; trend: ~80% of reversal attempts fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting range/channel breakouts to run far",
+   "quote": "In a trading range or a channel about 80% of breakouts fail to get far; in a trend about 80% of reversal attempts fail.",
+   "id": "courses-brooks-trading-course-lessons-15a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "10% base rate of strong breakouts",
+   "timeframe": "5-min",
+   "context": "Any chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only about 10% of bars on any chart are in a strong breakout that gets follow-through",
+   "id": "courses-brooks-trading-course-lessons-15a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversals and tails are breakouts",
+   "timeframe": "5-min",
+   "context": "Breakout, spike, climax, gap, reversal are names for same trend bars by context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every reversal is a breakout in the other direction. Every tail is a failed breakout.",
+   "id": "courses-brooks-trading-course-lessons-15a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy small bull flag when Always In Long",
+   "timeframe": "5-min",
+   "context": "Small bull flag, market Always In Long; flag breakouts often fail",
+   "entry": "Buy the bull flag breakout; if it fails, look for High 2 or High 3",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Bull flag breakouts often fail. Buy anyway when Always In Long, and look for a High 2 or High 3 if the first fails.",
+   "id": "courses-brooks-trading-course-lessons-15a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak entry bar exit (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "After a long entry; mirror for shorts",
+   "entry": "Allow a short scalp below a weak long entry bar",
+   "stop": "Tighten long to breakeven",
+   "exit": "",
+   "avoid": "",
+   "quote": "If a long entry bar closes as a bear bar or below its midpoint, flag the breakout as failing. Tighten to breakeven and allow a short scalp below it. Mirror for shorts",
+   "id": "courses-brooks-trading-course-lessons-15a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak reversal vs strong breakout",
+   "timeframe": "5-min",
+   "context": "Reversal attempt against a stronger breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A weak reversal against a stronger breakout is low probability but has good risk/reward.",
+   "id": "courses-brooks-trading-course-lessons-15a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry short after micro double top",
+   "timeframe": "5-min",
+   "context": "Failed breakout, micro double or triple top; mirror: higher-low buy on two bull bars",
+   "entry": "Second-entry short after bear bar closing on its low",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Preferring first-entry short",
+   "quote": "A second-entry short after a micro double or triple top with a bear bar closing on its low ranks above the first-entry short. The same holds for a higher-low buy on two bull bars.",
+   "id": "courses-brooks-trading-course-lessons-15a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait when unsure",
+   "timeframe": "5-min",
+   "context": "Unclear chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when unsure",
+   "quote": "If unsure, wait (bl-15A-025).",
+   "id": "courses-brooks-trading-course-lessons-15a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversal after tight bear channel",
+   "timeframe": "5-min",
+   "context": "After tight bear channel; gap bars above MA after bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating strong reversal up as new trend",
+   "quote": "After a tight bear channel, a strong reversal up is probably a minor range leg (bl-15A-031). Gap bars above the MA after a bear trend make the next test of the low a higher low MTR candidate",
+   "id": "courses-brooks-trading-course-lessons-15a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade trend bars at trading range edges",
+   "timeframe": "5-min",
+   "context": "Trading range (P4); trend bar ≥1.0×R20 closing in outer third at range edge",
+   "entry": "(a) at market on its close, or (b) stop entry after next reversal bar; (b) slightly higher probability",
+   "stop": "Not specified",
+   "exit": "Range midpoint; take quick profits",
+   "avoid": "",
+   "quote": "In a trading range (P4), fade a trend bar of at least 1.0 × R20 closing in the outer third. Variant (a) enters at market on its close; variant (b) uses a stop entry after the next reversal bar. Target the range midpoint.",
+   "id": "courses-brooks-trading-course-lessons-15a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "BLSHS in ranges",
+   "timeframe": "5-min",
+   "context": "Trading range; strong bars at edges trap traders",
+   "entry": "",
+   "stop": "",
+   "exit": "Quick profits",
+   "avoid": "",
+   "quote": "strong bull bars at the top and strong bear bars at the bottom trap traders",
+   "id": "courses-brooks-trading-course-lessons-15a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Look-left gate (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Breakout after 20-bar range favors fades; after 5+ same-side bars favors with-trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakout after a 20-bar range favors fades; a breakout after a run of 5 or more same-side bars favors with-trend entries.",
+   "id": "courses-brooks-trading-course-lessons-15a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range edge climaxes reverse",
+   "timeframe": "5-min",
+   "context": "Trading range edge breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "that breakouts at a range edge are climaxes, 80% of which lead to reversals",
+   "id": "courses-brooks-trading-course-lessons-15a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakout-odds rules need context gate",
+   "timeframe": "5-min",
+   "context": "60/40 measured move and 90% figures assume follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Applying breakout odds without trend/range/follow-through gate",
+   "quote": "rules built on breakout odds need a context gate (trend versus range or channel, follow-through) before the 60/40 or 90% figures apply.",
+   "id": "courses-brooks-trading-course-lessons-15a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

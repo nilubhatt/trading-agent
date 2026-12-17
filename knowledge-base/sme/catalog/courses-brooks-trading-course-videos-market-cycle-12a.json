@@ -1,0 +1,426 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+ "hash": "a8a32ec74c642ac8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:06:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; the notes come from auto-captions only. Brooks's probabilities (60%, 50/50 at 2/3, 80% failed breakouts, 75% of channels, 20-bar rule) are his claims; no test results are reported (M70-M74 are planned measurements). Stops and targets for range scalps, broad-channel pullback buys, bear scale-ins and the final-flag reversal are not specified. Phase thresholds such as overlap <50% and ≤50% retrace in P2 are the notes' own, not Brooks's. Nothing is specific to the 8 ETFs.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Four market-cycle patterns",
+   "timeframe": "any",
+   "context": "Every trend on any timeframe is built from breakout, tight channel, broad channel and trading range.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every trend, on any timeframe, market or chart type, is made of one or more of four patterns:",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Cycle repeats: breakout → channel → range → breakout",
+   "timeframe": "any",
+   "context": "Breakout, then a tight and often broad channel, then a trading range, then a breakout either way.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the process just continues to repeat. All trends begin with a breakout",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Timeframe nesting",
+   "timeframe": "5-min vs 15/60-min",
+   "context": "A 5-min tight channel looks like a breakout on a higher timeframe, about 2-3 consecutive trend bars on 60-min. The source's own note says this is unchecked (M74).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "is a breakout on a higher time frame chart",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout recognition",
+   "timeframe": "any",
+   "context": "No pullbacks, or pullbacks of 1-2 bars only. Bear version: bear trend bars closing in the bottom third, lower highs, lower lows and lower closes, little overlap. Lasts 1 to 10 bars and is the strongest part of the trend.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "no pullbacks, and when there are pullbacks they usually last only a bar or two",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade only with a breakout; swing it",
+   "timeframe": "any",
+   "context": "Breakout phase.",
+   "entry": "With the trend, as early as possible. Bulls buy closes, at the market, above bars.",
+   "stop": "Far away, at the start of the breakout.",
+   "exit": "Swing; beginners should not scalp.",
+   "avoid": "Counter-trend trades; in a bear breakout, don't buy.",
+   "quote": "The most important rule in a bear breakout: [don't] buy",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "High probability costs bad risk/reward",
+   "timeframe": "any",
+   "context": "Breakout and tight channel entries have high probability but a far stop. Late entries need a wider stop and have less reward left.",
+   "entry": "",
+   "stop": "Far, at the breakout start",
+   "exit": "",
+   "avoid": "",
+   "quote": "you always pay for high probability with bad risk reward",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scalping breakouts loses the swing",
+   "timeframe": "any",
+   "context": "Beginners who scalp a breakout tend not to get back in and miss a high-probability swing. Experienced traders may scalp only if they re-enter repeatedly.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Swing it. Scalping a breakout is bad for beginners",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight channel: trade as a breakout",
+   "timeframe": "any",
+   "context": "Pullbacks exist but last 1-3 bars or go sideways; channel lines are close together; the market stays always-in one direction.",
+   "entry": "Bull: buy closes, buy below bars, buy bull-flag breakouts, buy bear closes. Bear: mirror.",
+   "stop": "Far away",
+   "exit": "Best to swing",
+   "avoid": "Trading against it",
+   "quote": "Traders should only look to buy",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Broad channel recognition",
+   "timeframe": "any",
+   "context": "Still higher highs and higher lows (bull). Pullbacks last 5, 10, sometimes 20 bars and can be deep enough to be briefly always-in the other way. May contain ranges or triangles.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the pullbacks last five bars, ten bars, sometimes 20 bars",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pullback depth vs odds",
+   "timeframe": "any",
+   "context": "A pullback to ~50% still gives ~60% odds of a test of the high. Odds reach 50/50 at about a 2/3 retracement. Bear mirror is the same. Unverified (M72).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the market only reaches 50/50 if a pullback falls about two-thirds of the way down",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Broad channel: buy pullbacks, swing with trend, scalp against",
+   "timeframe": "any",
+   "context": "Broad bull channel while the market is always-in long.",
+   "entry": "Buy pullbacks. Bulls take profits at new highs rather than buying them. Bears only scalp new highs.",
+   "stop": "",
+   "exit": "With-trend trades: swing. Counter-trend trades: scalp.",
+   "avoid": "Beginners selling while the market is always-in long.",
+   "quote": "swing in the direction of the trend and scalp in the opposite direction",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Scale-in buys in a broad bear channel",
+   "timeframe": "any",
+   "context": "Broad bear channel.",
+   "entry": "Bulls buy new lows and scale in lower.",
+   "stop": "Not stated",
+   "exit": "On a rally back to the prior low: first buy at breakeven, later buy at a profit.",
+   "avoid": "Most traders should only sell rallies unless the channel is so broad and flat it is almost a range.",
+   "quote": "get out breakeven on their first buy and with a profit on their later buy",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pullback vs trading range: 20 bars",
+   "timeframe": "any",
+   "context": "Under 20 bars, the trend probably continues. At 20 or more bars, odds are about 50/50 either way. Unverified (M71).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "I only use the term trading range when a pullback lasts 20 or more bars",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of range breakout attempts fail",
+   "timeframe": "any",
+   "context": "In a trading range, markets continue what they have been doing about 80% of the time. The eventual successful breakout is 50/50 up or down. Unverified (M73).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in the trading range 80% of breakout attempts fail",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trading range: buy low, sell high, scalp",
+   "timeframe": "any",
+   "context": "Trading range.",
+   "entry": "Bulls buy reversals up in the bottom third; bears sell reversals down in the top third, or fade breakouts. Sell the prior high; buy second entries and micro double bottoms at the bottom.",
+   "stop": "",
+   "exit": "Scalp, because the reward is small.",
+   "avoid": "",
+   "quote": "buy low, sell high, scalp",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout ends at the first pullback",
+   "timeframe": "any",
+   "context": "Bull: the breakout ends at the first bar whose low goes below the prior bar's low; a channel has begun. A following series of strong trend bars is still part of the breakout. After a pullback, a reversal into the opposite trend is very unlikely.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "once you get a pullback you've begun a channel",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% of channels break against the trend",
+   "timeframe": "any",
+   "context": "A bull channel is treated as a bear flag: 75% evolve into a trading range. Bear channels likewise: only 25% get a successful bear breakout.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "at least 75% of bull channels have bear breakouts",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "\"Can the bears make money?\" two-stage transition test",
+   "timeframe": "any",
+   "context": "Stage 1: counter-trend limit-order traders make money (bull channel: selling at the prior high). Stage 2: counter-trend stop-order traders make money, meaning early trading range. Also: three consecutive bear bars closing on their lows in a bull channel → at least a second leg sideways to down.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "chances are we're in the early phases of the trading range",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Adjust once the channel turns into a range",
+   "timeframe": "any",
+   "context": "After the stop-order counter-trend signal fires.",
+   "entry": "Switch from momentum (at the market) to value (pullbacks). Take counter-trend stop entries if easy enough.",
+   "stop": "",
+   "exit": "Take quicker profits.",
+   "avoid": "",
+   "quote": "trading (selling at the market) to value trading (selling pullbacks)",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Final flag + second-entry reversal",
+   "timeframe": "any",
+   "context": "Late in a bear trend, a triangle breaks out to a lower low.",
+   "entry": "Second-entry stop buy; the first buy signal had a bear body.",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "",
+   "quote": "usually a final flag",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Momentum vs value entries",
+   "timeframe": "any",
+   "context": "Momentum: buy for any reason, e.g. a bull close or the low of a reversal-attempt bar; high probability, far stop. Value: buy above a pullback such as a double-bottom bull flag, stop just beyond it; less risk, less probability, slightly less reward.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "less risk but also less probability",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Momentum trail on new breakouts",
+   "timeframe": "any",
+   "context": "With-trend momentum position.",
+   "entry": "",
+   "stop": "Raise the stop at each new strong breakout.",
+   "exit": "",
+   "avoid": "",
+   "quote": "new strong breakout, raise the stop",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Phase v2 state machine (Ours)",
+   "timeframe": "5-min",
+   "context": "P1 breakout: ≥2 consecutive trend bars (close in top third, higher high/low/close, overlap <50%); ends at the first bar with low < prior low. P2: every pullback ≤3 bars and ≤50% retrace. P3: a pullback of 4-19 bars or >50% retrace, swing lows still higher. P4: ≥20 bars without a new extreme, or the trend is broken. Numbers partly the notes' own.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "≥ 20 bars since the last trend extreme without a new one",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B80 momentum limit buy at prior bar's low (Ours candidate)",
+   "timeframe": "5-min",
+   "context": "P1 or P2 bull (mirror for bear). Max 1 open trade; re-arm after exit while the phase holds. Untested.",
+   "entry": "Limit buy at the prior bar's low, valid for the next bar.",
+   "stop": "1 tick below the low of the first bar of the current P1 series.",
+   "exit": "Target 1× the P1 series height (variant: 2R); flat 15:55.",
+   "avoid": "",
+   "quote": "Momentum limit buy at the prior bar's low.",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-24",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "X70 breakout-anchored trail (Ours candidate)",
+   "timeframe": "5-min",
+   "context": "Any with-trend position. Untested.",
+   "entry": "",
+   "stop": "On each new same-direction P1 series after entry, move the stop to 1 tick beyond that series' first bar, if that is tighter than the current stop.",
+   "exit": "No target; flat 15:55. Variant: half off at 2R.",
+   "avoid": "",
+   "quote": "move the stop to 1 tick below the low of that series'",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-25",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "F70 two-stage channel→range filter (Ours candidate)",
+   "timeframe": "5-min",
+   "context": "P2/P3 bull; fires at stage 2 (SCS ≥ 0.5). Clears on a new P1 series. Untested; waits for M70.",
+   "entry": "Block with-trend stop entries at a new 20-bar high. Allow with-trend entries only from pullbacks in the bottom third of the last 20 bars' range. Allow counter-trend fades.",
+   "stop": "",
+   "exit": "Cap open with-trend targets at 1R.",
+   "avoid": "",
+   "quote": "Two-stage channel → range switch.",
+   "id": "courses-brooks-trading-course-videos-market-cycle-12a-26",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/market-cycle-12a.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

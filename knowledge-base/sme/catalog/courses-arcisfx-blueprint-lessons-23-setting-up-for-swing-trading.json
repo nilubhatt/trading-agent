@@ -1,0 +1,74 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/23-setting-up-for-swing-trading.md",
+ "hash": "a4f11542dafdc054",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:26:34+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from on-screen frames only; speech not captured. No exact window around news releases, no precise entry trigger, stop or target for the trend-channel fade, no definition of how the upper line is drawn. Broker/settings recommendations not captured. Swing content (daily charts, scaling in, no stops) is flagged for Nil, not for intraday use.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "News filter around high-impact US releases",
+   "timeframe": "intraday",
+   "context": "Pull a free economic calendar each morning (calendar lists impact low/medium/high, previous, consensus, actual)",
+   "entry": "Do not open new trades in the minutes around high-impact US releases (CPI, jobs, FOMC)",
+   "stop": "",
+   "exit": "",
+   "avoid": "New entries near CPI, jobs, FOMC releases; exact minute window not given",
+   "quote": "pull a free economic calendar each morning and avoid opening new trades in the minutes around high-impact US releases (CPI, jobs, FOMC).",
+   "id": "courses-arcisfx-blueprint-lessons-23-setting-up-for-swing-trading-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/23-setting-up-for-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "EIA natural gas storage Thursday note for UNG",
+   "timeframe": "intraday",
+   "context": "EIA natural gas storage report on Thursdays",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treat as a news event for UNG (handling not specified)",
+   "quote": "Also note EIA natural gas storage on Thursdays for UNG.",
+   "id": "courses-arcisfx-blueprint-lessons-23-setting-up-for-swing-trading-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/23-setting-up-for-swing-trading.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Overextension above trend channel fade",
+   "timeframe": "unspecified (example on daily chart)",
+   "context": "Strong uptrend along a rising trend line; price pokes above an upper channel line",
+   "entry": "Fade the overextended move (short) after price pokes above upper line; exact trigger not given",
+   "stop": "not specified",
+   "exit": "not specified (likely reversal or pullback)",
+   "avoid": "",
+   "quote": "Overextension above a trend channel as a fade signal (same family as the BB 3rd pierce).",
+   "id": "courses-arcisfx-blueprint-lessons-23-setting-up-for-swing-trading-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/23-setting-up-for-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Instructor trades with no stop-loss and scales in",
+   "timeframe": "swing/multi-day",
+   "context": "Stop-loss and take-profit fields left at 0; multiple 0.01-lot positions at different prices (DCA)",
+   "entry": "",
+   "stop": "none used by instructor",
+   "exit": "",
+   "avoid": "Flagged as conflicting with fixed $100 risk per trade",
+   "quote": "multiple open positions at different prices (scaling in) — conflicts with fixed $100 risk per trade.",
+   "id": "courses-arcisfx-blueprint-lessons-23-setting-up-for-swing-trading-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/23-setting-up-for-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

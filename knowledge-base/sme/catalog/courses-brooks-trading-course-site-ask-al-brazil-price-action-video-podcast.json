@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+ "hash": "cf0659bfc16a7a03",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:10:44+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased interview; no specific pattern entry/stop definitions, no costs included in expectancy, outcome split is Brooks's expectation not a test result; QA3 untested. Patterns (bull breakout, flag, wedge) named but not defined.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "2R OCO bracket, walk away",
+   "timeframe": "5-minute",
+   "context": "Novice tendency to exit early; trade with a set bracket",
+   "entry": "Any entry; immediately place stop and target as OCO bracket",
+   "stop": "Stop at chosen distance (example $5)",
+   "exit": "Target at 2x stop distance (example $10); come back in 1-2 hours",
+   "avoid": "Exiting early / managing manually",
+   "quote": "Place a stop and a target at twice the stop distance as an OCO bracket and walk away; on a 5-minute\n  chart \"come back in an hour or two.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks's expected bracket outcome split",
+   "timeframe": "5-minute",
+   "context": "2R bracket, $5 stop / $10 target, held 1-2 hours",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With a $5 stop and $10 target he expects about 40% to hit the\n  target, 20–30% to hit the stop, and the rest to end near entry.",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA3 time-capped bracket (untested)",
+   "timeframe": "5-minute",
+   "context": "Bench entries; candidate rule for testing",
+   "entry": "Bench entries with stop + 2R target OCO",
+   "stop": "Bracket stop",
+   "exit": "2R target; if neither hit within 24 bars (variant 12), exit at market",
+   "avoid": "Untested; report target/stop/time split vs 40 / 20-30 / rest",
+   "quote": "Bench entries with stop + 2R target OCO; if neither is hit\n  within 24 bars (2 hours; variant 12), exit at market.",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "2R target profitable at 40% win rate",
+   "timeframe": "any",
+   "context": "Target 2x stop; expectancy +0.2R before costs",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = 2 x stop",
+   "avoid": "",
+   "quote": "Target 2 × stop:\n  even right only 40% of the time it is profitable.",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Start with one or two patterns",
+   "timeframe": "any",
+   "context": "Beginner simplification",
+   "entry": "Strong bull breakout, bull flag, wedge top/bottom",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Start with one or two patterns (strong bull breakout, bull flag, wedge top/bottom).",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Odds near even at every moment",
+   "timeframe": "any",
+   "context": "Institution on other side of every trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "an\n  institution is on the other side of every trade, so odds are close to even at every moment.",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pick a slower timeframe",
+   "timeframe": "5-minute",
+   "context": "Use a timeframe that gives time to think; 1-minute (~400 bars, 50-100 trades/day) is stressful",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "1-minute chart trading",
+   "quote": "pick a timeframe that gives you time to think. He trades the 5-minute chart",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Good fill, bad trade",
+   "timeframe": "any",
+   "context": "Unusually easy fill often marks a poor trade; logical-looking choices (buying after long rally) often wrong",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying after a long rally; trusting easy fills",
+   "quote": "\"Good fill, bad trade\": an\n  unusually easy fill often marks a poor trade.",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade small enough not to care",
+   "timeframe": "any",
+   "context": "Sizing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Starting with large size",
+   "quote": "Trade small enough not to care about a loss, then grow size slowly",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Brief paper trading then small real size",
+   "timeframe": "any",
+   "context": "Real money builds emotional control",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Paper trade briefly, then small real size within\n  months; real money builds emotional control.",
+   "id": "courses-brooks-trading-course-site-ask-al-brazil-price-action-video-podcast-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/brazil-price-action-video-podcast.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

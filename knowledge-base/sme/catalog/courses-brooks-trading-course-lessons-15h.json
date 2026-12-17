@@ -1,0 +1,331 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+ "hash": "2d3203471015f896",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:43:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Lesson is paraphrased; 'huge' vs 'unusually big' sizes not quantified by Brooks (3x and 1.5-3x average range thresholds are the note-taker's untested candidates). No test results reported; examples mainly Emini and forex, not the listed ETFs. Stops/exits for trap fades, give-up bars, and 50% pullback entries not specified.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Surprise bar means price is wrong",
+   "timeframe": "any",
+   "context": "Big bar where or in a direction traders thought unlikely",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It is a big bar where or in a direction traders thought unlikely; it signals the market must move to a new price, on any timeframe (bl-15H-002).",
+   "id": "courses-brooks-trading-course-lessons-15h-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Surprise bar outcome depends on context",
+   "timeframe": "any",
+   "context": "Good context: new trend; inside range: trap; late in trend: exhaustion; against strong trend: minor reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "What it leads to depends on context: new trend with good context, a trap inside a range, exhaustion late in a trend, a minor reversal against a strong trend (bl-15H-003, -058).",
+   "id": "courses-brooks-trading-course-lessons-15h-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Surprise bar traps both sides, second leg follows",
+   "timeframe": "any",
+   "context": "After a surprise bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect second leg in its direction",
+   "avoid": "",
+   "quote": "It traps both sides, so a second leg in its direction usually follows (bl-15H-004).",
+   "id": "courses-brooks-trading-course-lessons-15h-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout measured move",
+   "timeframe": "5m (examples Emini 5m)",
+   "context": "Strong breakout bar; 60% chance of measured move, up to 70% for huge bar",
+   "entry": "At close of breakout bar, on stop beyond the bar, or on first pullback",
+   "stop": "Beyond the breakout's far end",
+   "exit": "Measured move: first bar's open to last bar's close, or range height",
+   "avoid": "",
+   "quote": "Stop beyond the breakout's far end; measured move from the first bar's open to the last bar's close, or the range height (bl-15H-016, -007, -026).",
+   "id": "courses-brooks-trading-course-lessons-15h-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout entry options",
+   "timeframe": "5m",
+   "context": "Strong breakout",
+   "entry": "Close, stop beyond bar, or first pullback",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Enter at the close, on a stop beyond the bar, or on the first pullback (bl-15H-017)",
+   "id": "courses-brooks-trading-course-lessons-15h-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy 50% pullback of huge bar",
+   "timeframe": "5m",
+   "context": "Huge surprise bar where stop is far",
+   "entry": "Limit at 50% pullback of the bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "with a huge bar many buy a 50% pullback because the stop is far (bl-15H-024).",
+   "id": "courses-brooks-trading-course-lessons-15h-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Huge surprise bars act as measuring gaps",
+   "timeframe": "any",
+   "context": "Huge surprise bar out of a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Huge surprise bars out of a range make the market Always In and act as measuring gaps (bl-15H-022, -029).",
+   "id": "courses-brooks-trading-course-lessons-15h-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "High probability means poor risk/reward",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "High probability always means poor risk/reward; reward roughly equals risk (bl-15H-027).",
+   "id": "courses-brooks-trading-course-lessons-15h-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "First-hour breakouts reverse half the time",
+   "timeframe": "5m, first hour",
+   "context": "Emini strong breakout in first hour",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treat as 50/50 not 60/40",
+   "quote": "In the Emini, a strong breakout in the first hour reverses about half the time (bl-15H-030).",
+   "id": "courses-brooks-trading-course-lessons-15h-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-leg trap fade",
+   "timeframe": "5m",
+   "context": "Strong second leg still inside a range or channel (look left)",
+   "entry": "Aggressive: sell after bad follow-through bar; conservative: wait for three bear bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bad follow-through bar is the warning: bulls exit below it, aggressive bears sell, others wait for three bear bars (bl-15H-034).",
+   "id": "courses-brooks-trading-course-lessons-15h-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second leg inside range may be trap",
+   "timeframe": "any",
+   "context": "Range or channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong second leg still inside a range or channel may be a trap and reverse (bl-15H-032, -039).",
+   "id": "courses-brooks-trading-course-lessons-15h-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Odds are = 60%",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Odds are\" means about 60% (bl-15H-043).",
+   "id": "courses-brooks-trading-course-lessons-15h-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Biggest bar late in trend is exhaustion",
+   "timeframe": "5m",
+   "context": "Biggest bar 20+ bars into a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat as measuring gap; gaps usually close",
+   "quote": "The biggest bar 20+ bars into a trend is more likely exhaustion than a measuring gap; its gaps usually close (bl-15H-008, -045, -048).",
+   "id": "courses-brooks-trading-course-lessons-15h-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exhaustion leads to pause, wait before re-entering trend",
+   "timeframe": "5m",
+   "context": "After exhaustion",
+   "entry": "Wait ~10 bars / two legs before with-trend entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expect pause or pullback, rarely opposite trend",
+   "quote": "Exhaustion means a pause or pullback (about 10 bars, two legs), rarely an opposite trend; bears wait before selling again (bl-15H-019, -045).",
+   "id": "courses-brooks-trading-course-lessons-15h-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Consecutive climax before reversal",
+   "timeframe": "5m",
+   "context": "Late climax in trend",
+   "entry": "Often wait for one more leg (second climax) before fading",
+   "stop": "",
+   "exit": "Pullback target: bottom (top) of most recent climax",
+   "avoid": "Fading the first late climax bar",
+   "quote": "There is often one more leg (a consecutive climax) first; pullbacks aim at the bottom (top) of the most recent climax (bl-15H-046, -047, -049).",
+   "id": "courses-brooks-trading-course-lessons-15h-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Top of sell climax is bear give-up level",
+   "timeframe": "any",
+   "context": "After sell climax",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The top of the most recent sell climax is where bears give up and bulls buy (bl-15H-020).",
+   "id": "courses-brooks-trading-course-lessons-15h-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Give-up bar gives minor reversal",
+   "timeframe": "any",
+   "context": "Unusually big (not huge) counter-trend bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a new trend",
+   "quote": "Expect at least a second leg sideways against the trend; a minor reversal and pullback is more likely than a new trend (bl-15H-005, -051, -055).",
+   "id": "courses-brooks-trading-course-lessons-15h-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Minor reversal can set up major reversal",
+   "timeframe": "any",
+   "context": "Strong minor reversal",
+   "entry": "Later higher-low or lower-high",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong minor reversal can later set up a higher-low or lower-high major trend reversal (bl-15H-052, -057).",
+   "id": "courses-brooks-trading-course-lessons-15h-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy above bear surprise bar in strong bull trend",
+   "timeframe": "5m",
+   "context": "Strong trend, big counter-trend bar",
+   "entry": "Buy stop above bear surprise bar high (sell stop below bull bar low in bear trend)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In strong trends, bulls buy above a bear surprise bar where bears' stops sit (and vice versa) (bl-15H-011, -025, -054).",
+   "id": "courses-brooks-trading-course-lessons-15h-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big up, big down = range",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big up, big down: confusion and a range (bl-15H-056).",
+   "id": "courses-brooks-trading-course-lessons-15h-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15H.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

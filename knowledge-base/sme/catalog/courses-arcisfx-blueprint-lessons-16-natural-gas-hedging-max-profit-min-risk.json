@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+ "hash": "bbcb217201ed7993",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:25:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart-only video with no captions, so all spoken commentary is missing and the trade logic is inferred. No stops, position sizing, or exact entry triggers are given, and no test results are reported. The examples are NG1! futures on 4H, not UNG intraday. The direction and rules for the falling-channel break are unspecified. Lessons 10 and 11 are referenced but not included here.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Long at demand zone after capitulation drop (NG 4H example)",
+   "timeframe": "4H (swing, NG1! futures)",
+   "context": "Sharp sell-off into a green demand zone (~2.05–2.20) in a long downtrend under all four MAs",
+   "entry": "Long at ~2.10, reversal from bottom of demand zone with fast (green) MA turning up",
+   "stop": "Not stated",
+   "exit": "Hedge or take profit with a short at the next major resistance zone (~2.95–3.05)",
+   "avoid": "Not stated; the logic is inferred from the chart because the commentary is missing",
+   "quote": "**Long at 2.10** (green arrow): a reversal from the bottom of a green demand zone (about 2.05–2.20) after a sharp sell-off, with the fast (green) MA turning up.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Short/hedge at resistance spike",
+   "timeframe": "4H (swing)",
+   "context": "Price spikes into the ~3.00 resistance band above the MAs",
+   "entry": "Short at ~2.95 on an immediate reversal from resistance",
+   "stop": "Not stated",
+   "exit": "Falling channel took price back to the 2.10–2.20 demand zone",
+   "avoid": "Not stated",
+   "quote": "**Short / hedge at 2.95** (red arrow): a spike into resistance (~3.00 band) above the MAs that reversed at once.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Zone-to-zone cycle with hedge",
+   "timeframe": "4H (swing)",
+   "context": "Range between demand and resistance zones after a capitulation",
+   "entry": "Buy demand zones after a capitulation drop",
+   "stop": "Not stated",
+   "exit": "Hedge or take profit with a short at the next resistance; manage with the falling channel; repeat at the zone below",
+   "avoid": "Not stated",
+   "quote": "Buy at demand zones after a capitulation-style drop; when price reaches the next major resistance zone, hedge or take profit with a short; manage with the falling channel; repeat at the zone below.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Intraday zone-to-zone range trading for UNG",
+   "timeframe": "15m/1H",
+   "context": "Range; zones taken from previous swing-high/low clusters",
+   "entry": "Buy the lower zone",
+   "stop": "Not stated",
+   "exit": "Sell at the upper zone",
+   "avoid": "Not stated",
+   "quote": "Zone-to-zone trading in a range (buy the lower zone, sell the upper zone) is the same range/mean-reversion idea as lesson 11, and is codable for UNG on 15m/1H bars using previous swing-high/low clusters as zones.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Falling channel break as trend-change trigger",
+   "timeframe": "Not specified (intraday codable)",
+   "context": "Price in a falling channel drawn by two trend lines",
+   "entry": "Break of the falling channel signals a trend change (direction and details not specified)",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "Not stated",
+   "quote": "Falling channel break as a trend change trigger.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Zones drawn on the NG chart",
+   "timeframe": "4H",
+   "context": "Early 2023: NG fell from ~7.50 to ~2.00 under all four MAs; supply zone at 3.40–3.70",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Demand/S-R bands are drawn as wide green rectangles at roughly 2.05–2.20, 2.32–2.42, 2.55–2.70 and 2.95–3.05.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Hedge is swing-only and conflicts with the hard stop",
+   "timeframe": "multi-day",
+   "context": "The 2.10 to 2.95 move took about two weeks, with a hedge held across it",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not apply the held hedge intraday; it conflicts with the hard stop",
+   "quote": "Swing only; the hedge conflicts with our hard stop.",
+   "id": "courses-arcisfx-blueprint-lessons-16-natural-gas-hedging-max-profit-min-risk-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/16-natural-gas-hedging-max-profit-min-risk.md",
+   "instruments": [
+    "UNG"
+   ]
+  }
+ ]
+}

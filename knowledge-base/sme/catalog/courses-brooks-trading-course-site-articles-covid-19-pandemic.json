@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+ "hash": "8ee9f19935cfc414",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:02:19+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Brooks' article covers a multi-week vaccine story, not intraday; the A17 FOMC rule is the note-writer's own loose, untested adaptation with no test results. 'Good bear signal bar' is not defined here, and R20 is not defined (presumably average range of 20 bars). Overlapping rules B61 and B52 are referenced but not described. Most of the article (vaccine trials) was not summarised.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Markets anticipate news (buy the rumor, sell the news)",
+   "timeframe": "multi-week (source context)",
+   "context": "Before expected news is confirmed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Markets anticipate news: before it is confirmed, price moves toward where traders think it belongs if\n  the news comes out as expected.",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Priced-in news rally usually fails",
+   "timeframe": "any",
+   "context": "At news release when fully priced in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "When the news is released there can be a brief strong rally, but if it was fully priced in, that rally\n  usually fails (\"buy the rumor, sell the news\").",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Euphoric burst on release is a buy climax",
+   "timeframe": "any",
+   "context": "Release brings final burst beyond reasonable price",
+   "entry": "",
+   "stop": "",
+   "exit": "Traders take profits into the burst; expect reversal toward pre-news fair price",
+   "avoid": "",
+   "quote": "traders take profits into it,\n  expecting a buy climax and a reversal back toward the pre-news fair price.",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Don't expect breakout far above prior highs on awaited news",
+   "timeframe": "any",
+   "context": "Awaited news arrives",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming news arrival brings a breakout far above prior highs",
+   "quote": "Expecting a breakout far above prior highs just because the awaited news arrives misreads how markets\n  work.",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Only regular in-session scheduled release is FOMC 14:00 ET",
+   "timeframe": "5-minute intraday",
+   "context": "CPI and jobs at 08:30 are before first bar; adaptation is the note-writer's own, loose",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "FOMC at 14:00 ET is the only regular one (CPI\n  and jobs come out at 08:30, before our first bar). This is a loose adaptation; label it as ours.",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "F85 macro-day block",
+   "timeframe": "5-minute",
+   "context": "Macro report days",
+   "entry": "No signals on the report bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signals on the report bar",
+   "quote": "rules.md already flags macro days (F85 blocks signals on the report bar; research `-nomacro` copies).",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A17 Fade post-FOMC climax back to pre-news price (untested)",
+   "timeframe": "5-minute",
+   "context": "FOMC days only. Bars 55–57 (14:00–14:15 ET): big bull bar, range ≥ 2.0× R20, makes new high of day. Mirror for bear spike. Untested, loose adaptation (note-writer's own)",
+   "entry": "First good bear signal bar within 6 bars after the spike → sell stop 1 tick below it",
+   "stop": "1 tick above the post-release high",
+   "exit": "Target 13:55 close (pre-news price); else exit at 15:55",
+   "avoid": "Skip if target is < 1R away; non-FOMC days",
+   "quote": "Stop: 1 tick above the post-release high. Target: the 13:55 close (pre-news price); skip if < 1R away;\n  else exit at 15:55.",
+   "id": "courses-brooks-trading-course-site-articles-covid-19-pandemic-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/covid-19-pandemic.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

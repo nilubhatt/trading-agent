@@ -1,0 +1,209 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+ "hash": "b70e0260b268d09c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:24:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stop-loss placement, profit targets (except mid-range), position sizing, or test results given for any setup. Bollinger parameters only partially given (2.5/3 SD for extremes); RSI thresholds, range-edge definition, reversal candle types and volume spike/taper thresholds unspecified. 3rd-pierce per-session counting and 5m/15m adaptation are the note-taker's additions, not the instructor's. COT numbers not copied; spoken commentary and middle doc sections not captured.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Energies are range-bound, neutral-to-bearish bias",
+   "timeframe": "weekly/monthly",
+   "context": "Energies oscillate in historic ranges; spikes in crises tend to revert once conditions normalise",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating energies as 'always goes up' like equity indices",
+   "quote": "energies oscillate inside historic ranges (production costs, geopolitics, consumption). They don't trend up long term like equity indices.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong dollar pushes energy prices down",
+   "timeframe": "daily",
+   "context": "Include DXY in analysis",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a strong dollar pushes energy prices down. Include the dollar index (DXY) in analysis.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Natural gas seasonal breakouts",
+   "timeframe": "weekly/monthly",
+   "context": "Long consolidations can precede sharp breakouts, especially in colder months",
+   "entry": "Confirm breakout with volume",
+   "stop": "",
+   "exit": "",
+   "avoid": "False breakouts without volume confirmation",
+   "quote": "long consolidations can precede sharp **seasonal breakouts, especially in colder months**; be cautious of false breakouts and confirm with volume.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-edge mean reversion",
+   "timeframe": "5m/15m (notes' codable version); source: daily/4H direction, hourly entries",
+   "context": "Ranged market; price near range edge",
+   "entry": "Price nears range edge, hits Bollinger extreme + RSI overextended + reversal candle",
+   "stop": "Not specified",
+   "exit": "Mid-range",
+   "avoid": "",
+   "quote": "fade range edges with Bollinger extremes + RSI + a reversal candle, exit at mid-range",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bollinger 3rd pierce",
+   "timeframe": "intraday session (5m)",
+   "context": "Ranged market; 2.5 or 3 SD bands flag extremes",
+   "entry": "Count band touches in session; third touch + reversal candle",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "count band touches in a session; third touch + reversal candle = entry. Codable.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "BOPB (Breakout of the Pattern and PullBack)",
+   "timeframe": "5m intraday / hourly",
+   "context": "Pattern or level breakout confirmed",
+   "entry": "After breakout confirms, enter when price retraces to breakout level",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "enter after a breakout confirms and price retraces to the breakout level.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG",
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Volume exhaustion fade",
+   "timeframe": "intraday",
+   "context": "Overextended move at a Bollinger extreme",
+   "entry": "Volume spike then taper at the extreme, with reversal candle",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "a volume spike that then tapers can signal exhaustion.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "EIA storage and CPI no-entry windows",
+   "timeframe": "intraday",
+   "context": "EIA natural gas storage report Thursdays; CPI days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries around EIA storage report and CPI (or treat as volatility triggers)",
+   "quote": "EIA natural gas storage report (Thursdays) and CPI days as no-entry windows or volatility triggers.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Daily bias filter: DXY and 50/200 MA",
+   "timeframe": "daily",
+   "context": "Bias filter for intraday trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**DXY and 50/200 MA trend** as a daily bias filter for UNG/XLE/GLD.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-09",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG",
+    "XLE",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "UNG tracking error / roll decay; weak buy-and-hold benchmark",
+   "timeframe": "multi-day",
+   "context": "Contango gives negative roll yield; irrelevant intraday",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using buy-and-hold UNG as a meaningful benchmark",
+   "quote": "UNG's long-run decay makes \"beat buy-and-hold UNG\" an easy bar.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-10",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "COT changes and extremes signal reversals",
+   "timeframe": "weekly",
+   "context": "Multi-week idea; intraday only as daily bias filter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Watch **changes** in net positions, not absolute levels.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-11",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "UNG",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Multi-timeframe",
+   "timeframe": "daily/4H + hourly",
+   "context": "",
+   "entry": "Hourly for entries",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Multi-timeframe: daily/4H for direction, hourly for entries.",
+   "id": "courses-arcisfx-blueprint-lessons-11-live-session-8b-energies-12",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/11-live-session-8b-energies.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

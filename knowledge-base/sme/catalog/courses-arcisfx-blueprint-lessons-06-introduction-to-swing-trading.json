@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+ "hash": "933a89f2e6e8d102",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:22:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete setups: no specific entry triggers, MA periods, Fib levels, candlestick patterns, stop or target rules, or test results. The intraday mapping of the top-down rule (daily/60-min, 5/15-min) comes from the notes rather than the lesson itself. The choice among options (a)-(c) is left to Nil.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Swing trading definition and tools",
+   "timeframe": "daily (days to weeks)",
+   "context": "Swings caused by supply and demand shifts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Swing trading catches the \"swings\" caused by supply and demand shifts, using moving averages,\n  Fibonacci retracements and candlestick patterns.",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Swing trading disadvantages",
+   "timeframe": "multi-day",
+   "context": "Holding positions overnight/weekends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Disadvantages: overnight and weekend gap risk, patience needed, holding costs (swap/financing).",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing trading advantages",
+   "timeframe": "multi-day",
+   "context": "Analyse, set orders, step away",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Advantages: time-efficient (analyse, set orders, step away), lower stress, better decisions\n  because there is time to think.",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trading style comparison",
+   "timeframe": "intraday vs days-weeks vs months-years",
+   "context": "Day trading = many trades on small moves, intense focus/stress; swing = days to weeks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "day trading = many trades a day on small moves, intense focus and stress;\n  investing = months/years; swing trading = days to weeks, the balance between them.",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Institutions spread trades over days/weeks (author's claim)",
+   "timeframe": "days to weeks",
+   "context": "Institutional size would move the market; they hedge e.g. stock plus options",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He argues institutions are never scalpers or day traders: their size would move the market,\n  so they spread trades over days or weeks and hedge",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing timeframe stack",
+   "timeframe": "weekly / daily / 4-hour",
+   "context": "Daily is main chart for trend and S/R; weekly for long-term direction",
+   "entry": "4-hour to fine-tune entries",
+   "stop": "",
+   "exit": "4-hour to fine-tune exits",
+   "avoid": "",
+   "quote": "daily chart is the main one (trend, S/R); 4-hour to fine-tune\n  entries and exits; weekly for the long-term direction.",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Top-down direction then entry",
+   "timeframe": "daily/60-min direction; 5/15-min entries",
+   "context": "Higher timeframe sets direction",
+   "entry": "Time entry on 5/15-min bars in direction of daily/60-min",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Top-down rule: higher timeframe sets the direction, lower timeframe times the entry. For the\n  intraday agent: daily (and 60-min) for direction, 5/15-min for entries.",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict: course favors swings over intraday",
+   "timeframe": "intraday vs multi-day",
+   "context": "Course's core edge is daily swings held days to weeks; options (a) intraday-only use, (b) swing sleeve, (c) daily bias only — for Nil to decide",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "This lesson explicitly argues for multi-day holding and against day trading.",
+   "id": "courses-arcisfx-blueprint-lessons-06-introduction-to-swing-trading-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/06-introduction-to-swing-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+ "hash": "9bd23192510c2900",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:44:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to a chart that is not shown. No specific entry setups are given. The answer to the measured-move question is just \"Yes\" with no detail. 'R20' and checks X80/X42/#7 are undefined in this source. Point-based figures are Emini-specific; how they translate to ETFs is the note author's interpretation. All candidate rules are untested.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Scalping only the minimum is not a living",
+   "timeframe": "intraday",
+   "context": "Scalping is acceptable, but a strategy built only on minimum-size scalps is not viable as a living",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying solely on minimum targets",
+   "quote": "Scalping is fine; scalping only the minimum for a living is not.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weigh risk, reward and probability together",
+   "timeframe": "intraday",
+   "context": "When bars are big, a tight stop ignores reward and probability",
+   "entry": "",
+   "stop": "Widen the stop to fit bar size, or skip the trade",
+   "exit": "",
+   "avoid": "Keeping a tight stop when bars are big",
+   "quote": "Weigh risk, reward and probability together; keeping a tight stop when bars are big ignores the other two, \"that is a losing strategy\" (skip or widen).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum planned scalp target",
+   "timeframe": "intraday",
+   "context": "Smallest planned target: 1 point in the Emini, 10 cents in stocks, 10 pips in Forex",
+   "entry": "",
+   "stop": "",
+   "exit": "Planned target is never below the minimum; he may exit early for a tick or two",
+   "avoid": "Planning a target below the minimum",
+   "quote": "One point is \"the smallest scalp that I ever plan to take in the Emini\"; 10 cents in stocks, 10 pips in Forex; he may exit early for a tick or two, but the planned target is never less.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Minimum scalpers give back gains when conditions change",
+   "timeframe": "intraday",
+   "context": "Works on tight, small-range days, then fails when conditions change",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "some win 25 of 26 days on tight, small-range days, then give it back in three days when conditions change",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overhead requires ~90% win rate for 1-point scalps",
+   "timeframe": "intraday",
+   "context": "Spread, commission, slippage and mistakes; traders with 90% winners usually aim for 4, 6 or 8 points",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Overhead (spread, commission, slippage, mistakes) means a 1-point approach likely needs 90% winners for years; 90% traders usually aim for 4, 6 or 8 points.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop must be reasonable or don't trade",
+   "timeframe": "intraday",
+   "context": "Buying a bar's close may require a wide stop (8-9 Emini points); a stop below a nearer bar is acceptable but lower probability",
+   "entry": "",
+   "stop": "Appropriate structural stop",
+   "exit": "",
+   "avoid": "Trades with no appropriate stop",
+   "quote": "The stop must still be reasonable: buying a close might need an 8-9 point stop; a stop below a nearer bar is acceptable but lower probability; if no appropriate stop exists, don't trade.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Aim larger when possible",
+   "timeframe": "intraday",
+   "context": "Good 1-point scalpers still aim for larger targets when possible",
+   "entry": "",
+   "stop": "",
+   "exit": "Aim for 2, 3, 4 or 10 points when possible",
+   "avoid": "",
+   "quote": "good 1-point scalpers still aim for 2, 3, 4 or 10 points when possible",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "End-of-day exit on swing/climax",
+   "timeframe": "5-minute, final hour",
+   "context": "A minor reversal usually comes in the final bars; climactic final hour near major support/resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit with a limit order or on a reversal",
+   "avoid": "",
+   "quote": "near the end of the day there is usually at least a minor reversal in the final bars; if the market is climactic in the final hour near major support/resistance, \"exit with a lim order or on a reversal\".",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB21 candidate filter (KB interpretation, untested)",
+   "timeframe": "5-minute",
+   "context": "Note author's interpretation, not Brooks; untested",
+   "entry": "",
+   "stop": "Skip any 1R-target scalp whose required stop exceeds 2 x R20",
+   "exit": "",
+   "avoid": "Targets < $0.10 or < 0.5 x R20",
+   "quote": "QB21 (untested): skip any scalp (1R target) whose required stop exceeds 2 x R20; skip any trade whose target is < $0.10 or < 0.5 x R20.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-1-point-scalps-for-a-living-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-1-point-scalps-for-a-living.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

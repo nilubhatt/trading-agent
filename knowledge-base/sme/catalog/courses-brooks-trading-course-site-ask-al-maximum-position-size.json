@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md",
+ "hash": "91da9da6e40046eb",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:26:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase without full chart; no stop distances, exit targets, or definitions of 'strong situation' or 'tight trading range' given. Add triggers only loosely described ('add higher or buy below bars'). The 'Ours' and candidate rules (B40, QA7, P1/P2) reference other notes not included here and are untested proposals; no test results reported.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Full size at market in strong situations",
+   "timeframe": "5-minute (source example bars 19-20)",
+   "context": "Strong situation / strong with-trend entry",
+   "entry": "Buy at market at full size",
+   "stop": "Not specified",
+   "exit": "Not specified; 'manages it'",
+   "avoid": "Not specified",
+   "quote": "In a strong situation (his bars 19–20) he buys at market at full size and manages it.",
+   "id": "courses-brooks-trading-course-site-ask-al-maximum-position-size-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small first unit in tight trading range with planned adds",
+   "timeframe": "5-minute (source example bars 32-41)",
+   "context": "Tight trading range, fading near the high (short)",
+   "entry": "Sell near range high with 1/4 to 1/3 of full size; plan to add higher or on the way down",
+   "stop": "Wide stop (size unspecified)",
+   "exit": "Not specified",
+   "avoid": "Starting at full size in two-sided trading",
+   "quote": "In a tight trading range (bars 32–41), selling near the high he trades small, often a quarter or a\n  third of full size, with a wide stop, planning to add higher or buy below bars on the way down.",
+   "id": "courses-brooks-trading-course-site-ask-al-maximum-position-size-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Starting full then adding overshoots intended size",
+   "timeframe": "intraday",
+   "context": "Lots of two-sided trading",
+   "entry": "Most trades reach full size only after 2nd or 3rd entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "Starting full with a limit then adding after 1-2 point pullback (puts position at 2-3x intended size)",
+   "quote": "starting full with a limit and adding after a 1–2\n  point pullback would put him at 2–3× intended size",
+   "id": "courses-brooks-trading-course-site-ask-al-maximum-position-size-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Only trade setups that have worked before",
+   "timeframe": "any",
+   "context": "Trade selection and sizing",
+   "entry": "Only proven setups",
+   "stop": "",
+   "exit": "",
+   "avoid": "'Maybe this time' trades; exceeding max size",
+   "quote": "Only take trades that have worked before; no \"maybe this time\" trades. Rarely above max size.",
+   "id": "courses-brooks-trading-course-site-ask-al-maximum-position-size-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Split $100 risk by context (KB interpretation)",
+   "timeframe": "5-minute",
+   "context": "Interpretation for this system: $100 cap is total; strong with-trend P1/P2 gets full risk, tight ranges get partial first unit with pre-planned add",
+   "entry": "Full $100 risk on P1/P2 with-trend entries; partial first unit in tight ranges",
+   "stop": "Total risk capped at $100",
+   "exit": "Not specified",
+   "avoid": "Unbudgeted adds",
+   "quote": "Size by context: full risk on strong with-trend (P1/P2) entries; partial first units in tight ranges\n  with a pre-planned add. Our $100 rule caps the total; the question is how to split it.",
+   "id": "courses-brooks-trading-course-site-ask-al-maximum-position-size-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/maximum-position-size.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

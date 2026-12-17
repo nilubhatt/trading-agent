@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+ "hash": "9d044b4bcdb64c04",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:23:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar numbers refer to an unshown chart; no concrete entry/stop/exit setup defined. Ticks/points example is from futures, not translated to ETFs. No test results. 'Ours' section is interpretation, references B5/B8/B41/B78 not explained here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Fundamentals rarely explain intraday moves",
+   "timeframe": "intraday",
+   "context": "Asking why a specific move happened is mostly irrelevant",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A \"why\" question, mostly irrelevant. Fundamentals rarely explain a specific move.",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Computers acting on similar signals drive fast moves",
+   "timeframe": "intraday",
+   "context": "When many programs act on similar signals (wedges, measured-move targets), moves go far and fast",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Intraday trading is mostly computers using similar math; when enough act on similar signals (wedges, measured-move targets), moves go far and fast.",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Momentum programs cascade into other signals",
+   "timeframe": "intraday",
+   "context": "Momentum selling trips breaks below strong signal bars, prior lows, fixed point drops, trend channel line breaks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "their selling trips others' signals (breaks below strong signal bars, prior lows, fixed point drops, trend channel line breaks)",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sell-off continues when expected bull flag never forms",
+   "timeframe": "intraday",
+   "context": "Bulls wait for a bull flag that never comes, bears do not cover, so selling continues",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bulls waited for a bull flag that never came, bears never covered, so the sell-off continued.",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Follow the market",
+   "timeframe": "intraday",
+   "context": "Trader's job is to follow, not explain",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "My job is simply to follow.",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Always 20-30% reversal chance",
+   "timeframe": "any bar",
+   "context": "Even a 60-70% read leaves 30-40% for the opposite; be willing to change view within 1-2 bars",
+   "entry": "",
+   "stop": "Stops always needed (source's interpretation)",
+   "exit": "",
+   "avoid": "Modelling any setup as near-certain",
+   "quote": "At any moment assume at least a 20-30% chance the next bar starts a reversal; even a 60-70% read leaves 30-40% for the opposite, so be willing to change your view within a bar or two.",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Higher timeframes look cleaner; prices act as magnets",
+   "timeframe": "higher timeframes",
+   "context": "Magnets: prior highs/lows, measured-move targets",
+   "entry": "",
+   "stop": "",
+   "exit": "Magnets can serve as targets (implied)",
+   "avoid": "",
+   "quote": "Higher timeframes often look cleaner. Prices act as magnets (prior highs/lows, MM targets).",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Low-probability, high-payoff trade can be justified",
+   "timeframe": "intraday",
+   "context": "30% win chance acceptable if reward far exceeds risk (example: risk 7 ticks to make 4-5 points)",
+   "entry": "",
+   "stop": "7 ticks (example)",
+   "exit": "4-5 points (example)",
+   "avoid": "",
+   "quote": "A 30% trade risking 7 ticks to make 4-5 points can still be justified.",
+   "id": "courses-brooks-trading-course-site-ask-al-fundamentals-mathematics-computers-and-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/fundamentals-mathematics-computers-and-my-job-as-trader.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+ "hash": "126b4df1aa52c266",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:26:49+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is about Nike stock, not ETFs; bar numbers refer to an unseen chart. No explicit stop placement for the opening short, no exact stop size for the scale-in buys beyond 'very wide', no tested results—all candidate rules marked untested.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Gap-up to new high, second bear bar closes on low: sell the close",
+   "timeframe": "5-minute",
+   "context": "Stock gapped up to an all-time high and sold off; bar 1 bad for bulls, bar 2 closed on its low = Always In Short",
+   "entry": "Sell closes once bar 2 closes on its low",
+   "stop": "Not stated",
+   "exit": "At least a measured move equal to the two bear bodies (about $2 more on Nike)",
+   "avoid": "Not stated",
+   "quote": "when bar 2 closed on its low he read Always In Short, sold closes, and expected at least a measured move equal to the two bodies (about $2 more)",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Consecutive sell climaxes lead to sideways",
+   "timeframe": "5-minute",
+   "context": "After consecutive sell climaxes in a selloff",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting continued trend down",
+   "quote": "Consecutive sell climaxes suggested sideways next.",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No buy above a bull bar in a tight bear channel",
+   "timeframe": "5-minute",
+   "context": "Tight bear channel with a decent bull bar",
+   "entry": "Wait for a strong reversal or buy below bars instead",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying above a decent bull bar inside a tight bear channel; it may just test the EMA",
+   "quote": "He would not buy above a decent bull bar inside a tight bear channel (it could just test the EMA); wait for a strong reversal or buy below bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scalp math: stop far larger than target",
+   "timeframe": "5-minute",
+   "context": "Day range about $7; scalp target 50 cents vs at least a couple of dollars risk",
+   "entry": "Buys only with willingness to scale in lower",
+   "stop": "Very wide stop",
+   "exit": "Only a 30 to 50 cent goal",
+   "avoid": "Treating it as a normal 1R scalp",
+   "quote": "day range about $7, scalp target 50 cents against at least a couple of dollars of risk, so buys needed a very wide stop, willingness to scale in lower, and only a 30 to 50 cent goal",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy below bars after long bear streak, bounce into range",
+   "timeframe": "5-minute",
+   "context": "Seven or eight bars down with no bull body; small reversal bar plus sell climax",
+   "entry": "Buy below bars",
+   "stop": "Wide stop",
+   "exit": "Bounce into 'dead money' range, not a bull trend (scalp)",
+   "avoid": "Expecting a bull trend",
+   "quote": "After seven or eight bars down with no bull body, buying below bars with a wide stop made money; a small reversal bar plus sell climax meant a bounce into \"dead money\" (range), not a bull trend.",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Higher-timeframe parabolic buy climax expectation",
+   "timeframe": "weekly/monthly",
+   "context": "Weekly three pushes up; monthly parabolic buy climax",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "monthly a parabolic buy climax, so he expected about 10 bars sideways (a year) and a pullback to the monthly EMA about 25% lower, with high odds of buying 10-20% lower",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Holiday week discipline",
+   "timeframe": "intraday",
+   "context": "Christmas week",
+   "entry": "Use limit orders",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high or selling low",
+   "quote": "The Christmas week is good for discipline practice: don't buy high, don't sell low, use limit orders.",
+   "id": "courses-brooks-trading-course-site-ask-al-nike-stock-chart-review-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/nike-stock-chart-review.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

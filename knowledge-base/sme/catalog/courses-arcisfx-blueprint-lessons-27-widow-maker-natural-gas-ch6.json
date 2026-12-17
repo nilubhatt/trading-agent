@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+ "hash": "6e90163d95ed20d5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:27:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes are from on-screen frames only; speech not captured and the module beyond step 6 is missing. No concrete stops, targets, position sizing or hedging method given. MSB/OB setup lacks timeframe, stop and exit; no test results reported. Exact width of the EIA no-trade window not specified. Price levels refer to natural gas futures, not UNG share prices.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Six-step natural gas trade process",
+   "timeframe": "4H/daily/weekly (swing)",
+   "context": "Pre-trade checklist: COT, weather/seasonality, news, long-term charts, day of week, then technicals",
+   "entry": "Only after steps 1-5; technicals on 4H, daily, weekly",
+   "stop": "Not specified beyond 'risk management and hedging'",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Look at technicals on the 4H, daily and weekly charts to start trading. Implement the trading system plus risk management and hedging.",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "EIA storage event filter",
+   "timeframe": "intraday 5m",
+   "context": "Thursday EIA storage release at 10:30 ET; Monday gaps after weekend weather changes",
+   "entry": "No new UNG trades in window around release",
+   "stop": "",
+   "exit": "",
+   "avoid": "Window around Thursday 10:30 ET EIA release; be aware of Monday gaps",
+   "quote": "no new UNG trades in the window around the Thursday EIA storage release (10:30 ET); be aware of Monday gaps.",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "COT/curve/weather as daily bias, not triggers",
+   "timeframe": "daily bias, intraday entries",
+   "context": "COT, futures curve, weather give long/short/neutral bias as manual or nightly input",
+   "entry": "Entries still from intraday technical rules",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "COT, curve and weather inform a daily bias (long/short/neutral) that the agent can take as a manual or nightly input; entries still come from intraday technical rules.",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "$2-5 price-range bias for natural gas",
+   "timeframe": "daily bias",
+   "context": "Nat gas near $4-5 top of multi-year range leans short/mean-revert; near $2 leans long",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not an intraday rule",
+   "quote": "natural gas near the top of its multi-year range ($4–5) leans short/mean-revert; near the bottom ($2) leans long. A daily bias input, not an intraday rule.",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MSB/order block retest",
+   "timeframe": "intraday (unspecified bar size)",
+   "context": "Market structure break of a swing high/low",
+   "entry": "After swing high/low break, mark last opposite candle as zone; enter on retest of zone",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "MSB/OB detection** can be coded (swing high/low break → mark the last opposite candle as the zone → enter on the retest).",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG contango drift, no overnight holds",
+   "timeframe": "overnight",
+   "context": "UNG tracking/contango drift",
+   "entry": "",
+   "stop": "",
+   "exit": "Flat by close",
+   "avoid": "Holding UNG overnight",
+   "quote": "UNG tracking/contango drift (lesson 11) is another reason not to hold UNG overnight; flat-by-close fits.",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Spring 2025 nat gas daily chart",
+   "timeframe": "daily",
+   "context": "Spike ~4.9 in March, fell through 20/50 MAs toward 100/200; support zone near 3.4 above 200 MA",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a spike to ~4.9 in March, then a fall through the 20/50 MAs toward the 100/200; falling channel lines; supply zones (red boxes) from MSBs above",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Swing content conflicts with intraday plan",
+   "timeframe": "multi-week",
+   "context": "COT, seasonality, weather, 4H/daily/weekly technicals and hedging are swing tools",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "4H/daily/weekly technicals and hedging are part of his process; both conflict with our intraday, hard-stop plan.",
+   "id": "courses-arcisfx-blueprint-lessons-27-widow-maker-natural-gas-ch6-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/27-widow-maker-natural-gas-ch6.md",
+   "instruments": [
+    "UNG"
+   ]
+  }
+ ]
+}

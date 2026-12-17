@@ -1,0 +1,460 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+ "hash": "e92258afbd14e52a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:51:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is an index; details live in linked pages not provided. All HM rules are untested. Stops for HM1, HM4-HM8 not stated here. Terms R20, P1, P4, TTR, Range(1..18) undefined in this file. 13 posts members-only (only meta descriptions, not teaching). No test results reported. Chart images not seen.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "HM1 reversal-at-level filter",
+   "timeframe": "5-minute",
+   "context": "Reversal signal must be near a level: EMA, 60-min EMA, prior-day H/L/C, open, Range(1..18), recent swing",
+   "entry": "Take a reversal only if the signal's extreme is within 0.5 x R20 of a level; HM1b variant requires two levels",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Reversal signals away from any level",
+   "quote": "Filter: reversal signal's extreme must be within 0.5 x R20 of a level (EMA, 60-min EMA, prior-day H/L/C, open, Range(1..18), recent swing); HM1b two levels",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM2 seasonal long-only filter (low priority)",
+   "timeframe": "daily calendar",
+   "context": "Equity ETFs during specific calendar windows",
+   "entry": "Longs only Jun 26-Jul 6, Aug 30-Sep 5, Oct 26-Nov 5",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorts in those windows",
+   "quote": "Filter: equity ETFs, longs only in Jun 26-Jul 6, Aug 30-Sep 5, Oct 26-Nov 5 (low priority)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM3 target at nearest level",
+   "timeframe": "5-minute",
+   "context": "Exit rule for any trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Target 1 tick before the nearest level between 1R and 4R; if none, 2R. HM3b: exit half there",
+   "avoid": "",
+   "quote": "Exit: target 1 tick before the nearest level between 1R and 4R, else 2R; HM3b half there",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM4 fade strong bull bar at top of broad range",
+   "timeframe": "5-minute",
+   "context": "P4 broad trading range, price in the top third",
+   "entry": "Sell the close of a strong bull bar in the top third",
+   "stop": "not specified",
+   "exit": "Target range middle",
+   "avoid": "Not in tight or trending conditions (only P4 broad range)",
+   "quote": "P4 broad range: sell the close of a strong bull bar at the top third; target range middle",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM5 limit sell above last swing high in broad range",
+   "timeframe": "5-minute",
+   "context": "P4 broad trading range, top third",
+   "entry": "Sell limit 1 tick above the last swing high in the top third; HM5b adds a pre-budgeted second unit",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "P4 broad range: sell limit 1 tick above the last swing high in the top third; HM5b pre-budgeted second unit",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM6 stop-entry reversal in outer third of broad range",
+   "timeframe": "5-minute",
+   "context": "P4 broad trading range, outer third",
+   "entry": "Stop-entry reversal on a good signal bar in the outer third",
+   "stop": "not specified",
+   "exit": "Target range middle",
+   "avoid": "",
+   "quote": "P4 broad range: stop-entry reversal on a good signal bar in the outer third; target range middle",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM7 tight trading range breakout OCO",
+   "timeframe": "5-minute",
+   "context": "Tight trading range lasting at least 12 bars",
+   "entry": "OCO stop orders beyond both sides of the TTR; HM7b only on the prior-trend side",
+   "stop": "not specified",
+   "exit": "2R",
+   "avoid": "TTR shorter than 12 bars",
+   "quote": "TTR ≥ 12 bars: OCO stops beyond it, 2R; HM7b only the prior-trend side",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HM8 Always-In with-trend stop entries",
+   "timeframe": "5-minute",
+   "context": "Always-In direction = side of last P1 series",
+   "entry": "Stop entry above every good with-trend signal bar",
+   "stop": "not specified",
+   "exit": "2R",
+   "avoid": "More than 3 trades per day",
+   "quote": "Always-In (last P1 series side): stop entry above every good with-trend signal bar, 2R, max 3/day",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM9 reduce when open risk doubles",
+   "timeframe": "intraday",
+   "context": "Position sized at $100 risk",
+   "entry": "",
+   "stop": "Unmoved original stop",
+   "exit": "Whenever open risk to the unmoved stop reaches 2 x $100, sell down to $100 risk (ladder at +1R, +3R, +7R)",
+   "avoid": "",
+   "quote": "Exit: whenever open risk to the unmoved stop reaches 2 x $100, sell down to $100 (ladder at +1R, +3R, +7R)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM10 re-add on new with-trend signal",
+   "timeframe": "5-minute",
+   "context": "Existing trend position",
+   "entry": "Re-add on a new with-trend signal",
+   "stop": "Move the whole position's stop up; risk from new stop ≤ $100",
+   "exit": "",
+   "avoid": "Conflicts with rules.md conflict 7; decide before testing",
+   "quote": "Re-add on a new with-trend signal, moving the whole stop up; risk from new stop ≤ $100 (needs conflict-7 decision)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM11 breakout entry cutoff 14:30 ET",
+   "timeframe": "intraday",
+   "context": "Late session",
+   "entry": "No new breakout entries after 14:30 ET (default is 15:00)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Breakout entries after 14:30 ET",
+   "quote": "Filter: no new breakout entries after 14:30 ET (vs the 15:00 default)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Beginner stop-order entry",
+   "timeframe": "5-minute",
+   "context": "Signal bar present",
+   "entry": "Stop entry 1 tick beyond signal bar",
+   "stop": "Beyond the signal bar's other end",
+   "exit": "At least 2R",
+   "avoid": "",
+   "quote": "Stop entry 1 tick beyond signal bar, stop beyond its other end, ≥ 2R; 40-60 rule",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-12",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range behaviour",
+   "timeframe": "5-minute",
+   "context": "Trading ranges",
+   "entry": "Buy low, sell high, scalp (BLSHS)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Middle third of range; >20-bar pullback ends trend influence",
+   "quote": "BLSHS; avoid middle third; 80% of range breakouts fail; > 20-bar pullback ends trend influence",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-13",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Institutional two-sided market probabilities",
+   "timeframe": "any",
+   "context": "Most of the time probability is 40-60%; strong breakouts ~5% of bars at ~70%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Institutions on both sides; 40-60% most of the time, strong breakouts ~5% of bars at ~70%",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-14",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Position sizing",
+   "timeframe": "any",
+   "context": "Sizing",
+   "entry": "Use 'I don't care' size reduced 50-75%; size by stop distance",
+   "stop": "Cut size when stop distance doubles",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"I don't care\" size minus 50-75%; size by stop distance; cut size when stop distance doubles",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-15",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing vs scalp thresholds",
+   "timeframe": "any",
+   "context": "Outcome split 40/40/20",
+   "entry": "Swing at ≥ 2R; scalp only when probability ≥ 60%",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalping below 60% probability",
+   "quote": "Swing at ≥ 2R; 40/40/20 outcome split; scalp only at ≥ 60%",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-16",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Short holds race to S/R; with-trend pullbacks at 2R",
+   "timeframe": "intraday",
+   "context": "Fundamentals give no edge for short holds",
+   "entry": "With-trend pullbacks",
+   "stop": "",
+   "exit": "2R; moves under 1 week race to support/resistance",
+   "avoid": "Trading fundamentals for short holds",
+   "quote": "No edge for short holds; moves < 1 week race to S/R; with-trend pullbacks at 2R",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-17",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Price plus 20-bar EMA only",
+   "timeframe": "5-minute",
+   "context": "Chart setup",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold breakouts to the next S/R level",
+   "avoid": "Other indicators",
+   "quote": "Price + 20-bar EMA only; hold breakouts to the next S/R level",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-18",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks day trading chart",
+   "timeframe": "5-minute",
+   "context": "5-minute chart with 5- and 60-minute 20-bar EMAs",
+   "entry": "Always In entries",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "5-minute chart with 5- and 60-minute 20-bar EMAs (code described); Always In entries",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-19",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Landing page figures",
+   "timeframe": "intraday",
+   "context": "2R swings, 40-60% probability, strong breakouts ~10%; most money in first two hours",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "2R swings, 40-60%, strong breakouts ~10%; most money in the first two hours",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-20",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Signal needs context",
+   "timeframe": "any",
+   "context": "A setup requires both signal and context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Perfect candles inside a tight range",
+   "quote": "A setup needs signal plus context; perfect candles in a tight range lose",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-21",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fractal markets",
+   "timeframe": "all",
+   "context": "Same method on all timeframes; at most 20 bars per hour",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fractal, same method on all timeframes; ≤ 20 bars/hour; S&P seasonal statistics",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-22",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No perfect setup",
+   "timeframe": "any",
+   "context": "Edges are small",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No perfect setup; edges are small; no trade parameters",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-23",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "PDT rule",
+   "timeframe": "any",
+   "context": "Pattern day trader rule requires $25,000 for stocks/ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Account sizes; PDT rule $25,000 for stocks/ETFs; Micro Emini, weekly SPY options",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-24",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong-breakout share conflict",
+   "timeframe": "any",
+   "context": "5% of bars vs about 10% of the time across pages",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "5% of bars (institutional-trading) vs about 10% of the time (landing page,",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-25",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scale-in risk conflict",
+   "timeframe": "intraday",
+   "context": "rules.md caps total scale-in risk at $100 from first entry's stop; HM10 differs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Testing HM10 before resolving",
+   "quote": "rules.md allows only scale-ins with total risk ≤ $100 from the first entry's stop.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-26",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60-minute EMA computation",
+   "timeframe": "60-minute",
+   "context": "Brooks seeds the 60-min EMA with a 240-bar average, updates on hourly boundaries",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks seeds with a 240-bar average and updates on",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-27",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Consistency with rules.md defaults",
+   "timeframe": "any",
+   "context": "No page contradicts 2R default, stop beyond signal bar, 80% failed-breakout figure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No page contradicts the 2R default, stop placement beyond the signal bar, or the 80% failed-breakout",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-readme-28",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

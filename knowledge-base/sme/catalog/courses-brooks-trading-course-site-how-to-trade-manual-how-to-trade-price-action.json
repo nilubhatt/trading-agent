@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+ "hash": "687f87db76b8d451",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:01:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Landing/contents page; no specific setups with defined stops or entry bars. Range scale-in gives no stop or range definition. Probabilities (40-60%, 70%, 10%) are Brooks's estimates, not test results. HM11 and other candidate rules are untested. Options and Emini plan figures not applicable to this system.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Context before candle patterns",
+   "timeframe": "intraday",
+   "context": "Decide cycle phase, then trend vs trading range, then channel vs breakout",
+   "entry": "Structure the trade only after reading context",
+   "stop": "Protective stop required",
+   "exit": "Profit target, then manage the trade",
+   "avoid": "",
+   "quote": "Context matters more than candle patterns. His sequence: where is the market in its cycle; trend or\n  trading range; if trend, channel or breakout; then structure the trade with a protective stop and a\n  profit target, and manage it.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing trade target at least 2R",
+   "timeframe": "intraday",
+   "context": "Most bars are unclear, so most trades have about 40-60% probability",
+   "entry": "",
+   "stop": "",
+   "exit": "Target reward of at least 2x risk",
+   "avoid": "",
+   "quote": "**Swing trade = reward at least 2x risk (2R).** About **90%** of bars leave traders confused, so most\n  trades, long or short, have about **40-60%** probability; targeting 2R gives a positive Trader's\n  Equation either way.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout frequency and probability",
+   "timeframe": "intraday",
+   "context": "Strong breakouts about 10% of the time, probability can reach 70%+; rest of the day about 50%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Strong breakouts occur about 10% of the time**, when probability can reach\n  **70% or more**. During about 90% of the day the chance of a profitable long or short is around 50%.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability costs reward or risk",
+   "timeframe": "intraday",
+   "context": "Raising win rate trades off against reward, risk, or both",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Anything that raises probability costs reward, risk or both.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First two hours carry most profit; final hour optional",
+   "timeframe": "5-minute",
+   "context": "Swing opening reversals and trend breakouts early in the day",
+   "entry": "Focus on first two hours (bars 1-24)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Late-day breakouts/reversal moves are harder; skipping the final hour is acceptable",
+   "quote": "**Many traders make most of their money in the first two hours**, swinging opening reversals and\n  trend breakouts. Similar moves late in the day are harder because repeated reversals dominate the end\n  of most days. **Skipping the final hour is acceptable.**",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Prefer stop-order entries",
+   "timeframe": "intraday",
+   "context": "Stop orders best for most traders; market/limit entries on bar closes in strong breakouts also follow momentum",
+   "entry": "Stop orders; or market/limit at bar close in strong breakouts",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit fades at range extremes, scaling in and scalping are for experienced traders only",
+   "quote": "Stop orders are best for most traders. Market or limit entries on bar closes in strong breakouts also\n  follow momentum but are harder emotionally. Limit fades at range extremes, scaling in and scalping\n  are for experienced traders.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading range buy low, sell high",
+   "timeframe": "intraday",
+   "context": "Market in a trading range",
+   "entry": "Bulls scale into longs in lower half; bears scale into shorts in upper half",
+   "stop": "Not specified",
+   "exit": "Bulls take profits in upper half; bears in lower half",
+   "avoid": "Scaling in is described as for experienced traders",
+   "quote": "In a range, buy low and sell high: bulls scale into longs in\n  the lower half and take profits in the upper half; bears the mirror.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Management over signals; Always In direction",
+   "timeframe": "intraday",
+   "context": "Trading Always In direction, fewer trades and swinging reduce stress; use an 'I don't care' size",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Psychology: an \"I don't care\" size; trading in the Always In direction, fewer trades and swinging\n  are less stressful.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No new entries after 15:00",
+   "timeframe": "5-minute",
+   "context": "Notes' interpretation, existing guardrail",
+   "entry": "No new signal bar after 15:00",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries after 15:00",
+   "quote": "**No new entries after 15:00: same as rules.md section 1 guardrail.**",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HM11 earlier cutoff for breakout entries (untested)",
+   "timeframe": "5-minute",
+   "context": "Filter on breakout setups B12, B41, B55, HM7; compare vs 15:00 default; report B55 separately",
+   "entry": "No new breakout entries after 14:30 ET (bar 60)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Late-day breakout entries",
+   "quote": "no new entries after 14:30 ET (bar 60, O), since he says late-day breakouts\n  are harder (repeated reversals). Compare with the 15:00 default on the same entries.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout share conflict 10% vs 5%",
+   "timeframe": "intraday",
+   "context": "Brooks pages disagree on strong-breakout frequency",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Note the 10% (here) vs 5% (institutional-trading page) strong-breakout share: rules.md conflict 10.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-how-to-trade-price-action-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/how-to-trade-price-action-manual.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

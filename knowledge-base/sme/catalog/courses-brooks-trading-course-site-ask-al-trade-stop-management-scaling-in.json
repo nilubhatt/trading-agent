@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+ "hash": "4f2847541131c666",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:43:46+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a summary of ES examples; the June 11 chart is not shown. No bar timeframe, no ETF-specific stop width (4 ES points has no stated equivalent), no rules for how to judge 'range' vs 'major trend reversal', no position-size ratios for 'buy small'/'trade bigger', no profit targets for the wide-stop method, and no test results. Prices 37/41/44 are example levels without context. Last section is the knowledge base's own interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Standard reversal stop: one tick beyond signal bar",
+   "timeframe": "intraday (ES example; bar size not stated)",
+   "context": "Buying a reversal",
+   "entry": "Buy the reversal above the signal bar",
+   "stop": "One tick below the signal bar",
+   "exit": "not specified",
+   "avoid": "",
+   "quote": "Standard: buying a reversal, stop one tick below the signal bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-stop-management-scaling-in-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy small above signal bar, add at its low, wide stop",
+   "timeframe": "intraday (ES example)",
+   "context": "You think the market is in a trading range and may get one more leg down; you can trade bigger",
+   "entry": "Buy small above the signal bar; add at the signal bar's low",
+   "stop": "Wide, about 4 ES points below (no ETF equivalent given)",
+   "exit": "Not specified; expects a break below to reverse up",
+   "avoid": "Most traders; only for confident traders who can trade small with a wide stop",
+   "quote": "buy small above the signal bar, add at its low, wide stop about 4 ES points lower, expecting a break below to reverse up",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-stop-management-scaling-in-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Both stop methods mathematically acceptable; most should use signal-bar stop",
+   "timeframe": "intraday",
+   "context": "Choosing between signal-bar stop and add-at-the-low wide stop",
+   "entry": "",
+   "stop": "Signal-bar stop for most traders",
+   "exit": "",
+   "avoid": "Add-at-the-low method unless confident and trading small",
+   "quote": "Most traders should use the signal-bar stop; only confident traders who can trade small with a wide stop should use the add-at-the-low method.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-stop-management-scaling-in-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Managing a disappointing scaled-in Always In long",
+   "timeframe": "intraday (ES example)",
+   "context": "Long with one scale-in (e.g. buy 37 close, add above 41, average ~44) and trade disappoints",
+   "entry": "Initial entry plus one scale-in",
+   "stop": "If higher-low major trend reversal: stop below 41 (the add level) on whole position",
+   "exit": "Four choices: exit all at breakeven (average); take half near first entry and let rest run; if range, exit all around first entry; if higher-low major trend reversal, swing everything",
+   "avoid": "",
+   "quote": "Four rational choices: exit all at breakeven (average); take half near the first entry and let the rest run; if it looks like a range, exit all around the first entry; if it looks like a higher-low major trend reversal, swing everything with a stop below 41.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-stop-management-scaling-in-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Choice among scale-in exits matters little; Al favors middle option",
+   "timeframe": "intraday",
+   "context": "After a scaled-in trade disappoints",
+   "entry": "Look to buy again after partial exit",
+   "stop": "",
+   "exit": "Take part, swing part",
+   "avoid": "",
+   "quote": "The choice matters little; \"I tend to do the middle position\" (take part, swing part, look to buy again).",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-stop-management-scaling-in-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Candidate rules untested",
+   "timeframe": "",
+   "context": "Knowledge-base note: add-at-low method maps to B40; exit-at-average to X31b; middle option to X31 with X55-style trail; all untested; test should compare stops rather than assume",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Buy above the signal bar, add at its low, wide stop: same as B40. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-trade-stop-management-scaling-in-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trade-stop-management-scaling-in.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

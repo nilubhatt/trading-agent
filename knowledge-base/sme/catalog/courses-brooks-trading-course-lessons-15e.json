@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+ "hash": "a3aee769192009c2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:42:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; candidate rules are explicitly untested and numeric thresholds (20% closes, 0.25 × R20, 1/3 tail, 7+ bars) are the note-taker's, not Brooks's. Conflict with rules.md on 20 vs 30-bar exhaustion threshold unresolved. Stops for several setups (swing hold, major higher low break) not specified. Examples include EURJPY, not ETF-specific; no test results on the listed ETFs. Chart references only approximate.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Late big bar: exhaustion is the default",
+   "timeframe": "5-minute bars (bar counts)",
+   "context": "Biggest body comes 20+ bars into a trend; more likely climax if price has not cleared highs to the left",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not read a late big bar as a measuring gap by default",
+   "quote": "Brooks assumes exhaustion when the biggest body comes 20+ bars into a trend (bl-15E-008, -010). It is still more likely a climax if price has not cleared the highs to the left (bl-15E-014).",
+   "id": "courses-brooks-trading-course-lessons-15e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Early big bar is a give-up / measuring gap",
+   "timeframe": "5-minute bars",
+   "context": "Early in a move, big bar closing below ~10 bars after consecutive bear bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Early in a move, a big bar closing below ~10 bars after consecutive bear bars is a give-up bar and probably a measuring gap (bl-15E-005). Late in a trend the same bar is more likely a climax (bl-15E-007).",
+   "id": "courses-brooks-trading-course-lessons-15e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60%+ gap close after follow-through bear bar",
+   "timeframe": "5-minute bars",
+   "context": "Late big bull bar followed right after by a big bear bar closing on its low; gap counts closed when price trades back through breakout point",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "While pullbacks hold above the breakout point, measuring gap still possible",
+   "quote": "A big bear bar closing on its low right after it puts the odds at 60%+ that the gap closes (bl-15E-011). While pullbacks hold above the breakout point, a measuring gap is still possible (bl-15E-012, -017).",
+   "id": "courses-brooks-trading-course-lessons-15e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "After a climax, expect a range",
+   "timeframe": "intraday",
+   "context": "Most buy and sell climaxes lead to trading ranges; reversal only with consecutive big opposite bars and good context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not assume a reversal after exhaustion without consecutive big opposite bars",
+   "quote": "Exhaustion usually means sideways, not a reversal (bl-15E-009). Most buy and sell climaxes lead to trading ranges (bl-15E-018).",
+   "id": "courses-brooks-trading-course-lessons-15e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late climax gap-close short (candidate, untested)",
+   "timeframe": "5-minute bars",
+   "context": "Bull trend 20+ bars; bull bar with largest body of last 20+ bars, followed within 2 bars by bear bar closing in bottom 20%",
+   "entry": "Short below that bear bar",
+   "stop": "Above the climax high",
+   "exit": "Target pre-breakout swing high (gap close); expect range afterwards",
+   "avoid": "",
+   "quote": "A bull bar with the largest body of the last 20+ bars of a bull trend, followed within 2 bars by a bear bar closing in its bottom 20%. Short below that bear bar. Target the pre-breakout swing high (gap close); stop above the climax high.",
+   "id": "courses-brooks-trading-course-lessons-15e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets after buy climax reverses",
+   "timeframe": "5-minute bars",
+   "context": "Buy climax has been reversed",
+   "entry": "",
+   "stop": "",
+   "exit": "Partial profit 1 tick below climax bar low; rest to climax low minus climax height only if a bar closes below that low (candidate, untested)",
+   "avoid": "",
+   "quote": "After a buy climax is reversed, take partial profit 1 tick below the climax bar's low. Hold the rest for climax low − climax height only if a bar closes below that low.",
+   "id": "courses-brooks-trading-course-lessons-15e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Strong breakout swing hold (candidate, untested)",
+   "timeframe": "5-minute bars",
+   "context": "2-3+ consecutive strong trend bars out of a range",
+   "entry": "",
+   "stop": "",
+   "exit": "Keep at least half for close + (close of last bar − open of first bar); stop counting bars at first bar with tail over 1/3 of range",
+   "avoid": "",
+   "quote": "After 2-3+ consecutive strong trend bars out of a range, keep at least half the position for close + (close of last bar − open of first bar). Stop counting bars at the first bar with a tail over 1/3 of its range.",
+   "id": "courses-brooks-trading-course-lessons-15e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weaker breakouts have deeper pullbacks",
+   "timeframe": "5-minute bars",
+   "context": "Weak signs: tails, overlap, bars not big, shrinking bodies, close only at prior low rather than below",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expect ~50% pullback or many sideways bars; both sides trade it like a range",
+   "quote": "Expect a pullback of about 50%, or many sideways bars (bl-15E-031 to -034).",
+   "id": "courses-brooks-trading-course-lessons-15e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak-breakout filter (candidate, untested)",
+   "timeframe": "5-minute bars",
+   "context": "Weak if no 2 consecutive bars closing in outer 20%, or 2+ weak signs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "When weak, skip with-breakout pullback entries; expect retrace ≥50% or 10+ sideways bars",
+   "quote": "When weak, skip with-breakout pullback entries and expect a retrace of ≥ 50% or 10+ sideways bars. Test whether the filter lowers P(measured move) below the 60/40 baseline.",
+   "id": "courses-brooks-trading-course-lessons-15e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakouts get tested",
+   "timeframe": "intraday",
+   "context": "Strong breakouts only ~10% of bars; test may come next bar or 100 bars later; trend resumes if breakout traders act again at their price, else reverses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the breakout traders act again at their price, the trend resumes; if not, it reverses (bl-15E-039).",
+   "id": "courses-brooks-trading-course-lessons-15e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout-point test sell (candidate, untested)",
+   "timeframe": "5-minute bars",
+   "context": "7+ bar bear micro channel whose first pullback ends below the breakout point",
+   "entry": "Sell a bear signal bar on first return to within 0.25 × R20 of breakout point",
+   "stop": "Above the test high",
+   "exit": "Prior low, then measured move",
+   "avoid": "",
+   "quote": "After a 7+ bar bear micro channel whose first pullback ends below the breakout point, sell a bear signal bar on the first return to within 0.25 × R20 of the breakout point. Stop above the test high; target the prior low, then the measured move from bl-15E-042.",
+   "id": "courses-brooks-trading-course-lessons-15e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Major higher low break short (candidate, untested)",
+   "timeframe": "5-minute bars",
+   "context": "Bull leg; close below low of bar that began last strong bull breakout",
+   "entry": "Short on that close; long bias ends",
+   "stop": "",
+   "exit": "Measured move equal to buy climax height",
+   "avoid": "",
+   "quote": "In a bull leg, a close below the low of the bar that began the last strong bull breakout ends the long bias. Short for a measured move equal to the buy climax height.",
+   "id": "courses-brooks-trading-course-lessons-15e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Limit-order bulls exit at breakout point",
+   "timeframe": "intraday",
+   "context": "Bulls who scaled in against a bear breakout exit at breakeven/profit on the test, making breakout point resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Limit-order bulls who scaled in against a bear breakout use the test to exit at breakeven or a profit. Their selling helps make the breakout point resistance (bl-15E-040, -043).",
+   "id": "courses-brooks-trading-course-lessons-15e-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

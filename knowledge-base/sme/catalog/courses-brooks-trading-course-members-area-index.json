@@ -1,0 +1,346 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+ "hash": "2ee0e9c0f68f5fd8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:46:46+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The page is only an index of video titles and lengths; no lesson content, entries, stops, exits, numbers or test results are given. All principles listed are inferred only from lesson titles and lack definitions (e.g. 'weak breakout', 'bad wedge', what '40% winners' refers to). Priority column is the team's guess, not Brooks's. Lessons are about Emini/Forex generally, not specific ETFs. Ways to get content (transcripts, forum, real-time viewing, Daily Setups) are listed but none started.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Source is a lesson index only, no lesson content",
+   "timeframe": "n/a",
+   "context": "209 videos, about 110 hours; only titles, topics and lengths are listed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat titles as full rules; the lesson content is not in this source",
+   "quote": "The lessons themselves are videos; their content is **not** on this page.",
+   "id": "courses-brooks-trading-course-members-area-index-01",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Citation format for course lessons",
+   "timeframe": "n/a",
+   "context": "Use this format to cite where Brooks teaches an idea",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "How to cite: `Brooks Trading Course, lesson 15A (Breakouts)`.",
+   "id": "courses-brooks-trading-course-members-area-index-02",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "80% rule: most breakouts fail (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 15A topic; no detail on the page",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakouts: what is a breakout; 80% rule (most breakouts fail)",
+   "id": "courses-brooks-trading-course-members-area-index-03",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakouts need follow-through (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 15B topic; no criteria given",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakouts: need follow-through",
+   "id": "courses-brooks-trading-course-members-area-index-04",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout usually has a 2nd leg (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 15C topic",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakouts: breakout usually has a 2nd leg; trading ranges",
+   "id": "courses-brooks-trading-course-members-area-index-05",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fade weak breakouts (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 15G topic; 'weak' not defined here",
+   "entry": "Fade weak breakouts (no specifics)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakouts: 5-tick traps; fade weak breakouts",
+   "id": "courses-brooks-trading-course-members-area-index-06",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "In trading ranges, don't bet on breakouts (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 18F topic; trading range context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Betting on breakouts from a trading range",
+   "quote": "Trading Ranges: don't bet on breakouts",
+   "id": "courses-brooks-trading-course-members-area-index-07",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range: fade breakouts, 2nd-leg trap (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 47C topic; inside a trading range",
+   "entry": "Fade breakouts (no specifics)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trading in Trading Ranges: 2nd-leg trap; fade breakouts",
+   "id": "courses-brooks-trading-course-members-area-index-08",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reversals: 40% winners; ten bars, two legs (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 21D topic; what the 40% refers to is not explained",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Reversals: 40% winners; ten bars, two legs (TBTL)",
+   "id": "courses-brooks-trading-course-members-area-index-09",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal in a tight channel usually fails (title only)",
+   "timeframe": "unspecified",
+   "context": "Tight bull and bear channels (lessons 43B, 44B)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking the 1st reversal against a tight channel",
+   "quote": "Trading Tight Bull Channels: 1st reversal usually fails",
+   "id": "courses-brooks-trading-course-members-area-index-10",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop orders better for most traders (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 32B topic on order types",
+   "entry": "Prefer stop entry orders (no specifics)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Orders: stop orders are better for most traders",
+   "id": "courses-brooks-trading-course-members-area-index-11",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Scalping not for beginners (title only)",
+   "timeframe": "unspecified",
+   "context": "Lessons 31C and 50B",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalping as a beginner",
+   "quote": "Scalping: beginners should avoid scalping",
+   "id": "courses-brooks-trading-course-members-area-index-12",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range is a limit-order market (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 50A topic",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Scalping: TR is a limit-order market",
+   "id": "courses-brooks-trading-course-members-area-index-13",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing means reward bigger than risk (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 31B topic",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Swing Trading and Scalping: swing means reward bigger than risk",
+   "id": "courses-brooks-trading-course-members-area-index-14",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small actual risk is useless (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 34B topic; no explanation on page",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Actual Risk: small actual risk is useless",
+   "id": "courses-brooks-trading-course-members-area-index-15",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bad wedges are not reversal setups (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 24C; 'bad' not defined here",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating bad wedges as reversal setups",
+   "quote": "Wedges: bad wedges are not reversal setups",
+   "id": "courses-brooks-trading-course-members-area-index-16",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Tops need strong bears; higher probability after a breakout (titles only)",
+   "timeframe": "unspecified",
+   "context": "Lessons 38A and 38D on MTR tops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trading MTR Tops: tops need strong bears",
+   "id": "courses-brooks-trading-course-members-area-index-17",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading the open: context, how yesterday ended, failed breakout of yesterday's high/low (titles only)",
+   "timeframe": "intraday open",
+   "context": "Lessons 48A-48F on the open; three parts of the day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trading the Open: failed breakout of yesterday's high or low",
+   "id": "courses-brooks-trading-course-members-area-index-18",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Exit if the premise changes (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 52B on losing when a good trade goes bad",
+   "entry": "",
+   "stop": "",
+   "exit": "Reassess when premise changes (no specifics)",
+   "avoid": "",
+   "quote": "Losing When a Good Trade Goes Bad: if the premise changes",
+   "id": "courses-brooks-trading-course-members-area-index-19",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trends respect major pullbacks for stops (title only)",
+   "timeframe": "unspecified",
+   "context": "Lesson 33D on protective stops",
+   "entry": "",
+   "stop": "Related to major pullbacks (no specifics)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Protective Stops: trends respect major pullbacks",
+   "id": "courses-brooks-trading-course-members-area-index-20",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Existing notes overlap with YouTube samples",
+   "timeframe": "n/a",
+   "context": "rules.md came from YouTube talks; lessons 12A, 20A-B, 37A-B, 42A, B13 are same samples",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "lessons 12A, 20A–B, 37A–B, 42A and B13 are those same samples",
+   "id": "courses-brooks-trading-course-members-area-index-21",
+   "source": "knowledge-base/courses/brooks-trading-course/members-area-index.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

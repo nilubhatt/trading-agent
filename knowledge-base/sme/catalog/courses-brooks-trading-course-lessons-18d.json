@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+ "hash": "31384df4182c5e90",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:45:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary of an Emini/forex lesson; no tests on the 8 ETFs. All candidate rules are untested. Ledge size (2/3/4 bars) and lifetime conflict across sources. Minimum scalp size for ETFs not given (Emini 4 ticks, forex pips only). Measured-move target and post-breakout stops vague. MTR exits beyond '2 legs' unspecified; 40% figure is Brooks's claim, not a test result.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Tight trading range definition",
+   "timeframe": "5-min",
+   "context": "10-30 bars in a narrow band with overlapping bars, tails, small bodies, dojis",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Typically 10-30 bars in a narrow band, with overlapping bars, tails, small bodies and dojis",
+   "id": "courses-brooks-trading-course-lessons-18d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tightness test: stop-entry scalps don't pay",
+   "timeframe": "5-min",
+   "context": "Range height small next to a minimum scalp",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It is tight when its height is small next to a minimum scalp. The working test: stop-entry scalps at the edges don't pay",
+   "id": "courses-brooks-trading-course-lessons-18d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "TTR is dead money; trade elsewhere after 20+ bars",
+   "timeframe": "5-min",
+   "context": "After 20-30 bars of basing odds up/down equal; little profit for 20-100 bars",
+   "entry": "Wait for breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading inside a TTR (most traders)",
+   "quote": "Most traders should not trade it. After 20+ bars, look elsewhere and wait for the breakout, which always comes but may take long",
+   "id": "courses-brooks-trading-course-lessons-18d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Entry after TTR breakout",
+   "timeframe": "5-min",
+   "context": "Breakout from tight range; strong breakout with follow-through makes measured move likely",
+   "entry": "Buy closes, a High 2 or the pullback; early entry = consecutive bull bars above the 60-80 bar high (lower probability)",
+   "stop": "Early breakout: below the breakout bottom",
+   "exit": "Measured move likely if strong breakout with follow-through (target not specified further)",
+   "avoid": "",
+   "quote": "An early breakout (consecutive bull bars above the 60-80 bar high) is lower probability, with the stop below the breakout bottom",
+   "id": "courses-brooks-trading-course-lessons-18d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Broad ranges allow all order types",
+   "timeframe": "5-min",
+   "context": "Broad (not tight) trading range",
+   "entry": "Stop entries at edges; limit entries betting breakouts fail (prior lows, weak bear flags, bars at top); market/close entries on strong reversals, e.g. sell close of 3 consecutive bear bars closing below midpoints",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "market or close entries on strong reversals, including selling the close of 3 consecutive bear bars below their midpoints.",
+   "id": "courses-brooks-trading-course-lessons-18d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ledge definition",
+   "timeframe": "5-min",
+   "context": "3+ bars with identical highs or lows inside a tight range; 2 bars usually not; 4-5+ stronger magnet",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Forex (too many price levels); use in Eminis and stocks",
+   "quote": "Definition: 3 or more bars with identical highs (or lows) inside a tight range. 2 bars is \"usually\" not a ledge; 4-5+ bars is a stronger magnet",
+   "id": "courses-brooks-trading-course-lessons-18d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ledge 80/80 odds and timing",
+   "timeframe": "5-min / daily",
+   "context": "Ledge in a TTR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Odds: 80% chance of a break through the ledge, then an 80% chance of a pullback back into it",
+   "id": "courses-brooks-trading-course-lessons-18d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ledge break timing",
+   "timeframe": "daily",
+   "context": "Usually same or next day; slide says within 3 days; one example 9 days. Forum source says ledge loses influence after ~2 days (conflict)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Timing: usually the same or the next day; the slide says within 3 days; one example took 9 days",
+   "id": "courses-brooks-trading-course-lessons-18d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell rallies above a ledge bottom (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Ledge of 4+ identical lows, then rally of 2+ x R20",
+   "entry": "Sell stop below first bear reversal bar",
+   "stop": "Above the rally high",
+   "exit": "1 tick below the ledge",
+   "avoid": "Not validated; gated by ledge measurement",
+   "quote": "Trigger: a ledge of 4+ identical lows, then a rally of 2+ x R20.",
+   "id": "courses-brooks-trading-course-lessons-18d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit order market scalping",
+   "timeframe": "5-min",
+   "context": "Tight range tall enough to scalp, reversing every 2-3 bars; most bars >= one minimum scalp; height >= 3x smallest scalp and ~3x average bar",
+   "entry": "Buy limits in bottom half/third, sell limits in top half/third; scale in at prior lows/highs",
+   "stop": "Swing-wide stops (forex example 30-50 pips)",
+   "exit": "Scalp (forex: 10-pip target; first unit out at breakeven)",
+   "avoid": "Stop entries; ranges below the minimum height; most traders shouldn't",
+   "quote": "range height at least 3x the smallest scalp and about 3x the average bar",
+   "id": "courses-brooks-trading-course-lessons-18d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Never scalp a TTR with stop entries",
+   "timeframe": "5-min",
+   "context": "Tight trading range",
+   "entry": "Use limits at prior lows instead",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry scalps inside TTR",
+   "quote": "Never scalp a tight range with stop entries",
+   "id": "courses-brooks-trading-course-lessons-18d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "TTR breakout direction odds",
+   "timeframe": "5-min",
+   "context": "Very close to 50/50; slight tilt to side of moving average range sits on, and toward prior trend while under 20 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "slightly tilted toward the side of the moving average the range sits on;",
+   "id": "courses-brooks-trading-course-lessons-18d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "DT LH major trend reversal in a TTR",
+   "timeframe": "5-min",
+   "context": "After a strong trend, lower-high double top in a tight range",
+   "entry": "Early: stop below double top low (small risk, small probability); or after breakout: sell close, below/above bar, Low 2 (higher probability)",
+   "stop": "Above the double top",
+   "exit": "Swing, usually 2 legs with second bigger",
+   "avoid": "",
+   "quote": "After a strong trend, a lower-high double top in a tight range is a DT LH MTR with a 40% chance of a swing, usually in 2 legs with the second bigger.",
+   "id": "courses-brooks-trading-course-lessons-18d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Higher probability means further stop, less reward",
+   "timeframe": "any",
+   "context": "Trader's equation on MTR entries",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Shorts after the breakout (sell the close, above a bar, Low 2) are higher probability but have a further stop and less reward.",
+   "id": "courses-brooks-trading-course-lessons-18d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/18D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

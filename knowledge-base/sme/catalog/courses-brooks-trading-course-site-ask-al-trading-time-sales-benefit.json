@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-time-sales-benefit.md",
+ "hash": "4aca944b497bf1ff",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:47:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a short paraphrased Q&A with no setups, entries, stops, exits or test results; candidate rules listed as none. How exactly to 'buy more below' a level is not specified.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Time & Sales gives no benefit; chart is enough",
+   "timeframe": "any",
+   "context": "Brooks does not watch Time & Sales or the DOM; he assumes sellers sit at prior highs and big buy orders below levels, and reads this from the chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on tape/DOM prints, which are often incomplete or distorted (e.g. 30,000-contract print in a ~1,000-volume bar)",
+   "quote": "No benefit; much of it is garbage (incomplete prints; occasional 30,000-contract prints in a bar of",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-time-sales-benefit-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-time-sales-benefit.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Assume orders at prior highs and below levels",
+   "timeframe": "any",
+   "context": "Sellers expected at prior highs; large buy orders expected below a level; plan to buy more below",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "he assumes they are there and plans to buy more below. The chart shows it.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-time-sales-benefit-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-time-sales-benefit.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bars-only design (note-taker interpretation)",
+   "timeframe": "5-minute",
+   "context": "Interpretation for the ETF code: Brooks setups need no order-flow, DOM or tape inputs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Supports a bars-only design: no order-flow, DOM or tape inputs are needed for Brooks setups.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-time-sales-benefit-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-time-sales-benefit.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

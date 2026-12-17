@@ -1,0 +1,458 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+ "hash": "c5572c01023b86b8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:11:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts were not seen; only spoken words were used, so most 'buy here, stop below here' specifics are missing. Brooks gives no scalp win rate except ~60/40 for a limit fade. The percentage for the first 35 minutes is on a slide and not spoken. The source data is Emini S&P (2014); the ETF translations (1 point = 0.5x R20, TR-open score thresholds, bar windows, stop multiples, max entries) are the notes' own untested choices. The B40-B42, X30-X32 and F30-F32 rules are candidates with no test results reported. The final slides were skimmed and are vague.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "First bar is often the day's high or low",
+   "timeframe": "5-min",
+   "context": "Emini S&P open, per Brooks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the very first bar of the day is either the low of the day or the high",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "High or low of day usually set early",
+   "timeframe": "5-min",
+   "context": "About 90% of days have the high or low within the first two hours (bars 1-24). The share for the first 35 minutes (bars 1-7) is on a slide and not spoken.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in the first two hours 90%",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening reversals: first direction usually wrong",
+   "timeframe": "5-min",
+   "context": "The open makes a strong, quick test of support or resistance (e.g. 2-3 bars up to resistance, then down). This creates the daily-chart tails.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most days the first direction is wrong and the initial move usually creates an opening reversal",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing vs scalp definition",
+   "timeframe": "5-min",
+   "context": "Swing: target >=4 Emini points or >=2x risk. Scalp: reward about 1x risk, only worth taking at high probability.",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing >=2R; scalp ~1R",
+   "avoid": "Scalps without high probability",
+   "quote": "Anytime you're going for a reward that's at least twice as big as your risk the math is okay",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most traders should swing",
+   "timeframe": "5-min",
+   "context": "Scalping is hard, especially all day. Waiting for swings can mean doing nothing for an hour or more.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Constant scalping",
+   "quote": "Most Traders should focus on swings and only take occasional scalps",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hard stops in the market",
+   "timeframe": "any",
+   "context": "Brooks: moving a mental stop can cost 10 good trades to make up.",
+   "entry": "",
+   "stop": "Resting stop order, never a mental stop",
+   "exit": "",
+   "avoid": "Stops in your head",
+   "quote": "have stops in the market",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swings per day",
+   "timeframe": "5-min",
+   "context": "Brooks: most days have 2-3 four-point swings and rarely none. ~4 points is ~0.20% of the index at ~2,000 (notes' translation).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most days there are two or three four-point swings in the day",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First-hour profit share anecdote",
+   "timeframe": "intraday",
+   "context": "A friend who trades only the first hour made 85% of his profit then and 15% in the rest of the day; he stopped after 30-90 minutes.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "85% of his profit in the first hour",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Order type follows the type of open",
+   "timeframe": "5-min",
+   "context": "The first few bars (sometimes bar 1) show the open type. Trading-range open: fade with limit orders (sell above bars, buy below bars). Trend open: enter with stop orders and on bar closes.",
+   "entry": "TR open: limits only. Trend open: stops or closes.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying above bars or selling below bars in a trading range",
+   "quote": "this talk says that on a trading-range open stop entries are the wrong tool.",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Recognising a trading-range (limit-order) open",
+   "timeframe": "5-min",
+   "context": "Early bars have prominent top and bottom tails and small bodies, or dojis. Price goes above a bar and turns down, below a bar and turns up.",
+   "entry": "Expect a TR day: buy low, sell high, scalp, scale in. In the top half of the range, look for reasons to sell.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the limit order traders are winning",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Disappointment signals a trading range",
+   "timeframe": "5-min",
+   "context": "A hopeful setup (e.g. a higher-low reversal buy) followed by doji entry and follow-on bars indicates a trading range.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "one of the Hallmarks of a trading range is the",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading-range open limit fade with scale-in (B40, candidate)",
+   "timeframe": "5-min",
+   "context": "Only on TR-open days (M30 score, decided at bar 6 close), bars 7-36. Short only in the top half of the opening range; mirror long in the bottom half.",
+   "entry": "Sell limit at the prior bar's high, valid 1 bar. Second sell limit 0.5x R20 higher (Brooks: '1 point higher').",
+   "stop": "1.5x R20 above the first fill (Brooks 'maybe a three-point stop')",
+   "exit": "One unit filled: 1R target. Both filled: exit both at the first entry price. Exit on a surprise bar against the position. Max 2 sequences per day.",
+   "avoid": "Non-TR-open days",
+   "quote": "Brooks's odds for the fade: ~60% (16:02).",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakeven exit on first entry after scaling in",
+   "timeframe": "5-min",
+   "context": "Flat EMA, prominent tails, bad follow-through. Buy with a limit at the low, buy more 1 point lower, then exit both at the first entry price: zero on the first unit, +1 point on the second.",
+   "entry": "",
+   "stop": "",
+   "exit": "Limit for the whole position at the first entry price",
+   "avoid": "",
+   "quote": "get out break even on the first entry",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trapped traders' midpoint short",
+   "timeframe": "5-min",
+   "context": "Bulls bought a close and scaled in 1 tick above a later bar. They will try to exit everything at the midpoint of their two entries.",
+   "entry": "Short 1 tick below that midpoint",
+   "stop": "3-4 ticks above",
+   "exit": "Second leg down",
+   "avoid": "",
+   "quote": "short one tick below that midpoint",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trapped on a surprise bar: get out, maybe reverse",
+   "timeframe": "5-min",
+   "context": "A big surprise bar runs through a scaled-in fade (the ~40% case). The market likely goes at least two legs that way, and the rally is about the surprise bar's height.",
+   "entry": "Optionally reverse at the surprise bar's close",
+   "stop": "",
+   "exit": "Exit the fade at the surprise bar's close",
+   "avoid": "Holding a trapped fade",
+   "quote": "Surprises usually lead to measured moves",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-15",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy-the-close scalps after a breakout with follow-through",
+   "timeframe": "5-min",
+   "context": "Strong trend shown by consecutive strong trend bars: 2-3 big bull bodies closing on highs, or 2-4 bear bars closing on lows. If the first two bars are unconvincing, wait for a third.",
+   "entry": "Buy the close of the trigger bar and of each later trend-direction close; candidate max 4 entries",
+   "stop": "Below the breakout bar or the start of the breakout",
+   "exit": "1-2 Emini points, or 1x the trigger bar's range; part as a swing",
+   "avoid": "Breakouts without follow-through",
+   "quote": "The single most important sign of a strong trend is consecutive strong trend bars",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-16",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap above yesterday's high, big bear bar: swing short",
+   "timeframe": "5-min",
+   "context": "Gap above yesterday's high, then a big bear bar closing on its low. A third consecutive bear bar makes a second leg down likely. Two legs down to the EMA in a tight channel is not a buy.",
+   "entry": "Sell 1 tick below the bear bar's low; sell later bear closes",
+   "stop": "Above the top of the bear breakout",
+   "exit": "Scalp 1-2 points, or swing for a second leg",
+   "avoid": "Buying the first pullback to the EMA",
+   "quote": "consecutive bear bars confirm, sell the close",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-17",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "First counter-trend attempt in a strong trend fails",
+   "timeframe": "5-min",
+   "context": "Strong bull run. If bears cannot even trigger their short, bulls are eager. A wedge inside such a rally more likely makes a trading range than a reversal.",
+   "entry": "Buy the first bear bar's close, or with a limit 1 tick below its low",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The first attempt to reverse is a buy",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-18",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade the weak counter signal after consecutive trend bars (B42, candidate)",
+   "timeframe": "5-min",
+   "context": ">=2 (variant 3) consecutive good bear bars in bars 1-48, then a weak buy signal bar (small body or doji).",
+   "entry": "Sell limit at the weak bar's high, valid 1 bar",
+   "stop": "1 tick above the high of the run's first bear bar",
+   "exit": "1R; 2R variant (second leg down)",
+   "avoid": "",
+   "quote": "If it's a bad buy setup it's a good sell setup",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-19",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Make sure of the fill in strong moves",
+   "timeframe": "5-min",
+   "context": "In a free fall, aiming for the best tick with a limit at the close often misses the next leg.",
+   "entry": "Market order, or a limit beyond the close",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a free fall he hits the market or places a limit beyond the close to be sure of",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-20",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Hoping for a pullback means enter now",
+   "timeframe": "5-min",
+   "context": "In a strong trend everyone is buying tiny pullbacks, so the deep pullback will not come.",
+   "entry": "Enter immediately",
+   "stop": "",
+   "exit": "",
+   "avoid": "Waiting for a deep pullback",
+   "quote": "everyone is buying 1–2-tick pullbacks, so the deep one won't come",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-21",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide stop, small size",
+   "timeframe": "5-min",
+   "context": "A market entry in a breakout puts the stop far below the bottom of the breakout, so trade very small.",
+   "entry": "",
+   "stop": "Below the bottom of the breakout",
+   "exit": "",
+   "avoid": "",
+   "quote": "you have to trade very small",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-22",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Opening breakout without follow-through is suspect",
+   "timeframe": "5-min",
+   "context": "Example: yesterday ended in a tight range and today's bar 1 is a huge bull bar. Triangles often have strong bull bars near the top and then reverse down.",
+   "entry": "Wait for bar 2 to also be a strong bull bar, then enter",
+   "stop": "Below the bar if already in",
+   "exit": "",
+   "avoid": "Buying the first big bar's close with no follow-through",
+   "quote": "you see a strong breakout on the open and you do not see follow through you have to be suspicious",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-23",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "First EMA test after a long time away gets faded",
+   "timeframe": "5-min",
+   "context": "After a tight bear channel with 20-30 bars away from the EMA, a strong bull bar near the EMA gets sold, even after 2 good bull bars.",
+   "entry": "Sell above a weak buy signal bar after 3 bear bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying that close",
+   "quote": "not been to the moving average in 20",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-24",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Need a good signal bar or a strong breakout",
+   "timeframe": "5-min",
+   "context": "Swings usually begin with a strong signal bar: strong body, close at or near the extreme. A small doji signal bar is terrible. With a bad signal bar but good context, buy the close of the next bull bar(s).",
+   "entry": "Above a good signal bar, or late after a strong breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "No clear signal bar",
+   "quote": "I'd rather enter late after I see a strong breakout",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-25",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening reversal at the 60-minute 20-bar EMA",
+   "timeframe": "5-min with 60-min EMA",
+   "context": "A strong bull bar stalls at the 60-minute EMA plotted on the 5-minute chart and reverses down.",
+   "entry": "Short below the bear bar",
+   "stop": "Above the bear bar",
+   "exit": "",
+   "avoid": "",
+   "quote": "a lot of the computers are trading 60-minute charts",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-26",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "1R scalps need a very high win rate on ETFs",
+   "timeframe": "5-min",
+   "context": "Notes' estimate: break-even p* = (R+c+g)/(2R), with g = 2.0 bp per-trade bar. With R=5 bp and c=1 bp, p*=80%, vs Brooks's ~60% for a fade. Spreads are several bp on XLF and UNG.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "1R scalps unless R is large in bp; candidate gate p*<=70%",
+   "quote": "With R = 5 bp, c = 1 bp: p* = 80%.",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-27",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Backtest fill conventions",
+   "timeframe": "5-min",
+   "context": "A limit fills only if the next bar trades >=1 tick through it. Close entries fill at close plus half the spread. If stop and target are both hit in one bar, count it as a stop.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a touch is not a fill",
+   "id": "courses-brooks-trading-course-videos-scalping-during-the-open-28",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/scalping-during-the-open.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

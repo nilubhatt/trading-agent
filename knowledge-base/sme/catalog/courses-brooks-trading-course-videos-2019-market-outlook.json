@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+ "hash": "11a7ba9a8d1b228c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:04:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Charts not seen (video unavailable); transcript auto-captions garbled. Principles are from monthly/weekly/daily index charts; 390-bar record lookback, B78 target, F40c 20-bar block and M68 definitions are the notes' own (Ours) and untested; no test results reported. Trial counts only estimated (B78 ≈4, F40c ≈1).",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "First reversal in a strong trend is minor",
+   "timeframe": "any (source: monthly/weekly/daily)",
+   "context": "Very strong bull trend or strong sell-off",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting the first reversal to become a new trend",
+   "quote": "Usually the first reversal [in a] very strong\n  [bull] trend does not get very far; it usually leads to a trading range and then the bull trend\n  resumes",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-01",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Record counter-trend bar predicts a second leg",
+   "timeframe": "any",
+   "context": "Biggest counter-trend bar by body within a long trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a V-shaped resumption",
+   "quote": "With \"such a big\n  surprise we're probably going to get a second leg down\"",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-02",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Surprise traps both sides; first rally gets sold",
+   "timeframe": "any",
+   "context": "After a surprise strong breakdown",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "so a rally is sold and a second leg follows",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-03",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakdown from a long range traps range buyers",
+   "timeframe": "weekly in source",
+   "context": "Year-long (~50-bar) range broken strongly below its bottom",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A year-long weekly range (~50 bars) broke \"strongly below the\n  bottom of that range\": everyone who bought in the range is trapped",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-04",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Double-top measured move",
+   "timeframe": "any",
+   "context": "Double top",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = double-top height projected below neckline",
+   "avoid": "",
+   "quote": "Height of the double top projected below the neckline gives\n  the target, near the bottom of an older range",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-05",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Expanding triangle top and wedge bottom",
+   "timeframe": "any",
+   "context": "Slight new high then reversal (expanding triangle); one more leg down (wedge)",
+   "entry": "",
+   "stop": "",
+   "exit": "Wedge-bottom reversal rally lasts several bars",
+   "avoid": "",
+   "quote": "**Wedge bottom** after one more leg down: \"1, 2 and then 3\"; a reversal there gives a\n  rally \"lasting several [bars]\"",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-06",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trends end at higher-timeframe support",
+   "timeframe": "higher timeframe",
+   "context": "Usually a trendline on the monthly chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Trends end at higher-timeframe support**, \"usually a trendline\" on the monthly chart",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-07",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "After an extreme climax expect sideways",
+   "timeframe": "any",
+   "context": "Record-length one-sided run (e.g. 10 consecutive bear bars, long micro channel)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a small/brief pullback then immediate continuation; bears wait for a couple legs sideways-up",
+   "quote": "\"sideways for 10 or 20 bars at a minimum\"",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-08",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax measured by records",
+   "timeframe": "weekly/daily",
+   "context": "Examples: ~65 weekly bars off 20-week MA; 15-month micro channel; 400+ daily bars without 3% correction; 10 consecutive bear bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Extreme climaxes are measured by records**: ~65 weekly bars without touching the 20-week moving\n  average",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-09",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Late-trend climax signs",
+   "timeframe": "any",
+   "context": "Late in trend: unusual pair of consecutive bull bars closing on highs, then one more big bull bar marks top",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"an unusual pair of consecutive bull bars closing on their\n  highs\" warned of the end; one more big bull bar marked the top",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-10",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "20% falls base rate",
+   "timeframe": "daily, index level",
+   "context": "32 falls of 20% in 100 years; none went straight to new high; avg ~30% fall. Not an intraday rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "32 falls of 20% in 100 years, none went straight\n  back to a new high; all fell further, ~30% on average",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-11",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B78 Second leg after a record counter-trend bar (candidate, Ours)",
+   "timeframe": "5-min",
+   "context": "Bull trend; bear bar with largest body of last 390 bars = R; mirror for bear trend. Variant B78b: R closes below low of ≥20-bar range",
+   "entry": "Sell stop 1 tick below first good bear signal bar within 3 bars of first k=2 swing high after R, with signal high below R's high",
+   "stop": "1 tick above the bounce swing high",
+   "exit": "R's low − 0.5×R's range; variant 2R; flat 15:55",
+   "avoid": "No new signal after 15:00",
+   "quote": "Sell on the first\n  good bear signal bar within 3 bars of that swing high whose high is below R's high (lower high).\n  Stop: 1 tick above the bounce's swing high.",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-12",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "F40c block with-trend entries after record run (candidate)",
+   "timeframe": "5-min",
+   "context": "M68 record run: longest consecutive same-direction run or micro channel in last 390 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Block with-direction entries for 20 bars",
+   "quote": "Also trigger F40's with-direction block on an M68 record run, and block for\n  20 bars instead of 10",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-13",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Dated forecast not a rule",
+   "timeframe": "yearly",
+   "context": "2019 calls (40% fall to ~1,800, 60% sideways) are history",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using forecast as a rule",
+   "quote": "His 2019 calls (40% chance of a fall to ~1,800, 60% a sideways year)\n  are history and are not rules.",
+   "id": "courses-brooks-trading-course-videos-2019-market-outlook-14",
+   "source": "knowledge-base/courses/brooks-trading-course/videos/2019-market-outlook.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

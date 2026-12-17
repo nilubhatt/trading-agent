@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+ "hash": "51353420f9ae3bb2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:41:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All rules are marked candidate/untested; no backtest results reported. R20 not defined in the source (presumably a 20-bar average range). The 'wait for break above major lower high' filter (bl-15C-006) is only named, not described. Some lesson segments unread (~16:07-16:12, end). Chart examples described only generally. Soft conflicts with rules.md on climax wait (10 bars vs 5-10+ / price test) and late-bar counting for range breakouts.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Strong breakout usually gets a second leg (60/40)",
+   "timeframe": "5-min",
+   "context": "Strong breakout with follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks gives a strong bear breakout about a 60% chance of a second leg and 40% of reversing (bl-15C-026).",
+   "id": "courses-brooks-trading-course-lessons-15c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Leg 2 about equal to leg 1",
+   "timeframe": "5-min",
+   "context": "After breakout with follow-through; minimum goal is a second leg, sometimes 3-5",
+   "entry": "",
+   "stop": "",
+   "exit": "Target leg 2 ≈ leg 1 length",
+   "avoid": "",
+   "quote": "Think \"leg 1, pullback, leg 2\" with leg 2 about equal to leg 1 (bl-15C-016).",
+   "id": "courses-brooks-trading-course-lessons-15c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second leg after a strong breakout (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Breakout bar plus follow-through bar",
+   "entry": "First pullback; stop entry past the first with-trend bar",
+   "stop": "Beyond the pullback extreme",
+   "exit": "Second leg ≈ first leg / measured move; exit on a bad follow-through bar once reached",
+   "avoid": "Not tested; ~60% figure is Brooks's estimate",
+   "quote": "After a 5-min breakout bar plus follow-through, enter on the first pullback (stop entry past the first with-trend bar), stop beyond the pullback extreme. Brooks's figure: about 60% get a second leg.",
+   "id": "courses-brooks-trading-course-lessons-15c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit after leg 2 hits measured move",
+   "timeframe": "5-min",
+   "context": "Second leg has reached the measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "Next bad follow-through bar is an exit (or short)",
+   "avoid": "Buying that bar",
+   "quote": "Once leg 2 has made the measured move, a bad follow-through bar is an exit or a short, not a buy (bl-15C-024).",
+   "id": "courses-brooks-trading-course-lessons-15c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Second leg can be unclear",
+   "timeframe": "5-min",
+   "context": "Second leg may be a higher low or single bar, not a new extreme",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It need not reach a new extreme: it can be a higher low or a single bar (bl-15C-020, -022).",
+   "id": "courses-brooks-trading-course-lessons-15c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Pause timer (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Strong breakout followed by a pause/flag",
+   "entry": "With trend if pause has made no new counter-trend extreme within 5-10 bars",
+   "stop": "Beyond start of the leg or latest higher low",
+   "exit": "Second leg",
+   "avoid": "Cancel if pause reaches 20 bars (now a range)",
+   "quote": "After a strong breakout and a pause, enter with the trend if the pause has not made a new counter-trend extreme within 5-10 bars; cancel the setup if the pause reaches 20 bars (now a range).",
+   "id": "courses-brooks-trading-course-lessons-15c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late big bar = exhaustion",
+   "timeframe": "5-min",
+   "context": "Leg at least 20 bars old; trend bar larger than any of last 100 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect return to climax bar's far end before any measured move",
+   "avoid": "Entering with the big bar",
+   "quote": "In a leg at least 20 bars old, a trend bar larger than any of the last 100 bars: do not enter with it; expect a return to the climax bar's far end before a measured move.",
+   "id": "courses-brooks-trading-course-lessons-15c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait after sell climax",
+   "timeframe": "5-min",
+   "context": "After a sell climax (not a bull reversal)",
+   "entry": "Bears sell again after 5-10+ bars or a test of the climax top",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-side entries immediately after climax",
+   "quote": "A sell climax is not a bull reversal; bears wait 5-10+ bars before selling again (bl-15C-031).",
+   "id": "courses-brooks-trading-course-lessons-15c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Strong second leg inside range is a trap",
+   "timeframe": "5-min",
+   "context": "Inside trading range or broad channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading strong second legs inside a range as breakouts",
+   "quote": "A strong second leg inside a range is often a trap (bl-15C-019).",
+   "id": "courses-brooks-trading-course-lessons-15c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big bar after long range = trend start",
+   "timeframe": "5-min",
+   "context": "30-50 bars of range; bar big, closes on extreme, far outside range and beyond last 50+ bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not count range breakout as late exhaustion bar",
+   "quote": "By contrast a big bar after 30-50 bars of range is probably the start of a trend (bl-15C-043), more so if it is big, closes on its extreme, closes far outside the range and beyond the last 50+ bars (bl-15C-044).",
+   "id": "courses-brooks-trading-course-lessons-15c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-breakout strength score (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Breakout of trading range",
+   "entry": "Bar ≥1.5×R20, close in outer 25%, close ≥0.5×R20 beyond range edge, close beyond 50-bar extreme",
+   "stop": "",
+   "exit": "Measured move",
+   "avoid": "",
+   "quote": "Bar size ≥ 1.5 × R20, close in the outer 25%, close ≥ 0.5 × R20 beyond the range edge, close beyond the last 50 bars' extreme. Test whether a full score lifts P(measured move) above the 60% baseline.",
+   "id": "courses-brooks-trading-course-lessons-15c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range breakout attempts mostly fail",
+   "timeframe": "5-min",
+   "context": "Trading ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 80% of breakout attempts fail; after 20+ bars the eventual breakout is 50/50 (bl-15C-037, -038).",
+   "id": "courses-brooks-trading-course-lessons-15c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range fade",
+   "timeframe": "5-min",
+   "context": "Trading range (not tight)",
+   "entry": "Fade closes near range edges; scalp and scale in",
+   "stop": "Accept a final loss when real breakout comes",
+   "exit": "Scalp",
+   "avoid": "Tight ranges",
+   "quote": "Range traders fade closes near the edges, scalp and scale in, accepting a final loss when the real breakout comes (bl-15C-039, -040, -041).",
+   "id": "courses-brooks-trading-course-lessons-15c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight-range filter",
+   "timeframe": "5-min",
+   "context": "Range under 2×R20 tall",
+   "entry": "Wait for breakout plus follow-through",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries inside tight range",
+   "quote": "No entries in a range under 2 × R20 tall; wait for breakout plus follow-through.",
+   "id": "courses-brooks-trading-course-lessons-15c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Growing breakout target",
+   "timeframe": "5-min",
+   "context": "Breakout run of consecutive trend bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = last close + (last close - first open), recomputed each new trend bar",
+   "avoid": "",
+   "quote": "Target = last close + (last close - first open) of the breakout run, recomputed after each new trend bar.",
+   "id": "courses-brooks-trading-course-lessons-15c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement after range breakout",
+   "timeframe": "5-min",
+   "context": "After successful range breakout",
+   "entry": "",
+   "stop": "Beyond start of leg or latest higher low, regardless of entry; risk = distance to that stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "The stop goes beyond the start of the leg or the latest higher low, whatever the entry; risk is the distance to that stop (bl-15C-048, -050, -056).",
+   "id": "courses-brooks-trading-course-lessons-15c-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Far stop causes profit-taking pause",
+   "timeframe": "5-min",
+   "context": "After breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The far stop forces profit taking, which creates the pause; the pause is still a flag (bl-15C-051, -057).",
+   "id": "courses-brooks-trading-course-lessons-15c-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opposite side covers after follow-through",
+   "timeframe": "5-min",
+   "context": "Successful range breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Opposite-side traders bet against it until follow-through, then cover and stay out for many bars (bl-15C-045, -054).",
+   "id": "courses-brooks-trading-course-lessons-15c-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

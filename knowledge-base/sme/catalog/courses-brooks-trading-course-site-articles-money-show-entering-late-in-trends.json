@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+ "hash": "535639791f04c2b3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:04:47+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is comment-reply paraphrase; no stops/targets for close entries given. Brooks gave no 25% or 10% tail thresholds. A21 thresholds (0.75x, 2x, 0.5x R20) are the note-taker's own (O), untested. Main talk content is in a separate video note not included here. Some quotes contain line breaks from source formatting.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Reasonable buy-the-close bar in a breakout",
+   "timeframe": "5-minute",
+   "context": "Bull breakout series",
+   "entry": "Buy the close of a bar whose body is about the same size as the prior breakout bars",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Only use if comfortable deciding fast, especially if able to scale in well",
+   "quote": "a reasonable buy-the-close bar has a body about the size of the prior breakout bars",
+   "id": "courses-brooks-trading-course-site-articles-money-show-entering-late-in-trends-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "50% tail on close-entry bar implies pullback soon",
+   "timeframe": "5-minute",
+   "context": "Breakout bar with tail ~50% of its range",
+   "entry": "Still a buy-the-close bar",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Expect a pullback within about 3 bars",
+   "quote": "a ~50% tail means a pullback within ~3 bars",
+   "id": "courses-brooks-trading-course-site-articles-money-show-entering-late-in-trends-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Big body at resistance leans to exhaustion",
+   "timeframe": "5-minute",
+   "context": "Especially big breakout bar closing at a resistance level",
+   "entry": "not specified",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Buying the close of a very big bar at resistance; odds shift to exhaustion and pullback",
+   "quote": "a very big body at resistance leans to exhaustion",
+   "id": "courses-brooks-trading-course-site-articles-money-show-entering-late-in-trends-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit when trapped",
+   "timeframe": "5-minute",
+   "context": "Big bar forms against your position",
+   "entry": "n/a",
+   "stop": "Get out if you think you are trapped",
+   "exit": "Exit perhaps after a minute or two, or a bar or two",
+   "avoid": "Staying in after institutions reverse",
+   "quote": "If you think you are trapped, get out, perhaps after a minute or two, or a bar or two.",
+   "id": "courses-brooks-trading-course-site-articles-money-show-entering-late-in-trends-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Probabilities usually 40-60%; traders wait for two strong bars",
+   "timeframe": "5-minute",
+   "context": "Buy-the-close trends",
+   "entry": "Most traders wait for at least two consecutive strong bull bars before buying closes",
+   "stop": "not specified",
+   "exit": "Often a chance to get out at breakeven if disappointed",
+   "avoid": "not specified",
+   "quote": "Probabilities are usually about **40–60%** for both sides. Most\n  traders wait for at least **two consecutive strong bull bars** before buying closes",
+   "id": "courses-brooks-trading-course-site-articles-money-show-entering-late-in-trends-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "A21 close-entry bar quality filter (untested)",
+   "timeframe": "5-minute",
+   "context": "Close entries of B41, B85, B20b, B65b, A2(b); bull side",
+   "entry": "Allow only if body >= 0.75x mean body of earlier series bars, top tail < 50% of range, and not (body >= 2x mean AND close within 0.5x R20 of resistance: prior-day high, day high before series, or X12 target)",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Bars failing any of the three conditions; untested, paper only",
+   "quote": "allow the close\n  entry only if (1) the bar's body ≥ 0.75 × the mean body of the earlier bars of the same series",
+   "id": "courses-brooks-trading-course-site-articles-money-show-entering-late-in-trends-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/articles/money-show-entering-late-in-trends.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

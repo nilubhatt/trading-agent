@@ -1,0 +1,97 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md",
+ "hash": "4c978ff738f5e7fb",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:22:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Examples are forex daily charts only, 9 frames; spoken grading not captured. No test results, win rates, or intraday evidence; intraday codability is the note-writer's assertion, untested. MA type (SMA/EMA) unspecified; 'touch' tolerance, swing-level definition and avoid conditions not given. Counter-trend bounce setup lacks stop/exit rules.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Trend-pullback reversal candle at 20/50 MA",
+   "timeframe": "daily in source (forex examples); source suggests 5/15 min intraday",
+   "context": "Trend filter: price and 20 MA below 50 MA (down-trend) or above (up-trend)",
+   "entry": "After price pulls back into the 20 or 50 MA (or horizontal S/R), enter on a rank-1 reversal candle (engulfing, dark cloud cover, shaven head) that closes back in the trend direction at that level",
+   "stop": "Beyond the candle's extreme / the MA",
+   "exit": "Next swing level; intraday use exits by the close",
+   "avoid": "Not stated",
+   "quote": "3. Enter on a rank-1 reversal candle that closes back in the trend direction at that level.\n4. Stop beyond the candle's extreme / the MA; target the next swing level.",
+   "id": "courses-arcisfx-blueprint-lessons-05-candlestick-best-trade-setups-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Marked signals in down-trend are rally-to-MA reversals",
+   "timeframe": "daily",
+   "context": "GBPUSD/EURUSD daily 2022 down-trend, price below falling MAs",
+   "entry": "Reversal candle when rally touches 20 or 50 MA from below, or at horizontal level",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "form when a\n  rally touches the 20 or 50 MA from below, or when price hits a horizontal level.",
+   "id": "courses-arcisfx-blueprint-lessons-05-candlestick-best-trade-setups-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Counter-trend bounce marks at lows",
+   "timeframe": "daily",
+   "context": "Lows within down-trend",
+   "entry": "Piercing/hammer-type candles at lows",
+   "stop": "Not stated",
+   "exit": "Not stated",
+   "avoid": "",
+   "quote": "Bottom marks also appear at lows (piercing/hammer-type candles) for counter-trend bounces.",
+   "id": "courses-arcisfx-blueprint-lessons-05-candlestick-best-trade-setups-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MA set used on charts",
+   "timeframe": "daily",
+   "context": "20, 50, 100, 200 MAs shown; lesson 3 names 20/50/200 as levels",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Daily charts with the 20 (green), 50 (red), 100 (black) and 200 (purple) moving averages",
+   "id": "courses-arcisfx-blueprint-lessons-05-candlestick-best-trade-setups-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Intraday adaptation of daily swing logic",
+   "timeframe": "5/15 min",
+   "context": "Examples are multi-day daily trades; note claims logic is codable for intraday long/short",
+   "entry": "Same logic on intraday bars",
+   "stop": "Candle high/low",
+   "exit": "By the close",
+   "avoid": "",
+   "quote": "Intraday use means the same logic on\n  intraday bars, exiting by the close.",
+   "id": "courses-arcisfx-blueprint-lessons-05-candlestick-best-trade-setups-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/05-candlestick-best-trade-setups.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+ "hash": "d0b988f63a8d2740",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:43:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No stops specified for any setup. Candidate rules are untested and their numeric thresholds (R20 multiples, 20% closes, 15-bar channels) come from the note-taker, not Brooks. The 50/50 point conflicts across sources (about 10 vs about 20 bars). Chart examples are forex (EURUSD, USDJPY); nothing is ETF-specific. The second-leg trap buy entry details are vague.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Every bar is a breakout, failed breakout or flag",
+   "timeframe": "any bar chart",
+   "context": "Classifying bars: a breakout is a trend bar or a run of them; a prominent tail is a failed breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A prominent tail is a failed breakout, and almost every bar is a breakout, a failed breakout (reversal) or a breakout pullback (flag) (bl-15F-006).",
+   "id": "courses-brooks-trading-course-lessons-15f-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed failure becomes a flag",
+   "timeframe": "intraday bars",
+   "context": "When the failure of a breakout itself fails, the trend resumes; a small breakout late in a channel can instead fail into a reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "When the failure itself fails, it becomes a flag and the trend resumes (bl-15F-003). A small breakout late in a channel can instead fail into a reversal (bl-15F-004).",
+   "id": "courses-brooks-trading-course-lessons-15f-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading the failed failure (bull flag after failed bull breakout)",
+   "timeframe": "intraday bars",
+   "context": "Failed bull breakout that became a bull flag, e.g. micro double bottom",
+   "entry": "Buy stop above the neckline bull bar of the micro double bottom; mirror: sell stop below prior bar after failed bear breakout",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Buy on a stop above a failed bull breakout that became a bull flag, for example above the neckline bull bar of a micro double bottom (bl-15F-007).",
+   "id": "courses-brooks-trading-course-lessons-15f-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always compare breakout and reversal strength",
+   "timeframe": "intraday bars",
+   "context": "Weak reversal (small bodies, tails, overlap, no consecutive big bars) after strong breakout is probably minor: bear flag or range leg with at least a small second leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A weak reversal (small bodies, tails, overlap, no consecutive big bars) after a strong breakout with give-up bars is probably minor: a bear flag or a range leg with at least a small second leg",
+   "id": "courses-brooks-trading-course-lessons-15f-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Unclear means wait; no trading in tight range",
+   "timeframe": "intraday bars",
+   "context": "Both breakout and reversal weak",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unclear strength: usually sideways, wait. Do not trade inside a tight trading range.",
+   "quote": "Weak both ways: look at more bars. Still unclear: it is usually sideways, so wait (bl-15F-015, -016). Inside a tight trading range, do not trade at all (bl-15F-017).",
+   "id": "courses-brooks-trading-course-lessons-15f-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big bear bar below 20-30 bars: ~60% measured move",
+   "timeframe": "intraday bars",
+   "context": "Tight range is breakout mode; big bear bar closing on its low below 20-30 bars",
+   "entry": "Traders sell during the bar in case no pullback comes",
+   "stop": "",
+   "exit": "Measured move down",
+   "avoid": "",
+   "quote": "A big bear bar closing on its low below 20-30 bars makes bears clearly stronger (bl-15F-018, -019), with about a 60% chance of some measured move down (bl-15F-020). Traders sell during the bar in case no pullback comes (bl-15F-021).",
+   "id": "courses-brooks-trading-course-lessons-15f-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell first pullback after good follow-through",
+   "timeframe": "intraday bars",
+   "context": "Bear breakout followed by a second big bar then 4 consecutive closes near lows",
+   "entry": "Sell the first pullback",
+   "stop": "Not specified",
+   "exit": "Measured move from first open to last close",
+   "avoid": "",
+   "quote": "Good follow-through: a second big bar, then 4 consecutive closes near the lows. The first pullback is then sold, and the target is the measured move from the first open to the last close (bl-15F-023, -024).",
+   "id": "courses-brooks-trading-course-lessons-15f-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Follow-through window ~10 bars",
+   "timeframe": "intraday bars",
+   "context": "Follow-through may come within ~10 bars, even after a 5-10 bar bear flag; without it soon the breakout can be a trap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding breakout bias when no follow-through arrives",
+   "quote": "Follow-through can come within about 10 bars, even after a 5-10 bar bear flag (bl-15F-025, -027).",
+   "id": "courses-brooks-trading-course-lessons-15f-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bad follow-through means neutral",
+   "timeframe": "intraday bars",
+   "context": "After 10-20 sideways bars second leg no more likely than reversal; big down then big up is 50/50 breakout mode",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After 10-20 sideways bars, the second leg is no more likely than a reversal (bl-15F-029).",
+   "id": "courses-brooks-trading-course-lessons-15f-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed bear breakout ends bear trend, not starts bull",
+   "timeframe": "intraday bars",
+   "context": "A bar above the reversing bull bar confirms the failure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bar above the reversing bull bar confirms the failure (bl-15F-032). A failed bear breakout ends the bear trend; it does not start a bull trend (bl-15F-033).",
+   "id": "courses-brooks-trading-course-lessons-15f-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-leg trap buy in range",
+   "timeframe": "intraday bars",
+   "context": "Trading range or broad channel, big bear bar then reversal",
+   "entry": "Buy (above the bull bar per cross-reference)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "In a trading range or broad channel, the same picture is a second-leg trap to buy (bl-15F-030).",
+   "id": "courses-brooks-trading-course-lessons-15f-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell first reversal after tight bear channel",
+   "timeframe": "intraday bars",
+   "context": "First bull breakout above long tight bear channel usually rallies only 5-10 bars",
+   "entry": "Sell bull bar's close near moving average, or below next bear bar (2-bar bear flag)",
+   "stop": "Not specified",
+   "exit": "Candidate rule: channel low",
+   "avoid": "",
+   "quote": "Bears sell the bull bar's close near the moving average, or below the next bear bar as a 2-bar bear flag (bl-15F-039, -040).",
+   "id": "courses-brooks-trading-course-lessons-15f-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First reversal after tight channel is minor",
+   "timeframe": "intraday bars",
+   "context": "Long tight bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The first bull breakout above a long, tight bear channel usually rallies only 5-10 bars before the trend resumes, even with good bull signs",
+   "id": "courses-brooks-trading-course-lessons-15f-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second reversal as major trend reversal",
+   "timeframe": "intraday bars",
+   "context": "After failed first bull breakout, second bull run at/below prior low (candidate: 4+ consecutive bull bars, 2+ big closing on highs)",
+   "entry": "Buy above it",
+   "stop": "Not specified",
+   "exit": "Measured move up; expect trading range first",
+   "avoid": "",
+   "quote": "A second reversal up, even from a lower low, can be a major trend reversal (bl-15F-037, -041, -042).",
+   "id": "courses-brooks-trading-course-lessons-15f-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Higher-low filter",
+   "timeframe": "intraday bars",
+   "context": "Range after major reversal from broad bear channel",
+   "entry": "Prefer higher low forming micro double bottom",
+   "stop": "",
+   "exit": "",
+   "avoid": "Higher-low buy reached by 5 consecutive bear bars",
+   "quote": "A higher low reached by 5 consecutive bear bars is a poor major-trend-reversal candidate; a micro double bottom is better (bl-15F-045).",
+   "id": "courses-brooks-trading-course-lessons-15f-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Weak-reversal bear flag (candidate, untested)",
+   "timeframe": "intraday bars",
+   "context": "Bear breakout 2+ consecutive bars ≥1.5×R20, then 3-10 bar bounce, no two consecutive big bull bars, ≥half dojis/tailed",
+   "entry": "Sell below first bear signal bar",
+   "stop": "Not specified",
+   "exit": "At least retest of breakout low",
+   "avoid": "",
+   "quote": "Setup: a bear breakout with 2+ consecutive bars of at least 1.5 × R20, then a 3-10 bar bounce with no two consecutive big bull bars and at least half of its bars dojis or tailed.",
+   "id": "courses-brooks-trading-course-lessons-15f-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Delayed follow-through window (candidate)",
+   "timeframe": "intraday bars",
+   "context": "Big bear breakout bar without next-bar follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "Drop bias if no big bear bar closes below breakout low within 10 bars",
+   "avoid": "",
+   "quote": "keep the bias only while a big bear bar closes below the breakout bar's low within 10 bars.",
+   "id": "courses-brooks-trading-course-lessons-15f-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/15F.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

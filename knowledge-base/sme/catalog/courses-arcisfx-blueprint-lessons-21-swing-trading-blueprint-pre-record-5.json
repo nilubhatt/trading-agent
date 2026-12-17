@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+ "hash": "175fb18a0c971158",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-16T23:26:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from on-screen frames only; spoken commentary not captured. Flat bottom break only a heading, undefined. No exits/targets, no test results, no intraday validation; examples are daily forex/gold, not the agent's ETFs. Diamond pattern entry/stop not defined. Wyckoff labels listed without rules.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Triple spike into a zone (reversal after third deeper wick)",
+   "timeframe": "Shown on daily; notes suggest intraday 5-min adaptation",
+   "context": "Price makes three spikes/wicks in one direction into a level or demand/supply zone, each progressively further out",
+   "entry": "Enter on the reversal after the third (deepest) wick",
+   "stop": "Beyond the third wick's extreme",
+   "exit": "Not specified (illustration shows strong rally after)",
+   "avoid": "Not specified",
+   "quote": "enter on the reversal after the third (progressively deeper) wick; stop beyond the third wick's extreme",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Third spike signals exhaustion",
+   "timeframe": "any",
+   "context": "Three spikes in one direction, each further out",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "three spikes in one direction, each progressively further out; **the third spike often signals exhaustion and reversal.**",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Third touch as recurring theme",
+   "timeframe": "any",
+   "context": "Same family as Bollinger 3rd pierce and megaphone 3rd touch; suggested to test as a general rule (untested)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same family as the Bollinger 3rd pierce and the megaphone 3rd touch — **\"third touch\" is a recurring theme** in his method worth testing as a general rule.",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wyckoff spring (false break fade)",
+   "timeframe": "any",
+   "context": "Sideways range (accumulation); price falsely breaks below the range",
+   "entry": "When price comes back inside the range after the false break",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Not specified",
+   "quote": "Wyckoff spring (false break below a range then back inside) = the false-breakout fade from lesson 7; codable.",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wyckoff four phases",
+   "timeframe": "any",
+   "context": "Accumulation (sideways), markup (uptrend), distribution (sideways), markdown (downtrend)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "four phases — **accumulation** (institutions accumulate; sideways), **markup** (uptrend as demand outweighs supply), **distribution** (institutions sell; sideways), **markdown** (downtrend as supply exceeds demand)",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Diamond pattern",
+   "timeframe": "any",
+   "context": "After a strong trend; signals major reversal; breakout often leads to sharp move",
+   "entry": "Breakout from diamond (details not given)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "signals a major reversal after a strong trend; a breakout from it often leads to a sharp move.",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Moving averages used",
+   "timeframe": "any",
+   "context": "20/50/100/200 SMA; pullbacks to the MAs shown as entries areas; gold daily uptrend rode the 20 SMA",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "same 20/50/100/200 SMA list as lessons 18–19, with a USDJPY-style chart showing pullbacks to the MAs (circled).",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Triple top at resistance example",
+   "timeframe": "daily",
+   "context": "EURUSD three tops at resistance above rising trend line, pointing to likely pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "EURUSD daily Sept 2024 with three circled tops at resistance (a triple spike/top) above a rising trend line — he was pointing to a likely pullback.",
+   "id": "courses-arcisfx-blueprint-lessons-21-swing-trading-blueprint-pre-record-5-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/21-swing-trading-blueprint-pre-record-5.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

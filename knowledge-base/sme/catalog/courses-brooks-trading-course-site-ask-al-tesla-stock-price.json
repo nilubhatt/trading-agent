@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tesla-stock-price.md",
+ "hash": "2d11ec12bba30904",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:42:39+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Single-stock (Tesla) investing commentary from a paraphrased transcript; no entries, stops, exits, timeframes for intraday use, or test results. Applicability to the 8 ETFs is not stated; no candidate rules given.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Old resistance becomes support after breakout",
+   "timeframe": "daily/weekly/monthly (stock example)",
+   "context": "Tesla example: 420/400 area tested in pandemic crash, now 1,000 area acting as support after rally",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Old resistance becomes support: the 420 and 400 area tested in the pandemic crash, and now the 1,000\n  area, are support.",
+   "id": "courses-brooks-trading-course-site-ask-al-tesla-stock-price-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tesla-stock-price.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Parabolic overbought trend can still justify being long",
+   "timeframe": "daily/weekly/monthly",
+   "context": "Monthly chart parabolic, daily and weekly overbought and unsustainable, yet Al sees no reason not to be long",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Monthly chart \"just going parabolic\"; daily and weekly overbought, rallying in an unsustainable way,\n  yet he sees no reason not to be long.",
+   "id": "courses-brooks-trading-course-site-ask-al-tesla-stock-price-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tesla-stock-price.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Source has no intraday content",
+   "timeframe": "",
+   "context": "Notes say this is an investing view of a single stock; resistance-to-support idea already covered in breakout-pullback setups (B99)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Mostly an investing view of a single stock; nothing intraday.",
+   "id": "courses-brooks-trading-course-site-ask-al-tesla-stock-price-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/tesla-stock-price.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

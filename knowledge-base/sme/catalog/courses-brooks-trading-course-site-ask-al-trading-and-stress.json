@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md",
+ "hash": "6c9ac4989547333e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:44:07+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a psychology Q&A with no concrete setup: no entry triggers, stop distances, targets or bar counts. 'Good management' and 'exit near breakeven' are not defined. The 10/90 split is an estimate, not a tested result, and it is unclear whether it means time within a day or share of days. The referenced chart (bar numbers) is not shown. The 'Ours' section is the knowledge-base editor's interpretation, not Brooks.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "10/90 breakout vs sideways split",
+   "timeframe": "intraday",
+   "context": "Brooks estimate: ~10% of the day the market breaks out, ~90% it moves sideways",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 10% of the day the market breaks out and about 90% it moves sideways",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-and-stress-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Management matters more than entry in sideways markets",
+   "timeframe": "intraday",
+   "context": "During the ~90% sideways time, almost any long or short entry can make money if well managed",
+   "entry": "Short or buy almost any time (no specific criteria given)",
+   "stop": "",
+   "exit": "Good management (not specified)",
+   "avoid": "",
+   "quote": "in the 90% you can short or buy almost any time and make money with good management: \"What does matter is management.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-and-stress-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit near breakeven on mistakes",
+   "timeframe": "intraday",
+   "context": "Management is the protection against mistaken entries",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit near breakeven when the trade is a mistake",
+   "avoid": "",
+   "quote": "Management is also the protection against mistakes (exit near breakeven).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-and-stress-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Probes beyond support/resistance can exceed expectations",
+   "timeframe": "intraday",
+   "context": "Market probes support and resistance, sometimes further than expected; example: unexpectedly large opening sell-off that later reversed most of its move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "it probes support and resistance, sometimes further than expected (an unexpectedly large opening sell-off that reversed most of its move later)",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-and-stress-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Think in probabilities and distances; don't take losses personally",
+   "timeframe": "any",
+   "context": "Psychology: Brooks reads the market in probabilities and distances; earlier he took losses personally and was stressed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking losses personally",
+   "quote": "\"I feel like I know what the market's doing at all times\" in terms of probabilities and distances",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-and-stress-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-and-stress.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

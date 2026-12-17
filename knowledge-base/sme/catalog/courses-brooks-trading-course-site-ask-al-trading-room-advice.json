@@ -1,0 +1,129 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+ "hash": "6be0e0ae0e4ce75f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:46:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase; points are in an unspecified futures/index market, not ETFs. Bar numbers refer to an unseen chart. No exits/targets for Always In entries; no stop for reversal buys. The 0.4×20-day median range, bars 7–60 and one-per-day limits are the note-taker's assumptions (O), not Al's. No test results; QA4b explicitly untested. No guidance on when to avoid the open-fade (e.g. trend days) beyond the B31 overlap note.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Fade back to the open (reward ≈ risk)",
+   "timeframe": "intraday (example on ~10-point range day)",
+   "context": "Day with about a 10-point range; price is 4–5 points away from the open; bet that the open is more likely reached than the stop",
+   "entry": "Order toward the open when price is 4–5 points from the open (e.g. 4 points above the open: sell)",
+   "stop": "About 4 points beyond entry (e.g. 4 points above a short)",
+   "exit": "Target the open (about 4 points)",
+   "avoid": "Not stated",
+   "quote": "when price is 4–5 points from the open he places\n  an order risking about 4 points to make about 4 points toward the open (e.g. 4 points above the open:\n  sell, stop 4 points above)",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QA4b candidate rule (untested): fade to open on 5-min ETF bars",
+   "timeframe": "5-minute, bars 7–60",
+   "context": "Price ≥ 0.4 × 20-day median day range away from the open (the analyst's own parameter); untested variant of QA4",
+   "entry": "At a bar close, toward the open",
+   "stop": "Same distance beyond entry as distance to target",
+   "exit": "Target the open; one trade per day per ETF",
+   "avoid": "Untested; overlaps B31 which needs trading-range day and middle third",
+   "quote": "When price is ≥ 0.4 × the 20-day median day range\n  (O; B \"4 or 5 points\" of a ~10-point day) away from the open, enter toward the open at a bar close",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Always In Long: buy the close of strong bars",
+   "timeframe": "5-minute",
+   "context": "Always In Long after strong bars (bars 5 and 6 in example); trading small, possibly scaling in",
+   "entry": "Buy the close of the strong bar(s) or a later pullback bar's low (e.g. 5 close, 6 close, 8 low)",
+   "stop": "Below the bar for longs",
+   "exit": "Not stated",
+   "avoid": "Not stated",
+   "quote": "bars 5 and 6 were \"Always In Long\" entries: buying the 5 close, the 6 close or the 8 low were all\n  reasonable with an appropriate stop (below the bar for longs).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy reversals up after possible major trend reversal",
+   "timeframe": "5-minute",
+   "context": "After the prior day, possible major trend reversal and expected second leg up",
+   "entry": "Buy reversals up from sell-offs (strong bar closes yes; above later bars maybe)",
+   "stop": "Not stated",
+   "exit": "Not stated; near the high failing at the MA, expected move down to the day's open",
+   "avoid": "Near the high failing at the MA",
+   "quote": "buy reversals up from\n  sell-offs (5 and 6 closes yes; above 23 or 29 maybe). Near the high, failing at the MA, he expected a\n  move down to the day's open.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Nothing is noise",
+   "timeframe": "any",
+   "context": "General market reading",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Nothing is noise. Everything happens for a reason.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Improving traders take more, smaller trades",
+   "timeframe": "intraday",
+   "context": "Al scalps most of the time",
+   "entry": "e.g. buy a particular close for a couple of points",
+   "stop": "",
+   "exit": "A couple of points",
+   "avoid": "",
+   "quote": "As traders improve they take more, smaller trades (e.g. buy a particular close for a couple of points).",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't blindly follow Al",
+   "timeframe": "any",
+   "context": "Webinar shows a way to look at markets, not signals to copy",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Blindly copying trades",
+   "quote": "He shows a way to look at markets; he scalps most of the time.",
+   "id": "courses-brooks-trading-course-site-ask-al-trading-room-advice-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/trading-room-advice.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

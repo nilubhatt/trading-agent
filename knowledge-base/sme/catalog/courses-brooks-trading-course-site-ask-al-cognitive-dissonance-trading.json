@@ -1,0 +1,58 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/cognitive-dissonance-trading.md",
+ "hash": "5436c3045eeee317",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:22:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is a short psychology Q&A. It gives no entry, stop or exit levels, no bar counts and no test results. The 40% figure is a subjective prior, not a measured statistic. The source lists no candidate rules. The quotes contain line breaks copied from the source, so exact matching may depend on how the code handles whitespace.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Assume ~40% chance of the opposite outcome",
+   "timeframe": "any",
+   "context": "Any setup, even when a direction looks strong; raised in the context of trading ranges where the current leg always looks about to reverse",
+   "entry": "",
+   "stop": "Every trade carries a stop (per the source's own interpretation)",
+   "exit": "",
+   "avoid": "Committing to one outcome",
+   "quote": "however\n  strong a direction looks, he assumes the opposite has about a 40% chance and can be strong",
+   "id": "courses-brooks-trading-course-site-ask-al-cognitive-dissonance-trading-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/cognitive-dissonance-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Avoid overthinking / analysis paralysis",
+   "timeframe": "any",
+   "context": "Trading psychology; overthinking is a defence against the fear of taking a trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Endless 'what if' analysis that prevents taking trades",
+   "quote": "overthinking (\"What if this? What if that?\") was analysis\n  paralysis, a defence against the fear of taking a trade",
+   "id": "courses-brooks-trading-course-site-ask-al-cognitive-dissonance-trading-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/cognitive-dissonance-trading.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop and fixed rule on every trade",
+   "timeframe": "5-minute",
+   "context": "Source's own interpretation for 5-minute ETF code; no new rule to code",
+   "entry": "",
+   "stop": "Every trade has a stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 40% prior is the reason every trade carries a stop and a fixed rule; nothing new to code.",
+   "id": "courses-brooks-trading-course-site-ask-al-cognitive-dissonance-trading-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/cognitive-dissonance-trading.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

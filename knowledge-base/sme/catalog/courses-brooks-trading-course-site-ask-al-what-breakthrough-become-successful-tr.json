@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md",
+ "hash": "e8c4f87478d1ff99",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:48:13+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase. 'Climactic bar' is not defined (size, location). Sideways-evidence exit for longs is only implied by symmetry. No stops, risk sizing or test results given. The 15-min example gives no prices or bar numbers. X11/X70/X42 rule definitions are referenced but not detailed here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Do not rely on indicators (overbought/oversold)",
+   "timeframe": "any",
+   "context": "Indicators only measure the bars; oscillators mislead in trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using overbought/oversold oscillator filters to block trend entries",
+   "quote": "they are\n  \"constantly overbought when you should be buying\" and oversold when you should be selling.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-breakthrough-become-successful-tr-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold with trend until climax bar or sideways evidence",
+   "timeframe": "5-minute (also 1/3/15-minute)",
+   "context": "Market showing directional strength (up or down)",
+   "entry": "Keep buying while upward strength persists; keep selling while it falls",
+   "stop": "",
+   "exit": "Longs: at a climactic bar. Shorts: at evidence of sideways movement, e.g. a bar with a tail followed by a bull body. Trailing exit rather than fixed 2R",
+   "avoid": "",
+   "quote": "Keep buying while the market shows upward strength until a climactic bar appears; keep selling while it\n  falls until there is evidence of sideways movement (e.g. a bar with a tail followed by a bull body).",
+   "id": "courses-brooks-trading-course-site-ask-al-what-breakthrough-become-successful-tr-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Short in tight bear channel held to close (15-min example)",
+   "timeframe": "15-minute",
+   "context": "Tight bear channel early in the session",
+   "entry": "Sell below an early bar",
+   "stop": "",
+   "exit": "Hold; stayed short to the close because no buy signal triggered",
+   "avoid": "Buying in a tight bear channel",
+   "quote": "15-minute example: sell below an early bar and hold; no reason to buy in a tight bear channel; a buy\n  signal that never triggered left the short on to the close.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-breakthrough-become-successful-tr-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Timeframe choice is personal; 15-min as good as 5-min",
+   "timeframe": "1/3/5/15-minute",
+   "context": "No one knows in advance which timeframe works best on a given day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He uses the\n  5-minute on most days, sometimes 1- or 3-minute; the 15-minute \"is just as good.\"",
+   "id": "courses-brooks-trading-course-site-ask-al-what-breakthrough-become-successful-tr-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit at close of climax bar in favour (X42)",
+   "timeframe": "5-minute",
+   "context": "Knowledge-base interpretation for ETF code",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profit at close of a climactic bar in trade direction",
+   "avoid": "",
+   "quote": "Hold with trend until a climax bar (X42: take profit at the close of a climax bar) or until sideways\n  evidence (tail then opposite body), i.e. a trailing exit rather than 2R.",
+   "id": "courses-brooks-trading-course-site-ask-al-what-breakthrough-become-successful-tr-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/what-breakthrough-become-successful-trader.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

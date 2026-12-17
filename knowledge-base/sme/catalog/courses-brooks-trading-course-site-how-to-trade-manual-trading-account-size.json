@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+ "hash": "e509426f0c35a266",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:02:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is account-sizing teaching content only; no setups, entries, stops or exits. Futures, Forex and SPY options figures are outside the 8-ETF scope. No test results reported.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Pattern day trader rule for stocks/ETFs",
+   "timeframe": "intraday",
+   "context": "Day trading stocks/ETFs in an account under $25,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Accounts below $25,000 are limited to 4 day trades in 5 days; futures exempt",
+   "quote": "day trading cheap, high-volume names (his examples **BAC, XLE**) is fine with more\n  than **$25,000**; below that, FINRA's pattern day trader rule allows only **4 day trades in 5 days**",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLE named as suitable day-trading ETF",
+   "timeframe": "intraday",
+   "context": "Cheap, high-volume names are fine to day trade with >$25,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "XLE is one of our 8 ETFs and is one of his named day-trading examples.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stay small until consistently profitable",
+   "timeframe": "any",
+   "context": "Learning phase; even with $100,000 trade minimum size",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Increasing size before several months of consistent profitability",
+   "quote": "even with $100,000, trade **one\n  contract** until consistently profitable.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Scale up only after several months of consistency",
+   "timeframe": "any",
+   "context": "Growing a small account",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Become consistently profitable, then after several months increase size.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Expect a long losing learning period",
+   "timeframe": "any",
+   "context": "New traders compete against professionals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Expect to lose for at least **a year or two**, with occasional winning streaks. Most never become\n  consistently profitable: too little money, bad information, not trading long enough.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Keep existing sizing guardrails",
+   "timeframe": "intraday",
+   "context": "Brooks' stay-small advice matches fixed ~$100 risk per trade and 1% daily / 10% drawdown limits (interpretation by notes author)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "His advice to stay small until consistently profitable matches our fixed ~$100 risk per trade and the 1%\n  daily / 10% drawdown limits; no change suggested.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "PDT constraint on any live version",
+   "timeframe": "intraday",
+   "context": "Live trading several ETFs per day would require >$25,000 account; paper trading not bound",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "any live version on these ETFs\n  needs an account above $25,000 (or would be capped at 4 day trades per 5 days)",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-trading-account-size-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/trading-account-size.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

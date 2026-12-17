@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+ "hash": "273597ddf32680c8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:47:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No entry, stop, or exit specifics for any trade; chart with bar numbers not shown; 'very big bear bar' not quantified by Brooks (largest-body definition is the notes' interpretation); EMA period unspecified; fade/second-leg candidate rules (B61, B61b, B52, F40) referenced but not defined here; all candidate rules untested, no test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Big bear bar late in bear trend = likely exhaustion gap",
+   "timeframe": "5-minute (also seen on 1m/60m)",
+   "context": "Bear trend 20-30 bars old, then a very big bear bar appears",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting the big bear bar (exhaustive sell climax)",
+   "quote": "When a bear trend is 20 or 30 bars old and a very big bear bar appears, an exhaustion gap is always more likely than a measuring gap (it can later become one).",
+   "id": "courses-brooks-trading-course-site-ask-al-v-bottoms-gaps-and-climaxes-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Expect ~10 bars sideways-up after exhaustion bar; don't short it",
+   "timeframe": "5-minute",
+   "context": "After an exhaustion (sell climax) bar in a late bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling the climax bar; Brooks would rather miss a crash",
+   "quote": "After an exhaustion bar expect a couple of legs sideways to up for about 10 bars; he would rather miss a crash than short an exhaustive sell climax, and did not sell bar 56.",
+   "id": "courses-brooks-trading-course-site-ask-al-v-bottoms-gaps-and-climaxes-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "V-bottoms are usually something else",
+   "timeframe": "1-minute / 5-minute / 60-minute",
+   "context": "Same bottom looked like micro wedge/final flag on 1m and final-flag reversal/expanding triangle with three pushes on 60m",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming the market must keep falling",
+   "quote": "\"V-bottoms are almost always something else\", but that doesn't mean the market must keep falling.",
+   "id": "courses-brooks-trading-course-site-ask-al-v-bottoms-gaps-and-climaxes-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "V-bottom structure: micro double bottom, later higher-low MTR",
+   "timeframe": "5-minute",
+   "context": "V-bottom usually shows down, up, down; if not final flag or MTR, often leads later to higher-low major trend reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A V-bottom usually shows a micro double bottom (down, up, down); if not a final flag or MTR, it usually leads later to a higher-low MTR.",
+   "id": "courses-brooks-trading-course-site-ask-al-v-bottoms-gaps-and-climaxes-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Block same-side entries ~10 bars after climax (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "Interpretation by note authors, not Brooks; untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-direction entries for ~10 bars after a climax bar",
+   "quote": "Block same-side entries for ~10 bars after a climax: same as F40. untested.",
+   "id": "courses-brooks-trading-course-site-ask-al-v-bottoms-gaps-and-climaxes-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QB16 measurement definition (untested)",
+   "timeframe": "5-minute",
+   "context": "Bear trend 20-40 bars, >=75% closes below EMA, ending in largest-body bar of trend; measure P(next 10 bars stay above its low with two up legs) vs P(close below its low within 10 bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after a bear trend of 20-40 bars (>= 75% closes below the EMA) ending in a bar with the largest body of the trend, record P(next 10 bars stay above that bar's low and make two up legs) vs P(close below its low within 10 bars)",
+   "id": "courses-brooks-trading-course-site-ask-al-v-bottoms-gaps-and-climaxes-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/v-bottoms-gaps-and-climaxes.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+ "hash": "8deac6323b5b1828",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T01:02:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all candidate rules untested. Example charts not seen. Stops for limit-order scalps and bull-flag setup not specified. How to classify stop-entry vs limit-order markets is not defined concretely. Tick/pip examples are futures/forex, not ETF-specific; 'ours' maps to 1 cent.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Beginners enter only with stop orders",
+   "timeframe": "5-minute",
+   "context": "Beginners; a stop entry means price is already moving your way by at least a tick",
+   "entry": "Stop order beyond prior bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Waiting many bars for a sure trade",
+   "quote": "Beginners should enter only with stop orders. A beginner who waits many bars for a sure trade is\n  often stopped out fast and finds the opposite trade would have worked.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Default stop-entry order mechanics",
+   "timeframe": "5-minute",
+   "context": "Default for most traders; signal bar = bar before entry bar",
+   "entry": "Long: buy 1 tick above prior bar's high; short: sell 1 tick below prior bar's low",
+   "stop": "1 tick beyond the other end of the signal bar",
+   "exit": "Target at least 2x risk",
+   "avoid": "",
+   "quote": "long = buy 1 tick above the prior bar's high, protective stop 1 tick below\n  that bar; short = sell 1 tick below the prior bar's low, stop 1 tick above it.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "40-60 rule and 2R target",
+   "timeframe": "intraday",
+   "context": "Outside strong breakouts, chance of moving 10 ticks up before 10 down is 40-60%",
+   "entry": "",
+   "stop": "",
+   "exit": "Always target at least twice the risk",
+   "avoid": "",
+   "quote": "outside strong breakouts, the chance of moving 10 ticks up before 10 ticks down is\n  40-60%. Always targeting **at least twice the risk** gives a positive Trader's Equation, if trades\n  are managed correctly.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout continuation probability",
+   "timeframe": "intraday",
+   "context": "Strong breakouts continue 70%+ but stop is far away",
+   "entry": "",
+   "stop": "Far away in strong breakouts",
+   "exit": "",
+   "avoid": "",
+   "quote": "In strong breakouts continuation can be\n  **70% or higher**, but the stop is then far away.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "2R outcome split ~40/40/20",
+   "timeframe": "intraday",
+   "context": "Traders taking reward >= 2x risk win about 40%; best scalpers win ~90%",
+   "entry": "",
+   "stop": "Initial stop hit ~40%",
+   "exit": "Rest are small wins/losses that roughly offset",
+   "avoid": "",
+   "quote": "Most traders should take reward ≥ 2x risk, winning about **40%**:\n  initial stops hit about 40%, and the rest are small wins and losses that roughly offset.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit-order fades in ranges/weak bear channels (experienced)",
+   "timeframe": "5-minute",
+   "context": "Tight ranges or weak bear channels; experienced traders only",
+   "entry": "Buy limits below bars in bottom half, scaling in lower; sell limits above bars in top half, scaling higher",
+   "stop": "Not specified",
+   "exit": "Scalps",
+   "avoid": "Beginners; strong breakouts",
+   "quote": "buy limits below bars in the bottom half of a range/channel, scaling in lower, sell limits above bars in the top half, scaling higher,\n  for scalps.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Small bull flag at range top, stop entry",
+   "timeframe": "5-minute",
+   "context": "Small bull flag at top of a trading range; most breakouts fail",
+   "entry": "Buy stop above prior bar's high",
+   "stop": "Not specified",
+   "exit": "At least a measured move of the range's height",
+   "avoid": "",
+   "quote": "a bull buying the stop above it has low probability but, if it\n  works, at least a measured move of the range's height, so the math can still work.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Early exits on low-probability trades",
+   "timeframe": "intraday",
+   "context": "Low-probability trades look bad for many bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Do not exit early; that loses rare big wins",
+   "avoid": "",
+   "quote": "Low-probability trades look bad for many bars and tempt early exits, which loses the rare big wins.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late breakout entry gives ~1R",
+   "timeframe": "5-minute",
+   "context": "Buying 4th bar of strong breakout, stop below 4-bar rally",
+   "entry": "4th bar of strong breakout",
+   "stop": "Below the 4-bar rally",
+   "exit": "Reward may only equal risk, not 2x",
+   "avoid": "",
+   "quote": "buying the **fourth bar** of a strong\n  5-minute EURUSD breakout with the stop below the 4-bar rally (about 50 pips) may give reward only\n  equal to risk, not 2x.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Watch reaction at S/R; breakouts highest probability",
+   "timeframe": "intraday",
+   "context": "Traders take partial/full profits at S/R",
+   "entry": "",
+   "stop": "",
+   "exit": "Partial or full profits at support/resistance",
+   "avoid": "",
+   "quote": "the highest-probability trades\n  are usually in breakouts.",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ii/ioi are breakout-mode signals",
+   "timeframe": "5-minute",
+   "context": "Depending on location",
+   "entry": "Buy above or sell below",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "ii and ioi\n  patterns are signals too and, depending on location, breakout-mode setups (buy above or sell below).",
+   "id": "courses-brooks-trading-course-site-how-to-trade-manual-stop-orders-11",
+   "source": "knowledge-base/courses/brooks-trading-course/site/how-to-trade-manual/stop-orders.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+ "hash": "32e06631e8f6fcac",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:09:33+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar labels refer to an undescribed chart, so price levels and context of each bar are unknown; instrument and timeframe not stated in source (likely Emini 5-min). No test results reported. Stops for second-chance and re-entry trades not given. Mapping to B5/B90/X1/B65b is the knowledge-base author's interpretation; proposed long vs short B5 test has no result.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Higher-low major trend reversal (MTR) buy",
+   "timeframe": "5-minute (chart timeframe not stated in source)",
+   "context": "After a bear move; a higher low forms (bar 24 in undescribed chart)",
+   "entry": "Buy above the higher-low bar",
+   "stop": "Below the higher-low bar (24); later stops below earlier lows 12 or 8 cited",
+   "exit": "Exit at a later reversal bar or after two or three bear bars",
+   "avoid": "Not specified",
+   "quote": "Bar 24: reasonable MTR buy (higher low).",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-chance higher-low / double bottom MTR after stop-out",
+   "timeframe": "5-minute (not stated)",
+   "context": "After being stopped out below the original higher-low MTR",
+   "entry": "Buy the double bottom / higher-low MTR (bars 37–39)",
+   "stop": "Not specified",
+   "exit": "Exit at bar 57 or after two or three bear bars",
+   "avoid": "Not specified",
+   "quote": "If stopped below 24, a second chance: double bottom /\n  higher-low MTR at bar 37–39; exit at 57 or after two or three bear bars.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit long on third bear bar",
+   "timeframe": "5-minute (not stated)",
+   "context": "In an Always In long swing",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at a target bar or on the third bear bar (or after two or three bear bars)",
+   "avoid": "",
+   "quote": "exit a later long at 56 or on the third bear bar (59)",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Re-enter long after 3–4 consecutive bull bars",
+   "timeframe": "5-minute (not stated)",
+   "context": "After exiting a long on bear bars",
+   "entry": "Wait for three or four consecutive bull bars before buying again",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "or wait for three or four consecutive bull bars before buying again",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stay long through bad sell signals with trailing stops below prior lows",
+   "timeframe": "5-minute (not stated)",
+   "context": "Always In long after buying above bar 24",
+   "entry": "",
+   "stop": "Below 24, 12 or 8",
+   "exit": "",
+   "avoid": "Taking weak (bad) sell signals as reasons to exit",
+   "quote": "bad sell signals at 29 and 33 let him stay long with\n  stops below 24, 12 or 8",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Prefers buying bull MTRs over selling bear MTRs",
+   "timeframe": "intraday",
+   "context": "Major trend reversal trading",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "He would rather buy bull major trend reversals than sell bear ones.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Short trend is not a major trend; look further left for context",
+   "timeframe": "intraday / prior day",
+   "context": "A ~20-bar bull trend is not very major; prior day's major reversal up changes reading of a later top",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reading a lower high after a small trend as a major trend reversal short; treat as broad bear channel short instead",
+   "quote": "A ~20-bar bull trend is not very major. Look further left: bar 56–57 is better read as a\n  broad bear channel short than a lower-high MTR, since the major reversal up was the previous day.",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Always In swing walkthrough (short then long)",
+   "timeframe": "5-minute (not stated)",
+   "context": "Day of alternating swings",
+   "entry": "Swing short below bar 3; long above 12 or the 14–15 closes",
+   "stop": "Not specified",
+   "exit": "Short profits above bar 8; long exits below 16 or above 19",
+   "avoid": "",
+   "quote": "swing short below bar 3; profits above bar 8; long above 12 or the 14–15 closes;\n  exits below 16 or above 19",
+   "id": "courses-brooks-trading-course-site-ask-al-always-in-major-trend-reversal-analysi-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/always-in-major-trend-reversal-analysis.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

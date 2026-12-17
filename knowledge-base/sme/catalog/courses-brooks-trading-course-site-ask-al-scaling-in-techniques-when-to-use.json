@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+ "hash": "833f85d8b39e31f1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T00:29:26+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Chart with bar numbers not shown; points-based offsets are for an unspecified instrument (likely e-mini) with no ETF conversion. No exits/targets given. 'Tight range', 'strong breakout', 'good signal bar' undefined here (referenced F81, P1, B40, R20 defined elsewhere). QB9/QB10 untested; no test results. Breakout-bar thresholds unanswered.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Fixed-interval scale-ins only in tight ranges",
+   "timeframe": "intraday (bars unspecified)",
+   "context": "Tight trading range expecting little movement",
+   "entry": "Add 1-2 points away from first entry",
+   "stop": "Wide stop",
+   "exit": "not specified",
+   "avoid": "When a surprise breakout is possible",
+   "quote": "In a tight trading range expecting little movement he is fine adding 1-2 points away with a wide stop; if a surprise breakout is possible he avoids fixed-interval adds.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-01",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wedge bottom: add lower, not 1 point below",
+   "timeframe": "intraday",
+   "context": "Buying a wedge bottom",
+   "entry": "Add further below rather than 1 point below",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Adding one point below (bear-breakout risk)",
+   "quote": "At a wedge bottom he would not add one point below because of bear-breakout risk; he would add lower.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-02",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Stop-entry scale-in above bull reversal bar",
+   "timeframe": "intraday",
+   "context": "Buying a pullback/first leg down; mirror for shorts",
+   "entry": "Initial buy with wide stop, then add on a stop above the bull reversal bar (shorts: sell below bear reversal bar)",
+   "stop": "Keep the original stop below the low (example: buy above 13, stop below 8)",
+   "exit": "not specified",
+   "avoid": "Buying the first leg down; repeatedly buying fixed points lower",
+   "quote": "it's better to buy above 13 and keep your stop below 8",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-03",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fixed-interval scaling dangerous for beginners",
+   "timeframe": "intraday",
+   "context": "Beginner traders scaling in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in at fixed intervals",
+   "quote": "it's dangerous to be scaling in at fixed intervals",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-04",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Deep-pullback test for add method",
+   "timeframe": "intraday",
+   "context": "Trading range where a deep pullback is reasonably expected",
+   "entry": "After buying a close, add above the next bull bar instead of 1-2 points lower",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Fixed 1-2 point lower adds when deep pullback expected",
+   "quote": "Use the test \"whenever there's a reasonable expectation of a deep pullback\": in a range, after buying a close he would not add 1-2 points lower but would add above the next bull bar.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-05",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fixed-offset add after strong breakout",
+   "timeframe": "intraday",
+   "context": "Strong bull breakout with urgency, Always In Long, buyers below",
+   "entry": "Add 1-2 points lower on the brief pullback",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Ranges",
+   "quote": "After a strong bull breakout with urgency (Always In Long) and buyers below, adding 1-2 points lower is fine because the pullback should be brief.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-06",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't buy high in a range",
+   "timeframe": "intraday",
+   "context": "Trading range after ~10 bars up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying again after 10 bars up without a stop",
+   "quote": "In a range he usually doesn't buy high; after 10 bars up the market is too high to buy again without a stop.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-07",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exit whole position below add bar acceptable (admin)",
+   "timeframe": "intraday",
+   "context": "Site admin comment, not Al",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit entire position below the add bar",
+   "avoid": "",
+   "quote": "Exiting the whole position below the add bar was fine.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-08",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB9 candidate: signal-bar add (untested)",
+   "timeframe": "intraday bars",
+   "context": "Variant of B40 scale-in; notes' interpretation, not Brooks",
+   "entry": "Unit 2 as stop entry 1 tick beyond next good signal bar in trade direction within 12 bars",
+   "stop": "Common stop unchanged",
+   "exit": "not specified",
+   "avoid": "Skip add if no signal bar forms in 12 bars",
+   "quote": "place unit 2 as a stop entry 1 tick beyond the next good signal bar in the trade's direction within 12 bars; common stop unchanged; skip the add if none forms.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-09",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QB10 candidate: gated fixed-interval add (untested)",
+   "timeframe": "intraday bars",
+   "context": "F81 tight range on or entry after P1 strong breakout; notes' interpretation",
+   "entry": "Fixed-interval add only in those contexts; else QB9 signal-bar add",
+   "stop": "not specified",
+   "exit": "not specified",
+   "avoid": "Fixed-interval adds outside those contexts",
+   "quote": "fixed-interval add allowed only when F81 (tight range) is on or the entry follows a P1 strong breakout; otherwise QB9's signal-bar add.",
+   "id": "courses-brooks-trading-course-site-ask-al-scaling-in-techniques-when-to-use-10",
+   "source": "knowledge-base/courses/brooks-trading-course/site/ask-al/scaling-in-techniques-when-to-use.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}
