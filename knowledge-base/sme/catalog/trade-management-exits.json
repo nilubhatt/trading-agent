@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/trade-management/exits.md",
+ "hash": "daf1e87ad2d7653e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:07:34+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; defaults are explicitly guesses. ATR period/timeframe not specified. Exit costs amount not given. Brooks/Nison/ArcisFX refinements mentioned but not included. No per-instrument differences.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Exit philosophy: cap loss, no profit ceiling",
+   "timeframe": "intraday",
+   "context": "All trades; Nil's rule Dec 13, 2026",
+   "entry": "",
+   "stop": "Loss capped near $100 per trade; a winner can't turn into a loser",
+   "exit": "No profit target or ceiling; $100 is a minimum aim",
+   "avoid": "Hard stop in the middle of an upswing; taking too much risk",
+   "quote": "the loss on a trade is capped near $100, a winner can't turn into a loser, and there is no profit target or ceiling. $100 is a minimum aim.",
+   "id": "trade-management-exits-01",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop sizing",
+   "timeframe": "5-minute",
+   "context": "At entry",
+   "entry": "",
+   "stop": "Strategy's stop, position sized so a hit loses ~$100 (risk_per_trade_usd)",
+   "exit": "",
+   "avoid": "",
+   "quote": "the strategy's stop, sized so a hit loses ~`risk_per_trade_usd` ($100)",
+   "id": "trade-management-exits-02",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakeven stage",
+   "timeframe": "5-minute",
+   "context": "Best open profit >= breakeven_trigger_usd (default $100, range 40-300)",
+   "entry": "",
+   "stop": "Move to entry + exit costs + breakeven_buffer_usd (default $10, range 0-60)",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Breakeven | best open profit ≥ `breakeven_trigger_usd` | entry + exit costs + `breakeven_buffer_usd` |",
+   "id": "trade-management-exits-03",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stage",
+   "timeframe": "5-minute",
+   "context": "Best open profit >= trail_start_usd (default $100, range 40-400, not below breakeven trigger)",
+   "entry": "",
+   "stop": "Follows the move by trail_method (default swing)",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Trail | best open profit ≥ `trail_start_usd` | follows the move, by `trail_method` |",
+   "id": "trade-management-exits-04",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Giveback cap",
+   "timeframe": "5-minute",
+   "context": "Best open profit >= giveback_from_usd (default $300, range 150-2000)",
+   "entry": "",
+   "stop": "Never give back more than max_giveback_pct (default 0.5, range 0.2-0.9) of best profit",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Giveback cap | best open profit ≥ `giveback_from_usd` | never gives back more than `max_giveback_pct` of the best profit |",
+   "id": "trade-management-exits-05",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop ratchet and other trade endings",
+   "timeframe": "5-minute",
+   "context": "Every bar",
+   "entry": "",
+   "stop": "Most protective of active levels; only moves in trade's favour",
+   "exit": "Strategy says setup is gone, or 15:55 ET",
+   "avoid": "",
+   "quote": "At each bar the stop goes to the most protective of the active levels, and it only ever moves in the trade's favour. The trade also ends if the strategy says the setup is gone, or at 15:55 ET.",
+   "id": "trade-management-exits-06",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing trail method (default)",
+   "timeframe": "5-minute",
+   "context": "Trail active",
+   "entry": "",
+   "stop": "Longs: lowest low of last swing_lookback_bars (default 3, range 2-12) 5-min bars minus swing_buffer_atr (default 0.2, range 0-1.5) x ATR; shorts: highest high plus buffer",
+   "exit": "Break of structure ends trade; normal pullback holding above last swing low keeps it",
+   "avoid": "",
+   "quote": "below the lowest low of the last `swing_lookback_bars` 5-minute bars (above\n  the highest high for shorts), minus `swing_buffer_atr` × ATR",
+   "id": "trade-management-exits-07",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "ATR, wider and tighter trail methods",
+   "timeframe": "5-minute",
+   "context": "Trail active, alternative methods",
+   "entry": "",
+   "stop": "atr: trail_atr_mult (default 2.0, range 0.5-5.0) x ATR behind best price since entry; wider: more room of swing/ATR; tighter: protects more profit",
+   "exit": "",
+   "avoid": "",
+   "quote": "`atr`: `trail_atr_mult` × ATR behind the best price since entry.",
+   "id": "trade-management-exits-08",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Gaps through stop",
+   "timeframe": "intraday",
+   "context": "Price gaps past stop",
+   "entry": "",
+   "stop": "Fills at the open; breakeven not guaranteed",
+   "exit": "",
+   "avoid": "",
+   "quote": "A gap through the stop fills at the open, so breakeven is protection, not a guarantee.",
+   "id": "trade-management-exits-09",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Defaults are untested guesses",
+   "timeframe": "5-minute",
+   "context": "Review will compare swing vs atr, lookback and buffer, one change at a time after real Alpaca data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The defaults are starting guesses. Once real Alpaca data is collected, the review compares\n  `swing` against `atr`, and the lookback and buffer, one change at a time.",
+   "id": "trade-management-exits-10",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Profit target test-only, human-only",
+   "timeframe": "5-minute",
+   "context": "Past-data tests only; default 0 = no target",
+   "entry": "",
+   "stop": "",
+   "exit": "Close at next open after a 5-min bar ends >= target_r x risk budget in profit",
+   "avoid": "Review may not propose it; design has no profit cap",
+   "quote": "It is human-only: the review cannot propose it, because Nil's design has no profit cap ($100 is a minimum aim).",
+   "id": "trade-management-exits-11",
+   "source": "knowledge-base/trade-management/exits.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

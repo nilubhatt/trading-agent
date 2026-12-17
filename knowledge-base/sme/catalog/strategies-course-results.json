@@ -1,0 +1,228 @@
+{
+ "source": "knowledge-base/strategies/course-results.md",
+ "hash": "497b24cd477f3463",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:06:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry/stop rules for each setup (fib_pullback, bollinger_third_pierce, ma_cross_trend) are in other folders, not this page. 'Placeholder' benchmark undefined. ATR period for 3-ATR trail not given. Full tables in external results files. Trend filter definition and larger-timeframe ideas untested.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "No edge in any course strategy-group pair (10-year test)",
+   "timeframe": "5-minute intraday, 11 years",
+   "context": "18 strategy-group pairs tested 2026-12-14",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No edge in any of the 18 strategy-group pairs. Every one lost money over the 11 years, and none passed the deflated Sharpe check (all 0.00).",
+   "id": "strategies-course-results-01",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Closest candidates: fib_pullback, bollinger_third_pierce, ma_cross_trend on commodities",
+   "timeframe": "5-minute",
+   "context": "fib_pullback lost least in every group; ma_cross_trend beat 99% random runs on commodities; all still lost",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**fib_pullback** lost least in every group, beat the placeholder in 7, 11 and 10 of 11 years, and beat 84%, 100% and 90% of random-entry runs.",
+   "id": "strategies-course-results-02",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win/loss profile under shared exits",
+   "timeframe": "5-minute",
+   "context": "Avg win $50-91, avg loss $33-87, win rate 28-49%; winners rarely reach $100 before breakeven/trail/15:55 close; spread+fees cost a few dollars per trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Winners rarely reach the $100 aim before the breakeven stop, trailing stop or the 15:55 close takes them out, and spread and fees cost a few dollars a trade.",
+   "id": "strategies-course-results-03",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random entries with same exits also lose",
+   "timeframe": "5-minute",
+   "context": "Median about -$1,000 to -$9,800 over last two years in every group",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Random entries with the same exits also lose money in every group (median about -$1,000 to -$9,800 over the last two years)",
+   "id": "strategies-course-results-04",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Sector trades exceeding $100 risk budget from worse fills",
+   "timeframe": "5-minute",
+   "context": "137-349 over-budget trades per strategy in sectors vs 1-37 elsewhere; look at sizing and spread on XLF",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sectors had the most trades whose loss went above the $100 budget (137-349 per strategy), from fills worse than the sizing price: the pending sizing buffer decision.",
+   "id": "strategies-course-results-05",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Machinery checks held",
+   "timeframe": "",
+   "context": "180/180 replayed sessions identical; no overnight holds; no trades after a stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Machinery checks held: 180 of 180 replayed sessions identical; no overnight holds and no trades after a stop.",
+   "id": "strategies-course-results-06",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit sets tested",
+   "timeframe": "5-minute",
+   "context": "current: BE+trail from $100; later_breakeven: from $150; late_wide_trail: BE from $200 then 3 ATR trail; target_1.5x: TP $150; target_2x: TP $200, BE from $100, no trail",
+   "entry": "",
+   "stop": "Breakeven at $100/$150/$200 profit depending on set",
+   "exit": "Trail or fixed target per set; flat by close",
+   "avoid": "",
+   "quote": "late_wide_trail: breakeven from $200, then a trail 3 ATRs behind the best price.",
+   "id": "strategies-course-results-07",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Profit target is human-only setting",
+   "timeframe": "5-minute",
+   "context": "exits.target_r default 0 = none; nightly review can never propose it; only Nil's signed settings change can enable",
+   "entry": "",
+   "stop": "",
+   "exit": "Closes at next open after a 5-minute bar ends at or past target",
+   "avoid": "",
+   "quote": "The profit target (`exits.target_r`, default 0 = none) is new and human-only: Nil's design has no profit cap, so the nightly review can never propose it; only a signed settings change by Nil could turn it on.",
+   "id": "strategies-course-results-08",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exits test: no strategy passed; entries are main problem",
+   "timeframe": "5-minute",
+   "context": "Exits moved totals ~5-25%; sectors fib_pullback $71 win vs $67 loss at 40% wins; commodities $55 vs $50",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The entries, not the exits, are the main problem: the average win stays close to the average loss",
+   "id": "strategies-course-results-09",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "fib_pullback with late_wide_trail on equity index (only profitable case, effectively break-even)",
+   "timeframe": "5-minute",
+   "context": "+$2,205 over 11 years, 4,703 trades (~$0.47/trade), 6/11 years positive, lost 2026, beat 84% random (needs 95%), overfit prob 0.18, deflated Sharpe 0.00 after 42 variants; avg win $91, loss $74, 45% wins. Did not pass.",
+   "entry": "fib_pullback rules (in separate folder, not in this source)",
+   "stop": "Breakeven from $200 profit",
+   "exit": "Trail 3 ATRs behind best price after $200; flat by close",
+   "avoid": "Not validated; failed random-entry and deflated Sharpe checks",
+   "quote": "Only profitable case: **fib_pullback on SPY/QQQ/IWM with late_wide_trail** (breakeven from $200, trail 3 ATRs): +$2,205 over 11 years (about $0.47 a trade, 4,703 trades), 6 of 11 years positive, lost in 2026",
+   "id": "strategies-course-results-10",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wider later trail won most; take-profit sets not recommended",
+   "timeframe": "5-minute",
+   "context": "Fits 'let winners run'; TP sets only won for weakest setups and conflict with no-cap rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fixed take-profit targets",
+   "quote": "The wider, later trail won most often, which fits Nil's \"let winners run\". The take-profit sets won only for the weakest setups and are not recommended (they also conflict with his no-cap rule).",
+   "id": "strategies-course-results-11",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sectors and commodities lost nearly every year",
+   "timeframe": "5-minute",
+   "context": "Sectors: every strategy lost every year; commodities: one positive strategy-year",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sectors: every strategy lost in every year; commodities: only one strategy-year was positive.",
+   "id": "strategies-course-results-12",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Untested ideas: daily trend filter, larger timeframes",
+   "timeframe": "15-minute/hourly/daily",
+   "context": "Not started: fib_pullback on equity with daily trend filter; 15-min or hourly setups",
+   "entry": "Trade only in direction of daily trend (proposed)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Suggested next test (not started): fib_pullback on the equity group with a trend filter (trade only in the direction of the daily trend), past data only.",
+   "id": "strategies-course-results-13",
+   "source": "knowledge-base/strategies/course-results.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

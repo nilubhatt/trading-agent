@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/strategies/fib_pullback/README.md",
+ "hash": "b65a7332abc33cd3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:06:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported. Bar timeframe and ATR length/timeframe not specified. Profit target not defined beyond breakeven/trailing in exits.md (not included). min_stop_atr value not given. 'First pullback' requirement stated in idea but not formalized in rules. Bullish bar definition vague. Retracement anchor for shorts implied by mirror only. Tuning suggested for impulse_atr and zone edges without values.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "fib_pullback long/short: first 38.2-61.8% pullback after strong intraday impulse",
+   "timeframe": "intraday (bar size not stated; system mainly 5-min)",
+   "context": "Today's low-to-high (longs; high-to-low for shorts) impulse >= impulse_atr (4) ATRs, high made after low. At least min_bars_after_extreme (2) bars after the high, pullback low reaches 38.2%-61.8% retracement zone.",
+   "entry": "Bullish bar closing above the prior bar's high (mirror for shorts: bearish bar closing below prior bar's low).",
+   "stop": "Beyond the 78.6% retracement level by stop_buffer_atr (0.2 ATR); never closer than min_stop_atr ATRs.",
+   "exit": "Breakeven and trailing stop per trade-management/exits.md; flat by 15:55 ET.",
+   "avoid": "Invalid on a close beyond 78.6%. Max 1 trade per ETF per day.",
+   "quote": "Impulse: today's low to high (for longs; high to low for shorts) at least `impulse_atr` (4) ATRs, with the high made after the low.",
+   "id": "strategies-fib-pullback-readme-01",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pullback zone timing",
+   "timeframe": "intraday",
+   "context": "Zone reached at least 2 bars after the extreme",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At least `min_bars_after_extreme` (2) bars after the high, the pullback's low reaches the zone between `zone_shallow` (38.2%) and `zone_deep` (61.8%).",
+   "id": "strategies-fib-pullback-readme-02",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entry trigger",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "Bullish bar closing above prior bar's high; mirror for shorts",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Entry: a bullish bar closing above the prior bar's high (mirror for shorts).",
+   "id": "strategies-fib-pullback-readme-03",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop and invalidation",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "0.2 ATR beyond 78.6% level",
+   "exit": "",
+   "avoid": "Setup invalid on close beyond 78.6%",
+   "quote": "Initial stop: beyond the 78.6% level by `stop_buffer_atr` (0.2 ATR).",
+   "id": "strategies-fib-pullback-readme-04",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One per ETF per day",
+   "timeframe": "daily",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "More than 1 trade per ETF per day",
+   "quote": "At most 1 per ETF per day.",
+   "id": "strategies-fib-pullback-readme-05",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Status: new, off, untested",
+   "timeframe": "",
+   "context": "Must pass full past-data test, then shadow-lane paper trade, before Nil can sign on",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading it before tests pass",
+   "quote": "**Status:** new, off everywhere. Must pass the full past-data test (knowledge-base/test-results/strategies-*.md) and then paper trade in the shadow lane before Nil can sign it on.",
+   "id": "strategies-fib-pullback-readme-06",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Common course-strategy risk sizing",
+   "timeframe": "intraday",
+   "context": "Flat by 15:55 ET; ~$100 loss per stop-out after spread/fees; UNG half size",
+   "entry": "",
+   "stop": "Never closer than min_stop_atr ATRs",
+   "exit": "Breakeven and trailing stop per exits.md; winners can run past $100",
+   "avoid": "",
+   "quote": "the engine sizes each trade so a stop-out loses about $100 after spread and fees (UNG at half size)",
+   "id": "strategies-fib-pullback-readme-07",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No leverage, hedging, averaging down",
+   "timeframe": "",
+   "context": "Nil's rule: flat by close, hard stops; 1% day stop, 10% drawdown halt, sit-out rule apply",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Blueprint leverage, hedging, averaging down",
+   "quote": "Blueprint leverage, hedging and averaging down are not used (Nil's rule: flat by close, hard stops).",
+   "id": "strategies-fib-pullback-readme-08",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Levels from today's and prior sessions only",
+   "timeframe": "",
+   "context": "So backtest and live see same inputs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Levels use only today's bars and the prior regular sessions, so the past-data test and live trading see the same inputs.",
+   "id": "strategies-fib-pullback-readme-09",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Idea: first pullback into 38.2-61.8% often resumes",
+   "timeframe": "intraday",
+   "context": "After a strong move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after a strong move, the first pullback into the 38.2-61.8% retracement often resumes the move.",
+   "id": "strategies-fib-pullback-readme-10",
+   "source": "knowledge-base/strategies/fib_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

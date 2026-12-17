@@ -1,0 +1,162 @@
+{
+ "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+ "hash": "f53d9bdb459e1ef7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:02:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The full spec is not included. Fade direction, the exact definition of range, the stop level, the use of 'bars 2 to 24 after bar j', and the 22nd-bar rule are not explained. The cost model is unspecified. Only design years 2016-2024 are reported, with no out-of-sample results. XLK, XLF and XLE were not tested.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Climax-range fade (partial rules from rebuild notes)",
+   "timeframe": "5-minute",
+   "context": "A pair of bars (j-1, j) whose ranges are both >= 2x the 20-bar average range taken at bar j-2. The window spans previous days.",
+   "entry": "Next existing bar after the signal bar. Signals only until 14:55. No trade if the entry bar starts at 15:55.",
+   "stop": "A stop exists but is not defined in this summary.",
+   "exit": "Bars are managed through 15:50. Exit at the 15:55 bar close, or at the last managed bar's close if 15:55 is missing.",
+   "avoid": "Days with fewer than 75 bars.",
+   "quote": "Both ranges >= 2 x avg(j-2) (>=, not >); bar j-1 need not itself be 'usable'.",
+   "id": "research-reviews-rebuild-rebuild-summary-01",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal window bounds",
+   "timeframe": "5-minute",
+   "context": "Signal search for the fade",
+   "entry": "Stop the search at the first bar that is not today's, at a bar starting after 14:55, or at the day's last bar.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stops at the first bar that is not today's, starts after 14:55, or is the day's last existing bar.",
+   "id": "research-reviews-rebuild-rebuild-summary-02",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Drop short sessions",
+   "timeframe": "5-minute",
+   "context": "Data handling",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Days with fewer than 75 bars are excluded from averages and pair tests.",
+   "quote": "Dropped from the whole series: their bars feed neither the 20-bar average nor the 'previous bar' of a pair.",
+   "id": "research-reviews-rebuild-rebuild-summary-03",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Count bars by index, not clock",
+   "timeframe": "5-minute",
+   "context": "When bars are missing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Counted over bars that exist in the series (index), not over clock slots.",
+   "id": "research-reviews-rebuild-rebuild-summary-04",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Results 2016-2024, net of cost",
+   "timeframe": "5-minute",
+   "context": "Design years only. SPY: 349 trades, 6.55 bps/trade. QQQ: 530 trades, 8.77 bps/trade. IWM: 640 trades, 10.49 bps/trade. GLD: 740 trades, 4.49 bps/trade. UNG: 579 trades, 19.51 bps/trade, 62.3% win rate.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| UNG | 579 | 11298.3 | 19.51 | 62.3% |",
+   "id": "research-reviews-rebuild-rebuild-summary-05",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY result",
+   "timeframe": "5-minute",
+   "context": "349 trades, 6.55 net bps/trade, 61.3% win rate. Every year positive.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY | 349 | 2284.5 | 6.55 | 61.3% |",
+   "id": "research-reviews-rebuild-rebuild-summary-06",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD losing years",
+   "timeframe": "5-minute",
+   "context": "GLD was the weakest ETF: -26.6 bps in 2017 and -27.8 bps in 2018. All other ETF-years were positive.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| GLD | 186.5 | -26.6 | -27.8 | 268.9 | 594.0 | 340.5 | 561.5 | 885.7 | 542.5 |",
+   "id": "research-reviews-rebuild-rebuild-summary-07",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win rate definition",
+   "timeframe": "",
+   "context": "Win rate is the share of trades with net bps > 0 after cost.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Share of trades with net_bps > 0 (after cost).",
+   "id": "research-reviews-rebuild-rebuild-summary-08",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Session/timestamp filter",
+   "timeframe": "5-minute",
+   "context": "Times are in New York time. Bars off the 5-minute grid or outside 09:30-15:55 are dropped.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bars off the 5-minute grid or outside 09:30-15:55 are dropped",
+   "id": "research-reviews-rebuild-rebuild-summary-09",
+   "source": "knowledge-base/research/reviews/rebuild/rebuild-summary.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

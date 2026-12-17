@@ -1,0 +1,161 @@
+{
+ "source": "knowledge-base/strategies/climax_range_fade/README.md",
+ "hash": "7290900776370e77",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:05:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Average range before 20 bars uses the engine's warmed-up ATR, not specified. Breakeven/trail move rules, minimum stop distance, fill buffer, sit-out rule and trend filter details are not defined here. 'Pair's middle' presumably midpoint of pair high/low but not stated explicitly. Per-ETF backtest breakdown and trade counts are only in the referenced review file. Strategy is expected to lose; status is off pending Nil's sign-on.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Climax range fade (climax pair fade to pair middle)",
+   "timeframe": "5-minute bars, today's session",
+   "context": "Day's first climax pair: two consecutive bars, each range >= 2x average range (mean high-low of today's last 20 bars, measured at the bar two before the second), bodies in opposite directions. Paper only, off until Nil signs it on.",
+   "entry": "In 2nd-24th bar after the pair, first good bear bar (body >= 40% of range, close in lower third) with high >= pair high - 0.25 avg range: SELL; or mirror good bull bar with low <= pair low + 0.25 avg range: BUY. Market order right after signal bar closes. Max one signal a day.",
+   "stop": "1 cent past that end of the pair (above pair high for shorts, below pair low for longs); engine breakeven/trail moves apply.",
+   "exit": "When a bar touches the pair's middle (closed at next price), engine stop/trail, or flat by 15:55.",
+   "avoid": "Bars starting after 14:55; skip if pair middle is not ahead of signal bar's close; only first pair of the day counts.",
+   "quote": "Climax pair: two bars in a row, both with range >= 2x the average range at the bar two before the\n   second one, bodies in opposite directions. Only the day's first pair counts.",
+   "id": "strategies-climax-range-fade-readme-01",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Backtest result after review: small loss per trade",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Original research booked fills past their own stop as wins; after fix it loses.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With that fixed it loses\n1.5 to 5.8 basis points a trade (0.015-0.058%) on SPY, QQQ, IWM, GLD and UNG over 2016-2024",
+   "id": "strategies-climax-range-fade-readme-02",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Research engine booked fills past stop as wins",
+   "timeframe": "",
+   "context": "Backtest bug made Q60f_5 look like a passer; engine now refuses stops on the wrong side of entry.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting results where a fill occurred past its own stop",
+   "quote": "A stop on the wrong side of\nthe entry is refused (the case that fooled the research test).",
+   "id": "strategies-climax-range-fade-readme-03",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Engine rules layered on the strategy",
+   "timeframe": "intraday",
+   "context": "Apply to climax_range_fade unchanged.",
+   "entry": "",
+   "stop": "$100 risk sizing with fill buffer, minimum stop distance; hard gate 1% day stop, 10% drawdown halt",
+   "exit": "",
+   "avoid": "More than one trade per ETF at a time; sit-out rule and multi-day trend filter where group has it on",
+   "quote": "$100 risk sizing with the fill buffer, the minimum stop\ndistance, the sit-out rule, the multi-day trend filter where its group has it on, at most one trade per\nETF at a time, and the hard risk gate (1% day stop, 10% drawdown halt).",
+   "id": "strategies-climax-range-fade-readme-04",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Signal frequency",
+   "timeframe": "5-minute",
+   "context": "Rare signals.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Signals are rare: about one every three to four sessions per ETF, so roughly one\nto two trades a day across the five ETFs.",
+   "id": "strategies-climax-range-fade-readme-05",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Evaluate after 50 trades",
+   "timeframe": "",
+   "context": "Purpose is learning live fills of a fast fade; single days are noise.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging on single days",
+   "quote": "Judge it after 50 trades: how often live fills differ from\nthe bar prices, and whether the loss is in line with the backtest.",
+   "id": "strategies-climax-range-fade-readme-06",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Deployment and no tunable settings",
+   "timeframe": "",
+   "context": "Proposed to replace orb_placeholder on SPY, QQQ, IWM, UNG, GLD; orb_placeholder stays on XLK, XLF, XLE. Nightly review cannot change settings.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "instead of orb_placeholder on SPY, QQQ, IWM (equity_index) and UNG,\nGLD (commodities); orb_placeholder stays on XLK, XLF, XLE (sectors).",
+   "id": "strategies-climax-range-fade-readme-07",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "UNG",
+    "GLD",
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Brooks climax pair concept",
+   "timeframe": "",
+   "context": "Two big opposite bars form a range that is often tested and faded.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Al Brooks's climax pair (two big opposite bars form a range that is often tested and\nfaded)",
+   "id": "strategies-climax-range-fade-readme-08",
+   "source": "knowledge-base/strategies/climax_range_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

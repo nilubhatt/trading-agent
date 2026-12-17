@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/strategies/tradingview/README.md",
+ "hash": "e14c543d96b1b4d1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:07:19+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No alert logic or chart conditions are given; entry signals depend entirely on Nil's TradingView alerts. ATR period/timeframe for stop_atr_mult not specified. No breakeven or trailing-stop parameters given (deferred to engine). No test results reported.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "TradingView alert trades",
+   "timeframe": "intraday",
+   "context": "Alerts Nil sets up in TradingView, sent to the webhook, on one of the 8 ETFs",
+   "entry": "Act on the alert (buy, sell, exit) within a minute of the alert, only if the alert is still under 3 minutes old",
+   "stop": "Alert's stop field, or stop_atr_mult ATRs from price (default 1.5)",
+   "exit": "Engine exits: breakeven, trailing stop, flat by the close",
+   "avoid": "Alerts 3 minutes old or older",
+   "quote": "whatever the alert says (buy, sell, exit) on one of our ETFs, within a minute of the\n  alert, if it is still under 3 minutes old.",
+   "id": "strategies-tradingview-readme-01",
+   "source": "knowledge-base/strategies/tradingview/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop from alert or ATR",
+   "timeframe": "intraday",
+   "context": "TradingView alert trades",
+   "entry": "",
+   "stop": "Use the alert's stop; otherwise stop_atr_mult x ATR from price, default 1.5",
+   "exit": "",
+   "avoid": "",
+   "quote": "the alert's `stop`, or `stop_atr_mult` ATRs from the price (default 1.5).",
+   "id": "strategies-tradingview-readme-02",
+   "source": "knowledge-base/strategies/tradingview/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Engine sizing; alert quantity ignored",
+   "timeframe": "intraday",
+   "context": "Same as every strategy",
+   "entry": "Size from the ETF's risk budget",
+   "stop": "",
+   "exit": "Breakeven, trailing stop, flat by the close",
+   "avoid": "Using the alert's quantity",
+   "quote": "the engine's, as for every strategy: the ETF's risk budget, breakeven, the\n  trailing stop, flat by the close. The alert's quantity is ignored.",
+   "id": "strategies-tradingview-readme-03",
+   "source": "knowledge-base/strategies/tradingview/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Enabling only by Nil",
+   "timeframe": "",
+   "context": "Strategy activation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Nightly review must not enable it (validator cannot backtest unseen alerts); review may only tune stop_atr_mult",
+   "quote": "only by Nil (`sign-params --enable`). The nightly review cannot turn it on,\n  because the validator cannot backtest alerts it has never seen. It may tune `stop_atr_mult`.",
+   "id": "strategies-tradingview-readme-04",
+   "source": "knowledge-base/strategies/tradingview/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Review on live results vs buy-and-hold",
+   "timeframe": "",
+   "context": "Performance review",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "judge it on live results only, per group, against the same ETF's buy-and-hold.\n  Note which alert setups (the `note` field) work and which don't.",
+   "id": "strategies-tradingview-readme-05",
+   "source": "knowledge-base/strategies/tradingview/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

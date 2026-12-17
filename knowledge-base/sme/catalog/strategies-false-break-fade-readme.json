@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/strategies/false_break_fade/README.md",
+ "hash": "ad48f148875682b0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:06:13+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported. ATR period/timeframe not specified. min_stop_atr value not given. No profit target beyond exits.md reference. No market-context filters (trend, volatility, time-of-day) specified. Tuning parameters (confirm_bars, poke_atr, which levels) open. Whether a poke must start from inside on the same bar is somewhat ambiguous.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "false_break_fade",
+   "timeframe": "5-minute",
+   "context": "Key levels: prior day high/low and opening range high/low of first 6 five-minute bars (30 min). Intraday only.",
+   "entry": "From inside, a bar pokes beyond the level by >=0.1 ATR; within 3 bars a bar closes back inside: short after poke above, long after poke below.",
+   "stop": "Beyond the poke's extreme by 0.2 ATR; never closer than min_stop_atr ATRs.",
+   "exit": "Exit early if a close back beyond the level by 0.25 ATR (exit_on_reclaim); otherwise breakeven/trailing stop per exits.md; flat by 15:55 ET.",
+   "avoid": "Max 1 trade per ETF per day. Status: new, off everywhere until past-data test and shadow paper trading pass.",
+   "quote": "From inside, a bar reaches beyond the level by at least `poke_atr` ATRs (0.1).",
+   "id": "strategies-false-break-fade-readme-01",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed break traps breakout traders",
+   "timeframe": "intraday",
+   "context": "Poke beyond yesterday's high/low or opening range that closes straight back inside.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a poke beyond yesterday's high or low (or the opening range) that closes straight back inside traps breakout traders; price tends to run the other way.",
+   "id": "strategies-false-break-fade-readme-02",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Confirmation within 3 bars",
+   "timeframe": "5-minute",
+   "context": "After a poke beyond the level",
+   "entry": "Close back inside within confirm_bars (3)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Within `confirm_bars` bars (3) a bar closes back inside: short after a poke above, long after a poke below.",
+   "id": "strategies-false-break-fade-readme-03",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop beyond poke extreme",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "Poke extreme + 0.2 ATR",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial stop: beyond the poke's extreme by `stop_buffer_atr` (0.2 ATR).",
+   "id": "strategies-false-break-fade-readme-04",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Reclaim invalidation",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit early on close back beyond level by 0.25 ATR",
+   "avoid": "",
+   "quote": "Invalid (exit early, `exit_on_reclaim`): a close back beyond the level by `reclaim_atr` (0.25 ATR).",
+   "id": "strategies-false-break-fade-readme-05",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Common course-strategy sizing and session rules",
+   "timeframe": "intraday",
+   "context": "All course strategies",
+   "entry": "",
+   "stop": "Sized so stop-out loses ~$100 after spread and fees; UNG half size; 1% day stop and 10% drawdown halt apply.",
+   "exit": "Flat by 15:55 ET; breakeven and trailing stop per exits.md so winners can run past $100.",
+   "avoid": "No leverage, hedging or averaging down.",
+   "quote": "intraday only, flat by 15:55 ET; long or short; the engine sizes each trade so a stop-out loses about $100 after spread and fees (UNG at half size)",
+   "id": "strategies-false-break-fade-readme-06",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Levels use only available data",
+   "timeframe": "intraday",
+   "context": "Avoid lookahead between backtest and live",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Levels use only today's bars and the prior regular sessions, so the past-data test and live trading see the same inputs.",
+   "id": "strategies-false-break-fade-readme-07",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "May be noise on 5-minute bars",
+   "timeframe": "5-minute",
+   "context": "Course trades this on daily/4-hour charts; untested on 5-minute.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the course trades this on daily/4-hour charts; on 5-minute bars it may be noise. The test will say.",
+   "id": "strategies-false-break-fade-readme-08",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Approval path",
+   "timeframe": "",
+   "context": "Strategy is off everywhere",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade until full past-data test passes and shadow-lane paper trade, then Nil signs on.",
+   "quote": "Must pass the full past-data test (knowledge-base/test-results/strategies-*.md) and then paper trade in the shadow lane before Nil can sign it on.",
+   "id": "strategies-false-break-fade-readme-09",
+   "source": "knowledge-base/strategies/false_break_fade/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

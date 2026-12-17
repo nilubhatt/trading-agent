@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+ "hash": "5106b116a51ef120",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:05:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported. Neither a profit target nor exits.md details (breakeven and trail triggers) are given. The values of min_stop_atr and require_further's default are not stated. 'A bearish close' is not defined (e.g. close below open, or close below the prior close). The pierce definition 'high closes or trades above' is ambiguous. With bands built from 20 of today's 5-min closes, the earliest valid time is unclear, and no time-of-day filter is given. Regime and volatility conditions for avoiding the setup are not specified.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Bollinger third pierce fade",
+   "timeframe": "5-minute",
+   "context": "Intraday; Bollinger bands from 20 of today's 5-min closes at 2.5 SD, current bar excluded. Third push outside the band, each further than the last, read as an exhausted move.",
+   "entry": "On the 3rd pierce of the upper band (each beyond the last), short on a bearish close back inside the band. Mirror: long at the lower band.",
+   "stop": "Beyond that pierce's extreme by 0.2 ATR; never closer than min_stop_atr ATRs.",
+   "exit": "Breakeven and trailing stop per trade-management/exits.md; flat by 15:55 ET.",
+   "avoid": "More than 1 trade per ETF per day. Count resets if price closes back at the middle band.",
+   "quote": "On pierce number `pierces` (3), a bearish close back inside the band: short (mirror long at the lower band).",
+   "id": "strategies-bollinger-third-pierce-readme-01",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pierce counting and reset",
+   "timeframe": "5-minute",
+   "context": "A pierce episode starts when a bar trades above the upper band (or below the lower band). With require_further, each pierce must exceed the previous one.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A close back at the middle band resets the count.",
+   "quote": "A close back at the middle band resets the count.",
+   "id": "strategies-bollinger-third-pierce-readme-02",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Band parameters",
+   "timeframe": "5-minute",
+   "context": "bb_bars=20 of today's 5-min closes; bb_sd=2.5; current bar not counted. Worth tuning: bb_sd and pierces.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bands: `bb_bars` (20) 5-minute closes of today, `bb_sd` (2.5) standard deviations, not counting the current bar.",
+   "id": "strategies-bollinger-third-pierce-readme-03",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop placement",
+   "timeframe": "5-minute",
+   "context": "Applies to the third-pierce fade.",
+   "entry": "",
+   "stop": "Beyond the triggering pierce's extreme by 0.2 ATR (stop_buffer_atr).",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial stop: beyond that pierce's extreme by `stop_buffer_atr` (0.2 ATR).",
+   "id": "strategies-bollinger-third-pierce-readme-04",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Common course-strategy sizing and exits",
+   "timeframe": "intraday",
+   "context": "Sized so a stop-out loses about $100 after spread and fees; UNG at half size. 1% day stop, 10% drawdown halt and sit-out rule apply unchanged.",
+   "entry": "",
+   "stop": "Never closer than min_stop_atr ATRs.",
+   "exit": "Flat by 15:55 ET; breakeven and trailing stop per exits.md, so winners can run past $100.",
+   "avoid": "Blueprint leverage, hedging and averaging down are not used.",
+   "quote": "intraday only, flat by 15:55 ET; long or short; the engine sizes each trade so a stop-out loses about $100 after spread and fees (UNG at half size)",
+   "id": "strategies-bollinger-third-pierce-readme-05",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Status: off, untested",
+   "timeframe": "",
+   "context": "New and off everywhere. It must pass the full past-data test and then paper trade in the shadow lane before Nil can sign it on. No test results are reported.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Status:** new, off everywhere. Must pass the full past-data test (knowledge-base/test-results/strategies-*.md) and then paper trade in the shadow lane before Nil can sign it on.",
+   "id": "strategies-bollinger-third-pierce-readme-06",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No lookahead in levels",
+   "timeframe": "",
+   "context": "Levels use only today's bars and prior regular sessions, so the backtest and live trading see the same inputs.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Levels use only today's bars and the prior regular sessions, so the past-data test and live trading see the same inputs.",
+   "id": "strategies-bollinger-third-pierce-readme-07",
+   "source": "knowledge-base/strategies/bollinger_third_pierce/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

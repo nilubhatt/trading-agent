@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/rules/fill-buffer.md",
+ "hash": "a00692be81173b84",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:03:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Step size for raising ENTRY_SLIP_ATR not specified. No post-buffer test results reported on remaining over-budget trades. Does not address exit-side slippage on stops or gaps through stops.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Fill buffer in position sizing",
+   "timeframe": "5-minute",
+   "context": "Sizing for every trade at ~$100 risk budget",
+   "entry": "Size assuming entry fills worse by max(0.15 x 5-minute ATR, $0.02) per share",
+   "stop": "If stop hit after a fill that much worse, loss stays within the budget",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sizing assumes the entry fills worse than expected by max(0.15 x 5-minute ATR, $0.02) a share.",
+   "id": "rules-fill-buffer-01",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Why the buffer: over-budget risk at fill",
+   "timeframe": "5-minute",
+   "context": "Past-data test 2026-12-14",
+   "entry": "Size was set from signal bar close; fill came at next price",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "found that about 4% of\ntrades risked $106-117 against the $100 budget",
+   "id": "rules-fill-buffer-02",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Signal-close sizing vs actual fill",
+   "timeframe": "5-minute",
+   "context": "Entry fills at next price after signal bar",
+   "entry": "",
+   "stop": "Fill can be further from the stop than signal close",
+   "exit": "",
+   "avoid": "",
+   "quote": "The size was set from the signal bar's close,\nbut the order filled at the next price, which was sometimes further from the stop.",
+   "id": "rules-fill-buffer-03",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Buffer constants are code, not settings",
+   "timeframe": "",
+   "context": "ENTRY_SLIP_ATR, ENTRY_SLIP_MIN_USD in src/trading_agent/sizing.py",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Nightly review may not change them",
+   "quote": "They are code, not settings: the nightly review cannot change them.",
+   "id": "rules-fill-buffer-04",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Record buffer and worst-fill risk per trade",
+   "timeframe": "",
+   "context": "Trade sizing logs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every trade's sizing details record the buffer and the risk if the fill came in that much worse.",
+   "id": "rules-fill-buffer-05",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Flag any trade over budget at fill",
+   "timeframe": "",
+   "context": "Past-data check",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The past-data check now flags any trade whose risk at the fill is over the budget (+$0.50\nfor rounding), not only those over 5%.",
+   "id": "rules-fill-buffer-06",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cost: smaller trades",
+   "timeframe": "",
+   "context": "Test data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On test data the planned risk fell from about $93 to about $85 a trade.",
+   "id": "rules-fill-buffer-07",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Overnight re-check and step-up of ENTRY_SLIP_ATR",
+   "timeframe": "",
+   "context": "Overnight past-data run 2016 to now",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If some\nstill exceed $100, raise ENTRY_SLIP_ATR, one step at a time, and record it here.",
+   "id": "rules-fill-buffer-08",
+   "source": "knowledge-base/rules/fill-buffer.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

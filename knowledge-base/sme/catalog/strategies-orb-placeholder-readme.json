@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/strategies/orb_placeholder/README.md",
+ "hash": "1942ce53b1a0191c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:07:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Placeholder only; source says it is not intended for trading. No default values given for breakout_buffer_atr or use_vwap_filter; ATR period/timeframe unspecified; breakeven/trailing details deferred to exits.md; no test results, no market-context or avoid conditions beyond trade cap; source is a 'generic textbook setup' with no evidence of edge.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "ORB is a placeholder, not the intended strategy",
+   "timeframe": "5-minute",
+   "context": "Exists only to prove the pipeline end to end; real strategies to come from course and book notes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It exists to prove the pipeline end to end. It is not the strategy\nwe intend to trade.",
+   "id": "strategies-orb-placeholder-readme-01",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening-range breakout (placeholder)",
+   "timeframe": "5-minute",
+   "context": "Opening range = high and low of first range_minutes (default 15). Optional VWAP filter: longs only above VWAP, shorts only below.",
+   "entry": "Long when a 5-min bar closes above range high by breakout_buffer_atr ATRs; short when it closes below range low by same buffer",
+   "stop": "stop_atr_mult ATRs (default 1.5) from signal bar's close, sized so a hit loses about $100 after spread and fees",
+   "exit": "Stop; breakeven and trailing stop per exits.md; price closing back inside the range; flatten 15:55 ET",
+   "avoid": "More than max_trades_per_symbol (default 1) trades per ETF per day",
+   "quote": "Long when a 5-minute bar closes above the range high by `breakout_buffer_atr` ATRs; short\n  when it closes below the low by the same buffer.",
+   "id": "strategies-orb-placeholder-readme-02",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Opening range definition",
+   "timeframe": "intraday",
+   "context": "Range from session open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Opening range: high and low of the first `range_minutes` (default 15).",
+   "id": "strategies-orb-placeholder-readme-03",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "VWAP filter for ORB",
+   "timeframe": "5-minute",
+   "context": "When use_vwap_filter enabled",
+   "entry": "Longs only above VWAP, shorts only below",
+   "stop": "",
+   "exit": "",
+   "avoid": "Longs below VWAP, shorts above VWAP",
+   "quote": "With `use_vwap_filter`, longs only above\n  VWAP and shorts only below.",
+   "id": "strategies-orb-placeholder-readme-04",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "ORB stop sizing",
+   "timeframe": "5-minute",
+   "context": "Initial stop placement and position size",
+   "entry": "",
+   "stop": "1.5 ATR (default) from signal bar close; size so stop-out loses ~$100 including spread and fees",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial stop `stop_atr_mult` ATRs from the signal bar's close (default 1.5), sized so a\n  hit loses about $100 after spread and fees.",
+   "id": "strategies-orb-placeholder-readme-05",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "ORB exit when setup invalidated",
+   "timeframe": "5-minute",
+   "context": "Open ORB position",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit on price closing back inside the range; flatten at 15:55 ET",
+   "avoid": "",
+   "quote": "price closing back inside the\n  range (setup no longer valid); 15:55 ET flatten.",
+   "id": "strategies-orb-placeholder-readme-06",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Max trades per ETF per day",
+   "timeframe": "daily",
+   "context": "ORB placeholder",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "More than 1 ORB trade per ETF per day (default)",
+   "quote": "At most `max_trades_per_symbol` trades per ETF per day (default 1).",
+   "id": "strategies-orb-placeholder-readme-07",
+   "source": "knowledge-base/strategies/orb_placeholder/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

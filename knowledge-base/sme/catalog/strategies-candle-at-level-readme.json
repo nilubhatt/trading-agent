@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/strategies/candle_at_level/README.md",
+ "hash": "734266f0c032e24a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:05:25+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported. Values for wick_mult, min_stop_atr, opening-range length, and ATR period not given. No profit target beyond referenced exits.md. Bar timeframe not stated. Piercing/engulfing/dark cloud definitions deferred to Nison. Tuning ranges for approach_atr and volume_mult not given.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "candle_at_level: reversal candle at key level with confluence",
+   "timeframe": "intraday (bar size not stated; 5-min implied by system)",
+   "context": "Price moved at least 1.5 ATR over last 6 bars into a level (prior day high/low/close, opening-range high/low, VWAP); candle wick within 0.25 ATR of level",
+   "entry": "Longs at support: bullish hammer, bullish engulfing or piercing line; shorts at resistance: shooting star, bearish engulfing or dark cloud; hammer/star shadow >= wick_mult bodies; confluence: volume >= 1.3x last 12 bars' avg or second level within 0.3 ATR",
+   "stop": "Beyond the candle's wick by 0.15 ATR; never closer than min_stop_atr ATRs",
+   "exit": "Breakeven and trailing stop per trade-management/exits.md; flat by 15:55 ET",
+   "avoid": "More than 2 trades per ETF per day; no confluence",
+   "quote": "over the last `approach_bars` (6) bars price fell (or rose) at least `approach_atr` (1.5) ATRs into the level, and the candle's wick reaches within `touch_atr` (0.25 ATR) of it.",
+   "id": "strategies-candle-at-level-readme-01",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candle patterns required",
+   "timeframe": "intraday",
+   "context": "At support for longs, resistance for shorts",
+   "entry": "Hammer/engulfing/piercing long; shooting star/engulfing/dark cloud short",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Candle: bullish hammer, bullish engulfing or piercing line for longs at support; shooting star, bearish engulfing or dark cloud for shorts at resistance (shadow at least `wick_mult` bodies for hammers/stars).",
+   "id": "strategies-candle-at-level-readme-02",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Confluence requirement",
+   "timeframe": "intraday",
+   "context": "require_confluence",
+   "entry": "Volume >= 1.3x last 12 bars' average, or second level within 0.3 ATR",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Confluence (`require_confluence`): volume at least `volume_mult` (1.3x) the last 12 bars' average, or a second level within `cluster_atr` (0.3 ATR).",
+   "id": "strategies-candle-at-level-readme-03",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop placement",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "0.15 ATR beyond candle wick",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial stop: beyond the candle's wick by `stop_buffer_atr` (0.15 ATR).",
+   "id": "strategies-candle-at-level-readme-04",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Max 2 trades per ETF per day",
+   "timeframe": "daily",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Third signal in same ETF same day",
+   "quote": "At most 2 per ETF per day.",
+   "id": "strategies-candle-at-level-readme-05",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Levels used",
+   "timeframe": "intraday",
+   "context": "Only today's bars and prior regular sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Levels: prior day high, low, close; opening-range high/low; VWAP (`use_vwap_level`).",
+   "id": "strategies-candle-at-level-readme-06",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Common sizing and risk rules",
+   "timeframe": "intraday",
+   "context": "All course strategies",
+   "entry": "",
+   "stop": "Stop-out loses ~$100 after spread and fees; UNG half size; 1% day stop, 10% drawdown halt",
+   "exit": "Flat by 15:55 ET",
+   "avoid": "Leverage, hedging, averaging down",
+   "quote": "the engine sizes each trade so a stop-out loses about $100 after spread and fees (UNG at half size)",
+   "id": "strategies-candle-at-level-readme-07",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Status: untested, off",
+   "timeframe": "",
+   "context": "Must pass past-data test then shadow-lane paper trading before Nil can sign on",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Status:** new, off everywhere.",
+   "id": "strategies-candle-at-level-readme-08",
+   "source": "knowledge-base/strategies/candle_at_level/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

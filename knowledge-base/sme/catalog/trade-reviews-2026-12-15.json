@@ -1,0 +1,179 @@
+{
+ "source": "knowledge-base/trade-reviews/2026-12-15.md",
+ "hash": "59f4f385a5c959fa",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:07:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is opinion-based trade reviews for one session, not rules. Stop placement (only '1.5 ATR' mentioned), opening range length, pace definition, setup-invalid exit criteria, breakeven trigger level and trail mechanics are not specified. No avoid conditions stated. Sample is 7 trades; QQQ best_unrealized data gap noted.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Opening range breakout short with VWAP/trend filter",
+   "timeframe": "intraday, 5-minute bars (implied)",
+   "context": "Price below VWAP, trend down, pace above normal (141-177% in these trades)",
+   "entry": "Short on a bar close below the opening range low",
+   "stop": "About 1.5 ATR from entry (per IWM lesson)",
+   "exit": "Stop, setup-invalid exit, breakeven move, trailing stop, or hold to close",
+   "avoid": "Not stated in rules; reviews flag fills that eat stop distance",
+   "quote": "IWM short on a close of 260.29 below the opening range low of 260.44. Price was below VWAP (261.01), the trend was down, the trend regime was active, pace was 146% of normal",
+   "id": "trade-reviews-2026-12-15-01",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening range breakout long",
+   "timeframe": "intraday",
+   "context": "Price above VWAP; UNG trend filter allows long only; sector trend filter is off for XLE",
+   "entry": "Long on a close above the opening range high",
+   "stop": "Not specified",
+   "exit": "Stop or setup-invalid exit",
+   "avoid": "Not stated",
+   "quote": "UNG long at half size on a close of 11.08 above the opening range high of 11.05. Price was above VWAP (10.99), the trend was up (the trend filter allows UNG long only)",
+   "id": "trade-reviews-2026-12-15-02",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "XLE",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fill drift toward stop shrinks stop distance",
+   "timeframe": "intraday",
+   "context": "IWM initial risk 40.76 vs 91.21 budget; SPY 65.46 vs 90.43; both stopped ~1 minute after fill",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fill that eats most of the stop distance turns a 1.5 ATR setup into a noise stop.",
+   "id": "trade-reviews-2026-12-15-03",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Correlated index shorts on same bar",
+   "timeframe": "intraday",
+   "context": "SPY, QQQ, IWM shorts fired on same bar; net two losses and one small win",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It was a correlated duplicate of the IWM and QQQ shorts.",
+   "id": "trade-reviews-2026-12-15-04",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakeven stop does not guarantee buffer after costs",
+   "timeframe": "intraday",
+   "context": "XLK reached 141.83 open profit, breakeven stop filled above level, net +1.71 less than 3.78 spread",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakeven protection does not guarantee the $10 buffer after costs and stop slippage.",
+   "id": "trade-reviews-2026-12-15-05",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fill overshoot can push risk above budget",
+   "timeframe": "intraday",
+   "context": "XLK fill well below signal close pushed initial risk to 122.86 vs ~$100 budget",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The fill came in well below the signal close, which pushed initial risk to 122.86, above the ~$100 budget.",
+   "id": "trade-reviews-2026-12-15-06",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Counter-trend XLE breakout lost",
+   "timeframe": "intraday",
+   "context": "Long against down daily trend and down bias after -0.86% gap, pace 408%; loss -62.21 incl. 6.42 spread; one trade, track separately",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Note counter-trend breakouts separately as more data comes in; one trade proves nothing.",
+   "id": "trade-reviews-2026-12-15-07",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLF trailing winner",
+   "timeframe": "intraday",
+   "context": "Risk 99.84, trail moved 10 times, held to close +169.93 (r 1.7, best open 189.6)",
+   "entry": "",
+   "stop": "",
+   "exit": "Trailing stop, held to close",
+   "avoid": "",
+   "quote": "The trail moved 10 times, the trade held to the close for +169.93 (r 1.7, best open 189.6), and the exits let the winner run as designed.",
+   "id": "trade-reviews-2026-12-15-08",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Stop update failures and orphan positions",
+   "timeframe": "intraday",
+   "context": "Stop updates failed 'order is not open'; orphan shorts from prior session in same symbol",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Stop updates failed with 'order is not open' from 16:50 to 17:50, so protection may not have been live for part of the trade.",
+   "id": "trade-reviews-2026-12-15-09",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Spread as share of small-ETF losses",
+   "timeframe": "intraday",
+   "context": "UNG half-size breakout failed in ~7 min, loss -40.44 with spread 4.14; sound decision that lost",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The breakout failed within about seven minutes (best open 4.1). Spread was 4.14 of the loss.",
+   "id": "trade-reviews-2026-12-15-10",
+   "source": "knowledge-base/trade-reviews/2026-12-15.md",
+   "instruments": [
+    "UNG",
+    "XLE"
+   ]
+  }
+ ]
+}

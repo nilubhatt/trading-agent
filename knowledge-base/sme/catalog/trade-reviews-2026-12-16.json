@@ -1,0 +1,213 @@
+{
+ "source": "knowledge-base/trade-reviews/2026-12-16.md",
+ "hash": "ff871c47e38fcbd7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:08:14+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is opinions on single-day trades, not rules. Opening range length, trailing stop method, initial stop placement rule, pace calculation, and correlation handling are not defined. No position-sizing rule for half-size UNG given.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Opening range breakout with VWAP and trend confirmation (as traded)",
+   "timeframe": "intraday, signal on bar close",
+   "context": "Trend down (or regime range for commodities); pace often >100% of normal",
+   "entry": "Short on close below opening range low and below VWAP; long on close above opening range high and above VWAP",
+   "stop": "Hard stop (e.g. QQQ 634.69, SPY 690.80); breakeven move after ~100 unrealized; trailing stop",
+   "exit": "Trailing stop, breakeven stop, or setup-no-longer-valid exit when price closes back inside range",
+   "avoid": "Not stated as a rule; reviews flag correlated index clusters, EIA timing, UNG costs",
+   "quote": "IWM short on close 256.26 below opening range low 256.61, below VWAP 256.8781, trend down, regime trend, moving at 128% of normal pace.",
+   "id": "trade-reviews-2026-12-16-01",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Morning bias has weak record",
+   "timeframe": "daily",
+   "context": "Morning bias disagreed with short trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the bias has a 38% day record and is not a reason to skip.",
+   "id": "trade-reviews-2026-12-16-02",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakeven trigger at 100 unrealized",
+   "timeframe": "intraday",
+   "context": "Stop management",
+   "entry": "",
+   "stop": "Move stop to breakeven once unrealized profit reaches 100",
+   "exit": "",
+   "avoid": "",
+   "quote": "It reached best unrealized 68.34, short of the 100 breakeven trigger, then reversed to the stop at 690.80",
+   "id": "trade-reviews-2026-12-16-03",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Breakeven stop gives back most of move",
+   "timeframe": "intraday",
+   "context": "IWM best 135.52 locked only 17.7 (0.28R); XLK best 121.24 locked 36.82",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "breakeven protects against a loss but can leave little of a good move; keep tracking.",
+   "id": "trade-reviews-2026-12-16-04",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Correlated index shorts behave as one bet",
+   "timeframe": "intraday",
+   "context": "SPY, QQQ, IWM shorts all at 14:50 bar; SPY and QQQ stopped same minute, each ~-1R",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Simultaneous same-direction index entries",
+   "quote": "It was stopped in the same minute as SPY, so it behaved as part of one correlated index bet.",
+   "id": "trade-reviews-2026-12-16-05",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "EIA release can flip XLE breakout",
+   "timeframe": "intraday",
+   "context": "Entered 20 min before 10:30 ET EIA; exited at release minute, -0.22R; spread 5.38 large part of loss",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Note entry timing relative to EIA release",
+   "quote": "Scheduled energy events can flip an XLE breakout quickly; note entry timing relative to EIA.",
+   "id": "trade-reviews-2026-12-16-06",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "XLE"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG quick exits are cost-dominated",
+   "timeframe": "intraday",
+   "context": "Half size, range regime, 89% pace, breakout barely clearing range, at VWAP; never in profit; spread ~1/5 of loss",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Range regime with breakout barely clearing range was weak context",
+   "quote": "Consistent with the Dec 14 lesson: UNG quick exits are cost-dominated.",
+   "id": "trade-reviews-2026-12-16-07",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Setup-invalid exit limits losses",
+   "timeframe": "intraday",
+   "context": "XLE -0.22R vs 89.14 risk; UNG -0.59R vs 42.57 risk",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit when price closes back inside the range",
+   "avoid": "",
+   "quote": "The setup-no-longer-valid exit cut the loss early at -19.36 (-0.22R), well under the 89.14 initial risk.",
+   "id": "trade-reviews-2026-12-16-08",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "XLE",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD short best R of day",
+   "timeframe": "intraday",
+   "context": "Regime range, 94% pace, commodities trend filter on, bias down -1.8% gap",
+   "entry": "",
+   "stop": "Trail moved 3 times",
+   "exit": "+72.54 (1.12R) from best 163.71",
+   "avoid": "",
+   "quote": "The trade ran to best unrealized 163.71, the trail moved 3 times, and it locked +72.54 (1.12R), the best R of the day.",
+   "id": "trade-reviews-2026-12-16-09",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLF long against trend label (filter off for sectors)",
+   "timeframe": "intraday",
+   "context": "Trend filter off for sectors; won 0.79R with 5 stop moves; XLF 2 for 2 over three sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "it won, but one trade says nothing about trading against that label.",
+   "id": "trade-reviews-2026-12-16-10",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "XLF"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY recent record",
+   "timeframe": "three sessions",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY is now 0 for 3 over three sessions (net -187.12).",
+   "id": "trade-reviews-2026-12-16-11",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Position smaller than budget",
+   "timeframe": "intraday",
+   "context": "Initial risk below per-trade budget (63.49 vs 91.28; 64.89 vs 90.89)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial risk 63.49 was below the 91.28 budget, so the position was smaller than intended.",
+   "id": "trade-reviews-2026-12-16-12",
+   "source": "knowledge-base/trade-reviews/2026-12-16.md",
+   "instruments": [
+    "IWM",
+    "GLD"
+   ]
+  }
+ ]
+}

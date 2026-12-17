@@ -1,0 +1,116 @@
+{
+ "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+ "hash": "849dc4ab8640d66b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:06:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry, stop and exit details of fib_pullback and the 'late wide trail' are not in this source (referenced to ../fib_pullback/README.md). No test results for the trend-filtered variant are reported; 'the full ladder' is not defined. Status is new and off everywhere.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "fib_pullback_trend: fib_pullback filtered by daily trend",
+   "timeframe": "intraday (base fib_pullback rules) with daily trend filter",
+   "context": "Daily trend up: last completed daily close > 10-day average AND > close 5 sessions back; down is the mirror; anything else = no trend",
+   "entry": "fib_pullback entries (rules in ../fib_pullback/README.md, not given here); longs only in up trend, shorts only in down trend",
+   "stop": "Not stated in this source (see base fib_pullback rules)",
+   "exit": "Late wide trail exits (details not given here)",
+   "avoid": "No trades when there is no trend; status new, off everywhere",
+   "quote": "Daily trend is up when the last completed daily close is above its `trend_sma_days` (10) day average AND above the close `trend_slope_days` (5) sessions back; down is the mirror; anything else is no trend.",
+   "id": "strategies-fib-pullback-trend-readme-01",
+   "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade only with the daily trend",
+   "timeframe": "daily filter",
+   "context": "Uses trend definition above",
+   "entry": "Long only in up trend; short only in down trend",
+   "stop": "",
+   "exit": "",
+   "avoid": "No trades with no trend",
+   "quote": "Longs only in an up trend, shorts only in a down trend, no trades with no trend.",
+   "id": "strategies-fib-pullback-trend-readme-02",
+   "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No look-ahead in trend filter",
+   "timeframe": "daily",
+   "context": "Trend computed only from completed prior sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using the current incomplete session in the filter",
+   "quote": "Only completed prior sessions are used, so there is no look-ahead.",
+   "id": "strategies-fib-pullback-trend-readme-03",
+   "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Base fib_pullback test result (Dec 14)",
+   "timeframe": "11 years",
+   "context": "New-exits test, late wide trail exits",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fib_pullback on SPY/QQQ/IWM with the late wide trail was the only setup that made money over 11 years (+$2.2k, break-even, beat 84% of random entries, short of the 95% bar)",
+   "id": "strategies-fib-pullback-trend-readme-04",
+   "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Vault not clean for fib_pullback",
+   "timeframe": "2025-2026",
+   "context": "Test on design years 2016-2024 only; base strategy already tested on 2025-2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a pass as clean out-of-sample; any pass needs a forward shadow period before Nil decides",
+   "quote": "fib_pullback itself was already tested on 2025-2026 in earlier runs, so its vault is not clean; any pass here gets a forward shadow period before Nil decides.",
+   "id": "strategies-fib-pullback-trend-readme-05",
+   "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tuning ranges",
+   "timeframe": "daily",
+   "context": "Parameters worth tuning",
+   "entry": "trend_sma_days 5-10; trend_slope_days 2-9",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Worth tuning:** trend_sma_days (5-10), trend_slope_days (2-9).",
+   "id": "strategies-fib-pullback-trend-readme-06",
+   "source": "knowledge-base/strategies/fib_pullback_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

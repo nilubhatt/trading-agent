@@ -457,10 +457,10 @@
    "at": "2026-12-16T23:45:45+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
-   "hash": "fb1707673a413bd6",
-   "items": 26,
+   "hash": "b0aef1853bcf42c4",
+   "items": 24,
    "dropped": 0,
-   "at": "2026-12-17T01:43:14+00:00"
+   "at": "2026-12-17T02:01:51+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
    "hash": "2ee0e9c0f68f5fd8",
@@ -1799,6 +1799,180 @@
    "items": 8,
    "dropped": 0,
    "at": "2026-12-17T01:50:37+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/21D.md": {
+   "hash": "b3b3975ebfb88599",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T02:01:09+00:00"
+  },
+  "knowledge-base/research/reviews/rebuild/rebuild-summary.md": {
+   "hash": "f53d9bdb459e1ef7",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T02:02:10+00:00"
+  },
+  "knowledge-base/research/reviews/stress/stress-summary.md": {
+   "hash": "014a607f640bc081",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-17T02:02:43+00:00"
+  },
+  "knowledge-base/rules/decision-loop.md": {
+   "hash": "054a7444bdeac4b3",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T02:03:01+00:00"
+  },
+  "knowledge-base/rules/evening-report-detail.md": {
+   "hash": "40c4134bdf45dd2f",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T02:03:15+00:00"
+  },
+  "knowledge-base/rules/fill-buffer.md": {
+   "hash": "a00692be81173b84",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T02:03:25+00:00"
+  },
+  "knowledge-base/rules/lessons-dec-16.md": {
+   "hash": "a8782e0e594b54ca",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T02:03:40+00:00"
+  },
+  "knowledge-base/rules/morning-bias-and-trends.md": {
+   "hash": "c8a8f649f6f92f73",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T02:03:58+00:00"
+  },
+  "knowledge-base/rules/new-etfs-paper-first.md": {
+   "hash": "1aaadc7fec6a9030",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T02:04:05+00:00"
+  },
+  "knowledge-base/rules/reconcile-and-learn.md": {
+   "hash": "9716da64c91e320b",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T02:04:15+00:00"
+  },
+  "knowledge-base/rules/sit-out-quiet-markets.md": {
+   "hash": "810eee22fe1c136c",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T02:04:28+00:00"
+  },
+  "knowledge-base/rules/strategies-in-context.md": {
+   "hash": "d60e322a90056adb",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T02:04:40+00:00"
+  },
+  "knowledge-base/rules/training-dataset.md": {
+   "hash": "6ab71fb68e7cd804",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T02:04:48+00:00"
+  },
+  "knowledge-base/strategies/bollinger_third_pierce/README.md": {
+   "hash": "5106b116a51ef120",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T02:05:00+00:00"
+  },
+  "knowledge-base/strategies/breakout_retest/README.md": {
+   "hash": "0c48a1f945b4b1ce",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T02:05:13+00:00"
+  },
+  "knowledge-base/strategies/candle_at_level/README.md": {
+   "hash": "734266f0c032e24a",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T02:05:25+00:00"
+  },
+  "knowledge-base/strategies/climax_range_fade/README.md": {
+   "hash": "7290900776370e77",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T02:05:40+00:00"
+  },
+  "knowledge-base/strategies/course-results.md": {
+   "hash": "497b24cd477f3463",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T02:06:00+00:00"
+  },
+  "knowledge-base/strategies/false_break_fade/README.md": {
+   "hash": "ad48f148875682b0",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T02:06:13+00:00"
+  },
+  "knowledge-base/strategies/fib_pullback/README.md": {
+   "hash": "b65a7332abc33cd3",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T02:06:27+00:00"
+  },
+  "knowledge-base/strategies/fib_pullback_trend/README.md": {
+   "hash": "849dc4ab8640d66b",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T02:06:38+00:00"
+  },
+  "knowledge-base/strategies/ma_cross_trend/README.md": {
+   "hash": "a322f62a57bd9a29",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T02:06:50+00:00"
+  },
+  "knowledge-base/strategies/manual/README.md": {
+   "hash": "de417eb5f4afbcc2",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T02:07:01+00:00"
+  },
+  "knowledge-base/strategies/orb_placeholder/README.md": {
+   "hash": "1942ce53b1a0191c",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T02:07:11+00:00"
+  },
+  "knowledge-base/strategies/tradingview/README.md": {
+   "hash": "e14c543d96b1b4d1",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T02:07:19+00:00"
+  },
+  "knowledge-base/trade-management/exits.md": {
+   "hash": "daf1e87ad2d7653e",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T02:07:35+00:00"
+  },
+  "knowledge-base/trade-reviews/2026-12-14.md": {
+   "hash": "80d4ca14bfb882af",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-17T02:07:43+00:00"
+  },
+  "knowledge-base/trade-reviews/2026-12-15.md": {
+   "hash": "59f4f385a5c959fa",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T02:07:58+00:00"
+  },
+  "knowledge-base/trade-reviews/2026-12-16.md": {
+   "hash": "ff871c47e38fcbd7",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T02:08:14+00:00"
   }
  },
  "senior": {}

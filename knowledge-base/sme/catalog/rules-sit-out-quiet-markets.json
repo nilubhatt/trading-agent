@@ -1,0 +1,177 @@
+{
+ "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+ "hash": "810eee22fe1c136c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:04:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; 75%, 10-day lookback, 5-day minimum and 0.5 score are stated as first guesses. 'Range' definition (high-low so far vs. ATR, gaps included?) and exact formula for the time scaling (minutes since open over full session length) are not spelled out. How setup scores are computed is not described. No guidance on positions already open when pace drops.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No need to trade every day",
+   "timeframe": "daily",
+   "context": "Nil's standing rule, Dec 13 2026",
+   "entry": "Trade only when the setup is favorable",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when the market is not moving enough",
+   "quote": "we don't need to trade every day. If the market is not\n> moving enough we should sit on the sidelines. It's fine.",
+   "id": "rules-sit-out-quiet-markets-01",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sit-out pace filter (75% of normal pace)",
+   "timeframe": "intraday, checked before each new entry",
+   "context": "Per ETF. Normal pace = average range over the last 10 sessions x sqrt(time since open / full session)",
+   "entry": "New entry allowed only if today's range so far >= 75% of normal pace",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any ETF whose range so far is below 75% of normal pace",
+   "quote": "Below **75% of normal pace**, that ETF sits out.",
+   "id": "rules-sit-out-quiet-markets-02",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No entries in first 15 minutes",
+   "timeframe": "intraday",
+   "context": "Pace check starts 15 minutes after the open",
+   "entry": "No new entries before open + 15 min",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries in first 15 minutes",
+   "quote": "| `check_from_minutes` | 15 | no entries in the first 15 minutes |",
+   "id": "rules-sit-out-quiet-markets-03",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum history requirement",
+   "timeframe": "daily",
+   "context": "Needs history to define what quiet is",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading an ETF with fewer than 5 sessions of history",
+   "quote": "With fewer than 5 sessions of history, it sits out (it can't tell what quiet is yet).",
+   "id": "rules-sit-out-quiet-markets-04",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum setup score 0.5",
+   "timeframe": "any",
+   "context": "Only for strategies that score their setups",
+   "entry": "Take signal only if setup score >= 0.5",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signals scored below 0.5",
+   "quote": "Signals that carry a setup score below 0.5 are not taken (only for strategies that score setups).",
+   "id": "rules-sit-out-quiet-markets-05",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Filter also applies to TradingView alerts",
+   "timeframe": "intraday",
+   "context": "External alerts go through the same sit-out check",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The same rule covers TradingView alerts.",
+   "id": "rules-sit-out-quiet-markets-06",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Morning bias can only tighten the filter",
+   "timeframe": "daily",
+   "context": "Morning market-bias note expects a quiet day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Loosening the filter via the bias note",
+   "quote": "The morning market-bias note can make the filter stricter on a day it expects to be quiet. It\n  can never make it looser.",
+   "id": "rules-sit-out-quiet-markets-07",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "A no-trade day from this rule is a good result",
+   "timeframe": "daily",
+   "context": "Discipline auditor and nightly review",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Review proposals aimed at trading more on quiet days; only a named person may change settings via sign-params",
+   "quote": "A day with no trades because of this rule is a **good** result. The discipline auditor reports\n  it and never flags it.",
+   "id": "rules-sit-out-quiet-markets-08",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Why sqrt-of-time scaling and 75% threshold",
+   "timeframe": "intraday",
+   "context": "Ranges grow with sqrt of time under random wandering; real days busier at open so pace reads high early and drifts to ~100% by afternoon",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Real days are busier at the open, so the pace\ntends to read high early and drift toward 100% by the afternoon; 75% leaves room for that.",
+   "id": "rules-sit-out-quiet-markets-09",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Thresholds are untested first guesses",
+   "timeframe": "any",
+   "context": "No test results yet; to be validated on paper",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "These numbers are a first guess and will be checked against real paper results.",
+   "id": "rules-sit-out-quiet-markets-10",
+   "source": "knowledge-base/rules/sit-out-quiet-markets.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

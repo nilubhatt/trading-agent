@@ -1,0 +1,91 @@
+{
+ "source": "knowledge-base/trade-reviews/2026-12-14.md",
+ "hash": "80d4ca14bfb882af",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:07:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Reviews are opinions, not rules. Opening range length, stop placement, profit targets, and exact VWAP/trend filter definitions are not given. Only two trades; no aggregate test results. Morning bias was wrong in both cases but no rule is drawn from that.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "SPY ORB long failed, cut by exit_on_reentry",
+   "timeframe": "5-minute",
+   "context": "Regime 'trend', pace 227% of normal, price above VWAP, morning bias up, recorded trend 'down' (equity trend_filter off)",
+   "entry": "5-min close 711.14 above range high 710.93, clearing 0.1 ATR buffer (ATR 0.8432)",
+   "stop": "Not stated; initial_risk_usd 84.08",
+   "exit": "Exit on range re-entry at -0.32R (-26.84)",
+   "avoid": "Not stated as a rule; review notes the long was against a recorded 'down' trend",
+   "quote": "The breakout failed immediately: best open profit was 0.0, and price closed back inside the range for -26.84.",
+   "id": "trade-reviews-2026-12-14-01",
+   "source": "knowledge-base/trade-reviews/2026-12-14.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exit on range re-entry limits ORB losses",
+   "timeframe": "5-minute",
+   "context": "Failed opening-range breakouts on 2026-12-14",
+   "entry": "Opening-range breakout long",
+   "stop": "Full stop not reached",
+   "exit": "Close back inside the range; losses -0.32R (SPY) and -0.47R (UNG)",
+   "avoid": "",
+   "quote": "The exit_on_reentry rule cut the trade quickly at -0.32R instead of letting it run to the full stop.",
+   "id": "trade-reviews-2026-12-14-02",
+   "source": "knowledge-base/trade-reviews/2026-12-14.md",
+   "instruments": [
+    "SPY",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "UNG ORB long at half risk, no follow-through",
+   "timeframe": "5-minute",
+   "context": "-3.37% gap, morning bias down with high volatility, recorded trend 'up' (passes commodities trend filter), price above VWAP 10.873, pace 148%",
+   "entry": "Close 10.93 above range high 10.91; filled at 10.91, half risk (risk_usd 49.97)",
+   "stop": "Not stated",
+   "exit": "Exit on range re-entry for -16.85 (-0.47R); UNG later had a strong day (buy-and-hold +949.95)",
+   "avoid": "",
+   "quote": "The entry filled right at the range high (10.91), leaving very little room before a re-entry exit.",
+   "id": "trade-reviews-2026-12-14-03",
+   "source": "knowledge-base/trade-reviews/2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG spread costs large relative to small outcomes",
+   "timeframe": "intraday",
+   "context": "Round-trip spread 5.53 on a -16.85 loss",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging UNG trades gross of costs or on few trades",
+   "quote": "On UNG, spread is a large share of any small outcome; judge UNG trades net of costs and only over many trades.",
+   "id": "trade-reviews-2026-12-14-04",
+   "source": "knowledge-base/trade-reviews/2026-12-14.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Valid setup that fails and is cut small is acceptable",
+   "timeframe": "intraday",
+   "context": "Single trade review, no lesson drawn",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "none (one trade; a valid setup that failed and was cut small is acceptable behaviour)",
+   "id": "trade-reviews-2026-12-14-05",
+   "source": "knowledge-base/trade-reviews/2026-12-14.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

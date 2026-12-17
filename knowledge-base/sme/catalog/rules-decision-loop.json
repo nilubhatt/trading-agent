@@ -1,0 +1,241 @@
+{
+ "source": "knowledge-base/rules/decision-loop.md",
+ "hash": "054a7444bdeac4b3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:03:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No tradable setup is described; the opening-range placeholder's entry/stop/exit rules are not given. Feature definitions (morning bias, regime, trend) and the CUSUM threshold ('well below') are unspecified. Results test machinery, not an edge.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Rule table: first matching paper row decides",
+   "timeframe": "per bar",
+   "context": "Rows per group (equity index, sectors, commodities) with conditions on morning bias, regime, today's movement, trend, time of day",
+   "entry": "Row allows listed strategies, size multiplier <=1, or a block; no matching row means no new entries",
+   "stop": "Risk gate and 1%/10% stops sit after rows and never change",
+   "exit": "",
+   "avoid": "Shadow rows are only evaluated and logged, never trade",
+   "quote": "The first matching **paper** row decides. **Shadow** rows are only evaluated and logged. No\n  matching row means no new entries.",
+   "id": "rules-decision-loop-01",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rows can only restrict",
+   "timeframe": "",
+   "context": "Rule table vs signed settings",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rows can only restrict what the signed settings allow; the\n  risk gate and the 1% / 10% stops sit after them and never change.",
+   "id": "rules-decision-loop-02",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Missing/bad rule file fallback",
+   "timeframe": "",
+   "context": "Rule table signing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A missing file means the default (one row per group\n  allowing everything enabled, exactly what traded before). A bad or unsigned file falls back to\n  the default and raises an alert.",
+   "id": "rules-decision-loop-03",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Daily replay must match or changes held",
+   "timeframe": "daily, after close",
+   "context": "Decision log of inputs, rule row, versions, signal, action per bar per ETF",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After the\n  close the whole day is replayed from them and must produce identical decisions. If not, the\n  evening report says so and **every change is held that night**.",
+   "id": "rules-decision-loop-04",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Long-history test thresholds for changes",
+   "timeframe": "Alpaca 5-minute data since 2016",
+   "context": "After shape, rules, evidence, critic, discipline auditor, 60-day test",
+   "entry": "Better in >=70% of years and most recent; beat >=95% of 200 random runs (last 2 years); deflated Sharpe >=0.95; PBO <0.20",
+   "stop": "",
+   "exit": "",
+   "avoid": "Never accept on 60 days alone; held if history not loaded",
+   "quote": "walk-forward by year: better in at least 70% of years, and in the most recent one;",
+   "id": "rules-decision-loop-05",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Random-entry benchmark",
+   "timeframe": "last two years",
+   "context": "Same stops, sizing and risk gate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "random entries: beats at least 95% of 200 runs with the same stops, sizing and risk gate on the\n  last two years;",
+   "id": "rules-decision-loop-06",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Deflated Sharpe and overfitting limits",
+   "timeframe": "",
+   "context": "Count every variant ever tried",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "deflated Sharpe at least 0.95, counting every variant ever tried (`knowledge-base/experiments/trials.jsonl`);\n- probability of overfitting under 0.20.",
+   "id": "rules-decision-loop-07",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shadow lane promotion",
+   "timeframe": "~2 weeks",
+   "context": "New rule rows",
+   "entry": "Eligible after 10+ sessions and 20+ trades, no worse than current rows, inside tested band",
+   "stop": "",
+   "exit": "",
+   "avoid": "Never automatic; needs Nil's signature",
+   "quote": "They become eligible after 10+\n  sessions and 20+ trades, no worse than the current rows and inside the band their testing promised.\n  **Going live needs Nil's signature.** It is never automatic.",
+   "id": "rules-decision-loop-08",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "CUSUM demotion of live rows",
+   "timeframe": "live trades",
+   "context": "Live row with tested expectation",
+   "entry": "",
+   "stop": "",
+   "exit": "Pulled back to shadow if results run well below promise",
+   "avoid": "",
+   "quote": "A live row that carries its tested expectation is watched with a one-sided CUSUM on its live\n  trades. If results run well below what testing promised, the validator pulls it back to shadow",
+   "id": "rules-decision-loop-09",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Machinery replay results",
+   "timeframe": "2016-2026",
+   "context": "Dec 14 2026 past-data test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Machinery works: 20 of 20 sample sessions from 2016 to 2026 replayed identically (367 decisions); no trade held overnight; no entry after a daily stop or the drawdown halt.",
+   "id": "rules-decision-loop-10",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Risk overshoot at fill",
+   "timeframe": "5-minute",
+   "context": "Next bar open further from stop than sizing price",
+   "entry": "Open item: size with buffer or recheck at fill",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "about 4% of trades risked $106 to $117 instead of $100, because the next bar opened further from the stop than the price the size was set at.",
+   "id": "rules-decision-loop-11",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening-range placeholder lost every year",
+   "timeframe": "yearly, 2016-2026",
+   "context": "Placeholder strategy, fresh $100k each year",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sectors lost most",
+   "quote": "each year as a fresh $100,000 account lost about $8,000 to $10,000 and hit the 10% drawdown halt, every year. Sectors (XLK, XLF, XLE) lost most; equity index made money in 2021 and 2026.",
+   "id": "rules-decision-loop-12",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "1% daily stop never fired",
+   "timeframe": "daily",
+   "context": "Three $100-risk trades per day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 1% daily stop never fired: three $100-risk trades a day can't lose $1,000.",
+   "id": "rules-decision-loop-13",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Placeholder vs random entries",
+   "timeframe": "last two years",
+   "context": "Per group",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the placeholder beat 82% to 92% of random runs per group, below the 95% bar. No edge, as expected.",
+   "id": "rules-decision-loop-14",
+   "source": "knowledge-base/rules/decision-loop.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

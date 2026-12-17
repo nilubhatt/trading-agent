@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 1,
+  "version": 5,
   "account": {
     "risk_per_trade_usd": 100,
     "max_notional_per_trade": 50000,
@@ -21,10 +21,202 @@
         "swing_lookback_bars": 3,
         "swing_buffer_atr": 0.2,
         "giveback_from_usd": 300,
-        "max_giveback_pct": 0.5
+        "max_giveback_pct": 0.5,
+        "target_r": 0.0,
+        "lock_from_r": 1.0,
+        "lock_keep_pct": 0.5
       },
       "sizing": {
         "risk_scale": 1.0
+      },
+      "sit_out": {
+        "enabled": true,
+        "min_pace": 0.75,
+        "check_from_minutes": 15,
+        "lookback_days": 10,
+        "min_history_days": 5,
+        "min_setup_quality": 0.5
+      },
+      "bias": {
+        "trend_filter": false,
+        "event_extra_pace": 0.1
+      },
+      "strategies": {
+        "orb_placeholder": {
+          "enabled": false,
+          "params": {
+            "range_minutes": 15,
+            "breakout_buffer_atr": 0.1,
+            "stop_atr_mult": 1.5,
+            "use_vwap_filter": true,
+            "exit_on_reentry": true,
+            "max_trades_per_symbol": 1
+          },
+          "approval": {
+            "by": "human:setup",
+            "on": "2026-12-13",
+            "note": "placeholder, pipeline test on paper only"
+          }
+        },
+        "tradingview": {
+          "enabled": false,
+          "params": {
+            "stop_atr_mult": 1.5
+          },
+          "approval": null
+        },
+        "manual": {
+          "enabled": false,
+          "params": {
+            "stop_atr_mult": 1.5
+          },
+          "approval": null
+        },
+        "false_break_fade": {
+          "enabled": false,
+          "params": {
+            "poke_atr": 0.1,
+            "confirm_bars": 3,
+            "stop_buffer_atr": 0.2,
+            "use_opening_range": true,
+            "use_prior_day": true,
+            "or_bars": 6,
+            "exit_on_reclaim": true,
+            "reclaim_atr": 0.25,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "breakout_retest": {
+          "enabled": false,
+          "params": {
+            "break_atr": 0.2,
+            "retest_atr": 0.3,
+            "max_wait_bars": 12,
+            "stop_buffer_atr": 0.3,
+            "or_bars": 6,
+            "use_prior_day": true,
+            "use_opening_range": true,
+            "use_vwap_filter": true,
+            "fail_atr": 0.25,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "candle_at_level": {
+          "enabled": false,
+          "params": {
+            "touch_atr": 0.25,
+            "approach_bars": 6,
+            "approach_atr": 1.5,
+            "wick_mult": 2.0,
+            "require_confluence": true,
+            "volume_mult": 1.3,
+            "cluster_atr": 0.3,
+            "use_vwap_level": true,
+            "or_bars": 6,
+            "stop_buffer_atr": 0.15,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 2
+          },
+          "approval": null
+        },
+        "fib_pullback": {
+          "enabled": false,
+          "params": {
+            "impulse_atr": 4.0,
+            "zone_shallow": 0.382,
+            "zone_deep": 0.618,
+            "min_bars_after_extreme": 2,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "bollinger_third_pierce": {
+          "enabled": false,
+          "params": {
+            "bb_bars": 20,
+            "bb_sd": 2.5,
+            "pierces": 3,
+            "require_further": true,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "ma_cross_trend": {
+          "enabled": false,
+          "params": {
+            "fast": 5,
+            "slow": 13,
+            "trend_days": 5,
+            "swing_bars": 6,
+            "stop_buffer_atr": 0.1,
+            "exit_on_cross_back": true,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 2
+          },
+          "approval": null
+        },
+        "fib_pullback_trend": {
+          "enabled": false,
+          "params": {
+            "impulse_atr": 4.0,
+            "zone_shallow": 0.382,
+            "zone_deep": 0.618,
+            "min_bars_after_extreme": 2,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1,
+            "trend_sma_days": 10,
+            "trend_slope_days": 5
+          },
+          "approval": null
+        },
+        "climax_range_fade": {
+          "enabled": true,
+          "params": {},
+          "approval": {
+            "by": "human:nil",
+            "on": "2026-12-17"
+          }
+        }
+      }
+    },
+    "sectors": {
+      "exits": {
+        "breakeven_trigger_usd": 100,
+        "breakeven_buffer_usd": 10,
+        "trail_start_usd": 100,
+        "trail_method": "swing",
+        "trail_atr_mult": 2.0,
+        "swing_lookback_bars": 3,
+        "swing_buffer_atr": 0.2,
+        "giveback_from_usd": 300,
+        "max_giveback_pct": 0.5,
+        "target_r": 0.0,
+        "lock_from_r": 1.0,
+        "lock_keep_pct": 0.5
+      },
+      "sizing": {
+        "risk_scale": 1.0
+      },
+      "sit_out": {
+        "enabled": true,
+        "min_pace": 0.75,
+        "check_from_minutes": 15,
+        "lookback_days": 10,
+        "min_history_days": 5,
+        "min_setup_quality": 0.5
+      },
+      "bias": {
+        "trend_filter": false,
+        "event_extra_pace": 0.1
       },
       "strategies": {
         "orb_placeholder": {
@@ -49,46 +241,123 @@
             "stop_atr_mult": 1.5
           },
           "approval": null
-        }
-      }
-    },
-    "sectors": {
-      "exits": {
-        "breakeven_trigger_usd": 100,
-        "breakeven_buffer_usd": 10,
-        "trail_start_usd": 100,
-        "trail_method": "swing",
-        "trail_atr_mult": 2.0,
-        "swing_lookback_bars": 3,
-        "swing_buffer_atr": 0.2,
-        "giveback_from_usd": 300,
-        "max_giveback_pct": 0.5
-      },
-      "sizing": {
-        "risk_scale": 1.0
-      },
-      "strategies": {
-        "orb_placeholder": {
-          "enabled": true,
-          "params": {
-            "range_minutes": 15,
-            "breakout_buffer_atr": 0.1,
-            "stop_atr_mult": 1.5,
-            "use_vwap_filter": true,
-            "exit_on_reentry": true,
-            "max_trades_per_symbol": 1
-          },
-          "approval": {
-            "by": "human:setup",
-            "on": "2026-12-13",
-            "note": "placeholder, pipeline test on paper only"
-          }
         },
-        "tradingview": {
+        "manual": {
           "enabled": false,
           "params": {
             "stop_atr_mult": 1.5
           },
+          "approval": null
+        },
+        "false_break_fade": {
+          "enabled": false,
+          "params": {
+            "poke_atr": 0.1,
+            "confirm_bars": 3,
+            "stop_buffer_atr": 0.2,
+            "use_opening_range": true,
+            "use_prior_day": true,
+            "or_bars": 6,
+            "exit_on_reclaim": true,
+            "reclaim_atr": 0.25,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "breakout_retest": {
+          "enabled": false,
+          "params": {
+            "break_atr": 0.2,
+            "retest_atr": 0.3,
+            "max_wait_bars": 12,
+            "stop_buffer_atr": 0.3,
+            "or_bars": 6,
+            "use_prior_day": true,
+            "use_opening_range": true,
+            "use_vwap_filter": true,
+            "fail_atr": 0.25,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "candle_at_level": {
+          "enabled": false,
+          "params": {
+            "touch_atr": 0.25,
+            "approach_bars": 6,
+            "approach_atr": 1.5,
+            "wick_mult": 2.0,
+            "require_confluence": true,
+            "volume_mult": 1.3,
+            "cluster_atr": 0.3,
+            "use_vwap_level": true,
+            "or_bars": 6,
+            "stop_buffer_atr": 0.15,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 2
+          },
+          "approval": null
+        },
+        "fib_pullback": {
+          "enabled": false,
+          "params": {
+            "impulse_atr": 4.0,
+            "zone_shallow": 0.382,
+            "zone_deep": 0.618,
+            "min_bars_after_extreme": 2,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "bollinger_third_pierce": {
+          "enabled": false,
+          "params": {
+            "bb_bars": 20,
+            "bb_sd": 2.5,
+            "pierces": 3,
+            "require_further": true,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "ma_cross_trend": {
+          "enabled": false,
+          "params": {
+            "fast": 5,
+            "slow": 13,
+            "trend_days": 5,
+            "swing_bars": 6,
+            "stop_buffer_atr": 0.1,
+            "exit_on_cross_back": true,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 2
+          },
+          "approval": null
+        },
+        "fib_pullback_trend": {
+          "enabled": false,
+          "params": {
+            "impulse_atr": 4.0,
+            "zone_shallow": 0.382,
+            "zone_deep": 0.618,
+            "min_bars_after_extreme": 2,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1,
+            "trend_sma_days": 10,
+            "trend_slope_days": 5
+          },
+          "approval": null
+        },
+        "climax_range_fade": {
+          "enabled": false,
+          "params": {},
           "approval": null
         }
       }
@@ -103,14 +372,29 @@
         "swing_lookback_bars": 3,
         "swing_buffer_atr": 0.2,
         "giveback_from_usd": 300,
-        "max_giveback_pct": 0.5
+        "max_giveback_pct": 0.5,
+        "target_r": 0.0,
+        "lock_from_r": 1.0,
+        "lock_keep_pct": 0.5
       },
       "sizing": {
         "risk_scale": 1.0
       },
+      "sit_out": {
+        "enabled": true,
+        "min_pace": 0.75,
+        "check_from_minutes": 15,
+        "lookback_days": 10,
+        "min_history_days": 5,
+        "min_setup_quality": 0.5
+      },
+      "bias": {
+        "trend_filter": true,
+        "event_extra_pace": 0.1
+      },
       "strategies": {
         "orb_placeholder": {
-          "enabled": true,
+          "enabled": false,
           "params": {
             "range_minutes": 15,
             "breakout_buffer_atr": 0.1,
@@ -131,6 +415,127 @@
             "stop_atr_mult": 1.5
           },
           "approval": null
+        },
+        "manual": {
+          "enabled": false,
+          "params": {
+            "stop_atr_mult": 1.5
+          },
+          "approval": null
+        },
+        "false_break_fade": {
+          "enabled": false,
+          "params": {
+            "poke_atr": 0.1,
+            "confirm_bars": 3,
+            "stop_buffer_atr": 0.2,
+            "use_opening_range": true,
+            "use_prior_day": true,
+            "or_bars": 6,
+            "exit_on_reclaim": true,
+            "reclaim_atr": 0.25,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "breakout_retest": {
+          "enabled": false,
+          "params": {
+            "break_atr": 0.2,
+            "retest_atr": 0.3,
+            "max_wait_bars": 12,
+            "stop_buffer_atr": 0.3,
+            "or_bars": 6,
+            "use_prior_day": true,
+            "use_opening_range": true,
+            "use_vwap_filter": true,
+            "fail_atr": 0.25,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "candle_at_level": {
+          "enabled": false,
+          "params": {
+            "touch_atr": 0.25,
+            "approach_bars": 6,
+            "approach_atr": 1.5,
+            "wick_mult": 2.0,
+            "require_confluence": true,
+            "volume_mult": 1.3,
+            "cluster_atr": 0.3,
+            "use_vwap_level": true,
+            "or_bars": 6,
+            "stop_buffer_atr": 0.15,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 2
+          },
+          "approval": null
+        },
+        "fib_pullback": {
+          "enabled": false,
+          "params": {
+            "impulse_atr": 4.0,
+            "zone_shallow": 0.382,
+            "zone_deep": 0.618,
+            "min_bars_after_extreme": 2,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "bollinger_third_pierce": {
+          "enabled": false,
+          "params": {
+            "bb_bars": 20,
+            "bb_sd": 2.5,
+            "pierces": 3,
+            "require_further": true,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1
+          },
+          "approval": null
+        },
+        "ma_cross_trend": {
+          "enabled": false,
+          "params": {
+            "fast": 5,
+            "slow": 13,
+            "trend_days": 5,
+            "swing_bars": 6,
+            "stop_buffer_atr": 0.1,
+            "exit_on_cross_back": true,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 2
+          },
+          "approval": null
+        },
+        "fib_pullback_trend": {
+          "enabled": false,
+          "params": {
+            "impulse_atr": 4.0,
+            "zone_shallow": 0.382,
+            "zone_deep": 0.618,
+            "min_bars_after_extreme": 2,
+            "stop_buffer_atr": 0.2,
+            "min_stop_atr": 0.6,
+            "max_trades_per_symbol": 1,
+            "trend_sma_days": 10,
+            "trend_slope_days": 5
+          },
+          "approval": null
+        },
+        "climax_range_fade": {
+          "enabled": true,
+          "params": {},
+          "approval": {
+            "by": "human:nil",
+            "on": "2026-12-17"
+          }
         }
       }
     }

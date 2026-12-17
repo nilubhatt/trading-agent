@@ -1,0 +1,145 @@
+{
+ "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+ "hash": "a322f62a57bd9a29",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:06:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported. VWAP, ATR period and min_stop_atr value not specified. 'Bar closes bullish' not defined precisely. No profit target beyond exits.md reference. Whether cross-back exit applies to slow EMA crossover direction only implied. No market-context filters (volatility, time-of-day) beyond trend/VWAP.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "ma_cross_trend: 5/13 EMA cross with daily trend and VWAP",
+   "timeframe": "5-minute bars; daily closes for trend",
+   "context": "Daily trend up: last prior close above average of last 5 prior closes (down: below). Trade only in daily trend and session (VWAP) direction.",
+   "entry": "Long when 5 EMA crosses above 13 EMA on today's 5-min closes, bar closes bullish and above VWAP, daily trend up. Mirror for short.",
+   "stop": "Beyond the extreme of the last 6 bars by 0.1 ATR; never closer than min_stop_atr ATRs",
+   "exit": "Exit if fast EMA crosses back (exit_on_cross_back); breakeven/trailing per exits.md; flat by 15:55 ET",
+   "avoid": "Crosses against daily trend or on wrong side of VWAP; more than 2 trades per ETF per day",
+   "quote": "Intraday: `fast` (5) EMA crosses above `slow` (13) EMA on today's 5-minute closes, the bar closes bullish and above VWAP, and the daily trend is up: long (mirror short).",
+   "id": "strategies-ma-cross-trend-readme-01",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Daily trend definition",
+   "timeframe": "daily",
+   "context": "trend_days = 5",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Daily trend: the last prior close above (below) the average of the last `trend_days` (5) prior closes is up (down).",
+   "id": "strategies-ma-cross-trend-readme-02",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop placement",
+   "timeframe": "5-minute",
+   "context": "swing_bars=6, stop_buffer_atr=0.1",
+   "entry": "",
+   "stop": "Beyond last 6 bars' extreme by 0.1 ATR",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial stop: beyond the extreme of the last `swing_bars` (6) bars by `stop_buffer_atr` (0.1 ATR).",
+   "id": "strategies-ma-cross-trend-readme-03",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Max 2 trades per ETF per day",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Third and later signals per ETF per day",
+   "quote": "At most 2 per ETF per day.",
+   "id": "strategies-ma-cross-trend-readme-04",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Common sizing and session rules",
+   "timeframe": "intraday",
+   "context": "All course strategies",
+   "entry": "",
+   "stop": "Stop-out loses ~$100 after spread and fees; UNG half size; stop never closer than min_stop_atr ATRs",
+   "exit": "Flat by 15:55 ET; breakeven and trailing stop per exits.md",
+   "avoid": "Leverage, hedging, averaging down",
+   "quote": "intraday only, flat by 15:55 ET; long or short; the engine sizes each trade so a stop-out loses about $100 after spread and fees (UNG at half size)",
+   "id": "strategies-ma-cross-trend-readme-05",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Status: off until tested and shadow paper-traded",
+   "timeframe": "",
+   "context": "New strategy, not enabled",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Running live before passing past-data test and shadow paper trading",
+   "quote": "**Status:** new, off everywhere. Must pass the full past-data test (knowledge-base/test-results/strategies-*.md) and then paper trade in the shadow lane before Nil can sign it on.",
+   "id": "strategies-ma-cross-trend-readme-06",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No lookahead in levels",
+   "timeframe": "",
+   "context": "Levels from today's bars and prior regular sessions only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Levels use only today's bars and the prior regular sessions, so the past-data test and live trading see the same inputs.",
+   "id": "strategies-ma-cross-trend-readme-07",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tunable parameters",
+   "timeframe": "",
+   "context": "trend_days, fast/slow worth tuning",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Worth tuning:** trend_days, fast/slow.",
+   "id": "strategies-ma-cross-trend-readme-08",
+   "source": "knowledge-base/strategies/ma_cross_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

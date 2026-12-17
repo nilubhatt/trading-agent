@@ -1,0 +1,320 @@
+{
+ "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+ "hash": "014a607f640bc081",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:02:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The setup itself (climax-range definition, pair multiplier, 'near' fraction, bar window, average length, entry/stop/target placement) is in spec.md, not this file; only neighbour names hint at base values (pair ~2x, near ~0.25, window 2-24, avg 20). All stress tests except the 'skip_entry_past_stop' cases include the fill artifact, so their positive results inherit the fake edge; the source does not re-run costs/late entry/neighbours without the artifact. No direction (long/short) breakdown, no out-of-sample years beyond 2024, no daily-loss or position-sizing results.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Climax-range fade (Q60f_5) base-case backtest",
+   "timeframe": "intraday bars (75 per full day implies 5-min), 2016-2024",
+   "context": "Design years 2016-2024; rule rebuilt from spec.md; net bps after costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY | 351 | 6.76 | 2373.7 | 6.15 | 1.00 | 2017 (24.1) |",
+   "id": "research-reviews-stress-stress-summary-01",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fill artifact: entry already past protective stop",
+   "timeframe": "intraday",
+   "context": "Rule as written skips only entry = stop; trades with long entry below stop or short entry above stop 'exit' at the stop in the entry bar at an impossible price",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Backtests that book a stop exit better than the entry price",
+   "quote": "trades whose entry is already past the protective stop (long entry below the stop, short above). The rule as written skips only entry = stop",
+   "id": "research-reviews-stress-stress-summary-02",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Artifact trades exceed the whole base profit",
+   "timeframe": "intraday",
+   "context": "Artifact trades' total bps is 1.10-1.41x the base total; on a random walk the artifact alone produced a large fake edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On a pure random walk this alone produced a large fake edge in my tests.",
+   "id": "research-reviews-stress-stress-summary-03",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Edge turns negative once artifact trades are skipped",
+   "timeframe": "intraday",
+   "context": "Skipping entries past stop: SPY -1.55, QQQ -1.60, IWM -3.43, GLD -3.77, UNG -5.84 bps/trade; with combined harsher costs all worse (-3.95 to -13.12)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY: 165 trades enter already past their stop and book 2661.6 bps that a real order could not get; without them -1.55 bps/trade (t=-1.54).",
+   "id": "research-reviews-stress-stress-summary-04",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most base trades exit at the stop",
+   "timeframe": "intraday",
+   "context": "Stops dominate exits for all five ETFs (e.g. SPY 293 stops vs 57 targets)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY {'stop': 293, 'target': 57, 'close': 1}",
+   "id": "research-reviews-stress-stress-summary-05",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD fails at triple costs",
+   "timeframe": "intraday",
+   "context": "GLD costs_x3: -0.48 bps/trade, 44% of years positive; other four stay positive at x3",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| costs_x3 | 744 | -0.48 | -360.5 | -0.75 | 0.44 | 2018 (-383.7) |",
+   "id": "research-reviews-stress-stress-summary-06",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "GLD near zero with 5 bps stop slippage",
+   "timeframe": "intraday",
+   "context": "stop_slip_5bps: GLD 0.61 bps/trade t=0.95; SPY drops to 2.59",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| stop_slip_5bps | 744 | 0.61 | 452.8 | 0.95 | 0.44 | 2017 (-241.6) |",
+   "id": "research-reviews-stress-stress-summary-07",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined harsher-cost case (still includes artifact)",
+   "timeframe": "intraday",
+   "context": "Costs x2 + $0.01 slippage + 2 bps stop slip: SPY 4.07, QQQ 5.95, IWM 7.08, UNG 12.22, GLD -0.82 bps/trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Not positive: GLD (-0.82 bps/trade, t=-1.28, late entry 3.97).",
+   "id": "research-reviews-stress-stress-summary-08",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Entry one bar late stays positive (base, with artifact)",
+   "timeframe": "intraday",
+   "context": "Late entry bps/trade: SPY 6.30, QQQ 9.18, IWM 12.07, GLD 3.97, UNG 19.71",
+   "entry": "Stop order live only on second bar after signal bar, which must start before 15:55",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Late entry: the same signal; the stop order is live only on the second bar after the signal bar, which must exist today and start before 15:55; management starts at that bar.",
+   "id": "research-reviews-stress-stress-summary-09",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Neighbouring settings all positive (base, with artifact)",
+   "timeframe": "intraday",
+   "context": "8/8 neighbours (pair 1.75x/2.25x, near 0.15/0.35, window 2-18/2-30, avg 14/30) positive for each ETF",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "8/8 neighbours positive, median 6.56, worst window_2-18 6.25. Robust to these nudges.",
+   "id": "research-reviews-stress-stress-summary-10",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sector ETFs fail on base rule",
+   "timeframe": "intraday",
+   "context": "XLK 2.50 bps/trade t=1.77; XLF -2.65; XLE -0.82; XLK max DD 2444 bps with 22-trade losing streak",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| XLF (half-spread $0.005) | 479 | -2.65 | -1266.8 | -2.01 | 0.22 | 2016 (-563.7) |",
+   "id": "research-reviews-stress-stress-summary-11",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit concentration in best trades",
+   "timeframe": "intraday",
+   "context": "Best 5% of trades carry 48-63% of total; pooled five ETFs 0.56 share",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| BASE5_COMBINED | 28920.1 | 0.56 (143) | 12635.7 | 4.68 | 0.11 | 25684.7 | 9.12 |",
+   "id": "research-reviews-stress-stress-summary-12",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "UNG drawdown above shuffled 95th percentile",
+   "timeframe": "intraday",
+   "context": "Real-order max DD 301.0 bps vs shuffled 95th pct 285.9",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| UNG | 301.0 | 194.1 | 285.9 | 6 | 6 | 8 | 11531.3 |",
+   "id": "research-reviews-stress-stress-summary-13",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal search window ends 14:55",
+   "timeframe": "intraday",
+   "context": "Spec reading used in test",
+   "entry": "No signals from bars starting after 14:55 or the day's last bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pair walk and signal search stop at the first bar that is not today's, starts after 14:55, or is the day's last bar.",
+   "id": "research-reviews-stress-stress-summary-14",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Short days not traded",
+   "timeframe": "intraday",
+   "context": "Days with fewer than 75 bars feed the average range but are not traded",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Days with fewer than 75 regular-hours bars",
+   "quote": "including days with fewer than 75 bars; such days feed the average range and the 'previous bar' but are never traded.",
+   "id": "research-reviews-stress-stress-summary-15",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "End-of-day exit at 15:55 bar",
+   "timeframe": "intraday",
+   "context": "Time exit at 15:55 bar close; fallback if missing",
+   "entry": "",
+   "stop": "",
+   "exit": "Close of 15:55 bar, else close of last bar held",
+   "avoid": "",
+   "quote": "If the 15:55 bar is missing the trade exits at the close of the last bar held (reason close_fallback).",
+   "id": "research-reviews-stress-stress-summary-16",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Verdict flags are automatic",
+   "timeframe": "",
+   "context": "Verdict text generated by fixed thresholds; read tables",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Read these flags as prompts to look at the tables, not as a final judgement; the text above is produced by fixed rules from the numbers.",
+   "id": "research-reviews-stress-stress-summary-17",
+   "source": "knowledge-base/research/reviews/stress/stress-summary.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

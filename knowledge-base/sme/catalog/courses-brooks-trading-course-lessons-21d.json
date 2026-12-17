@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+ "hash": "b3b3975ebfb88599",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:01:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary of a video; examples are Emini and EURUSD, not the listed ETFs. All candidate rules (TBTL hold, half at 2x + trail, confluent exit, second-reversal gate, HTF TBTL) are explicitly untested. Exact entry trigger for reversals, 'major higher low' definition and confluence tolerance are not specified beyond candidate-rule proposals (e.g. 0.5 × R20). Higher-TF TBTL needs 15/60-min resample not yet run.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "~40% of major reversals swing; 60% mostly scratches",
+   "timeframe": "5-min",
+   "context": "Major trend reversals (MTRs)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 40% of major reversals give a swing; the other 60% become a range or trend resumption. Those 60% are mostly small wins and small losses that cancel, not full losses.",
+   "id": "courses-brooks-trading-course-lessons-21d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "10-trade arithmetic at 2x reward",
+   "timeframe": "5-min",
+   "context": "40% win rate, reward 2x risk; Brooks calls this the worst case",
+   "entry": "",
+   "stop": "",
+   "exit": "Target 2x risk",
+   "avoid": "",
+   "quote": "With a 2x reward, ten trades net about +4 Emini points on 2-point risk, or +40 pips on 20-pip risk, and Brooks calls that the worst case",
+   "id": "courses-brooks-trading-course-lessons-21d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "A few big winners carry the basket",
+   "timeframe": "5-min",
+   "context": "Ten reasonable MTRs usually include 1-2 exceptional winners, e.g. DT lower-high MTR in a tight range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Ten reasonable MTRs usually include one or two exceptional winners",
+   "id": "courses-brooks-trading-course-lessons-21d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "TBTL minimum objective",
+   "timeframe": "5-min",
+   "context": "Any reversal, breakout or climax",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold at least 10 bars and two legs (leg, pullback, leg) in the new direction; LL reversal targets two legs, HL/LH reversal targets one more leg",
+   "avoid": "",
+   "quote": "Every reversal, breakout or climax should be held for at least ten bars and two legs (leg, pullback, leg) in the new direction.",
+   "id": "courses-brooks-trading-course-lessons-21d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measure TBTL on highest time frame showing the pattern",
+   "timeframe": "1-min/5-min/15-min/60-min",
+   "context": "If too many bars (e.g. 50-100 bars per push) use higher TF; a 1-min pattern also visible on 5-min is measured in 5-min bars",
+   "entry": "",
+   "stop": "",
+   "exit": "TBTL counted in bars of the highest TF that has the pattern",
+   "avoid": "",
+   "quote": "A 15-minute wedge with 50-100 bars per push is also a 60-minute wedge, and the 60-minute second leg came 30-40 pips higher.",
+   "id": "courses-brooks-trading-course-lessons-21d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Break, test, reverse again",
+   "timeframe": "5-min",
+   "context": "Every trend reversal starts with trend-line break, ideally reaching 20-bar EMA; trend resumes to test the extreme, then reverses a second time",
+   "entry": "On the second reversal after the test of the extreme",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every trend reversal starts with a trend-line break, ideally reaching the 20-bar EMA. Then the trend resumes, tests the extreme and reverses a second time",
+   "id": "courses-brooks-trading-course-lessons-21d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most reversals are double tops/bottoms, rarely perfect",
+   "timeframe": "5-min",
+   "context": "LH MTR = DT, HL MTR = DB; lower-low DBs, LH or HH DTs and unequal highs still count",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "DT/DBs are rarely perfect: lower-low DBs, lower-high or higher-high DTs and differing pairs of highs still count, and the algorithms read them that way",
+   "id": "courses-brooks-trading-course-lessons-21d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Reversal swing management",
+   "timeframe": "5-min",
+   "context": "Reversal entry taken as a swing",
+   "entry": "Reversal signal bar (details not given)",
+   "stop": "Initial stop beyond the signal bar; then trail below latest major higher low",
+   "exit": "Half off at 2x initial risk (initial, not actual risk, for big patterns); after TBTL and 2x, exit rest at confluent resistance (prior LHs, nested wedge, DT, breakout-bar measured move, leg1=leg2)",
+   "avoid": "",
+   "quote": "Initial stop beyond the signal bar; take half off at 2x initial risk and swing the rest; trail below the latest major higher low. For big patterns base the target on initial risk, not the smaller actual risk.",
+   "id": "courses-brooks-trading-course-lessons-21d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Reversal patterns contain trading ranges",
+   "timeframe": "5-min",
+   "context": "MTRs, final flags, wedges, DT/DBs, triangles, H&S, rounding tops/bottoms, climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MTRs, final flags, wedges, DT/DBs, triangles, head and shoulders, rounding tops and bottoms and climaxes all contain a trading range",
+   "id": "courses-brooks-trading-course-lessons-21d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict: target on initial vs actual risk",
+   "timeframe": "5-min",
+   "context": "21D's 2x initial risk for big patterns conflicts with X80 (target on actual risk); untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks here limits actual-risk targets to small patterns; test X80 against 2 × initial risk split by pattern size.",
+   "id": "courses-brooks-trading-course-lessons-21d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/21D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

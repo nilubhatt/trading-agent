@@ -1,0 +1,129 @@
+{
+ "source": "knowledge-base/strategies/manual/README.md",
+ "hash": "de417eb5f4afbcc2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:07:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Describes manual-order mechanics only; no trading setup, edge, or test results. ATR period/timeframe for stop not specified; 'late in the day' cutoff and position/trade cap values not given.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Manual desk order entry",
+   "timeframe": "1-minute runner",
+   "context": "Nil places a desk order for one of the 8 ETFs, paper only",
+   "entry": "Market 'now' order (dropped if runner sees it >3 minutes later), or when price trades at/above or at/below Nil's level",
+   "stop": "",
+   "exit": "",
+   "avoid": "Now-orders seen more than 3 minutes late are dropped",
+   "quote": "a desk order for one of our 8 ETFs: now (dropped if the runner sees it more than\n  3 minutes later), or when the price trades at or above / at or below Nil's level.",
+   "id": "strategies-manual-readme-01",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Manual order initial stop",
+   "timeframe": "intraday",
+   "context": "Manual desk orders",
+   "entry": "",
+   "stop": "Order's own stop, else stop_atr_mult ATRs from price (default 1.5)",
+   "exit": "",
+   "avoid": "",
+   "quote": "the order's stop, or `stop_atr_mult` ATRs from the price (default 1.5).",
+   "id": "strategies-manual-readme-02",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Manual order sizing",
+   "timeframe": "intraday",
+   "context": "Size set by engine from ETF risk budget",
+   "entry": "Nil's max shares can only reduce size, never increase",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nil's \"max shares\" can only\n  make a trade smaller, never bigger.",
+   "id": "strategies-manual-readme-03",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Manual trade exits and hold",
+   "timeframe": "intraday",
+   "context": "Manual trades and held agent trades",
+   "entry": "",
+   "stop": "Engine breakeven and trailing stop still apply",
+   "exit": "Engine breakeven/trailing stop, end-of-day flatten, Nil's take-profit or 'exit when' level, or 'close now'. Hold keeps agent trade open past setup-gone or profit target, but stops, guardrails and EOD close still apply",
+   "avoid": "",
+   "quote": "A **hold** keeps an agent trade open when its\n  strategy says the setup is gone or its profit target is hit; stops, guardrails and the end-of-day\n  close still apply.",
+   "id": "strategies-manual-readme-04",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Filters skipped, hard limits kept",
+   "timeframe": "intraday",
+   "context": "Manual orders skip sit-out (movement) and trend filters",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "All hard limits still apply: risk gate, $ risk per trade, 1% daily stop, 10% drawdown halt, position/trade caps, no new entries late in day, pause switch",
+   "quote": "Every hard limit still applies: the risk gate, $ risk per trade, the\n  1% daily stop, the 10% drawdown halt, position and trade caps, no new entries late in the day, and\n  the pause switch.",
+   "id": "strategies-manual-readme-05",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Only Nil enables manual strategy",
+   "timeframe": "",
+   "context": "Enabled per group by Nil; nightly review cannot enable or tune it; closes/exits/holds work without it",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The nightly review cannot turn it on or tune it into trading. Closes, exit levels and holds work\n  without it, because exits are always allowed.",
+   "id": "strategies-manual-readme-06",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Do not learn agent rules from desk trades",
+   "timeframe": "",
+   "context": "Manual trades logged as overrides in data/overrides/ for Discipline check and evening report",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Learning agent rules from desk trades without Nil agreeing",
+   "quote": "Judge desk trades on their own live results; do not\n  learn agent rules from them without Nil agreeing.",
+   "id": "strategies-manual-readme-07",
+   "source": "knowledge-base/strategies/manual/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

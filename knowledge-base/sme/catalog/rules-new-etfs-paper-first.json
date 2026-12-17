@@ -1,0 +1,90 @@
+{
+ "source": "knowledge-base/rules/new-etfs-paper-first.md",
+ "hash": "1aaadc7fec6a9030",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:04:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No criteria are given for when a strategy counts as 'right' (no metric, sample size or margin over buy-and-hold). It is not said which ETFs might be added. The source contains no trade setups.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "New ETFs are paper-traded until their strategy is right",
+   "timeframe": "",
+   "context": "Applies whenever a new ETF is added beyond the current eight",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Moving a newly added ETF to real money before Nil decides its strategy is right",
+   "quote": "whenever we add a new one, we'll always paper trade till we get our strategy right before adding\n> it to actual trade later.",
+   "id": "rules-new-etfs-paper-first-01",
+   "source": "knowledge-base/rules/new-etfs-paper-first.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Everything is paper today; code blocks non-paper URLs",
+   "timeframe": "",
+   "context": "Alpaca paper account, $100k",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Today everything is paper (Alpaca paper account, $100k). The code refuses any non-paper Alpaca URL.",
+   "id": "rules-new-etfs-paper-first-02",
+   "source": "knowledge-base/rules/new-etfs-paper-first.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "New ETF strategy judged against its own buy-and-hold",
+   "timeframe": "",
+   "context": "When an ETF is added to src/trading_agent/universe.py it starts paper-only with its own strategy",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "it starts on paper only, with its own\n  strategy judged against buy-and-hold of that ETF, like the first eight.",
+   "id": "rules-new-etfs-paper-first-03",
+   "source": "knowledge-base/rules/new-etfs-paper-first.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Only Nil can move an ETF to real money",
+   "timeframe": "",
+   "context": "Holds even after real-money trading exists for other ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Nightly review or any agent promoting an ETF to real money",
+   "quote": "Neither the nightly review nor any agent may move an ETF to real money;\n  that decision is Nil's alone.",
+   "id": "rules-new-etfs-paper-first-04",
+   "source": "knowledge-base/rules/new-etfs-paper-first.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Each ETF gets its own strategy based on its drivers",
+   "timeframe": "",
+   "context": "Drivers tracked in instruments/ and premarket/",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "we have to build different\n  strategies for different ETFs",
+   "id": "rules-new-etfs-paper-first-05",
+   "source": "knowledge-base/rules/new-etfs-paper-first.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

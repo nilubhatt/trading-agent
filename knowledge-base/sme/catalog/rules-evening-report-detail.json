@@ -1,0 +1,209 @@
+{
+ "source": "knowledge-base/rules/evening-report-detail.md",
+ "hash": "40c4134bdf45dd2f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:03:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a reporting rule, not a trading strategy: it gives no entry/stop/exit criteria, no sit-out threshold value, no ATR/stop multiples, no risk budget figure, and no test results. Breakeven/gain-locked/trailing stop rules are only named, not defined.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Evening report must show data behind each decision",
+   "timeframe": "daily (evening report)",
+   "context": "Standing rule set by Nil Dec 14 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Make sure the report is detailed as to what data points drove what decisions.",
+   "id": "rules-evening-report-detail-01",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report review outcome for winners and losers",
+   "timeframe": "daily",
+   "context": "Every trade, positive and negative, gets a review verdict",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "And what was the outcome of the review for both positive and negative trades.",
+   "id": "rules-evening-report-detail-02",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entry details per trade",
+   "timeframe": "5-minute bars / intraday",
+   "context": "Report strategy, exact signal trigger values and levels, setup quality, fired bar OHLCV, ATR, VWAP, movement vs sit-out threshold, morning bias inputs, multi-day trend, regime, account vs daily stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the strategy and the exact signal (trigger values and levels), the setup\n   quality, the bar it fired on (open, high, low, close, volume), ATR and VWAP",
+   "id": "rules-evening-report-detail-03",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size and risk details per trade",
+   "timeframe": "intraday",
+   "context": "Report shares, stop distance in ATR, dollars at risk vs budget, position size, spread cost, fill vs expected price",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "shares, stop and its distance in ATR, dollars at risk against the\n   budget, position size, the spread cost, and the fill against the expected price.",
+   "id": "rules-evening-report-detail-04",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Log every stop move with the rule behind it",
+   "timeframe": "intraday",
+   "context": "While open: each stop move with rule (breakeven, gain locked, trailing), price and best price at that moment",
+   "entry": "",
+   "stop": "Stop moves via breakeven, gain-locked or trailing rules must be recorded",
+   "exit": "",
+   "avoid": "",
+   "quote": "every stop move, with the rule that moved it (breakeven, gain locked,\n   trailing) and the price and best price at that moment.",
+   "id": "rules-evening-report-detail-05",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit details and result in R",
+   "timeframe": "intraday",
+   "context": "Report exit reason, exit price, best price, best open gain, start/end stop; R = net result / risk taken",
+   "entry": "",
+   "stop": "",
+   "exit": "Record exit reason and price; compute R as net result divided by risk taken",
+   "avoid": "",
+   "quote": "the result in R (net result divided by the risk taken).",
+   "id": "rules-evening-report-detail-06",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Judge the decision, not only the result",
+   "timeframe": "any",
+   "context": "Trade review verdict covers what drove it, what worked, what went wrong, lesson",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A good decision can lose and a bad one can win, so the review\n   judges the decision, not only the result.",
+   "id": "rules-evening-report-detail-07",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report every ETF vs sit-out threshold; sitting out is valid",
+   "timeframe": "daily",
+   "context": "Traded or not, each ETF's movement vs sit-out threshold is shown",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Every ETF's movement against the sit-out threshold**, traded or not. Sitting out is a valid\n   result.",
+   "id": "rules-evening-report-detail-08",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report signals not taken",
+   "timeframe": "intraday",
+   "context": "Each signal blocked by filter, sizing check or risk gate, with reason and data at the time",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "each one blocked by a filter, the sizing check or the risk gate, with the\n   reason and the data at the time.",
+   "id": "rules-evening-report-detail-09",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Overnight shadow and nightly review contents",
+   "timeframe": "overnight / daily",
+   "context": "List high-conviction ETFs and the news/driver; each proposed change with hypothesis, result, lessons kept",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "which ETFs were high conviction and why (the news or driver behind it).",
+   "id": "rules-evening-report-detail-10",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report uses only data recorded at the time",
+   "timeframe": "daily",
+   "context": "Sources: data/trades, data/decisions, data/movement, data/premarket, review/outcomes; trade reviews in knowledge-base/trade-reviews",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The report only uses what was recorded at the time",
+   "id": "rules-evening-report-detail-11",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Dropping report contents requires Nil's approval",
+   "timeframe": "any",
+   "context": "Any change removing these items from the report",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A change that drops any of these from the report needs Nil's say-so.",
+   "id": "rules-evening-report-detail-12",
+   "source": "knowledge-base/rules/evening-report-detail.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

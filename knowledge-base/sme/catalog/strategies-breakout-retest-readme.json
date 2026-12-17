@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/strategies/breakout_retest/README.md",
+ "hash": "0c48a1f945b4b1ce",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:05:13+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported. Bar timeframe not stated (presumably 5-min). Opening-range length and ATR period not defined here (refers to false_break_fade). min_stop_atr value and exit/trailing details live in exits.md, not given. Whether VWAP filter is on by default not stated. retest_atr and max_wait_bars flagged for tuning without ranges.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Breakout retest (BOPB) long/short",
+   "timeframe": "intraday, bar-based (bar size not stated)",
+   "context": "Levels: prior day high/low and opening-range high/low. Breakout = close beyond level by 0.2 ATR from inside.",
+   "entry": "Within 12 bars after breakout, a bar comes back within 0.3 ATR of the level and closes in breakout direction without closing back through; with VWAP filter, longs only above VWAP, shorts below.",
+   "stop": "Beyond the lower of retest bar and level by 0.3 ATR (mirror for shorts); never closer than min_stop_atr ATRs.",
+   "exit": "Breakeven and trailing stop per trade-management/exits.md; flat by 15:55 ET.",
+   "avoid": "Invalid if a close 0.25 ATR back through the level. Max 1 per ETF per day.",
+   "quote": "Within `max_wait_bars` (12) a bar comes back within `retest_atr` (0.3 ATR) of the level and closes in the breakout direction without closing back through; with `use_vwap_filter`, longs only above VWAP and shorts below.",
+   "id": "strategies-breakout-retest-readme-01",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakout definition",
+   "timeframe": "intraday",
+   "context": "Prior day high/low and opening-range high/low",
+   "entry": "Close beyond the level by 0.2 ATR, starting from inside",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakout: a close beyond the level by `break_atr` (0.2 ATR) from inside.",
+   "id": "strategies-breakout-retest-readme-02",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Initial stop placement",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "Long: 0.3 ATR below the lower of retest bar and level; shorts mirrored",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial stop: beyond the lower of the retest bar and the level by `stop_buffer_atr` (0.3 ATR) (mirror for shorts).",
+   "id": "strategies-breakout-retest-readme-03",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Invalidation",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Setup invalid on a close 0.25 ATR back through the level",
+   "quote": "Invalid: a close `fail_atr` (0.25 ATR) back through the level.",
+   "id": "strategies-breakout-retest-readme-04",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One trade per ETF per day",
+   "timeframe": "daily",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "More than 1 breakout_retest trade per ETF per day",
+   "quote": "At most 1 per ETF per day.",
+   "id": "strategies-breakout-retest-readme-05",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Common sizing and session rules",
+   "timeframe": "intraday",
+   "context": "All course strategies",
+   "entry": "Size so a stop-out loses ~$100 after spread and fees; UNG half size",
+   "stop": "Never closer than min_stop_atr ATRs; 1% day stop and 10% drawdown halt apply",
+   "exit": "Flat by 15:55 ET; breakeven and trailing stop per exits.md",
+   "avoid": "No leverage, hedging, averaging down",
+   "quote": "intraday only, flat by 15:55 ET; long or short; the engine sizes each trade so a stop-out loses about $100 after spread and fees (UNG at half size)",
+   "id": "strategies-breakout-retest-readme-06",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Level inputs only from today and prior sessions",
+   "timeframe": "intraday/daily",
+   "context": "Keeps backtest and live inputs identical",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Levels use only today's bars and the prior regular sessions, so the past-data test and live trading see the same inputs.",
+   "id": "strategies-breakout-retest-readme-07",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Status: untested, disabled",
+   "timeframe": "",
+   "context": "Must pass full past-data test, then shadow-lane paper trading before Nil can sign on",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not enable before tests pass",
+   "quote": "**Status:** new, off everywhere. Must pass the full past-data test (knowledge-base/test-results/strategies-*.md) and then paper trade in the shadow lane before Nil can sign it on.",
+   "id": "strategies-breakout-retest-readme-08",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Real breakouts retest and hold",
+   "timeframe": "intraday",
+   "context": "Blueprint lessons 20 and 24",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a real breakout comes back to test the broken level, holds it, and continues (break-out pull-back, BOPB).",
+   "id": "strategies-breakout-retest-readme-09",
+   "source": "knowledge-base/strategies/breakout_retest/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

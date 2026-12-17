@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/rules/training-dataset.md",
+ "hash": "6ab71fb68e7cd804",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:04:48+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source describes knowledge-base infrastructure only; it contains no trading setups, entries, stops, exits, market context or test results for any ETF.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Machine-readable knowledge dataset purpose",
+   "timeframe": "n/a",
+   "context": "Dataset built so a local model can later be trained on it, removing dependence on other models",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "later we are going to use a local model to train on this so that we can be live the\nwhole time without depending on any other model.",
+   "id": "rules-training-dataset-01",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Dataset format and location",
+   "timeframe": "n/a",
+   "context": "Stored under knowledge-base/dataset/ as JSON Lines, one record per line, versioned by git",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Plain JSON Lines, one record per line, versioned by git.",
+   "id": "rules-training-dataset-02",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Record citation limit",
+   "timeframe": "n/a",
+   "context": "Every record carries an exact quote citation of at most 300 characters, checked in code; id is a stable hash of source + quote to avoid duplicates",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "`citation` (exact quote, 300 characters at most, checked in code)",
+   "id": "rules-training-dataset-03",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Record status and confidence fields",
+   "timeframe": "n/a",
+   "context": "Confidence = how many independent sources agree and whether a test backs it; status is untested/passed/failed/live with test_ids; supersedes marks replacements",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "`status` (untested / passed / failed / live) with `test_ids`, and `supersedes` when a\nnewer record replaces an older one.",
+   "id": "rules-training-dataset-04",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Paid course text handling",
+   "timeframe": "n/a",
+   "context": "Paid course material kept only as short quotes in the private repo; full lessons never copied into dataset",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Copying full paid lessons into the dataset",
+   "quote": "Paid course text stays only as short quotes inside this private repo; the full lessons are never\ncopied into the dataset.",
+   "id": "rules-training-dataset-05",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Dataset rebuilt by plain code only",
+   "timeframe": "n/a",
+   "context": "Rebuilt after each evening expert run; no model writes a record; manual rebuild via python -m trading_agent sme dataset; dataset_version increments on each change",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Rebuilt by plain code after each evening expert run (no model writes a record).",
+   "id": "rules-training-dataset-06",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trades record contents",
+   "timeframe": "n/a",
+   "context": "trades.jsonl stores each paper trade: inputs at decision time, action, outcome, review verdict, Alpaca match",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "paper trade: inputs at decision time, action, outcome, review verdict, Alpaca match",
+   "id": "rules-training-dataset-07",
+   "source": "knowledge-base/rules/training-dataset.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

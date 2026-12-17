@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/rules/strategies-in-context.md",
+ "hash": "d60e322a90056adb",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:04:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No concrete setups, entries, stops or exits. Regime definitions, volatility thresholds, news build-up counts, and what counts as a 'big' overnight gap are referenced but not defined here. Locked years are not specified. Pass thresholds for the checks (deflated Sharpe, PBO, etc.) are not given. The climax-range review lesson is not described.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No strategy works all the time; match strategy to context",
+   "timeframe": "any",
+   "context": "Strategies are a mix that work on different instruments at different times; match to time, instrument, news",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Searching for a holy grail that works all the time; testing in a vacuum",
+   "quote": "there won't be any one strategy that works all the time.. it will always be a mix of\nstrategy that work on different instruments at different times",
+   "id": "rules-strategies-in-context-01",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Context card written before testing",
+   "timeframe": "any",
+   "context": "Before any result is seen, write in README and trial log: instruments; regime (multi-day trend up/down, range; daily volatility high/normal/low from past sessions); news/event conditions (FOMC, CPI, jobs, EIA days, news build-up counts, earnings season, big overnight gaps); allowed time of day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every rule gets a context card before it is tested.",
+   "id": "rules-strategies-in-context-02",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Context must be knowable before the trade",
+   "timeframe": "intraday",
+   "context": "Use only prior sessions, morning bias, event calendar, news counted up to entry moment",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Anything computed from the same day's later bars or from results",
+   "quote": "Nothing\n   computed from the same day's later bars or from results.",
+   "id": "rules-strategies-in-context-03",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Judge a rule only on in-context trades",
+   "timeframe": "any",
+   "context": "Walk-forward years, beat random entries, deflated Sharpe, PBO, no edge on random walk, one locked-years run all run on trades the context switches on; out-of-context results reported, not required; being off most days is fine",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "What it does outside its context is reported, not required.\n   Being switched off most days is fine (Nil's sit-out rule).",
+   "id": "rules-strategies-in-context-04",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No hunting for lucky pockets",
+   "timeframe": "any",
+   "context": "Contexts come from a fixed menu set before the test; each context tried counts as a separate trial in multiple-testing correction",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Contexts spotted from results: treat as new idea, test only on data not used to find it",
+   "quote": "Every context tried counts as a separate trial in the multiple-testing correction.",
+   "id": "rules-strategies-in-context-05",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum evidence per context",
+   "timeframe": "any",
+   "context": "Context needs at least ~100 trades over at least 5 of the 9 design years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging contexts with fewer trades/years (too thin)",
+   "quote": "A context must give at least about 100 trades over at least 5 of the 9\n   design years, or it is too thin to judge.",
+   "id": "rules-strategies-in-context-06",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test the regime-selector mix as one portfolio",
+   "timeframe": "any",
+   "context": "Combination of in-context strategies tested as one portfolio on same days; that combination goes to locked years then paper",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The regime selector's combination of in-context strategies is tested as\n   one portfolio on the same days",
+   "id": "rules-strategies-in-context-07",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Design period and locked years",
+   "timeframe": "any",
+   "context": "Design on 2016-2024; locked years run once per idea; independent reviewers before locked years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design on 2016-2024; the locked years are run once per idea.",
+   "id": "rules-strategies-in-context-08",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Paper first, 50 trades",
+   "timeframe": "any",
+   "context": "Paper trade 50 trades compared with expected ranges; real money only on Nil's word",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Paper first, 50 trades compared with the expected ranges, real money only on Nil's word.",
+   "id": "rules-strategies-in-context-09",
+   "source": "knowledge-base/rules/strategies-in-context.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

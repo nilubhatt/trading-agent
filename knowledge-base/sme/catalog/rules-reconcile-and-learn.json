@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/rules/reconcile-and-learn.md",
+ "hash": "9716da64c91e320b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:04:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Process/governance document only; no trading setups, entries, stops or exits. It does not define what counts as a mismatch (tolerances), how unmanaged carried-over positions should be handled or closed, or what 'past incidents' sources the learner reads.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Reconciler checks every action against Alpaca",
+   "timeframe": "end of day",
+   "context": "Plain code, no AI, run at end of day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Checks every order the system sent,\n   changed, cancelled or closed (the action ledger, data/actions/<day>.json) and every recorded\n   trade against Alpaca's own orders, fills, positions and equity.",
+   "id": "rules-reconcile-and-learn-01",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Reconciliation report: facts only, status clean or mismatch",
+   "timeframe": "end of day",
+   "context": "Report items numbered R1, R2, ...",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Writes facts only, numbered\n   R1, R2, ...: review/reconcile/<day>.json and knowledge-base/reconciliation/<day>.md.\n   Status is \"clean\" or \"mismatch\".",
+   "id": "rules-reconcile-and-learn-02",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Learner reads only report and cites report ids",
+   "timeframe": "nightly",
+   "context": "AI role 'learner' writes execution lessons and code fixes; validator drops uncited/invalid ids",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Never proposes strategy changes",
+   "quote": "Writes execution lessons and code fixes needed, each citing\n   report ids. The validator drops anything citing an id that isn't in the report. It never\n   proposes strategy changes.",
+   "id": "rules-reconcile-and-learn-03",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold all strategy changes on reconciliation mismatch",
+   "timeframe": "nightly",
+   "context": "Strategy review sees only one-line reconciliation status",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any strategy change on a night when records don't match Alpaca",
+   "quote": "If the records don't match\n   Alpaca's, every strategy change is held that night.",
+   "id": "rules-reconcile-and-learn-04",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Separation of reviewer files",
+   "timeframe": "nightly",
+   "context": "Reconciliation/learning and strategy review kept separate to avoid cross pollination or hallucinations",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Neither side writes the other's files. The discipline agent and the risk gate are unchanged.",
+   "id": "rules-reconcile-and-learn-05",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Carried-over positions are unmanaged, not strategy results",
+   "timeframe": "multi-session",
+   "context": "Positions left open from an earlier session",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counting them as strategy results",
+   "quote": "Positions left open from an earlier session are unmanaged trades: reported by the reconciler,\n   never counted as strategy results.",
+   "id": "rules-reconcile-and-learn-06",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Execution failures say nothing about strategy",
+   "timeframe": "any",
+   "context": "Strategy evaluation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using execution failures as evidence for or against a strategy",
+   "quote": "An execution failure is never evidence for or against a strategy.",
+   "id": "rules-reconcile-and-learn-07",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Log result of every outside action",
+   "timeframe": "any",
+   "context": "All external actions (e.g. broker calls)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every outside action records its result, success or error.",
+   "id": "rules-reconcile-and-learn-08",
+   "source": "knowledge-base/rules/reconcile-and-learn.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}
