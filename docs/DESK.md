@@ -49,9 +49,9 @@ evening report. The desk cannot change signed settings, the rulebook, or reset a
 
    ```
    aws ssm put-parameter --region us-east-2 --type String \
-     --name /trading-desk/google-client-id --value "PASTE-CLIENT-ID"
+     --name /trading-app/google-client-id --value "PASTE-CLIENT-ID"
    aws ssm put-parameter --region us-east-2 --type SecureString \
-     --name /trading-desk/allowed-emails --value "you@gmail.com"
+     --name /trading-app/allowed-emails --value "you@gmail.com"
    ```
 
    The desk picks these up within a minute; no redeploy. More than one account: separate with commas.

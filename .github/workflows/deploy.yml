@@ -96,7 +96,8 @@ jobs:
             --capabilities CAPABILITY_IAM CAPABILITY_NAMED_IAM \
             --no-confirm-changeset --no-fail-on-empty-changeset \
             --parameter-overrides "ReviewMode=$REVIEW_MODE" "ReportTo=$REPORT_TO" \
-              "AnthropicKeyParam=$CLAUDE_KEY" DataFeed=sip
+              "AnthropicKeyParam=$CLAUDE_KEY" DataFeed=sip \
+              DeskClientIdParam=/trading-app/google-client-id DeskAllowedParam=/trading-app/allowed-emails
 
       - name: Check it's live
         run: |

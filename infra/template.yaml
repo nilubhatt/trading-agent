@@ -68,11 +68,11 @@ Parameters:
       a comma-separated list of addresses, or "any" (passphrase only).
   DeskClientIdParam:
     Type: String
-    Default: /trading-desk/google-client-id
+    Default: /trading-app/google-client-id
     Description: SSM parameter (String) holding the Google OAuth web client id for the trading desk.
   DeskAllowedParam:
     Type: String
-    Default: /trading-desk/allowed-emails
+    Default: /trading-app/allowed-emails
     Description: SSM parameter holding the Google account(s) allowed to sign in to the trading desk.
   ExistingGitHubOidcProviderArn:
     Type: String
