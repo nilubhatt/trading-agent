@@ -457,10 +457,10 @@
    "at": "2026-12-16T23:45:45+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
-   "hash": "b0aef1853bcf42c4",
-   "items": 24,
+   "hash": "b380a5f12acedd92",
+   "items": 29,
    "dropped": 0,
-   "at": "2026-12-17T02:01:51+00:00"
+   "at": "2026-12-17T02:13:42+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
    "hash": "2ee0e9c0f68f5fd8",
@@ -1973,6 +1973,12 @@
    "items": 12,
    "dropped": 0,
    "at": "2026-12-17T02:08:14+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/22A.md": {
+   "hash": "7189dc61c6b2a87d",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T02:12:56+00:00"
   }
  },
  "senior": {}

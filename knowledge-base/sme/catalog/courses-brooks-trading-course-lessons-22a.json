@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+ "hash": "7189dc61c6b2a87d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T02:12:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is paraphrased notes; no ETF-specific or tested results (all candidate rules untested). Stop placement for DB HL MTR unresolved (signal bar vs trend low). Exact profit-target mechanics beyond '2x actual risk' and measured move not specified. 'Strong breakout' and 'enough bars' for H&S only loosely defined. Captions after ~37:58 not read.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Major vs minor reversal",
+   "timeframe": "intraday (5-min charts in course)",
+   "context": "Any trend reversal attempt",
+   "entry": "",
+   "stop": "",
+   "exit": "Minor reversal: scalp at best",
+   "avoid": "Treating a minor reversal as a swing",
+   "quote": "A major reversal aims for an opposite swing or trend. A minor reversal only leads to a trading range or a flag and is a scalp at best",
+   "id": "courses-brooks-trading-course-lessons-22a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Major Trend Reversal (MTR) three steps",
+   "timeframe": "intraday",
+   "context": "Established trend; minor reversal breaks trend line with real counter-trend pressure; trend resumes but fails near old extreme",
+   "entry": "On the second reversal, usually with a strong breakout; for bottoms, buy the DB HL MTR",
+   "stop": "Below signal bar or below trend low (source notes both; unresolved conflict)",
+   "exit": "Swing target at least 2x actual risk",
+   "avoid": "Retest that retraces less than a third of the rally (bottoms)",
+   "quote": "(1) A minor reversal breaks the trend line with real counter-trend pressure. (2) The trend resumes but fails around the old extreme; for bottoms, traders want the retest to retrace at least a third of the rally. (3) A second reversal, usually with a strong breakout, becomes the new trend",
+   "id": "courses-brooks-trading-course-lessons-22a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR outcome distribution ~40% swing / 60% scratch",
+   "timeframe": "intraday",
+   "context": "Early MTR entries",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing = 20+ bars, two legs, 2x risk or more",
+   "avoid": "",
+   "quote": "About 40% of MTRs give a swing (20+ bars, two legs, 2x risk or more). The other 60% are minor reversals, roughly half small wins and half small losses, so they net about breakeven.",
+   "id": "courses-brooks-trading-course-lessons-22a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend pressure filter (5-10 bars)",
+   "timeframe": "5-min",
+   "context": "Counter-trend leg before an MTR",
+   "entry": "Only treat as major reversal if counter-trend leg had 5-10 bars of pressure",
+   "stop": "",
+   "exit": "If pressure was weak, trade next reversal as a scalp",
+   "avoid": "Swing expectations after a rally of only a few bars or a 2-bar pullback after big trend bars",
+   "quote": "Each side usually needs 5-10 bars of pressure in the counter-trend leg. A rally of only a few bars, or a 2-bar pullback after big trend bars, means the next reversal is probably minor, so trade it as a scalp",
+   "id": "courses-brooks-trading-course-lessons-22a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Early MTR entry vs late entry after breakout",
+   "timeframe": "intraday",
+   "context": "MTR signal followed by strong breakout",
+   "entry": "Early: at MTR setup (~40% odds, small risk). Late: after strong breakout (consecutive big trend bars, follow-through bar), ~60%+ odds",
+   "stop": "Late entry stop stays far away (beyond breakout start)",
+   "exit": "60-70% chance of measured move after panic bar with follow-through",
+   "avoid": "",
+   "quote": "The MTR entry is early: small risk, about 40% odds. Buying after the strong breakout (consecutive big trend bars, a follow-through bar) raises the odds to 60% or more (60-70% for a measured move after a panic bar), but the stop stays far away",
+   "id": "courses-brooks-trading-course-lessons-22a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Always In Short threshold",
+   "timeframe": "5-min",
+   "context": "Bull trend being reversed",
+   "entry": "Consider Always In Short after 3 consecutive bear bars or 1-2 big bear bars closing near lows",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most traders do not call the market Always In Short until there are 3 consecutive bear bars, or 1-2 big bear bars closing near their lows.",
+   "id": "courses-brooks-trading-course-lessons-22a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Break of major higher low ends bull trend",
+   "timeframe": "intraday",
+   "context": "Bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating market as bull trend after price falls below a major higher low (now range or bear)",
+   "quote": "Below a major higher low the bull trend is over: it is now a range or a bear trend",
+   "id": "courses-brooks-trading-course-lessons-22a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "HH MTR vs LH MTR selection",
+   "timeframe": "intraday",
+   "context": "Bull trend top attempt",
+   "entry": "After strong selloff: HH MTR short is fine. After tight bull channel or weak 2-bar selloff: wait for LH MTR after a strong bear breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting HH/double top after a tight bull channel or weak selloff",
+   "quote": "After a tight bull channel or a weak (2-bar) selloff, skip the HH/DT short and wait for the LH MTR after a strong bear breakout. After a strong selloff, the HH MTR is fine.",
+   "id": "courses-brooks-trading-course-lessons-22a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull breakout above bull channel fails ~75%",
+   "timeframe": "intraday",
+   "context": "Bull channel breakout to upside",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bull breakout above a bull channel fails about 75% of the time",
+   "id": "courses-brooks-trading-course-lessons-22a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most reversals are MTR variations",
+   "timeframe": "intraday",
+   "context": "Pattern recognition",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "every head and shoulders top is an LH MTR (if it has enough bars), every expanding triangle top is an HH MTR, and a wedge bull flag can be a DB HL MTR",
+   "id": "courses-brooks-trading-course-lessons-22a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "MTRs often fail first and become ranges",
+   "timeframe": "intraday",
+   "context": "Reversal attempts; big up then big down moves",
+   "entry": "In big confusion (range), both buys and sells work",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting first reversal attempt to succeed",
+   "quote": "Expect several attempts. Big confusion (big up, big down) means a range, where both buys and sells work",
+   "id": "courses-brooks-trading-course-lessons-22a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second leg likely after strong breakout",
+   "timeframe": "intraday",
+   "context": "Strong breakout",
+   "entry": "Buy first pullback after strong bull breakout (bears covering, bulls entering)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "both sides buying the first pullback after a strong breakout (bears covering, bulls entering), so a second leg is likely",
+   "id": "courses-brooks-trading-course-lessons-22a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal bar colour filter (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "After 5+ consecutive bear bars",
+   "entry": "Take HL/DB buys only above a bull signal bar (stop entry)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After 5+ consecutive bear bars, take HL/DB buys only above a bull signal bar. Compare with any signal bar.",
+   "id": "courses-brooks-trading-course-lessons-22a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

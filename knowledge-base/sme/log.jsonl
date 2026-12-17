@@ -330,3 +330,5 @@
 {"at": "2026-12-17T02:07:43+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/trade-reviews/2026-12-14.md", "items": 5, "dropped": 0}
 {"at": "2026-12-17T02:07:58+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/trade-reviews/2026-12-15.md", "items": 10, "dropped": 0}
 {"at": "2026-12-17T02:08:14+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/trade-reviews/2026-12-16.md", "items": 12, "dropped": 0}
+{"at": "2026-12-17T02:12:56+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/courses/brooks-trading-course/lessons/22A.md", "items": 13, "dropped": 0}
+{"at": "2026-12-17T02:13:42+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md", "items": 29, "dropped": 0}
