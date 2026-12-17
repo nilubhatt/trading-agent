@@ -124,3 +124,6 @@ trial, at least 2 bps net of the spread, both halves and 2 in 3 years the same s
 ## Dec 17 2026: choppy-day sit-out filter
 - Nil's rule: sit out wild, choppy days unless the day is going one way. Plan and pass rules written
   before any result: chop-filter-plan.md; results chop-filter-<date>.md (action `chop`).
+- Result Dec 17: failed (whole account +$2,326 over 9 years, beat random 91% < 95%, PBO 0.88).
+  The 10:30 one-way label did not predict the rest of the day. Filter stays off; details in
+  rules/sit-out-choppy-days.md.
