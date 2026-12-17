@@ -3,19 +3,21 @@
  "symbols": {
   "SPY": {
    "prior_close": 696.15,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": null,
-   "direction": "unclear",
+   "last": 704.26,
+   "gap_pct": 1.16,
+   "premarket_volume": 1175207,
+   "score": 1.16,
+   "direction": "up",
    "trend": {
     "direction": "down",
     "strength": -1.35,
     "days": 8,
     "why": "down-leg for 8 sessions"
    },
-   "volatility": "normal",
-   "inputs": [],
+   "volatility": "high",
+   "inputs": [
+    "pre-market +1.16%"
+   ],
    "headlines": 0,
    "conviction": {
     "score": 0,
@@ -26,19 +28,21 @@
   },
   "QQQ": {
    "prior_close": 638.94,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": null,
-   "direction": "unclear",
+   "last": 650.1,
+   "gap_pct": 1.75,
+   "premarket_volume": 1842648,
+   "score": 1.75,
+   "direction": "up",
    "trend": {
     "direction": "down",
     "strength": -0.46,
     "days": 8,
     "why": "down-leg for 8 sessions"
    },
-   "volatility": "normal",
-   "inputs": [],
+   "volatility": "high",
+   "inputs": [
+    "pre-market +1.75%"
+   ],
    "headlines": 0,
    "conviction": {
     "score": 0,
@@ -49,11 +53,11 @@
   },
   "IWM": {
    "prior_close": 258.54,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": null,
-   "direction": "unclear",
+   "last": 260.37,
+   "gap_pct": 0.71,
+   "premarket_volume": 413900,
+   "score": 0.71,
+   "direction": "up",
    "trend": {
     "direction": "down",
     "strength": -1.62,
@@ -61,7 +65,9 @@
     "why": "down-leg for 7 sessions"
    },
    "volatility": "normal",
-   "inputs": [],
+   "inputs": [
+    "pre-market +0.71%"
+   ],
    "headlines": 0,
    "conviction": {
     "score": 0,
@@ -72,19 +78,21 @@
   },
   "XLK": {
    "prior_close": 156.54,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": null,
-   "direction": "unclear",
+   "last": 160.3,
+   "gap_pct": 2.4,
+   "premarket_volume": 85835,
+   "score": 2.4,
+   "direction": "up",
    "trend": {
     "direction": "none",
     "strength": -0.4,
     "days": 0,
     "why": "no clear multi-day direction"
    },
-   "volatility": "normal",
-   "inputs": [],
+   "volatility": "high",
+   "inputs": [
+    "pre-market +2.40%"
+   ],
    "headlines": 0,
    "conviction": {
     "score": 0,
@@ -95,11 +103,11 @@
   },
   "XLF": {
    "prior_close": 53.17,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": null,
-   "direction": "unclear",
+   "last": 53.37,
+   "gap_pct": 0.38,
+   "premarket_volume": 175274,
+   "score": 0.38,
+   "direction": "up",
    "trend": {
     "direction": "down",
     "strength": -1.99,
@@ -107,7 +115,9 @@
     "why": "down-leg for 9 sessions"
    },
    "volatility": "normal",
-   "inputs": [],
+   "inputs": [
+    "pre-market +0.38%"
+   ],
    "headlines": 0,
    "conviction": {
     "score": 0,
@@ -118,19 +128,21 @@
   },
   "XLE": {
    "prior_close": 57.19,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": null,
-   "direction": "unclear",
+   "last": 57.96,
+   "gap_pct": 1.35,
+   "premarket_volume": 298516,
+   "score": 1.35,
+   "direction": "up",
    "trend": {
     "direction": "down",
     "strength": -2.19,
     "days": 5,
     "why": "down-leg for 5 sessions"
    },
-   "volatility": "normal",
-   "inputs": [],
+   "volatility": "high",
+   "inputs": [
+    "pre-market +1.35%"
+   ],
    "headlines": 0,
    "conviction": {
     "score": 0,
@@ -141,10 +153,10 @@
   },
   "UNG": {
    "prior_close": 10.94,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": -0.5,
+   "last": 10.3693,
+   "gap_pct": -5.22,
+   "premarket_volume": 1747363,
+   "score": -5.72,
    "direction": "down",
    "trend": {
     "direction": "none",
@@ -154,7 +166,8 @@
    },
    "volatility": "high",
    "inputs": [
-    "14-day heating demand -32 degree days vs yesterday's forecast"
+    "pre-market -5.22%",
+    "14-day heating demand -49 degree days vs yesterday's forecast"
    ],
    "headlines": 0,
    "conviction": {
@@ -168,10 +181,10 @@
   },
   "GLD": {
    "prior_close": 335.09,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0,
-   "score": -0.04,
+   "last": 336.01,
+   "gap_pct": 0.27,
+   "premarket_volume": 369815,
+   "score": 0.11,
    "direction": "flat",
    "trend": {
     "direction": "down",
@@ -181,6 +194,9 @@
    },
    "volatility": "high",
    "inputs": [
+    "pre-market +0.27%",
+    "dollar -0.15%",
+    "Treasuries -0.38%",
     "trend down-leg for 1 session"
    ],
    "headlines": 0,
@@ -194,14 +210,14 @@
  },
  "groups": {
   "equity_index": {
-   "direction": "unclear",
-   "volatility": "normal",
+   "direction": "up",
+   "volatility": "high",
    "events": [],
    "high_impact_day": false
   },
   "sectors": {
-   "direction": "unclear",
-   "volatility": "normal",
+   "direction": "up",
+   "volatility": "high",
    "events": [],
    "high_impact_day": false
   },
@@ -241,11 +257,11 @@
  ],
  "eia_storage": null,
  "weather": {
-  "hdd_14d": 377.1,
+  "hdd_14d": 360.2,
   "cities": 6,
-  "revision": -32.0
+  "revision": -48.9
  },
- "as_of": "04:00 ET",
+ "as_of": "09:15 ET",
  "news": [],
  "missing": [
   "Nikkei 225 (ValueError)",
@@ -260,15 +276,15 @@
  "drivers": {
   "UUP": {
    "prior_close": 30.5,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0
+   "last": 30.455,
+   "gap_pct": -0.15,
+   "premarket_volume": 55557
   },
   "IEF": {
    "prior_close": 91.79,
-   "last": null,
-   "gap_pct": null,
-   "premarket_volume": 0
+   "last": 91.44,
+   "gap_pct": -0.38,
+   "premarket_volume": 87475
   }
  }
 }

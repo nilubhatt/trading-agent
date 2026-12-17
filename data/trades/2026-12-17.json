@@ -1,0 +1,99 @@
+[
+ {
+  "symbol": "XLK",
+  "side": "long",
+  "qty": 151,
+  "entry_ts": "2026-12-17T15:00:52.393911+00:00",
+  "entry_price": 161.9558,
+  "exit_ts": "2026-12-17T15:05:45.345103+00:00",
+  "exit_price": 162.3697,
+  "strategy": "orb_placeholder",
+  "entry_reason": "close 162.30 above opening range high 161.83",
+  "exit_reason": "fill too close to the stop",
+  "gross_pnl": 62.49,
+  "fees": 0.71,
+  "spread_cost": 4.53,
+  "net_pnl": 61.78,
+  "initial_risk_usd": 37.48,
+  "tags": {
+   "locked_in": false
+  },
+  "decision": {
+   "entry": {
+    "bar": {
+     "start": "2026-12-17T14:55:00+00:00",
+     "minutes": 5,
+     "open": 162.18,
+     "high": 162.52,
+     "low": 162.13,
+     "close": 162.3,
+     "volume": 206453
+    },
+    "atr": 0.3503,
+    "vwap": 161.6811,
+    "minutes_since_open": 25,
+    "movement": "moving at 173% of normal pace",
+    "movement_needed": 0.75,
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 2.4,
+     "volatility": "high",
+     "premarket_volume": 85835
+    },
+    "high_conviction": null,
+    "trend": "none",
+    "trend_filter": null,
+    "regime": "range",
+    "day_pnl_pct": 0.0,
+    "drawdown_pct": -0.0023,
+    "trades_today": 0,
+    "open_positions": 0,
+    "signal": "close 162.30 above opening range high 161.83",
+    "strategy": "orb_placeholder",
+    "side": "long",
+    "quality": null,
+    "signal_at": "2026-12-17T14:55:00+00:00",
+    "sizing": {
+     "price": 162.3,
+     "est_entry": 162.315,
+     "half_spread": 0.015,
+     "stop": 161.77,
+     "stop_distance": 0.545,
+     "stop_atr": 1.56,
+     "qty": 151,
+     "risk_usd": 91.73,
+     "risk_budget_usd": 100.0,
+     "fill_buffer": {
+      "per_share": 0.0525,
+      "risk_if_fill_that_much_worse_usd": 99.66
+     },
+     "notional": 24509.56,
+     "max_notional": 50000,
+     "open_risk_before_usd": 0.0,
+     "spread_round_trip_usd": 4.53
+    },
+    "fill": {
+     "price": 161.955828,
+     "qty": 151,
+     "at": "2026-12-17T15:00:52.393911+00:00",
+     "vs_estimate": -0.3592,
+     "stop_room_used": 0.659
+    }
+   },
+   "stop_moves": [],
+   "exit": {
+    "reason": "fill too close to the stop",
+    "price": 162.3697,
+    "at": "2026-12-17T15:05:00+00:00",
+    "initial_stop": 161.77,
+    "final_stop": 161.77,
+    "best_price": 161.955828,
+    "best_unrealized_usd": 0.0,
+    "gain_locked": false,
+    "r_multiple": 1.65,
+    "why": "fill used 66% of the stop room (over 40%); stop too tight to hold",
+    "bar_close": 162.47
+   }
+  }
+ }
+]

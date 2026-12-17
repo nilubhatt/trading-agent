@@ -1,0 +1,78 @@
+{
+ "day": "2026-12-17",
+ "revenge_sizing": {
+  "flag": false,
+  "trades_today": 1,
+  "risk_per_trade_today": 37.48,
+  "baseline_trades_per_day": 7,
+  "baseline_risk_per_trade": 77.06,
+  "losing_days_before": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "status": "no sizing up after losses"
+ },
+ "strong_morning": {
+  "morning_net": 61.78,
+  "morning_trades": 1,
+  "afternoon_trades": 0,
+  "afternoon_net": 0,
+  "strong_morning": false,
+  "flag": false,
+  "history_strong_mornings_afternoon": {
+   "trades": 0,
+   "net": 0
+  },
+  "status": "no strong morning today"
+ },
+ "spike_entries": {
+  "today": {
+   "spike_entries": 0,
+   "spike_net": 0,
+   "trades": []
+  },
+  "window": {
+   "spike_trades": 0,
+   "spike_net": 0,
+   "normal_trades": 18,
+   "normal_net": -22.48
+  },
+  "flag": false,
+  "status": "no spike entries"
+ },
+ "cutting_winners": {
+  "winners": 1,
+  "captured": 62.49,
+  "further_run_after_exit": 471.17,
+  "exited_early": 1,
+  "detail": [
+   {
+    "symbol": "XLK",
+    "exit_reason": "fill too close to the stop",
+    "captured": 62.49,
+    "further_run": 471.17
+   }
+  ],
+  "flag": true,
+  "status": "1 winner(s) took $62; price ran another $471 our way after the exits (most it could have, not a sure thing)"
+ },
+ "overrides": {
+  "count": 0,
+  "actions": []
+ },
+ "sat_out": {
+  "symbols": [],
+  "all": false,
+  "flag": false
+ },
+ "change_gate": {
+  "min_live_trades": 20,
+  "min_sessions_since_change": 5,
+  "drift_run": 3,
+  "drift_range_fraction": 0.5
+ },
+ "flags": [
+  "cutting_winners"
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "ts": "2026-12-17T15:00:41+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLK",
+  "side": "long",
+  "qty": 151,
+  "stop_price": 161.77,
+  "client_id": "ta-XLK-7b4f2b712b",
+  "result_id": "24b78c18-b1e9-4674-acc8-a3d746bcfbd6"
+ },
+ {
+  "ts": "2026-12-17T15:05:40+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "27b2396b-093c-4131-9403-0b25fa75e67c"
+ },
+ {
+  "ts": "2026-12-17T15:05:41+00:00",
+  "action": "close_position",
+  "source": "runner",
+  "symbol": "XLK",
+  "result_id": "e2543027-aeee-490c-9144-bda6c3148fb3"
+ }
+]
