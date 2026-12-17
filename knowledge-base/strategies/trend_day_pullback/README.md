@@ -93,3 +93,17 @@ GitHub Actions "pattern research", action `trend`.
   strategy keeps its own list of completed sessions. Going live would need the warm-up seeded with 15+.
 - "Pullback bar" = a bar that does not make a new high (low for shorts); a bar that only equals the high
   counts as a pullback bar, and the pullback starts after the first bar that set the high.
+
+## Status: FAILED (history test Dec 17 2026, final, no re-tuning)
+
+Result: knowledge-base/research/patterns/trend-day-v1-2026-12-17.md (GitHub Actions run 50171654652).
+
+- Net 2016-2024: live -$770, wide +$121, ctx_live +$262, ctx_wide +$1,096 (285-497 trades); 4-5 of 9
+  years up; beat random entries only 53-70% (needs 95%); PBO 0.56 (needs < 0.2); deflated Sharpe 0.00.
+- The rule does make money on strong trend days (+$4.5k to +$8.6k on the 82-158 it traded) but loses about
+  the same on the days that looked like trend days at the time and then did not carry on. Same lesson as
+  the choppy-day filter: the morning shape does not tell a trend day early enough.
+- To make $1,000 on an average traded strong trend day it would need $1,105-$2,449 risk per trade (above
+  the $150 hard cap), and the other days would lose about as much. Information only; the $100 risk, the
+  $150 cap and the 1%/10% guardrails are Nil's rules.
+- Random-walk gate fine (no false edge). Vault not read. Stays off.
