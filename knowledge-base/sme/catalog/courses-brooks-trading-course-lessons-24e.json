@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+ "hash": "dd3001ec600dcfc8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:03:39+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; no direct Brooks quotes. Stops for failed-wedge and small-BO setups not given. Candidate rules (R20 thresholds, bar counts) are the knowledge base's untested translations, not Brooks's. No test results reported; percentages (75%, 60%, 50%) are Brooks's estimates. No instrument-specific or timeframe-specific detail.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Failed wedge breakout (wrong-way breakout accelerates)",
+   "timeframe": "intraday bars (not specified; system uses 5-min)",
+   "context": "Wedge breaks against its expected side (the ~25% case); expect accelerated trend, two legs and a measured move equal to wedge height",
+   "entry": "First pullback after the surprise breakout (trapped traders exit, missed traders enter). Candidate rule: breakout trend bar >= 1 x R20 closing in its outer third",
+   "stop": "Not specified in source",
+   "exit": "Measured move equal to wedge height projected from the breakout",
+   "avoid": "Not specified",
+   "quote": "A wedge that breaks the wrong way accelerates.** The less likely outcome tends to produce a fast breakout; expect an accelerated trend, two legs and a measured move equal to the wedge height",
+   "id": "courses-brooks-trading-course-lessons-24e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First pullback after surprise breakout creates second leg",
+   "timeframe": "intraday",
+   "context": "After a failed wedge / surprise breakout",
+   "entry": "First pullback",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trapped traders exit on the first pullback and those who missed the breakout enter there, creating the second leg",
+   "id": "courses-brooks-trading-course-lessons-24e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversal at the measured move",
+   "timeframe": "intraday",
+   "context": "Price near wedge-height measured move after two legs",
+   "entry": "Aggressive traders fade it as a scalp",
+   "stop": "Not specified",
+   "exit": "Scalp; expect at least a minor reversal",
+   "avoid": "",
+   "quote": "Near the wedge-height measured move after two legs, the breakout side takes profits and the other side enters, so expect at least a minor reversal; aggressive traders fade it as a scalp",
+   "id": "courses-brooks-trading-course-lessons-24e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Small breakout of a small breakout (horizontal wedge bull flag failing) short",
+   "timeframe": "intraday",
+   "context": "Mostly horizontal range, two successive small breakouts below its low, rally then fails below range top; candidate rule adds >= 3 big bear bars inside",
+   "entry": "Sell stop below the range low",
+   "stop": "Not specified",
+   "exit": "Target range height measured move down; expect two legs sideways to down",
+   "avoid": "",
+   "quote": "if a rally then fails below its top, a break below it has about a 60% chance of a measured move down, which Brooks rates as more reliable than breaks of other wedges",
+   "id": "courses-brooks-trading-course-lessons-24e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Good wedges break expected way 75%",
+   "timeframe": "intraday",
+   "context": "Well-shaped wedge top with selling pressure (or bottom with buying pressure)",
+   "entry": "",
+   "stop": "",
+   "exit": "Two legs sideways to down (mirror for bottoms)",
+   "avoid": "",
+   "quote": "A well-shaped wedge top with selling pressure gives about 75% bear breakout and two legs sideways to down; a wedge bottom with buying pressure the mirror",
+   "id": "courses-brooks-trading-course-lessons-24e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Obvious stop beyond wedge extreme is 50/50",
+   "timeframe": "intraday",
+   "context": "Stop beyond wedge extreme gets hit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Weak, overlapping breakout beyond the extreme raises failure odds",
+   "quote": "When the obvious stop beyond a wedge extreme is hit, it is about 50/50 between a measured move and a failed breakout with a second reversal attempt.",
+   "id": "courses-brooks-trading-course-lessons-24e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second reversal after stop run (second entry)",
+   "timeframe": "intraday",
+   "context": "Wedge needs one more push; reversal attempt fails, stop run to double bottom/top or slightly lower low/higher high",
+   "entry": "Candidate rule: after wedge-bottom long stopped, buy double bottom or lower low <= 0.5 x R20 below with good bull signal bar within 10 bars",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Some wedges need one more push: a reversal attempt, a stop run to a double bottom or slightly lower low, then a second reversal, often a higher-low or lower-high MTR",
+   "id": "courses-brooks-trading-course-lessons-24e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide-stop variant",
+   "timeframe": "intraday",
+   "context": "Wedge reversal trade where stop run is 50/50",
+   "entry": "Add at the new extreme",
+   "stop": "Beyond a measured move (wedge height or initial rally height) instead of just beyond the wedge extreme",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "some traders hold through it with a stop beyond a measured move (wedge height or initial rally height) and add at the new extreme",
+   "id": "courses-brooks-trading-course-lessons-24e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait after strong bull breakout above wedge top (candidate)",
+   "timeframe": "intraday",
+   "context": "Breakout above wedge top with 2 consecutive big bull bars",
+   "entry": "Skip first short; require micro double top or second-entry signal",
+   "stop": "",
+   "exit": "",
+   "avoid": "First short after strong breakout",
+   "quote": "If the breakout has 2 consecutive big bull bars, skip the first short and require a micro double top or second-entry signal.",
+   "id": "courses-brooks-trading-course-lessons-24e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Momentum gate on breaks below wedge bottom (candidate)",
+   "timeframe": "intraday",
+   "context": "Break below wedge bottom",
+   "entry": "Short only if bear trend bar >= 1 x R20 follows within 2 bars; otherwise look for B3 long",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting weak breaks",
+   "quote": "No short unless a bear trend bar >= 1 x R20 follows within 2 bars; otherwise look for B3.",
+   "id": "courses-brooks-trading-course-lessons-24e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small patterns give minor reversals",
+   "timeframe": "intraday",
+   "context": "Small reversal pattern of mostly opposite-colour bars; late dramatic sell climax",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp; late sell climax usually only gets back to its own top",
+   "avoid": "Treating it as credible MTR / swing",
+   "quote": "A small reversal pattern of mostly opposite-colour bars is a scalp, not a credible MTR; a late, dramatic sell climax usually only gets back to its own top",
+   "id": "courses-brooks-trading-course-lessons-24e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

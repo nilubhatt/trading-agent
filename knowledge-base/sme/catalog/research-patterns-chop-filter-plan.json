@@ -1,0 +1,198 @@
+{
+ "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+ "hash": "36490e8301da779c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:24:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Plan written before any result; no test outcomes reported (results to be in chop-filter-<date>.md). Filter is off by default and unvalidated. with_move version detail (entries only with the move on wild one-way days) untested. Part A thresholds for 'clearly bigger' gap vs random walk not quantified. Underlying setups (climax_range_fade, orb_placeholder) not described here.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Wild day definition",
+   "timeframe": "5-minute bars, intraday",
+   "context": "Uses only bars already closed today, recomputed every bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "today's range so far is at least **1.5x** the ETF's usual range by the same time of\n   day (average of the last 10 sessions)",
+   "id": "research-patterns-chop-filter-plan-01",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No entries in first 30 minutes of a wild day",
+   "timeframe": "5-minute bars",
+   "context": "Wild day",
+   "entry": "Not before 6 bars (30 min) have closed",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries in first 6 bars on a wild day",
+   "quote": "on a wild day, no entries until **6 bars** (30 minutes) show what kind of day it is",
+   "id": "research-patterns-chop-filter-plan-02",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One-way day test (all three needed)",
+   "timeframe": "5-minute bars",
+   "context": "Efficiency of today's closes (net move / total path) >= 0.5; last close in outer third of day's range on side of move; closes crossed middle of day's range at most 2 times",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "efficiency of today's closes (net move / total path) **>= 0.5** (a random walk of 12 bars\n     averages about 0.3)",
+   "id": "research-patterns-chop-filter-plan-03",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Choppy day sit-out",
+   "timeframe": "5-minute bars",
+   "context": "Wild and not one-way",
+   "entry": "No new entries while it stays choppy",
+   "stop": "",
+   "exit": "",
+   "avoid": "New entries on wild, non-one-way days",
+   "quote": "**Choppy** (Brooks's trading range: keeps reversing through its middle) = wild and not one-way: no\n   new entries while it stays that way.",
+   "id": "research-patterns-chop-filter-plan-04",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Same-time-of-day range, not square-root pace",
+   "timeframe": "intraday",
+   "context": "First half hour is always busier; square-root pace would flag most mornings as wild",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same time of day, not the quiet-day rule's square-root pace,\n   because the first half hour is always busier: the square-root pace would call most mornings wild.",
+   "id": "research-patterns-chop-filter-plan-05",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sit out volatile days unless clearly one-way",
+   "timeframe": "intraday",
+   "context": "Nil's stated rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Very volatile days unless known to be one-way",
+   "quote": "it is important to sit out on a very volatile day unless we know it\nis not volatile. It is just going one way.",
+   "id": "research-patterns-chop-filter-plan-06",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Thresholds fixed, not fitted, human-only",
+   "timeframe": "",
+   "context": "Settings in groups.<g>.sit_out.*; nightly review can't change them; not changed after failure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Thresholds were set from Brooks's definitions and the random-walk\narithmetic above, not fitted to the data, and they are not changed after a failure.",
+   "id": "research-patterns-chop-filter-plan-07",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test pass rules",
+   "timeframe": "2016-2024 design years",
+   "context": "Versions off, main, with_move, wider (wild at 1.25x); net beats off; better/same in >=70% of changed years; removed trades lose more than random removals in >=95% of 200 draws; PBO < 0.2",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "probability of backtest overfitting across the four versions (daily P&L) under 0.2.",
+   "id": "research-patterns-chop-filter-plan-08",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Random-walk gate: removing trades always helps",
+   "timeframe": "",
+   "context": "On random walk every trade loses costs, so filter must not beat random removals 95% of time",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "on a random walk every trade loses its costs, so removing trades always \"helps\"; the filter must not help\nmore than chance there",
+   "id": "research-patterns-chop-filter-plan-09",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rollout path",
+   "timeframe": "",
+   "context": "Pass earns one locked-years run on Nil's go-ahead, then paper only after Nil signs chop_filter: true; filter off by default",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns one run on the locked years (only on Nil's go-ahead), then paper trading only once Nil\nsigns `chop_filter: true` with sign-params.",
+   "id": "research-patterns-chop-filter-plan-10",
+   "source": "knowledge-base/research/patterns/chop-filter-plan.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -457,10 +457,10 @@
    "at": "2026-12-16T23:45:45+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
-   "hash": "b380a5f12acedd92",
-   "items": 29,
+   "hash": "b7a98951e97765c4",
+   "items": 33,
    "dropped": 0,
-   "at": "2026-12-17T02:13:42+00:00"
+   "at": "2026-12-17T23:22:56+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
    "hash": "2ee0e9c0f68f5fd8",
@@ -1555,10 +1555,10 @@
    "at": "2026-12-17T01:25:36+00:00"
   },
   "knowledge-base/lessons.md": {
-   "hash": "478646d79435a02a",
-   "items": 13,
+   "hash": "d978bd876dec7a05",
+   "items": 17,
    "dropped": 0,
-   "at": "2026-12-17T01:25:54+00:00"
+   "at": "2026-12-17T23:23:17+00:00"
   },
   "knowledge-base/research/2026-12-13-nav-trading-psychology-video.md": {
    "hash": "05af800794563f80",
@@ -1585,10 +1585,10 @@
    "at": "2026-12-17T01:27:03+00:00"
   },
   "knowledge-base/research/patterns/README.md": {
-   "hash": "8615df8272a1485d",
-   "items": 30,
+   "hash": "c38cca56bfaf40bc",
+   "items": 28,
    "dropped": 0,
-   "at": "2026-12-17T01:27:51+00:00"
+   "at": "2026-12-17T23:24:03+00:00"
   },
   "knowledge-base/research/patterns/brooks-open-facts-2026-12-14.md": {
    "hash": "066f7cf428c700e1",
@@ -1979,6 +1979,216 @@
    "items": 13,
    "dropped": 0,
    "at": "2026-12-17T02:12:56+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/22B.md": {
+   "hash": "6f02100f204831c4",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-17T23:01:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/22C.md": {
+   "hash": "459ae0e5d0e51ce4",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T23:01:34+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/22D.md": {
+   "hash": "ae864bfcf959a413",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T23:01:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/23B.md": {
+   "hash": "dba397618dfca382",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T23:02:12+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/24A.md": {
+   "hash": "406bfa8ed56a3b64",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T23:02:27+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/24B.md": {
+   "hash": "a2e399bbcd7de8b4",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T23:02:44+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/24C.md": {
+   "hash": "5e09ff61a14d1b01",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T23:03:02+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/24D.md": {
+   "hash": "6c7cda7847283a6a",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T23:03:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/24E.md": {
+   "hash": "dd3001ec600dcfc8",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T23:03:39+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/29A.md": {
+   "hash": "6849403acc61bcb7",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T23:03:57+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/29B.md": {
+   "hash": "e2c5f2b59acf7923",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-17T23:04:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/29C.md": {
+   "hash": "3ae5502b00b0cd40",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T23:04:41+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/29D.md": {
+   "hash": "8e6efdad1ef7a393",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T23:04:58+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/29E.md": {
+   "hash": "b78232d774ca3c1f",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-17T23:05:20+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33A.md": {
+   "hash": "1307728ceeb6406b",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T23:05:39+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33B.md": {
+   "hash": "86404062c87e8315",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-17T23:05:59+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33C.md": {
+   "hash": "0bc23e0211eb12b7",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T23:06:14+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33D.md": {
+   "hash": "d03ae9c98714ca91",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-17T23:06:35+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33E.md": {
+   "hash": "8935bca48a4993ce",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T23:06:50+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33F.md": {
+   "hash": "d9c0939287813037",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T23:07:05+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/33G.md": {
+   "hash": "e5dd5f86a909eefc",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T23:07:21+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/36A.md": {
+   "hash": "809d833bd60b4733",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-17T23:07:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/36B.md": {
+   "hash": "51094b193ee452aa",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T23:07:59+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/41A.md": {
+   "hash": "820fc2a65da9856c",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T23:08:16+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/41B.md": {
+   "hash": "06c201c5e868b08e",
+   "items": 23,
+   "dropped": 0,
+   "at": "2026-12-17T23:08:55+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/41C.md": {
+   "hash": "38d5463bf0906125",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-17T23:09:15+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/41D.md": {
+   "hash": "e109f7bf196fbd26",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T23:09:36+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/42A.md": {
+   "hash": "692053733df36004",
+   "items": 19,
+   "dropped": 0,
+   "at": "2026-12-17T23:10:13+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/42B.md": {
+   "hash": "59faa60ed3977eb2",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-17T23:10:33+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/42C.md": {
+   "hash": "be80fa32e616acba",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-17T23:10:53+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/43A.md": {
+   "hash": "d94779468b07aa02",
+   "items": 19,
+   "dropped": 0,
+   "at": "2026-12-17T23:21:36+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/43B.md": {
+   "hash": "ddf1a724411c05bc",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T23:21:50+00:00"
+  },
+  "knowledge-base/research/patterns/chop-filter-plan.md": {
+   "hash": "36490e8301da779c",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-17T23:24:16+00:00"
+  },
+  "knowledge-base/rules/sit-out-choppy-days.md": {
+   "hash": "62093c7a5dd3a670",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T23:24:27+00:00"
+  },
+  "knowledge-base/trade-reviews/2026-12-17.md": {
+   "hash": "dc8d3c5d558085a3",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-17T23:24:36+00:00"
   }
  },
  "senior": {}

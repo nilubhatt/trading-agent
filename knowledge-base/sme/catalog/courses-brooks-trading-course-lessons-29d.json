@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+ "hash": "8e6efdad1ef7a393",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:04:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; no stop placements given for any setup, no test results (all candidate rules untested), no instrument-specific info. Aggressive-buying bar test and exhaustion probability are qualitative. 'Strong' breakout/follow-through not defined numerically.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Consecutive climaxes exhaust the market",
+   "timeframe": "5-minute",
+   "context": "Series of climaxes in one direction with little pullback between",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a single climax as a reversal",
+   "quote": "A series of them usually exhausts the market, which then goes sideways and often reverses",
+   "id": "courses-brooks-trading-course-lessons-29d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax shape and counting",
+   "timeframe": "5-minute",
+   "context": "Series often forms wedge or parabolic wedge (3+ climaxes in tight channel), often ends near measured-move target",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A climax ends at the first opposite or small bar; two adjacent big bars are one climax, and a big-tail bar ends a climax rather than belonging to it",
+   "id": "courses-brooks-trading-course-lessons-29d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channels reverse ~75% of the time",
+   "timeframe": "5-minute",
+   "context": "Any channel, even tight; bull channel = bear flag, bear channel = bull flag",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With consecutive buy climaxes in a bull channel there is only about a 25% chance of a bull breakout that starts a new cycle",
+   "id": "courses-brooks-trading-course-lessons-29d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Low risk = low probability",
+   "timeframe": "any",
+   "context": "Tiny-risk entries with big reward",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting high win rate from tiny-risk entries",
+   "quote": "trying for a tiny-risk entry with a big reward forces a low win rate",
+   "id": "courses-brooks-trading-course-lessons-29d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Consecutive-climax lockout (TBTL) - candidate, untested",
+   "timeframe": "5-minute",
+   "context": "After 3+ consecutive buy (sell) climaxes ending in wedge/parabolic wedge reversal or micro double top at a magnet",
+   "entry": "Block same-side entries until >=10 bars and 2 opposite legs",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-side entries while a strong opposite breakout is in progress",
+   "quote": "block same-side entries until at least 10 bars and 2 opposite legs have formed and no strong opposite breakout is in progress",
+   "id": "courses-brooks-trading-course-lessons-29d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong first leg -> sell the bounce (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "First leg after a climax top is a bear micro channel of ~8+ bars",
+   "entry": "Sell the ~50% bounce",
+   "stop": "Not specified",
+   "exit": "Another leg down",
+   "avoid": "Buying the bounce",
+   "quote": "If the first leg after a climax top is a bear micro channel of about 8+ bars, expect a ~50% bounce, then another leg down. Sell the bounce rather than buying it.",
+   "id": "courses-brooks-trading-course-lessons-29d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Unexpected channel breakout -> buy first pullback (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Strong bull breakout with follow-through clears bull channel or wedge top (~25% case); treat gap as measuring gap",
+   "entry": "Buy the first pullback",
+   "stop": "Not specified",
+   "exit": "Measured move from wedge/flag top; second leg up",
+   "avoid": "Fading the breakout",
+   "quote": "stop fading it. Buy the first pullback for a second leg up and target a measured move from the wedge/flag top",
+   "id": "courses-brooks-trading-course-lessons-29d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Post-climax range breakout mode",
+   "timeframe": "5-minute",
+   "context": "After 20-30 sideways bars, ~50/50; aggressive-buying bars point to range-height measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "Range-height measured move if aggressive buying",
+   "avoid": "",
+   "quote": "after 20-30 sideways bars the market is in breakout mode at about 50/50",
+   "id": "courses-brooks-trading-course-lessons-29d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exhaustion confluence score (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Largest bull run 20+ bars into trend; points for prior consecutive climaxes, three pushes, channel overshoot, MM target reached, micro double top",
+   "entry": "",
+   "stop": "",
+   "exit": "With 3+ points expect gap close and TBTL pullback",
+   "avoid": "Buying the breakout with 3+ points",
+   "quote": "With 3+ points, expect a gap close and a TBTL pullback, and do not buy the breakout.",
+   "id": "courses-brooks-trading-course-lessons-29d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exhaustion gap returns to climax bottom",
+   "timeframe": "5-minute",
+   "context": "Biggest buy climax 20+ bars into trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After an exhaustion gap the market usually comes back to the bottom of the climax",
+   "id": "courses-brooks-trading-course-lessons-29d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge-bottom LL MTR second entry (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Consecutive sell climaxes ending in three-push wedge bottom with lower low",
+   "entry": "Buy second entry above bull signal bar closing near its high",
+   "stop": "Not specified",
+   "exit": "Test of prior swing high; after 3-4 consecutive bull bars buy pullbacks",
+   "avoid": "Shorting after 3-4 consecutive bull bars",
+   "quote": "buy the second entry above a bull signal bar closing near its high. Target a test of the prior swing high; if 3-4 consecutive bull bars follow, stop shorting and buy pullbacks",
+   "id": "courses-brooks-trading-course-lessons-29d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Channel breakout direction prior (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Any 15+ bar channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In any 15+ bar channel, assume ~75% that price trades out the opposite side (sideways or reversal) before a sustained with-trend breakout.",
+   "id": "courses-brooks-trading-course-lessons-29d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Climax counting and B61 conflict",
+   "timeframe": "5-minute",
+   "context": "Existing rules may miss climaxes of medium bars; B61 fading late CBB conflicts with buying first pullback after strong breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "B61 may need an exclusion when follow-through is strong and no exhaustion confluence is present",
+   "id": "courses-brooks-trading-course-lessons-29d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

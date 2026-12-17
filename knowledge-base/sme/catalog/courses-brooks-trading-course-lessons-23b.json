@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+ "hash": "dba397618dfca382",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:02:12+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; candidate rules are explicitly untested with no test results. Stops for the ii setup and late-bar short not given. Referenced rules (X20, B7, F40, #12) are defined elsewhere. Examples are Emini and USDJPY, not the listed ETFs.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Final flags can be tiny",
+   "timeframe": "5-minute (source uses Emini/intraday charts)",
+   "context": "Late in trend, especially after consecutive climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "One or two bars, a single doji, an ii or a 4-bar double top can be the last flag of a trend, especially after consecutive climaxes, and can still start a major reversal",
+   "id": "courses-brooks-trading-course-lessons-23b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tight-channel first reversal = scalp, swing the MTR",
+   "timeframe": "5-minute",
+   "context": "First counter-trend reversal out of a tight channel",
+   "entry": "Buy/sell the first reversal for a scalp only; later take the major reversal (LL/DB MTR, then HL MTR) to swing",
+   "stop": "Beyond the signal bar",
+   "exit": "Scalp first entry (candidate: cap at 1R); swing the second (MTR) entry",
+   "avoid": "Swinging the first reversal; expect a range or deep pullback",
+   "quote": "Buy (or sell) it for a scalp only; expect a range or a deep pullback, then look for the major reversal (LL/DB MTR, then HL MTR) to swing",
+   "id": "courses-brooks-trading-course-lessons-23b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MTR management",
+   "timeframe": "5-minute",
+   "context": "Major trend reversal entry",
+   "entry": "",
+   "stop": "Beyond the signal bar",
+   "exit": "First profits at 2x initial risk; other targets MA, prior high, breakout test; swing part if major, trail below higher lows, exit in a TTR or at the close",
+   "avoid": "",
+   "quote": "Stop beyond the signal bar, first profits at 2x initial risk, other targets the MA, a prior high or the breakout test; swing part if major, trail below higher lows, exit in a TTR or at the close",
+   "id": "courses-brooks-trading-course-lessons-23b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR success rate ~40%",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 40% of MTRs become trends.",
+   "id": "courses-brooks-trading-course-lessons-23b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Final flag breakout need not make new extreme",
+   "timeframe": "",
+   "context": "Triangle late in trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A triangle can break out the \"wrong\" way and still be a final flag; most traders then call it an HL MTR or H&S bottom",
+   "id": "courses-brooks-trading-course-lessons-23b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Late big bars are exhaustion; late TTR is often final flag",
+   "timeframe": "5-minute",
+   "context": "20+ bars into a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the biggest late bull bar with weak follow-through",
+   "quote": "The biggest bull bar 20+ bars into a trend, especially with weak follow-through, is more likely an exhaustion gap; a 20+ bar TTR late in a trend is often the final flag, and its breakout often fails",
+   "id": "courses-brooks-trading-course-lessons-23b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ii final flag late in trend",
+   "timeframe": "5-minute",
+   "context": "ii is breakout mode (50/50); late in trend after a climax the reversal side is favoured",
+   "entry": "Sell below an ii in a bull trend, or buy a second reversal up after a failed bear breakout below one",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Late in a trend after a climax, sell below an ii (bull trend) or buy a second reversal up after a failed bear breakout below one",
+   "id": "courses-brooks-trading-course-lessons-23b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait after consecutive climaxes",
+   "timeframe": "5-minute",
+   "context": "After consecutive climaxes",
+   "entry": "Bulls wait 5-20 bars before buying again; bears wait 5-10 bars after 3-4 sell climaxes",
+   "stop": "",
+   "exit": "Strong bulls take profits at climaxes",
+   "avoid": "Same-side re-entry immediately after climaxes",
+   "quote": "Strong bulls take profits and wait 5-20 bars before buying again; bears after 3-4 sell climaxes wait 5-10 bars; strong bulls scale in with wide stops at the bottom",
+   "id": "courses-brooks-trading-course-lessons-23b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Early vs late entry probabilities",
+   "timeframe": "",
+   "context": "Reversal entries",
+   "entry": "First reversal buy ~50/50 low risk big reward; after follow-through 50-60%; breakout entry higher probability",
+   "stop": "Breakout entry needs wider stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "The first reversal buy is low risk, ~50/50, big reward; after follow-through the odds rise to 50-60%; waiting for the breakout is higher probability but wider stop and less reward. Both are positive Trader's Equations",
+   "id": "courses-brooks-trading-course-lessons-23b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "First buy after consecutive sell climaxes (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Biggest bear bar in 20+ bars followed by a decent bull bar",
+   "entry": "Buy above the bull bar",
+   "stop": "Below the bull bar",
+   "exit": "Top of the most recent sell climax",
+   "avoid": "",
+   "quote": "When the biggest bear bar in 20+ bars is followed by a decent bull bar, buy above it, stop below it, target the top of the most recent sell climax; expect ~50% win rate with a large reward multiple.",
+   "id": "courses-brooks-trading-course-lessons-23b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late biggest-bar short (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Biggest bull bar of a 20+ bar leg, then weak bar, then bear bar closing near its low",
+   "entry": "Sell below the bear bar",
+   "stop": "",
+   "exit": "Bottom of the buy climax, then a climax-height measured move",
+   "avoid": "",
+   "quote": "If the biggest bull bar of a 20+ bar leg is followed by a weak bar and then a bear bar closing near its low, sell below it, target the bottom of the buy climax, then a climax-height MM.",
+   "id": "courses-brooks-trading-course-lessons-23b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Small final flag exit/reversal (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "After 2+ consecutive climaxes, 1-4 bar pause",
+   "entry": "Arm reversal entry on a strong opposite signal bar",
+   "stop": "",
+   "exit": "Exit with-trend trades on the pause's breakout",
+   "avoid": "",
+   "quote": "After 2+ consecutive climaxes, treat any 1-4 bar pause (including an ii or one doji) as a possible final flag: exit with-trend trades on its breakout and arm a reversal entry on a strong opposite signal bar.",
+   "id": "courses-brooks-trading-course-lessons-23b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/23B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

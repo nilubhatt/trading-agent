@@ -1,0 +1,378 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+ "hash": "06c201c5e868b08e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:08:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; all candidate rules are untested predictions. Point values are Emini-based (4 ticks, 1 Emini point, 10-point breakout, 73-point reversal, 6.25-8.75 points) and not translated to the ETFs. 'Normal risk', 'strong bear signal bar', 'extremely big bars' and channel signs are only loosely defined. Probabilities (~60%) are Brooks' estimates. The 1-minute improvement is from examples, not a sample. Conflicts with signal-bar stop default (conflict 1) and B41 1x target (conflict 2) are unresolved. Stock replacement/options content is out of scope and not cataloged.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Use swing stop even when scalping",
+   "timeframe": "5-minute",
+   "context": "Bull breakout / High 2 buy entries",
+   "entry": "",
+   "stop": "Below the breakout's start or the most recent strong bull leg, not below the signal bar",
+   "exit": "",
+   "avoid": "Signal-bar stop below a High 2, which a third push down (wedge bull flag) can hit",
+   "quote": "A stop below the signal bar of a High 2 can be hit by a third push down (wedge bull flag). Below the breakout's start, or the most recent strong bull leg, is the higher-probability stop",
+   "id": "courses-brooks-trading-course-lessons-41b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "1x actual risk positive at 60%+",
+   "timeframe": "any",
+   "context": "High-probability trades (60% or more)",
+   "entry": "",
+   "stop": "",
+   "exit": "1x actual risk target is acceptable",
+   "avoid": "",
+   "quote": "At 60% or more, 1x actual risk already has a positive Trader's Equation",
+   "id": "courses-brooks-trading-course-lessons-41b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum scalp floor",
+   "timeframe": "any",
+   "context": "Profit target sizing",
+   "entry": "",
+   "stop": "",
+   "exit": "Target never below 4 ticks or 1 Emini point",
+   "avoid": "Targets below the minimum scalp",
+   "quote": "It is never below the minimum scalp: 4 ticks or 1 Emini point",
+   "id": "courses-brooks-trading-course-lessons-41b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measured move after 10-point breakout ~60% likely",
+   "timeframe": "5-minute",
+   "context": "Strong breakout of about 10 points",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move = open of bar 1 to close of bar 2; minimum/1x target rarely best",
+   "avoid": "",
+   "quote": "It is rarely the best choice: after a 10-point breakout the measured move (open of bar 1 to close of bar 2) is about 60% likely",
+   "id": "courses-brooks-trading-course-lessons-41b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Target size by setup clarity",
+   "timeframe": "any",
+   "context": "Unclear vs high-probability setups",
+   "entry": "",
+   "stop": "",
+   "exit": "Unclear setups: 2x risk; some hold for 1x initial risk",
+   "avoid": "",
+   "quote": "Unclear setups take 2x; some hold for 1x initial risk",
+   "id": "courses-brooks-trading-course-lessons-41b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take profit at measured-move turn",
+   "timeframe": "5-minute",
+   "context": "Trade reaching measured-move target",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profit as price turns down from the MM target",
+   "avoid": "",
+   "quote": "Take profit as it turns down from the MM target",
+   "id": "courses-brooks-trading-course-lessons-41b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Initial vs actual risk definitions",
+   "timeframe": "any",
+   "context": "Risk measurement",
+   "entry": "",
+   "stop": "Initial risk = distance to swing stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Initial risk is to the swing stop. Actual risk, known once price moves, is entry to 1 tick below the lowest pullback bar",
+   "id": "courses-brooks-trading-course-lessons-41b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakout usually followed by channel",
+   "timeframe": "5-minute",
+   "context": "Market cycle; a pullback ends the breakout phase",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Market cycle: BO usually followed by channel",
+   "id": "courses-brooks-trading-course-lessons-41b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Change method when breakout becomes channel",
+   "timeframe": "5-minute",
+   "context": "Channel signs: smaller bodies, top tails, bear bars, pullback every few bars, profit-taking at prior highs",
+   "entry": "Stop buying closes; buy pullbacks",
+   "stop": "",
+   "exit": "Bulls take smaller profits in channel",
+   "avoid": "Buy-the-close entries once channel signs appear",
+   "quote": "Channel signs: smaller bodies, top tails, bear bars, a pullback every few bars, bulls taking profits at prior highs (bl-41B-018, -019). Then bulls stop buying closes and buy pullbacks",
+   "id": "courses-brooks-trading-course-lessons-41b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Phase switch (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "After a P1 bull series; last 6 bars show >=2 bear bodies or big top tails and pullbacks every 2-4 bars",
+   "entry": "Stop entries above bull signal bars after 2-3 push pullbacks, or limits at the prior low",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buy-the-close (B41) entries in this phase",
+   "quote": "when the last 6 bars show ≥ 2 bear bodies or big top tails and pullbacks every 2-4 bars, stop buy-the-close entries (B41) and switch to stop entries above bull signal bars after 2-3 push pullbacks, or limits at the prior low.",
+   "id": "courses-brooks-trading-course-lessons-41b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trading range warning: bear scalpers profit",
+   "timeframe": "5-minute",
+   "context": "Bull trend; first limit-short profits, then stop-short profits = increasingly two-sided",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "First bear scalpers profit with limits above bars, then with stops below bars. Each step means a more two-sided market",
+   "id": "courses-brooks-trading-course-lessons-41b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Counter-trend profit sequence predicts range (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Trend; R20 reference range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Limit shorts above prior highs reach 0.5 × R20, then stop shorts below bear bars reach it. This predicts a trading range within 20-30 bars.",
+   "id": "courses-brooks-trading-course-lessons-41b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed strong sell signal (trap before bull breakout)",
+   "timeframe": "5-minute",
+   "context": "Bull trend; strong bear signal bar at a bear flag not triggered within 2 bars",
+   "entry": "Buy stop above the bear signal bar's high",
+   "stop": "",
+   "exit": "Measured move up, about 60% probability; two legs expected",
+   "avoid": "",
+   "quote": "A strong bear signal bar at a bear flag not triggered within 2 bars, then a trade above its high. Buy on that stop; the measured move up should be reached about 60% of the time.",
+   "id": "courses-brooks-trading-course-lessons-41b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Above trapped bear bar = Always In Long",
+   "timeframe": "5-minute",
+   "context": "Strong bulls prevent strong bear signal bar from triggering",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong bulls let a strong bear signal bar form and then keep it from triggering. Above that bar the bears give up: Always In Long, about 60% for a measured move up and two legs",
+   "id": "courses-brooks-trading-course-lessons-41b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell follow-through close after bear breakout below H2",
+   "timeframe": "5-minute",
+   "context": "Bear breakout below a High 2 bull flag",
+   "entry": "Sell close of the follow-through bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The bear mirror: sell the follow-through bar's close after a bear breakout below an H2 (bl-41B-036). The later entry has higher probability but worse risk/reward",
+   "id": "courses-brooks-trading-course-lessons-41b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Correct stop or no trade",
+   "timeframe": "any",
+   "context": "Strong breakouts with wide correct stop",
+   "entry": "",
+   "stop": "Use the correct (swing) stop; size down to fit",
+   "exit": "",
+   "avoid": "Trade if position cannot be sized to the correct stop",
+   "quote": "Size down to the correct stop; if you can't, skip",
+   "id": "courses-brooks-trading-course-lessons-41b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Strong breakout stop can be very far",
+   "timeframe": "5-minute",
+   "context": "73-point climax reversal example = 20x normal risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unless able to trade 1/20th size",
+   "quote": "a 73-point reversal (20x normal risk): don't trade it unless you can trade 1/20th size",
+   "id": "courses-brooks-trading-course-lessons-41b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Extremely big bars: do not trade",
+   "timeframe": "5-minute",
+   "context": "Extreme bar sizes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading when bars are extremely big",
+   "quote": "When extremely big bars: do not trade",
+   "id": "courses-brooks-trading-course-lessons-41b-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Extreme-bar filter (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Correct stop much larger than normal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip or size down when correct stop > ~3x normal risk or > 20-day average daily range",
+   "quote": "Skip, or size proportionally down, when the correct stop is more than about 3x normal risk or more than the 20-day average daily range.",
+   "id": "courses-brooks-trading-course-lessons-41b-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Earlier entry on 1-minute chart",
+   "timeframe": "1-minute entry, 5-minute setup",
+   "context": "Setup found on 5-minute bull leg",
+   "entry": "1-min Buy The Close after 3-5 bull closes, or limit at prior 1-min bar's low",
+   "stop": "Same stop below the 5-min bull leg",
+   "exit": "",
+   "avoid": "",
+   "quote": "a 1-min Buy The Close after 3-5 bull closes, or a limit at the prior 1-min bar's low. These were 6.25-8.75 points better than the 5-min close, with the same stop below the bull leg",
+   "id": "courses-brooks-trading-course-lessons-41b-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most traders should trade one chart",
+   "timeframe": "any",
+   "context": "1-minute entries treated as research only in this framework",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most traders should still trade one chart",
+   "id": "courses-brooks-trading-course-lessons-41b-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in only in pre-budgeted shared-stop form",
+   "timeframe": "any",
+   "context": "Brooks' scalpers add lower / scale in with catastrophic stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in beyond pre-budgeted shared-stop form",
+   "quote": "Only the pre-budgeted, shared-stop form is allowed by our guardrails.",
+   "id": "courses-brooks-trading-course-lessons-41b-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Climax buy conflicts with F40/F11",
+   "timeframe": "5-minute",
+   "context": "After >=5 trend bars ending in a big bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-side entry after climax; F40 plus extreme-bar skip is safer reading",
+   "quote": "For us, F40 plus the extreme-bar skip is the safer reading.",
+   "id": "courses-brooks-trading-course-lessons-41b-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+ "hash": "6849403acc61bcb7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:03:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary, no direct quotes. Candidate rules are untested; no stop placement given for any fade; no test results beyond cited percentages (75% channel failure, ~50/50 after climax). 'R20' undefined here. Minor reading gaps around 00:55-01:00, 12:25-12:29, 37:30-37:35. Not instrument-specific.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Every trend bar is a breakout and a small climax",
+   "timeframe": "5-minute",
+   "context": "Most breakouts fail, so most are small one-bar climaxes followed by a minor reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most breakouts fail, so most are small climaxes, usually a single bar, followed by a minor reversal",
+   "id": "courses-brooks-trading-course-lessons-29a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Climax definition for traders: late in trend (20+ bars)",
+   "timeframe": "5-minute",
+   "context": "Unsustainable move usually after 20+ bars; the same strong breakout early in a trend is just a breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "For traders, a climax is an unsustainable move late in a trend,** usually after 20+ bars; the same strong breakout early in a trend is just a breakout.",
+   "id": "courses-brooks-trading-course-lessons-29a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Classify by trend age (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "Strong breakout in the first ~10 bars = with-trend breakout; after 20+ bars = probable climax",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong breakout in the first ~10 bars = with-trend breakout; after 20+ bars = probable climax.",
+   "id": "courses-brooks-trading-course-lessons-29a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sideways after a climax",
+   "timeframe": "5-minute",
+   "context": "After one climax expect 3-10 bars of range, then ~50/50 reversal vs resumption; after 3+ consecutive climaxes ~10 bars sideways, sometimes 30-40",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-trend continuation entries during the post-climax range",
+   "quote": "Expect 3-10 bars of trading range, then roughly 50/50 between reversal and resumption; after 3+ consecutive climaxes the market is exhausted and usually goes sideways about 10 bars, sometimes 30-40",
+   "id": "courses-brooks-trading-course-lessons-29a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sideways after a climax: breakout mode (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "After a climax or 3+ consecutive climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-trend continuation",
+   "quote": "trade breakout mode, not with-trend continuation",
+   "id": "courses-brooks-trading-course-lessons-29a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Climax start is a magnet; gap test",
+   "timeframe": "5-minute",
+   "context": "After a reversal the market usually returns to 1 tick beyond the climax start (exhaustion gap); if the gap stays open it is a measuring gap pointing to a measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "after a reversal the market usually returns to 1 tick beyond the start of the climax, which closes the gap and marks it as an exhaustion gap; a gap that stays open is a measuring gap and points to a measured move",
+   "id": "courses-brooks-trading-course-lessons-29a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax-start target after confirmed reversal (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "Confirmed reversal of a late climax",
+   "entry": "Against the climax after 2+ consecutive opposite trend bars closing near their extremes",
+   "stop": "Not specified in source",
+   "exit": "First target 1 tick beyond the climax's starting bar; if broken, project a measured move",
+   "avoid": "Fading a tight trend before it pauses or reverses",
+   "quote": "After a confirmed reversal of a climax, first target 1 tick beyond the climax's starting bar; if it breaks, project a measured move.",
+   "id": "courses-brooks-trading-course-lessons-29a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late big bar = probable exhaustion (untested candidate)",
+   "timeframe": "5-minute",
+   "context": "Trend >= 20 bars and a with-trend bar >= 2 x R20 or the leg's biggest bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect brief follow-through then test of climax start",
+   "avoid": "Block same-side (with-trend) entries",
+   "quote": "Trend >= 20 bars and a with-trend bar >= 2 x R20 (or the leg's biggest bar): block same-side entries and expect a test of the climax start.",
+   "id": "courses-brooks-trading-course-lessons-29a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Confirmation before fading a climax",
+   "timeframe": "5-minute",
+   "context": "Tight trend that looks climactic; call it a climax only after it pauses or reverses",
+   "entry": "Only after 2+ consecutive opposite bars closing near their extremes",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading a tight trend just because it looks climactic",
+   "quote": "Do not fade a tight trend just because it looks climactic:** call it a climax only after it pauses or reverses, and enter only after 2+ consecutive opposite bars closing near their extremes",
+   "id": "courses-brooks-trading-course-lessons-29a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Climaxes end at support/resistance; count reasons",
+   "timeframe": "5-minute",
+   "context": "Prior high/low, moving average, trend channel line, measured-move target, wedges on several timeframes; more reasons at a level = more likely end of move",
+   "entry": "Fade a late climax only at S/R (candidate)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading climaxes away from S/R",
+   "quote": "The more reasons stack up at a level, the more likely the climax is just a vacuum test and the end of the move",
+   "id": "courses-brooks-trading-course-lessons-29a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend channel line breakouts fail ~75%",
+   "timeframe": "5-minute",
+   "context": "Breakout beyond a trend channel line",
+   "entry": "",
+   "stop": "",
+   "exit": "Candidate: target the opposite channel line",
+   "avoid": "",
+   "quote": "Trend channel line breakouts fail about 75% of the time** and return to the other side of the channel",
+   "id": "courses-brooks-trading-course-lessons-29a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Buy/sell vacuums at range edges",
+   "timeframe": "5-minute",
+   "context": "Strong moves at trading range edges are vacuum tests of support/resistance",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Chasing strong moves into range edges",
+   "quote": "At the edges of a trading range, strong moves are vacuum tests of support or resistance; do not chase them",
+   "id": "courses-brooks-trading-course-lessons-29a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Final flag after series of climaxes",
+   "timeframe": "5-minute",
+   "context": "Sideways trading late in a trend after a series of climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "Breakout from it leads to trading range or reversal near a measured move",
+   "avoid": "",
+   "quote": "Sideways trading late in a trend after a series of climaxes often becomes the final flag; a breakout from it leads to a trading range or a reversal near a measured move",
+   "id": "courses-brooks-trading-course-lessons-29a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Climax threshold conflict 10 vs 20 bars",
+   "timeframe": "5-minute",
+   "context": "rules.md uses >= 10 bars; lesson usually uses 20+ (once 10-20)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Worth testing 10 vs 20 as the threshold.",
+   "id": "courses-brooks-trading-course-lessons-29a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

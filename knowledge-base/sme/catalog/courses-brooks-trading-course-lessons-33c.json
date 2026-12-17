@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+ "hash": "0bc23e0211eb12b7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:06:14+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; candidate rules (R20 thresholds, >=3 bar breakouts, X70 variants) are untested proposals, not Brooks results. ~75% figure is Brooks's estimate. 'Strong' and 'weak' breakout are mostly undefined except in candidate rules. No ETF-specific results; last minute of video read in bursts.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Price action stop placement",
+   "timeframe": "5-minute",
+   "context": "Long entry in bull trend",
+   "entry": "",
+   "stop": "Below signal bar only if it looks like start of a strong leg; otherwise below most recent major higher low",
+   "exit": "",
+   "avoid": "Tight stop under a small High 2 signal bar after big bear bars",
+   "quote": "The stop sits where the chart says the premise is wrong: below the signal bar when it looks like the start of a strong leg (bl-33C-005), otherwise below the most recent major higher low",
+   "id": "courses-brooks-trading-course-lessons-33c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bull trend needs major higher lows",
+   "timeframe": "5-minute",
+   "context": "Higher low is major only after a strong rally to a new high",
+   "entry": "",
+   "stop": "Below major higher low, not minor higher low",
+   "exit": "",
+   "avoid": "Using a minor higher low as stop level",
+   "quote": "A higher low becomes major only after a strong rally to a new high. Below a major higher low the bull trend is probably over; a minor higher low is not a stop level",
+   "id": "courses-brooks-trading-course-lessons-33c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One shared stop for all entries after a breakout",
+   "timeframe": "5-minute",
+   "context": "Bought after strong breakout via close, stop or limit",
+   "entry": "",
+   "stop": "Below the higher low before the breakout, for all entries",
+   "exit": "",
+   "avoid": "",
+   "quote": "all entries share the stop below the higher low before that breakout. Later entries have a wider stop but higher probability",
+   "id": "courses-brooks-trading-course-lessons-33c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail after each strong breakout",
+   "timeframe": "5-minute",
+   "context": "Trend with successive strong breakouts to new extremes",
+   "entry": "",
+   "stop": "Raise to below new major higher low after each strong breakout to new high; bears: stair-step above each new major lower high",
+   "exit": "Stopped out on trail",
+   "avoid": "",
+   "quote": "After each strong breakout to a new high, raise the stop to below the new major higher low",
+   "id": "courses-brooks-trading-course-lessons-33c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tighten/exit when trend weakens",
+   "timeframe": "5-minute",
+   "context": "Weak breakout, many small bars with tails, overlap, stairs or wedge = trading range may be forming",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit on a reversal rather than waiting for far stop; at wedge top exit longs below the bear bar",
+   "avoid": "Shorting a wedge top after three strong bull bars",
+   "quote": "exit on a reversal rather than waiting for the far stop",
+   "id": "courses-brooks-trading-course-lessons-33c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Big up, big down: skip first buy signal",
+   "timeframe": "5-minute",
+   "context": "Big bull move followed by big bear move",
+   "entry": "Wait for second buy entry, skip the first",
+   "stop": "",
+   "exit": "",
+   "avoid": "First buy signal",
+   "quote": "After it, skip the first buy signal and wait for a second entry",
+   "id": "courses-brooks-trading-course-lessons-33c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Any reasonable stop equals out over ~100 trades",
+   "timeframe": "5-minute",
+   "context": "Four trail levels: breakout bar, breakout leg, 50% pullback or money stop, start of trend",
+   "entry": "",
+   "stop": "Any of the four reasonable levels",
+   "exit": "",
+   "avoid": "Stops far too tight or far too wide",
+   "quote": "Tight stops lose less per loss but more often; after about 100 trades results are about the same. Only a stop far too tight or far too wide loses",
+   "id": "courses-brooks-trading-course-lessons-33c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakeven stops have no basis",
+   "timeframe": "any",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Moving stop to breakeven",
+   "quote": "Moving the stop to breakeven has no mathematical basis",
+   "id": "courses-brooks-trading-course-lessons-33c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late sell climax",
+   "timeframe": "5-minute",
+   "context": "Biggest bear breakout bar 20+ bars into a bear trend, below the channel; ~75% chance price gets back above it",
+   "entry": "Bulls buy it",
+   "stop": "",
+   "exit": "Bears exit on reversal up or on close of third consecutive strong bull bar",
+   "avoid": "Bears waiting for their stop",
+   "quote": "The biggest bear breakout 20+ bars into a bear trend, below the channel, is probably exhaustive: ~75% chance price gets back above it.",
+   "id": "courses-brooks-trading-course-lessons-33c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Alternative stop when structural stop too far",
+   "timeframe": "5-minute",
+   "context": "Structural stop too distant",
+   "entry": "",
+   "stop": "50% pullback, resistance, or money stop",
+   "exit": "",
+   "avoid": "Stop above a single bull bar after selling the close in a strong bear (too tight)",
+   "quote": "traders use a 50% pullback, resistance or a money stop instead (bl-33C-053). A stop above a single bull bar after selling the close in a strong bear is too tight",
+   "id": "courses-brooks-trading-course-lessons-33c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in with wide stop conflicts with guardrail",
+   "timeframe": "5-minute",
+   "context": "Some bulls keep wide stop and scale in on deep pullback",
+   "entry": "",
+   "stop": "One shared stop, total <= $100",
+   "exit": "",
+   "avoid": "Un-budgeted scale-in",
+   "quote": "Scaling in on a deep pullback with a wide stop (bl-33C-025) runs into conflict 7 / guardrail 7. Only a pre-budgeted form (one shared stop, total <= $100) could be tested.",
+   "id": "courses-brooks-trading-course-lessons-33c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

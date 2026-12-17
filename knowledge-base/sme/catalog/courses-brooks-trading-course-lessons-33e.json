@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+ "hash": "8935bca48a4993ce",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:06:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is paraphrased notes; no test results reported—60% breakout odds is Brooks's claim, untested. Candidate rules (R20 multiples, 3x R20 breakout bar) are the note-writer's proposals. Exact stop for big breakout trade not given. Conflicts: initial vs actual risk targets (X80), pure bracket vs early exit (X65), scaling in only pre-budgeted. Last minute read in bursts.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Wide stop buys probability; exit when premise is gone",
+   "timeframe": "intraday",
+   "context": "Wide stop gives the premise time to work; tight stop has good risk/reward but low probability",
+   "entry": "",
+   "stop": "Wide stop, never planned to be hit",
+   "exit": "Exit as soon as the premise is gone, not at the stop",
+   "avoid": "Waiting for the wide stop to be hit",
+   "quote": "It buys probability: a tight stop has good risk/reward but low probability. Its purpose is to give the premise time to work. Never plan to let it be hit, and exit as soon as the premise is gone",
+   "id": "courses-brooks-trading-course-lessons-33e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Give-up bars after failed wedge-flag breakout end premise",
+   "timeframe": "5m",
+   "context": "Failed wedge-flag breakout followed by give-up bars",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit even if wide stop is still in place",
+   "avoid": "",
+   "quote": "Give-up bars after a failed wedge-flag breakout are such a premise change, even with a wide stop in place",
+   "id": "courses-brooks-trading-course-lessons-33e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Pay for wide stops with smaller size",
+   "timeframe": "any",
+   "context": "Wider stops or scaling in",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Raising dollars at risk when widening stop or scaling in",
+   "quote": "Wider stops, and scaling in, must not raise the dollars at risk, so trade smaller.",
+   "id": "courses-brooks-trading-course-lessons-33e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Price-action stop menu",
+   "timeframe": "5m",
+   "context": "Choosing protective stop",
+   "entry": "",
+   "stop": "Beyond signal bar (simplest); beyond leg top/bottom (preferred when close, price often runs 1-2 ticks past signal bar); 2x signal-bar height from entry; just beyond big bar midpoint (allows 50% pullback)",
+   "exit": "",
+   "avoid": "",
+   "quote": "beyond the top or bottom of the leg; Brooks's preference when it is close, because price often runs a tick or two past the signal bar",
+   "id": "courses-brooks-trading-course-lessons-33e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Money stop defaults",
+   "timeframe": "intraday",
+   "context": "Fixed-distance stop regardless of price action",
+   "entry": "",
+   "stop": "10 or 20 ticks, rounded up to clear signal bar; or ~1 average trend bar; or 10-20% of average daily range",
+   "exit": "",
+   "avoid": "",
+   "quote": "10-20% of the average daily range",
+   "id": "courses-brooks-trading-course-lessons-33e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measured-move stops",
+   "timeframe": "intraday",
+   "context": "Stop placement based on where opposite traders take profit",
+   "entry": "",
+   "stop": "Just beyond the measured move target of opposite traders (range height, signal/climax bar height, H&S height, measuring gap)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Put the stop just beyond where opposite traders would take profit",
+   "id": "courses-brooks-trading-course-lessons-33e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Big breakout from 50-bar range",
+   "timeframe": "5m",
+   "context": "Trading range of ~50 bars; bear bar far bigger than recent bars breaks out with follow-through",
+   "entry": "Sell the close (of follow-through bar)",
+   "stop": "Initial risk basis (stop not exactly specified)",
+   "exit": "Minimum target 1x initial risk; measured move from open of first breakout bar to close of last",
+   "avoid": "",
+   "quote": "That gives at least 60% odds of a measured move from the open of the first breakout bar to the close of the last. Sell the close; the minimum target is 1x initial risk.",
+   "id": "courses-brooks-trading-course-lessons-33e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed breakout below obvious stop (nested wedge bottom)",
+   "timeframe": "5m",
+   "context": "H&S bottom breaks below obvious stop with big bear bar, no follow-through (bull inside bar), becomes nested wedge bottom",
+   "entry": "Buy second entry (above bull inside bar per candidate rule)",
+   "stop": "Wide stop below the stop run",
+   "exit": "",
+   "avoid": "",
+   "quote": "That breakout got no follow-through (a bull inside bar) and became a nested wedge bottom. Bulls with wide stops stayed in; others bought the second entry",
+   "id": "courses-brooks-trading-course-lessons-33e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal from tight bear channel is minor",
+   "timeframe": "5m",
+   "context": "First reversal up from tight bear channel; likelier after consecutive sell climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum expectation ten bars and two legs",
+   "avoid": "Expecting major trend reversal",
+   "quote": "The first reversal up from a tight bear channel is more likely a bull leg in a range. The minimum expectation is ten bars and two legs, and that is likelier after consecutive sell climaxes",
+   "id": "courses-brooks-trading-course-lessons-33e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit long on bear follow-through below bull flag",
+   "timeframe": "5m",
+   "context": "Bear breakout below bull flag gets bear follow-through bar (untested candidate)",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit long at follow-through bar close",
+   "avoid": "",
+   "quote": "When a bear breakout below the bull flag gets a bear follow-through bar, exit the long at its close.",
+   "id": "courses-brooks-trading-course-lessons-33e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

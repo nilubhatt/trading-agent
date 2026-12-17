@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+ "hash": "be80fa32e616acba",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:10:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All probabilities are Brooks's estimates from Emini examples, not test results; candidate rules are untested. Stop placement for most setups is vague. Scaling-in advice (bl-42C-005, -073) conflicts with guardrails. Caption errors noted at 12:51 and 35:58 were corrected by the note author.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "First reversal of strong trend is usually minor",
+   "timeframe": "5-minute (Emini examples)",
+   "context": "Strong trend; first reversal usually becomes a flag or trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting an immediate opposite strong trend",
+   "quote": "Strong trends rarely flip straight into opposite strong trends.",
+   "id": "courses-brooks-trading-course-lessons-42c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Credible reversal in a range ~40%",
+   "timeframe": "5-minute",
+   "context": "Market already in a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only once the market is in a range does a credible reversal pattern have about a 40% chance of becoming a real trend reversal",
+   "id": "courses-brooks-trading-course-lessons-42c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Climax fade scalp",
+   "timeframe": "5-minute",
+   "context": "Buy or sell climax",
+   "entry": "Sell a buy climax (sell the close after the climax bar) or buy a sell climax",
+   "stop": "In a tight channel: wide, about a measured move of the final leg",
+   "exit": "Scalp: test of the climax's far end; swing only after minor reversal with pressure, resumption and second reversal (MTR)",
+   "avoid": "Swing targets by default",
+   "quote": "Fading a climax is a scalp by default.",
+   "id": "courses-brooks-trading-course-lessons-42c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Tight channel first reversal minor",
+   "timeframe": "5-minute",
+   "context": "Tight channel; first reversal ~70-80% minor, followed by test of extreme",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing usually needs at least a micro double bottom",
+   "avoid": "Expecting a V-bottom",
+   "quote": "That is about 70-80% likely, and is followed by a test of the extreme. A V-bottom is unlikely, and a swing usually needs at least a micro double bottom",
+   "id": "courses-brooks-trading-course-lessons-42c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Double top in tight range after buy climax",
+   "timeframe": "5-minute",
+   "context": "Tight range of at least 10 bars after a late buy climax; TTR after climax ~50% MTR",
+   "entry": "Sell below a decent bear signal bar at the double top",
+   "stop": "Above the signal bar",
+   "exit": "Target at least 2x risk; ~40% for two legs down",
+   "avoid": "Ranges shorter than 10 bars; untested, conflicts with filter F81",
+   "quote": "A double top there with a decent signal bar is about 40% for two legs down, with reward at least 2x risk. Wait until the range is at least 10 bars.",
+   "id": "courses-brooks-trading-course-lessons-42c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late sell after confirmed range breakout",
+   "timeframe": "5-minute",
+   "context": "Alternative to early double-top sell",
+   "entry": "Sell the close after 3 consecutive bear bars close below the range plus a follow-through close",
+   "stop": "Above those bars",
+   "exit": "",
+   "avoid": "",
+   "quote": "The alternative is to sell after a breakout of 3 consecutive bear bars plus follow-through: higher probability, worse risk/reward",
+   "id": "courses-brooks-trading-course-lessons-42c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening move odds",
+   "timeframe": "5-minute, open",
+   "context": "Open; after bear trend day; after range day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong move on the open is about 50% in the wrong direction. After a bear trend day: 50% chance of follow-through selling on the open, and 75% chance of two legs sideways to up starting by the end of the second hour, lasting about 20 bars.",
+   "id": "courses-brooks-trading-course-lessons-42c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range-day breakdown fails",
+   "timeframe": "5-minute",
+   "context": "After a range day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a range day, a strong break below that range fails at least 50% of the time",
+   "id": "courses-brooks-trading-course-lessons-42c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exhaustion vs measuring gap odds",
+   "timeframe": "5-minute",
+   "context": "Top of range with tailed breakout and follow-through bars: 60% sideways/down vs 40% measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the bears' pullback only tests the breakout point and the gap stays open, favour the measuring gap",
+   "id": "courses-brooks-trading-course-lessons-42c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets vs actual risk",
+   "timeframe": "5-minute",
+   "context": "High-probability setup",
+   "entry": "",
+   "stop": "Reduce size when stop is far",
+   "exit": "1x actual risk acceptable at high probability; if actual risk tiny, hold for measured move or next resistance",
+   "avoid": "",
+   "quote": "1x actual risk is acceptable when the probability is high, but not sensible when actual risk is tiny: hold for the measured move or the next resistance.",
+   "id": "courses-brooks-trading-course-lessons-42c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "2nd Leg Trap: no limit buys at range top",
+   "timeframe": "5-minute",
+   "context": "Strong second leg in a range; 80% of range breakout attempts fail",
+   "entry": "Buy only with a stop once it stabilizes; or sell early (small risk, lower probability) or after 3-5 bear bars (higher probability, wider stop)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit buys near top of range after bad follow-through",
+   "quote": "Never buy with a limit near the top of a range after bad follow-through; wait to buy with a stop once it stabilizes.",
+   "id": "courses-brooks-trading-course-lessons-42c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak trend small climax: scalp",
+   "timeframe": "5-minute",
+   "context": "Rally without consecutive big bars = bull leg in range",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp to range edges; doji or tailed bar after entry means scalp, not swing",
+   "avoid": "Swinging",
+   "quote": "Its climax and its reversal are both small, so scalp to the range edges. Check follow-through: a doji or tailed bar after the entry means scalp, not swing",
+   "id": "courses-brooks-trading-course-lessons-42c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Consecutive sell climaxes at support",
+   "timeframe": "5-minute",
+   "context": "3-5 sell climaxes, last and strongest at support (prior-day level, 60-min MA); expect TBTL sideways to up",
+   "entry": "Buy above a strong bull bar; re-buy big bull bar plus follow-through",
+   "stop": "Below signal bar (candidate rule)",
+   "exit": "Measured move to climax top, or TBTL",
+   "avoid": "Expecting much upside if rally shows buy climaxes with bad follow-through",
+   "quote": "Buy above a strong bull bar, and re-buy a big bull bar plus follow-through for a measured move to the climax top.",
+   "id": "courses-brooks-trading-course-lessons-42c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Minor climactic reversal pause",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A minor climactic reversal usually causes a pause of about 10 bars, after which the market decides to resume or reverse. It rarely leads to a major reversal",
+   "id": "courses-brooks-trading-course-lessons-42c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "End-of-session scalp-only gate",
+   "timeframe": "5-minute",
+   "context": "3 or fewer bars left (candidate, untested; another example with 10 bars left still gave a swing)",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp targets only on reversal entries",
+   "avoid": "",
+   "quote": "With 3 or fewer bars left, allow only scalp targets on reversal entries.",
+   "id": "courses-brooks-trading-course-lessons-42c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

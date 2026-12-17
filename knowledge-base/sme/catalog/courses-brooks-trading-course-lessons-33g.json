@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+ "hash": "e5dd5f86a909eefc",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:07:21+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is paraphrased notes; no test results. Exact stop for double-top and failed-flag setups not given. 'Perfect' test threshold (<=0.1 x R20) and 80% near-miss are analyst's candidate definitions. 'Late breakout' and 'strong' not defined. Wider stop after buy climax mentioned without detail.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Breakeven stops have no mathematical basis",
+   "timeframe": "intraday",
+   "context": "Stop placement in any trade",
+   "entry": "",
+   "stop": "Where price action says the premise fails, not at entry price; same logical stop regardless of entry point within leg",
+   "exit": "Moving to breakeven acceptable when confused/upset, or premise gone and price near entry",
+   "avoid": "Default breakeven stops",
+   "quote": "The stop belongs where the price action says the premise fails, not at the entry price.",
+   "id": "courses-brooks-trading-course-lessons-33g-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalp near-miss breakeven",
+   "timeframe": "intraday",
+   "context": "Scalp gets within about 10-20% of target then reverses",
+   "entry": "",
+   "stop": "Move to breakeven since remaining risk is 4-5x remaining reward",
+   "exit": "",
+   "avoid": "",
+   "quote": "A scalp that gets within about 10-20% of target and reverses now risks 4-5x the remaining reward, so the probability is no longer good enough",
+   "id": "courses-brooks-trading-course-lessons-33g-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Second breakout test breakeven (swing)",
+   "timeframe": "intraday",
+   "context": "Swing long; one pullback below entry allowed; trend then resumes with another breakout",
+   "entry": "",
+   "stop": "Initial stop through first pullback; after trend resumes (new post-entry high) move stop to breakeven (candidate: entry - 1 tick)",
+   "exit": "Second return to entry or below higher low = range or reversal",
+   "avoid": "",
+   "quote": "Swing traders allow one pullback below entry. Once the trend resumes with another breakout, a second return to entry (or below the higher low) means a range or a reversal, so they move the stop to breakeven",
+   "id": "courses-brooks-trading-course-lessons-33g-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Perfect breakout test",
+   "timeframe": "intraday",
+   "context": "Pullback misses breakeven stop by 1-2 ticks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pullback that misses the breakeven stop by a tick or two shows that strong bulls defended it, which raises the chance of a swing",
+   "id": "courses-brooks-trading-course-lessons-33g-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed double bottom bull flag (third test)",
+   "timeframe": "intraday",
+   "context": "Two tests of breakout point formed double bottom; third test breaks it",
+   "entry": "Candidate: sell stop 1 tick below double bottom low",
+   "stop": "Not specified",
+   "exit": "Measured move down (double top height)",
+   "avoid": "",
+   "quote": "If a third test then breaks the double bottom, the strong bull flag has failed: a double top lower-high reversal with a measured move down",
+   "id": "courses-brooks-trading-course-lessons-33g-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bottom of last strong breakout as magnet",
+   "timeframe": "intraday",
+   "context": "Bull trend after late strong breakout",
+   "entry": "Bulls buy with limits at and just above it",
+   "stop": "",
+   "exit": "",
+   "avoid": "Below it premise switches from trend to trading range",
+   "quote": "It is a magnet that gets tested about half the time after a late breakout, usually a bit below",
+   "id": "courses-brooks-trading-course-lessons-33g-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small risk means small probability",
+   "timeframe": "intraday",
+   "context": "Tight stops",
+   "entry": "Re-entry after stop-out is fine while premise holds",
+   "stop": "Alternative: wider stop below the leg or trend",
+   "exit": "",
+   "avoid": "",
+   "quote": "Tight stops get hit often. Re-entering after a stop-out is fine while the premise holds, and many bulls instead use a wider stop below the leg or the trend",
+   "id": "courses-brooks-trading-course-lessons-33g-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Double top in 20+ bar tight trading range",
+   "timeframe": "intraday",
+   "context": "Tight range of 20+ bars, double top with decent sell signal bar",
+   "entry": "Candidate: short below bear signal bar",
+   "stop": "Not specified",
+   "exit": "Candidate: measured move of double top height",
+   "avoid": "Conflicts with F81 stop-entry block in TTR",
+   "quote": "Double top in a tight range of 20+ bars** with a decent sell signal bar: about 40% chance of a swing down",
+   "id": "courses-brooks-trading-course-lessons-33g-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scalping math",
+   "timeframe": "intraday",
+   "context": "Stop usually bigger than target for scalps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalps without 70-90% win rate; swing with reward >= 2x risk needs ~40%",
+   "quote": "The stop is usually bigger than the target, so a scalper needs a 70-90% win rate.",
+   "id": "courses-brooks-trading-course-lessons-33g-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No stop entries in tight trading range",
+   "timeframe": "intraday",
+   "context": "Tight trading range (e.g. 3-5 small overlapping bars with prominent tails)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry scalps in TTR; five such scalps all lost",
+   "quote": "Never use stop entries in a tight trading range: five stop-entry scalps there were all losers",
+   "id": "courses-brooks-trading-course-lessons-33g-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skilled scalper scale-in",
+   "timeframe": "intraday",
+   "context": "Trade goes against scalper",
+   "entry": "Scale in at wedge bull flags or 50% pullback; second entry at least one scalp's size below first",
+   "stop": "Swing stop as catastrophic stop (candidate: shared stop, total risk <= $100)",
+   "exit": "Profit at least 1x actual risk; candidate exit both at unit 1 entry if disappointed",
+   "avoid": "Unbudgeted scaling in (conflict 7)",
+   "quote": "They use swing stops as catastrophic stops and scale in at wedge bull flags or at a 50% pullback",
+   "id": "courses-brooks-trading-course-lessons-33g-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33G.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

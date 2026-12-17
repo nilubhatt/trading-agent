@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+ "hash": "d03ae9c98714ca91",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:06:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; stop levels for most setups (climax sell, micro-channel sell, conversion buy) and profit targets are not specified. 'Decent size bodies' for premise-change bars has no size threshold. Probabilities (~60%, ~50/50) are Brooks's claims, untested; all candidate rules are untested. Scale-ins only testable in pre-budgeted form under the $100 guardrail. No instrument-specific notes.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Major pullbacks define the trend",
+   "timeframe": "intraday 5-min",
+   "context": "Bull trend = series of higher lows; major higher low = low before strong breakout to new high, ideally bottom of first deep pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Minor higher low can break without ending the bull trend",
+   "quote": "a minor higher low can break without ending it, but below a major higher low (the low before a strong breakout to a new high, ideally the bottom of the first deep pullback) the market is a range or a bear trend",
+   "id": "courses-brooks-trading-course-lessons-33d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Major lower high in bear trend",
+   "timeframe": "intraday 5-min",
+   "context": "Bear mirror of major higher low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat a lower high halfway down the leg as major",
+   "quote": "a major lower high is the top of the current bear leg, not a lower high halfway down",
+   "id": "courses-brooks-trading-course-lessons-33d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop below most recent major higher low",
+   "timeframe": "intraday 5-min",
+   "context": "In a trend, after each strong breakout",
+   "entry": "",
+   "stop": "Below most recent major higher low (mirror for shorts)",
+   "exit": "Stopped out below major higher low",
+   "avoid": "",
+   "quote": "**Trail after each strong breakout** to below the most recent major higher low",
+   "id": "courses-brooks-trading-course-lessons-33d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak breakout reversal = range, switch to scalping",
+   "timeframe": "intraday 5-min",
+   "context": "Price breaks the low of a weak bull breakout or high of a weak bear breakout",
+   "entry": "Buy low, sell high, scalp",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop swing trading",
+   "quote": "Breaking the low of a weak bull breakout, or the high of a weak bear breakout, more likely starts a range: stop swing trading and switch to buy low, sell high, scalp",
+   "id": "courses-brooks-trading-course-lessons-33d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ranges resist becoming trends",
+   "timeframe": "intraday 5-min",
+   "context": "Breakouts above minor highs with bad follow-through inside a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating such breakouts as new trends",
+   "quote": "Ranges resist becoming trends, so breakouts above minor highs with bad follow-through are bull legs in a range",
+   "id": "courses-brooks-trading-course-lessons-33d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-to-trend conversion",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range",
+   "entry": "Close above top of whole range plus a follow-through bar (possible measuring gap)",
+   "stop": "Not specified",
+   "exit": "Expect two legs and measured move equal to range height",
+   "avoid": "",
+   "quote": "A close above the top of the whole range with a follow-through bar (possible measuring gap) turns a range into a trend; expect two legs and a measured move of the range height",
+   "id": "courses-brooks-trading-course-lessons-33d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Premise-change exit after late climax",
+   "timeframe": "intraday 5-min",
+   "context": "Long after a late four-bar buy climax (~60% exhaustion)",
+   "entry": "",
+   "stop": "Far protective stop exists but don't wait for it",
+   "exit": "Exit after 3-4 bear bars closing on their lows; most bulls exit below first strong bear bar",
+   "avoid": "Waiting for far stop to be hit",
+   "quote": "After a late four-bar buy climax (~60% exhaustion) and three or four bear bars closing on their lows, exit rather than wait for the far stop; most bulls exit below the first strong bear bar",
+   "id": "courses-brooks-trading-course-lessons-33d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Premise-change exit mirror and other triggers",
+   "timeframe": "intraday 5-min",
+   "context": "Shorts after 3-4 strong bull bars; longs after micro double top or three-bar bear breakout below bull flag",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit early on these signals",
+   "avoid": "",
+   "quote": "The same holds for shorts after three or four strong bull bars (bl-33D-042, -043) and for longs after a micro double top or a three-bar bear breakout below the bull flag",
+   "id": "courses-brooks-trading-course-lessons-33d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "50/50 at wedge-top breakouts and stop runs",
+   "timeframe": "intraday 5-min",
+   "context": "Breakout above wedge top or move through logical stop level",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakout above a wedge top, and any move through a logical stop level, are about 50/50 to reach a measured move or fail",
+   "id": "courses-brooks-trading-course-lessons-33d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late triangle as final flag",
+   "timeframe": "intraday 5-min",
+   "context": "20+ bar triangle late in bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 20+ bar triangle late in a bull trend often becomes the final flag; with bad follow-through ~60% falls to the climax bottom",
+   "id": "courses-brooks-trading-course-lessons-33d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell after late buy climax: early vs late entry",
+   "timeframe": "intraday 5-min",
+   "context": "After late buy climax",
+   "entry": "Sell right after climax, or wait for 3-4 bear bars and sell the close",
+   "stop": "Later entry has farther stop (candidate test: above climax high)",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Selling right after the climax vs waiting for three or four bear bars and selling the close: the later entry has a farther stop and a higher probability; both reasonable",
+   "id": "courses-brooks-trading-course-lessons-33d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Farther of two close stops in a range",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range with two close logical stop levels",
+   "entry": "",
+   "stop": "Use the farther one",
+   "exit": "",
+   "avoid": "Nearer stop, often run before reversal",
+   "quote": "With two close logical stops, use the farther one, because the market often runs the nearer one and reverses",
+   "id": "courses-brooks-trading-course-lessons-33d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Scale-in bears at range top",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range",
+   "entry": "Sell test of the top; scale in",
+   "stop": "Candidate form: one shared stop, total risk <= $100",
+   "exit": "Exit first unit at breakeven",
+   "avoid": "",
+   "quote": "Scale-in bears sell the test of the top and exit the first unit at breakeven",
+   "id": "courses-brooks-trading-course-lessons-33d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell first reversal up in tight bear channel",
+   "timeframe": "intraday 5-min",
+   "context": "7-bar bear micro channel; first reversal is minor",
+   "entry": "Limit sell at prior bar's high",
+   "stop": "Relies on protective stop (level not specified)",
+   "exit": "Not specified",
+   "avoid": "Parabolic wedge and strong bull close are warning signs",
+   "quote": "Bears sell the first reversal up in a 7-bar bear micro channel, with a limit order at the prior bar's high, relying on the stop; a parabolic wedge and a strong bull close are the warning signs",
+   "id": "courses-brooks-trading-course-lessons-33d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Truncated wedge counts",
+   "timeframe": "intraday 5-min",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "truncated wedge still counts as a wedge",
+   "id": "courses-brooks-trading-course-lessons-33d-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict: pure bracket vs early exit",
+   "timeframe": "intraday 5-min",
+   "context": "X65 pure bracket has no early exit, conflicting with premise-change exit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "X65 (pure bracket, no early exit) versus \"don't wait for the stop\" once the premise changes",
+   "id": "courses-brooks-trading-course-lessons-33d-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+ "hash": "b78232d774ca3c1f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:05:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase; candidate rules are untested and their numeric thresholds (12 bars, 3 bars, 8+ bars) are the note-writer's operationalizations. No stops given for several entries (bear-ii sell, wedge-bottom breakout short). Option-hedging percentages are estimates. Lateness thresholds (10/20/30 bars) conflict across sources and need testing. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Option-firm hedging adds to sell climaxes",
+   "timeframe": "intraday/daily",
+   "context": "Market falling; option-selling firms' sold puts gain value faster (rising gamma)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "To limit their losses the firms sell the underlying, which adds to sell climaxes. They are neither bullish nor bearish",
+   "id": "courses-brooks-trading-course-lessons-29e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Up to ~50% of severe sell-climax series can be hedging",
+   "timeframe": "daily",
+   "context": "Severe series of sell climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks estimates up to ~50% of a severe series of sell climaxes can be hedging. He says it is confirmed by a reversal up or no follow-through selling the next day",
+   "id": "courses-brooks-trading-course-lessons-29e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy climaxes smaller than sell climaxes",
+   "timeframe": "any",
+   "context": "Institutions buy value, fewer chase rallies, call sellers face less gamma pressure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "So buy climaxes are generally smaller and less extreme than sell climaxes",
+   "id": "courses-brooks-trading-course-lessons-29e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Consecutive sell climaxes = wedge bottom; bear channel = bull flag odds",
+   "timeframe": "5m",
+   "context": "3+ sell climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "3+ sell climaxes form a wedge bottom. A bear channel is a bull flag, with ~75% bull BO or sideways-up and only ~25% strong bear BO and a measured move down. A bear BO below a wedge bottom fails ~50% of the time",
+   "id": "courses-brooks-trading-course-lessons-29e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong bear breakout below wedge bottom: sell first pullback",
+   "timeframe": "5m",
+   "context": "Breakout of 3+ bear bars closing near lows, one big bear bar, no bull bar within 3 bars (candidate rule, untested)",
+   "entry": "Skip wedge-bottom buy; sell below first bull reversal bar for a second leg",
+   "stop": "Not specified",
+   "exit": "Target at least the breakout low; DT bear flag measured move possible",
+   "avoid": "Buying the wedge bottom in this case",
+   "quote": "Sell below the first bull reversal bar for a second leg; target at least the breakout low.",
+   "id": "courses-brooks-trading-course-lessons-29e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trapped traders sell first pullback after unlikely bear BO",
+   "timeframe": "5m",
+   "context": "Bear BO below consecutive climaxes; cycle restarts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trapped bulls and bears both sell the first pullback, so at least two small legs down are likely",
+   "id": "courses-brooks-trading-course-lessons-29e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Biggest late climax = exhaustion",
+   "timeframe": "5m",
+   "context": "Final, biggest climax 20+ bars into trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating it as acceleration",
+   "quote": "a final, biggest sell (or buy) climax 20+ bars into a trend is usually an exhaustion gap and a sell (buy) vacuum to support (resistance) or a measured-move target, not acceleration",
+   "id": "courses-brooks-trading-course-lessons-29e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "~75% TBTL or TR after exhaustion climax",
+   "timeframe": "5m",
+   "context": "After final climax; sometimes a second stronger climax first",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "there is a ~75% chance of a TBTL reversal or TR. Sometimes a second, even stronger climax is needed first",
+   "id": "courses-brooks-trading-course-lessons-29e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Correction length: 10 bars, 2 legs; half the trend's bars",
+   "timeframe": "highest timeframe showing pattern",
+   "context": "After climax ending a channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-trend entries during the correction",
+   "quote": "the minimum is ten bars and two legs, counted on the highest timeframe that shows the same pattern. After a 30-50 bar channel the reversal usually lasts about half as many bars (20+)",
+   "id": "courses-brooks-trading-course-lessons-29e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Final-climax buy on a stop",
+   "timeframe": "5m",
+   "context": "Late biggest bear climax at measured-move or support level (candidate rule, untested)",
+   "entry": "Buy 1 tick above first (or second) bull bar after climax",
+   "stop": "Below climax low",
+   "exit": "Target climax top",
+   "avoid": "",
+   "quote": "buy 1 tick above the first (or second) bull bar that follows; stop below the climax low; target the climax top",
+   "id": "courses-brooks-trading-course-lessons-29e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop entry higher probability than buying climax close",
+   "timeframe": "5m",
+   "context": "Final big bear bar",
+   "entry": "Experienced traders buy close of final big bear bar; stop above next bull bar is higher probability",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "experienced traders buy the close of the final big bear bar, but a stop entry above the next bull bar is higher probability",
+   "id": "courses-brooks-trading-course-lessons-29e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell final buy climax close / bear ii",
+   "timeframe": "5m",
+   "context": "Final buy climax",
+   "entry": "Sell close of final climax and the bear ii that follows",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "On the buy side, bulls and bears sell the close of the final climax and the bear ii that follows.",
+   "id": "courses-brooks-trading-course-lessons-29e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Micro channel first-reversal filter",
+   "timeframe": "5m",
+   "context": "Micro channel of 8+ bars",
+   "entry": "Require micro double top/bottom",
+   "stop": "",
+   "exit": "",
+   "avoid": "First counter reversal bar",
+   "quote": "A micro channel of 8+ bars means the first reversal usually fails and a micro DT is needed",
+   "id": "courses-brooks-trading-course-lessons-29e-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight TR after climax ~50/50",
+   "timeframe": "5m",
+   "context": "~30 sideways bars after climax, breakout mode",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After ~30 sideways bars, resumption and reversal are about 50/50. Here a DT lower-high MTR (~40% two legs down) competed with a triangle bull flag (~50/50).",
+   "id": "courses-brooks-trading-course-lessons-29e-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Short after strong bear BO bars: higher probability, wider stop",
+   "timeframe": "5m",
+   "context": "After 2-3 strong bear breakout bars",
+   "entry": "Short after the BO bars",
+   "stop": "Wider stop needed",
+   "exit": "",
+   "avoid": "",
+   "quote": "A short after 2-3 strong bear breakout bars is higher probability but needs a wider stop",
+   "id": "courses-brooks-trading-course-lessons-29e-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Climactic selloff next-day confirmation",
+   "timeframe": "5m",
+   "context": "Session with 3+ consecutive sell climaxes (candidate rule, untested)",
+   "entry": "Favour longs or range trades",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trend shorts",
+   "quote": "If there is no new low in its first 12 bars, or it reverses above the prior day's last swing high, mark the selloff as climactic (hedging-driven): skip trend shorts and favour longs or range trades.",
+   "id": "courses-brooks-trading-course-lessons-29e-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late biggest climax: don't trade its close with trend",
+   "timeframe": "5m",
+   "context": "Biggest trend bar 20+ bars in after prior climaxes (candidate, untested)",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect return through breakout point, then test of climax far end",
+   "avoid": "Trading the close in trend direction",
+   "quote": "do not trade its close in the trend direction. Expect price back through the climax's breakout point, then a test of the climax's far end.",
+   "id": "courses-brooks-trading-course-lessons-29e-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

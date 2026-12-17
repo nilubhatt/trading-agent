@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+ "hash": "86404062c87e8315",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:05:59+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; no instrument-specific or tested results. Candidate rules untested. Exact profit targets for wedge re-entries and bear-close buys not specified. Last minute of video read in short bursts. 50/50 and 60% figures are Brooks's estimates, not measured.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "After a stop is hit, odds about 50/50",
+   "timeframe": "any",
+   "context": "Triangle or any range is breakout mode",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A triangle (or any range) is breakout mode: about half of breakouts succeed and half fail and reverse.",
+   "id": "courses-brooks-trading-course-lessons-33b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop runs fuel breakouts",
+   "timeframe": "any",
+   "context": "Bears stopped out above a double top add to the bull breakout; a strong range breakout usually gives 2 legs and a measured move of the range height",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong breakout of a range usually gives at least two legs and a measured move of the range height",
+   "id": "courses-brooks-trading-course-lessons-33b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Re-entry after stop at wedge top (second entry)",
+   "timeframe": "5-min (candidate)",
+   "context": "Short at wedge top stopped out but premise holds; breakout above wedge fails",
+   "entry": "Sell again on the second entry; candidate: below next bear signal bar if breakout fails within 5 bars",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "A short at a wedge top may be early and low probability. If the breakout above the wedge fails, sell again on the second entry",
+   "id": "courses-brooks-trading-course-lessons-33b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Correct stop after strong breakout: below breakout/leg low",
+   "timeframe": "any",
+   "context": "Strong breakout, breakout bar ~5x average size",
+   "entry": "Any style (close, bear close, limit, high 1)",
+   "stop": "Below the bottom of the breakout or current leg; never an average-size money stop",
+   "exit": "",
+   "avoid": "Money stop when breakout bar is ~5x average",
+   "quote": "The correct stop goes below the bottom of the breakout or current leg, never an average-size money stop when the breakout bar is ~5x average.",
+   "id": "courses-brooks-trading-course-lessons-33b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop after each new strong breakout",
+   "timeframe": "any",
+   "context": "Trend making new strong breakouts to new highs",
+   "entry": "",
+   "stop": "Move to below the new leg, the most recent major higher low",
+   "exit": "",
+   "avoid": "",
+   "quote": "After each new strong breakout to a new high, trail the stop to below that leg, the most recent major higher low",
+   "id": "courses-brooks-trading-course-lessons-33b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bears need 3+ consecutive bear closes to reverse strong bull breakout",
+   "timeframe": "any",
+   "context": "Strong bull breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bears need 3+ consecutive bear closes to reverse a strong bull breakout",
+   "id": "courses-brooks-trading-course-lessons-33b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Two logical exits at a wedge top; avoid Dead Skunk Stop",
+   "timeframe": "any",
+   "context": "Long into a wedge top",
+   "entry": "",
+   "stop": "Either below the first bear bar or swing stop below the bull leg",
+   "exit": "Exit below first bear bar (premise gone) or hold with swing stop",
+   "avoid": "In-between Dead Skunk Stop; stop below a minor higher low (two-legged pullbacks often dip just below it)",
+   "quote": "The in-between \"Dead Skunk Stop\" is the worst choice. So is a stop below a minor higher low, because two-legged pullbacks often dip just below minor higher lows before the trend resumes",
+   "id": "courses-brooks-trading-course-lessons-33b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Beginner stop errors",
+   "timeframe": "any",
+   "context": "Beginners focus on risk not probability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Too-tight stops; panic selling the bottom of a range",
+   "quote": "Beginners focus on risk, not probability, pick stops that are too tight, panic and sell the bottom of a range",
+   "id": "courses-brooks-trading-course-lessons-33b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Never sell low in a range",
+   "timeframe": "any",
+   "context": "Trading range",
+   "entry": "Experienced bulls buy below a prior low inside range, betting on failed breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling low in a range",
+   "quote": "Never sell low in a range. Experienced bulls buy below a prior low inside it, betting on a failed breakout",
+   "id": "courses-brooks-trading-course-lessons-33b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners: stop just beyond signal bar",
+   "timeframe": "any",
+   "context": "Beginner trader; experienced use wide stops with small size and scale in (higher probability, greater risk)",
+   "entry": "",
+   "stop": "Just beyond the signal bar",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beginners should take only trades with a stop just beyond the signal bar. Experienced traders use wide stops with small size and scale in",
+   "id": "courses-brooks-trading-course-lessons-33b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "~60% chance of 1R measured move after strong bull breakout",
+   "timeframe": "any",
+   "context": "Strong bull breakout, stop below breakout low",
+   "entry": "",
+   "stop": "Below breakout low",
+   "exit": "Target = entry + (entry - stop)",
+   "avoid": "",
+   "quote": "After a strong bull breakout there is about a 60% chance of reaching a measured move equal to entry-to-stop before the stop below the breakout low",
+   "id": "courses-brooks-trading-course-lessons-33b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Rely on stop while above leg low (always-in long)",
+   "timeframe": "any",
+   "context": "Pullback after strong bull breakout, even 4 consecutive bear bars",
+   "entry": "Alternative: re-buy on reversal up (triangle breakout or higher-low MTR)",
+   "stop": "Below the leg low",
+   "exit": "Alternative: exit on bear follow-through close",
+   "avoid": "",
+   "quote": "Even after 4 consecutive bear bars, if price is still above the leg low the market is always-in long, so rely on the stop.",
+   "id": "courses-brooks-trading-course-lessons-33b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candidate: breakout-leg stop with 1R target (untested)",
+   "timeframe": "5-min",
+   "context": "Bull bar >= 3x R20 closing above 20-bar high",
+   "entry": "Long on close of that bar or above next bar",
+   "stop": "1 tick below breakout leg's low; size by $100 rule",
+   "exit": "Target entry + (entry - stop)",
+   "avoid": "",
+   "quote": "Long on the close of a bull bar >= 3x R20 that closes above the 20-bar high, or above the next bar. Stop 1 tick below the breakout leg's low; size by our $100 rule; target entry + (entry - stop).",
+   "id": "courses-brooks-trading-course-lessons-33b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Candidate: bear-close buy in a breakout (untested)",
+   "timeframe": "5-min",
+   "context": "Strong bull breakout of 3+ bull trend bars",
+   "entry": "Buy close of first or second bear bar if fewer than 3 consecutive bear closes",
+   "stop": "Below breakout low",
+   "exit": "Not specified",
+   "avoid": "3+ consecutive bear closes",
+   "quote": "In a strong bull breakout (3+ bull trend bars), buy the close of the first or second bear bar if there are fewer than 3 consecutive bear closes. Stop below the breakout low.",
+   "id": "courses-brooks-trading-course-lessons-33b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in with widening stop conflicts with guardrail",
+   "timeframe": "any",
+   "context": "Only pre-budgeted scaling (one shared stop, total <= $100) testable",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop that widens after entry",
+   "quote": "Only the pre-budgeted form (one shared stop, total <= $100) could be tested; a stop that widens after entry is out.",
+   "id": "courses-brooks-trading-course-lessons-33b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+ "hash": "ddf1a724411c05bc",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:21:50+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; probabilities (70%, 60%, 75%) are Brooks's estimates, not tested. Point targets are Emini points and ETF scaling via R20 is an assumption. Candidate rules are untested. No ETF-specific results; late-day selling conflicts with flat-by-close rules.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "First reversal in tight bull channel usually minor",
+   "timeframe": "5m intraday",
+   "context": "Tight bull channel; first reversal down without clear MTR or broad wedge top",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat first reversal as start of bear trend; a trading range usually comes first",
+   "quote": "Without a clear MTR or broad wedge top, Brooks gives about 70% minor and 30% major. A tight channel rarely flips straight into a bear trend without a range first",
+   "id": "courses-brooks-trading-course-lessons-43b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Managing a long bought at climax high (scale-in)",
+   "timeframe": "5m",
+   "context": "Long bought high in tight bull channel, market pulls back in two legs (~10 bars) to test climax low",
+   "entry": "Add at least one minimum scalp (1 Emini point; scale by R20 for ETFs) below first entry on the two-legged test",
+   "stop": "Rely on stop; shared stop below start of last strong leg (per candidate rule)",
+   "exit": "Exit first entry at breakeven on retest, or whole trade at breakeven",
+   "avoid": "Only pre-budgeted shared-stop scale-in is allowed per the source's conflict notes",
+   "quote": "Scale in on the two-legged test of the climax low (about 10 bars), at least one minimum scalp lower. Then exit the first entry at breakeven on the retest, or the whole trade at breakeven",
+   "id": "courses-brooks-trading-course-lessons-43b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "When to give up on the long / strong bear breakout",
+   "timeframe": "5m",
+   "context": "After bad follow-through in bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit on small lower-high MTR (double top lower high)",
+   "avoid": "Holding long after strong bear BO: 3 consecutive growing bear bars closing near lows and breaking 20-bar low makes a second leg down probable",
+   "quote": "A small lower-high MTR (double top lower high) after bad follow-through is a reasonable exit. A strong bear breakout is three consecutive growing bear bars closing near their lows and breaking the 20-bar low",
+   "id": "courses-brooks-trading-course-lessons-43b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout phase Always In Long buys",
+   "timeframe": "5m",
+   "context": "Two closes above the opening range make day Always In Long (breakout phase)",
+   "entry": "Buy the close, below bars, at bear closes, on ~50% pullback to breakout point, or above a bull bar",
+   "stop": "Below the start of the breakout",
+   "exit": "Swing of at least two hours likely",
+   "avoid": "",
+   "quote": "Two closes above the opening range make the day Always In Long. Buy the close, below bars, at bear closes, on a ~50% pullback to the breakout point, or above a bull bar. The stop goes below the start of the breakout, and a swing of at least two hours is likely",
+   "id": "courses-brooks-trading-course-lessons-43b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stairs test for channel strength",
+   "timeframe": "5m",
+   "context": "Bull channel legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pullbacks falling below prior leg's breakout point = stairs, bears profit, trading range near",
+   "quote": "If pullbacks fall below the breakout point of the prior leg, the channel is a stairs pattern: bears scaling in higher can profit, and a trading range is near. Gaps above the breakout point mean a strong trend and a likely second leg",
+   "id": "courses-brooks-trading-course-lessons-43b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy at market in tight bull channel",
+   "timeframe": "5m (with 15-60m check)",
+   "context": "Known trend, small pullback trend = breakout on 15-60m chart; only buy",
+   "entry": "Buy at market",
+   "stop": "Below the major higher low",
+   "exit": "Reward a little smaller than breakout entry",
+   "avoid": "Selling (only buy); 60% is a felt probability, not measured",
+   "quote": "Knowing it is a trend means at least 60% odds, so trade it: buy at market with the stop below the major higher low. A small pullback trend is a breakout on the 15- to 60-minute chart, so only buy.",
+   "id": "courses-brooks-trading-course-lessons-43b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channels end in ranges 75/25",
+   "timeframe": "5m",
+   "context": "Bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 75% of channels break below the trend line, by a reversal or by going sideways, and only about 25% break out strongly above. After 10-20 bars sideways it is a range that tends to test major higher lows",
+   "id": "courses-brooks-trading-course-lessons-43b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Channel weakness signs and profit taking above prior highs",
+   "timeframe": "5m",
+   "context": "Channel phase: new-high breakouts pull back within 1-3 bars, tails on top, bear bars after breakouts, no big/consecutive big bull bars",
+   "entry": "Still buy pullbacks",
+   "stop": "",
+   "exit": "Sell above prior highs for full or partial profit, 1-4 Emini points above on big-range days (scale by R20)",
+   "avoid": "Buying closes at new highs in channel phase",
+   "quote": "Bulls then still buy pullbacks but sell above prior highs for full or partial profit, 1-4 Emini points above on big-range days, instead of buying closes",
+   "id": "courses-brooks-trading-course-lessons-43b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

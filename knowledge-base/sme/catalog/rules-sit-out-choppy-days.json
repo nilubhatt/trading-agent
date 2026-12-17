@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/rules/sit-out-choppy-days.md",
+ "hash": "62093c7a5dd3a670",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:24:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; history test only planned (chop-filter-plan.md). 'Efficiency of closes' is not defined precisely (formula not given). 'Middle' of range and how move direction is determined are not specified. Whether one-way status is re-evaluated each bar is implied but not stated. No stop/exit specifics beyond managing open trades as usual.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Sit out wild choppy days unless one-way",
+   "timeframe": "intraday, 5-minute bars",
+   "context": "Day moving much more than usual; stand aside unless it is plainly a one-way trend day",
+   "entry": "No new entries on wild choppy days; entries allowed on wild one-way days",
+   "stop": "",
+   "exit": "Open trades managed as usual",
+   "avoid": "Very volatile, choppy days",
+   "quote": "it is important to sit out on a very volatile day unless we know it is not volatile. It is just\n> going one way",
+   "id": "rules-sit-out-choppy-days-01",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Chop filter status: off pending test and sign-off",
+   "timeframe": "",
+   "context": "Built Dec 17 2026, chop_filter: false; goes live only when Nil signs it on with sign-params after the history test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Built Dec 17 2026, **off** (`chop_filter: false`). Goes live only when Nil signs it on with\n`sign-params`, after the history test",
+   "id": "rules-sit-out-choppy-days-02",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wild day definition",
+   "timeframe": "intraday, same time-of-day comparison over last 10 sessions",
+   "context": "Wild if today's range so far >= 1.5x (wild_pace) the ETF's usual range by the same time of day over the last 10 sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "today's range so far is at least `wild_pace` (1.5) times the ETF's usual range by the same\n  time of day over the last 10 sessions.",
+   "id": "rules-sit-out-choppy-days-03",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Too early to tell on wild day",
+   "timeframe": "5-minute bars",
+   "context": "Wild day",
+   "entry": "No entries until 6 bars (chop_min_bars) are in",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering before 6 bars on a wild day",
+   "quote": "on a wild day, no entries until `chop_min_bars` (6) bars are in.",
+   "id": "rules-sit-out-choppy-days-04",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One-way (trend) day definition",
+   "timeframe": "intraday",
+   "context": "Close efficiency >= 0.5; last close in outer third of range on side of move; closes crossed the middle at most 2 times",
+   "entry": "Entries allowed; with wild_trend_with_only, only in direction of the move",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend entries when wild_trend_with_only is set",
+   "quote": "efficiency of today's closes at least `trend_efficiency` (0.5), last close in the outer\n  third of the range on the side of the move, closes crossed the middle at most\n  `trend_max_mid_crosses` (2) times.",
+   "id": "rules-sit-out-choppy-days-05",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Choppy day handling",
+   "timeframe": "intraday",
+   "context": "Wild and not one-way",
+   "entry": "No new entries while it stays choppy",
+   "stop": "",
+   "exit": "Open trades managed as usual",
+   "avoid": "New entries while choppy",
+   "quote": "wild and not one-way. No new entries while it stays choppy; open trades are managed as\n  usual.",
+   "id": "rules-sit-out-choppy-days-06",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sit-out settings are human-only",
+   "timeframe": "",
+   "context": "Settings groups.<g>.sit_out.*; nightly review can't change them; rejections logged as 'wild choppy day' in journal and evening report",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "settings `groups.<g>.sit_out.*` (human-only, like the quiet-day\n  settings; the nightly review can't change them).",
+   "id": "rules-sit-out-choppy-days-07",
+   "source": "knowledge-base/rules/sit-out-choppy-days.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

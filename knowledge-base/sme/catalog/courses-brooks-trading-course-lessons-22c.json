@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+ "hash": "459ae0e5d0e51ce4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:01:34+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is paraphrased lesson notes; no back-test results, all odds (40%/60%) are Brooks' estimates. Candidate rules (MAG sequence, selling-pressure filter, late entry, time context) are untested. Stops and targets largely unspecified for MAG long, HL MTR and LH MTR setups; no bar count given by Brooks for the MAG trend gate (the 10-bar gate is the notes' own). 'Final leg ends within about 24 bars' is an untested check. No instrument-specific guidance.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "MAG bar definition and final-leg warning",
+   "timeframe": "5-minute",
+   "context": "Bull trend; a bar whose high is entirely below the moving average",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a bull trend, a bar whose high is entirely below the moving average. It warns that the bears are getting strong; the rally after it is usually the trend's final leg, followed by a trading range or an MTR",
+   "id": "courses-brooks-trading-course-lessons-22c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "First MAG bars: buy first, sell later",
+   "timeframe": "5-minute",
+   "context": "First time a bull trend dips fully below the MA; trend usually resumes",
+   "entry": "Buy the reversal up after the MAG bar; later sell the reversal down from the test of the high",
+   "stop": "Not specified in source",
+   "exit": "Long targets the test of the trend high (per candidate rule)",
+   "avoid": "",
+   "quote": "The first time a bull trend dips fully below the MA, the trend usually resumes, so traders buy the reversal up and bears exit above the MAG bar. Then they sell the reversal down from the test of the high",
+   "id": "courses-brooks-trading-course-lessons-22c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MTR needs context plus signal",
+   "timeframe": "5-minute",
+   "context": "Bull trend-line break with 5-10 bear bars (MA test preferred, not required), resumption failing near old high",
+   "entry": "Good bear signal bar at the failed test of the high",
+   "stop": "",
+   "exit": "",
+   "avoid": "No trend-line break or no selling pressure",
+   "quote": "An MTR needs a bull trend-line break with a series of 5-10 bear bars (an MA test preferred, not required), a resumption that fails near the old high, and a good bear signal bar",
+   "id": "courses-brooks-trading-course-lessons-22c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Every top is a double top; second reversal ~40%",
+   "timeframe": "5-minute",
+   "context": "HH, DT, LH MTR tops (mirror LL, DB, HL bottoms); perfect double tops rare",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The first reversal is usually minor; the second, at the test of the extreme, has about a 40% chance of a bear swing or trend",
+   "id": "courses-brooks-trading-course-lessons-22c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Weak selling pressure lowers odds",
+   "timeframe": "5-minute",
+   "context": "Only 2 decent bear bars, tight range, no MA test; or doji/bull signal bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "MTR shorts with weak selling pressure (<40%)",
+   "quote": "With only 2 decent bear bars, a tight range and no MA test, the odds are under 40%. Doji or bull signal bars are about 40%.",
+   "id": "courses-brooks-trading-course-lessons-22c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Three strong bear bars = Always In Short",
+   "timeframe": "5-minute",
+   "context": "After a top/MTR",
+   "entry": "After 3 strong bear bars closing on their lows, market is Always In Short",
+   "stop": "",
+   "exit": "Expect a second leg down",
+   "avoid": "",
+   "quote": "Three strong bear bars closing on their lows make the market Always In Short, and a second leg down becomes likely",
+   "id": "courses-brooks-trading-course-lessons-22c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs stop distance",
+   "timeframe": "5-minute",
+   "context": "Choosing early vs late MTR short entry",
+   "entry": "Early short at signal bar (~40%) or sell closes after strong breakout (~60%)",
+   "stop": "Early: above signal bar (small); late: above LH or higher pullback high (further)",
+   "exit": "",
+   "avoid": "",
+   "quote": "The early short has low risk and about 40% odds. Selling the closes after the strong breakout is about 60%, but the stop is further away and the risk/reward is worse",
+   "id": "courses-brooks-trading-course-lessons-22c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bear strength by time or by price",
+   "timeframe": "5-minute",
+   "context": "A few big bear bars (price) or holding the market 10+ bars in tight range (time)",
+   "entry": "Time alone makes a takeable short",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating time-only strength as high probability",
+   "quote": "Bears can show strength with a few big bear bars, or by holding the market for 10+ bars (a tight range or weaker bear bars). Time alone makes a takeable but not yet high-probability short",
+   "id": "courses-brooks-trading-course-lessons-22c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trend lines as reminders",
+   "timeframe": "5-minute",
+   "context": "Bull trend; keep redrawing the trend line",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a break of a very tight bull channel as major",
+   "quote": "Keep redrawing the bull trend line. A big break far below it raises the odds that the next resumption fails into an MTR; a break of a very tight bull channel is probably minor",
+   "id": "courses-brooks-trading-course-lessons-22c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "LH MTR after DT/HH MTR breakout",
+   "timeframe": "5-minute",
+   "context": "DT or HH MTR followed by bear breakout",
+   "entry": "Sell the first rally that fails below the high (lower high)",
+   "stop": "Not specified (candidate: above LH)",
+   "exit": "Second leg down (candidate: measured move of first leg)",
+   "avoid": "",
+   "quote": "After a DT or HH MTR with a bear breakout, expect an LH MTR and a second leg down: another chance to sell",
+   "id": "courses-brooks-trading-course-lessons-22c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "HL MTR after strong bull breakout",
+   "timeframe": "5-minute",
+   "context": "Strong bull breakout followed by pullback holding above old low",
+   "entry": "Buy the higher-low MTR",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "When a strong bull breakout is followed by a pullback that holds above the old low, the failed bear breakout was a trap and the HL MTR is a higher-probability buy",
+   "id": "courses-brooks-trading-course-lessons-22c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't short bull bar breaking above H&S right shoulder",
+   "timeframe": "5-minute",
+   "context": "H&S top; failed breakout above it becomes HH MTR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting the bull breakout bar above the right shoulder",
+   "quote": "not shorting the bull bar that breaks above an H&S top's right shoulder",
+   "id": "courses-brooks-trading-course-lessons-22c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double top need not be perfect",
+   "timeframe": "5-minute",
+   "context": "Second top usually a little, sometimes a lot above/below first; slightly higher high still a sell",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "22C says the second top is \"usually a little, sometimes a lot\" above or below and every MTR top is a double top",
+   "id": "courses-brooks-trading-course-lessons-22c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

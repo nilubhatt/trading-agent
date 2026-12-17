@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/trade-reviews/2026-12-17.md",
+ "hash": "dc8d3c5d558085a3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:24:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Single-trade review labeled opinions, not rules. Breakout buffer size, opening range length, sit-out check criteria, and the threshold for 'fill too close to the stop' are not specified. No normal profit target or trailing exit described. Strategy name is a placeholder. Round-trip spread 4.53 given without units context.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Opening range breakout long (orb_placeholder) with VWAP filter",
+   "timeframe": "5-minute",
+   "context": "Regime 'range' with no trend; morning sector bias up, high volatility; movement 173% of normal pace; sit-out check passed",
+   "entry": "Long on a 5-min close above opening range high plus buffer (162.30 vs ORH 161.83), price above VWAP (161.68)",
+   "stop": "161.77, just below opening range high; sized for ~91.73 risk",
+   "exit": "Exited early via 'fill too close to stop' rule at 162.37 for +61.78 (1.65R on actual risk 37.48)",
+   "avoid": "",
+   "quote": "The entry followed the rules: breakout plus buffer, VWAP filter, and the sit-out check passed.",
+   "id": "trade-reviews-2026-12-17-01",
+   "source": "knowledge-base/trade-reviews/2026-12-17.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fill too close to the stop forces exit",
+   "timeframe": "5-minute",
+   "context": "Fill slips far from the signal close so the real initial risk is well below the risk budget",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit the position (here within one bar) instead of holding it exposed to noise",
+   "avoid": "",
+   "quote": "The 'fill too close to the stop' rule worked as designed: it exited a position whose real risk was far below budget instead of leaving it exposed to noise.",
+   "id": "trade-reviews-2026-12-17-02",
+   "source": "knowledge-base/trade-reviews/2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fill slippage turns a planned breakout into a forced quick exit",
+   "timeframe": "5-minute",
+   "context": "Fill at 161.9558 came 0.3592 below the 162.30 signal close, leaving entry ~0.19 above stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "That put the entry about 0.19 above the stop (initial risk 37.48 vs 91.73 budget), so the trade was cut within one bar regardless of direction.",
+   "id": "trade-reviews-2026-12-17-03",
+   "source": "knowledge-base/trade-reviews/2026-12-17.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Outcome mostly noise; price ran further after exit",
+   "timeframe": "5-minute",
+   "context": "Price ran another $471 in the trade's favour after exit (an upper bound); profit attributed to exit timing luck",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The profit came from timing luck in the exit, not the breakout carrying.",
+   "id": "trade-reviews-2026-12-17-04",
+   "source": "knowledge-base/trade-reviews/2026-12-17.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Data inconsistency: best_unrealized_usd 0.0 on a winning trade",
+   "timeframe": "",
+   "context": "Record shows best_unrealized_usd 0.0 despite a profitable exit; flagged for checking",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The record also shows best_unrealized_usd 0.0 despite a profitable exit, which looks inconsistent and is worth checking in the data.",
+   "id": "trade-reviews-2026-12-17-05",
+   "source": "knowledge-base/trade-reviews/2026-12-17.md",
+   "instruments": [
+    "XLK"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Compare initial risk with planned risk on winners too",
+   "timeframe": "",
+   "context": "Review step; consistent with 2026-12-15 lesson",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Compare initial_risk_usd with risk_usd on winners too: a fill near the stop turns a planned trade into a forced quick exit whatever the outcome",
+   "id": "trade-reviews-2026-12-17-06",
+   "source": "knowledge-base/trade-reviews/2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

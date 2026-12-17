@@ -1,0 +1,46 @@
+{
+ "day": "2026-12-17",
+ "results": [],
+ "accepted": [],
+ "errors": [],
+ "pulled_back": [],
+ "status": "no change accepted; settings unchanged",
+ "trade_reviews": [
+  {
+   "trade": "2026-12-17#1",
+   "result": "win",
+   "what_drove_it": "orb_placeholder long on XLK: a 5-minute close of 162.30 above the opening range high of 161.83, above VWAP (161.6811). Movement was 173% of normal pace. Regime was 'range' with no trend; the morning bias for sectors was up with high volatility. The order was sized for 91.73 risk with the stop at 161.77.",
+   "what_worked": "The entry followed the rules: breakout plus buffer, VWAP filter, and the sit-out check passed. Round-trip spread was small (4.53). The 'fill too close to the stop' rule worked as designed: it exited a position whose real risk was far below budget instead of leaving it exposed to noise. The exit at 162.3697 was above entry, giving +61.78 (r_multiple 1.65 on the actual initial risk of 37.48).",
+   "what_went_wrong": "The fill at 161.9558 came 0.3592 below the signal close. That put the entry about 0.19 above the stop (initial risk 37.48 vs 91.73 budget), so the trade was cut within one bar regardless of direction. Price then ran another $471 our way after the exit (an upper bound, not a sure thing). The profit came from timing luck in the exit, not the breakout carrying. The record also shows best_unrealized_usd 0.0 despite a profitable exit, which looks inconsistent and is worth checking in the data. The decision was sound; the result was mostly noise.",
+   "lesson": "Compare initial_risk_usd with risk_usd on winners too: a fill near the stop turns a planned trade into a forced quick exit whatever the outcome (consistent with the 2026-12-15 lesson)."
+  }
+ ],
+ "execution_learning": {
+  "lessons": [
+   {
+    "lesson": "The XLF leftover short had a different size on consecutive days. On Dec 14 Alpaca reported XLF existing_qty 523 when the close was refused. At the Dec 15 open the leftover alert reported XLF -430 shares. The report does not say why the quantity changed. When reviewing a leftover position, compare the quantity across sessions; do not assume it stayed at the original size.",
+    "cites": [
+     "R23",
+     "R27"
+    ]
+   }
+  ],
+  "fixes_needed": [
+   {
+    "problem": "Tonight's report is dated 2026-12-17, but every item in it (R1 through R35) has a timestamp from Dec 14, 15 or 16, and none is from Dec 17. Earlier reviews already covered these items. The reconciler seems to carry earlier sessions' system_error notes into later reports. A person should check whether notes are meant to be limited to the report date. Repeating them can make a clean day look like it",
+    "cites": [
+     "R1",
+     "R24",
+     "R27",
+     "R35"
+    ]
+   }
+  ],
+  "dropped": 0
+ },
+ "lessons": [
+  "2026-12-17: A better-than-expected entry fill can still shrink the stop. XLK long filled 0.36 below the signal close (slippage_vs_estimate -0.3592), leaving initial risk at 37.48 against a 91.73 budget, and the 'fill too close to the stop' exit closed it at +61.78 while price ran up to $471 further. The win came from a protective exit, not from the setup playing out.",
+  "2026-12-17: The backtest of current settings (v5) shows 0 trades in every group over 4 sessions, yet live orb_placeholder in sectors (still enabled) traded 7 times in those sessions. Confirm backtest and live agree before treating backtest numbers as evidence.",
+  "2026-12-17: After equity_index and commodities switched to climax_range_fade, a day with no trades there is expected (about one signal per ETF every three to four sessions). Do not compare it with the old orb_placeholder statistics; judge it after 50 trades as its README says."
+ ]
+}

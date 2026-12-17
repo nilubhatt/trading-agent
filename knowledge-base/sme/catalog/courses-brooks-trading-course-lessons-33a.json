@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+ "hash": "1307728ceeb6406b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:05:39+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary; no test results. Candidate rules are explicitly untested. 'Strong trend', 'major higher low', 'sell climax' not quantified beyond candidate definitions. 1R target must clear ETF costs (not checked). Wide-stop size reduction given as half vs. half-to-third inconsistently. Conflicts with house 2R default and signal-bar stop remain unresolved.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Always a resting stop order",
+   "timeframe": "intraday",
+   "context": "Every trade",
+   "entry": "",
+   "stop": "Real resting stop order in the market, never a mental stop",
+   "exit": "",
+   "avoid": "Mental stops; hoping/denying a loss",
+   "quote": "a resting stop order, never a mental one. It guards against surprise moves and technical failures, and above all against your own hope and denial",
+   "id": "courses-brooks-trading-course-lessons-33a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop is absolute",
+   "timeframe": "intraday",
+   "context": "Stop hit",
+   "entry": "Wait for next signal after stop out",
+   "stop": "Do not question or move the stop",
+   "exit": "Get out when stop is hit",
+   "avoid": "Managing based on entry price",
+   "quote": "when it is hit, get out without questioning or moving it, then wait for the next signal. Management depends on what the market is doing now, not on the entry price",
+   "id": "courses-brooks-trading-course-lessons-33a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop types taxonomy",
+   "timeframe": "intraday",
+   "context": "Choosing a stop",
+   "entry": "",
+   "stop": "Price action (below signal bar or last strong leg's low; best for beginners); money (e.g. 10 ticks or $100); wide (below whole trend or 30-50 ticks); measured move/higher time frame; trailing below each new major higher low after strong breakout",
+   "exit": "",
+   "avoid": "",
+   "quote": "price action stop (below the signal bar or the last strong leg's low; best for beginners)",
+   "id": "courses-brooks-trading-course-lessons-33a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pros exit below most recent major higher low",
+   "timeframe": "5m",
+   "context": "Running long in bull channel",
+   "entry": "",
+   "stop": "Below most recent major higher low, regardless of entry price; some exit earlier on close of a big bear bar",
+   "exit": "Break of major higher low ends bull-channel premise",
+   "avoid": "",
+   "quote": "Most pros exit below the most recent major higher low**, wherever they bought. A break there ends the bull-channel premise. Some exit earlier, on the close of a big bear bar",
+   "id": "courses-brooks-trading-course-lessons-33a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Take losses early; best setups ~60%",
+   "timeframe": "intraday",
+   "context": "Any trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit when the premise fails, before the stop if necessary",
+   "avoid": "Inventing reasons to hold a loser (bear trap, double bottom, waiting for 50% bounce, lowering stop)",
+   "quote": "even the best setups are about 60%, so you are wrong about 40% of the time. Exit when the premise fails, before the stop if necessary",
+   "id": "courses-brooks-trading-course-lessons-33a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Beginner capitulation at sell climax bottom",
+   "timeframe": "intraday",
+   "context": "Long holder in extending bear move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding a loser out of fear of loss, then selling at the bottom of the sell climax",
+   "quote": "The real reason is fear of taking a loss. They capitulate at the bottom of the sell climax",
+   "id": "courses-brooks-trading-course-lessons-33a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy after consecutive sell climaxes at new low of day",
+   "timeframe": "5m",
+   "context": "Consecutive sell climaxes to a new low of day; likely bear leg in trading range; buy vacuum follows",
+   "entry": "Buy micro double bottom / second entry (candidate: 3+ climaxes then doji or bull bar, buy above second-entry bull signal bar)",
+   "stop": "Candidate: below the low",
+   "exit": "At least 10 bars and two legs up; candidate target most recent lower high",
+   "avoid": "",
+   "quote": "consecutive sell climaxes to a new low of the day mean the market is likely a bear leg in a trading range. No one is left to sell, strong bears take profits, and a buy vacuum follows. So experts buy (micro double bottom, second entry) for at least 10 bars and two legs up",
+   "id": "courses-brooks-trading-course-lessons-33a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop sets risk, risk sets size",
+   "timeframe": "intraday",
+   "context": "Position sizing",
+   "entry": "Find logical stop first; size so dollar risk is equal on every trade; trade 'I don't care' size",
+   "stop": "Stop twice as far means half (slide: half to a third) the size",
+   "exit": "",
+   "avoid": "",
+   "quote": "Find the logical stop first, then size the trade so the dollar risk is the same on every trade.",
+   "id": "courses-brooks-trading-course-lessons-33a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "1R target hit ~60% in strong trend",
+   "timeframe": "5m",
+   "context": "Strong trend",
+   "entry": "",
+   "stop": "Logical stop",
+   "exit": "1x risk target; wider stop needs proportionally wider target",
+   "avoid": "",
+   "quote": "in a strong trend a target of 1x the risk is reached first about 60% of the time, so 1R profit-taking has a positive Trader's Equation. A wider stop needs a proportionally wider target",
+   "id": "courses-brooks-trading-course-lessons-33a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Premise exit on big bear bar (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Long, below last major higher low",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at close of bear bar >=2x 20-bar avg range closing below last major higher low",
+   "avoid": "",
+   "quote": "If long and a bear bar of at least 2x the 20-bar average range closes below the last major higher low, exit at its close instead of waiting for the stop.",
+   "id": "courses-brooks-trading-course-lessons-33a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry exit at nested wedge top (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Long after 3 nested wedge pushes and 4+ consecutive buy climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit below second bear signal bar",
+   "avoid": "",
+   "quote": "If long after 3 nested wedge pushes and 4+ consecutive buy climaxes, exit below the second bear signal bar.",
+   "id": "courses-brooks-trading-course-lessons-33a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Always-in flip filter (candidate, untested)",
+   "timeframe": "5m",
+   "context": "Big bear breakout of bull channel plus bear-bodied follow-through bar",
+   "entry": "No new longs until a higher-low buy setup appears",
+   "stop": "",
+   "exit": "",
+   "avoid": "Longs right after bear breakout with follow-through",
+   "quote": "After a big bear breakout of a bull channel plus a bear-bodied follow-through bar, block new longs until a higher-low buy setup appears.",
+   "id": "courses-brooks-trading-course-lessons-33a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide stop for follow-through short",
+   "timeframe": "5m",
+   "context": "Short on follow-through after breakout",
+   "entry": "",
+   "stop": "Above the whole breakout bar or leg; reduce size accordingly",
+   "exit": "Scale target with stop",
+   "avoid": "",
+   "quote": "a follow-through short needs a stop above the whole breakout bar or leg",
+   "id": "courses-brooks-trading-course-lessons-33a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Money stops with scaling in conflict with guardrail",
+   "timeframe": "intraday",
+   "context": "Brooks money stop with scaling in below",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not adopted; conflicts with guardrail 7 (only pre-budgeted scale-ins with one shared stop)",
+   "quote": "Money stops with scaling in below (bl-33A-012) conflict with guardrail 7 (only pre-budgeted scale-ins with one shared stop). This is noted only; we would not adopt it.",
+   "id": "courses-brooks-trading-course-lessons-33a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

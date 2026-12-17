@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+ "hash": "820fc2a65da9856c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:08:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased notes from Emini 5-min video, not ETFs; no test results reported. Candidate rules are untested. Final-hour exit and 'swing' exits are vague; 4-5 ticks ETF conversion (0.1×R20) is the notes' own proposal. Probabilities (60%, 70%, 40%) are Brooks estimates.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Same risk/reward, different probability at strong bull breakout close",
+   "timeframe": "5-min",
+   "context": "Close of a strong bull breakout",
+   "entry": "Bull taking 1:1 trade at close",
+   "stop": "Mirror-image of bear trade",
+   "exit": "1:1",
+   "avoid": "Taking the bear side; its Trader's Equation is not positive",
+   "quote": "momentum gives the bull at least 60%, so only the bull's Trader's Equation is positive",
+   "id": "courses-brooks-trading-course-lessons-41a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Decide early and buy when Always In Long",
+   "timeframe": "5-min",
+   "context": "Market clearly Always In Long",
+   "entry": "Get long at once; if undecided or waiting for a pullback, buy at market",
+   "stop": "Wide stop; size down so it costs no more than a normal trade",
+   "exit": "",
+   "avoid": "Waiting for a pullback",
+   "quote": "Once the market is clearly Always In Long, get long at once. Size down so the wide stop costs no more than a normal trade.",
+   "id": "courses-brooks-trading-course-lessons-41a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong breakout traits and frequency",
+   "timeframe": "5-min",
+   "context": "Consecutive big-body bull bars closing on highs, each opening at prior close, tiny pullbacks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only about 10% of bars are in a strong breakout phase, and about 5% start a trend",
+   "id": "courses-brooks-trading-course-lessons-41a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measured-move target from breakout bars",
+   "timeframe": "5-min",
+   "context": "Bull breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = distance from open of breakout bar 1 to close of breakout bar 2, projected",
+   "avoid": "",
+   "quote": "from the open of breakout bar 1 to the close of breakout bar 2",
+   "id": "courses-brooks-trading-course-lessons-41a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop depends on structure, not entry",
+   "timeframe": "5-min",
+   "context": "Many entries possible: bull/bear bar close, above/below bar, new high, High 1/2/3, limits at 50% pullback",
+   "entry": "Any of the listed entries",
+   "stop": "Based on structure to the left",
+   "exit": "",
+   "avoid": "",
+   "quote": "The stop depends on the structure to the left, never on the entry price",
+   "id": "courses-brooks-trading-course-lessons-41a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop choices widest to tightest",
+   "timeframe": "5-min",
+   "context": "Bull breakout trade",
+   "entry": "",
+   "stop": "Below bull leg (preferred), below breakout start, below breakout+follow-through bars, beyond 50% pullback, money stop",
+   "exit": "",
+   "avoid": "Unreasonable stops, which lose",
+   "quote": "Tighter means better risk/reward and lower probability. Any reasonable stop gives about the same result over 100 trades, and an unreasonable one loses",
+   "id": "courses-brooks-trading-course-lessons-41a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop below new major higher low",
+   "timeframe": "5-min",
+   "context": "Bull trend with successive strong breakouts",
+   "entry": "",
+   "stop": "Raise below new major higher low after each new strong breakout",
+   "exit": "Break below it ends bull-trend premise",
+   "avoid": "",
+   "quote": "After each new strong breakout, raise the stop below the new major higher low. A break below it ends the bull-trend premise",
+   "id": "courses-brooks-trading-course-lessons-41a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy The Close (BTC)",
+   "timeframe": "5-min",
+   "context": "3-5 consecutive bull bars closing near highs",
+   "entry": "Market order at bar close (limit at close sometimes misses; beginner: stop 1 tick above bar)",
+   "stop": "Below structure (e.g., series' first bar / bull leg)",
+   "exit": "Most buy once and swing; in final hour exit fast",
+   "avoid": "",
+   "quote": "Call it BTC after 3-5 consecutive bull bars closing near their highs.",
+   "id": "courses-brooks-trading-course-lessons-41a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bet reversals fail in strong trend",
+   "timeframe": "5-min",
+   "context": "Strong bull trend",
+   "entry": "Buy wedge tops, micro double tops, failed High 2s, first strong bear bar, close below 6-7 bar low",
+   "stop": "",
+   "exit": "Always swing at least part",
+   "avoid": "Selling these reversal signals",
+   "quote": "Wedge tops, micro double tops, failed High 2s, the first strong bear bar, even a close below the past 6-7 bars' low are buys, not sells.",
+   "id": "courses-brooks-trading-course-lessons-41a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Second-entry buy below yesterday's low ~40%",
+   "timeframe": "5-min",
+   "context": "Failed break below yesterday's low",
+   "entry": "Second-entry buy",
+   "stop": "Small",
+   "exit": "At least 2x actual risk",
+   "avoid": "Doji signal bars lower probability",
+   "quote": "A second-entry buy below yesterday's low has a small stop and is about 40% (three dojis lower it), so it needs at least 2x actual risk.",
+   "id": "courses-brooks-trading-course-lessons-41a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Gap opens between bars",
+   "timeframe": "5-min",
+   "context": "Bar open vs prior close",
+   "entry": "Bar gapping up after bear bar signals bull flag",
+   "stop": "",
+   "exit": "Bear bar opening exactly at bull close = profit-taking, expect pullback",
+   "avoid": "Gap-up bar that becomes big bear bar traps bulls",
+   "quote": "An open above the prior close shows eager bulls. If that bar becomes a big bear bar, bulls are trapped.",
+   "id": "courses-brooks-trading-course-lessons-41a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell The Close (STC)",
+   "timeframe": "5-min",
+   "context": "Failed triangle breakout + give-up bar, then follow-through gapping down = Always In Short",
+   "entry": "Sell at market on closes; re-sell below bear bar after weak 50% pullback to moving average",
+   "stop": "Above major lower high",
+   "exit": "Swing; STC ends when price trades above good bull bar or 4-5 ticks above any bar (becomes channel)",
+   "avoid": "Limit orders miss strongest moves",
+   "quote": "STC ends when price trades above a good bull bar or 4-5 ticks above any bar, and becomes a channel.",
+   "id": "courses-brooks-trading-course-lessons-41a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Triangle breakouts fail about 50%",
+   "timeframe": "5-min",
+   "context": "Triangle breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A failed triangle breakout (about 50% fail)",
+   "id": "courses-brooks-trading-course-lessons-41a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

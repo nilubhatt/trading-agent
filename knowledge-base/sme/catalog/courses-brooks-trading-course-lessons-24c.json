@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+ "hash": "5e09ff61a14d1b01",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:03:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Lesson examples are forex (EUR/JPY, EUR/USD), not the ETFs. No profit targets or explicit stop distances for the flag continuation setup. Candidate rules are untested; no test results reported. 'Strong trend', 'tight channel' and 'strong signal bar' are not quantified by Brooks (the R20 thresholds are the note-writer's). MTR 40% figure is approximate.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Three pushes in a tight channel are not a reversal setup",
+   "timeframe": "5-minute",
+   "context": "Strong trend forming wedges inside a tight channel (a higher time frame breakout)",
+   "entry": "Trade only with the channel direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend reversal trades on the wedge; reversals are profit-taking that become flags",
+   "quote": "Three pushes in a tight channel are not a reversal setup.** Strong trends keep forming wedges. A tight channel is a breakout on a higher time frame, so trade only with it; reversals are profit-taking and become flags",
+   "id": "courses-brooks-trading-course-lessons-24c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gaps mark a bad wedge (overlap requirement)",
+   "timeframe": "5-minute",
+   "context": "Wedge bottom (mirror for tops)",
+   "entry": "Only consider a wedge bottom when legs overlap (stairs showing buying pressure)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bounces that never get back to the prior push's extreme (non-overlapping legs = trend too strong)",
+   "quote": "If a bounce never gets back to the prior push's extreme, the legs don't overlap and the trend is too strong. A wedge bottom needs stairs: overlapping legs that show buying pressure",
+   "id": "courses-brooks-trading-course-lessons-24c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal bar must match trend strength",
+   "timeframe": "5-minute",
+   "context": "Reversal attempt against a strong trend",
+   "entry": "Require a strong signal bar; check the bar after it for follow-through",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji or small reversal bar when the pattern has no strong bull trend bars",
+   "quote": "With no strong bull trend bars, a doji or small reversal bar is not enough. Check the bar after the signal bar for follow-through",
+   "id": "courses-brooks-trading-course-lessons-24c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% rule for reversal attempts in strong trends",
+   "timeframe": "5-minute",
+   "context": "Strong trend",
+   "entry": "",
+   "stop": "",
+   "exit": "Expected outcome of a bad wedge: minor reversal into a flag or trading range",
+   "avoid": "",
+   "quote": "In a strong trend about 80% of reversal attempts fail and turn into with-trend flags. The expected outcome of a bad wedge is a minor reversal into a flag or trading range",
+   "id": "courses-brooks-trading-course-lessons-24c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counting discipline: restart at strong breakout, symmetric spacing",
+   "timeframe": "5-minute",
+   "context": "Counting wedge pushes",
+   "entry": "A strong breakout is push 1, not push 3",
+   "stop": "",
+   "exit": "",
+   "avoid": "Very uneven leg spacing such as 21 bars vs 7 bars",
+   "quote": "Restart the count at a strong breakout, which is push 1, not push 3. Spacing should be roughly symmetric; 21 bars versus 7 is too uneven and computers ignore it",
+   "id": "courses-brooks-trading-course-lessons-24c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge as final leg of an MTR (early vs late entry)",
+   "timeframe": "5-minute",
+   "context": "Wedge forming final leg of a major trend reversal, often with a tight trading range; lower-high MTR ~40% chance of swing",
+   "entry": "Early: sell at reversal (tight stop, lower odds); late: sell after the breakout below the range (higher odds)",
+   "stop": "Early: tight; late: wider (above the MTR high per candidate rule)",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "A lower-high MTR has about a 40% chance of a swing. Selling early gives a tight stop and lower odds; selling after the breakout gives higher odds and a wider stop",
+   "id": "courses-brooks-trading-course-lessons-24c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Legs can be one bar or a tail",
+   "timeframe": "5-minute",
+   "context": "Counting legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bull bar followed by a bear bar or doji is a leg, and so can be a tail. Infer this from the 5-minute chart; there is no need to check a smaller chart",
+   "id": "courses-brooks-trading-course-lessons-24c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge/H2 flag continuation in trend transitions",
+   "timeframe": "5-minute",
+   "context": "Trend context; next trend's first leg often starts before old trend ends",
+   "entry": "Bull: buy the reversal up (above signal bar) after two or three pushes down, H2 or wedge; Bear: sell below the third push of a rally",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Whether it is labelled H2 or wedge, buy the reversal up; in a bear trend, sell below the third push of a rally",
+   "id": "courses-brooks-trading-course-lessons-24c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier entry on smaller time frame, but trade one chart",
+   "timeframe": "60-minute / 5-minute",
+   "context": "Wedge on higher time frame",
+   "entry": "Smaller chart can give earlier entry (1.0780 vs 1.0795 on 5-min vs 60-min)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Brooks thinks most traders make more money trading one chart",
+   "quote": "A wedge on the monthly or 60-minute chart can be entered earlier on the daily or 5-minute chart (95.21 vs 99.18; 1.0780 vs 1.0795). Brooks still thinks most traders make more money trading one chart",
+   "id": "courses-brooks-trading-course-lessons-24c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate spacing filter B1s (untested)",
+   "timeframe": "5-minute",
+   "context": "Wedge reversal (B1)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bars push1-to-push2 more than 2x or less than half bars push2-to-push3 (threshold is the note-writer's)",
+   "quote": "Skip when the bars from push 1 to push 2 are more than 2x, or less than half, the bars from push 2 to push 3 (the 2x threshold is ours)",
+   "id": "courses-brooks-trading-course-lessons-24c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate signal bar filter (untested)",
+   "timeframe": "5-minute",
+   "context": ">= 3 big trend bars against the trade in last 10",
+   "entry": "Require signal bar range >= 1.0 x R20 and at least one good with-trade trend bar inside pattern",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After >= 3 big trend bars against the trade in the last 10, require a good signal bar with range >= 1.0 x R20, and at least one good with-trade trend bar inside the pattern",
+   "id": "courses-brooks-trading-course-lessons-24c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

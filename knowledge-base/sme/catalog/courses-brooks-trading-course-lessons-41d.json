@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+ "hash": "e109f7bf196fbd26",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:09:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased from video subtitles; no test results—all candidate rules (stop-width sweep, trailing, sell-the-close ~60% prediction, fade limits, final-hour filter, flip test, late entry) are untested. Point values (5-10 point money stop, 1/2/4/10 points) are Emini units; ETF scaling via R20 is the note-writer's proposal. 'Strong' bars, 'major' vs 'minor' lower high, and 'weak channel' not precisely defined. Written in bear form; bull mirror implied from 41A. Conflicts with house default (signal-bar stops, stop entries, 2R targets) unresolved.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Stop first, then size",
+   "timeframe": "5m intraday",
+   "context": "Strong bear breakout makes market Always In Short",
+   "entry": "",
+   "stop": "Above the bear leg (preferred), the sell climax bar, or the two-bar breakout",
+   "exit": "",
+   "avoid": "Skip the trade if the correct stop is not affordable",
+   "quote": "Size so that stop is affordable, or skip the trade (bl-41D-003).",
+   "id": "courses-brooks-trading-course-lessons-41d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Any reasonable stop works; extremes lose",
+   "timeframe": "intraday",
+   "context": "Stop width trade-off",
+   "entry": "",
+   "stop": "Reasonable: above bear leg, above 50% pullback, money stop 5-10 points (Emini)",
+   "exit": "",
+   "avoid": "1-2 tick stops (hit ~90%) and stops 3-4x breakout height",
+   "quote": "Tight stops lose less but more often, wide stops win more often but lose more, and after 100 trades results are about the same (bl-41D-012). A 1-2 tick stop is hit ~90% of the time, and a stop 3-4x the breakout height also loses",
+   "id": "courses-brooks-trading-course-lessons-41d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One trade, one stop above major lower high; trail to new major lower high",
+   "timeframe": "5m intraday",
+   "context": "All entries in a bear breakout and its pullbacks",
+   "entry": "",
+   "stop": "Above most recent major lower high, not dependent on entry; lower it after each new strong breakout to a new low",
+   "exit": "Exit if price goes above the major lower high (premise gone)",
+   "avoid": "Trailing to a minor lower high inside a tight channel",
+   "quote": "The stop depends on prior price action, ideally above the most recent major lower high, not on the entry (bl-41D-015, -016). Above that high the premise is gone, so exit (bl-41D-020).",
+   "id": "courses-brooks-trading-course-lessons-41d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always In flip test",
+   "timeframe": "5m intraday",
+   "context": "After bear breakout, minor bull reversal (wedge in tight channel, small bull bars with tails) leaves market Always In Short",
+   "entry": "",
+   "stop": "",
+   "exit": "Flip only after 1-2 more strong bull bars or a new high",
+   "avoid": "",
+   "quote": "A minor bull reversal (a wedge in a tight channel, small bull bars with tails) leaves it Always In Short. It takes 1-2 more strong bull bars or a new high (bl-41D-006).",
+   "id": "courses-brooks-trading-course-lessons-41d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early exit only with re-entry",
+   "timeframe": "intraday",
+   "context": "Short in bear trend",
+   "entry": "Sell again on next bear flag",
+   "stop": "",
+   "exit": "Exiting early is acceptable",
+   "avoid": "Exiting early without re-selling the next bear flag",
+   "quote": "Exiting early is fine only if you sell again on the next bear flag (bl-41D-007, -021).",
+   "id": "courses-brooks-trading-course-lessons-41d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell The Close of strong bear bars",
+   "timeframe": "5m intraday",
+   "context": "Strong bear trend / clearly Always In Short",
+   "entry": "Sell at close of strong bear bar, market or limit at close",
+   "stop": "Above the bear leg",
+   "exit": "Measured move down (candidate rule); swing at least part",
+   "avoid": "Limit at close can miss fill in strong trends",
+   "quote": "Sell the close of strong bear bars (market or limit at the close; the limit can miss in strong trends) (bl-41D-025, -026).",
+   "id": "courses-brooks-trading-course-lessons-41d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Other short entries in bear trend",
+   "timeframe": "5m intraday",
+   "context": "Always In Short; betting bull reversals fail and become bear flags",
+   "entry": "Sell bull closes, above bars and above bad bull flags, limit at 50% of leg, limits 1/2/4/10 points above low or above buy signal bar high, stop entries below Low 1/2/3 bear flags",
+   "stop": "Same leg stop above major lower high",
+   "exit": "",
+   "avoid": "",
+   "quote": "Other ways: sell bull closes, sell above bars and above bad bull flags, a limit at 50% of the leg, limits 1/2/4/10 points above the low or the buy signal bar's high, and stop entries below Low 1/2/3 bear flags",
+   "id": "courses-brooks-trading-course-lessons-41d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Get short; don't wait",
+   "timeframe": "5m intraday",
+   "context": "Clearly Always In Short",
+   "entry": "Choose at least one entry; if still deciding after 2-4 bars, sell small at market",
+   "stop": "Leg stop",
+   "exit": "",
+   "avoid": "Waiting for a safe pullback misses the best part",
+   "quote": "If you are still deciding after 2-4 bars, sell small at market (bl-41D-038). Waiting for a safe pullback misses the best part (bl-41D-035).",
+   "id": "courses-brooks-trading-course-lessons-41d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60% certainty ceiling",
+   "timeframe": "any",
+   "context": "Probability of trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing is more than ~60% certain, and that is as good as it gets (bl-41D-037).",
+   "id": "courses-brooks-trading-course-lessons-41d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Swing at least part in strong trends",
+   "timeframe": "intraday",
+   "context": "Strong trend days",
+   "entry": "Most sell once",
+   "stop": "Wide stop held",
+   "exit": "Measured-move limit; hold until major reversal",
+   "avoid": "Pure scalping: wears traders out and misses trends",
+   "quote": "Swing at least part; scalpers wear out and miss trends (bl-41D-050, -051). Hold with the wide stop until a major reversal (bl-41D-052).",
+   "id": "courses-brooks-trading-course-lessons-41d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final hour exits",
+   "timeframe": "5m intraday, final hour",
+   "context": "Trend starting in final hour, or weak late-day channel (overlap, no consecutive big bear bars)",
+   "entry": "",
+   "stop": "",
+   "exit": "Fast exits; take final profits near start of final hour, especially at measured-move targets and support",
+   "avoid": "",
+   "quote": "Trends that start in the final hour need fast exits (bl-41D-029). A weak channel late in the day (overlap, no consecutive big bear bars) invites profit-taking, so take final profits near the start of the final hour",
+   "id": "courses-brooks-trading-course-lessons-41d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pullbacks deepen as trend ages",
+   "timeframe": "intraday",
+   "context": "Bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pullbacks grow from Low 1 to Low 2 to Low 3 and deepen as a trend ages (bl-41D-044)",
+   "id": "courses-brooks-trading-course-lessons-41d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Institutions selling into close",
+   "timeframe": "intraday",
+   "context": "Explains bear bars closing on their lows",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "institutions selling into the close explain bars closing on their lows (bl-41D-034)",
+   "id": "courses-brooks-trading-course-lessons-41d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scaling in only to winners within one stop",
+   "timeframe": "intraday",
+   "context": "Adding to shorts",
+   "entry": "Add only to winners",
+   "stop": "All units share one stop",
+   "exit": "",
+   "avoid": "Total risk above $100; selling every close as big accounts do",
+   "quote": "41D only endorses adding to winners (bl-41D-028, -033). That fits the pre-budgeted form only if all units share one stop and the total stays ≤ $100.",
+   "id": "courses-brooks-trading-course-lessons-41d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/41D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

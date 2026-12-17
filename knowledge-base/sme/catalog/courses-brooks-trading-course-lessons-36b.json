@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+ "hash": "51094b193ee452aa",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:07:59+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased notes, not the full lesson. 'Small' actual risk is undefined (any threshold, e.g. <0.5x initial, is the note-taker's). Examples are forex/Emini; 10-pip minimum scalp is forex-only and the ETF equivalent is not given. Second-failed-breakout setup entry/stop not described. 'Magic daily profit number' slide content not summarized. All candidate rules are untested; no test results reported.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Have a goal; premise exit on strong opposite reversal bar",
+   "timeframe": "5-min (examples EURUSD 15-min, Emini 5-min)",
+   "context": "In a trade targeting a measured move from a two-bar breakout (open of bar 1 to close of bar 2)",
+   "entry": "",
+   "stop": "If a strong opposite reversal bar forms before the target, stop just beyond its extreme (1 tick above its high for a short)",
+   "exit": "Exit if that stop is hit; do not cover at the reversal bar's close",
+   "avoid": "Covering at the close of the reversal bar",
+   "quote": "If a strong opposite reversal bar appears first, do not cover at its close: put the stop just beyond its extreme and exit if that is hit",
+   "id": "courses-brooks-trading-course-lessons-36b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default stop and profit targets when unsure",
+   "timeframe": "intraday",
+   "context": "Goals unclear",
+   "entry": "",
+   "stop": "Beyond the signal bar",
+   "exit": "1x risk acceptable on high-probability trades; partial or full profit at 2x initial risk always acceptable, swing the rest; 2x initial or actual risk OK if above minimum scalp",
+   "avoid": "",
+   "quote": "The stop goes beyond the signal bar. On high-probability trades 1x risk is acceptable, and partial or full profit at 2x initial risk is always acceptable, with the rest swung.",
+   "id": "courses-brooks-trading-course-lessons-36b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default target floor (closing review)",
+   "timeframe": "intraday",
+   "context": "Profit-taking default",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum 2x actual risk; when actual risk is small use 2x initial risk as minimum for at least partial profits",
+   "avoid": "",
+   "quote": "the minimum default is 2x actual risk; when actual risk is small, use 2x initial risk as the minimum target for at least partial profits",
+   "id": "courses-brooks-trading-course-lessons-36b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small actual risk sets a minimum, not the target",
+   "timeframe": "intraday",
+   "context": "Actual risk small vs initial (9 vs 95 pips) and measured move ~60% likely",
+   "entry": "",
+   "stop": "",
+   "exit": "Do not exit at 1-2x actual risk; aim for measured move",
+   "avoid": "Scalps under 10 pips in forex rarely pay",
+   "quote": "when actual risk is small (9 pips against 95 pips initial) and a measured move is about 60% likely, exiting at 1-2x actual risk is not the right choice. Scalps under 10 pips in forex rarely pay",
+   "id": "courses-brooks-trading-course-lessons-36b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "'Probably' means at least 60%",
+   "timeframe": "",
+   "context": "Probability language",
+   "entry": "",
+   "stop": "",
+   "exit": "At 60%, a 1x exit pays mathematically",
+   "avoid": "",
+   "quote": "\"Probably\" means at least 60%, and at 60% a 1x exit pays.",
+   "id": "courses-brooks-trading-course-lessons-36b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Targets better than risk multiples",
+   "timeframe": "intraday",
+   "context": "Finding profit targets",
+   "entry": "",
+   "stop": "",
+   "exit": "Breakout test as measuring gap; bottom of channels; three pushes; measured-move target; potential final flag after tight trading range late in trend",
+   "avoid": "",
+   "quote": "a breakout test acting as a measuring gap (bl-36B-013); the bottom of channels, three pushes and the measured-move target",
+   "id": "courses-brooks-trading-course-lessons-36b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "50/25/25 scale-out on actual risk",
+   "timeframe": "intraday",
+   "context": "Trade going your way",
+   "entry": "",
+   "stop": "",
+   "exit": "Half at 2x actual risk, quarter at 3x, last quarter swung until 2-3 big opposite bars close",
+   "avoid": "",
+   "quote": "half at 2x actual risk, a quarter at 3x, and the last quarter swung until 2-3 big opposite bars close",
+   "id": "courses-brooks-trading-course-lessons-36b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops mean small size",
+   "timeframe": "intraday",
+   "context": "Entering big breakouts with wide stop",
+   "entry": "",
+   "stop": "Beyond breakout start (sized down proportionally) or beyond 50% retracement of the breakout at about twice that size",
+   "exit": "",
+   "avoid": "Normal size on a stop ~5x normal risk",
+   "quote": "a 95-pip stop is about 5x normal risk, so trade 5x smaller, or put the stop beyond a 50% retracement of the breakout at about twice that size",
+   "id": "courses-brooks-trading-course-lessons-36b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop behind each new breakout",
+   "timeframe": "intraday",
+   "context": "Trend trade (example bear trend)",
+   "entry": "",
+   "stop": "After each strong breakout to new extreme, move stop just beyond latest leg's extreme (new major lower high)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trail behind each new breakout** to just beyond the latest leg's extreme, i.e. the new major lower high",
+   "id": "courses-brooks-trading-course-lessons-36b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Exhaustion and profit-taking at target",
+   "timeframe": "intraday",
+   "context": "Late in trend at target/support",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits when goal reached at support; after goal look for reversal",
+   "avoid": "",
+   "quote": "The biggest bar in 40-50 bars late in a trend is probably an exhaustion gap. A weak sell signal after consecutive sell climaxes is where bulls buy and bears cover.",
+   "id": "courses-brooks-trading-course-lessons-36b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight channel: hold, then exit on tight trading range",
+   "timeframe": "intraday",
+   "context": "Trend trade in tight channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold while tight channel; exit once double bottom forms and market goes sideways 10-20 bars",
+   "avoid": "",
+   "quote": "In a tight bear channel any reversal is probably minor, so holding is fine. Once the market forms a double bottom and goes sideways for 10-20 bars, reversal is almost as likely as resumption, so exit",
+   "id": "courses-brooks-trading-course-lessons-36b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second failed breakout of yesterday's high",
+   "timeframe": "intraday",
+   "context": "Second failed breakout of prior day's high (~60%)",
+   "entry": "On second failed breakout (details not given)",
+   "stop": "",
+   "exit": "2R target",
+   "avoid": "",
+   "quote": "B14 (second failed breakout of yesterday's high, ~60%, 2R) matches bl-36B-036 almost exactly.",
+   "id": "courses-brooks-trading-course-lessons-36b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Don't exit without clear reason",
+   "timeframe": "",
+   "context": "Good math / big profit likely",
+   "entry": "",
+   "stop": "",
+   "exit": "Good math alone is not reason for quick profit; don't exit with minimum profit if big profit likely",
+   "avoid": "",
+   "quote": "If math is good: not enough reason to take quick profits (15:50-17:32)",
+   "id": "courses-brooks-trading-course-lessons-36b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "lessons": [
+  {
+   "lesson": "The XLF leftover short had a different size on consecutive days. On Dec 14 Alpaca reported XLF existing_qty 523 when the close was refused. At the Dec 15 open the leftover alert reported XLF -430 shares. The report does not say why the quantity changed. When reviewing a leftover position, compare the quantity across sessions; do not assume it stayed at the original size.",
+   "cites": [
+    "R23",
+    "R27"
+   ]
+  }
+ ],
+ "fixes_needed": [
+  {
+   "problem": "Tonight's report is dated 2026-12-17, but every item in it (R1 through R35) has a timestamp from Dec 14, 15 or 16, and none is from Dec 17. Earlier reviews already covered these items. The reconciler seems to carry earlier sessions' system_error notes into later reports. A person should check whether notes are meant to be limited to the report date. Repeating them can make a clean day look like it had errors and invites double counting.",
+   "cites": [
+    "R1",
+    "R24",
+    "R27",
+    "R35"
+   ]
+  }
+ ],
+ "notes": "The report status is clean. The system sent 3 orders and Alpaca refused none. There were no orders the system didn't send. XLK shares (302) and P&L ($62.49) match between Alpaca and the records. The account equity change also equals $62.49. Every item in the report comes from Dec 14 to 16. Those events (failed stop moves, refused closes, leftover GLD/XLE/XLF shorts, repeated 'order is not open' errors) are already covered by the Dec 14 incident, its follow-up, and the Dec 16 lessons, so I added no lessons for them. The one new point is the XLF quantity difference (523 vs 430), and its cause is unknown from the report. Nothing here bears on any strategy."
+}

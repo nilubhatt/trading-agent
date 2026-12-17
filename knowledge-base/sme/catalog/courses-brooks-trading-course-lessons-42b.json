@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+ "hash": "59faa60ed3977eb2",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:10:33+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All probabilities are Brooks's claims, untested (candidate rules untested). Micro channel length is not defined in the lesson; 15 bars is the note-writer's proposal. 'Relentless' given only as example 3-5 trend bars. Weekly/monthly 1987/1997 figures unverified. Caption at 23:29 ambiguous (twice vs one times risk). Examples are Emini, not the 8 ETFs; no spread/fee consideration.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Major climax = late big breakout",
+   "timeframe": "5-minute",
+   "context": "One or more big trend bars 20+ bars into a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit with-trend trades and start looking the other way",
+   "avoid": "",
+   "quote": "One or more big trend bars 20+ bars into a trend are about 60% likely to end in a climactic reversal. That is usually a trading range and only sometimes an opposite trend. Exit with-trend trades and start looking the other way",
+   "id": "courses-brooks-trading-course-lessons-42b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exhaustion gap 2-3 tick test",
+   "timeframe": "5-minute",
+   "context": "Surprise (climax) bar late in trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At the close of the surprise bar, the bar is an Exhaustion Gap if price later trades back beyond its start by more than 2-3 ticks. If it was a Measuring Gap, pullbacks would hold above the breakout point. Inside a trading range the exhaustion case is about 60%",
+   "id": "courses-brooks-trading-course-lessons-42b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade buy climax (sell the close)",
+   "timeframe": "5-minute",
+   "context": "Buy climax late in bull trend; breakouts usually last 1-2 bars",
+   "entry": "Sell close of huge bull bar with top tail, or first bear bar closing below its midpoint, or below its low",
+   "stop": "Just above a measured move up, or tight above strong signal bar",
+   "exit": "Target bottom of breakout/climax (reward = risk); scale out",
+   "avoid": "Don't sell below a bull bar that closes on its high",
+   "quote": "Sell the close of a huge bull bar with a top tail, the first bear bar closing below its midpoint, or below its low. Don't sell below a bull bar that closes on its high. Breakouts usually last only 1-2 bars",
+   "id": "courses-brooks-trading-course-lessons-42b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Parabolic wedge breakout fails fast",
+   "timeframe": "5-minute",
+   "context": "3-push parabolic wedge breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a 3-push parabolic wedge breakout usually fails within about 5 bars",
+   "id": "courses-brooks-trading-course-lessons-42b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "1:1 climax fade positive at 60%",
+   "timeframe": "5-minute",
+   "context": "Fading late climax",
+   "entry": "",
+   "stop": "Just above measured move up; tight stop above strong signal bar also reasonable",
+   "exit": "Bottom of breakout",
+   "avoid": "",
+   "quote": "At 60%, a stop just above a measured move up and a target at the bottom of the breakout (reward = risk) already gives a positive Trader's Equation. Actual risk is much smaller than initial risk.",
+   "id": "courses-brooks-trading-course-lessons-42b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop width vs win rate",
+   "timeframe": "5-minute",
+   "context": "Climax fade",
+   "entry": "",
+   "stop": "Wider stop or tight stop above strong signal bar",
+   "exit": "",
+   "avoid": "",
+   "quote": "A tight stop above a strong signal bar is also reasonable: a wider stop means more risk and a higher win rate",
+   "id": "courses-brooks-trading-course-lessons-42b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale out unless relentless",
+   "timeframe": "5-minute",
+   "context": "Most climactic reversals become ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp part at climax bottom; rest to measured move; swing all only if 3-5 consecutive trend bars",
+   "avoid": "",
+   "quote": "Scalp part at the first target, the climax bottom. The second target is a measured move down. Swing the whole position only when the reversal is relentless, for example 3-5 consecutive trend bars (Always In)",
+   "id": "courses-brooks-trading-course-lessons-42b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy sell climax (mirror)",
+   "timeframe": "5-minute",
+   "context": "Biggest bear bar late in bear trend, ~60% at/near end",
+   "entry": "Buy climax close, or (higher probability) buy the reversal up",
+   "stop": "Beyond a measured move down (for close entry)",
+   "exit": "Top of the climax",
+   "avoid": "After very tight bear channel first reversal up is minor; best case trading range",
+   "quote": "They can buy the climax close (stop beyond a measured move down) or, with higher probability, buy the reversal up. The target is the top of the climax. After a very tight bear channel the first reversal up is minor",
+   "id": "courses-brooks-trading-course-lessons-42b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Long micro channel = time climax",
+   "timeframe": "5-minute",
+   "context": "Micro channel lasting unusual number of bars late in trend",
+   "entry": "Inside channel only trade with it; first breakout usually fails into range",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend entries inside channel",
+   "quote": "A climax gives about a 70% chance of ten bars and two legs (TBTL) the other way and only about 30% of a stronger breakout. The first breakout out of a micro channel usually fails into a trading range",
+   "id": "courses-brooks-trading-course-lessons-42b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Three sell climaxes wedge bottom",
+   "timeframe": "5-minute",
+   "context": "Three consecutive sell climaxes",
+   "entry": "Buy lower-low MTR or micro double bottom",
+   "stop": "Below signal bar",
+   "exit": "Take profits at Low 4 near last lower highs; then look for higher-low MTR",
+   "avoid": "",
+   "quote": "Buy a lower-low MTR or micro double bottom with a stop below the signal bar. Many bulls scale in lower instead. Take profits at a Low 4 near the last lower highs, and look for a higher-low MTR next",
+   "id": "courses-brooks-trading-course-lessons-42b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small-pullback trend: no exhaustion",
+   "timeframe": "5-minute",
+   "context": "Small-pullback trend with no outsized bars",
+   "entry": "Buy pullback toward MA, not the high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend trades; assume reversals fail",
+   "quote": "In a small-pullback trend with no outsized bars there is no exhaustion: only buy, and assume every reversal fails. Buy a pullback toward the MA, not the high",
+   "id": "courses-brooks-trading-course-lessons-42b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Rare behaviour unsustainable on any TF",
+   "timeframe": "weekly/monthly",
+   "context": "e.g. 11 straight weekly bull bodies, 38 months above monthly MA",
+   "entry": "Wait for pullback to MA",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying at the market; correction can be very deep",
+   "quote": "In these cases stop buying at the market and wait for a pullback to the MA. The correction after extreme behaviour can be very deep",
+   "id": "courses-brooks-trading-course-lessons-42b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "TBTL after buy climax 60%",
+   "timeframe": "5-minute",
+   "context": "Buy climax with good context",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "42B gives 60% after a buy climax with good context (bl-42B-011) and 70% after a time climax (bl-42B-045)",
+   "id": "courses-brooks-trading-course-lessons-42b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "V tops rare",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "V tops and bottoms are almost always something else",
+   "id": "courses-brooks-trading-course-lessons-42b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

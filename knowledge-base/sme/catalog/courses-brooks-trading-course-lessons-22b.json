@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+ "hash": "6f02100f204831c4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:01:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased from video subtitles; examples on Emini and EURUSD, not the listed ETFs. All candidate rules are untested; odds (40%/60%) are Brooks's estimates, no test results. Mirror (bullish) version only implied. Conflicts with X80/X55 target and scale-out rules unresolved. Exact definition of 'strong' breakout and 'clearly bearish' trend is vague.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Lower-high MTR short (DT LH)",
+   "timeframe": "5-minute (also shown on 60-min forex)",
+   "context": "Bull trend, then a break of the bull trend line, a minor reversal into a bull flag, then a resumption that fails just below the old high (double-top lower high)",
+   "entry": "Short at the LH signal bar (early) or after the strong bear breakout",
+   "stop": "Early: above signal bar; after BO: above the most recent major LH",
+   "exit": "Swing; partials at 2x risk, measured move, clear reversal, or session close",
+   "avoid": "First entry after 5 consecutive bull bars into the high; a ~4-bar rally is only a minor reversal",
+   "quote": "Bull trend, a break of the bull trend line, a minor reversal into a bull flag, then a resumption that fails just below the old high (a DT LH). Reversing from above the high would be an HH MTR",
+   "id": "courses-brooks-trading-course-lessons-22b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early vs post-breakout MTR odds",
+   "timeframe": "5-minute",
+   "context": "MTR shorts",
+   "entry": "Early at LH/HH ~40% swing chance; after strong bear BO ~60%",
+   "stop": "Early small risk; after BO stop above major LH, reward shrinks",
+   "exit": "",
+   "avoid": "",
+   "quote": "The early short at the LH/HH has a small risk and about a 40% swing chance. Selling after the strong bear breakout raises the odds to about 60%, but the stop goes above the major LH and the reward shrinks. Both are acceptable",
+   "id": "courses-brooks-trading-course-lessons-22b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Leg length / first-entry filter",
+   "timeframe": "5-minute",
+   "context": "Counter-trend rally before the LH",
+   "entry": "Wait for a second entry after 5 consecutive bull bars into the high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a ~4-bar rally as major; 20-30 bar range is ~50/50 until breakout",
+   "quote": "A counter-trend rally of only ~4 bars is a minor reversal. A 20-30 bar range after a trend is about 50/50 until a breakout. Five consecutive bull bars into the high make a poor first short; wait for a second entry",
+   "id": "courses-brooks-trading-course-lessons-22b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always In Short and give-up bars",
+   "timeframe": "5-minute",
+   "context": "2+ bear bars closing near lows = Always In Short; big bar closing below lows of 50-70 bars and below last strong bull leg's low = give-up bar, likely measuring gap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Two or more bear bars closing near their lows make the market Always In Short. A big bar closing below the lows of 50-70 bars and below the last strong bull leg's low (a major HL) is a give-up bar and probably a measuring gap",
+   "id": "courses-brooks-trading-course-lessons-22b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell rallies in the bear channel",
+   "timeframe": "5-minute",
+   "context": "Bear channel after MTR; draw channel after 2-3 lows",
+   "entry": "Sell 1 tick below each bear signal bar (L1, L2, small DTs, iii); L2 reliable as bulls failed twice",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Draw the channel after 2-3 lows. Sell 1 tick/pip below each bear signal bar (L1, L2, small DTs, iii). The L2 is reliable because bulls failed twice",
+   "id": "courses-brooks-trading-course-lessons-22b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets for MTR shorts",
+   "timeframe": "5-minute",
+   "context": "After bear breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target = breakout MM (open of first BO bar to close of last); also measuring-gap MMs and MMs from trend high",
+   "avoid": "Exiting a big pattern at 2x a tiny actual risk",
+   "quote": "The minimum target is the breakout's own measured move (open of the first BO bar to close of the last). Use measuring-gap MMs and MMs from the trend high. Do not exit a big pattern at 2x a tiny actual risk",
+   "id": "courses-brooks-trading-course-lessons-22b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MTR trade management",
+   "timeframe": "5-minute",
+   "context": "Swing short",
+   "entry": "",
+   "stop": "Above most recent major LH; after partial move to breakeven or exit on strong reversal up",
+   "exit": "Half at 2x initial risk (or all if trend not clearly bearish); partials at MM, sell climax + bull reversal bar, or session close",
+   "avoid": "",
+   "quote": "Many take half at 2x initial risk, or everything if the trend is not yet clearly bearish. Then move the stop to breakeven or exit on a strong reversal up",
+   "id": "courses-brooks-trading-course-lessons-22b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Failed attempts and re-entry",
+   "timeframe": "5-minute",
+   "context": "~60% of attempts fail but setups repeat; third attempt (wedge LH in bigger wedge) made the swing in example",
+   "entry": "Sell again on a new signal if premise holds",
+   "stop": "",
+   "exit": "Exit when trade is failing",
+   "avoid": "",
+   "quote": "About 60% of attempts fail, but setups repeat. The third attempt (a wedge LH inside a bigger wedge) made the swing. When a trade is failing, exit and try again, and sell again on a new signal if the premise holds",
+   "id": "courses-brooks-trading-course-lessons-22b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR frequency and suitability",
+   "timeframe": "intraday",
+   "context": "Visible many bars ahead, about one a day, simple rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The MTR is a good setup for beginners: it is visible many bars ahead, frequent (about one a day) and has simple rules",
+   "id": "courses-brooks-trading-course-lessons-22b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/22B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+ "hash": "3ae5502b00b0cd40",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:04:41+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; probabilities are Brooks's estimates, not tested results. All candidate rules are marked untested. No stop placements given for most setups; 'few bars', 'strong' signal bar and 'huge' bar are not quantified. No instrument-specific or timeframe-specific guidance beyond a 30-min/5-min example; 5-minute assumed.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Most climaxes do not reverse the trend",
+   "timeframe": "5-minute",
+   "context": "Climactic reversal late in a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect about a 50% pullback and sideways trading, rarely an opposite trend",
+   "avoid": "Assuming a climactic reversal starts an opposite trend",
+   "quote": "They end the current move, often with only about a 50% pullback; a climactic reversal usually leads to sideways trading, rarely to an opposite trend",
+   "id": "courses-brooks-trading-course-lessons-29c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax definition",
+   "timeframe": "5-minute",
+   "context": "Breakout late in a trend (20+ bars) made of 1-3 big bars or 10+ small bars; a micro/tight channel also counts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a breakout late in a trend (20+ bars), made of 1-3 big bars or 10+ small bars. A micro or tight channel is a climax too (1-2 big bars on a higher timeframe).",
+   "id": "courses-brooks-trading-course-lessons-29c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measuring vs exhaustion gap",
+   "timeframe": "5-minute",
+   "context": "Gap = breakout bar close to breakout point. Pullback holding beyond breakout point keeps it open; gap closing means trading range soon; slight overlap (negative gap) can still give a measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move expected if gap stays open",
+   "avoid": "",
+   "quote": "A pullback that holds above the breakout point keeps it open; once the trend resumes, the gap is redefined from the pullback and a measured move is expected. If the gap closes, a trading range usually follows soon.",
+   "id": "courses-brooks-trading-course-lessons-29c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Biggest late bar ~60% exhaustion",
+   "timeframe": "5-minute",
+   "context": "Biggest trend bar(s) 20+ bars into a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adding with-trend entries after this bar",
+   "quote": "The biggest bar late in a trend becomes an exhaustion gap about 60% of the time, and the biggest 1-4 consecutive bars late in a trend usually mean a range or reversal next",
+   "id": "courses-brooks-trading-course-lessons-29c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "2-bar breakout measured move",
+   "timeframe": "5-minute",
+   "context": "Strong 2-bar breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "Target = open of first bar to close of second, projected (~60%)",
+   "avoid": "",
+   "quote": "After a strong 2-bar breakout, measure from the open of the first bar to the close of the second (~60%).",
+   "id": "courses-brooks-trading-course-lessons-29c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets after late sell-climax reversal",
+   "timeframe": "5-minute",
+   "context": "Late sell climax reverses up",
+   "entry": "",
+   "stop": "",
+   "exit": "First just above top of climax, then range-height MM, then MM from breakout bodies",
+   "avoid": "",
+   "quote": "After a late sell-climax reversal, the first target is just above the top of the climax, then a measured move of the range height, then one based on the breakout bodies",
+   "id": "courses-brooks-trading-course-lessons-29c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Post-climax profit-taking psychology",
+   "timeframe": "5-minute",
+   "context": "Big late bar; with-trend traders take profits expecting ~10 bars and two legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-entering with trend for 5-20 bars after the climax",
+   "quote": "With-trend traders take profits because they expect about 10 bars and two legs (TBTL); no one is left to buy (sell) at that price; strong with-trend traders wait 5-20 bars before re-entering",
+   "id": "courses-brooks-trading-course-lessons-29c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Two ways to fade a climax",
+   "timeframe": "5-minute",
+   "context": "Late climax",
+   "entry": "Early (low probability, big reward) or after strong opposite breakout (high probability, worse reward); second-entry stop order safer early entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "sell (buy) early for big reward relative to risk but low probability, or after a strong opposite breakout for high probability but worse reward relative to risk; both can be profitable. A second-entry stop order is the safer early entry",
+   "id": "courses-brooks-trading-course-lessons-29c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Channel-overshoot reversal (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Late big bar breaks beyond a channel, then strong opposite signal bar (closing on extreme, micro double top) within a few bars",
+   "entry": "Stop beyond the opposite signal bar",
+   "stop": "Not specified",
+   "exit": "At least the climax bar's far extreme (~70% swing)",
+   "avoid": "When the big bar also breaks out of a 20+ bar trading range",
+   "quote": "Enter on a stop beyond that signal bar (~70% swing) and target at least the climax bar's far extreme.",
+   "id": "courses-brooks-trading-course-lessons-29c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-breakout filter: trade with late big bar (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Late big trend bar that also breaks out of a >=20-bar trading range",
+   "entry": "At the close, the follow-through close, or above/below the bar, with the trend",
+   "stop": "Not specified",
+   "exit": "Range-height measured move (~60%)",
+   "avoid": "Fading this bar",
+   "quote": "Do not fade a late big trend bar that also breaks out of a >= 20-bar trading range. Instead trade with it (enter at the close, the follow-through close, or above/below the bar), targeting the range-height measured move (~60%).",
+   "id": "courses-brooks-trading-course-lessons-29c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Two-target measured move (candidate)",
+   "timeframe": "5-minute",
+   "context": "Measuring gap",
+   "entry": "",
+   "stop": "",
+   "exit": "Partial profits at breakout-point MM; if exceeded, look for reversal at gap-midpoint MM",
+   "avoid": "",
+   "quote": "compute the MM from the breakout point and from the gap midpoint. Take partial profits at the first; if price exceeds it, look for a reversal at the second.",
+   "id": "courses-brooks-trading-course-lessons-29c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Post-climax wait (candidate)",
+   "timeframe": "5-minute",
+   "context": "After a late climax",
+   "entry": "Re-enter same side only if counter-move is weak (few opposite bodies, sideways)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-side re-entry for 5-10 bars (bulls) or 5-20 bars (bears)",
+   "quote": "After a late climax, block same-side re-entries for 5-10 bars (bulls) or 5-20 bars (bears).",
+   "id": "courses-brooks-trading-course-lessons-29c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gap-closed range switch (candidate)",
+   "timeframe": "5-minute",
+   "context": "Price trades back through breakout point",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trend-mode trading after gap closes",
+   "quote": "When price trades back through the breakout point, switch to trading-range mode.",
+   "id": "courses-brooks-trading-course-lessons-29c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Conflict on exhaustion odds",
+   "timeframe": "5-minute",
+   "context": "Other rule #12 says 75% exhaustion for biggest bar of >=30-bar leg; this lesson says ~60%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "#12 quotes 75% exhaustion / 25-30% measuring for the biggest bar of a >= 30-bar leg; here Brooks says about 60% exhaustion (bl-29C-040). Worth measuring.",
+   "id": "courses-brooks-trading-course-lessons-29c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

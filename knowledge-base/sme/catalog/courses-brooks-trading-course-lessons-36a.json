@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+ "hash": "809d833bd60b4733",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:07:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; no tested results. Definitions of 'big' bars, 'major' vs 'minor' higher low, minimum scalp size, measuring gap and the exact size by which targets shrink are not quantified. Candidate rules (2R comparison, premise-change exit, re-buy after 5-10 bars, volatility-scaled targets via R50) are untested proposals. No instrument-specific guidance.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Premise-failure exit",
+   "timeframe": "5-minute bars",
+   "context": "In a trade with a target and stop; follow plan while price behaves as expected",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit, even at a loss, once premise fails; for a long, two consecutive big bear bars closing on their lows before target",
+   "avoid": "",
+   "quote": "Exit, even at a loss, once the premise fails (bl-36A-002). Two consecutive big bear bars closing on their lows before a long's target is reached are reason enough to get out (bl-36A-004).",
+   "id": "courses-brooks-trading-course-lessons-36a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trader's Equation decides",
+   "timeframe": "",
+   "context": "No strict management rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any logical action that keeps probability × reward above (1 − probability) × risk is acceptable",
+   "id": "courses-brooks-trading-course-lessons-36a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default target 2x initial risk",
+   "timeframe": "",
+   "context": "When unsure how to manage",
+   "entry": "",
+   "stop": "",
+   "exit": "Full or partial profit at 2x initial risk (actual risk truer base); profit at least a minimum scalp",
+   "avoid": "",
+   "quote": "When unsure, take full or partial profit at 2x initial risk (actual risk is the truer base). Done consistently, this is profitable even at a 40% win rate.",
+   "id": "courses-brooks-trading-course-lessons-36a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "40% win-rate claim ignores costs",
+   "timeframe": "",
+   "context": "Spreads and actual risk may raise break-even win rate above 40%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 40% win-rate claim at 2x initial risk (bl-36A-011) ignores costs. Under #7 and #8, actual risk and spreads can push ETF break-even above 40%.",
+   "id": "courses-brooks-trading-course-lessons-36a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wedge-flag buy stop placement after strong breakout",
+   "timeframe": "",
+   "context": "Wedge flag after a strong breakout",
+   "entry": "Buy the wedge flag",
+   "stop": "Below the breakout's bottom, not the flag's low",
+   "exit": "",
+   "avoid": "",
+   "quote": "For a wedge-flag buy after a strong breakout, the stop goes below the breakout's bottom, not the flag's low",
+   "id": "courses-brooks-trading-course-lessons-36a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pullbacks in strong trends are profit-taking; trail below major higher lows",
+   "timeframe": "",
+   "context": "Strong trend running; fixed stop leaves too much risk",
+   "entry": "Institutions buy again if market holds 5-10 bars",
+   "stop": "Trail below each new major higher low, never a minor one",
+   "exit": "Or reduce size, preferably at resistance",
+   "avoid": "",
+   "quote": "Institutions either trail the stop below each new major higher low (never a minor one) or reduce size, preferably at resistance. Their selling makes the pullback. If the market holds for 5-10 bars they buy again",
+   "id": "courses-brooks-trading-course-lessons-36a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit-taking levels",
+   "timeframe": "",
+   "context": "Measured move through measuring gap; leg 1 = leg 2; 1x initial risk in strong high-probability breakouts",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits at these levels",
+   "avoid": "",
+   "quote": "1x initial risk in strong, high-probability breakouts",
+   "id": "courses-brooks-trading-course-lessons-36a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear breakout follow-through sell",
+   "timeframe": "5-minute bars",
+   "context": "Strong bear breakout, Always In Short",
+   "entry": "Sell the close of the follow-through bar",
+   "stop": "Above the leg top or major lower high; lower after each new bear breakout",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sell the close of a follow-through bar after a strong bear breakout (Always In Short). The stop goes above the leg top or major lower high and is lowered after each new bear breakout",
+   "id": "courses-brooks-trading-course-lessons-36a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear flag below lower high",
+   "timeframe": "5-minute bars",
+   "context": "Bear trend; rally stalls below the lower high without consecutive big bull bars",
+   "entry": "Sell again",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rally with consecutive big bull bars",
+   "quote": "A rally that stalls below the lower high without consecutive big bull bars is a bear flag, so sell again.",
+   "id": "courses-brooks-trading-course-lessons-36a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed wedge bear flag sell",
+   "timeframe": "5-minute bars",
+   "context": "Always In Short; 3-4 push rally overshoots its channel line and reverses, below major lower high",
+   "entry": "Sell (candidate: 1 tick below signal bar)",
+   "stop": "Candidate: 1 tick above signal bar",
+   "exit": "Target 2x initial risk",
+   "avoid": "Above the major lower high",
+   "quote": "A 3-4 push wedge that overshoots its channel line and reverses is a sell targeting 2x initial risk",
+   "id": "courses-brooks-trading-course-lessons-36a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Shrink targets in small-bar markets",
+   "timeframe": "",
+   "context": "Recent bars and swings small",
+   "entry": "",
+   "stop": "",
+   "exit": "Use smaller targets",
+   "avoid": "",
+   "quote": "Targets shrink when the recent bars and swings are small",
+   "id": "courses-brooks-trading-course-lessons-36a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "No breakeven stops",
+   "timeframe": "",
+   "context": "Breakeven stops have no mathematical basis",
+   "entry": "",
+   "stop": "Keep the swing stop",
+   "exit": "Exit on the reversal",
+   "avoid": "Moving stop to breakeven",
+   "quote": "no mathematical basis. Instead exit on the reversal or keep the swing stop. Many scalpers still do it.",
+   "id": "courses-brooks-trading-course-lessons-36a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalper near-miss exit",
+   "timeframe": "",
+   "context": "Price nearly reached 2x target then failed",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profit just below the prior low; or on next reversal once weak second leg signals tight range",
+   "avoid": "",
+   "quote": "After a near miss of the 2x target, a scalper takes profit just below the prior low, and on the next reversal once a weak second leg signals a tight range",
+   "id": "courses-brooks-trading-course-lessons-36a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "OPM is never true; exit shorts on strong bull reversal after final flag",
+   "timeframe": "",
+   "context": "Open profit is your money",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit all shorts on a strong bull reversal bar after a final flag, regardless of entry or profit",
+   "avoid": "Holding with breakeven stop on 'other people's money' grounds",
+   "quote": "A strong bull reversal bar after a final flag forces every short out, whatever the entry or profit.",
+   "id": "courses-brooks-trading-course-lessons-36a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Ignore the entry price",
+   "timeframe": "",
+   "context": "Multiple entries in one leg share one stop and one exit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "All that matters is the stop, the target and whether the premise is valid",
+   "id": "courses-brooks-trading-course-lessons-36a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Don't dwell on losses",
+   "timeframe": "",
+   "context": "Take the stop when market stays Always In Short; take next strong signal after a loss",
+   "entry": "Next great trade e.g. strong final-flag reversal right after loss",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Never dwell on losses: even a 90% scalper loses 10% of the time. Looking back makes you miss the next great trade",
+   "id": "courses-brooks-trading-course-lessons-36a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/36A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+ "hash": "692053733df36004",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:10:13+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "- Probabilities (60/40, 50/50) are Brooks's estimates from Emini charts; none are tested on these ETFs.\n- \"One scalp\" and \"far/tight stop\" are not given in price terms.\n- Stops for the fade-close and final-flag setups are not specified.\n- The opening range projecting breakout size (bl-42A-009) and the higher-time-frame reason strong bears don't fade a 5-min rally (bl-42A-061) are named but not explained.\n- Caption notes: at about 11:54 \"strong bears\" likely means bulls; the 24:32 sell-stop reading is an interpretation.\n- The strong bears' wait is 5-10 bars vs 10 bars elsewhere.\n- The details sit in records 42A.jsonl, which were not provided.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Climactic reversal = failed breakout",
+   "timeframe": "5-min",
+   "context": "Any breakout bar. If it succeeds it leads to a measured move (Measuring Gap). If it fails it reverses beyond the breakout's start (Exhaustion Gap).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "One that fails reverses beyond the breakout's start, and its bar is an Exhaustion Gap",
+   "id": "courses-brooks-trading-course-lessons-42a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak breakout signals a trading range soon",
+   "timeframe": "5-min",
+   "context": "Breakout bars no bigger than the bars to the left, with tails, overlap and doji follow-through. Still Always In, but more likely a leg in a range with a deep pullback.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating it as a strong trend",
+   "quote": "Signs of a weak breakout: bars no bigger than those to the left, tails and overlap, doji follow-through.",
+   "id": "courses-brooks-trading-course-lessons-42a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade an evolved range as a range",
+   "timeframe": "5-min",
+   "context": "A weak breakout has turned into a trading range",
+   "entry": "Buy low, sell high, scalp (BLSHS)",
+   "stop": "",
+   "exit": "Exit on any reasonable opposite signal",
+   "avoid": "Trading it like a trend",
+   "quote": "Once it is a range, trade it with BLSHS and exit on any reasonable opposite signal",
+   "id": "courses-brooks-trading-course-lessons-42a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Scale-in bulls profiting means channel becoming range",
+   "timeframe": "5-min",
+   "context": "Bear channel with a stairs pattern and pullbacks overlapping the breakout point; bulls who buy lows and scale in make money",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "When scale-in bulls who buy lows profit (a stairs pattern, pullbacks overlapping the breakout point), the channel is becoming a range.",
+   "id": "courses-brooks-trading-course-lessons-42a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in spacing and exit",
+   "timeframe": "5-min",
+   "context": "Scaling in against a channel",
+   "entry": "Space adds at least one scalp apart",
+   "stop": "",
+   "exit": "Exit at the first entry price: breakeven on the first, profit on the add",
+   "avoid": "",
+   "quote": "Adds must be at least one scalp apart. Exits come at the first entry: breakeven there, profit on the add",
+   "id": "courses-brooks-trading-course-lessons-42a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most climaxes are minor",
+   "timeframe": "5-min",
+   "context": "Every trend bar is a breakout and a minor climax. Only big breakouts 20+ bars into a trend raise the Measuring Gap vs Exhaustion Gap question.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only late, big breakouts (20+ bars into a trend) raise the Measuring Gap vs Exhaustion Gap question",
+   "id": "courses-brooks-trading-course-lessons-42a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60/40 rule for late big breakouts",
+   "timeframe": "5-min",
+   "context": "Big breakout bar 20+ bars into a trend: about 60% fail (often after one more push) and 40% reach a measured move. A strong, earlier breakout is about 50/50. These are untested claims.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big breakout 20+ bars into a trend is about 60% to fail (often after one more push) and 40% to reach a measured move. A strong, earlier breakout is closer to 50/50.",
+   "id": "courses-brooks-trading-course-lessons-42a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong breakout gets a second leg; failure needs a micro double top",
+   "timeframe": "5-min",
+   "context": "Reasonably strong breakout, for example 3 consecutive bull bars closing on their highs",
+   "entry": "Short only after at least a micro double top",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading the first reversal of a strong breakout",
+   "quote": "A reasonably strong breakout usually gets a small second leg, and a failure usually shows at least a micro double top",
+   "id": "courses-brooks-trading-course-lessons-42a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "After a late climax: exit, then trade the reversal",
+   "timeframe": "5-min",
+   "context": "Late big climax bar in a trend; beginners take the surprise profit on positions in the climax direction",
+   "entry": "Sell (or buy) the reversal, or the close after 3+ strong opposite bars",
+   "stop": "Above the climax high (below the low for a sell climax), per the candidate rules",
+   "exit": "Minimum target: a test of the climax bottom (top) and a trading range",
+   "avoid": "Buying the late big bull bar or selling the late big bear bar",
+   "quote": "Do not buy the late big bull bar or sell the late big bear bar. Sell (or buy) the reversal instead, or the close after 3+ strong opposite bars. The minimum target is a test of the bottom of the climax and a trading range",
+   "id": "courses-brooks-trading-course-lessons-42a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs risk/reward of reversal entries",
+   "timeframe": "5-min",
+   "context": "Entering a reversal after a climax",
+   "entry": "Late entry: after 3-5 bear bars (higher probability). Early entry: sell stop (lower probability, better risk/reward).",
+   "stop": "Late entry: far stop. Early entry: tight stop.",
+   "exit": "Late entry leaves little room to the target",
+   "avoid": "",
+   "quote": "Selling after 3-5 bear bars is higher probability but has a far stop and little room to the target. An early sell stop with a tight stop has lower probability and better risk/reward.",
+   "id": "courses-brooks-trading-course-lessons-42a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade the late climax bar close (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Bull climax bar 20+ bars into a trend, especially after a tight trading range (possible final flag), or a second climax. The source says experts sell the climax bar's close.",
+   "entry": "Short at the close of the climax bar",
+   "stop": "Not specified",
+   "exit": "Target the open/bottom of the first climax bar; time stop after 10 bars",
+   "avoid": "",
+   "quote": "Short the close of a bull climax bar 20+ bars in, especially after a tight trading range (possible final flag), or the close of the second climax. Target the open/bottom of the first climax bar, time stop 10 bars.",
+   "id": "courses-brooks-trading-course-lessons-42a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Entry timing test E1 vs E2 (candidate)",
+   "timeframe": "5-min",
+   "context": "After the second push of a climax",
+   "entry": "E1: sell stop below the first bear bar. E2: close of the 3rd-5th consecutive bear bar.",
+   "stop": "Above the climax high (both)",
+   "exit": "Climax bottom (both)",
+   "avoid": "",
+   "quote": "Prediction: P(E2) > P(E1), R:R(E2) < R:R(E1).",
+   "id": "courses-brooks-trading-course-lessons-42a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Strong bulls wait after a buy climax",
+   "timeframe": "5-min",
+   "context": "After a buy climax",
+   "entry": "Wait about 10 bars and two legs sideways to down (TBTL); then buy only near the climax bottom on a reasonable setup",
+   "stop": "",
+   "exit": "Usually a scalp",
+   "avoid": "Same-side entries during the wait",
+   "quote": "They wait about 10 bars and two legs sideways to down (TBTL), and buy only near the climax bottom with a reasonable setup, usually as a scalp.",
+   "id": "courses-brooks-trading-course-lessons-42a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big up, big down means a range",
+   "timeframe": "5-min",
+   "context": "A big move in one direction followed by a big move the other way",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big up, big down, big confusion means a trading range",
+   "id": "courses-brooks-trading-course-lessons-42a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Cooldown before reversing",
+   "timeframe": "5-min",
+   "context": "After exiting a position",
+   "entry": "Wait 1-3 bars before entering in the opposite direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reversing on the spot",
+   "quote": "Most experienced traders wait 1-3 bars after an exit before trading the other way",
+   "id": "courses-brooks-trading-course-lessons-42a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Weak traders mark the climax",
+   "timeframe": "5-min",
+   "context": "At the climax, weak bulls buy after missing the move and weak bears cover in pain; afterward no buyers are left",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Weak bulls buy the climax after missing the move, and weak bears cover in pain. After that nobody is left to buy.",
+   "id": "courses-brooks-trading-course-lessons-42a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late tight trading range as final flag (candidate)",
+   "timeframe": "5-min",
+   "context": "Climax breakout from a tight range 20+ bars into a trend",
+   "entry": "Fade the breakout (implied, not specified)",
+   "stop": "Not specified",
+   "exit": "Target the range's low within 20 bars",
+   "avoid": "",
+   "quote": "After a climax breakout from a tight range 20+ bars into a trend, target the range's low within 20 bars.",
+   "id": "courses-brooks-trading-course-lessons-42a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scalp vs swing targets",
+   "timeframe": "5-min",
+   "context": "Scalp targets for minor reversals, ranges and the last hour. Swing targets are allowed after 15-20 bars of failed resumption or about 20 bars into a correction.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Swing targets in ranges and the last hour",
+   "quote": "42A uses scalps for minor reversals, ranges and the last hour",
+   "id": "courses-brooks-trading-course-lessons-42a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Conflicting exhaustion odds in rules.md",
+   "timeframe": "5-min",
+   "context": "rules.md #12 gives 75% exhaustion for the biggest bar of a 30+ bar leg; 42A gives about 60% even about 50 bars in. Suggested: treat 60% as the base rate and 75% as an upper case.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "#12 also says the biggest bar of a ≥ 30-bar leg is 75% exhaustion and 25-30% measuring.",
+   "id": "courses-brooks-trading-course-lessons-42a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/42A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+ "hash": "e2c5f2b59acf7923",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:04:21+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes are paraphrased (no direct quotes from Brooks). No exit/target detail for LH/HL MTR beyond the first-target-at-prior-extreme filter; no stop or entry specifics for the one-bar final flag or climax fade; 'strong breakout', 'surprise big bar' and 'weak rally' are undefined quantitatively. All candidate rules are untested; no test results reported. Probabilities (40/60, 50/50) are Brooks' estimates, not backtests. Nothing instrument-specific.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Perfect V tops/bottoms are extremely rare",
+   "timeframe": "1-5 minute charts",
+   "context": "News-driven; a smaller timeframe nearly always shows a wedge or parabolic wedge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Perfect V tops and bottoms are extremely rare,** news-driven and mostly seen on 1-5 minute charts; a smaller timeframe nearly always shows a wedge or parabolic wedge.",
+   "id": "courses-brooks-trading-course-lessons-29b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Name the real pattern behind a V",
+   "timeframe": "intraday",
+   "context": "V reversal is usually a wedge (most climaxes), MTR, final flag or measured move; more reasons = higher probability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks names the real pattern instead: wedge (most climaxes), MTR, final flag or measured move, and more reasons mean higher probability",
+   "id": "courses-brooks-trading-course-lessons-29b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "LH/HL MTR after climactic reversal",
+   "timeframe": "5-minute",
+   "context": "After a climactic reversal a later lower high (or higher low) always forms; it must retrace at least 1/3 of the reversal leg",
+   "entry": "Sell 1 tick below the LH signal bar (buy above the HL signal bar)",
+   "stop": "Above the LH (below the HL)",
+   "exit": "First target prior swing extreme (source gives no further exit detail)",
+   "avoid": "Retrace under 1/3 of the reversal leg",
+   "quote": "if it retraces at least a third of the reversal leg it is an LH (HL) MTR, sold below (bought above) its signal bar",
+   "id": "courses-brooks-trading-course-lessons-29b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "LH MTR short candidate rule (untested)",
+   "timeframe": "5-minute",
+   "context": "After buy-climax reversal, rally retraces >= 1/3 of selloff and stalls below the high",
+   "entry": "Sell 1 tick below the LH signal bar",
+   "stop": "Above the LH",
+   "exit": "",
+   "avoid": "",
+   "quote": "if the rally retraces >= 1/3 of the selloff and stalls below the high, sell 1 tick below the LH signal bar; stop above the LH.",
+   "id": "courses-brooks-trading-course-lessons-29b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Every climax has a gap",
+   "timeframe": "intraday",
+   "context": "Gap from latest close back to breakout point(s); closed on next bar = exhaustion gap; gap that cannot be closed = potential measuring gap for measured move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Every climax has a gap** from the latest close back to the breakout point(s); a gap closed on the very next bar is an exhaustion gap, a gap bulls/bears cannot close is a potential measuring gap for a measured move",
+   "id": "courses-brooks-trading-course-lessons-29b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gap classification (untested)",
+   "timeframe": "5-minute",
+   "context": "After a breakout/climax bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Exhaustion gap: expect the leg to end; measuring gap: project a measured move",
+   "avoid": "",
+   "quote": "Next bar trades back through the breakout point = exhaustion gap (expect the leg to end); gap stays open after a failed counter-move = measuring gap, project an MM.",
+   "id": "courses-brooks-trading-course-lessons-29b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Climax minimum goal is a pause; usually a trading range",
+   "timeframe": "intraday",
+   "context": "Most climactic reversals lead to trading ranges, not opposite trends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting an opposite trend after a climactic reversal",
+   "quote": "**Minimum goal of a climax is a pause; most climactic reversals lead to trading ranges,** not opposite trends",
+   "id": "courses-brooks-trading-course-lessons-29b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Partial profit on surprise bar (untested)",
+   "timeframe": "5-minute",
+   "context": "Surprisingly big bar in trade's favour late in a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "Take at least partial profits at the bar's close",
+   "avoid": "",
+   "quote": "When a surprisingly big bar forms in the trade's favour late in a trend, take at least partial profits at its close.",
+   "id": "courses-brooks-trading-course-lessons-29b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Profit-taking psychology of climax bar",
+   "timeframe": "intraday",
+   "context": "Late big bar: with-trend traders take profits, strong counter-trend traders fade for at least a scalp; weak traders fuel the climax",
+   "entry": "Counter-trend fade of the late surprise bar for at least a scalp",
+   "stop": "",
+   "exit": "At least a scalp",
+   "avoid": "",
+   "quote": "smart with-trend traders take at least partial profits, strong counter-trend traders fade it for at least a scalp, and weak traders (short covering, late buying) fuel the climax",
+   "id": "courses-brooks-trading-course-lessons-29b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Post-climax cool-off (untested)",
+   "timeframe": "5-minute",
+   "context": "Climax followed by a big opposite move",
+   "entry": "Re-enter with-trend only after >= 10 bars and a two-legged pullback",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-trend entries for >= 10 bars",
+   "quote": "After a climax followed by a big opposite move, block with-trend entries for >= 10 bars and require a two-legged pullback before re-entering.",
+   "id": "courses-brooks-trading-course-lessons-29b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Waiting periods after climax",
+   "timeframe": "5-minute",
+   "context": "Bulls wait ~5-10 bars to see if bears reverse; usually 10-20 bars and two legs before buying again; strong bears after sell climax wait 5-20 bars and sell only a weak rally",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "bulls who took profits wait about 5-10 bars to see if bears can reverse, and before buying again usually 10-20 bars and two legs; strong bears after a sell climax wait 5-20 bars and sell only a weak rally",
+   "id": "courses-brooks-trading-course-lessons-29b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MTR odds",
+   "timeframe": "intraday",
+   "context": "About 40% swing, 60% small win or loss; acceptable when first target > 2x risk; tight channels mean minor reversals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "MTRs in tight channels (minor reversals)",
+   "quote": "**MTR odds:** about 40% swing, 60% small win or loss; acceptable when the first target is more than twice the risk.",
+   "id": "courses-brooks-trading-course-lessons-29b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MTR filter: target >= 2x risk (untested)",
+   "timeframe": "5-minute",
+   "context": "MTR entry",
+   "entry": "Only if first target (prior swing extreme) >= 2x initial risk",
+   "stop": "",
+   "exit": "First target at prior swing extreme",
+   "avoid": "Target < 2x risk",
+   "quote": "Take an MTR entry only if the first target (prior swing extreme) is >= 2x the initial risk.",
+   "id": "courses-brooks-trading-course-lessons-29b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Second entry or breakout entry on MTRs (untested)",
+   "timeframe": "5-minute",
+   "context": "MTR reversal attempt",
+   "entry": "Skip first entry; take second entry (ii/ioi with with-direction signal bar) or enter only after a strong breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "First MTR entry",
+   "quote": "Skip the first MTR entry; take the second entry (ii/ioi with a with-direction signal bar) or buy/sell only after a strong breakout.",
+   "id": "courses-brooks-trading-course-lessons-29b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Confusion after big up/big down = trading range",
+   "timeframe": "5-minute",
+   "context": "Expect >= 5-10 sideways bars, usually range of 10+ bars; after 20+ bars breakout ~50/50",
+   "entry": "Buy low, sell high",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Trend trades during confusion",
+   "quote": "**Big up, big down creates confusion,** and confusion is the hallmark of a trading range: expect at least 5-10 sideways bars, usually a range of 10+ bars; after 20+ bars the breakout is about 50/50; in confusion buy low, sell high and scalp",
+   "id": "courses-brooks-trading-course-lessons-29b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "One-bar final flag after buy climax",
+   "timeframe": "5-minute",
+   "context": "One-bar pause after a buy climax",
+   "entry": "Reversal after small second leg (micro double top); entry details not given",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a one-bar pause after a buy climax is often followed by a small second leg and then a reversal, forming a micro double top",
+   "id": "courses-brooks-trading-course-lessons-29b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wait length conflict 5 vs 10 bars",
+   "timeframe": "5-minute",
+   "context": "Source notes bulls wait 5-10 bars in one place and 10-20 bars plus two legs elsewhere; worth testing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 5-bar vs 10-bar wait is worth testing.",
+   "id": "courses-brooks-trading-course-lessons-29b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/29B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

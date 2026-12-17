@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
  "counts": {
-  "rules.jsonl": 2609,
+  "rules.jsonl": 3979,
   "rulings.jsonl": 0,
-  "trades.jsonl": 17,
+  "trades.jsonl": 18,
   "tests.jsonl": 3479,
-  "qa.jsonl": 3166
+  "qa.jsonl": 4761
  },
  "hashes": {
-  "rules.jsonl": "5e10c12b92fe9f54",
+  "rules.jsonl": "da95b757fffeac44",
   "rulings.jsonl": "e3b0c44298fc1c14",
-  "trades.jsonl": "9d383f783de45402",
+  "trades.jsonl": "e151bf929a888d58",
   "tests.jsonl": "202eab570489d0c8",
-  "qa.jsonl": "1dc1e0050b4b1d2d"
+  "qa.jsonl": "174a1c963de60f96"
  },
- "built_at": "2026-12-17T01:11:23+00:00",
- "dataset_version": 7
+ "built_at": "2026-12-17T23:11:14+00:00",
+ "dataset_version": 10
 }

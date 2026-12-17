@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+ "hash": "406bfa8ed56a3b64",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:02:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased notes of a video. No stop placement given for wedge reversals. No numeric test results on actual data; 75% figures are Brooks's claims. Candidate rules are untested. 31:31-31:38 not seen. No instrument-specific guidance.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Wedge definition",
+   "timeframe": "any",
+   "context": "Three or more pushes (five legs), tilted up or down; usually a sloped contracting triangle",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A wedge is three or more pushes (five legs), tilted up or down, usually a contracting triangle with a slope. Minimum: three strong pushes with reversals in a channel; converging lines help but are not required",
+   "id": "courses-brooks-trading-course-lessons-24a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wedge is a flag or a reversal",
+   "timeframe": "any",
+   "context": "In a trend: wedge flag, expect resumption; at the end of a trend: wedge top/bottom, often an MTR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A wedge is either a flag in a trend (wedge bear/bull flag, expect resumption) or a reversal (wedge top/bottom, often a type of MTR)",
+   "id": "courses-brooks-trading-course-lessons-24a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% breakout against the slope",
+   "timeframe": "any",
+   "context": "Sloped wedges ~75% opposite breakout; horizontal triangle 50/50 with half of first breakouts reversing; flatter wedge closer to 50/50",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A wedge breaks out against its slope about 75% of the time; any bull channel is a bear flag (75% down or sideways), a bear channel a bull flag; a horizontal triangle is 50/50 and its first breakout reverses half the time.",
+   "id": "courses-brooks-trading-course-lessons-24a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wedge reversal with reliability factors",
+   "timeframe": "any (5-min chart applicable)",
+   "context": "Three-push wedge; more reliable with overlapping legs (stairs), failed breakout beyond channel line at push 3, reversal signal bar, micro DB/DT, nested wedge",
+   "entry": "Stop entry beyond the signal bar (or a later pullback bar)",
+   "stop": "Not specified in source",
+   "exit": "Minimum goal ten bars and two legs (TBTL), often a measured move, and a test of the wedge's start",
+   "avoid": "",
+   "quote": "Stop entry beyond the signal bar (or a later pullback bar); minimum goal ten bars and two legs (TBTL), often a measured move, and a test of the wedge's start",
+   "id": "courses-brooks-trading-course-lessons-24a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel-line breakouts usually fail",
+   "timeframe": "any",
+   "context": "Failed breakout beyond channel line at push 3 adds reliability",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a failed breakout beyond the channel line at push 3 (~75% of channel breakouts fail within ~5 bars)",
+   "id": "courses-brooks-trading-course-lessons-24a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Why wedges reverse",
+   "timeframe": "any",
+   "context": "Market probes too far; shrinking legs and overlap show other side gaining; trapped traders give a second leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The market probes too far, shrinking legs and overlap show the other side gaining, and trapped traders on both sides produce a second leg",
+   "id": "courses-brooks-trading-course-lessons-24a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wedges are climaxes",
+   "timeframe": "any",
+   "context": "Legs are buy/sell-the-close, small-pullback sections; end in sharp reversals once momentum stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "short squeezes or long liquidation, FOMO, crowded trades and pain trades, which end in sharp reversals once momentum stops",
+   "id": "courses-brooks-trading-course-lessons-24a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wedges are imperfect and common",
+   "timeframe": "any",
+   "context": "Perfect wedges rare; DB plus breakout is a wedge; tight channels can be inferred wedges on smaller TF; at least six wedge tops/bottoms on one day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Perfect wedges are rare; a DB plus a breakout is a wedge; tight channels can be inferred wedges on a smaller time frame; different computers draw different lines",
+   "id": "courses-brooks-trading-course-lessons-24a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Drawing wedge lines",
+   "timeframe": "any",
+   "context": "With three points, draw 1-2 or 1-3; prefer the overshoot line; three failed attempts favour opposite direction",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Prefer the overshoot line; what matters is that the market tried three times and failed, so the odds favour the opposite direction",
+   "id": "courses-brooks-trading-course-lessons-24a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout pullback short (candidate, untested)",
+   "timeframe": "any",
+   "context": "Breakout below a wedge or triangle with 5 consecutive bear bars",
+   "entry": "Sell below the first bear bar after a bounce that stays below the pattern's top",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "After a breakout below a wedge or triangle with 5 consecutive bear bars, sell below the first bear bar after a bounce that stays below the pattern's top.",
+   "id": "courses-brooks-trading-course-lessons-24a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate filters to test",
+   "timeframe": "any",
+   "context": "Untested: overlap filter (pullback after push 2 crosses push-1 extreme); push-3 channel overshoot plus reversal bar; hold ≥10 bars/two legs vs 2R",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold for at least 10 bars and two legs; second target wedge's start",
+   "avoid": "",
+   "quote": "Hold for at least 10 bars and two legs; second target is the wedge's start. Compare with the 2R default.",
+   "id": "courses-brooks-trading-course-lessons-24a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

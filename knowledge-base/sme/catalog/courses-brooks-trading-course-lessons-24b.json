@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+ "hash": "a2e399bbcd7de8b4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:02:44+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no explicit stops or profit targets for most setups; candidate rules (truncated wedge, second entry, strong-legs filter with 40-bar average leg, failed DT/DB < 0.5 x R20 within 3-5 bars, horizontal ~60%) are untested. Probabilities (~60%, 50/50, 40-50%) are claims, not test results. No instrument-specific or timeframe-specific guidance. Captions 21:34-21:44 not read.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Wedges rarely perfect; closer to ideal = higher reversal odds",
+   "timeframe": "any",
+   "context": "Wedge legs often one bar or a doji; counts may show 4 legs; tight channels can be inferred wedges on smaller TF",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The closer to ideal, the more traders act on it and the higher the reversal odds",
+   "id": "courses-brooks-trading-course-lessons-24b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small wedges give minor reversals only",
+   "timeframe": "any",
+   "context": "One- to three-bar legs = failed breakout attempts; usually pullbacks or range legs, not trend reversals",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting trend reversal from a small wedge",
+   "quote": "One- to three-bar legs are failed breakout attempts. They usually make pullbacks or range legs, not trend reversals.",
+   "id": "courses-brooks-trading-course-lessons-24b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wedge-shaped ~50% pullback favours with-trend breakout",
+   "timeframe": "any",
+   "context": "Pullback of about 50% that forms a wedge inside a trend (e.g. bull flag = small bear trend ending in wedge bottom)",
+   "entry": "With-trend breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A wedge-shaped ~50% pullback favours the with-trend breakout",
+   "id": "courses-brooks-trading-course-lessons-24b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Most channels are wedges; three pushes any shape",
+   "timeframe": "any",
+   "context": "Any three-push pattern qualifies; convergence optional; most spike-and-channel trends end in wedges",
+   "entry": "Draw line after two reversals, watch third touch",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any three-push pattern qualifies, and convergence is optional. Draw a line after two reversals and watch the third touch. Most spike-and-channel trends end in wedges",
+   "id": "courses-brooks-trading-course-lessons-24b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Undershoot or weak signal bar: wait for second entry",
+   "timeframe": "any",
+   "context": "Wedge third push",
+   "entry": "Skip first entry if push 3 falls short of the line or signal bar has bear body after bear bars; take second entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "First entry after undershoot/weak signal bar",
+   "quote": "If push 3 falls short of the line, or the signal bar has a bear body after bear bars, wait for the second entry.",
+   "id": "courses-brooks-trading-course-lessons-24b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small overshoot at push 3 is a climax",
+   "timeframe": "any",
+   "context": "Third push slightly overshoots channel line",
+   "entry": "",
+   "stop": "",
+   "exit": "Better odds of a swing",
+   "avoid": "",
+   "quote": "A small overshoot at push 3 is a climax and gives better swing odds",
+   "id": "courses-brooks-trading-course-lessons-24b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Truncated wedge bottom (higher low third push)",
+   "timeframe": "any",
+   "context": "Two pushes down, strong bull reversal bar, then higher low holding above push 2 (bulls front-run with limit orders)",
+   "entry": "Buy the next bull signal bar after the higher low",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Two pushes down, a strong bull reversal bar, then a higher low that holds above push 2. Buy the next bull signal bar.",
+   "id": "courses-brooks-trading-course-lessons-24b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed double top/bottom breakout as wedge",
+   "timeframe": "any",
+   "context": "Breakout above DT that fails, or below DB that reverses = 3 pushes",
+   "entry": "Fade the failed breakout; third turn usually gives a swing",
+   "stop": "Not specified; selling after a big bear breakout needs a wider stop",
+   "exit": "Swing",
+   "avoid": "",
+   "quote": "A breakout above a double top that fails, or below a double bottom that reverses, is three pushes, and computers trade it as a wedge. A third turn usually gives a swing.",
+   "id": "courses-brooks-trading-course-lessons-24b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Sell after big bear breakout: higher probability, wider stop",
+   "timeframe": "any",
+   "context": "Failed breakout above DT followed by big bear breakout",
+   "entry": "Sell after the big bear breakout",
+   "stop": "Wider",
+   "exit": "",
+   "avoid": "",
+   "quote": "Selling after a big bear breakout is higher probability but carries a wider stop",
+   "id": "courses-brooks-trading-course-lessons-24b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Require strong legs and context; skip wedges in TTR",
+   "timeframe": "any",
+   "context": "Weak legs, nothing to reverse, or 15-20 bar tight trading range = sideways more likely",
+   "entry": "",
+   "stop": "",
+   "exit": "Wedges inside tight range: scalps only",
+   "avoid": "Weak-leg wedges, no prior move, tight trading range of 15-20 bars",
+   "quote": "Weak legs, nothing to reverse, or a 15-20 bar tight trading range mean sideways is more likely. Computers ignore such patterns, and so should traders",
+   "id": "courses-brooks-trading-course-lessons-24b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Wedge breakout ~50/50; horizontal small-breakout pattern ~60%",
+   "timeframe": "any",
+   "context": "Near-horizontal three pushes, each a small breakout of the last, rising buying pressure",
+   "entry": "With-push breakout",
+   "stop": "",
+   "exit": "Measured move (~60% claimed)",
+   "avoid": "",
+   "quote": "Breaking out of any wedge is about 50/50. A near-horizontal pattern where each push is a small breakout of the last, with rising buying pressure, is closer to 60% for a measured move",
+   "id": "courses-brooks-trading-course-lessons-24b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pattern names don't matter",
+   "timeframe": "any",
+   "context": "Wedge, expanding triangle, triple top, H&S, DB pullback, TTR describe same forces",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "three failed attempts one way, then the other way",
+   "id": "courses-brooks-trading-course-lessons-24b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Number of legs more important than shape",
+   "timeframe": "any",
+   "context": "Ignore push 2 poking past the 1-3 line",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "ignore push 2 poking past the 1-3 line",
+   "id": "courses-brooks-trading-course-lessons-24b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/24B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+ "hash": "d9c0939287813037",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:07:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; exact bar-count definitions for 'strong' bars, 'small' signal bar threshold (0.5 x R20 is the note-taker's candidate, not Brooks), and stop distances for ETFs are not given. Money stops are Emini/forex-specific. Candidate rules are untested; no test results reported. Options alternative is out of scope. Adding on lower/second entries only allowed in pre-budgeted form under fixed $100 risk.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Stop where premise is clearly wrong, from measured moves / S/R",
+   "timeframe": "5-minute (intraday)",
+   "context": "Placing protective stops in trends/ranges",
+   "entry": "",
+   "stop": "Beyond level opposite traders defend or target: last stair size beyond its breakout point (stairs top); just under measuring gap; just under 50% pullback of strong leg; range-height MM below triple bottom; MM above double bottom bull flag",
+   "exit": "",
+   "avoid": "",
+   "quote": "Put the stop where the premise would be clearly wrong, beyond the level opposite traders defend or target",
+   "id": "courses-brooks-trading-course-lessons-33f-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide stop is a catastrophic stop; exit earlier on opposite follow-through",
+   "timeframe": "5-minute",
+   "context": "Trade with a far structural stop",
+   "entry": "",
+   "stop": "Far wide stop only for emergencies",
+   "exit": "Exit at close of a strong opposite follow-through bar, long before wide stop",
+   "avoid": "",
+   "quote": "Most traders exit long before them, at the close of a strong opposite follow-through bar, so the far stop only covers emergencies and gives the trade time",
+   "id": "courses-brooks-trading-course-lessons-33f-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Use higher-time-frame stop",
+   "timeframe": "5-minute with 60-minute signal",
+   "context": "A 60-minute reversal/entry has triggered",
+   "entry": "Trade on 5-minute chart once 60-minute entry triggers",
+   "stop": "60-minute signal-bar stop; size position by that risk",
+   "exit": "",
+   "avoid": "",
+   "quote": "A wide 5-minute stop is often a normal higher-time-frame stop.** Once the 60-minute entry triggers, use the 60-minute stop",
+   "id": "courses-brooks-trading-course-lessons-33f-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small signal bar: use wider stop",
+   "timeframe": "5-minute",
+   "context": "Signal bar is tiny (candidate test: under ~0.5 x R20)",
+   "entry": "",
+   "stop": "Wider structural, money or measured-move stop instead of 1 tick beyond the bar; example money stops ~2 Emini points or 10-20 forex pips (need conversion for ETFs)",
+   "exit": "",
+   "avoid": "Stop 1 tick beyond a tiny bar: good R/R but low win probability",
+   "quote": "Price often runs just past the bar and then resumes, so use a wider structural, money or measured-move stop",
+   "id": "courses-brooks-trading-course-lessons-33f-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trader's Equation trade-off",
+   "timeframe": "any",
+   "context": "Choosing stop width / entry timing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A wider stop and high probability always cost risk/reward. Buying late in a strong trend is high probability, bad R/R",
+   "id": "courses-brooks-trading-course-lessons-33f-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size wide-stop trades so loss equals any other loss; skip if unaffordable",
+   "timeframe": "any",
+   "context": "Stop is far away",
+   "entry": "Reduce size so wide-stop loss equals normal fixed risk",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skip the trade if you can't afford the stop; don't pretend risk isn't real",
+   "quote": "Size so a wide-stop loss equals any other loss, so it erases one win, not ten. If you can't afford the stop, skip the trade.",
+   "id": "courses-brooks-trading-course-lessons-33f-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop-hit rate",
+   "timeframe": "any",
+   "context": "Baseline reference",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Even good wide stops are hit sometimes, and about 40% of trades hit their stop until a trader is experienced",
+   "id": "courses-brooks-trading-course-lessons-33f-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Deep pullback still Always In Long",
+   "timeframe": "5-minute",
+   "context": "Bull trend, deep selloff with no consecutive big bear trend bars: likely wedge bull flag or bear leg in range",
+   "entry": "Hold and add lower, or exit after three strong bear bars and re-buy",
+   "stop": "Strong-trend stop menu: below measuring gap, breakout point, breakout bar low, or trend start",
+   "exit": "Optional exit after three strong bear bars",
+   "avoid": "Candidate filter: skip a High 1 right after three bear bars (untested)",
+   "quote": "With no consecutive big bear trend bars the selloff is probably a wedge bull flag or a bear leg in a range. Bulls may exit after three strong bear bars and re-buy, or hold and add lower",
+   "id": "courses-brooks-trading-course-lessons-33f-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second entry after failed range breakout (candidate)",
+   "timeframe": "5-minute",
+   "context": "Failed upside range breakout",
+   "entry": "Short below the second bear signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Short below the second bear signal bar; compare with the first entry.",
+   "id": "courses-brooks-trading-course-lessons-33f-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal in tight channel usually minor",
+   "timeframe": "5-minute",
+   "context": "Tight channel, also on short side",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating first reversal in a tight channel as major",
+   "quote": "33C/33D's first reversal in a tight channel being minor recurs on the short side",
+   "id": "courses-brooks-trading-course-lessons-33f-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/33F.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}
