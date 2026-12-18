@@ -20,3 +20,4 @@ from . import early_extreme  # noqa: F401,E402  (senior expert candidate 1, Dec 
 from . import noise_band  # noqa: F401,E402  (senior expert candidate 2, Dec 18 2026; off, history test first)
 from . import late_range  # noqa: F401,E402  (senior expert candidate 5, Dec 18 2026; off, history test first)
 from . import gap_ema  # noqa: F401,E402  (senior expert candidate 3, Dec 18 2026; off, history test first)
+from . import h2_trend  # noqa: F401,E402  (senior expert candidate 4, Dec 18 2026; off, history test first)
