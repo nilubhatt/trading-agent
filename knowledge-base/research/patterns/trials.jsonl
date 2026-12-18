@@ -3483,3 +3483,5 @@
 {"key": "NBB_band|SPY+QQQ", "n": 1594, "net_usd": 10944.93, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "LRB_confirm|SPY+QQQ", "n": 236, "net_usd": -195.09, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "LRB_direct|SPY+QQQ", "n": 653, "net_usd": -586.64, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "GEC_target|SPY+QQQ+IWM", "n": 21, "net_usd": -49.51, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "GEC_close|SPY+QQQ+IWM", "n": 21, "net_usd": 210.89, "passed": false, "run": "2026-12-18", "stage": "live-engine"}

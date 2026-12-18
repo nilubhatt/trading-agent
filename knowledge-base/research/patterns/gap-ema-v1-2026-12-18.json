@@ -1,0 +1,142 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "pbo": 0.61,
+ "n_trials": 3487,
+ "verdict": {
+  "target": {
+   "net": -49.51,
+   "trades": 21,
+   "win_rate": 0.333,
+   "avg_trade": -2.36,
+   "by_year": {
+    "2016": 0,
+    "2017": -129.03,
+    "2018": 23.1,
+    "2019": -43.5,
+    "2020": 152.96,
+    "2021": 55.32,
+    "2022": 9.23,
+    "2023": -80.21,
+    "2024": -37.38
+   },
+   "years_up": "4/9",
+   "random": {
+    "runs": 200,
+    "beat": 0.425,
+    "candidate_net": -49.51,
+    "random_median": 35.11
+   },
+   "deflated_sharpe": 0.0,
+   "checks": {
+    "net": false,
+    "years": false,
+    "beat_random": false,
+    "pbo": false,
+    "deflated_sharpe": false,
+    "min_trades": false,
+    "random_walk_gate": true
+   },
+   "facts": {
+    "avg_win": 79.13,
+    "avg_loss": -43.1,
+    "avg_cost": 0.51,
+    "cost_share_of_risk": 0.012,
+    "by_etf": {
+     "IWM": 128.53,
+     "QQQ": -58.54,
+     "SPY": -119.5
+    },
+    "exit_reasons": {
+     "stop loss": 14,
+     "setup no longer valid": 5,
+     "flat by the close": 2
+    }
+   },
+   "passed": false
+  },
+  "close": {
+   "net": 210.89,
+   "trades": 21,
+   "win_rate": 0.238,
+   "avg_trade": 10.04,
+   "by_year": {
+    "2016": 0,
+    "2017": -129.03,
+    "2018": 140.7,
+    "2019": -43.5,
+    "2020": 31.19,
+    "2021": -47.92,
+    "2022": 377.04,
+    "2023": -80.21,
+    "2024": -37.38
+   },
+   "years_up": "3/9",
+   "random": {
+    "runs": 200,
+    "beat": 0.675,
+    "candidate_net": 210.89,
+    "random_median": 23.23
+   },
+   "deflated_sharpe": 0.0,
+   "checks": {
+    "net": true,
+    "years": false,
+    "beat_random": false,
+    "pbo": false,
+    "deflated_sharpe": false,
+    "min_trades": false,
+    "random_walk_gate": true
+   },
+   "facts": {
+    "avg_win": 171.74,
+    "avg_loss": -40.49,
+    "avg_cost": 0.51,
+    "cost_share_of_risk": 0.012,
+    "by_etf": {
+     "IWM": 76.62,
+     "QQQ": 59.06,
+     "SPY": 75.21
+    },
+    "exit_reasons": {
+     "stop loss": 15,
+     "flat by the close": 6
+    }
+   },
+   "passed": false
+  }
+ },
+ "random_walk": {
+  "target": {
+   "trades": 1,
+   "net": -42.04,
+   "random": {
+    "runs": 200,
+    "beat": 0.245,
+    "candidate_net": -42.04,
+    "random_median": -4.37
+   },
+   "ok": true
+  },
+  "close": {
+   "trades": 1,
+   "net": -42.04,
+   "random": {
+    "runs": 200,
+    "beat": 0.245,
+    "candidate_net": -42.04,
+    "random_median": -4.37
+   },
+   "ok": true
+  }
+ }
+}
