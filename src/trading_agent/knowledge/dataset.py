@@ -86,6 +86,8 @@ def rulings(ranked: dict, rule_ids: dict[str, str]) -> list[dict]:
                     "rank": r.get("rank"), "text": r.get("title", ""), "instruments": r.get("instruments", []),
                     "why": r.get("why", ""), "testable_rules": r.get("testable_rules", ""),
                     "falsified_if": r.get("falsified_if", ""),
+                    "context": {k: r.get(k, "") for k in ("time_of_day", "regime", "news")},
+                    "near_misses": r.get("near_misses", ""), "senior_status": r.get("status", ""),
                     "rule_ids": [rule_ids[i] for i in r.get("setup_ids", []) if i in rule_ids], "at": at,
                     "status": "untested"})
     for c in ranked.get("conflicts", []):

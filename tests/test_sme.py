@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from datetime import datetime, timedelta, timezone
 
 from trading_agent.knowledge import sme
 from trading_agent.storage import LocalFileStore
@@ -102,8 +103,10 @@ def test_full_run_writes_only_under_sme_and_ranks_from_the_catalog(tmp_path):
     f = _store(tmp_path)
     before = {p: p.read_text() for p in tmp_path.rglob("*") if p.is_file() and "/sme/" not in str(p) and "/dataset/" not in str(p)}
     senior = {"ranked": [{"rank": 1, "title": "Failed breakout second entry", "setup_ids":
-                          ["courses-brooks-second-entry-01"], "instruments": ["SPY"], "why": "w",
-                          "testable_rules": "r", "falsified_if": "f"}],
+                          ["courses-brooks-second-entry-01"], "instruments": ["SPY"], "time_of_day": "first hour",
+                          "regime": "trend", "news": "no release", "why": "w", "testable_rules": "r",
+                          "falsified_if": "f", "near_misses": "none tested", "near_miss_ids": [],
+                          "status": "test now"}],
               "conflicts": [{"topic": "Confirmation", "setup_ids": ["books-nison-engulfing-01",
                                                                      "courses-brooks-second-entry-01"],
                              "follow": "Brooks", "why": "y"}],
@@ -144,11 +147,19 @@ def test_incremental_unchanged_skipped_changed_reread_deleted_dropped(tmp_path):
     assert "Cut losers" not in names and "Bearish engulfing" in names
 
 
+def _ranked_recently(f, hours_ago: float = 1.0) -> None:
+    idx = json.loads(f.read(sme.INDEX))
+    at = datetime.now(timezone.utc) - timedelta(hours=hours_ago)
+    idx["senior"] = {"catalog_hash": "old", "at": at.isoformat(timespec="seconds"), "ranked": 0}
+    f.write(sme.INDEX, json.dumps(idx), "test")
+
+
 def test_budget_stops_and_next_run_resumes_senior_waits(tmp_path):
     f = _store(tmp_path)
     ticks = iter([0, 0, 999, 999, 999])  # start, first source, then out of time
     out = sme.run_analyst(f, FakeAgents(), budget_s=10, clock=lambda: next(ticks))
     assert len(out["cataloged"]) == 1 and out["left"] == 2
+    _ranked_recently(f)
     assert sme.run_senior(f, FakeAgents())["status"].startswith("waiting")
     out = sme.run_analyst(f, FakeAgents(), budget_s=60)
     assert len(out["cataloged"]) == 2 and out["left"] == 0
@@ -157,6 +168,8 @@ def test_budget_stops_and_next_run_resumes_senior_waits(tmp_path):
 def test_one_failing_source_does_not_stop_the_rest_or_rank_early(tmp_path):
     f = _store(tmp_path)
     agents = FakeAgents(senior={"ranked": [], "conflicts": [], "set_aside": [], "notes": ""}, fail_on="engulfing")
+    f.write(sme.INDEX, json.dumps({"sources": {}, "senior": {"catalog_hash": "old", "at": datetime.now(
+        timezone.utc).isoformat(timespec="seconds")}}), "test")
     out = sme.run(f, agents, budget_s=60)
     assert out["analyst"]["failed"] == ["knowledge-base/books/nison/engulfing.md"]
     assert len(out["analyst"]["cataloged"]) == 2
@@ -174,3 +187,32 @@ def test_long_sources_are_split_at_headings():
 def test_sme_output_is_aws_owned_so_the_sync_keeps_it():
     from trading_agent import sync_paths
     assert "knowledge-base/sme/" in sync_paths.AWS_OWNED
+
+
+def test_senior_reranks_nightly_while_sources_keep_landing(tmp_path):
+    """New Brooks lessons land every day; the ranked list must not wait for the reading to end."""
+    f = _store(tmp_path)
+    ticks = iter([0, 0, 999, 999, 999])
+    sme.run_analyst(f, FakeAgents(), budget_s=10, clock=lambda: next(ticks))  # sources still pending
+    empty = {"ranked": [], "conflicts": [], "set_aside": [], "notes": ""}
+    assert sme.run_senior(f, FakeAgents(senior=empty))["status"] == "ranked"  # never ranked: rank now
+    _ranked_recently(f, hours_ago=2)
+    assert sme.run_senior(f, FakeAgents(senior=empty))["status"].startswith("waiting")
+    _ranked_recently(f, hours_ago=21)
+    assert sme.run_senior(f, FakeAgents(senior=empty))["status"] == "ranked"
+
+
+def test_senior_reads_setups_and_our_own_test_records_only():
+    cat = [{"id": "a", "kind": "setup", "source": "knowledge-base/courses/x.md"},
+           {"id": "b", "kind": "principle", "source": "knowledge-base/courses/x.md"},
+           {"id": "c", "kind": "fact", "source": "knowledge-base/research/patterns/y.md"},
+           {"id": "d", "kind": "fact", "source": "knowledge-base/courses/x.md"},
+           {"id": "e", "kind": "risk", "source": "knowledge-base/strategies/z/README.md"}]
+    assert [c["id"] for c in sme.senior_view(cat)] == ["a", "c", "e"]
+
+
+def test_near_miss_ids_must_exist_too():
+    value = {"ranked": [{"rank": 1, "title": "t", "setup_ids": ["a"], "instruments": ["SPY"],
+                         "near_miss_ids": ["ghost"]}], "conflicts": [], "set_aside": [], "notes": ""}
+    clean, problems = sme.check_senior(value, {"a"})
+    assert clean["ranked"] == [] and problems

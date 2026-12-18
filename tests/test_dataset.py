@@ -12,7 +12,9 @@ from test_sme import FakeAgents, _store
 
 SENIOR = {"ranked": [{"rank": 1, "title": "Failed breakout second entry",
                       "setup_ids": ["courses-brooks-second-entry-01", "books-nison-engulfing-01"],
-                      "instruments": ["SPY"], "why": "w", "testable_rules": "r", "falsified_if": "f"}],
+                      "instruments": ["SPY"], "why": "w", "testable_rules": "r", "falsified_if": "f",
+                      "time_of_day": "t", "regime": "g", "news": "n", "near_misses": "m",
+                      "near_miss_ids": [], "status": "test now"}],
           "conflicts": [{"topic": "Confirmation", "setup_ids": ["books-nison-engulfing-01",
                                                                  "courses-brooks-second-entry-01"],
                          "follow": "Brooks", "why": "y"}],
