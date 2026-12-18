@@ -106,9 +106,9 @@ Results: knowledge-base/research/patterns/trend-day-repeat-v1-2026-12-18.md.
 - 1.7 trades a traded day, at most 7; no day reached +1% (best +$331). The live "one index bet per direction"
   lesson turned down about 5,600 re-entry signals while another index ETF was already held.
 - Costs were not what sank it: the engine skips any trade whose expected round trip is over 10% of risk, so
-  every trade taken cost under $5 (5% of the $100 target). The report's cost column counted fees only (the
+  every trade taken cost under $5 (5% of the $100 target). That check turned down 982 signals at $50 risk. The report's cost column counted fees only (the
   spread sits inside the fill prices); the code now adds the spread for later runs.
-- $10,000 account: works mechanically (about 8.5 shares a trade, few trades skipped for size or cost):
+- $10,000 account: works mechanically (about 8.5 shares a trade; 880 signals skipped for cost, 4 for size):
   pct -$77, pct_tight +$74. The signed settings allow risk of $50-150 per trade, so $5 risk would need a
   settings change by Nil.
 - Other five ETFs: mostly losses (XLF -$1,700, UNG -$1,481, XLE -$807 on pct).
