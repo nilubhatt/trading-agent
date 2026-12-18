@@ -135,3 +135,16 @@ SPY buy-and-hold on the same fresh $100,000 each year made about $141k over the 
 A $10,000 account works mechanically ($983 over 9 years, 9/9 years up).
 Full report: knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md. No re-tuning: a desk with
 a different mix or selector, chosen after this result, needs its own page and carries every trial so far.
+
+## How a new part joins (Nil, Dec 18: "Wait from the nightly build")
+
+No second mix is chosen from the v1 result. The desk waits for new strategies from the senior expert's
+nightly list (knowledge-base/sme/ranked.md). When one is tested on its own and passes or comes close
+(net positive and beats random entries in at least 95% of draws, under its own pre-registered page):
+
+1. Write a new desk page and desk file (desk-v2, v3, ...) BEFORE any combined run: the v1 mix plus the
+   new part, which kinds of day it may trade, and the same pass rules as v1. The page names the new part
+   and why, and says that the rest of the mix and the selector are unchanged from v1.
+2. Run `research combined --config config/desk/desk-vN.json` (pattern research workflow, action combined).
+3. The deflated Sharpe counts every trial so far. A pass earns the 3 reviewers; the vault run needs Nil's
+   yes; anything live needs his signature.
