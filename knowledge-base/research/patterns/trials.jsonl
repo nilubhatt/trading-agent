@@ -3487,3 +3487,7 @@
 {"key": "GEC_close|SPY+QQQ+IWM", "n": 21, "net_usd": 210.89, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "H2T_daily|SPY+QQQ+IWM", "n": 67, "net_usd": 57.44, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "H2T_nodaily|SPY+QQQ+IWM", "n": 181, "net_usd": -379.16, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "DESK_desk-v1_desk_open|SPY+QQQ+IWM", "n": 1744, "net_usd": 9912.91, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "DESK_desk-v1_mix_open|SPY+QQQ+IWM", "n": 2409, "net_usd": 7082.14, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "DESK_desk-v1_desk_pct|SPY+QQQ+IWM", "n": 2066, "net_usd": 7468.86, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "DESK_desk-v1_mix_pct|SPY+QQQ+IWM", "n": 2862, "net_usd": 5598.98, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
