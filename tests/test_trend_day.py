@@ -82,3 +82,13 @@ def test_trend_repeat_is_registered_and_sized_in_percent():
     small = tt._acct(10_000)
     assert small["risk_per_trade_usd"] == 5.0 and small["max_notional_per_trade"] == 10_000
     assert all(spec[1]["target_r"] == 2.0 for spec in tt.REPEAT.values())
+
+
+def test_index_bet_limit_off_is_temporary():
+    from trading_agent.engine import Engine
+    from trading_agent.research import trend_test as tt
+    orig = Engine._cluster_block
+    with tt.index_bet_limit_off():
+        assert Engine._cluster_block(None, "SPY", None) is None
+    assert Engine._cluster_block is orig
+    assert set(tt.REPEAT_FREE) == {"free", "free_tight"}

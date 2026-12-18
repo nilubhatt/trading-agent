@@ -62,6 +62,11 @@ REPEAT: dict[str, tuple] = {
     "pct": ("trend_repeat", PCT_EXITS, None, _acct(100_000)),
     "pct_tight": ("trend_repeat_tight", PCT_EXITS, None, _acct(100_000)),
 }
+# Dec 18 (strategies/trend_repeat_free/README.md): same rule, one-index-bet lesson off in memory.
+REPEAT_FREE: dict[str, tuple] = {
+    "free": REPEAT["pct"],
+    "free_tight": REPEAT["pct_tight"],
+}
 OTHER_GROUPS = {"sectors": ["XLK", "XLF", "XLE"], "commodities": ["UNG", "GLD"]}
 
 
@@ -89,6 +94,22 @@ def _by_year(bars) -> dict[str, list]:
     for b in bars:
         out.setdefault(session_day(b.ts)[:4], []).append(b)
     return out
+
+
+from contextlib import contextmanager
+
+
+@contextmanager
+def index_bet_limit_off():
+    """Research only: switch off the 'one index bet per direction' lesson in memory."""
+    from .. import engine as eng
+    cls = eng.Engine
+    orig = cls._cluster_block
+    cls._cluster_block = lambda self, sym, side: None
+    try:
+        yield
+    finally:
+        cls._cluster_block = orig
 
 
 def run_version(bars, base: dict, strat: str, exits: dict | None, overrides: dict | None = None,
@@ -344,7 +365,15 @@ def repeat_facts(trades, strong, days, equity: float = 100_000.0) -> dict:
     }
 
 
-def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750) -> dict:
+def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool = False) -> dict:
+    if free:
+        with index_bet_limit_off():
+            return _run_repeat(bars_all, base, files, rw_days, REPEAT_FREE, side_table=False)
+    return _run_repeat(bars_all, base, files, rw_days, REPEAT, side_table=True)
+
+
+def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_table: bool) -> dict:
+    REPEAT = versions  # noqa: N806
     bars = [b for b in bars_all if b.symbol in SYMBOLS]
     days = sorted({session_day(b.ts) for b in bars})
     assert_design(days)
@@ -381,7 +410,7 @@ def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750) -> dict:
                     "random": random_entries(t, sessions, last_slot=REPEAT_LAST_SLOT)}
     # side table (Nil: "it can be across any of the instruments"): same versions on the other 5 ETFs
     side = {}
-    for g, syms in OTHER_GROUPS.items():
+    for g, syms in (OTHER_GROUPS.items() if side_table else ()):
         gb = [b for b in bars_all if b.symbol in syms]
         if not gb:
             continue
@@ -428,12 +457,15 @@ def _rej(d: dict, top: int = 6) -> str:
 
 def report_repeat(r: dict, stamp: str) -> str:
     v = r["verdict"]
+    REPEAT = list(v)  # noqa: N806
     passed = [k for k in REPEAT if v[k]["passed"]]
-    L = [f"# Trend-day repeat (0.1% targets, 0.05% risk, both ways): history test ({stamp})", "",
+    free = REPEAT[0].startswith("free")
+    L = [f"# Trend-day repeat{' without the one-index-bet limit' if free else ''} (0.1% targets, 0.05% risk, both ways): history test ({stamp})", "",
          f"SPY, QQQ, IWM, design years {r['years'][0]}-{r['years'][-1]} (2025-2026 locked, not read). Live engine "
          "with settings v5 except: risk 0.05% of the account ($50), fixed target 2R (0.1%, $100), stop never moves, "
          "up to 30 trades a day (the code's hard cap). One fresh $100,000 account a year; spread, fees, fill buffer "
-         "and stop slippage counted. Rule and pass rules written first: knowledge-base/strategies/trend_repeat/README.md.", "",
+         "and stop slippage counted. Rule and pass rules written first: knowledge-base/strategies/"
+         + ("trend_repeat_free/README.md (the one-index-bet lesson switched off in memory)." if free else "trend_repeat/README.md."), "",
          "## Verdict", "",
          f"PASSED: {', '.join(passed)}." if passed else "FAILED: no version passed every check. The rule stays off; no re-tuning.", "",
          f"PBO across the {len(REPEAT)} versions: {r['pbo']:.2f} (needs under {PBO_MAX}). Trials counted for deflated Sharpe: {r['n_trials']}.", "",

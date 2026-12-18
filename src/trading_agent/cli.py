@@ -369,7 +369,7 @@ def cmd_research(a) -> int:
             base = _pm.default_params()
         if (a.name or "").startswith("repeat"):
             # trend-day repeat (0.1% fixed targets, both ways), Dec 18; side table on the other 5 ETFs
-            res = tt.run_repeat(bars, base, files)
+            res = tt.run_repeat(bars, base, files, free=a.name.startswith("repeat-free"))
             md = tt.report_repeat(res, stamp)
         else:
             res = tt.run(bars, base, files)
