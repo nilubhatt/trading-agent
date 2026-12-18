@@ -1,0 +1,30 @@
+{
+  "name": "desk-v1",
+  "page": "knowledge-base/strategies/combined_desk/README.md",
+  "note": "Research only: read by `research combined`, never by the live runner, never signed. Pre-registered Dec 18 2026; do not change after a result (a new mix is desk-v2 with its own page).",
+  "group": "equity_index",
+  "symbols": ["SPY", "QQQ", "IWM"],
+  "parts": [
+    {"label": "noise_band", "strategy": "noise_band_breakout", "symbols": ["SPY", "QQQ"]},
+    {"label": "trend_repeat", "strategy": "trend_repeat", "symbols": ["SPY", "QQQ", "IWM"]},
+    {"label": "h2_daily", "strategy": "h2_trend_pullback", "symbols": ["SPY", "QQQ", "IWM"]},
+    {"label": "early_extreme", "strategy": "early_extreme_reversal", "symbols": ["SPY", "QQQ", "IWM"]}
+  ],
+  "selector": [
+    {"kind": "shock", "allow": ["noise_band_breakout"]},
+    {"kind": "trend_likely", "allow": ["noise_band_breakout", "trend_repeat", "h2_trend_pullback"]},
+    {"kind": "range_likely", "allow": ["early_extreme_reversal"]},
+    {"kind": "neutral", "allow": ["noise_band_breakout", "h2_trend_pullback", "early_extreme_reversal"]}
+  ],
+  "exit_sets": {
+    "open": {"breakeven_trigger_usd": 1000000, "trail_start_usd": 1000000, "giveback_from_usd": 1000000,
+             "max_giveback_pct": 0.9, "lock_from_r": 0.0, "target_r": 0.0},
+    "pct": {"breakeven_trigger_usd": 1000000, "trail_start_usd": 1000000, "giveback_from_usd": 1000000,
+            "max_giveback_pct": 0.9, "lock_from_r": 0.0, "target_r": 2.0}
+  },
+  "risk_pct": 0.0005,
+  "max_trades_per_day": 30,
+  "equity": 100000,
+  "small_account": 10000,
+  "fomc_time_et": "14:00"
+}

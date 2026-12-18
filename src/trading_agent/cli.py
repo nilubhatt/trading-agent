@@ -321,6 +321,8 @@ def cmd_research(a) -> int:
     syms = a.symbols.split(",") if a.symbols else sorted({s for g in GROUPS.values() for s in g})
     if a.action in ("scalp", "minute") and not a.symbols:
         syms = ["SPY", "QQQ", "IWM"]
+    if a.action == "combined" and not a.symbols:
+        syms = _json.loads(files.read(a.config or "config/desk/desk-v1.json"))["symbols"]
     bars = vault.design_only(history.load(files, syms, a.first_year, vault.DESIGN_LAST_YEAR))
     print(f"{len(bars)} design bars loaded")
     if a.action == "cases":
@@ -377,6 +379,25 @@ def cmd_research(a) -> int:
         out = f"knowledge-base/research/patterns/trend-day-{a.name + '-' if a.name else ''}{stamp}"
         files.write(out + ".md", md, "Trend-day rule test")
         files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Trend-day rule test")
+        print(md)
+        return 0
+    if a.action == "combined":
+        # the combined desk (research/combined_desk.py): several strategies at once, a kind-of-day selector,
+        # judged as one portfolio; mix, selector and pass rules pre-registered in the desk file's page
+        from .research import combined_desk as cd
+        stamp = date.today().isoformat()
+        raw = files.read("config/params.json")
+        base = _json.loads(raw) if raw else None
+        if base is None:
+            from . import params as _pm
+            base = _pm.default_params()
+        cfg = cd.load_config(files.read(a.config or cd.CONFIG))
+        res = cd.run(bars, base, cfg, files, workers=a.workers)
+        md = cd.report(res, stamp)
+        out = f"knowledge-base/research/patterns/combined-{cfg['name']}-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(out + ".md", md, "Combined desk test")
+        files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Combined desk test")
+        files.append(cd.tt.TRIALS_FILE, cd.trial_lines(res, stamp), "Combined desk trials")
         print(md)
         return 0
     if a.action == "noise":
@@ -650,7 +671,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise", "late", "gap", "h2"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise", "late", "gap", "h2", "combined"])
     rs_.add_argument("--design", help="vault: the ladder results json the leads passed on, to compare against")
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
@@ -658,6 +679,8 @@ def main(argv=None) -> int:
     rs_.add_argument("--only", help="events: comma-separated sources (bls-releases, earnings-8k, insider-purchases, fomc-check)")
     rs_.add_argument("--symbols", help="scan: comma-separated ETFs (default all eight)")
     rs_.add_argument("--first-year", type=int, default=2016)
+    rs_.add_argument("--config", help="combined: the desk file (default config/desk/desk-v1.json)")
+    rs_.add_argument("--workers", type=int, help="combined: parallel runs (default: one per CPU)")
     rs_.add_argument("--ordinary", action="store_true",
                      help="scan: judge rules on ordinary sessions only (big-news sessions reported apart)")
     rs_.set_defaults(fn=cmd_research)
