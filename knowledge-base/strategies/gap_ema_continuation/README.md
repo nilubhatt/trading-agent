@@ -61,3 +61,11 @@ years 2016-2024 only.
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 18 2026, run 50229277700): FAILED, final
+
+Only 21 trades in nine years across SPY, QQQ and IWM, far below the 300 the senior set as the minimum to
+judge it: a gap of 0.3 ATR that stalls at the EMA with a good signal bar inside the first hour, without any
+close beyond the EMA, almost never happens on ordinary days. target -$50, close +$211; 3-4/9 years up;
+PBO 0.61. Full report: knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md. The rule stays off; no
+re-tuning.

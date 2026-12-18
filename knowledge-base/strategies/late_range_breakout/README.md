@@ -48,3 +48,11 @@ years 2016-2024 only.
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 18 2026, run 50228077430): FAILED, final
+
+Both versions lost over 2016-2024: confirm -$195 on 236 trades (47% wins, 3/9 years up, beat random 35%),
+direct -$587 on 653 trades (49% wins, 2/9 years, 39%). PBO 0.62; deflated Sharpe 0. Most trades ended flat at
+15:55 with small wins and losses ($18-21 vs $17-22): the late break of a quiet afternoon range did not run
+into the close on SPY or QQQ. Full report: knowledge-base/research/patterns/late-range-v1-2026-12-18.md.
+The rule stays off; no re-tuning.
