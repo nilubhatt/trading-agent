@@ -93,3 +93,25 @@ signature. A fail is final: no re-tuning; a new idea needs a new page.
 
 Code: src/trading_agent/strategies/trend_repeat.py, test src/trading_agent/research/trend_test.py
 (`--name repeat`, action `trend`).
+
+## Status: FAILED (Dec 18 2026, run 50223444358; final, no re-tuning)
+
+Results: knowledge-base/research/patterns/trend-day-repeat-v1-2026-12-18.md.
+
+- pct: -$1,693 over 2016-2024 (2,069 trades), 4/9 years up, beat random 50%, PBO 0.46, deflated Sharpe 0.00.
+- pct_tight: +$93 (430 trades), 4/9 years up, beat random 61%.
+- Win rate 38% against 38% needed (pct); 33% against 33% (tight). Only 15% of trades reached the 0.1% target;
+  53% hit the stop and 32% were closed at 15:55.
+- Same shape as the pullback rule: pct made $19,488 on 561 strong trend ETF-days and lost $21,181 on other days.
+- 1.7 trades a traded day, at most 7; no day reached +1% (best +$331). The live "one index bet per direction"
+  lesson turned down about 5,600 re-entry signals while another index ETF was already held.
+- Costs were not what sank it: the engine skips any trade whose expected round trip is over 10% of risk, so
+  every trade taken cost under $5 (5% of the $100 target). The report's cost column counted fees only (the
+  spread sits inside the fill prices); the code now adds the spread for later runs.
+- $10,000 account: works mechanically (about 8.5 shares a trade, few trades skipped for size or cost):
+  pct -$77, pct_tight +$74. The signed settings allow risk of $50-150 per trade, so $5 risk would need a
+  settings change by Nil.
+- Other five ETFs: mostly losses (XLF -$1,700, UNG -$1,481, XLE -$807 on pct).
+- Dec 17 2026 illustration (daily ATR from 2 sessions, sit-out history 3 days, in memory): pct took 3 trades,
+  +$92.81 (IWM long 10:45 to 13:30 hit the target, two QQQ trades); 24 re-entries were blocked by the one
+  index bet rule and 5 by the cost check; pct_tight took none.

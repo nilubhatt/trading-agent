@@ -114,6 +114,7 @@ def run_version(bars, base: dict, strat: str, exits: dict | None, overrides: dic
                            "side": 1 if str(getattr(t.side, "value", t.side)).lower() in ("long", "buy") else -1,
                            "qty": t.qty, "entry_price": t.entry_price, "exit_price": t.exit_price,
                            "gross": t.gross_pnl, "net": t.net_pnl, "risk": t.initial_risk_usd,
+                           "spread": getattr(t, "spread_cost", 0.0) or 0.0,
                            "hold_bars": hold, "exit_reason": t.exit_reason, "exit_ts": ext.isoformat()})
     return trades
 
@@ -301,7 +302,8 @@ def repeat_facts(trades, strong, days, equity: float = 100_000.0) -> dict:
     target = 0.001 * equity
     wins = [t for t in trades if t["net"] > 0]
     losses = [t for t in trades if t["net"] <= 0]
-    costs = [t["gross"] - t["net"] for t in trades]
+    # fees plus the spread (stop slippage stays inside the fill prices and is not split out)
+    costs = [t["gross"] - t["net"] + t.get("spread", 0.0) for t in trades]
     by_day: dict[str, list] = {}
     for t in trades:
         by_day.setdefault(t["day"], []).append(t)
