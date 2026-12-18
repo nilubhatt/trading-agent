@@ -54,3 +54,15 @@ The same facts as trend_repeat (win rate vs needed, cost share, trades a day on 
 days +1%, days at the 1% stop, strong vs other days, signals turned down) and the $10,000 account case.
 
 Code: src/trading_agent/research/trend_test.py (`--name repeat-free`, action `trend`).
+
+## Status: FAILED (Dec 18 2026, run 50231507922; final, no re-tuning)
+
+Results: knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md.
+
+- free: -$2,036 over 2016-2024 (3,270 trades), 4/9 years up, beat random 48%, PBO 0.68, deflated Sharpe 0.00.
+- free_tight: +$27 (575 trades), 4/9 years up, beat random 57%.
+- Lifting the limit raised trades from 1.7 to 2.7 a traded day (most 13) and made the loss bigger, as written
+  down beforehand: +$31,081 on strong trend ETF-days, -$33,117 on other days.
+- Win rate 38% against 38% needed; only 15% of trades reached the target. No day reached +1% (best +$616),
+  none hit the 1% stop. Costs (spread and fees) about $1 a trade, 1% of the $100 target.
+- $10,000 account: free -$159, free_tight +$118 (6/9 years, beat random 85%; facts only, not judged).
