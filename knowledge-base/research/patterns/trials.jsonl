@@ -3485,3 +3485,5 @@
 {"key": "LRB_direct|SPY+QQQ", "n": 653, "net_usd": -586.64, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "GEC_target|SPY+QQQ+IWM", "n": 21, "net_usd": -49.51, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "GEC_close|SPY+QQQ+IWM", "n": 21, "net_usd": 210.89, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "H2T_daily|SPY+QQQ+IWM", "n": 67, "net_usd": 57.44, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "H2T_nodaily|SPY+QQQ+IWM", "n": 181, "net_usd": -379.16, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
