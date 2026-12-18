@@ -117,3 +117,21 @@ desk versions are registered:
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026) only with Nil's yes, then paper
 only on his signature. Nothing here touches the live settings or the signed rule table.
 A fail is final for this mix and selector.
+
+## Result (Dec 18 2026, run 50270724146): FAILED, final
+
+Both desk versions failed 3 of 9 pass rules: deflated Sharpe (desk_open 0.30, desk_pct 0.22; needs 0.95
+with 3,493 trials counted), "the mix adds" (desk_open $9,913 vs the noise-band breakout alone $11,886;
+desk_pct $7,469 vs $9,796) and "clean" (2 QQQ trades risked $50.81 and $58.93 against the $50 budget:
+the open gapped past the sizing price; no fill or exit outside its bar, none at or past its own stop).
+They passed the rest: net positive, 8/9 years up (desk_open) and 7/9 (desk_pct), beat random entries in
+100% of 200 draws, PBO 0.05, honest on the random walk, no year over half the total, no day stops or halts.
+
+What it shows: the noise-band breakout carries the desk ($10.9k of the $9.9k; the other three parts
+together lost about $1k inside it). The selector helped the mix (desk $9.9k and 8/9 years vs the same
+mix every day $7.1k and 5/9) and turned the noise band's 6/9 years into 8/9, but did not beat it on net
+or Sharpe. Taking trend_repeat out would have made more ($10.8k), so it repeats nothing useful here.
+SPY buy-and-hold on the same fresh $100,000 each year made about $141k over the 9 years.
+A $10,000 account works mechanically ($983 over 9 years, 9/9 years up).
+Full report: knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md. No re-tuning: a desk with
+a different mix or selector, chosen after this result, needs its own page and carries every trial so far.
