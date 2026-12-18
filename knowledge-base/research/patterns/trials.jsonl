@@ -3477,3 +3477,5 @@
 {"key": "S6_20h|SPY", "mean_gross_bps": -1.361, "n": 2232, "p": 0.0006211847989250526, "run": "2026-12-16T0111Z", "stage": 1, "t": -3.422}
 {"key": "S6_20h|QQQ", "mean_gross_bps": -0.401, "n": 2201, "p": 0.3202692193108959, "run": "2026-12-16T0111Z", "stage": 1, "t": -0.994}
 {"key": "S6_20h|IWM", "mean_gross_bps": -1.573, "n": 2174, "p": 0.00010421037654863068, "run": "2026-12-16T0111Z", "stage": 1, "t": -3.881}
+{"key": "EER_mid|SPY+QQQ+IWM", "n": 191, "net_usd": -95.39, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "EER_close|SPY+QQQ+IWM", "n": 191, "net_usd": -562.15, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
