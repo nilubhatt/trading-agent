@@ -379,6 +379,23 @@ def cmd_research(a) -> int:
         files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Trend-day rule test")
         print(md)
         return 0
+    if a.action == "noise":
+        # senior expert's candidate 2, the noise-band breakout (strategies/noise_band.py), design years only
+        from .research import noise_band_test as nt
+        stamp = date.today().isoformat()
+        raw = files.read("config/params.json")
+        base = _json.loads(raw) if raw else None
+        if base is None:
+            from . import params as _pm
+            base = _pm.default_params()
+        res = nt.run(bars, base, files)
+        md = nt.report(res, stamp)
+        out = f"knowledge-base/research/patterns/noise-band-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(out + ".md", md, "Noise-band breakout test")
+        files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Noise-band breakout test")
+        files.append(nt.tt.TRIALS_FILE, nt.trial_lines(res, stamp), "Noise-band breakout trials")
+        print(md)
+        return 0
     if a.action == "early":
         # senior expert's candidate 1, the early-extreme reversal (strategies/early_extreme.py), design years only
         from .research import early_extreme_test as et
@@ -582,7 +599,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise"])
     rs_.add_argument("--design", help="vault: the ladder results json the leads passed on, to compare against")
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")

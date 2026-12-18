@@ -13,7 +13,7 @@ on:
       action:
         description: "events, scan, both, cases (big news events: footprints before the news), open (Al Brooks opening claims, then his opening rules), scalp (0.1% scalps on SPY, QQQ, IWM), or ladder (full checks for the leads listed in rules), minute (1-minute re-check of the leads listed in rules)"
         type: choice
-        options: [both, events, scan, cases, open, scalp, ladder, minute, chop, trend, early]
+        options: [both, events, scan, cases, open, scalp, ladder, minute, chop, trend, early, noise]
         default: both
       rules:
         description: "Scan only rule ids starting with these prefixes (e.g. B for the Brooks rules); empty = all"
@@ -130,7 +130,7 @@ jobs:
           done
           ls -la history/1min/*/ 2>/dev/null | head -40 || echo "no 1-minute bars yet"
       - name: Scan
-        if: inputs.action != 'cases' && inputs.action != 'open' && inputs.action != 'scalp' && inputs.action != 'ladder' && inputs.action != 'minute' && inputs.action != 'chop' && inputs.action != 'trend' && inputs.action != 'early'
+        if: inputs.action != 'cases' && inputs.action != 'open' && inputs.action != 'scalp' && inputs.action != 'ladder' && inputs.action != 'minute' && inputs.action != 'chop' && inputs.action != 'trend' && inputs.action != 'early' && inputs.action != 'noise'
         env:
           RULES: ${{ inputs.rules }}
           RNAME: ${{ inputs.name }}
@@ -166,6 +166,11 @@ jobs:
         env:
           RNAME: ${{ inputs.name }}
         run: PYTHONPATH=src python -u -m trading_agent research early --root . --name "$RNAME"
+      - name: Noise-band breakout on SPY and QQQ (senior expert's candidate 2; rule written first)
+        if: inputs.action == 'noise'
+        env:
+          RNAME: ${{ inputs.name }}
+        run: PYTHONPATH=src python -u -m trading_agent research noise --root . --name "$RNAME"
       - name: Full checks for the leads
         if: inputs.action == 'ladder'
         env:
