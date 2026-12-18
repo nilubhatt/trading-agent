@@ -59,3 +59,11 @@ years 2016-2024 only.
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 18 2026, run 50230655703): FAILED, final
+
+daily +$57 on 67 trades (36% wins, 6/9 years up, beat random 60%); the nodaily control -$379 on 181 trades
+(4/9 years, 41%). The daily trend filter did beat the control (pass rule 7), but the rule itself has no edge:
+deflated Sharpe 0, PBO 0.48, and SPY lost in both versions. Only about 7 trades a year with the filter.
+Full report: knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md. The rule stays off; no re-tuning.
+fib_pullback_trend stays untested, as the senior asked (one trial of this idea, not two).
