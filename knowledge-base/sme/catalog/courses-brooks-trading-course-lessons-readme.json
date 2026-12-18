@@ -1,20 +1,20 @@
 {
  "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
- "hash": "f300f572a2255702",
+ "hash": "b38aec52c7d3258e",
  "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
- "at": "2026-12-17T23:47:07+00:00",
+ "at": "2026-12-18T00:51:16+00:00",
  "dropped_unquoted": 0,
- "gaps": "This README holds only compressed one-line summaries; the per-lesson .md/.jsonl files with full records are not included. Lessons 13A-13C have titles only, no content. Many terms are abbreviated (TBTL, MM, AIS, AR/IR, BLSHS) without full definitions here. Point and pip examples come from Emini and forex; nothing is ETF-specific. Most rules lack precise bar-level definitions, e.g. what counts as 'big' or 'strong'. Some summaries note slide-vs-narration conflicts. All records are marked untested.",
+ "gaps": "This README is an index: one-line summaries per lesson. Full rules, records and conflicts live in the per-lesson .md/.jsonl files, which are not included. Numbers are Brooks's teaching probabilities, mostly from Emini/forex examples (points, ticks, pips), and are untested ('tested false'). Nothing is specific to SPY/QQQ/IWM/XLK/XLF/XLE/UNG/GLD. Many entries are abbreviated (MTR, TBTL, BLSHS, AIL/AIS) and some lack exact stop or exit levels. Several summaries note caption gaps and slide-vs-narration conflicts, e.g. 75% vs 80% figures and stop choices.",
  "items": [
   {
    "kind": "fact",
-   "name": "Course records are untested paraphrases",
+   "name": "Course rules are untested paraphrases",
    "timeframe": "5-min",
-   "context": "Every lesson record is a paraphrase of Al Brooks; the if-then rule field is the team's own translation for 5-minute bars, not Al's words.",
+   "context": "Lesson records are paraphrased from Al Brooks videos. Each rule is the notes' own if-then translation for 5-min bars.",
    "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Treating any rule here as validated before the research loop has tested it.",
+   "avoid": "Treating any rule as validated before the research loop has tested it.",
    "quote": "false until the research loop tests it",
    "id": "courses-brooks-trading-course-lessons-readme-01",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
@@ -23,15 +23,15 @@
    ]
   },
   {
-   "kind": "setup",
-   "name": "Major trend reversal (MTR) basic trade",
+   "kind": "fact",
+   "name": "Major trend reversal odds",
    "timeframe": "5-min",
-   "context": "Late in a trend, after a trend-line break. Succeeds about 40% of the time.",
-   "entry": "Reversal signal bar.",
-   "stop": "Beyond the signal bar.",
-   "exit": "First profits at 2x risk. Targets are the MA, the prior high or a breakout test.",
+   "context": "Major trend reversal (MTR) setup after a trend-line break.",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing target of 20+ bars, 2 legs, 2x risk.",
    "avoid": "",
-   "quote": "MTR ~40% to a trend, stop beyond signal bar, first profits at 2x risk, MA/prior high/BO test targets",
+   "quote": "MTR ~40% swing (20+ bars, 2 legs, 2x risk), 60% minor = small wins/losses ~breakeven, often several attempts, usually ends in a big TR",
    "id": "courses-brooks-trading-course-lessons-readme-02",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -40,12 +40,12 @@
   },
   {
    "kind": "rule",
-   "name": "MTR trade management",
+   "name": "Reversal trade management",
    "timeframe": "5-min",
-   "context": "Reversal trades.",
+   "context": "Reversal trades",
    "entry": "",
-   "stop": "Beyond the signal bar, then trail below the latest major higher low.",
-   "exit": "Take half off at 2x initial risk. For big patterns, set the target on initial risk, not actual risk.",
+   "stop": "Beyond the signal bar; then trail below the latest major higher low.",
+   "exit": "Take half off at 2x initial risk. For big patterns, target from initial risk, not actual risk.",
    "avoid": "",
    "quote": "management: stop beyond signal bar, half off at 2x initial risk, trail below latest major HL, target on initial not actual risk for big patterns",
    "id": "courses-brooks-trading-course-lessons-readme-03",
@@ -55,15 +55,15 @@
    ]
   },
   {
-   "kind": "setup",
-   "name": "LH MTR for beginners",
+   "kind": "rule",
+   "name": "Default scale-out",
    "timeframe": "5-min",
-   "context": "Lower-high major trend reversal. About one occurs a day.",
+   "context": "Profit-taking defaults (AR = actual risk).",
    "entry": "",
    "stop": "",
-   "exit": "Take half off at 2x initial risk, or exit all if the market is not clearly bearish.",
+   "exit": "Half at 2x actual risk, a quarter at 3x, hold the last quarter until 2-3 big opposite bars.",
    "avoid": "",
-   "quote": "best setup for beginners, about one a day; half off at 2x initial risk (or all if not clearly bearish)",
+   "quote": "scale out half at 2x AR, a quarter at 3x, swing the last quarter until 2-3 big opposite bars",
    "id": "courses-brooks-trading-course-lessons-readme-04",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -72,14 +72,14 @@
   },
   {
    "kind": "fact",
-   "name": "Wedge breakout direction odds",
+   "name": "Breakout measured move",
    "timeframe": "5-min",
-   "context": "A wedge has 3+ pushes. It breaks against its slope 75% of the time. A flat triangle is 50/50, and half of its first breakouts fail.",
+   "context": "Strong breakout",
    "entry": "",
    "stop": "",
-   "exit": "",
+   "exit": "Measured-move target: open of breakout bar 1 to close of bar 2, projected.",
    "avoid": "",
-   "quote": "75% break out against the slope (any bull channel is a bear flag, 75% down or sideways), flat triangle 50/50 with half of first BOs failing",
+   "quote": "MM from open of BO bar 1 to close of bar 2",
    "id": "courses-brooks-trading-course-lessons-readme-05",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -87,15 +87,15 @@
    ]
   },
   {
-   "kind": "setup",
-   "name": "Wedge reversal entry",
+   "kind": "fact",
+   "name": "Trading range breakouts mostly fail",
    "timeframe": "5-min",
-   "context": "A wedge with a reversal signal bar.",
-   "entry": "Stop entry beyond the signal bar.",
+   "context": "Inside a trading range",
+   "entry": "",
    "stop": "",
-   "exit": "Minimum target is ten bars and two legs (TBTL). Often reaches a measured move (MM) and a test of the wedge's start.",
-   "avoid": "",
-   "quote": "stop entry beyond the signal bar, minimum target TBTL, often a MM and a test of the wedge's start",
+   "exit": "",
+   "avoid": "Betting on breakouts from inside the range.",
+   "quote": "80% of BO attempts fail; setups gravitate to 50%",
    "id": "courses-brooks-trading-course-lessons-readme-06",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -103,15 +103,15 @@
    ]
   },
   {
-   "kind": "setup",
-   "name": "Failed wedge continuation",
+   "kind": "fact",
+   "name": "Channels break against their slope",
    "timeframe": "5-min",
-   "context": "A wedge breaks out the less likely way.",
-   "entry": "Trade with the surprise breakout.",
+   "context": "Wedges and channels",
+   "entry": "",
    "stop": "",
-   "exit": "Measured move equal to the wedge height. Expect two legs.",
+   "exit": "",
    "avoid": "",
-   "quote": "a wedge that breaks the less likely way accelerates (expect a fast BO, 2 legs and a measured move = wedge height)",
+   "quote": "75% break out against the slope (any bull channel is a bear flag, 75% down or sideways)",
    "id": "courses-brooks-trading-course-lessons-readme-07",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -120,79 +120,15 @@
   },
   {
    "kind": "fact",
-   "name": "Channel-line breakouts mostly fail",
+   "name": "Breakout above a bull channel vs from a range",
    "timeframe": "5-min",
-   "context": "A breakout beyond a channel line.",
+   "context": "Breakout location matters.",
    "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Buying a bull breakout above a bull channel: it fails 75% of the time within about 5 bars. A breakout from a trading range reaches a measured move about 60% of the time.",
+   "avoid": "Breakouts above a bull channel's line.",
    "quote": "bull BO above a bull channel fails 75% within ~5 bars vs 60% MM from a TR",
    "id": "courses-brooks-trading-course-lessons-readme-08",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "risk",
-   "name": "Reversal attempts in strong trends fail",
-   "timeframe": "5-min",
-   "context": "A strong trend.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "Counter-trend reversal trades in strong trends: 80% fail.",
-   "quote": "80% of reversal attempts in a strong trend fail",
-   "id": "courses-brooks-trading-course-lessons-readme-09",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "fact",
-   "name": "Parabolic wedge in the first hour",
-   "timeframe": "5-min",
-   "context": "Opening hour. Watch an opening micro channel at about 10 bars; at 13 bars it is a climax.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "",
-   "quote": "PWs common in the first hour (watch at ~10-bar opening micro channel, 13 bars is a climax)",
-   "id": "courses-brooks-trading-course-lessons-readme-10",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "fact",
-   "name": "Trading range breakouts fail 80%",
-   "timeframe": "5-min",
-   "context": "Trading range (TR). Setups gravitate to the 50% level of the range.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "Betting on range breakouts.",
-   "quote": "80% of BO attempts fail; setups gravitate to 50%",
-   "id": "courses-brooks-trading-course-lessons-readme-11",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Tight trading range: wait",
-   "timeframe": "5-min",
-   "context": "Tight trading range (TTR). Odds are 50/50, with a slight tilt from the MA and ranges under 20 bars.",
-   "entry": "Wait for the breakout.",
-   "stop": "",
-   "exit": "",
-   "avoid": "Stop-entry scalps inside the TTR.",
-   "quote": "tight trading range (dead money, stop-entry scalps fail, wait for BO; 50/50 with slight MA and <20-bar tilt)",
-   "id": "courses-brooks-trading-course-lessons-readme-12",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -202,13 +138,13 @@
    "kind": "rule",
    "name": "Strong breakout checklist",
    "timeframe": "5-min",
-   "context": "Judging breakout strength.",
-   "entry": "Big bar, follow-through within 1-4 bars, consecutive trend bars, small tails, and a close beyond the 40-60 bar extreme.",
+   "context": "Judging breakout strength",
+   "entry": "Look for: big bar, follow-through within 1-4 bars, consecutive trend bars, small tails, close beyond the 40-60 bar extreme.",
    "stop": "",
    "exit": "",
    "avoid": "",
    "quote": "strong BO checklist (big bar, follow-through 1-4 bars, consecutive trend bars, small tails, close beyond 40-60 bar extreme)",
-   "id": "courses-brooks-trading-course-lessons-readme-13",
+   "id": "courses-brooks-trading-course-lessons-readme-09",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -218,12 +154,76 @@
    "kind": "rule",
    "name": "Early trading-range-day signs",
    "timeframe": "5-min",
-   "context": "First 5-10 bars of the session. A TR day tests the open; an open in the middle third tends to close near the open.",
+   "context": "First 5-10 bars of the session",
    "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Trend trading when these signs show: dojis, tails, overlap, 5+ reversals, flat MA, no gap, prior session a TR.",
+   "avoid": "Trend trading when early bars show dojis, tails, overlap, 5+ reversals and a flat moving average. Such a day tests the open.",
    "quote": "early TR-day signs (first 5-10 bars: dojis, tails, overlap, 5+ reversals, flat MA, no gap, LOM, prior session TR, anxiety); TR day tests the open, open in middle third closes near the open (doji day)",
+   "id": "courses-brooks-trading-course-lessons-readme-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight trading range",
+   "timeframe": "5-min",
+   "context": "Tight trading range",
+   "entry": "Wait for the breakout.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry scalps inside the range.",
+   "quote": "tight trading range (dead money, stop-entry scalps fail, wait for BO; 50/50 with slight MA and <20-bar tilt)",
+   "id": "courses-brooks-trading-course-lessons-readme-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Never sell a tight bull channel",
+   "timeframe": "5-min",
+   "context": "Tight bull channel (mirror applies to bear channels).",
+   "entry": "Only buy.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Small-risk counter-trend shorts. Skip the trade if the right stop is too far.",
+   "quote": "never sell a tight channel, wedge tops become bull flags, small-risk shorts are a beginner trap (Trader's Equation), if the right stop is too far don't trade",
+   "id": "courses-brooks-trading-course-lessons-readme-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight channel checklist",
+   "timeframe": "5-min",
+   "context": "Classifying a channel as tight",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "six-item tightness checklist (PBs mostly 1-3 bars, < 2-3 minimum scalps, < ~2x average bar, failed stop-entry shorts even on good second entries, retrace 1/3-1/2, gaps above prior breakout points)",
+   "id": "courses-brooks-trading-course-lessons-readme-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening breakout long",
+   "timeframe": "5-min",
+   "context": "Two closes above the opening range means Always In Long.",
+   "entry": "Buy the close, below bars, or a 50% pullback to the breakout point.",
+   "stop": "Below the breakout start.",
+   "exit": "Swing for 2+ hours.",
+   "avoid": "",
+   "quote": "opening BO: two closes above the opening range = Always In Long, buy the close/below bars/50% PB to BO point, stop below the BO start, swing 2+ hours",
    "id": "courses-brooks-trading-course-lessons-readme-14",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -231,15 +231,15 @@
    ]
   },
   {
-   "kind": "principle",
-   "name": "TBTL minimum objective",
+   "kind": "setup",
+   "name": "Buy the close",
    "timeframe": "5-min",
-   "context": "Any reversal, breakout or climax.",
-   "entry": "",
-   "stop": "",
-   "exit": "Minimum objective is ten bars and two legs.",
-   "avoid": "",
-   "quote": "TBTL (ten bars, two legs) is the minimum objective of every reversal, breakout and climax",
+   "context": "Strong bull breakout",
+   "entry": "Market order at the close after 3-5 consecutive bull closes. Beginners use stop entries instead.",
+   "stop": "Structural, below the leg.",
+   "exit": "Exit fast in the final hour.",
+   "avoid": "Limit entries, which can miss.",
+   "quote": "BTC after 3-5 consecutive bull closes, market order at close (limit can miss), beginners use stop entries",
    "id": "courses-brooks-trading-course-lessons-readme-15",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -248,9 +248,9 @@
   },
   {
    "kind": "fact",
-   "name": "Behaviour after climaxes",
+   "name": "Climax aftermath",
    "timeframe": "5-min",
-   "context": "After one climax: 3-10 bars sideways at 50/50. After 3+ consecutive climaxes: exhaustion and about 10 bars (sometimes 30-40) sideways.",
+   "context": "Climax late in a trend",
    "entry": "",
    "stop": "",
    "exit": "",
@@ -264,14 +264,14 @@
   },
   {
    "kind": "fact",
-   "name": "Biggest late bar odds",
+   "name": "Biggest late bar exhaustion",
    "timeframe": "5-min",
-   "context": "The strongest bull bar 20+ bars into a trend. It is a measuring gap (MG) 40% and an exhaustion gap (EG) 60% of the time; about 60% go back to the climax bottom.",
+   "context": "One of the biggest bars appearing 20+ bars into a trend.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "strongest bull bar 20+ bars in 40% MG / 60% EG, ~60% back to the climax bottom",
+   "quote": "biggest late bar ~60% exhaustion",
    "id": "courses-brooks-trading-course-lessons-readme-17",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -279,15 +279,15 @@
    ]
   },
   {
-   "kind": "rule",
-   "name": "Don't fade a tight trend early",
+   "kind": "fact",
+   "name": "Channel-line breakouts fail",
    "timeframe": "5-min",
-   "context": "A tight trend.",
-   "entry": "Only after the trend pauses and 2+ opposite bars have formed.",
+   "context": "",
+   "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Fading before a pause.",
-   "quote": "don't fade a tight trend until it pauses, enter after 2+ opposite bars",
+   "avoid": "",
+   "quote": "channel-line BO fails ~75%",
    "id": "courses-brooks-trading-course-lessons-readme-18",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -295,15 +295,15 @@
    ]
   },
   {
-   "kind": "rule",
-   "name": "Always In flip",
+   "kind": "setup",
+   "name": "End of selling after consecutive sell climaxes",
    "timeframe": "5-min",
-   "context": "The market becomes Always In Short after 3 bear bars, or after 1-2 big bear bars.",
-   "entry": "",
+   "context": "3-5 sell climaxes with no follow-through at support (prior-day levels, 60-min MA).",
+   "entry": "Buy above a strong bull bar.",
    "stop": "",
-   "exit": "",
+   "exit": "Expect ten bars and two legs. A big bull bar with follow-through targets a measured move to the climax top.",
    "avoid": "",
-   "quote": "Always In after 3 bear bars or 1-2 big ones",
+   "quote": "3-5 consecutive sell climaxes with no follow-through at support (prior-day levels, 60-min MA) = probable end of selling, TBTL, buy above a strong bull bar, big bull bar + follow-through = MM to the climax top",
    "id": "courses-brooks-trading-course-lessons-readme-19",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
@@ -311,176 +311,16 @@
    ]
   },
   {
-   "kind": "rule",
-   "name": "Stop sets size",
-   "timeframe": "any",
-   "context": "Keep the same dollar risk on every trade. A 2x stop means 1/2 to 1/3 size.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "",
-   "quote": "stop sets risk and risk sets size",
-   "id": "courses-brooks-trading-course-lessons-readme-20",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Skip trades whose stop is too wide",
-   "timeframe": "any",
-   "context": "The correct stop is far away.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "Shrinking the stop artificially; skip the trade instead.",
-   "quote": "don't pretend the risk is smaller, if you can't risk that much skip the trade",
-   "id": "courses-brooks-trading-course-lessons-readme-21",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Trail below major higher lows",
-   "timeframe": "5-min",
-   "context": "A trend with successive strong breakouts.",
-   "entry": "",
-   "stop": "After each strong breakout, trail below the new major higher low; in a bear trend, above each major lower high.",
-   "exit": "",
-   "avoid": "",
-   "quote": "trail after each strong BO to below the new major HL (bear mirror: stair-step above each major LH)",
-   "id": "courses-brooks-trading-course-lessons-readme-22",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
    "kind": "fact",
-   "name": "Win rates needed by style",
+   "name": "Opening behaviour odds",
    "timeframe": "5-min",
-   "context": "Scalps need 70-90% winners. A swing with 2x reward needs about 40%.",
-   "entry": "",
-   "stop": "",
-   "exit": "",
-   "avoid": "Stop entries in a tight trading range.",
-   "quote": "scalps need 70-90% wins, never use stop entries in a TTR, swing with 2x reward needs ~40%",
-   "id": "courses-brooks-trading-course-lessons-readme-23",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Exit when the premise fails",
-   "timeframe": "5-min",
-   "context": "In a long trade.",
-   "entry": "",
-   "stop": "",
-   "exit": "Exit even at a loss if two consecutive big bear bars close on their lows before the target is reached.",
-   "avoid": "",
-   "quote": "exit even at a loss once the premise fails, e.g. two consecutive big bear bars closing on their lows before the target",
-   "id": "courses-brooks-trading-course-lessons-readme-24",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Scale-out default",
-   "timeframe": "5-min",
-   "context": "Profit taking.",
-   "entry": "",
-   "stop": "",
-   "exit": "Take half at 2x actual risk, a quarter at 3x, and swing the last quarter until 2-3 big opposite bars.",
-   "avoid": "",
-   "quote": "scale out half at 2x AR, a quarter at 3x, swing the last quarter until 2-3 big opposite bars",
-   "id": "courses-brooks-trading-course-lessons-readme-25",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "setup",
-   "name": "Buy The Close in a breakout",
-   "timeframe": "5-min",
-   "context": "Strong bull breakout.",
-   "entry": "Market order at the bar close after 3-5 consecutive bull closes. Beginners use stop entries.",
-   "stop": "",
-   "exit": "Most buy once and swing. Exit fast in the final hour.",
-   "avoid": "Limit orders, which can miss.",
-   "quote": "BTC after 3-5 consecutive bull closes, market order at close (limit can miss), beginners use stop entries, most buy once and swing, exit fast in final hour",
-   "id": "courses-brooks-trading-course-lessons-readme-26",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "rule",
-   "name": "Breakout measured-move target",
-   "timeframe": "5-min",
-   "context": "A strong breakout.",
-   "entry": "",
-   "stop": "",
-   "exit": "Measured move from the open of breakout bar 1 to the close of bar 2.",
-   "avoid": "",
-   "quote": "MM from open of BO bar 1 to close of bar 2",
-   "id": "courses-brooks-trading-course-lessons-readme-27",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "setup",
-   "name": "Strong bear breakout sell",
-   "timeframe": "5-min",
-   "context": "Two big bear bars closing on their lows below the 30-40 bar low make the market Always In Short.",
-   "entry": "Sell.",
-   "stop": "",
-   "exit": "Measured move by bodies (open of breakout bar 1 to close of the last bar). Reached about 60% of the time.",
-   "avoid": "",
-   "quote": "strong bear BO (2 big bear bars closing on lows below 30-40 bar low) = AIS, MM by bodies (open BO bar 1 to close of last) ~60%",
-   "id": "courses-brooks-trading-course-lessons-readme-28",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "setup",
-   "name": "Opening breakout long",
-   "timeframe": "5-min",
-   "context": "Two closes above the opening range make the market Always In Long.",
-   "entry": "Buy the close, below bars, or at a 50% pullback toward the breakout point.",
-   "stop": "Below the start of the breakout.",
-   "exit": "Swing for 2+ hours.",
-   "avoid": "",
-   "quote": "opening BO: two closes above the opening range = Always In Long, buy the close/below bars/50% PB to BO point, stop below the BO start, swing 2+ hours",
-   "id": "courses-brooks-trading-course-lessons-readme-29",
-   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
-   "instruments": [
-    "any"
-   ]
-  },
-  {
-   "kind": "fact",
-   "name": "Open and prior-day statistics",
-   "timeframe": "5-min",
-   "context": "A strong move on the open is in the wrong direction 50% of the time. After a bear trend day: 50% follow-through on the open, and 75% chance of two legs sideways to up by the end of hour 2 (about 20 bars). After a TR day, a strong breakout below it fails at least 50% of the time.",
+   "context": "Session open after a bear trend day or a trading-range day.",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
    "quote": "strong move on the open 50% wrong direction, after a bear trend day 50% follow-through on the open and 75% two legs sideways to up by end of hour 2 (~20 bars), after a TR day a strong BO below it fails >= 50%",
-   "id": "courses-brooks-trading-course-lessons-readme-30",
+   "id": "courses-brooks-trading-course-lessons-readme-20",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -490,29 +330,29 @@
    "kind": "rule",
    "name": "End of day scalp only",
    "timeframe": "5-min",
-   "context": "3 or fewer bars left in the session.",
+   "context": "Last 3 bars of the session",
    "entry": "",
    "stop": "",
    "exit": "Scalp only.",
-   "avoid": "Swing trades.",
+   "avoid": "Swing entries.",
    "quote": "end of day (<= 3 bars) scalp only",
-   "id": "courses-brooks-trading-course-lessons-readme-31",
+   "id": "courses-brooks-trading-course-lessons-readme-21",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
    ]
   },
   {
-   "kind": "rule",
-   "name": "Never sell a tight bull channel",
+   "kind": "principle",
+   "name": "Probability needs by trade type",
    "timeframe": "5-min",
-   "context": "Tight bull channel: wedge tops there become bull flags.",
-   "entry": "Only buy.",
+   "context": "",
+   "entry": "",
    "stop": "",
    "exit": "",
-   "avoid": "Small-risk shorts. Also skip the trade if the correct stop is too far.",
-   "quote": "never sell a tight channel, wedge tops become bull flags, small-risk shorts are a beginner trap (Trader's Equation), if the right stop is too far don't trade",
-   "id": "courses-brooks-trading-course-lessons-readme-32",
+   "avoid": "Stop entries in a tight trading range.",
+   "quote": "scalps need 70-90% wins, never use stop entries in a TTR, swing with 2x reward needs ~40%",
+   "id": "courses-brooks-trading-course-lessons-readme-22",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
@@ -520,15 +360,95 @@
   },
   {
    "kind": "rule",
-   "name": "Tight channel checklist",
+   "name": "Stop sets size",
+   "timeframe": "any",
+   "context": "Position sizing",
+   "entry": "",
+   "stop": "Keep the same dollar risk. A 2x wider stop means 1/2 to 1/3 the size.",
+   "exit": "",
+   "avoid": "",
+   "quote": "stop sets risk and risk sets size (same dollar risk, \"I don't care\" size, 2x stop = 1/2 to 1/3 size)",
+   "id": "courses-brooks-trading-course-lessons-readme-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail below major higher low",
    "timeframe": "5-min",
-   "context": "Classifying a channel as tight or broad.",
+   "context": "Trend after strong breakouts",
+   "entry": "",
+   "stop": "After each strong breakout, trail below the most recent major higher low.",
+   "exit": "",
+   "avoid": "Breakeven stops (no basis).",
+   "quote": "trail below the most recent major higher low after each strong BO",
+   "id": "courses-brooks-trading-course-lessons-readme-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Always In definition",
+   "timeframe": "5-min",
+   "context": "",
    "entry": "",
    "stop": "",
    "exit": "",
    "avoid": "",
-   "quote": "six-item tightness checklist (PBs mostly 1-3 bars, < 2-3 minimum scalps, < ~2x average bar, failed stop-entry shorts even on good second entries, retrace 1/3-1/2, gaps above prior breakout points)",
-   "id": "courses-brooks-trading-course-lessons-readme-33",
+   "quote": "Always In after 3 bear bars or 1-2 big ones; below a major HL the bull trend is over",
+   "id": "courses-brooks-trading-course-lessons-readme-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Moving-average gap bar warning",
+   "timeframe": "5-min",
+   "context": "Bull trend bar with its high fully below the moving average.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MAG bar (bull-trend bar with high fully below the MA) warns bears are strong, rally after it usually the final leg then TR or MTR",
+   "id": "courses-brooks-trading-course-lessons-readme-26",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ledges as magnets",
+   "timeframe": "5-min",
+   "context": "3+ identical highs or lows",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "ledges (3+ identical highs/lows, 4-5+ stronger magnet; 80% break through, then 80% pullback into it, usually within 1-3 days, can take a week; not for forex)",
+   "id": "courses-brooks-trading-course-lessons-readme-27",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Surprise bars",
+   "timeframe": "5-min",
+   "context": "Surprise big bar",
+   "entry": "Buy a 50% pullback of the bar.",
+   "stop": "",
+   "exit": "Measured move.",
+   "avoid": "",
+   "quote": "surprise bars (price is wrong; 60%, up to 70%, measured move; big bar big risk, buy 50% PB)",
+   "id": "courses-brooks-trading-course-lessons-readme-28",
    "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md",
    "instruments": [
     "any"
