@@ -7233,9 +7233,9 @@
 "iran 20180701: esmooth=0&startdatetime=20180701000000&enddatetime=20181231235959: HTTP Error 429: Too Many Requests",
 "iran 20200701: esmooth=0&startdatetime=20200701000000&enddatetime=20201231235959: HTTP Error 429: Too Many Requests",
 "iran 20210101: esmooth=0&startdatetime=20210101000000&enddatetime=20210630235959: HTTP Error 429: Too Many Requests",
-"iran 20210701: esmooth=0&startdatetime=20210701000000&enddatetime=20211231235959: HTTP Error 429: Too Many Requests",
-"iran 20230701: esmooth=0&startdatetime=20230701000000&enddatetime=20231231235959: HTTP Error 429: Too Many Requests",
-"iran 20240101: esmooth=0&startdatetime=20240101000000&enddatetime=20240630235959: HTTP Error 429: Too Many Requests",
+"iran 20210701: not asked (stopped early; next run fills it)",
+"iran 20230701: not asked (stopped early; next run fills it)",
+"iran 20240101: not asked (stopped early; next run fills it)",
 "iran 20250701: not asked (stopped early; next run fills it)",
 "iran 20260101: not asked (stopped early; next run fills it)",
 "iran 20260701: not asked (stopped early; next run fills it)",
@@ -7420,7 +7420,7 @@
 "trade_war 20260101: not asked (stopped early; next run fills it)",
 "trade_war 20260701: not asked (stopped early; next run fills it)"
 ],
-"fetched_at": "2026-12-14T22:38:38+00:00",
+"fetched_at": "2026-12-18T05:28:59+00:00",
 "source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)",
 "themes": {
 "bank_stress": "(bank OR banks) (collapse OR failure OR crisis OR bailout)",
