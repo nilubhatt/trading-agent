@@ -74,3 +74,11 @@ signature. A fail is final: no re-tuning; a new idea needs a new page.
 
 Trades, win rate, average win and loss, share of stops hit, cost per trade as a share of risk, results
 by year and by ETF.
+
+## Result (Dec 18 2026, run 50225696701): FAILED, final
+
+Both versions lost over 2016-2024: mid -$95 on 191 trades (37% wins, 4/9 years up, beat random 48%),
+close -$562 (28% wins, 4/9 years, 38%). PBO 0.39; deflated Sharpe 0. QQQ lost in both (-$640 to -$740);
+SPY made $242-502. Wins averaged $75-101 against $43-44 losses, but only about a third of trades won:
+the probe of the early extreme usually kept going (117-129 of 191 trades hit the stop). Full report:
+knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md. The rule stays off; no re-tuning.
