@@ -16,3 +16,4 @@ from . import own  # noqa: F401,E402  (our own research strategies, all off by d
 from . import climax_range  # noqa: F401,E402  (paper-learning only, off until Nil signs it on)
 from . import trend_day  # noqa: F401,E402  (trend-day pullback, Dec 17 2026; off, history test first)
 from . import trend_repeat  # noqa: F401,E402  (trend-day repeat 0.1% targets, Dec 18 2026; off, history test first)
+from . import early_extreme  # noqa: F401,E402  (senior expert candidate 1, Dec 18 2026; off, history test first)
