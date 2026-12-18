@@ -1,0 +1,132 @@
+{
+ "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+ "hash": "a09a0957122c2f2b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:48:47+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source states the rule failed and remains off; no passing setup. Per-year breakdown, strong trend-day counts overall, and per-version detail are in a separate result file not included. Wide/ctx exit variants only described in table form.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Trend-day pullback (Always In + tight channel), bull side; shorts mirror",
+   "timeframe": "5-minute bars, regular session",
+   "context": "Always In Long from 7th bar: last two closes above OR high (first 6 bars 09:30-10:00); close minus today's open >= 0.5 x 14-session daily ATR; >=70% of today's closes above 20-bar EMA. Tight channel since first close above OR high: no pullback >3 bars, none deeper than 2 x 14-bar 5-min ATR (R), none gave back more than half of move from day's low to prior high.",
+   "entry": "After pullback of >=1 bar (high below day's high), first bull bar closing above prior bar's high; buy next bar's open. Signal bars ending 10:05-14:30 ET; max 3 entries per ETF per day (re-entries allowed while still Always In).",
+   "stop": "1 cent below pullback low, but at least 0.6 x R below signal close",
+   "exit": "Stop, engine stop moves (live v5: swing trail 3 bars, lock from 1R keeping 50%), or 15:55 flatten. No target.",
+   "avoid": "No trade without 14 completed sessions for daily ATR. Status FAILED history test; stays off.",
+   "quote": "the first bull bar (close above open) that closes above the prior bar's high: buy at the next bar's open (the engine's market entry)",
+   "id": "strategies-trend-day-pullback-readme-01",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend-day pullback history test result 2016-2024: FAILED",
+   "timeframe": "5-minute",
+   "context": "4 versions (live, wide, ctx_live, ctx_wide), 285-497 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fail is final; no re-tuning",
+   "quote": "Net 2016-2024: live -$770, wide +$121, ctx_live +$262, ctx_wide +$1,096 (285-497 trades); 4-5 of 9\n  years up; beat random entries only 53-70% (needs 95%); PBO 0.56 (needs < 0.2); deflated Sharpe 0.00.",
+   "id": "strategies-trend-day-pullback-readme-02",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Morning shape does not identify trend days early enough",
+   "timeframe": "intraday",
+   "context": "Rule made +$4.5k to +$8.6k on 82-158 strong trend days traded but lost about the same on days that looked like trend days and did not continue",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Relying on morning shape to predict a trend day",
+   "quote": "Same lesson as\n  the choppy-day filter: the morning shape does not tell a trend day early enough.",
+   "id": "strategies-trend-day-pullback-readme-03",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Risk needed to make 1% on a trend day",
+   "timeframe": "intraday",
+   "context": "To make $1,000 on an average traded strong trend day would need $1,105-$2,449 risk per trade, above $150 hard cap; other days would lose about as much. Information only.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "To make $1,000 on an average traded strong trend day it would need $1,105-$2,449 risk per trade (above\n  the $150 hard cap), and the other days would lose about as much.",
+   "id": "strategies-trend-day-pullback-readme-04",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Simple trend-day rules previously failed",
+   "timeframe": "intraday",
+   "context": "Scanned Dec 14: C05 first-hour trend day, C10 0.5-1 ATR move by 14:00 held to close, C16 opening drive, C08p VWAP pullback, Brooks B1-B9, O1-O5 all failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Simple trend-day rules were scanned on Dec 14 and failed",
+   "id": "strategies-trend-day-pullback-readme-05",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for a new strategy",
+   "timeframe": "2016-2024 history",
+   "context": "Net profit after costs and stop slippage; profit in >=70% of 9 years; beat random entries in >=95% of 200 draws; PBO <0.2; deflated Sharpe >=0.95; random-walk gate must not show edge. Then 3 reviewers, one vault run (2025-2026), paper only on Nil's signature.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper trading only on\nNil's signature. A fail is final for this rule: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-trend-day-pullback-readme-06",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Engine keeps only 10 prior sessions",
+   "timeframe": "daily",
+   "context": "14-session daily ATR needs 15 sessions; strategy keeps its own session list; live would need warm-up seeded with 15+",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The engine keeps only 10 prior sessions for strategies, and the 14-session daily ATR needs 15",
+   "id": "strategies-trend-day-pullback-readme-07",
+   "source": "knowledge-base/strategies/trend_day_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

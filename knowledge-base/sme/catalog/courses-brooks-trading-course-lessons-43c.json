@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+ "hash": "6feabc44b70a2274",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:45:14+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All sizes are Emini points; scaling to ETFs (R20) is an assumption. Slide says 80% needed, narration ~90%; break-even 70%. Evidence exits ('reasonable buy', 'strong bull bar') not precisely defined. Stops for final-flag and breakout buys not given in summary (candidate rule suggests below breakout bar, untested). Candidate rules are untested; no test results reported. Lesson's late-day second-leg short conflicts with no-new-signal-after-15:00 rule.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Never sell a tight bull channel with a stop",
+   "timeframe": "5-min",
+   "context": "Tight bull channel; pullbacks frequent but tiny (1-3 bars) as bulls take partial profits at highs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry shorts (e.g. wedge-top shorts) in a tight bull channel; first target (trend line) is already at the entry",
+   "quote": "**Never sell a tight bull channel with a stop.** Pullbacks are frequent but tiny (1-3 bars) because bulls take partial profits at highs.",
+   "id": "courses-brooks-trading-course-lessons-43c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Failed wedge top becomes bull flag",
+   "timeframe": "5-min",
+   "context": "Wedge top in tight bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting the wedge top; failure more likely leads to measured move up",
+   "quote": "A wedge-top short's first target is the trend line, and in a tight channel the entry is already there; the failed wedge more likely becomes a bull flag with a measured move up",
+   "id": "courses-brooks-trading-course-lessons-43c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear scale-in above prior high (experts only)",
+   "timeframe": "5-min",
+   "context": "Bull channel; experts only; beginners should not scale in against trend",
+   "entry": "Sell the prior high, add 1-3 times at 1-point (Emini) steps",
+   "stop": "~5-point catastrophic stop",
+   "exit": "Breakeven on the first entry (or midpoint/average price)",
+   "avoid": "Beginners; tight channels; cancel unfilled adds after a strong bull bar",
+   "quote": "Bears sell the prior high, add 1-3 times at 1-point steps with a ~5-point catastrophic stop, and exit at breakeven on the first entry. That risks 14 points to make 6, which needs about 90% (slide: 80%) and is for experts only",
+   "id": "courses-brooks-trading-course-lessons-43c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scale-in risk/reward math",
+   "timeframe": "",
+   "context": "0+1+2+3 = 6 points made vs 5+4+3+2 = 14 risked",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The plain break-even win rate for risking 14 to make 6 is 70%.",
+   "id": "courses-brooks-trading-course-lessons-43c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit on evidence, not far stop",
+   "timeframe": "5-min",
+   "context": "Scale-in shorts with catastrophic stop",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit after a second bull bar following the fill; exit when a reasonable buy appears",
+   "avoid": "Keep unfilled adds after strong bull bar above 10-bar high - cancel them",
+   "quote": "Exit after a second bull bar following the fill, cancel unfilled adds after a strong bull bar above the 10-bar high, and exit when you see a reasonable buy",
+   "id": "courses-brooks-trading-course-lessons-43c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Broad vs tight channel scale-in results",
+   "timeframe": "5-min",
+   "context": "Broad channel ~90% wins at ~3 points; tight channel 1-2 point wins barely pay",
+   "entry": "In tight channel do the opposite: buy breakouts, closes, bear closes and below bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting tight channels",
+   "quote": "In a broad channel, scale-in shorts can win ~90% with ~3-point wins. In a tight channel bears aim only for breakeven on the average price and win 1-2 points, so even 90% barely pays",
+   "id": "courses-brooks-trading-course-lessons-43c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Can the bears make money? filter",
+   "timeframe": "5-min",
+   "context": "Bull trend",
+   "entry": "If bears can't make money, buy for any reason",
+   "stop": "",
+   "exit": "Bulls can hold for a swing",
+   "avoid": "Shorting when bears cannot profit; bears resume selling highs only after stairs, range or bear swing",
+   "quote": "If not, don't short, and buy for any reason. Struggling bears stop selling new highs until stairs, a range or a bear swing appear, which raises the odds of a bull breakout and lets bulls hold for a swing",
+   "id": "courses-brooks-trading-course-lessons-43c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear add by stop below bear bar",
+   "timeframe": "5-min",
+   "context": "Where shorting is allowed (broad channel)",
+   "entry": "Add with sell stop below a bear bar at least 2-3 scalps above first entry; in broad channel 1-2 point adds acceptable",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit-adding every point",
+   "quote": "Add with a stop below a bear bar at least 2-3 scalps above the first entry instead of limit-adding every point; in a broad channel 1-2 point adds are acceptable",
+   "id": "courses-brooks-trading-course-lessons-43c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout follow-through: exit short, buy",
+   "timeframe": "5-min",
+   "context": "Bull breakout followed by follow-through bar closing on its high",
+   "entry": "Bulls buy the close, the dip and above the bar",
+   "stop": "",
+   "exit": "Bears exit when follow-through bar closes on its high",
+   "avoid": "Stop-and-reverse; experts exit and rebuy, often at next bar's low",
+   "quote": "Bears exit when the follow-through bar closes on its high; bulls buy the close, the dip and above the bar. Reversing has good math but most experts don't; they exit and rebuy, often at the next bar's low",
+   "id": "courses-brooks-trading-course-lessons-43c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bear channel is a bull flag ~75%",
+   "timeframe": "5-min",
+   "context": "Bull trend; odds lower after climactic rally and long pullback",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every bear channel is a bull flag (~75% bull breakout), less so after a climactic rally and long pullback.",
+   "id": "courses-brooks-trading-course-lessons-43c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Final bull flag short",
+   "timeframe": "5-min",
+   "context": "Flag after 20+ bars of bull trend",
+   "entry": "Failed breakout at a lower high plus three bear bars closing near their lows; sell for second leg down",
+   "stop": "",
+   "exit": "Second leg down",
+   "avoid": "Still-tight channel (reversals fail within 1-3 bars)",
+   "quote": "A flag after 20+ bars of trend may be the final flag; a failed breakout at a lower high plus three bear bars closing near their lows gives a second leg down, and bear trends often start as a bear breakout below a bull flag",
+   "id": "courses-brooks-trading-course-lessons-43c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trending trading range 60% drop",
+   "timeframe": "5-min",
+   "context": "Trending trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "about 60% fall at least 1 tick below the top of the lower range",
+   "id": "courses-brooks-trading-course-lessons-43c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

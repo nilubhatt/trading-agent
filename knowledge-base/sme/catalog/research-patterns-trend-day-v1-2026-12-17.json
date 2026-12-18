@@ -1,0 +1,152 @@
+{
+ "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+ "hash": "7bc036b50460431a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:48:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not describe the rule's entry, stop, exit or the differences between live/wide/ctx versions; these are in knowledge-base/strategies/trend_day_pullback/README.md. Pass thresholds other than PBO <0.2 not stated. How strong trend days could be identified in advance is not given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trend-day pullback rule failed history test",
+   "timeframe": "intraday; design years 2016-2024",
+   "context": "Live engine settings v5, $100 risk/trade, fresh $100k account per year, spread, fees and stop slippage counted; 2025-2026 locked",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-trend-day-v1-2026-12-17-01",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting check: PBO 0.56 vs required <0.2",
+   "timeframe": "2016-2024",
+   "context": "4 versions tested; 3483 trials counted for deflated Sharpe; all versions deflated Sharpe 0.00",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 4 versions: 0.56 (needs under 0.2). Trials counted for deflated Sharpe: 3483.",
+   "id": "research-patterns-trend-day-v1-2026-12-17-02",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Version results: live -$770, wide $121, ctx_live $262, ctx_wide $1,096",
+   "timeframe": "2016-2024",
+   "context": "Win rates 45-47%; avg trade -$2 to $4; years up 4/9 or 5/9; beat random 53-70%; none passed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| live | -$770 | 497 | 46% | -$2 | 4/9 | 53% | 0.00 | ok | no |",
+   "id": "research-patterns-trend-day-v1-2026-12-17-03",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "All versions lost in 2019, 2023 and 2024",
+   "timeframe": "yearly",
+   "context": "Losses every version in 2019 (-$338 to -$530), 2023, 2024; gains mainly 2016-2018, 2020",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2019 | -$445 | -$338 | -$530 | -$421 |",
+   "id": "research-patterns-trend-day-v1-2026-12-17-04",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong trend days profitable, other days lose it all",
+   "timeframe": "intraday",
+   "context": "Strong trend day = open-to-close move 1%+ and close in outer fifth of range; 1283 such index ETF-days. Net on strong days +$4,484 to +$8,603; on other days -$4,223 to -$8,483",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Non-trend days erase gains",
+   "quote": "| wide | 152 | 154 | $8,603 | $57 | 0.65 | $1,537 | -$8,483 |",
+   "id": "research-patterns-trend-day-v1-2026-12-17-05",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong-trend-day definition",
+   "timeframe": "daily",
+   "context": "Open to close 1%+, close in the outer fifth",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong trend days (open to close 1%+, close in the outer fifth)",
+   "id": "research-patterns-trend-day-v1-2026-12-17-06",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk limits unchanged; risk-needed column informational",
+   "timeframe": "",
+   "context": "Risk per trade needed for $1,000/day on trend days ($1,105-$2,449) is information only",
+   "entry": "",
+   "stop": "$100 risk/trade, $150 hard cap, 1% day stop, 10% halt",
+   "exit": "",
+   "avoid": "",
+   "quote": "The $100 risk per trade, the $150 hard cap, the 1% day stop and the 10% halt are Nil's rules; the risk-needed column is information, not a change.",
+   "id": "research-patterns-trend-day-v1-2026-12-17-07",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate: all versions lose on random data",
+   "timeframe": "",
+   "context": "Net -$465 to -$1,024; beat random 20-46%; gate marked OK for all",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| ctx_wide | 98 | -$1,024 | 22% | yes |",
+   "id": "research-patterns-trend-day-v1-2026-12-17-08",
+   "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

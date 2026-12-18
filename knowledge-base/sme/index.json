@@ -457,10 +457,10 @@
    "at": "2026-12-16T23:45:45+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
-   "hash": "b7a98951e97765c4",
+   "hash": "f300f572a2255702",
    "items": 33,
    "dropped": 0,
-   "at": "2026-12-17T23:22:56+00:00"
+   "at": "2026-12-17T23:47:07+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
    "hash": "2ee0e9c0f68f5fd8",
@@ -1585,10 +1585,10 @@
    "at": "2026-12-17T01:27:03+00:00"
   },
   "knowledge-base/research/patterns/README.md": {
-   "hash": "c38cca56bfaf40bc",
-   "items": 28,
+   "hash": "0faf4b3b2a8b8029",
+   "items": 34,
    "dropped": 0,
-   "at": "2026-12-17T23:24:03+00:00"
+   "at": "2026-12-17T23:47:52+00:00"
   },
   "knowledge-base/research/patterns/brooks-open-facts-2026-12-14.md": {
    "hash": "066f7cf428c700e1",
@@ -2179,16 +2179,52 @@
    "at": "2026-12-17T23:24:16+00:00"
   },
   "knowledge-base/rules/sit-out-choppy-days.md": {
-   "hash": "62093c7a5dd3a670",
-   "items": 7,
+   "hash": "ddac419a4bc72bcc",
+   "items": 11,
    "dropped": 0,
-   "at": "2026-12-17T23:24:27+00:00"
+   "at": "2026-12-17T23:48:33+00:00"
   },
   "knowledge-base/trade-reviews/2026-12-17.md": {
    "hash": "dc8d3c5d558085a3",
    "items": 6,
    "dropped": 0,
    "at": "2026-12-17T23:24:36+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/43C.md": {
+   "hash": "6feabc44b70a2274",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-17T23:45:14+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/43D.md": {
+   "hash": "46798b86ef400ce7",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-17T23:45:31+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/44A.md": {
+   "hash": "bfb12203d2942ec4",
+   "items": 23,
+   "dropped": 0,
+   "at": "2026-12-17T23:46:09+00:00"
+  },
+  "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md": {
+   "hash": "6354246d7cd59fad",
+   "items": 10,
+   "dropped": 1,
+   "at": "2026-12-17T23:48:07+00:00"
+  },
+  "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md": {
+   "hash": "7bc036b50460431a",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-17T23:48:18+00:00"
+  },
+  "knowledge-base/strategies/trend_day_pullback/README.md": {
+   "hash": "a09a0957122c2f2b",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-17T23:48:47+00:00"
   }
  },
  "senior": {}

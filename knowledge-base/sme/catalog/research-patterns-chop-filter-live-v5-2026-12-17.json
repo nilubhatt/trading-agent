@@ -1,0 +1,175 @@
+{
+ "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+ "hash": "6354246d7cd59fad",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:48:07+00:00",
+ "dropped_unquoted": 1,
+ "gaps": "Source does not define the choppy/one-way/ordinary labels, the filter versions (main, with_move, wider), the live setup v5 rules, or pass thresholds (refers to chop-filter-plan.md). Metrics like efficiency, middle crossings and PBO are not defined. Locked 2025-2026 years untested. Commodities pass rests on 17 trades.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Chop sit-out filter failed whole-account test",
+   "timeframe": "intraday 5-min, design years 2016-2024",
+   "context": "Live setup settings v5, $100k account per year, spread/fees/stop slippage counted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No version passed every check for the whole account.",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-01",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Whole account: filter off vs main version",
+   "timeframe": "2016-2024",
+   "context": "Filter off net -$14,673 over 1588 trades; main version net -$12,347 (+$2,326), better in 7/9 years, removed 236 trades (-$3,391), beat random 91%, PBO 0.88, fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| all | -$14,673 (1588 tr) | main | -$12,347 | $2,326 | 7/9 | 236 (-$3,391) | 91% | 0.88 | no |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-02",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Whole account: wider version",
+   "timeframe": "2016-2024",
+   "context": "Wider version net -$12,147 (+$2,526), removed 417 trades, beat random only 67%, PBO 0.88, fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| all | -$14,673 (1588 tr) | wider | -$12,147 | $2,526 | 7/9 | 417 (-$4,366) | 67% | 0.88 | no |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-03",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Equity index: filter hurts slightly",
+   "timeframe": "2016-2024",
+   "context": "Off net +$384 (143 tr); main -$5 change, removed trades were profitable (+$86), beat random 41%, PBO 0.98; wider -$260",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| equity_index | $384 (143 tr) | main | $379 | -$5 | 6/9 | 24 ($86) | 41% | 0.98 | no |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-04",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Sectors: base setup heavily losing, filter reduces loss but fails",
+   "timeframe": "2016-2024",
+   "context": "Off net -$14,822 over 1428 trades; main improves by $2,193, beat random 90%, PBO 0.78, fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| sectors | -$14,822 (1428 tr) | main | -$12,629 | $2,193 | 6/9 | 205 (-$3,340) | 90% | 0.78 | no |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-05",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Commodities: wider version only group pass (tiny sample)",
+   "timeframe": "2016-2024",
+   "context": "Only 17 trades filter off (-$234); wider version net $10, removed 12 trades, beat random 96%, PBO 0.17, pass",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| commodities | -$234 (17 tr) | wider | $10 | $244 | 3/4 | 12 (-$244) | 96% | 0.17 | yes |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-06",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "10:30 choppy label barely predicts rest of day",
+   "timeframe": "intraday, label at 10:30",
+   "context": "Real choppy days (1131): rest-of-day efficiency 0.13, 2.9 middle crossings, 49% end as trend day vs ordinary 0.13, 3.0, 46%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| real | choppy | 1131 | 0.13 | 2.9 | 49% | 52% | 8.2 |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-07",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "10:30 one-way label: fewer middle crossings, no follow-through",
+   "timeframe": "intraday, label at 10:30",
+   "context": "Real one-way days (1015): 1.6 middle crossings, morning direction carried on 51%, move with morning -1.0 bps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| real | one-way | 1015 | 0.12 | 1.6 | 46% | 51% | -1.0 |",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-08",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate passed",
+   "timeframe": "simulated",
+   "context": "On random walk with jumping volatility, main version removed 338 trades and beat random removals 12% of time: no false edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the main version removed 338 trades and beat random removals 12% of the time: no false edge (good).",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-09",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Entries turned away by filter",
+   "timeframe": "2016-2024",
+   "context": "Main 23641, with_move 23694, wider 51713 entries turned away",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Entries the filter turned away (whole run): {'off': 0, 'main': 23641, 'with_move': 23694, 'wider': 51713}.",
+   "id": "research-patterns-chop-filter-live-v5-2026-12-17-10",
+   "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

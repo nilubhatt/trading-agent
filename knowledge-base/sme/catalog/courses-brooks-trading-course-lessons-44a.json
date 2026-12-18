@@ -1,0 +1,378 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+ "hash": "bfb12203d2942ec4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:46:09+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; no test results reported. Figures are in Emini points (1-pt scalp, 2-2.5 pt bars, 10-12 pt stop); R20 conversion is the note-taker's, not Brooks's. Stop choice conflicts (highest vs middle). Endless-pullback trigger conflicts (slide: strong bull breakout with follow-through; narration: 3+ decent bull bars). Pullback size threshold varies (2x vs 3x average bar). No 40% figure for 10-15 bar bear channel in bull trend. Feelings-based entries not testable as stated. Market/close entries conflict with default stop entries. No ETF-specific guidance.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Tight vs broad bear channel decides direction",
+   "timeframe": "5-minute",
+   "context": "Bear channel; tight = 1-2 bar small pullbacks",
+   "entry": "Tight: only sell. Broad: bulls can scalp, but selling is still better",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a tight bear channel",
+   "quote": "In a tight bear channel pullbacks are 1-2 bars and small, so only selling works. In a broad channel bulls can scalp, but selling is still better.",
+   "id": "courses-brooks-trading-course-lessons-44a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "When unsure, treat as tight",
+   "timeframe": "5-minute",
+   "context": "Unclear whether the bear channel is tight or broad",
+   "entry": "Only sell",
+   "stop": "",
+   "exit": "",
+   "avoid": "Longs",
+   "quote": "When unsure, treat the channel as tight and only sell",
+   "id": "courses-brooks-trading-course-lessons-44a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Six-item tightness checklist (bear)",
+   "timeframe": "5-minute",
+   "context": "Pullbacks mostly 1-3 bars; smaller than 2-3 minimum scalps; smaller than ~2x average bar (narration says 2x, preferably 3x); retrace 1/3-1/2; stop-entry buys all fail; gaps below earlier breakout points",
+   "entry": "The more items present, the more to only sell",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying when several items are present",
+   "quote": "The more items present, the more you should only sell",
+   "id": "courses-brooks-trading-course-lessons-44a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wedge bottoms in tight bear channel fail",
+   "timeframe": "5-minute",
+   "context": "Tight bear channel with wedge bottom",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying wedge bottoms; targets (channel top, wedge start) too close",
+   "quote": "Wedge bottoms are bears' profit-taking and fail. Their targets (the channel top, then the wedge start) are too close",
+   "id": "courses-brooks-trading-course-lessons-44a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Lower-low MTR illusion",
+   "timeframe": "5-minute",
+   "context": "Trend-line break then lower low in tight bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating it as a major reversal before a range forms",
+   "quote": "A \"lower-low MTR\" after a trend-line break is minor until a range forms",
+   "id": "courses-brooks-trading-course-lessons-44a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Small-risk buy trap",
+   "timeframe": "5-minute",
+   "context": "Buy signal bar in tight bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying with a close stop because risk looks small",
+   "quote": "A buy with a close stop looks like small risk, but probability and reward are both low",
+   "id": "courses-brooks-trading-course-lessons-44a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Six consecutive bear bars",
+   "timeframe": "5-minute",
+   "context": "6 consecutive bear bars nested inside the channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a major reversal / buying",
+   "quote": "Six consecutive bear bars nested inside the channel make a major reversal very unlikely",
+   "id": "courses-brooks-trading-course-lessons-44a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Higher-timeframe breakout check",
+   "timeframe": "5-minute vs 15- to 120-minute",
+   "context": "5-minute tight bear channel = consecutive bear bars breakout on higher timeframe",
+   "entry": "Only sell",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying; if unsure whether to buy, don't",
+   "quote": "A 5-minute tight bear channel is a breakout of consecutive bear bars on the 15- to 120-minute chart, so only sell",
+   "id": "courses-brooks-trading-course-lessons-44a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop buying after repeated losing buys",
+   "timeframe": "5-minute with higher timeframe",
+   "context": "Higher timeframe shows 2-3 bear bars closing near their lows",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Further buys",
+   "quote": "Losing on repeated buys while the higher timeframe shows 2-3 bear bars closing near their lows means stop buying",
+   "id": "courses-brooks-trading-course-lessons-44a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Higher-timeframe trade needs far stop",
+   "timeframe": "higher timeframe",
+   "context": "Trading the higher timeframe instead of 5-minute",
+   "entry": "Sell higher-timeframe closes",
+   "stop": "Far: 10-12 Emini points",
+   "exit": "",
+   "avoid": "Normal size; at $100 risk on ETFs this gives very small size or a skipped trade",
+   "quote": "Trading the higher timeframe means a far stop (10-12 Emini points) and small size",
+   "id": "courses-brooks-trading-course-lessons-44a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear flag resumption sell (micro double top preferred)",
+   "timeframe": "5-minute",
+   "context": "Tight bull channel (pullback) inside a bear trend = bear flag",
+   "entry": "Sell resumption below a bear bar; micro double top is higher-probability",
+   "stop": "Candidate rule (untested): above the pullback high",
+   "exit": "Candidate rule (untested): 2R target",
+   "avoid": "Pullbacks of 10+ bars with endless-pullback signs",
+   "quote": "Sell the resumption below a bear bar; a micro double top is the higher-probability sell",
+   "id": "courses-brooks-trading-course-lessons-44a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Endless pullback warning",
+   "timeframe": "5-minute",
+   "context": "Bull pullback of 10+ bars after a sell climax with 3+ consecutive bull bars closing above midpoints",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "New shorts; may be bull leg in range or bull trend start. Slide says bear flag still favored unless strong bull breakout with follow-through",
+   "quote": "At 10 or more bars, after a sell climax and with 3 or more consecutive bull bars closing above their midpoints, the pullback may be endless",
+   "id": "courses-brooks-trading-course-lessons-44a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight bear channel inside bull trend = bull flag",
+   "timeframe": "5-minute",
+   "context": "Bear channel within bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At 5-10 bars it is a pullback; at 20-30 bars the odds are about even. The best bears get is a range until a bear breakout or MTR",
+   "id": "courses-brooks-trading-course-lessons-44a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Always In Short after pullback from bear breakout",
+   "timeframe": "5-minute",
+   "context": "Bear channel following pullback from bear breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bear channel after a pullback from a bear breakout is already Always In Short. Look left to the last point of clarity",
+   "id": "courses-brooks-trading-course-lessons-44a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Rallies after strong bear breakout are lower highs",
+   "timeframe": "5-minute",
+   "context": "Big bear breakout plus follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a big bear breakout plus follow-through, rallies are lower highs",
+   "id": "courses-brooks-trading-course-lessons-44a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double top bear flag swing probability",
+   "timeframe": "5-minute",
+   "context": "DT bear flag in bear trend",
+   "entry": "Sell below second top (candidate rule)",
+   "stop": "",
+   "exit": "Swing; needs reward >= 2x risk",
+   "avoid": "",
+   "quote": "A double top bear flag gives about 40% for a swing down",
+   "id": "courses-brooks-trading-course-lessons-44a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell strong bear channel at market",
+   "timeframe": "5-minute",
+   "context": "Strong bear channel; trader anxious to sell, waiting for deeper pullback, or feels forced to sell low",
+   "entry": "Sell small at market, add on a pullback (pre-budgeted, shared stop per house rules)",
+   "stop": "Several reasonable; highest or middle above a major lower high; never tightest",
+   "exit": "",
+   "avoid": "Waiting for a pullback that does not come",
+   "quote": "sell small at market and add on a pullback",
+   "id": "courses-brooks-trading-course-lessons-44a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop choice for shorts",
+   "timeframe": "5-minute",
+   "context": "Wider stop = higher probability, bigger loss; slides disagree",
+   "entry": "Re-sell if stopped and it turns down",
+   "stop": "Highest (one slide) or middle above major lower high (other slide, narration)",
+   "exit": "",
+   "avoid": "Tightest stop",
+   "quote": "Use the highest (one slide) or a middle one above a major lower high (the other slide and the narration). Re-sell if stopped and it turns down",
+   "id": "courses-brooks-trading-course-lessons-44a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight channels rarely flip without a range",
+   "timeframe": "5-minute",
+   "context": "After entering a tight-channel short",
+   "entry": "",
+   "stop": "",
+   "exit": "Range of 10-20 bars usually allows breakeven exit",
+   "avoid": "",
+   "quote": "Tight channels rarely flip without 10-20 bars of trading range first, which lets you exit around breakeven",
+   "id": "courses-brooks-trading-course-lessons-44a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First reversal up retests ~70%",
+   "timeframe": "5-minute",
+   "context": "First reversal up in tight bear channel; still Always In Short",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using rules.md #9's 80% as retest probability",
+   "quote": "The first reversal up tests back down about 70% of the time, even after a sale at the worst price",
+   "id": "courses-brooks-trading-course-lessons-44a-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-session short exit",
+   "timeframe": "5-minute, last 30-60 minutes",
+   "context": "Bears take profits late in session",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit above a bull reversal bar or a second-entry buy late in day",
+   "avoid": "",
+   "quote": "Bears often take profits in the last 30-60 minutes, so exit above a bull reversal bar or a second-entry buy late in the day",
+   "id": "courses-brooks-trading-course-lessons-44a-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Sell breakout vs sell channel bottom",
+   "timeframe": "5-minute",
+   "context": "Bear micro channel / breakout",
+   "entry": "Breakout sell or later channel-bottom sell",
+   "stop": "Breakout: above breakout start; channel: above nearest pullback high (candidate)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Selling the breakout has high probability and high risk. Selling the channel bottom has lower probability and lower risk, usually with better risk/reward",
+   "id": "courses-brooks-trading-course-lessons-44a-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Sizing conflict for higher-timeframe stop",
+   "timeframe": "higher timeframe",
+   "context": "$100 risk per trade",
+   "entry": "",
+   "stop": "10-12 Emini points",
+   "exit": "",
+   "avoid": "Overriding sizing guardrail",
+   "quote": "The higher-timeframe short's 10-12 point stop (bl-44A-027) gives a very small size at $100 risk, or a skipped trade on ETFs. The guardrail stands.",
+   "id": "courses-brooks-trading-course-lessons-44a-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+ "hash": "46798b86ef400ce7",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-17T23:45:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Sizes are Emini points; 1 point = 1 x R20 mapping is an assumption and may be too deep for ETFs. Scale-in spacing inconsistent (1-2 vs 2-3 points). Initial risk stop placement differs between narration and slide. Breakout-mode failure 50% vs rules.md 80%. All candidate rules untested; no test results reported. 'Strong', 'weak', 'major higher low' are not quantified.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trade tight bull channel like a breakout but buy weakness",
+   "timeframe": "5-min",
+   "context": "Tight bull channel; it is a breakout on a higher timeframe, so with-trend only",
+   "entry": "Buy reversal attempts rather than new highs",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling in the tight channel",
+   "quote": "On a higher timeframe it is a breakout, so only buy. Unlike a breakout, it is better to buy reversal attempts than new highs.",
+   "id": "courses-brooks-trading-course-lessons-43d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Tight-channel buy menu",
+   "timeframe": "5-min",
+   "context": "Tight bull channel / small pullback bull trend, pullbacks last 1-3 bars",
+   "entry": "Limit at prior bar's low (esp. under bull-bodied bar); below 1st or 2nd pullback bar; 1-2 points below a strong close; at 33-50% pullback, breakout point, or MA after 20 gap bars; close of a lone bear bar; buy stop above bull signal bar ending 1-3 bar pullback",
+   "stop": "Below most recent major higher low",
+   "exit": "",
+   "avoid": "Taking all of several nearby entries; pick one",
+   "quote": "limit orders at the prior bar's low, especially under a bull-bodied bar",
+   "id": "courses-brooks-trading-course-lessons-43d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Order of work: stop, size, buy",
+   "timeframe": "5-min",
+   "context": "Known trend gives at least 60% probability",
+   "entry": "Decide stop, size from it, then buy; if undecided buy the market",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Order of work: decide the stop, size from it, then buy; if you can't decide, buy the market",
+   "id": "courses-brooks-trading-course-lessons-43d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One stop per leg with trail",
+   "timeframe": "5-min",
+   "context": "Bull trend leg, all entries including scalps",
+   "entry": "",
+   "stop": "Below most recent major higher low regardless of entry price; raise after each new strong breakout; tighten after consecutive breakouts late in trend",
+   "exit": "",
+   "avoid": "",
+   "quote": "The stop goes below the most recent major higher low, whatever the entry price. Raise it after each new strong breakout, and tighten it after consecutive breakouts late in the trend.",
+   "id": "courses-brooks-trading-course-lessons-43d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight vs wide stop similar profit",
+   "timeframe": "5-min",
+   "context": "Brooks claim, untested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A tight stop and a wide stop give about the same profit over 100+ trades",
+   "id": "courses-brooks-trading-course-lessons-43d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-trend entry change",
+   "timeframe": "5-min",
+   "context": "20+ bars into trend",
+   "entry": "Buy pullbacks, not bull closes at new highs",
+   "stop": "",
+   "exit": "",
+   "avoid": "Biggest bull bar in 20 bars likely exhaustion; High 2 20+ bars in has >=50% chance of final flag",
+   "quote": "After 20+ bars, stop buying bull closes at new highs and buy pullbacks instead. The biggest bull bar in 20 bars is more likely exhaustion, and its gap to the prior high usually closes.",
+   "id": "courses-brooks-trading-course-lessons-43d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Profit plan 1 x actual risk",
+   "timeframe": "5-min",
+   "context": "Trend trade",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target 1 x actual risk (reached 60%); 1 x initial risk if AR too small; scalp part, swing rest (at least half); final profit where 2+ resistance reasons stack",
+   "avoid": "",
+   "quote": "The minimum target is 1 x actual risk, which a trend reaches 60% of the time; use 1 x initial risk if AR is too small.",
+   "id": "courses-brooks-trading-course-lessons-43d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale in with spacing and budget",
+   "timeframe": "5-min",
+   "context": "Tight bull channel",
+   "entry": "Add 1-2 (narration) or at least 2-3 (preferred) minimum scalps lower, only if total risk stays normal",
+   "stop": "Shared stop",
+   "exit": "Exit near breakeven when channel stalls",
+   "avoid": "6-7 bars without a bull bar or 8-bar tight bear channel",
+   "quote": "When the channel stalls (6-7 bars without a bull bar, or an 8-bar tight bear channel), exit near breakeven in range mode",
+   "id": "courses-brooks-trading-course-lessons-43d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel outcomes 75/25",
+   "timeframe": "5-min",
+   "context": "Every channel ends",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "After ~20 bars watch consecutive wedge tops, dojis after buy climax, series of climaxes, flattening trend lines",
+   "quote": "About 75% break down or go sideways into a range, and about 25% break into a stronger trend.",
+   "id": "courses-brooks-trading-course-lessons-43d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Range mode switch",
+   "timeframe": "5-min",
+   "context": "Channel became trading range; late tight range drops odds 60% to 50%; first breakout fails ~50%",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit longs on reversal down instead of trend stop; after big up, big down expect 20-30 bars sideways",
+   "avoid": "Trading it like a trend",
+   "quote": "Exit longs on a reversal down instead of relying on the trend stop. After big up, big down, expect 20-30 bars sideways",
+   "id": "courses-brooks-trading-course-lessons-43d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear trades after bulls give up",
+   "timeframe": "5-min",
+   "context": "Growing bear bodies, bear breakout below the range after late bull leg",
+   "entry": "Sell close of day's biggest bear bar; sell above weak reversal up; sell below Low 2 / wedge bear flag at breakout-point test",
+   "stop": "Above major lower high (candidate rule)",
+   "exit": "X60 target (candidate rule)",
+   "avoid": "New signals after 15:00 per rules.md",
+   "quote": "sell the close of the day's biggest bear bar (Always In Short)",
+   "id": "courses-brooks-trading-course-lessons-43d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

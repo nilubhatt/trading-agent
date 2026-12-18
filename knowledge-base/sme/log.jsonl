@@ -370,3 +370,12 @@
 {"at": "2026-12-17T23:24:16+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/research/patterns/chop-filter-plan.md", "items": 10, "dropped": 0}
 {"at": "2026-12-17T23:24:27+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/rules/sit-out-choppy-days.md", "items": 7, "dropped": 0}
 {"at": "2026-12-17T23:24:36+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/trade-reviews/2026-12-17.md", "items": 6, "dropped": 0}
+{"at": "2026-12-17T23:45:14+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/courses/brooks-trading-course/lessons/43C.md", "items": 12, "dropped": 0}
+{"at": "2026-12-17T23:45:31+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/courses/brooks-trading-course/lessons/43D.md", "items": 11, "dropped": 0}
+{"at": "2026-12-17T23:46:09+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/courses/brooks-trading-course/lessons/44A.md", "items": 23, "dropped": 0}
+{"at": "2026-12-17T23:47:07+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/courses/brooks-trading-course/lessons/README.md", "items": 33, "dropped": 0}
+{"at": "2026-12-17T23:47:52+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/research/patterns/README.md", "items": 34, "dropped": 0}
+{"at": "2026-12-17T23:48:07+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/research/patterns/chop-filter-live-v5-2026-12-17.md", "items": 10, "dropped": 1}
+{"at": "2026-12-17T23:48:18+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/research/patterns/trend-day-v1-2026-12-17.md", "items": 8, "dropped": 0}
+{"at": "2026-12-17T23:48:33+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/rules/sit-out-choppy-days.md", "items": 11, "dropped": 0}
+{"at": "2026-12-17T23:48:47+00:00", "role": "kb_analyst", "who": "kb_analyst agent (claude-api:claude-opus-5-5)", "source": "knowledge-base/strategies/trend_day_pullback/README.md", "items": 7, "dropped": 0}
