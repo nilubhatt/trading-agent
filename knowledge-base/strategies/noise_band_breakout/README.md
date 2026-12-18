@@ -64,3 +64,14 @@ in the test, as in the trend-repeat test. One fresh $100,000 account a year; des
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 18 2026, run 50226784513): FAILED, final
+
+The strongest near miss so far, but it failed three pass rules. band_vwap made $11,886 on 1,597 trades
+over 2016-2024 (35% wins, $92 average win vs $39 average loss), band $10,945. Both beat random entries in
+100% of draws and stayed honest on the random walk (lost there, beat random 28-39%). They failed on years
+up (6/9, needs 7), deflated Sharpe (0.53 and 0.42, needs 0.95) and PBO (0.29, needs under 0.2). QQQ made
+almost all of it ($10.5-11.5k); SPY about $430. No single year was more than 31% of the profit.
+Full report: knowledge-base/research/patterns/noise-band-v1-2026-12-18.md. The rule stays off; no
+re-tuning. A QQQ-only version would be chosen after seeing this result, so it would need its own new page
+and would carry every trial so far in its deflated Sharpe.
