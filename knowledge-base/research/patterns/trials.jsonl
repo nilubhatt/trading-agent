@@ -3479,3 +3479,5 @@
 {"key": "S6_20h|IWM", "mean_gross_bps": -1.573, "n": 2174, "p": 0.00010421037654863068, "run": "2026-12-16T0111Z", "stage": 1, "t": -3.881}
 {"key": "EER_mid|SPY+QQQ+IWM", "n": 191, "net_usd": -95.39, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
 {"key": "EER_close|SPY+QQQ+IWM", "n": 191, "net_usd": -562.15, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "NBB_band_vwap|SPY+QQQ", "n": 1597, "net_usd": 11885.91, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "NBB_band|SPY+QQQ", "n": 1594, "net_usd": 10944.93, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
