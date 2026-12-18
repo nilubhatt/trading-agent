@@ -1,0 +1,93 @@
+[
+ {
+  "ts": "2026-12-18T15:40:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLK",
+  "side": "long",
+  "qty": 86,
+  "stop_price": 165.02,
+  "client_id": "ta-XLK-c749946498",
+  "result_id": "e0d57d2e-4bfe-4cfc-b4cc-68a6b30c6c73"
+ },
+ {
+  "ts": "2026-12-18T16:35:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "892edc63-dddc-40c6-b641-8d29721159ab",
+  "stop_price": 166.53,
+  "result_id": "fae23f40-6aa3-41c2-bb46-27cbbbf71ee7"
+ },
+ {
+  "ts": "2026-12-18T16:40:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "fae23f40-6aa3-41c2-bb46-27cbbbf71ee7",
+  "stop_price": 166.69,
+  "result_id": "22e68f1f-67e6-4669-b283-88248b450109"
+ },
+ {
+  "ts": "2026-12-18T16:45:41+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "22e68f1f-67e6-4669-b283-88248b450109",
+  "stop_price": 166.77,
+  "result_id": "67b111a7-1df5-4b8b-b11c-c05bfd169264"
+ },
+ {
+  "ts": "2026-12-18T16:50:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "67b111a7-1df5-4b8b-b11c-c05bfd169264",
+  "stop_price": 166.96,
+  "result_id": "7ad6679c-8a95-4b0c-8eef-2d63ef9e43aa"
+ },
+ {
+  "ts": "2026-12-18T16:55:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "7ad6679c-8a95-4b0c-8eef-2d63ef9e43aa",
+  "stop_price": 166.98,
+  "result_id": "94f97c89-8ebf-4fa7-9be5-d02513c374a8"
+ },
+ {
+  "ts": "2026-12-18T17:00:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "94f97c89-8ebf-4fa7-9be5-d02513c374a8",
+  "stop_price": 167.12,
+  "result_id": "c322570c-d379-4d0d-ba5d-e875fe8d5774"
+ },
+ {
+  "ts": "2026-12-18T17:05:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "c322570c-d379-4d0d-ba5d-e875fe8d5774",
+  "stop_price": 167.26,
+  "result_id": "d81642a5-1f0d-4210-9975-12044d4a570f"
+ },
+ {
+  "ts": "2026-12-18T17:15:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "d81642a5-1f0d-4210-9975-12044d4a570f",
+  "stop_price": 167.41,
+  "result_id": "75f85718-71b4-468c-8eca-387d27d4ea18"
+ },
+ {
+  "ts": "2026-12-18T17:25:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "75f85718-71b4-468c-8eca-387d27d4ea18",
+  "stop_price": 167.43,
+  "result_id": "7b1e4d3a-1718-499e-98b3-3767cdb1ebbf"
+ },
+ {
+  "ts": "2026-12-18T17:30:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "7b1e4d3a-1718-499e-98b3-3767cdb1ebbf",
+  "stop_price": 167.59,
+  "result_id": "bd16aa15-d6dd-4508-bf3e-55b8bb98fb36"
+ }
+]

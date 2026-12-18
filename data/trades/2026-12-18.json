@@ -1,0 +1,187 @@
+[
+ {
+  "symbol": "XLK",
+  "side": "long",
+  "qty": 86,
+  "entry_ts": "2026-12-18T15:40:42.143541+00:00",
+  "entry_price": 165.94,
+  "exit_ts": "2026-12-18T17:38:46.100941+00:00",
+  "exit_price": 167.59,
+  "strategy": "orb_placeholder",
+  "entry_reason": "close 166.00 above opening range high 165.81",
+  "exit_reason": "trailing stop (gain locked)",
+  "gross_pnl": 141.9,
+  "fees": 0.41,
+  "spread_cost": 2.58,
+  "net_pnl": 141.49,
+  "initial_risk_usd": 84.55,
+  "tags": {
+   "locked_in": true
+  },
+  "decision": {
+   "entry": {
+    "bar": {
+     "start": "2026-12-18T15:35:00+00:00",
+     "minutes": 5,
+     "open": 165.3,
+     "high": 166.11,
+     "low": 165.3,
+     "close": 166,
+     "volume": 94868
+    },
+    "atr": 0.6544,
+    "vwap": 165.2894,
+    "minutes_since_open": 65,
+    "movement": "moving at 101% of normal pace",
+    "movement_needed": 0.75,
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.82,
+     "volatility": "normal",
+     "premarket_volume": 67223
+    },
+    "high_conviction": null,
+    "trend": "up",
+    "trend_filter": null,
+    "regime": "trend",
+    "day_pnl_pct": 0.0,
+    "drawdown_pct": -0.0017,
+    "trades_today": 0,
+    "open_positions": 0,
+    "signal": "close 166.00 above opening range high 165.81",
+    "strategy": "orb_placeholder",
+    "side": "long",
+    "quality": null,
+    "signal_at": "2026-12-18T15:35:00+00:00",
+    "sizing": {
+     "price": 166,
+     "est_entry": 166.015,
+     "half_spread": 0.015,
+     "stop": 165.02,
+     "stop_distance": 0.995,
+     "stop_atr": 1.52,
+     "qty": 86,
+     "risk_usd": 91.01,
+     "risk_budget_usd": 100.0,
+     "fill_buffer": {
+      "per_share": 0.0982,
+      "risk_if_fill_that_much_worse_usd": 99.45
+     },
+     "notional": 14277.29,
+     "max_notional": 50000,
+     "open_risk_before_usd": 0.0,
+     "spread_round_trip_usd": 2.58
+    },
+    "fill": {
+     "price": 165.94,
+     "qty": 86,
+     "at": "2026-12-18T15:40:42.143541+00:00",
+     "vs_estimate": -0.075
+    }
+   },
+   "stop_moves": [
+    {
+     "at": "2026-12-18T16:35:00+00:00",
+     "from": 165.02,
+     "to": 166.53,
+     "price": 167.07,
+     "best_price": 167.115,
+     "atr": 0.3818,
+     "rule": "breakeven / gain locked"
+    },
+    {
+     "at": "2026-12-18T16:40:00+00:00",
+     "from": 166.53,
+     "to": 166.69,
+     "price": 167.16,
+     "best_price": 167.29,
+     "atr": 0.3732,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T16:45:00+00:00",
+     "from": 166.69,
+     "to": 166.77,
+     "price": 167.24,
+     "best_price": 167.29,
+     "atr": 0.3275,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T16:50:00+00:00",
+     "from": 166.77,
+     "to": 166.96,
+     "price": 167.49,
+     "best_price": 167.51,
+     "atr": 0.2936,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T16:55:00+00:00",
+     "from": 166.96,
+     "to": 166.98,
+     "price": 167.66,
+     "best_price": 167.67,
+     "atr": 0.2918,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T17:00:00+00:00",
+     "from": 166.98,
+     "to": 167.12,
+     "price": 167.48,
+     "best_price": 167.67,
+     "atr": 0.2832,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T17:05:00+00:00",
+     "from": 167.12,
+     "to": 167.26,
+     "price": 167.89,
+     "best_price": 167.91,
+     "atr": 0.2961,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T17:15:00+00:00",
+     "from": 167.26,
+     "to": 167.41,
+     "price": 167.71,
+     "best_price": 167.94,
+     "atr": 0.3103,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T17:25:00+00:00",
+     "from": 167.41,
+     "to": 167.43,
+     "price": 168.015,
+     "best_price": 168.03,
+     "atr": 0.2984,
+     "rule": "trailing"
+    },
+    {
+     "at": "2026-12-18T17:30:00+00:00",
+     "from": 167.43,
+     "to": 167.59,
+     "price": 167.89,
+     "best_price": 168.09,
+     "atr": 0.3012,
+     "rule": "trailing"
+    }
+   ],
+   "exit": {
+    "reason": "trailing stop (gain locked)",
+    "price": 167.59,
+    "at": "2026-12-18T17:38:46.100941+00:00",
+    "initial_stop": 165.02,
+    "final_stop": 167.59,
+    "best_price": 168.09,
+    "best_unrealized_usd": 184.9,
+    "gain_locked": true,
+    "r_multiple": 1.67
+   }
+  }
+ }
+]

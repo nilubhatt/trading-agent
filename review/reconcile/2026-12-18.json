@@ -1,0 +1,239 @@
+{
+ "day": "2026-12-18",
+ "status": "clean",
+ "counts": {
+  "actions": 11,
+  "refused": 0,
+  "broker_orders": 2,
+  "broker_fills": 2,
+  "recorded_trades": 1,
+  "not_sent_by_system": 0,
+  "mismatches": 0,
+  "items": 35
+ },
+ "equity_change": 141.9,
+ "per_symbol": {
+  "XLK": {
+   "broker_shares": 172.0,
+   "recorded_shares": 172,
+   "broker_pnl": 141.9,
+   "recorded_pnl": 141.9,
+   "recorded_trades": 1,
+   "fills": 2,
+   "left_over_from_earlier": null,
+   "open_after_close": null
+  }
+ },
+ "items": [
+  {
+   "id": "R1",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:00:41.294324+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R2",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:05:40.654625+00:00 ERROR MoveStopAction XLE: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/a6ee141a-a5f3-4f11-9b5c-3fb6f99424fb -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R3",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:10:40.643151+00:00 ERROR MoveStopAction XLE: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/a6ee141a-a5f3-4f11-9b5c-3fb6f99424fb -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R4",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:40:40.755830+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R5",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:40:40.872513+00:00 ERROR MoveStopAction XLE: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/a6ee141a-a5f3-4f11-9b5c-3fb6f99424fb -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R6",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:40:40.938313+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R7",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:45:40.986396+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R8",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:45:41.078950+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R9",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:50:40.999647+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R10",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T16:50:41.068045+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R11",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:00:41.274872+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R12",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:05:40.811764+00:00 ERROR MoveStopAction XLE: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/a6ee141a-a5f3-4f11-9b5c-3fb6f99424fb -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R13",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:20:40.691460+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R14",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:25:40.755995+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R15",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:25:40.902867+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R16",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:30:41.216168+00:00 ERROR MoveStopAction GLD: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/bc474d59-6298-4f8e-86f5-1449798aff4f -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R17",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:30:41.399871+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R18",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:35:40.685223+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R19",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:40:40.873776+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R20",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T17:45:40.658201+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/57bb9bc5-a267-408b-aa3d-e23aa5a3e460 -> 422: b'{\"code\":42210000,\"message\":\"order already replaced\"}'"
+  },
+  {
+   "id": "R21",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T20:55:41.139177+00:00 ERROR ExitAction GLD: Alpaca DELETE https://paper-api.alpaca.markets/v2/positions/GLD -> 403: b'{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"105\",\"held_for_orders\":\"105\",\"message\":\"insufficient qty available for order (requested: 105, available: 0)\",\"symbol\":\"GLD"
+  },
+  {
+   "id": "R22",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T20:55:41.287407+00:00 ERROR ExitAction XLE: Alpaca DELETE https://paper-api.alpaca.markets/v2/positions/XLE -> 403: b'{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"354\",\"held_for_orders\":\"354\",\"message\":\"insufficient qty available for order (requested: 354, available: 0)\",\"symbol\":\"XLE"
+  },
+  {
+   "id": "R23",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T20:55:41.430421+00:00 ERROR ExitAction XLF: Alpaca DELETE https://paper-api.alpaca.markets/v2/positions/XLF -> 403: b'{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"523\",\"held_for_orders\":\"523\",\"message\":\"insufficient qty available for order (requested: 523, available: 0)\",\"symbol\":\"XLF"
+  },
+  {
+   "id": "R24",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-14T21:10:12.765067+00:00 WARNING positions open after close: ['GLD', 'XLE', 'XLF']"
+  },
+  {
+   "id": "R25",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T14:30:49.152020+00:00 ALERT: GLD -105 shares were left open from an earlier session; could NOT close: open orders still hold the shares"
+  },
+  {
+   "id": "R26",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T14:30:52.942822+00:00 ALERT: XLE -354 shares were left open from an earlier session; could NOT close: open orders still hold the shares"
+  },
+  {
+   "id": "R27",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T14:30:56.374399+00:00 ALERT: XLF -430 shares were left open from an earlier session; could NOT close: open orders still hold the shares"
+  },
+  {
+   "id": "R28",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T16:50:40.666981+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R29",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T17:15:40.769254+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R30",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T17:25:40.804064+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R31",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T17:30:40.930239+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R32",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T17:35:40.722923+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R33",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T17:45:40.745456+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R34",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-15T17:50:40.710535+00:00 ERROR MoveStopAction XLF: Alpaca PATCH https://paper-api.alpaca.markets/v2/orders/d9ec77ac-ff7d-4bb4-bc7e-2a2541d9e765 -> 422: b'{\"code\":42210000,\"message\":\"order is not open\"}'"
+  },
+  {
+   "id": "R35",
+   "kind": "system_error",
+   "severity": "note",
+   "text": "2026-12-16T14:30:45.206636+00:00 ALERT: GLD -105 shares were left open from an earlier session; closing them"
+  }
+ ]
+}
