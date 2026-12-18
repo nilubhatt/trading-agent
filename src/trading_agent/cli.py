@@ -430,6 +430,23 @@ def cmd_research(a) -> int:
         files.append(lt.tt.TRIALS_FILE, lt.trial_lines(res, stamp), "Late-day range breakout trials")
         print(md)
         return 0
+    if a.action == "gap":
+        # senior expert's candidate 3, the gap-day EMA continuation (strategies/gap_ema.py), design years only
+        from .research import gap_ema_test as gt
+        stamp = date.today().isoformat()
+        raw = files.read("config/params.json")
+        base = _json.loads(raw) if raw else None
+        if base is None:
+            from . import params as _pm
+            base = _pm.default_params()
+        res = gt.run(bars, base, files)
+        md = gt.report(res, stamp)
+        out = f"knowledge-base/research/patterns/gap-ema-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(out + ".md", md, "Gap-day EMA continuation test")
+        files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Gap-day EMA continuation test")
+        files.append(gt.tt.TRIALS_FILE, gt.trial_lines(res, stamp), "Gap-day EMA continuation trials")
+        print(md)
+        return 0
     if a.action == "ladder":
         # the full checks for stage-1 leads (--rules "B9as_60|QQQ,O2f_5|UNG")
         from .research import ladder as rl
@@ -616,7 +633,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise", "late"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise", "late", "gap"])
     rs_.add_argument("--design", help="vault: the ladder results json the leads passed on, to compare against")
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
