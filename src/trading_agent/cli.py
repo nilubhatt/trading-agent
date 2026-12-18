@@ -367,8 +367,13 @@ def cmd_research(a) -> int:
         if base is None:
             from . import params as _pm
             base = _pm.default_params()
-        res = tt.run(bars, base, files)
-        md = tt.report(res, stamp)
+        if (a.name or "").startswith("repeat"):
+            # trend-day repeat (0.1% fixed targets, both ways), Dec 18; side table on the other 5 ETFs
+            res = tt.run_repeat(bars, base, files)
+            md = tt.report_repeat(res, stamp)
+        else:
+            res = tt.run(bars, base, files)
+            md = tt.report(res, stamp)
         out = f"knowledge-base/research/patterns/trend-day-{a.name + '-' if a.name else ''}{stamp}"
         files.write(out + ".md", md, "Trend-day rule test")
         files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Trend-day rule test")

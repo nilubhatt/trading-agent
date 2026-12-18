@@ -34,12 +34,35 @@ LAST_SLOT = 77          # 15:55-16:00 bar
 WIDE = {"breakeven_trigger_usd": 100, "trail_start_usd": 200, "trail_method": "swing",
         "swing_lookback_bars": 12, "swing_buffer_atr": 0.2, "giveback_from_usd": 2000,
         "max_giveback_pct": 0.9, "lock_from_r": 0.0}
-VERSIONS: dict[str, tuple[str, dict | None]] = {
+VERSIONS: dict[str, tuple] = {
     "live": ("trend_day_pullback", None),
     "wide": ("trend_day_pullback", WIDE),
     "ctx_live": ("trend_day_pullback_ctx", None),
     "ctx_wide": ("trend_day_pullback_ctx", WIDE),
 }
+# Trend-day repeat (Dec 18, knowledge-base/strategies/trend_repeat/README.md): fixed target, stop never moves.
+FIXED = {"breakeven_trigger_usd": 1_000_000, "trail_start_usd": 1_000_000, "giveback_from_usd": 1_000_000,
+         "max_giveback_pct": 0.9, "lock_from_r": 0.0, "target_r": 0.0}
+HARD_CAP_TRADES = {"max_trades_per_day": 30}
+# Nil Dec 18: "cap the downside to 0.05%" with a ~0.1% target, in % of the account (he will scale real
+# money from $10k to $200k). Risk 0.05% of the account, fixed target 2R = 0.1% of the account.
+RISK_PCT, TARGET_R = 0.0005, 2.0
+SMALL_ACCOUNT = 10_000.0
+
+
+def _acct(equity: float) -> dict:
+    a = {**HARD_CAP_TRADES, "risk_per_trade_usd": round(RISK_PCT * equity, 2)}
+    if equity < 50_000:
+        a["max_notional_per_trade"] = equity   # no borrowing on the small account
+    return a
+
+
+PCT_EXITS = {**FIXED, "target_r": TARGET_R}
+REPEAT: dict[str, tuple] = {
+    "pct": ("trend_repeat", PCT_EXITS, None, _acct(100_000)),
+    "pct_tight": ("trend_repeat_tight", PCT_EXITS, None, _acct(100_000)),
+}
+OTHER_GROUPS = {"sectors": ["XLK", "XLF", "XLE"], "commodities": ["UNG", "GLD"]}
 
 
 def _ts(x) -> datetime:
@@ -68,11 +91,22 @@ def _by_year(bars) -> dict[str, list]:
     return out
 
 
-def run_version(bars, base: dict, strat: str, exits: dict | None) -> list[dict]:
-    p = lab_params(base, GROUP, strat, exits=exits)
+def run_version(bars, base: dict, strat: str, exits: dict | None, overrides: dict | None = None,
+                account: dict | None = None, group: str = GROUP, symbols: list[str] | None = None,
+                equity: float = 100_000.0, rejections: dict | None = None) -> list[dict]:
+    p = lab_params(base, group, strat, overrides=overrides, exits=exits)
+    if account:
+        p["account"] = {**p["account"], **account}
     trades = []
     for y, yb in sorted(_by_year(bars).items()):
-        res = run_backtest(yb, p, symbols=SYMBOLS)
+        res = run_backtest(yb, p, start_equity=equity, symbols=symbols or SYMBOLS)
+        if rejections is not None:
+            for r in res.rejections:
+                why = r["why"].split(" (")[0]
+                why = "stop tighter than min ATR" if why.startswith("stop ") and "tighter" in why else why
+                why = "setup quality too low" if why.startswith("setup quality") else why
+                why = "risk gate: " + r["why"].split(": ", 1)[1].split(" ")[0] if why.startswith("risk gate") else why
+                rejections[why] = rejections.get(why, 0) + 1
         for t in res.trades:
             ent, ext = _ts(t.entry_ts), _ts(t.exit_ts)
             hold = max(1, round((ext - ent).total_seconds() / 300))
@@ -80,11 +114,11 @@ def run_version(bars, base: dict, strat: str, exits: dict | None) -> list[dict]:
                            "side": 1 if str(getattr(t.side, "value", t.side)).lower() in ("long", "buy") else -1,
                            "qty": t.qty, "entry_price": t.entry_price, "exit_price": t.exit_price,
                            "gross": t.gross_pnl, "net": t.net_pnl, "risk": t.initial_risk_usd,
-                           "hold_bars": hold, "exit_reason": t.exit_reason})
+                           "hold_bars": hold, "exit_reason": t.exit_reason, "exit_ts": ext.isoformat()})
     return trades
 
 
-def random_entries(trades, sessions, runs: int = RANDOM_RUNS, seed: int = 11) -> dict:
+def random_entries(trades, sessions, runs: int = RANDOM_RUNS, seed: int = 11, last_slot: int = LAST_ENTRY_SLOT) -> dict:
     """Same number of trades, each on a random index ETF-day, random bar 10:05-14:30, random way,
     held the same number of bars (flat by the close), same notional, same costs."""
     cand = round(sum(t["net"] for t in trades), 2)
@@ -97,7 +131,7 @@ def random_entries(trades, sessions, runs: int = RANDOM_RUNS, seed: int = 11) ->
         tot = 0.0
         for t in trades:
             s = sessions[rng.choice(keys)]
-            k = rng.randint(FIRST_ENTRY_SLOT, LAST_ENTRY_SLOT)
+            k = rng.randint(FIRST_ENTRY_SLOT, last_slot)
             px_in = s[k].open
             j = k + t["hold_bars"]
             px_out = s[j].open if j <= LAST_SLOT else s[LAST_SLOT].close
@@ -164,13 +198,14 @@ def facts(trades, strong) -> dict:
     return out
 
 
-def judge(trades, days, sessions, n_trials: int, pbo_value: float) -> dict:
+def judge(trades, days, sessions, n_trials: int, pbo_value: float, last_slot: int = LAST_ENTRY_SLOT,
+          equity: float = 100_000.0) -> dict:
     years = sorted({d[:4] for d in days})
     by_year = {y: round(sum(t["net"] for t in trades if t["exit_day"][:4] == y), 2) for y in years}
     up = sum(1 for v in by_year.values() if v > 0)
     net = round(sum(t["net"] for t in trades), 2)
-    rnd = random_entries(trades, sessions)
-    rets = [x / 100_000 for x in _daily(trades, days)]
+    rnd = random_entries(trades, sessions, last_slot=last_slot)
+    rets = [x / equity for x in _daily(trades, days)]
     dsr = deflated_sharpe(rets, n_trials)
     wins = [t for t in trades if t["net"] > 0]
     checks = {"net": net > 0, "years": up / len(years) >= WF_MIN_WIN if years else False,
@@ -250,4 +285,201 @@ def report(r: dict, stamp: str) -> str:
     for k, g in r["random_walk"].items():
         b = g["random"]["beat"]
         L.append(f"| {k} | {g['trades']} | {_usd(g['net'])} | {'-' if b is None else f'{b:.0%}'} | {'yes' if g['ok'] else 'no'} |")
+    return "\n".join(L) + "\n"
+
+
+# -- trend-day repeat (Dec 18) --------------------------------------------------------------------
+REPEAT_LAST_SLOT = 72   # signal bar ending 15:30 -> entry at the 15:30 bar's open
+
+
+def repeat_facts(trades, strong, days, equity: float = 100_000.0) -> dict:
+    """What Nil asked about: win rate after costs vs the win rate a 2:1 trade needs, the cost share of each
+    target, trades on winning vs losing days, and how often a day hit the 1% day stop."""
+    n = len(trades)
+    if not n:
+        return {"trades": 0}
+    target = 0.001 * equity
+    wins = [t for t in trades if t["net"] > 0]
+    losses = [t for t in trades if t["net"] <= 0]
+    costs = [t["gross"] - t["net"] for t in trades]
+    by_day: dict[str, list] = {}
+    for t in trades:
+        by_day.setdefault(t["day"], []).append(t)
+    day_net = {d: sum(t["net"] for t in ts) for d, ts in by_day.items()}
+    good = [d for d, v in day_net.items() if v > 0]
+    bad = [d for d, v in day_net.items() if v <= 0]
+    strong_dates = {d for (_, d) in strong}
+    stop_days = [d for d, v in day_net.items() if v <= -0.0095 * equity]
+    reasons: dict[str, int] = {}
+    for t in trades:
+        reasons[t["exit_reason"]] = reasons.get(t["exit_reason"], 0) + 1
+    avg_win = statistics.fmean(t["net"] for t in wins) if wins else 0.0
+    avg_loss = statistics.fmean(t["net"] for t in losses) if losses else 0.0
+    need = abs(avg_loss) / (avg_win + abs(avg_loss)) if (avg_win or avg_loss) else None
+    return {
+        "trades": n, "days_traded": len(by_day), "days_total": len(days),
+        "trades_per_traded_day": round(n / len(by_day), 2),
+        "win_rate": round(len(wins) / n, 3),
+        "win_rate_needed": round(need, 3) if need is not None else None,
+        "target_hits": reasons.get("profit target", 0),
+        "avg_win": round(avg_win, 2), "avg_loss": round(avg_loss, 2),
+        "avg_cost": round(statistics.fmean(costs), 2),
+        "cost_share_of_target": round(statistics.fmean(costs) / target, 3),
+        "avg_risk": round(statistics.fmean(t["risk"] for t in trades if t["risk"]), 2) if any(t["risk"] for t in trades) else 0.0,
+        "avg_shares": round(statistics.fmean(t["qty"] for t in trades), 1),
+        "trades_on_winning_days": round(statistics.fmean(len(by_day[d]) for d in good), 2) if good else 0.0,
+        "trades_on_losing_days": round(statistics.fmean(len(by_day[d]) for d in bad), 2) if bad else 0.0,
+        "winning_days": len(good), "losing_days": len(bad),
+        "days_1pct_up": sum(1 for v in day_net.values() if v >= 0.01 * equity),
+        "days_hit_1pct_stop": len(stop_days),
+        "stop_days_not_strong": sum(1 for d in stop_days if d not in strong_dates),
+        "best_day": round(max(day_net.values()), 2), "worst_day": round(min(day_net.values()), 2),
+        "max_trades_one_day": max(len(ts) for ts in by_day.values()),
+        "exit_reasons": reasons,
+        "strong_days_traded": len({(t["sym"], t["day"]) for t in trades} & set(strong)),
+        "net_on_strong": round(sum(t["net"] for t in trades if (t["sym"], t["day"]) in strong), 2),
+        "net_on_other": round(sum(t["net"] for t in trades if (t["sym"], t["day"]) not in strong), 2),
+    }
+
+
+def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750) -> dict:
+    bars = [b for b in bars_all if b.symbol in SYMBOLS]
+    days = sorted({session_day(b.ts) for b in bars})
+    assert_design(days)
+    sessions = _sessions(bars)
+    strong = strong_days(sessions)
+    rej = {v: {} for v in REPEAT}
+    res = {v: run_version(bars, base, *spec, rejections=rej[v]) for v, spec in REPEAT.items()}
+    n_trials = _n_trials(files) + len(REPEAT)
+    p = pbo([_daily(res[v], days) for v in REPEAT])
+    verdict = {v: judge(res[v], days, sessions, n_trials, p, REPEAT_LAST_SLOT) for v in REPEAT}
+    for v in REPEAT:
+        verdict[v]["facts"] = repeat_facts(res[v], strong, days)
+        verdict[v]["rejections"] = rej[v]
+    rw_bars = vol_shock_walk(SYMBOLS, date(2001, 1, 2), rw_days)
+    rw_sessions = _sessions(rw_bars)
+    gate = {}
+    for v, spec in REPEAT.items():
+        t = run_version(rw_bars, base, *spec)
+        rr = random_entries(t, rw_sessions, last_slot=REPEAT_LAST_SLOT)
+        gate[v] = {"trades": len(t), "net": round(sum(x["net"] for x in t), 2), "random": rr,
+                   "ok": not (rr["beat"] is not None and rr["beat"] >= RANDOM_MIN_BEAT)}
+        verdict[v]["checks"]["random_walk_gate"] = gate[v]["ok"]
+        verdict[v]["passed"] = all(verdict[v]["checks"].values())
+    # the $10k account Nil will start real money with: same rule, 0.05% = $5 risk, $10 target, no borrowing
+    small = {}
+    for v, (strat, ex, ov, _) in REPEAT.items():
+        r10: dict = {}
+        t = run_version(bars, base, strat, ex, ov, _acct(SMALL_ACCOUNT), equity=SMALL_ACCOUNT, rejections=r10)
+        yrs = sorted({d[:4] for d in days})
+        by_year = {y: round(sum(x["net"] for x in t if x["exit_day"][:4] == y), 2) for y in yrs}
+        small[v] = {"net": round(sum(x["net"] for x in t), 2), "trades": len(t), "by_year": by_year,
+                    "years_up": f"{sum(1 for y in yrs if by_year[y] > 0)}/{len(yrs)}",
+                    "facts": repeat_facts(t, strong, days, SMALL_ACCOUNT), "rejections": r10,
+                    "random": random_entries(t, sessions, last_slot=REPEAT_LAST_SLOT)}
+    # side table (Nil: "it can be across any of the instruments"): same versions on the other 5 ETFs
+    side = {}
+    for g, syms in OTHER_GROUPS.items():
+        gb = [b for b in bars_all if b.symbol in syms]
+        if not gb:
+            continue
+        gdays = sorted({session_day(b.ts) for b in gb})
+        gs = strong_days(_sessions(gb))
+        for v, (strat, ex, ov, acct) in REPEAT.items():
+            t = run_version(gb, base, strat, ex, ov, acct, group=g, symbols=syms)
+            for sym in syms:
+                ts = [x for x in t if x["sym"] == sym]
+                yrs = sorted({d[:4] for d in gdays})
+                up = sum(1 for y in yrs if sum(x["net"] for x in ts if x["exit_day"][:4] == y) > 0)
+                f = repeat_facts(ts, {k: s for k, s in gs.items() if k[0] == sym}, gdays)
+                side.setdefault(sym, {})[v] = {"net": round(sum(x["net"] for x in ts), 2), "trades": len(ts),
+                                               "years_up": f"{up}/{len(yrs)}", "win_rate": f.get("win_rate", 0.0),
+                                               "win_rate_needed": f.get("win_rate_needed"),
+                                               "cost_share_of_target": f.get("cost_share_of_target", 0.0)}
+    return {"years": sorted({d[:4] for d in days}), "pbo": round(p, 3), "n_trials": n_trials,
+            "verdict": verdict, "random_walk": gate, "strong_days_total": len(strong), "other_etfs": side,
+            "small_account": small}
+
+
+def _pct(x) -> str:
+    return "-" if x is None else f"{x:.0%}"
+
+
+def _facts_row(k, f) -> str:
+    if not f.get("trades"):
+        return f"| {k} | 0 | | | | | | | | | | | | |"
+    return (f"| {k} | {f['days_traded']} of {f['days_total']} | {f['trades_per_traded_day']:.1f} | {f['max_trades_one_day']} | "
+            f"{_pct(f['win_rate'])} | {_pct(f['win_rate_needed'])} | {_usd(f['avg_win'])} | {_usd(f['avg_loss'])} | "
+            f"{_usd(f['avg_cost'])} | {f['cost_share_of_target']:.0%} | "
+            f"{f['trades_on_winning_days']:.1f} / {f['trades_on_losing_days']:.1f} | {f['days_1pct_up']} | "
+            f"{f['days_hit_1pct_stop']} ({f['stop_days_not_strong']}) | {_usd(f['best_day'])} / {_usd(f['worst_day'])} |")
+
+
+FACTS_HEAD = ["| Version | Days traded | Trades a traded day | Most in a day | Win rate | Win rate needed | Avg win | Avg loss | "
+              "Cost a trade | Cost share of target | Trades on winning / losing days | Days +1% | Days at the 1% stop (not strong) | Best / worst day |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+
+
+def _rej(d: dict, top: int = 6) -> str:
+    return ", ".join(f"{k} {n}" for k, n in sorted(d.items(), key=lambda z: -z[1])[:top]) or "none"
+
+
+def report_repeat(r: dict, stamp: str) -> str:
+    v = r["verdict"]
+    passed = [k for k in REPEAT if v[k]["passed"]]
+    L = [f"# Trend-day repeat (0.1% targets, 0.05% risk, both ways): history test ({stamp})", "",
+         f"SPY, QQQ, IWM, design years {r['years'][0]}-{r['years'][-1]} (2025-2026 locked, not read). Live engine "
+         "with settings v5 except: risk 0.05% of the account ($50), fixed target 2R (0.1%, $100), stop never moves, "
+         "up to 30 trades a day (the code's hard cap). One fresh $100,000 account a year; spread, fees, fill buffer "
+         "and stop slippage counted. Rule and pass rules written first: knowledge-base/strategies/trend_repeat/README.md.", "",
+         "## Verdict", "",
+         f"PASSED: {', '.join(passed)}." if passed else "FAILED: no version passed every check. The rule stays off; no re-tuning.", "",
+         f"PBO across the {len(REPEAT)} versions: {r['pbo']:.2f} (needs under {PBO_MAX}). Trials counted for deflated Sharpe: {r['n_trials']}.", "",
+         "| Version | Net | Trades | Win rate | Avg trade | Years up | Beat random | Deflated Sharpe | Random-walk gate | Pass |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
+    for k in REPEAT:
+        x = v[k]
+        b = x["random"]["beat"]
+        L.append(f"| {k} | {_usd(x['net'])} | {x['trades']} | {x['win_rate']:.0%} | {_usd(x['avg_trade'])} | {x['years_up']} | "
+                 f"{'-' if b is None else f'{b:.0%}'} | {x['deflated_sharpe']:.2f} | "
+                 f"{'ok' if x['checks']['random_walk_gate'] else 'FAIL'} | {'yes' if x['passed'] else 'no'} |")
+    L += ["", "## Net by year", "", "| Year | " + " | ".join(REPEAT) + " |", "|---|" + "---|" * len(REPEAT)]
+    for y in r["years"]:
+        L.append(f"| {y} | " + " | ".join(_usd(v[k]["by_year"].get(y, 0)) for k in REPEAT) + " |")
+    L += ["", "## What Nil asked about ($100,000 account)", "",
+          "Win rate needed = the break-even win rate for the actual average win and loss after costs "
+          "(33% if a win were exactly twice a loss).", ""] + FACTS_HEAD
+    L += [_facts_row(k, v[k]["facts"]) for k in REPEAT]
+    L += ["", "Signals the engine turned down: " + "; ".join(f"{k}: {_rej(v[k]['rejections'])}" for k in REPEAT) + "."]
+    sm = r.get("small_account", {})
+    if sm:
+        L += ["", "## The $10,000 account (0.05% = $5 risk, $10 target, notional capped at $10,000)", "",
+              "| Version | Net | Trades | Years up | Beat random |", "|---|---|---|---|---|"]
+        for k, x in sm.items():
+            b = x["random"]["beat"]
+            L.append(f"| {k} | {_usd(x['net'])} | {x['trades']} | {x['years_up']} | {'-' if b is None else f'{b:.0%}'} |")
+        L += [""] + FACTS_HEAD + [_facts_row(k, x["facts"]) for k, x in sm.items()]
+        L += ["", "Average shares a trade: " + ", ".join(f"{k} {x['facts'].get('avg_shares', 0)}" for k, x in sm.items()) + ".",
+              "Signals the engine turned down: " + "; ".join(f"{k}: {_rej(x['rejections'])}" for k, x in sm.items()) + "."]
+    L += ["", "## Strong trend days (open to close 1%+, close in the outer fifth)", "",
+          f"Index ETF-days that were strong trend days: {r['strong_days_total']}.", "",
+          "| Version | Strong ETF-days traded | Net on them | Net on other days | Exits |", "|---|---|---|---|---|"]
+    for k in REPEAT:
+        f = v[k]["facts"]
+        if f.get("trades"):
+            ex = ", ".join(f"{a} {b}" for a, b in sorted(f["exit_reasons"].items(), key=lambda z: -z[1]))
+            L.append(f"| {k} | {f['strong_days_traded']} | {_usd(f['net_on_strong'])} | {_usd(f['net_on_other'])} | {ex} |")
+    L += ["", "## The other five ETFs (side table, no luck checks)", "",
+          "| ETF | Version | Net | Trades | Years up | Win rate | Win rate needed | Cost share of target |",
+          "|---|---|---|---|---|---|---|---|"]
+    for sym, vs in r.get("other_etfs", {}).items():
+        for k, x in vs.items():
+            L.append(f"| {sym} | {k} | {_usd(x['net'])} | {x['trades']} | {x['years_up']} | {_pct(x['win_rate'])} | "
+                     f"{_pct(x['win_rate_needed'])} | {x['cost_share_of_target']:.0%} |")
+    L += ["", "## Random-walk gate", "", "| Version | Trades | Net | Beat random | OK |", "|---|---|---|---|---|"]
+    for k, g in r["random_walk"].items():
+        b = g["random"]["beat"]
+        L.append(f"| {k} | {g['trades']} | {_usd(g['net'])} | {'-' if b is None else f'{b:.0%}'} | {'yes' if g['ok'] else 'no'} |")
+    L += ["", "The risk per trade, the $150 hard cap, the 12-trade daily setting, the 1% day stop and the 10% halt "
+          "are Nil's rules; this test changes them only in memory and nothing goes live without his signature."]
     return "\n".join(L) + "\n"

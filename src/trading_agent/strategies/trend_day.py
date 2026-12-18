@@ -91,6 +91,9 @@ class TrendDayPullback(Strategy):
     source = "Al Brooks lessons 43A-43B (tight bull channels); Nil's ask Dec 17 2026; not yet tested"
     param_space = {}
     use_context = False
+    need_tight = True
+    max_entries = MAX_ENTRIES
+    last_signal_end = LAST_SIGNAL_END
 
     def __init__(self, params: dict, symbol: str):
         super().__init__(params, symbol)
@@ -142,10 +145,10 @@ class TrendDayPullback(Strategy):
             self.sides[1].started = True
         if b.close < self.or_lo:
             self.sides[-1].started = True
-        if not ctx.entries_allowed or r <= 0 or self.entries >= MAX_ENTRIES:
+        if not ctx.entries_allowed or r <= 0 or self.entries >= self.max_entries or not self._may_enter(ctx):
             return None
         end = ctx.minutes_since_open + 5
-        if end < FIRST_SIGNAL_END or end > LAST_SIGNAL_END:
+        if end < FIRST_SIGNAL_END or end > self.last_signal_end:
             return None
         hist = self.days if len(self.days) >= len(ctx.prior_days or ()) else list(ctx.prior_days)
         d_atr = daily_atr(hist)
@@ -165,7 +168,7 @@ class TrendDayPullback(Strategy):
                 moved = day_open - b.close >= MOVE_D * d_atr
                 ema_ok = self.below >= EMA_SHARE * n
                 trigger = b.close < b.open and b.close < prev_bar.low
-            if not (beyond and moved and ema_ok and side.started and side.tight and trigger):
+            if not (beyond and moved and ema_ok and side.started and (side.tight or not self.need_tight) and trigger):
                 continue
             pb_extreme = self._pullback_extreme(sign)  # None: no pullback bar before this one
             if pb_extreme is None:
@@ -186,6 +189,9 @@ class TrendDayPullback(Strategy):
                 sig = Signal(ctx.symbol, Side.SHORT, round(stop, 2), why, self.name)
             return sig
         return None
+
+    def _may_enter(self, ctx: BarContext) -> bool:
+        return True
 
     def _pullback_extreme(self, sign: int) -> float | None:
         """The low (bull) / high (bear) of the pullback that this bar ends: the bars after the last

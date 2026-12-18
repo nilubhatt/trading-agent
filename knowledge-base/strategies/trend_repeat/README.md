@@ -2,6 +2,11 @@
 
 Written and committed BEFORE any test. Nothing below changes after a result; a fail is final.
 
+**Amended Dec 18 before any test on real data** (the first version, commit 6e4493c, had $100 risk and four
+versions; only a synthetic smoke test of the code had run). Nil then said: "cap the downside to 0.05% … the
+reason am talking about % is because when we start with real money we will gradually raise the amount traded..
+starting with 10k and going up to 200K". So the rule is now in % of the account: risk 0.05%, target 0.1%.
+
 ## Why
 
 Nil, Dec 18 2026 (after the trend-day pullback rule failed, strategies/trend_day_pullback/README.md):
@@ -26,11 +31,11 @@ Entry (every time, including re-entries): while Always In Long, after at least o
 that does not make a new high of the day), the first bull bar that closes above the prior bar's high.
 Market order at the next bar's open. Signal bars ending 10:05 to 15:30 ET.
 
-Stop: 1 cent below the pullback's low, and at least 0.6 x R below the signal close. Size: the engine's
-$100 risk per trade (settings v5). The stop does not move: no breakeven, no trailing stop, no giveback,
+Stop: 1 cent below the pullback's low, and at least 0.6 x R below the signal close. Size: risk 0.05% of the
+account ($50 on $100,000; whole shares, rounded down; costs and the fill buffer included as the engine does). The stop does not move: no breakeven, no trailing stop, no giveback,
 no profit lock (Nil: the fixed target replaces the trailing stop).
 
-Target (two versions, below): fixed take-profit. The engine checks it at each bar's close and exits at
+Target: fixed take-profit at 2R = 0.1% of the account ($100 on $100,000). The engine checks it at each bar's close and exits at
 the next open (the live engine has no resting limit order; this is how it would trade live).
 
 Re-entry: straight after a target exit, the next qualifying signal is taken (same ETF, same day), with no
@@ -45,14 +50,14 @@ risk, news blackout), $50,000 notional cap, fill buffer, spread, fees and stop s
 the signed settings allow 12; Nil said no upper limit, so the test uses the code's hard cap of 30
 (in memory only; going live above 12 needs his signature).
 
-## Versions (4)
+## Versions (2)
 
-| Version | Target | Needs a tight channel |
-|---|---|---|
-| acct | $100 profit (0.1% of the $100k account, = 1 x the $100 risk) | no |
-| acct_tight | $100 profit | yes (pullbacks <= 3 bars, <= 2R deep, <= half the leg, as in the pullback rule) |
-| price | price moves 0.1% from the fill in our favour | no |
-| price_tight | price moves 0.1% | yes |
+| Version | Needs a tight channel |
+|---|---|
+| pct | no |
+| pct_tight | yes (pullbacks <= 3 bars, <= 2R deep, <= half the leg, as in the pullback rule) |
+
+The 0.1%-of-price target versions of the first draft are dropped: Nil means 0.1% of the account.
 
 ## Pass rules (each version on its own; all must hold)
 
@@ -61,7 +66,7 @@ the signed settings allow 12; Nil said no upper limit, so the test uses the code
 3. Beat random entries in at least 95% of 200 draws: the same number of trades, each on a random index
    ETF design day, at a random bar from 10:05 to 15:30, a random way, held for the same number of bars
    (flat by 15:55), same notional, same costs.
-4. PBO across the 4 versions (daily P&L) under 0.2.
+4. PBO across the 2 versions (daily P&L) under 0.2.
 5. Deflated Sharpe at least 0.95, counting every trial in research/patterns/trials.jsonl.
 6. Random-walk gate: on a random walk with jumping daily volatility it must NOT beat random 95%.
 
@@ -70,8 +75,16 @@ signature. A fail is final: no re-tuning; a new idea needs a new page.
 
 ## Also reported (facts)
 
-- Trades per day when it trades, win rate, average win and loss, cost per trade in $ and as a share of
-  the $100 target, and how that compares with the earlier 0.1% scalps.
+- Trades per day when it trades, win rate after costs and the win rate a 2:1 trade needs with the actual
+  average win and loss, cost per trade in $ and as a share of the target, trades on winning vs losing days,
+  days that reached +1% and days that hit the 1% day stop (and whether those were strong trend days), and
+  how that compares with the earlier 0.1% scalps.
+- The $10,000 account (where Nil will start real money): the same rule with 0.05% = $5 risk and a $10
+  target, notional capped at $10,000 (no borrowing). Net, years up, beat random, the same facts, average
+  shares per trade and the signals the engine turned down (size rounds to zero, costs over 10% of risk).
+  Reported as facts; the pass rules above are judged on the $100,000 account.
+- The other five ETFs (XLK, XLF, XLE, UNG, GLD) as a side table, no luck checks (Nil: "it can be across
+  any of the instruments").
 - Strong trend days (open to close 1%+, close in the outer fifth): how many traded, net on them, net on
   other days.
 - Dec 17 2026 worked example (SPY, QQQ, IWM), from the 1-minute bars in data/bars/1min/ made into

@@ -71,3 +71,14 @@ def test_no_trade_on_flat_days():
     bars = [b for d in days for b in _flat(d)]
     res = run_backtest(bars, _params(), symbols=["SPY"])
     assert not [t for t in res.trades if t.strategy == "trend_day_pullback"]
+
+
+def test_trend_repeat_is_registered_and_sized_in_percent():
+    import trading_agent.strategies  # noqa: F401  (registers every strategy)
+    from trading_agent.strategies.registry import exists
+    from trading_agent.research import trend_test as tt
+    assert exists("trend_repeat") and exists("trend_repeat_tight")
+    assert tt._acct(100_000)["risk_per_trade_usd"] == 50.0
+    small = tt._acct(10_000)
+    assert small["risk_per_trade_usd"] == 5.0 and small["max_notional_per_trade"] == 10_000
+    assert all(spec[1]["target_r"] == 2.0 for spec in tt.REPEAT.values())
