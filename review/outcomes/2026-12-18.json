@@ -1,0 +1,12 @@
+{
+ "day": "2026-12-18",
+ "results": [],
+ "accepted": [],
+ "errors": [
+  "review/inbox/2026-12-18/analysis.json missing",
+  "review/inbox/2026-12-18/proposals.json missing",
+  "review/inbox/2026-12-18/critiques.json missing"
+ ],
+ "pulled_back": [],
+ "status": "no usable proposals; settings unchanged"
+}
