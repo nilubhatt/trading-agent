@@ -9,7 +9,7 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
   (scripts, slides, charts), sampled through each video. Spoken commentary that is not on screen
   is not captured. Each lesson file says how much of it was seen.
 - Lessons unlock one at a time: each needs the previous one marked complete. Lessons 31–37 are also on a
-  release schedule: Circle says lesson 31 opens on Dec 19, 2026, so 31–37 could not be read yet.
+  release schedule, about one a week: 31 opened Dec 19, 2026 (read Dec 21); 32 opens Dec 26.
 
 ## Lesson index (course order)
 | # | Lesson | Length | Status |
@@ -44,18 +44,18 @@ signed-in browser. Notes are our own summaries, organised by setup and rule. Pri
 | 28 | Widow Maker Natural Gas Trading Techniques V1 | 1:48:15 | Read on screen ([notes](lessons/28-widow-maker-natural-gas-techniques-v1.md)); webinar/Q&A, mostly speech (not captured) |
 | 29 | Addendum - Technical Analysis Essentials | 15:23 | Read on screen ([notes](lessons/29-addendum-technical-analysis-essentials.md)); follow-on to 26, S&P daily/4H MSB + demand zones |
 | 30 | Advanced Technical analysis V1 | 26:03 | Read on screen ([notes](lessons/30-advanced-technical-analysis-v1.md)); GBPUSD top-down weekly→1H, best worked example |
-| 31 | My 4 Best Moving Averages and How I Trade Them | 8:57 | Not yet released to this account: Circle shows "available on Dec 19, 2026, 07:56 AM CST" |
-| 32 | My 7 Best Chart Setups for High-Probability Trades | 21:46 | Not yet released (drip schedule; unlocks after 31) |
-| 33 | Swing Trading Blueprint V4 V1 (second copy) | 45:29 | Not yet released (drip schedule; unlocks after 31) |
-| 34 | Swing Trading V21 | 49:56 | Not yet released (drip schedule; unlocks after 31) |
-| 35 | Swing Trading V22 | 24:03 | Not yet released (drip schedule; unlocks after 31) |
-| 36 | Swing Trading V23 | 31:34 | Not yet released (drip schedule; unlocks after 31) |
-| 37 | Swing Trading V24 | 26:23 | Not yet released (drip schedule; unlocks after 31) |
+| 31 | My 4 Best Moving Averages and How I Trade Them | 8:57 | Read on screen ([notes](lessons/31-my-4-best-moving-averages.md)); confirms 20/50/100/200 SMA |
+| 32 | My 7 Best Chart Setups for High-Probability Trades | 21:46 | Not yet released: Circle shows "available on Dec 26, 2026" (7:56 AM Central) |
+| 33 | Swing Trading Blueprint V4 V1 (second copy) | 45:29 | Not yet released (one at a time after 32; date shown only once 32 is done) |
+| 34 | Swing Trading V21 | 49:56 | Not yet released (one at a time after 32; date shown only once 32 is done) |
+| 35 | Swing Trading V22 | 24:03 | Not yet released (one at a time after 32; date shown only once 32 is done) |
+| 36 | Swing Trading V23 | 31:34 | Not yet released (one at a time after 32; date shown only once 32 is done) |
+| 37 | Swing Trading V24 | 26:23 | Not yet released (one at a time after 32; date shown only once 32 is done) |
 
 Lessons 29 and 30 turned out to be the same videos as 4 and 2 (read both ways; the 29/30 notes are fuller). 26 and 33 share a title and length, so 33 is probably a repeat too.
 
 ## Summary and fit with the intraday ETF plan
-Based on lessons 1–30 (31–37 not yet released). On-screen material only; see "What was not captured".
+Based on lessons 1–31 (32–37 not yet released). On-screen material only; see "What was not captured".
 
 ### His core system in a few lines
 1. **Top down.** Weekly and daily set the trend and the big levels; 4H finds the zone; 1H times the entry
@@ -108,7 +108,7 @@ Based on lessons 1–30 (31–37 not yet released). On-screen material only; see
 ### What was not captured
 - **Speech in every video** (no captions or transcript on the Circle course). Lessons that were mostly
   talk or live Q&A are thin: 1, 14, 16, 22, 28.
-- **Lessons 31–37** aren't released to this account yet (lesson 31 opens Dec 19, 2026). Lesson 31 should
-  confirm the four MAs (currently read from his documents as 20/50/100/200 SMA).
+- **Lessons 32–37** aren't released to this account yet (32 opens Dec 26, 2026; the rest follow one at a
+  time). Lesson 31 confirmed the four MAs on screen: 20 (green), 50 (red), 100 (black), 200 (blue) SMA.
 - Seen on screen in lesson 24: his separate community site has a "Video Transcripts" post. That site is
   outside this course and wasn't opened; it could fill the speech gap if you want it read.
