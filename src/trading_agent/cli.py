@@ -693,7 +693,7 @@ def main(argv=None) -> int:
     lb.set_defaults(fn=cmd_lab)
 
     rs_ = sub.add_parser("research", help="our own pattern research on the design years (never trades)")
-    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise", "late", "gap", "h2", "combined"])
+    rs_.add_argument("action", choices=["events", "scan", "cases", "open", "scalp", "minute", "ladder", "vault", "chop", "trend", "early", "noise", "late", "gap", "h2", "combined", "cand"])
     rs_.add_argument("--design", help="vault: the ladder results json the leads passed on, to compare against")
     rs_.add_argument("--rules", default="", help="scan only ids starting with these prefixes, e.g. B")
     rs_.add_argument("--name", default="", help="results file name part, e.g. brooks")
