@@ -6,6 +6,7 @@ YouTube videos Nil shared on Dec 14 2026, read through YouTube's transcript pane
 not play in our browser, so the charts were not seen; each page says so.
 
 - [rules.md](rules.md): every setup, exit, filter and measurement from all the notes, merged into exact, testable rules, with conflicts and a suggested test order (not tested yet).
+- [sources-reconciliation.md](sources-reconciliation.md): where the 104 high-priority lessons disagree with themselves, with rules.md, with other KB sources and with our measurements, and what we follow, test, measure or leave to Nil (Dec 21 2026; untested unless a result is cited).
 - `videos/`: one page per video.
 - [site/](site/README.md): Brooks's public site text, read Dec 16 2026: How To Trade Manual (12 of 25 chapters), all 113 Ask Al Q&As, 26 articles, a glossary, and 30 recent daily reports. About 100 more candidate rules, untested.
 - [members-area-index.md](members-area-index.md): all 209 lessons in Nil's paid course (about 110 hours) with lengths and our priority, read Dec 16 2026. The lessons are videos only, so their content isn't in the KB yet.

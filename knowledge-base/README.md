@@ -17,6 +17,7 @@ pick it up at any time. The nightly review reads it before every decision.
 | `research/` | Market research, articles, community notes | Claude, from sources Nil points to |
 | `charts/` | Chart-reading notes from material Nil provides | Claude |
 | `courses/` | Course notes (ArcisFX Swing Trading Blueprint, Brooks Trading Course) | Claude, as each course is read |
+| `courses/brooks-trading-course/sources-reconciliation.md` | Where the Brooks course disagrees with itself, our rules, other sources and our data, and what we follow or test | Claude, after the Brooks lessons were read |
 | `books/` | Book notes: key ideas, setups, rules, which strategies use them | Claude, as each book is read |
 
 Rules for writing here
