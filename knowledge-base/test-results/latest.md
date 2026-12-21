@@ -1,4 +1,4 @@
-# Past-data test, 2026-12-19
+# Past-data test, 2026-12-21
 
 Period: 2016-01-04 to 2026-12-18 (2757 sessions).
 
@@ -21,9 +21,9 @@ Period: 2016-01-04 to 2026-12-18 (2757 sessions).
 | IWM | equity_index | $703 | $88,176 | 21 | 76% | 6 |
 | QQQ | equity_index | $-577 | $285,180 | 38 | 40% | 10 |
 | SPY | equity_index | $-400 | $163,629 | 30 | 40% | 25 |
-| XLE | sectors | $-2,237 | $101,781 | 96 | 25% | 5 |
-| XLF | sectors | $-5,554 | $97,528 | 418 | 26% | 8 |
-| XLK | sectors | $-1,651 | $397,131 | 142 | 27% | 7 |
+| XLE | sectors | $-2,237 | $100,783 | 96 | 25% | 5 |
+| XLF | sectors | $-5,554 | $96,964 | 418 | 26% | 8 |
+| XLK | sectors | $-1,651 | $396,440 | 142 | 27% | 7 |
 
 ## By group
 
@@ -31,7 +31,7 @@ Period: 2016-01-04 to 2026-12-18 (2757 sessions).
 |---|---|---|---|
 | commodities | $-101 | $65,571 | 11 |
 | equity_index | $-274 | $536,984 | 89 |
-| sectors | $-9,442 | $596,440 | 656 |
+| sectors | $-9,442 | $594,187 | 656 |
 
 ## By year
 
@@ -67,13 +67,13 @@ Years with a profit: 1 of 11. Years that beat SPY buy-and-hold: 2 of 11.
 | 2023 | $-293 | $25,551 | $430 | $-683 | $-40 | 161 | 35% | 151 of 250 | 0 | no | $947 |
 | 2024 | $477 | $25,703 | $-609 | $1,086 | $0 | 198 | 37% | 120 of 252 | 0 | no | $805 |
 | 2025 | $-1,557 | $17,043 | $-567 | $-822 | $-169 | 302 | 36% | 82 of 250 | 0 | no | $1,879 |
-| 2026 | $-3,646 | $7,251 | $-365 | $-3,207 | $-74 | 530 | 31% | 13 of 243 | 0 | no | $5,229 |
+| 2026 | $-3,930 | $7,251 | $-365 | $-3,491 | $-74 | 528 | 31% | 13 of 243 | 0 | no | $5,555 |
 
 ## Profit lock (Dec 16 lesson): on vs off
 
 With the lock on, once the best open profit reaches 1x the risk budget the stop keeps half of it. Same years, same settings otherwise, each year a fresh account.
 
-Total net with the lock: $-19,876; without: $-20,410. The lock did better in 6 of 11 years.
+Total net with the lock: $-20,160; without: $-20,656. The lock did better in 6 of 11 years.
 
 | Year | Net, lock on | Net, lock off | Largest drop, on | Largest drop, off | Win rate, on | Win rate, off |
 |---|---|---|---|---|---|---|
@@ -87,7 +87,7 @@ Total net with the lock: $-19,876; without: $-20,410. The lock did better in 6 o
 | 2023 | $-293 | $-314 | $947 | $961 | 35% | 35% |
 | 2024 | $477 | $441 | $805 | $813 | 37% | 37% |
 | 2025 | $-1,557 | $-2,138 | $1,879 | $2,380 | 36% | 36% |
-| 2026 | $-3,646 | $-3,765 | $5,229 | $5,577 | 31% | 31% |
+| 2026 | $-3,930 | $-4,010 | $5,555 | $5,952 | 31% | 31% |
 
 ## Invariants (checked on every trade)
 
@@ -102,7 +102,7 @@ Total net with the lock: $-19,876; without: $-20,410. The lock did better in 6 o
 | Group | Strategy net | Random median | Share of random runs beaten | Runs |
 |---|---|---|---|---|
 | equity_index | $-901 | $-470 | 26% | 100 |
-| sectors | $-4,238 | $-1,410 | 0% | 100 |
-| commodities | $-242 | $-45 | 32% | 100 |
+| sectors | $-4,483 | $-1,319 | 0% | 100 |
+| commodities | $-242 | $-119 | 34% | 100 |
 
 A change only goes live if it beats random entries in at least 95% of runs, wins in at least 70% of years, and passes the overfitting checks (see knowledge-base/rules/decision-loop.md).
