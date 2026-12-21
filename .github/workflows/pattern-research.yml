@@ -13,7 +13,7 @@ on:
       action:
         description: "events, scan, both, cases (big news events: footprints before the news), open (Al Brooks opening claims, then his opening rules), scalp (0.1% scalps on SPY, QQQ, IWM), or ladder (full checks for the leads listed in rules), minute (1-minute re-check of the leads listed in rules)"
         type: choice
-        options: [both, events, scan, cases, open, scalp, ladder, minute, chop, trend, early, noise, late, gap, h2, combined]
+        options: [both, events, scan, cases, open, scalp, ladder, minute, chop, trend, early, noise, late, gap, h2, combined, cand]
         default: both
       rules:
         description: "Scan only rule ids starting with these prefixes (e.g. B for the Brooks rules); empty = all"
