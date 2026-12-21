@@ -485,6 +485,28 @@ def cmd_research(a) -> int:
         files.append(ht.tt.TRIALS_FILE, ht.trial_lines(res, stamp), "H2/L2 trend pullback trials")
         print(md)
         return 0
+    if a.action == "cand":
+        # one pre-registered candidate from the senior expert's list: --rules <module>, which names
+        # research/<module>_test.py (run, report, trial_lines, FILE_PREFIX, tt); design years only
+        import importlib
+        mod = a.rules.strip()
+        if not mod.replace("_", "").isalnum():
+            raise SystemExit(f"bad candidate module name {mod!r}")
+        ct = importlib.import_module(f".research.{mod}_test", __package__)
+        stamp = date.today().isoformat()
+        raw = files.read("config/params.json")
+        base = _json.loads(raw) if raw else None
+        if base is None:
+            from . import params as _pm
+            base = _pm.default_params()
+        res = ct.run(bars, base, files)
+        md = ct.report(res, stamp)
+        out = f"knowledge-base/research/patterns/{ct.FILE_PREFIX}-{a.name + '-' if a.name else ''}{stamp}"
+        files.write(out + ".md", md, f"{ct.FILE_PREFIX} test")
+        files.write(out + ".json", _json.dumps(res, indent=1, default=str), f"{ct.FILE_PREFIX} test")
+        files.append(ct.tt.TRIALS_FILE, ct.trial_lines(res, stamp), f"{ct.FILE_PREFIX} trials")
+        print(md)
+        return 0
     if a.action == "ladder":
         # the full checks for stage-1 leads (--rules "B9as_60|QQQ,O2f_5|UNG")
         from .research import ladder as rl

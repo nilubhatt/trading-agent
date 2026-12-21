@@ -130,7 +130,7 @@ jobs:
           done
           ls -la history/1min/*/ 2>/dev/null | head -40 || echo "no 1-minute bars yet"
       - name: Scan
-        if: inputs.action != 'cases' && inputs.action != 'open' && inputs.action != 'scalp' && inputs.action != 'ladder' && inputs.action != 'minute' && inputs.action != 'chop' && inputs.action != 'trend' && inputs.action != 'early' && inputs.action != 'noise' && inputs.action != 'late' && inputs.action != 'gap' && inputs.action != 'h2' && inputs.action != 'combined'
+        if: inputs.action != 'cases' && inputs.action != 'open' && inputs.action != 'scalp' && inputs.action != 'ladder' && inputs.action != 'minute' && inputs.action != 'chop' && inputs.action != 'trend' && inputs.action != 'early' && inputs.action != 'noise' && inputs.action != 'late' && inputs.action != 'gap' && inputs.action != 'h2' && inputs.action != 'cand' && inputs.action != 'combined'
         env:
           RULES: ${{ inputs.rules }}
           RNAME: ${{ inputs.name }}
@@ -186,6 +186,12 @@ jobs:
         env:
           RNAME: ${{ inputs.name }}
         run: PYTHONPATH=src python -u -m trading_agent research h2 --root . --name "$RNAME"
+      - name: One pre-registered candidate from the senior expert's list (rules = its research module)
+        if: inputs.action == 'cand'
+        env:
+          RULES: ${{ inputs.rules }}
+          RNAME: ${{ inputs.name }}
+        run: PYTHONPATH=src python -u -m trading_agent research cand --root . --rules "$RULES" --name "$RNAME"
       - name: Combined desk (several strategies at once, kind-of-day selector; rules written first)
         if: inputs.action == 'combined'
         env:

@@ -21,3 +21,4 @@ from . import noise_band  # noqa: F401,E402  (senior expert candidate 2, Dec 18 
 from . import late_range  # noqa: F401,E402  (senior expert candidate 5, Dec 18 2026; off, history test first)
 from . import gap_ema  # noqa: F401,E402  (senior expert candidate 3, Dec 18 2026; off, history test first)
 from . import h2_trend  # noqa: F401,E402  (senior expert candidate 4, Dec 18 2026; off, history test first)
+from . import ema60_double, tr_open_edge, late_trend_trap, half_pullback, final_flag_fail, open_bounce_late, open_fade_late  # noqa: F401,E402  (senior expert's Dec 21 list, ranks 1-7; off, history test first)
