@@ -56,3 +56,14 @@ open, same-bar agreements and clashes).
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper trading only on Nil's
 signature. Nothing live changes in this test.
+
+## Result (Dec 22 2026, run 50979455657): FAILED (deflated Sharpe, PBO), final for this rule
+
+On 2019-2024 at 0.05% risk: $1,972 a year ($11,832, 213 trades a year), up in 5 of 6 years, 49% of trading days
+green, 44% wins, worst drop -$2,323, beat random entries in 100% of 200 draws, and more than either part alone
+(noise-band alone $1,668 a year, Brooks hourly alone $1,064). 2016-2018 (not judged): +$3,393, 3 of 3 years up.
+It failed deflated Sharpe (0.57, needs 0.95 with 3,540 trials counted) and PBO (0.93 across the pair and each part
+alone). Overlap: 508 days with entries from both; 279 noise-band and 168 Brooks entries skipped while a position
+was open; 105 same-bar agreements, no same-bar clashes. Random-walk gate ok (beat random 80%). Meets the combined
+desk's joining test. These years were already looked at for both parts, so even a pass would only have meant
+"worth a forward proof". Full report: knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md.
