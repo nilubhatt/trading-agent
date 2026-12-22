@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-21",
+ "equity": 99976.81,
+ "day_pnl": -0.48,
+ "closed": [],
+ "open": {
+  "UNG": {
+   "side": "short",
+   "qty": 95,
+   "entry": 10.175,
+   "day": "2026-12-21",
+   "stop": 10.6001,
+   "risk_incl_gap": 99.76
+  }
+ },
+ "entries_allowed": true,
+ "stopped": false,
+ "high_conviction": {
+  "UNG": "down"
+ }
+}
