@@ -1,0 +1,96 @@
+[
+ {
+  "symbol": "XLK",
+  "side": "short",
+  "qty": 133,
+  "entry_ts": "2026-12-22T15:05:40.972515+00:00",
+  "entry_price": 163.73,
+  "exit_ts": "2026-12-22T15:18:18.026064+00:00",
+  "exit_price": 164.5202,
+  "strategy": "orb_placeholder",
+  "entry_reason": "close 163.87 below opening range low 163.92",
+  "exit_reason": "stop loss",
+  "gross_pnl": -105.1,
+  "fees": 0.63,
+  "spread_cost": 3.99,
+  "net_pnl": -105.73,
+  "initial_risk_usd": 108.1,
+  "tags": {
+   "locked_in": false
+  },
+  "decision": {
+   "entry": {
+    "bar": {
+     "start": "2026-12-22T15:00:00+00:00",
+     "minutes": 5,
+     "open": 164.27,
+     "high": 164.34,
+     "low": 163.83,
+     "close": 163.87,
+     "volume": 131942
+    },
+    "atr": 0.4093,
+    "vwap": 164.2387,
+    "minutes_since_open": 30,
+    "movement": "moving at 92% of normal pace",
+    "movement_needed": 0.75,
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -2.2,
+     "volatility": "high",
+     "premarket_volume": 82154
+    },
+    "high_conviction": null,
+    "trend": "up",
+    "trend_filter": null,
+    "regime": "trend",
+    "day_pnl_pct": 0.0,
+    "drawdown_pct": -0.0004,
+    "trades_today": 0,
+    "open_positions": 0,
+    "signal": "close 163.87 below opening range low 163.92",
+    "strategy": "orb_placeholder",
+    "side": "short",
+    "quality": null,
+    "signal_at": "2026-12-22T15:00:00+00:00",
+    "sizing": {
+     "price": 163.87,
+     "est_entry": 163.855,
+     "half_spread": 0.015,
+     "stop": 164.48,
+     "stop_distance": 0.625,
+     "stop_atr": 1.53,
+     "qty": 133,
+     "risk_usd": 91.47,
+     "risk_budget_usd": 100.0,
+     "fill_buffer": {
+      "per_share": 0.0614,
+      "risk_if_fill_that_much_worse_usd": 99.64
+     },
+     "notional": 21792.72,
+     "max_notional": 50000,
+     "open_risk_before_usd": 0.0,
+     "spread_round_trip_usd": 3.99
+    },
+    "fill": {
+     "price": 163.73,
+     "qty": 133,
+     "at": "2026-12-22T15:05:40.972515+00:00",
+     "vs_estimate": 0.125
+    }
+   },
+   "stop_moves": [],
+   "exit": {
+    "reason": "stop loss",
+    "price": 164.5202,
+    "at": "2026-12-22T15:18:18.026064+00:00",
+    "initial_stop": 164.48,
+    "final_stop": 164.48,
+    "best_price": 163.5199,
+    "best_unrealized_usd": 27.94,
+    "gain_locked": false,
+    "r_multiple": -0.98
+   }
+  }
+ }
+]

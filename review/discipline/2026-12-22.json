@@ -1,0 +1,89 @@
+{
+ "day": "2026-12-22",
+ "revenge_sizing": {
+  "flag": false,
+  "trades_today": 1,
+  "risk_per_trade_today": 108.1,
+  "baseline_trades_per_day": 1.5,
+  "baseline_risk_per_trade": 79.69,
+  "losing_days_before": [],
+  "status": "no sizing up after losses"
+ },
+ "strong_morning": {
+  "morning_net": -105.73,
+  "morning_trades": 1,
+  "afternoon_trades": 0,
+  "afternoon_net": 0,
+  "strong_morning": false,
+  "flag": false,
+  "history_strong_mornings_afternoon": {
+   "trades": 0,
+   "net": 0
+  },
+  "status": "no strong morning today"
+ },
+ "spike_entries": {
+  "today": {
+   "spike_entries": 0,
+   "spike_net": 0,
+   "trades": []
+  },
+  "window": {
+   "spike_trades": 0,
+   "spike_net": 0,
+   "normal_trades": 21,
+   "normal_net": 62.52
+  },
+  "flag": false,
+  "status": "no spike entries"
+ },
+ "cutting_winners": {
+  "winners": 0,
+  "captured": 0,
+  "further_run_after_exit": 0,
+  "exited_early": 0,
+  "detail": [],
+  "flag": false,
+  "status": "no winners to check"
+ },
+ "overrides": {
+  "count": 1,
+  "actions": [
+   {
+    "ts": "2026-12-22T12:54:02.462033+00:00",
+    "day": "2026-12-22",
+    "kind": "sign-params",
+    "who": "nil",
+    "note": "signed settings v7",
+    "details": {
+     "approve": null,
+     "enable": [
+      "symbols.QQQ.strategies.qqq_pair"
+     ],
+     "disable": [
+      "symbols.QQQ.strategies.climax_range_fade"
+     ]
+    }
+   }
+  ],
+  "actual_net": -105.73,
+  "system_replay_net": 0,
+  "system_replay_trades": 0,
+  "difference": -105.73,
+  "note": "Replay of today's bars with tonight's settings and no manual action. Backtest fills are an estimate, so treat small differences as noise."
+ },
+ "sat_out": {
+  "symbols": [],
+  "all": false,
+  "flag": false
+ },
+ "change_gate": {
+  "min_live_trades": 20,
+  "min_sessions_since_change": 5,
+  "drift_run": 3,
+  "drift_range_fraction": 0.5
+ },
+ "flags": [
+  "overrides"
+ ]
+}

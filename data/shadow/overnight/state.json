@@ -1,18 +1,9 @@
 {
- "equity": 99976.81,
+ "equity": 99963.0,
  "high": 100000.0,
- "realized": -22.71,
- "positions": {
-  "UNG": {
-   "side": "short",
-   "qty": 95,
-   "entry": 10.175,
-   "day": "2026-12-21",
-   "stop": 10.6001,
-   "risk_incl_gap": 99.76
-  }
- },
+ "realized": -37.0,
+ "positions": {},
  "stopped": false,
  "started": "2026-12-14",
- "last_day": "2026-12-21"
+ "last_day": "2026-12-22"
 }
