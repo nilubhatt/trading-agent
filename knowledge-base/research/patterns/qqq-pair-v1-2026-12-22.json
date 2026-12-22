@@ -1,0 +1,144 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "judge_years": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "early_years": [
+  "2016",
+  "2017",
+  "2018"
+ ],
+ "n_trials": 3540,
+ "pair": {
+  "net": 11832.02,
+  "trades": 1276,
+  "per_year": 1972.0,
+  "trades_per_year": 212.7,
+  "by_year": {
+   "2019": -154.66,
+   "2020": 2524.53,
+   "2021": 4324.0,
+   "2022": 3143.1,
+   "2023": 770.42,
+   "2024": 1224.63
+  },
+  "years_up": "5/6",
+  "up": 5,
+  "green_days": 0.487,
+  "worst_drop": -2322.51,
+  "win_rate": 0.445
+ },
+ "nb_alone": {
+  "net": 10010.59,
+  "trades": 912,
+  "per_year": 1668.43,
+  "trades_per_year": 152.0,
+  "by_year": {
+   "2019": -667.94,
+   "2020": 1273.24,
+   "2021": 4891.09,
+   "2022": 3367.17,
+   "2023": 786.27,
+   "2024": 360.76
+  },
+  "years_up": "5/6",
+  "up": 5,
+  "green_days": 0.43,
+  "worst_drop": -1133.78,
+  "win_rate": 0.384
+ },
+ "bh_alone": {
+  "net": 6381.27,
+  "trades": 767,
+  "per_year": 1063.55,
+  "trades_per_year": 127.8,
+  "by_year": {
+   "2019": 1214.21,
+   "2020": 1907.42,
+   "2021": 839.54,
+   "2022": 1089.79,
+   "2023": 150.86,
+   "2024": 1179.45
+  },
+  "years_up": "6/6",
+  "up": 6,
+  "green_days": 0.54,
+  "worst_drop": -1336.19,
+  "win_rate": 0.54
+ },
+ "pair_early": {
+  "net": 3393.36,
+  "trades": 568,
+  "per_year": 1131.12,
+  "trades_per_year": 189.3,
+  "by_year": {
+   "2016": 77.87,
+   "2017": 612.26,
+   "2018": 2703.23
+  },
+  "years_up": "3/3",
+  "up": 3,
+  "green_days": 0.444,
+  "worst_drop": -1915.89,
+  "win_rate": 0.435
+ },
+ "random": {
+  "runs": 200,
+  "beat": 1.0,
+  "candidate_net": 11832.02,
+  "random_median": -1769.69
+ },
+ "deflated_sharpe": 0.569,
+ "pbo": 0.925,
+ "overlap": {
+  "days_both": 508,
+  "skipped_open": {
+   "NB": 279,
+   "BH": 168
+  },
+  "same_bar_agree": 105,
+  "same_bar_clash": 0
+ },
+ "entries": {
+  "NB": 1269,
+  "BH": 1127
+ },
+ "random_walk": {
+  "trades": 819,
+  "net": 3026.76,
+  "random": {
+   "runs": 200,
+   "beat": 0.795,
+   "candidate_net": 3026.76,
+   "random_median": -20.23
+  },
+  "ok": true
+ },
+ "checks": {
+  "net": true,
+  "years": true,
+  "beat_random": true,
+  "deflated_sharpe": false,
+  "pbo": false,
+  "random_walk_gate": true,
+  "min_trades": true,
+  "beats_each_alone": true
+ },
+ "passed": false,
+ "desk_bar": true
+}
