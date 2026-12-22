@@ -75,7 +75,15 @@ REPEAT_HALF: dict[str, tuple] = {
     "half_one": ("trend_repeat", HALF_EXITS, None, {**_acct(100_000), "max_trades_per_day": 1}),
     "full_one": ("trend_repeat", PCT_EXITS, None, {**_acct(100_000), "max_trades_per_day": 1}),
 }
-TARGET_PCT = {"half": 0.0005, "half_one": 0.0005, "full_one": 0.001}
+TARGET_PCT = {"half": 0.0005, "half_one": 0.0005, "full_one": 0.001,
+              "tight_many": 0.0005, "tight_one": 0.0005, "half_ref": 0.0005}
+# Dec 22 (strategies/trend_repeat_halfstop/README.md): Nil "we did not adjust the stoploss to 0.025 right?"
+# Same size as the 0.05% test: price stop at half the distance, $25 budget, target 2R ($50, same price).
+HALFSTOP_ACCT = {**_acct(100_000), "risk_per_trade_usd": 25.0, "min_stop_atr": 0.25}
+REPEAT_HALFSTOP: dict[str, tuple] = {
+    "tight_many": ("trend_repeat_halfstop", PCT_EXITS, None, HALFSTOP_ACCT),
+    "tight_one": ("trend_repeat_halfstop", PCT_EXITS, None, {**HALFSTOP_ACCT, "max_trades_per_day": 1}),
+}
 OTHER_GROUPS = {"sectors": ["XLK", "XLF", "XLE"], "commodities": ["UNG", "GLD"]}
 
 
@@ -389,7 +397,49 @@ def repeat_facts(trades, strong, days, equity: float = 100_000.0, target_pct: fl
     }
 
 
-def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool = False, half: bool = False) -> dict:
+def wiggle_outs(trades, bars, target_r: float) -> dict:
+    """Stopped-out trades whose target price was still reached later the same day (ordinary wiggle)."""
+    from datetime import datetime as _dt
+    idx: dict[tuple, list] = {}
+    for b in bars:
+        idx.setdefault((b.symbol, session_day(b.ts)), []).append(b)
+    stopped = [t for t in trades if t["exit_reason"] == "stop loss" and t["qty"] and t["risk"]]
+    hit = 0
+    for t in stopped:
+        dist = t["risk"] / t["qty"]
+        target = t["entry_price"] + t["side"] * target_r * dist
+        after = _dt.fromisoformat(t["exit_ts"])
+        for b in idx.get((t["sym"], t["exit_day"]), ()):
+            if b.ts > after and ((t["side"] > 0 and b.high >= target) or (t["side"] < 0 and b.low <= target)):
+                hit += 1
+                break
+    return {"stopped": len(stopped), "target_reached_later": hit,
+            "share": round(hit / len(stopped), 3) if stopped else 0.0}
+
+
+def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool = False, half: bool = False,
+               halfstop: bool = False) -> dict:
+    if halfstop:
+        bars = [b for b in bars_all if b.symbol in SYMBOLS]
+        days = sorted({session_day(b.ts) for b in bars})
+        with index_bet_limit_off():
+            r = _run_repeat(bars_all, base, files, rw_days, REPEAT_HALFSTOP, side_table=False)
+            # the old 0.05% target version, re-run for comparison (already counted Dec 22; not judged)
+            rej: dict = {}
+            ref = run_version(bars, base, *REPEAT_HALF["half"], rejections=rej)
+        sessions = _sessions(bars)
+        yrs = sorted({d[:4] for d in days})
+        by_year = {y: round(sum(x["net"] for x in ref if x["exit_day"][:4] == y), 2) for y in yrs}
+        r["half_ref"] = {"net": round(sum(x["net"] for x in ref), 2), "trades": len(ref), "by_year": by_year,
+                         "years_up": f"{sum(1 for y in yrs if by_year[y] > 0)}/{len(yrs)}",
+                         "facts": repeat_facts(ref, strong_days(sessions), days, target_pct=0.0005),
+                         "rejections": rej, "random": random_entries(ref, sessions, last_slot=REPEAT_LAST_SLOT),
+                         "wiggle": wiggle_outs(ref, bars, 1.0)}
+        for v in REPEAT_HALFSTOP:
+            r["verdict"][v]["wiggle"] = wiggle_outs(r["verdict"][v]["_trades"], bars, 2.0)
+        for v in REPEAT_HALFSTOP:
+            r["verdict"][v].pop("_trades", None)
+        return r
     if half:
         with index_bet_limit_off():
             r = _run_repeat(bars_all, base, files, rw_days, REPEAT_HALF, side_table=False, extra_trials=1)
@@ -414,7 +464,7 @@ def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool 
         return _run_repeat(bars_all, base, files, rw_days, REPEAT, side_table=True)
 
 
-def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_table: bool, extra_trials: int = 0) -> dict:
+def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_table: bool, extra_trials: int = 0) -> dict:  # noqa: E501
     REPEAT = versions  # noqa: N806
     bars = [b for b in bars_all if b.symbol in SYMBOLS]
     days = sorted({session_day(b.ts) for b in bars})
@@ -429,6 +479,8 @@ def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_
     for v in REPEAT:
         verdict[v]["facts"] = repeat_facts(res[v], strong, days, target_pct=TARGET_PCT.get(v, 0.001))
         verdict[v]["rejections"] = rej[v]
+        if versions is REPEAT_HALFSTOP:
+            verdict[v]["_trades"] = res[v]
     rw_bars = vol_shock_walk(SYMBOLS, date(2001, 1, 2), rw_days)
     rw_sessions = _sessions(rw_bars)
     gate = {}
@@ -443,7 +495,8 @@ def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_
     small = {}
     for v, (strat, ex, ov, acct) in REPEAT.items():
         r10: dict = {}
-        a10 = {**_acct(SMALL_ACCOUNT), "max_trades_per_day": acct.get("max_trades_per_day", 30)}
+        a10 = {**_acct(SMALL_ACCOUNT), **{k: x for k, x in acct.items() if k not in ("risk_per_trade_usd", "max_notional_per_trade")},
+               "risk_per_trade_usd": round(acct["risk_per_trade_usd"] * SMALL_ACCOUNT / 100_000, 2)}
         t = run_version(bars, base, strat, ex, ov, a10, equity=SMALL_ACCOUNT, rejections=r10)
         yrs = sorted({d[:4] for d in days})
         by_year = {y: round(sum(x["net"] for x in t if x["exit_day"][:4] == y), 2) for y in yrs}
@@ -504,7 +557,16 @@ def report_repeat(r: dict, stamp: str) -> str:
     passed = [k for k in REPEAT if v[k]["passed"]]
     free = REPEAT[0].startswith("free")
     half = REPEAT[0] == "half"
-    if half:
+    halfstop = REPEAT[0] == "tight_many"
+    if halfstop:
+        L = [f"# Trend-day repeat with the stop at half the distance and a 0.05% target: history test ({stamp})", "",
+             f"SPY, QQQ, IWM, design years {r['years'][0]}-{r['years'][-1]} (2025-2026 locked, not read). Live engine "
+             "with settings v5 except, in memory: price stop at half the rule's distance, risk 0.025% of the account "
+             "($25) so the size matches the 0.05% test, fixed target 2R (0.05%, $50, the same target price), "
+             "minimum stop 0.25 ATR, one-index-bet lesson off. tight_many: up to 30 trades a day; tight_one: the "
+             "day's first trade only. The cost check (skip if costs > 10% of the risk) now means over $2.50. "
+             "Rule and pass rules written first: knowledge-base/strategies/trend_repeat_halfstop/README.md.", ""]
+    elif half:
         L = [f"# Trend-day repeat with a 0.05% target, and one trade a day (0.05% risk, both ways): history test ({stamp})", "",
              f"SPY, QQQ, IWM, design years {r['years'][0]}-{r['years'][-1]} (2025-2026 locked, not read). Live engine "
              "with settings v5 except: risk 0.05% of the account ($50), stop never moves, one-index-bet lesson off in "
@@ -539,6 +601,21 @@ def report_repeat(r: dict, stamp: str) -> str:
           "(33% if a win were exactly twice a loss).", ""] + FACTS_HEAD
     L += [_facts_row(k, v[k]["facts"]) for k in REPEAT]
     L += ["", "Signals the engine turned down: " + "; ".join(f"{k}: {_rej(v[k]['rejections'])}" for k in REPEAT) + "."]
+    if halfstop:
+        L += ["", "## Tight stop: wiggle-outs, cost share of the risk, and the old 0.05% test re-run", "",
+              "Wiggle-outs = stopped-out trades whose target price was still reached later the same day.", "",
+              "| Version | Net | Trades | Years up | Beat random | Stopped out | Target reached later | Cost share of the risk |",
+              "|---|---|---|---|---|---|---|---|"]
+        rows = [(k, v[k], 25.0) for k in REPEAT] + ([("half_ref (old stop, $50 risk)", r["half_ref"], 50.0)] if r.get("half_ref") else [])
+        for k, x, risk in rows:
+            b = x["random"]["beat"]
+            w = x.get("wiggle", {})
+            f = x.get("facts", {})
+            L.append(f"| {k} | {_usd(x['net'])} | {x['trades']} | {x['years_up']} | {'-' if b is None else f'{b:.0%}'} | "
+                     f"{w.get('stopped', 0)} | {w.get('target_reached_later', 0)} ({w.get('share', 0):.0%}) | "
+                     f"{(f.get('avg_cost', 0) / risk):.0%} |")
+        if r.get("half_ref"):
+            L += ["", "Old 0.05% test, re-run:", ""] + FACTS_HEAD + [_facts_row("half_ref", r["half_ref"]["facts"])]
     hl = r.get("half_limit")
     if hl:
         b = hl["random"]["beat"]
@@ -552,7 +629,7 @@ def report_repeat(r: dict, stamp: str) -> str:
         L += ["", "Signals the engine turned down with the limit on: " + _rej(hl["rejections"]) + "."]
     sm = r.get("small_account", {})
     if sm:
-        L += ["", "## The $10,000 account (0.05% = $5 risk, same targets in R, notional capped at $10,000)", "",
+        L += ["", "## The $10,000 account (same % risk and targets as above, notional capped at $10,000)", "",
               "| Version | Net | Trades | Years up | Beat random |", "|---|---|---|---|---|"]
         for k, x in sm.items():
             b = x["random"]["beat"]

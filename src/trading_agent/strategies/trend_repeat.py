@@ -15,6 +15,8 @@ No tunable settings (``param_space`` is empty): only Nil can turn it on.
 
 from __future__ import annotations
 
+from dataclasses import replace
+
 from .base import BarContext
 from .registry import register
 from .trend_day import TrendDayPullback
@@ -72,3 +74,20 @@ class TrendRepeatTight(TrendRepeat):
     summary = "trend_repeat, only while the trend is a tight channel"
     source = "trend_repeat + the pullback rule's tight-channel test (Dec 18 2026); not yet tested"
     need_tight = True
+
+
+@register
+class TrendRepeatHalfStop(TrendRepeat):
+    """Dec 22 2026 (strategies/trend_repeat_halfstop/README.md): same entries, price stop at half the
+    distance from the signal bar's close. Tested with a $25 budget so the size matches the 0.05% test."""
+    name = "trend_repeat_halfstop"
+    summary = "trend_repeat with the price stop at half the distance (Nil's 0.025% stop, Dec 22 2026)"
+    source = "Nil's ask Dec 22 2026 ('we did not adjust the stoploss to 0.025 right?'); not yet tested"
+    stop_scale = 0.5
+
+    def on_bar(self, ctx: BarContext):
+        sig = super().on_bar(ctx)
+        if sig is not None:
+            close = ctx.bar.close
+            sig = replace(sig, stop_price=round(close + (sig.stop_price - close) * self.stop_scale, 2))
+        return sig

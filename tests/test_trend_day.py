@@ -112,4 +112,17 @@ def test_trend_repeat_half_versions_match_preregistration():
     assert tt.REPEAT_HALF["half_one"][3]["max_trades_per_day"] == 1
     assert tt.REPEAT_HALF["full_one"][3]["max_trades_per_day"] == 1
     assert all(v[3]["risk_per_trade_usd"] == 50.0 for v in tt.REPEAT_HALF.values())
-    assert tt.TARGET_PCT == {"half": 0.0005, "half_one": 0.0005, "full_one": 0.001}
+    assert {k: tt.TARGET_PCT[k] for k in ("half", "half_one", "full_one")} == {"half": 0.0005, "half_one": 0.0005, "full_one": 0.001}
+
+
+def test_trend_repeat_halfstop_matches_preregistration():
+    from trading_agent.research import trend_test as tt
+    from trading_agent.strategies.registry import exists
+    from trading_agent.strategies.trend_repeat import TrendRepeatHalfStop
+    assert exists("trend_repeat_halfstop") and TrendRepeatHalfStop.stop_scale == 0.5
+    assert list(tt.REPEAT_HALFSTOP) == ["tight_many", "tight_one"]
+    for v in tt.REPEAT_HALFSTOP.values():
+        assert v[0] == "trend_repeat_halfstop" and v[1]["target_r"] == 2.0
+        assert v[3]["risk_per_trade_usd"] == 25.0 and v[3]["min_stop_atr"] == 0.25
+    assert tt.REPEAT_HALFSTOP["tight_many"][3]["max_trades_per_day"] == 30
+    assert tt.REPEAT_HALFSTOP["tight_one"][3]["max_trades_per_day"] == 1
