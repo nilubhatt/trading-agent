@@ -68,3 +68,20 @@ as one bet when they fire together; the blocking rule was added afterwards. So:
   It is counted as a trial for the deflated Sharpe (4 trials in all) but is not one of the 3 versions in
   the PBO and cannot pass.
 - The live rule is not changed by this test; that is Nil's call.
+
+## Status: FAILED (Dec 22 2026, run 50941692144; final, no re-tuning)
+
+Results: knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md.
+
+- half (0.05% target, many trades): -$4,998 over 2016-2024 (4,017 trades, 3.3 a traded day, most 15),
+  3/9 years up, beat random 18%. Win rate 44% against 46% needed; 42% of traded days green; worst day -$271.
+- half_one (0.05% target, one trade a day): -$789 (1,356 trades), 4/9 years, beat random 50%, 45% green.
+- full_one (0.1% target, one trade a day): +$396 (1,356 trades), 4/9 years, beat random 65%, 38% green.
+- PBO 0.43, deflated Sharpe 0.00 for all.
+- 0.05% is NOT easier after costs: the target is hit more often (44% vs 38% wins) but the break-even win
+  rate rises by the same amount (46% vs 37%), so the edge is the same (none), and more trades lose more.
+- With the live one-index-bet limit on (half_limit, not judged): -$2,823, 2,617 trades, 2/9 years.
+  The limit cut the loss because every extra trade lost money on average.
+- Known deviation: the one-trade versions allowed up to 3 entries on 13% of days when several ETFs signalled
+  on the same bar (the engine checks the daily count before same-bar entries are counted). 1.1 a traded day.
+- Same shape as every trend-day rule: +$24,724 on strong trend ETF-days, -$29,722 on others (half).
