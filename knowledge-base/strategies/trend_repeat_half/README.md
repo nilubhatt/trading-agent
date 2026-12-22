@@ -56,3 +56,15 @@ trades a day, share of traded days that ended green, worst day, beat-random perc
 target, and the $10,000 account case. Plus a plain answer: is 0.05% easier than 0.1%?
 
 Code: src/trading_agent/research/trend_test.py (`--name repeat-half`, action `trend`).
+
+## Addendum (Dec 22 2026, written before any run read data)
+
+Nil, Dec 22: "Who made the 1 index limit.. not me". The Dec 16 lesson only said to count SPY, QQQ and IWM
+as one bet when they fire together; the blocking rule was added afterwards. So:
+
+- The no-limit versions above stay the main, judged versions (unchanged: half, half_one, full_one).
+- One extra comparison is reported, not judged: half_limit = the half version with the live
+  "one index bet per direction" check switched ON. It answers how much the limit changes the result.
+  It is counted as a trial for the deflated Sharpe (4 trials in all) but is not one of the 3 versions in
+  the PBO and cannot pass.
+- The live rule is not changed by this test; that is Nil's call.
