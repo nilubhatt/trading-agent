@@ -1,0 +1,160 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "pbo": 1.0,
+ "n_trials": 3519,
+ "verdict": {
+  "rule": {
+   "net": -65.27,
+   "trades": 4,
+   "win_rate": 0.25,
+   "avg_trade": -16.32,
+   "by_year": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": -46.39,
+    "2023": -18.88,
+    "2024": 0
+   },
+   "years_up": "0/9",
+   "random": {
+    "runs": 200,
+    "beat": 0.22,
+    "candidate_net": -65.27,
+    "random_median": -2.46
+   },
+   "deflated_sharpe": 0.0,
+   "stop_share": 0.5,
+   "desk_bar": false,
+   "checks": {
+    "net": false,
+    "years": false,
+    "beat_random": false,
+    "pbo": false,
+    "deflated_sharpe": false,
+    "min_trades": false,
+    "random_walk_gate": true,
+    "stop_share_below_random_walk": false
+   },
+   "facts": {
+    "avg_win": 27.36,
+    "avg_loss": -30.88,
+    "avg_cost": 0.74,
+    "cost_share_of_risk": 0.017,
+    "by_etf": {
+     "SPY": -89.79,
+     "IWM": -2.84,
+     "QQQ": 27.36
+    },
+    "by_side": {
+     "short": -16.19,
+     "long": -49.08
+    },
+    "exit_reasons": {
+     "stop loss": 2,
+     "flat by the close": 2
+    },
+    "stop_share": 0.5
+   },
+   "passed": false
+  },
+  "close": {
+   "net": -65.27,
+   "trades": 4,
+   "win_rate": 0.25,
+   "avg_trade": -16.32,
+   "by_year": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": -46.39,
+    "2023": -18.88,
+    "2024": 0
+   },
+   "years_up": "0/9",
+   "random": {
+    "runs": 200,
+    "beat": 0.22,
+    "candidate_net": -65.27,
+    "random_median": -2.46
+   },
+   "deflated_sharpe": 0.0,
+   "stop_share": 0.5,
+   "desk_bar": false,
+   "checks": {
+    "net": false,
+    "years": false,
+    "beat_random": false,
+    "pbo": false,
+    "deflated_sharpe": false,
+    "min_trades": false,
+    "random_walk_gate": true,
+    "stop_share_below_random_walk": false
+   },
+   "facts": {
+    "avg_win": 27.36,
+    "avg_loss": -30.88,
+    "avg_cost": 0.74,
+    "cost_share_of_risk": 0.017,
+    "by_etf": {
+     "SPY": -89.79,
+     "IWM": -2.84,
+     "QQQ": 27.36
+    },
+    "by_side": {
+     "short": -16.19,
+     "long": -49.08
+    },
+    "exit_reasons": {
+     "stop loss": 2,
+     "flat by the close": 2
+    },
+    "stop_share": 0.5
+   },
+   "passed": false
+  }
+ },
+ "random_walk": {
+  "rule": {
+   "trades": 3,
+   "net": 51.74,
+   "random": {
+    "runs": 200,
+    "beat": 0.775,
+    "candidate_net": 51.74,
+    "random_median": 0.36
+   },
+   "stop_share": 0.3333,
+   "ok": true
+  },
+  "close": {
+   "trades": 3,
+   "net": 141.28,
+   "random": {
+    "runs": 200,
+    "beat": 0.93,
+    "candidate_net": 141.28,
+    "random_median": 9.46
+   },
+   "stop_share": 0.3333,
+   "ok": true
+  }
+ },
+ "desk_bar": false
+}
