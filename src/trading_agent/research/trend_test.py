@@ -167,7 +167,8 @@ def run_version(bars, base: dict, strat: str, exits: dict | None, overrides: dic
                            "qty": t.qty, "entry_price": t.entry_price, "exit_price": t.exit_price,
                            "gross": t.gross_pnl, "net": t.net_pnl, "risk": t.initial_risk_usd,
                            "spread": getattr(t, "spread_cost", 0.0) or 0.0,
-                           "hold_bars": hold, "exit_reason": t.exit_reason, "exit_ts": ext.isoformat()})
+                           "hold_bars": hold, "exit_reason": t.exit_reason, "exit_ts": ext.isoformat(),
+                           "entry_ts": ent.isoformat()})
     return trades
 
 
