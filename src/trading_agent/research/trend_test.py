@@ -67,6 +67,15 @@ REPEAT_FREE: dict[str, tuple] = {
     "free": REPEAT["pct"],
     "free_tight": REPEAT["pct_tight"],
 }
+# Dec 22 (strategies/trend_repeat_half/README.md): Nil "0.05% is that $50 profit... What if we just make one
+# trade that day?" Same entries; target 1R (0.05%) or 2R, up to 30 trades or the day's first trade only.
+HALF_EXITS = {**FIXED, "target_r": 1.0}
+REPEAT_HALF: dict[str, tuple] = {
+    "half": ("trend_repeat", HALF_EXITS, None, _acct(100_000)),
+    "half_one": ("trend_repeat", HALF_EXITS, None, {**_acct(100_000), "max_trades_per_day": 1}),
+    "full_one": ("trend_repeat", PCT_EXITS, None, {**_acct(100_000), "max_trades_per_day": 1}),
+}
+TARGET_PCT = {"half": 0.0005, "half_one": 0.0005, "full_one": 0.001}
 OTHER_GROUPS = {"sectors": ["XLK", "XLF", "XLE"], "commodities": ["UNG", "GLD"]}
 
 
@@ -314,13 +323,13 @@ def report(r: dict, stamp: str) -> str:
 REPEAT_LAST_SLOT = 72   # signal bar ending 15:30 -> entry at the 15:30 bar's open
 
 
-def repeat_facts(trades, strong, days, equity: float = 100_000.0) -> dict:
+def repeat_facts(trades, strong, days, equity: float = 100_000.0, target_pct: float = 0.001) -> dict:
     """What Nil asked about: win rate after costs vs the win rate a 2:1 trade needs, the cost share of each
     target, trades on winning vs losing days, and how often a day hit the 1% day stop."""
     n = len(trades)
     if not n:
         return {"trades": 0}
-    target = 0.001 * equity
+    target = target_pct * equity
     wins = [t for t in trades if t["net"] > 0]
     losses = [t for t in trades if t["net"] <= 0]
     # fees plus the spread (stop slippage stays inside the fill prices and is not split out)
@@ -353,6 +362,7 @@ def repeat_facts(trades, strong, days, equity: float = 100_000.0) -> dict:
         "trades_on_winning_days": round(statistics.fmean(len(by_day[d]) for d in good), 2) if good else 0.0,
         "trades_on_losing_days": round(statistics.fmean(len(by_day[d]) for d in bad), 2) if bad else 0.0,
         "winning_days": len(good), "losing_days": len(bad),
+        "green_day_share": round(len(good) / len(by_day), 3),
         "days_1pct_up": sum(1 for v in day_net.values() if v >= 0.01 * equity),
         "days_hit_1pct_stop": len(stop_days),
         "stop_days_not_strong": sum(1 for d in stop_days if d not in strong_dates),
@@ -365,14 +375,30 @@ def repeat_facts(trades, strong, days, equity: float = 100_000.0) -> dict:
     }
 
 
-def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool = False) -> dict:
+def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool = False, half: bool = False) -> dict:
+    if half:
+        with index_bet_limit_off():
+            r = _run_repeat(bars_all, base, files, rw_days, REPEAT_HALF, side_table=False, extra_trials=1)
+        # Dec 22 addendum: same 'half' version with the live one-index-bet check ON, reported, not judged
+        bars = [b for b in bars_all if b.symbol in SYMBOLS]
+        days = sorted({session_day(b.ts) for b in bars})
+        sessions = _sessions(bars)
+        rej: dict = {}
+        t = run_version(bars, base, *REPEAT_HALF["half"], rejections=rej)
+        yrs = sorted({d[:4] for d in days})
+        by_year = {y: round(sum(x["net"] for x in t if x["exit_day"][:4] == y), 2) for y in yrs}
+        r["half_limit"] = {"net": round(sum(x["net"] for x in t), 2), "trades": len(t), "by_year": by_year,
+                           "years_up": f"{sum(1 for y in yrs if by_year[y] > 0)}/{len(yrs)}",
+                           "facts": repeat_facts(t, strong_days(sessions), days, target_pct=0.0005),
+                           "rejections": rej, "random": random_entries(t, sessions, last_slot=REPEAT_LAST_SLOT)}
+        return r
     if free:
         with index_bet_limit_off():
             return _run_repeat(bars_all, base, files, rw_days, REPEAT_FREE, side_table=False)
     return _run_repeat(bars_all, base, files, rw_days, REPEAT, side_table=True)
 
 
-def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_table: bool) -> dict:
+def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_table: bool, extra_trials: int = 0) -> dict:
     REPEAT = versions  # noqa: N806
     bars = [b for b in bars_all if b.symbol in SYMBOLS]
     days = sorted({session_day(b.ts) for b in bars})
@@ -381,11 +407,11 @@ def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_
     strong = strong_days(sessions)
     rej = {v: {} for v in REPEAT}
     res = {v: run_version(bars, base, *spec, rejections=rej[v]) for v, spec in REPEAT.items()}
-    n_trials = _n_trials(files) + len(REPEAT)
+    n_trials = _n_trials(files) + len(REPEAT) + extra_trials
     p = pbo([_daily(res[v], days) for v in REPEAT])
     verdict = {v: judge(res[v], days, sessions, n_trials, p, REPEAT_LAST_SLOT) for v in REPEAT}
     for v in REPEAT:
-        verdict[v]["facts"] = repeat_facts(res[v], strong, days)
+        verdict[v]["facts"] = repeat_facts(res[v], strong, days, target_pct=TARGET_PCT.get(v, 0.001))
         verdict[v]["rejections"] = rej[v]
     rw_bars = vol_shock_walk(SYMBOLS, date(2001, 1, 2), rw_days)
     rw_sessions = _sessions(rw_bars)
@@ -399,14 +425,15 @@ def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_
         verdict[v]["passed"] = all(verdict[v]["checks"].values())
     # the $10k account Nil will start real money with: same rule, 0.05% = $5 risk, $10 target, no borrowing
     small = {}
-    for v, (strat, ex, ov, _) in REPEAT.items():
+    for v, (strat, ex, ov, acct) in REPEAT.items():
         r10: dict = {}
-        t = run_version(bars, base, strat, ex, ov, _acct(SMALL_ACCOUNT), equity=SMALL_ACCOUNT, rejections=r10)
+        a10 = {**_acct(SMALL_ACCOUNT), "max_trades_per_day": acct.get("max_trades_per_day", 30)}
+        t = run_version(bars, base, strat, ex, ov, a10, equity=SMALL_ACCOUNT, rejections=r10)
         yrs = sorted({d[:4] for d in days})
         by_year = {y: round(sum(x["net"] for x in t if x["exit_day"][:4] == y), 2) for y in yrs}
         small[v] = {"net": round(sum(x["net"] for x in t), 2), "trades": len(t), "by_year": by_year,
                     "years_up": f"{sum(1 for y in yrs if by_year[y] > 0)}/{len(yrs)}",
-                    "facts": repeat_facts(t, strong, days, SMALL_ACCOUNT), "rejections": r10,
+                    "facts": repeat_facts(t, strong, days, SMALL_ACCOUNT, TARGET_PCT.get(v, 0.001)), "rejections": r10,
                     "random": random_entries(t, sessions, last_slot=REPEAT_LAST_SLOT)}
     # side table (Nil: "it can be across any of the instruments"): same versions on the other 5 ETFs
     side = {}
@@ -438,17 +465,17 @@ def _pct(x) -> str:
 
 def _facts_row(k, f) -> str:
     if not f.get("trades"):
-        return f"| {k} | 0 | | | | | | | | | | | | |"
+        return f"| {k} | 0 | | | | | | | | | | | | | |"
     return (f"| {k} | {f['days_traded']} of {f['days_total']} | {f['trades_per_traded_day']:.1f} | {f['max_trades_one_day']} | "
             f"{_pct(f['win_rate'])} | {_pct(f['win_rate_needed'])} | {_usd(f['avg_win'])} | {_usd(f['avg_loss'])} | "
             f"{_usd(f['avg_cost'])} | {f['cost_share_of_target']:.0%} | "
-            f"{f['trades_on_winning_days']:.1f} / {f['trades_on_losing_days']:.1f} | {f['days_1pct_up']} | "
+            f"{f['trades_on_winning_days']:.1f} / {f['trades_on_losing_days']:.1f} | {f.get('green_day_share', 0):.0%} | {f['days_1pct_up']} | "
             f"{f['days_hit_1pct_stop']} ({f['stop_days_not_strong']}) | {_usd(f['best_day'])} / {_usd(f['worst_day'])} |")
 
 
 FACTS_HEAD = ["| Version | Days traded | Trades a traded day | Most in a day | Win rate | Win rate needed | Avg win | Avg loss | "
-              "Cost a trade | Cost share of target | Trades on winning / losing days | Days +1% | Days at the 1% stop (not strong) | Best / worst day |",
-              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+              "Cost a trade | Cost share of target | Trades on winning / losing days | Traded days green | Days +1% | Days at the 1% stop (not strong) | Best / worst day |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 
 
 def _rej(d: dict, top: int = 6) -> str:
@@ -460,12 +487,23 @@ def report_repeat(r: dict, stamp: str) -> str:
     REPEAT = list(v)  # noqa: N806
     passed = [k for k in REPEAT if v[k]["passed"]]
     free = REPEAT[0].startswith("free")
-    L = [f"# Trend-day repeat{' without the one-index-bet limit' if free else ''} (0.1% targets, 0.05% risk, both ways): history test ({stamp})", "",
+    half = REPEAT[0] == "half"
+    if half:
+        L = [f"# Trend-day repeat with a 0.05% target, and one trade a day (0.05% risk, both ways): history test ({stamp})", "",
+             f"SPY, QQQ, IWM, design years {r['years'][0]}-{r['years'][-1]} (2025-2026 locked, not read). Live engine "
+             "with settings v5 except: risk 0.05% of the account ($50), stop never moves, one-index-bet lesson off in "
+             "memory. half: target 1R (0.05%, $50), up to 30 trades a day. half_one: target 1R, the day's first trade "
+             "only. full_one: target 2R (0.1%, $100), the day's first trade only. One fresh $100,000 account a year; "
+             "spread, fees, fill buffer and stop slippage counted. Rule and pass rules written first: "
+             "knowledge-base/strategies/trend_repeat_half/README.md.", ""]
+    else:
+        L = [f"# Trend-day repeat{' without the one-index-bet limit' if free else ''} (0.1% targets, 0.05% risk, both ways): history test ({stamp})", "",
          f"SPY, QQQ, IWM, design years {r['years'][0]}-{r['years'][-1]} (2025-2026 locked, not read). Live engine "
          "with settings v5 except: risk 0.05% of the account ($50), fixed target 2R (0.1%, $100), stop never moves, "
          "up to 30 trades a day (the code's hard cap). One fresh $100,000 account a year; spread, fees, fill buffer "
          "and stop slippage counted. Rule and pass rules written first: knowledge-base/strategies/"
-         + ("trend_repeat_free/README.md (the one-index-bet lesson switched off in memory)." if free else "trend_repeat/README.md."), "",
+         + ("trend_repeat_free/README.md (the one-index-bet lesson switched off in memory)." if free else "trend_repeat/README.md."), ""]
+    L += [
          "## Verdict", "",
          f"PASSED: {', '.join(passed)}." if passed else "FAILED: no version passed every check. The rule stays off; no re-tuning.", "",
          f"PBO across the {len(REPEAT)} versions: {r['pbo']:.2f} (needs under {PBO_MAX}). Trials counted for deflated Sharpe: {r['n_trials']}.", "",
@@ -485,9 +523,20 @@ def report_repeat(r: dict, stamp: str) -> str:
           "(33% if a win were exactly twice a loss).", ""] + FACTS_HEAD
     L += [_facts_row(k, v[k]["facts"]) for k in REPEAT]
     L += ["", "Signals the engine turned down: " + "; ".join(f"{k}: {_rej(v[k]['rejections'])}" for k in REPEAT) + "."]
+    hl = r.get("half_limit")
+    if hl:
+        b = hl["random"]["beat"]
+        h = v.get("half", {})
+        L += ["", "## How much the one-index-bet limit changes 'half' (reported, not judged)", "",
+              "| Version | Net | Trades | Years up | Beat random |", "|---|---|---|---|---|",
+              f"| half (no limit, judged) | {_usd(h.get('net', 0))} | {h.get('trades', 0)} | {h.get('years_up', '-')} | "
+              f"{'-' if h.get('random', {}).get('beat') is None else format(h['random']['beat'], '.0%')} |",
+              f"| half_limit (live limit on) | {_usd(hl['net'])} | {hl['trades']} | {hl['years_up']} | {'-' if b is None else f'{b:.0%}'} |",
+              ""] + FACTS_HEAD + [_facts_row("half_limit", hl["facts"])]
+        L += ["", "Signals the engine turned down with the limit on: " + _rej(hl["rejections"]) + "."]
     sm = r.get("small_account", {})
     if sm:
-        L += ["", "## The $10,000 account (0.05% = $5 risk, $10 target, notional capped at $10,000)", "",
+        L += ["", "## The $10,000 account (0.05% = $5 risk, same targets in R, notional capped at $10,000)", "",
               "| Version | Net | Trades | Years up | Beat random |", "|---|---|---|---|---|"]
         for k, x in sm.items():
             b = x["random"]["beat"]

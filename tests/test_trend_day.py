@@ -92,3 +92,15 @@ def test_index_bet_limit_off_is_temporary():
         assert Engine._cluster_block(None, "SPY", None) is None
     assert Engine._cluster_block is orig
     assert set(tt.REPEAT_FREE) == {"free", "free_tight"}
+
+
+def test_trend_repeat_half_versions_match_preregistration():
+    from trading_agent.research import trend_test as tt
+    assert list(tt.REPEAT_HALF) == ["half", "half_one", "full_one"]
+    assert tt.REPEAT_HALF["half"][1]["target_r"] == 1.0
+    assert tt.REPEAT_HALF["full_one"][1]["target_r"] == 2.0
+    assert tt.REPEAT_HALF["half"][3]["max_trades_per_day"] == 30
+    assert tt.REPEAT_HALF["half_one"][3]["max_trades_per_day"] == 1
+    assert tt.REPEAT_HALF["full_one"][3]["max_trades_per_day"] == 1
+    assert all(v[3]["risk_per_trade_usd"] == 50.0 for v in tt.REPEAT_HALF.values())
+    assert tt.TARGET_PCT == {"half": 0.0005, "half_one": 0.0005, "full_one": 0.001}
