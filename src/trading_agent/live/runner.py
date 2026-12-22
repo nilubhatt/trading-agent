@@ -28,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 from .. import params as params_mod
 from .. import signing
 from ..backtest.data import bars_to_csv, resample
-from ..clock import ET, session_day
+from ..clock import ET, in_regular_session, session_day
 from ..engine import Engine
 from ..guardrails import GuardState, RiskGuard
 from .. import tradingview
@@ -242,6 +242,21 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
         if b.symbol in engine.atr:
             engine.atr[b.symbol].update(b.high, b.low, b.close)
 
+    # Strategies that need earlier sessions of 5-minute bars (live engines are built fresh each morning).
+    # If this fails they have no history and don't trade today, which is the safe side.
+    want = engine.warmup_sessions()
+    _warm_alert = None
+    if want:
+        try:
+            back = timedelta(days=int(max(want.values()) * 1.6) + 7)
+            hist = broker.bars(sorted(want), session_open - back, session_open)
+            hist = [b for b in resample(hist, BAR_MINUTES) if in_regular_session(b.ts)]
+            engine.warm_strategies(hist)
+        except Exception as e:  # noqa: BLE001
+            _warm_note = (f"ALERT: could not load earlier sessions for {', '.join(sorted(want))} "
+                          f"({type(e).__name__}); strategies that need them won't trade today")
+            _warm_alert = _warm_note
+
     engine.start_day(day, equity)
 
     # Range history for the sit-out filter (Nil's rule: sit out quiet markets). 5-minute bars over
@@ -299,6 +314,9 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     if _log_later:
         state["alerts"].append(_log_later)
         _log(state, _log_later)
+    if _warm_alert:
+        state["alerts"].append(_warm_alert)
+        _log(state, _warm_alert)
     if morning_note:
         _log(state, morning_note)
     if engine.trend_dir:

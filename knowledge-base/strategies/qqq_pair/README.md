@@ -67,3 +67,33 @@ alone). Overlap: 508 days with entries from both; 279 noise-band and 168 Brooks 
 was open; 105 same-bar agreements, no same-bar clashes. Random-walk gate ok (beat random 80%). Meets the combined
 desk's joining test. These years were already looked at for both parts, so even a pass would only have meant
 "worth a forward proof". Full report: knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md.
+
+## Paper-only live version (Nil "Yes for paper", Dec 22 2026)
+
+Code: `src/trading_agent/strategies/qqq_pair.py`, strategy name `qqq_pair`. It is OFF until Nil signs it on, and
+it is paper only, to prove on new data what the design years can't. Its trades carry the strategy name
+`qqq_pair`, and each reason starts with `NB:` or `BH:`, so the report and the desk count its paper trades apart.
+
+What it does is the rule above, QQQ only, with these points where live trading differs from the test:
+
+- **BH stop:** the test held BH trades with no stop (sized as if the stop were at the signal bar). Live needs a
+  stop, so BH trades have a real stop one tick beyond the signal bar. In the exits round this stop cost the
+  Brooks hourly entries about $420 over 2016-2024 ($5,427 vs $5,850).
+- **Held as tested:** the strategy sets `hold_exits`, so the engine leaves its trades alone after entry: the stop
+  never moves and the trade is held to 15:55. The live lessons (breakeven, trail, giveback, the profit lock that
+  keeps half the gain past 1R, and the close when a fill uses over 40% of the stop room) do not apply to it,
+  because the test had none of them. Nil's choice: with them on, it is no longer the rule that was tested.
+- **Entry checks that still apply:** the sit-out filter for quiet markets (Nil's rule), the release blackout,
+  the cost check, the stop-distance check, the 1% daily stop and the 10% drawdown stop. The test's noise-band
+  entries already went through all of these; its Brooks entries didn't, so the sit-out filter will block some.
+- **Risk:** `risk_mult` 0.5 of the account's $100 budget = $50 = 0.05% of $100k, as tested.
+- **History:** live engines start fresh each morning, so the runner feeds it the last 20 sessions of 5-minute
+  bars first. If that fails it doesn't trade that day (alert in the log). In the backtest each year starts
+  fresh (as in the test), so the first sessions of each year have no signals.
+- **Sharing QQQ:** one position per ETF. If the climax-bar strategy stays on for QQQ, whichever signals first
+  takes QQQ, and a pair trade held to 15:55 keeps the climax-bar strategy out of QQQ for the rest of the day.
+  The pair can be switched on for QQQ alone (`symbols.QQQ.strategies.qqq_pair`), and the climax-bar strategy can
+  be switched off for QQQ alone while it stays on for the other ETFs.
+
+Replay check (live code vs the test, same bars, design years): `research cand --rules qqq_pair_replay`; report
+in knowledge-base/research/patterns/qqq-pair-replay-<date>.md.

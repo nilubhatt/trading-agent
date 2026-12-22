@@ -204,6 +204,24 @@ class Engine:
     def risk_for(self, symbol: str) -> float:
         return self.settings[symbol]["risk_per_trade_usd"]
 
+    def warmup_sessions(self) -> dict[str, int]:
+        """Symbol -> how many earlier sessions of 5-minute bars its strategies want before today."""
+        out = {}
+        for sym, strats in self.strategies.items():
+            n = max((int(getattr(s, "warmup_sessions", 0) or 0) for s in strats), default=0)
+            if n > 0:
+                out[sym] = n
+        return out
+
+    def warm_strategies(self, bars) -> None:
+        """Feed earlier sessions' 5-minute bars to the strategies that asked for them. Call before
+        start_day; the live runner does, so the morning copy for the replay check already has them."""
+        for sym, strats in self.strategies.items():
+            mine = [b for b in bars if b.symbol == sym]
+            for s in strats:
+                if getattr(s, "warmup_sessions", 0) and mine:
+                    s.warm_up(mine)
+
     # -- day lifecycle -------------------------------------------------------------------------
     @_journaled
     def start_day(self, day: str, equity: float) -> None:
@@ -569,18 +587,21 @@ class Engine:
     def _manage_open_trade(self, trade: OpenTrade, bar: Bar, ctx: BarContext, end_t) -> list[Action]:
         if end_t >= guardrails.FLATTEN_BY_ET:
             return [ExitAction(trade.symbol, "flat by the close")]
-        why = getattr(trade, "close_reason", None)
+        strat = self._strategy(trade)
+        hold = bool(getattr(strat, "hold_exits", False))
+        why = None if hold else getattr(trade, "close_reason", None)
         if why:
             self.exit_context[trade.symbol] = {"why": why, "bar_close": bar.close,
                                                "at": (bar.ts + self.bar).isoformat()}
             return [ExitAction(trade.symbol, "fill too close to the stop")]
-        strat = self._strategy(trade)
         if strat is not None and not strat.setup_valid(trade, ctx):
             self.exit_context[trade.symbol] = {
                 "why": f"{trade.strategy} says the setup is gone", "bar_close": bar.close,
                 "atr": round(ctx.atr, 4) if ctx.atr else ctx.atr,
                 "vwap": round(ctx.vwap, 4) if ctx.vwap else None, "at": (bar.ts + self.bar).isoformat()}
             return [ExitAction(trade.symbol, "setup no longer valid")]
+        if hold:   # tested held to the close with the stop where it started
+            return []
         exits = self.exits_for(trade.symbol)
         target_r = float(exits.get("target_r") or 0.0)
         if target_r > 0 and trade.unrealized(bar.close) >= target_r * exits["risk_per_trade_usd"]:
@@ -614,6 +635,10 @@ class Engine:
         budget = self.risk_for(sig.symbol)
         if size_mult != 1.0:  # a rule can only scale the budget down (0 < size_mult <= 1)
             budget = budget * min(1.0, max(size_mult, 0.0))
+        strat = next((s for s in self.strategies.get(sig.symbol, []) if s.name == sig.strategy), None)
+        mult = float(getattr(strat, "risk_mult", 1.0) or 1.0)
+        if mult != 1.0:  # a strategy can only ask for smaller trades
+            budget = budget * min(1.0, max(mult, 0.0))
         slip = entry_slip_per_share(atr)
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
                               budget, self.account["max_notional_per_trade"], slip=slip)

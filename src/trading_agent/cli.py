@@ -629,9 +629,10 @@ def main(argv=None) -> int:
     sp.add_argument("--params", help="file to sign (default: the current settings file in the store)")
     sp.add_argument("--approve", help="also approve a strategy, e.g. groups.sectors.strategies.<name>")
     sp.add_argument("--enable", action="append", metavar="groups.G.strategies.S",
-                    help="turn a strategy on and approve it in your name (repeatable)")
+                    help="turn a strategy on and approve it in your name (repeatable); "
+                         "symbols.SYM.strategies.S does it for one ETF only")
     sp.add_argument("--disable", action="append", metavar="groups.G.strategies.S",
-                    help="turn a strategy off (repeatable)")
+                    help="turn a strategy off (repeatable); symbols.SYM.strategies.S for one ETF only")
     sp.add_argument("--ssm-param", default="/trading-app/params-signing-key")
     sp.add_argument("--region", default="us-east-2")
     where(sp)

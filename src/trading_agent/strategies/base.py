@@ -53,6 +53,15 @@ class Strategy(ABC):
     #: strategies can run on one ETF; each day the engine only takes signals from those whose regime
     #: matches: "trend" (a clear multi-day up or down leg), "range" (no clear leg) or "any".
     regimes: tuple[str, ...] = ("any",)
+    #: True: the engine leaves this strategy's trades alone after entry (stop never moves; no breakeven,
+    #: trail, giveback, profit lock, R target or fill-drift close); still flat by 15:55 and out when
+    #: ``setup_valid`` says so. For strategies tested that way; turning one on is a human decision.
+    hold_exits: bool = False
+    #: Share of the symbol's risk budget this strategy's trades use. Can only make trades smaller (0-1].
+    risk_mult: float = 1.0
+    #: Earlier sessions of 5-minute bars the live runner feeds ``warm_up`` before the first bar of the
+    #: day (live engines are built fresh each morning). 0 = none needed.
+    warmup_sessions: int = 0
 
     def __init__(self, params: dict, symbol: str):
         self.p = {k: s.default for k, s in self.param_space.items()}
@@ -70,6 +79,9 @@ class Strategy(ABC):
         ``entries_allowed`` is False while a trade is already open on this symbol, after the
         no-new-entries time, or when a limit has been reached.
         """
+
+    def warm_up(self, bars) -> None:
+        """Earlier sessions' regular-hours 5-minute bars, oldest first (live only; see warmup_sessions)."""
 
     def on_trade_opened(self, trade: OpenTrade) -> None:
         """Called when the broker confirms an entry from this strategy."""
