@@ -3517,3 +3517,5 @@
 {"key": "FFF_close|SPY+QQQ+IWM", "n": 10, "net_usd": -230.58, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
 {"key": "OBL_rule|SPY+QQQ+IWM", "n": 4, "net_usd": -65.27, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
 {"key": "OBL_close|SPY+QQQ+IWM", "n": 4, "net_usd": -65.27, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "OFL_rule|SPY+QQQ+IWM", "n": 4, "net_usd": 21.24, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "OFL_close|SPY+QQQ+IWM", "n": 4, "net_usd": -67.47, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
