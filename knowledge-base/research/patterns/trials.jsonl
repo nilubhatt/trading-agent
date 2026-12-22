@@ -3511,3 +3511,5 @@
 {"key": "trend:half_limit|SPY+QQQ+IWM", "n": 2617, "net_usd": -2822.79, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
 {"key": "trend:tight_many|SPY+QQQ+IWM", "n": 2711, "net_usd": -2588.29, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
 {"key": "trend:tight_one|SPY+QQQ+IWM", "n": 1057, "net_usd": -1397.97, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "HPB_rule|SPY+QQQ+IWM", "n": 99, "net_usd": -961.0, "passed": false, "run": "2026-12-22", "stage": "live-engine", "step1_passed": false, "step1_rate": 0.4656}
+{"key": "HPB_close|SPY+QQQ+IWM", "n": 98, "net_usd": -1923.43, "passed": false, "run": "2026-12-22", "stage": "live-engine", "step1_passed": false, "step1_rate": 0.4656}
