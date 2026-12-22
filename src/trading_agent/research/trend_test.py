@@ -121,6 +121,20 @@ def index_bet_limit_off():
         cls._cluster_block = orig
 
 
+@contextmanager
+def index_bet_limit_on():
+    """Research only: switch the old 'one index bet per direction' check back on in memory, so
+    tests registered while it was live (Dec 17-21) still reproduce. Live code has it off since
+    Dec 22 (Nil's request)."""
+    from .. import engine as eng
+    orig = eng.INDEX_CLUSTER
+    eng.INDEX_CLUSTER = ("SPY", "QQQ", "IWM")
+    try:
+        yield
+    finally:
+        eng.INDEX_CLUSTER = orig
+
+
 def run_version(bars, base: dict, strat: str, exits: dict | None, overrides: dict | None = None,
                 account: dict | None = None, group: str = GROUP, symbols: list[str] | None = None,
                 equity: float = 100_000.0, rejections: dict | None = None) -> list[dict]:
@@ -384,7 +398,8 @@ def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool 
         days = sorted({session_day(b.ts) for b in bars})
         sessions = _sessions(bars)
         rej: dict = {}
-        t = run_version(bars, base, *REPEAT_HALF["half"], rejections=rej)
+        with index_bet_limit_on():
+            t = run_version(bars, base, *REPEAT_HALF["half"], rejections=rej)
         yrs = sorted({d[:4] for d in days})
         by_year = {y: round(sum(x["net"] for x in t if x["exit_day"][:4] == y), 2) for y in yrs}
         r["half_limit"] = {"net": round(sum(x["net"] for x in t), 2), "trades": len(t), "by_year": by_year,
@@ -395,7 +410,8 @@ def run_repeat(bars_all, base: dict, files=None, rw_days: int = 750, free: bool 
     if free:
         with index_bet_limit_off():
             return _run_repeat(bars_all, base, files, rw_days, REPEAT_FREE, side_table=False)
-    return _run_repeat(bars_all, base, files, rw_days, REPEAT, side_table=True)
+    with index_bet_limit_on():  # registered Dec 17 while the limit was live
+        return _run_repeat(bars_all, base, files, rw_days, REPEAT, side_table=True)
 
 
 def _run_repeat(bars_all, base: dict, files, rw_days: int, versions: dict, side_table: bool, extra_trials: int = 0) -> dict:

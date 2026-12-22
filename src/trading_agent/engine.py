@@ -46,8 +46,11 @@ from .universe import UNIVERSE, costs_for, group_of, sell_fees
 
 # -- Lessons Nil signed off on Dec 16 (live from Dec 17). Fixed in code: the nightly review
 # cannot loosen them. See knowledge-base/rules/lessons-dec-16.md.
-# 1. SPY, QQQ and IWM move together: one index bet per direction at a time.
-INDEX_CLUSTER = ("SPY", "QQQ", "IWM")
+# 1. REMOVED Dec 22 2026 at Nil's request: the "one index bet per direction" limit was not his
+#    rule (I wrote it from a Dec 16 lesson after his sign-off). SPY, QQQ and IWM may each hold a
+#    trade the same way at once. An empty tuple keeps _cluster_block as a no-op; the 1% daily
+#    stop and the rest of the risk gate are unchanged.
+INDEX_CLUSTER: tuple[str, ...] = ()
 # 3. A fill that already used this share of the stop room (price moved toward the stop before
 #    the fill) leaves a stop too tight to survive noise: the trade is closed at the next bar.
 MAX_FILL_DRIFT = 0.40

@@ -94,6 +94,15 @@ def test_index_bet_limit_off_is_temporary():
     assert set(tt.REPEAT_FREE) == {"free", "free_tight"}
 
 
+def test_index_bet_limit_on_is_temporary():
+    from trading_agent import engine as E
+    from trading_agent.research import trend_test as tt
+    assert E.INDEX_CLUSTER == ()
+    with tt.index_bet_limit_on():
+        assert E.INDEX_CLUSTER == ("SPY", "QQQ", "IWM")
+    assert E.INDEX_CLUSTER == ()
+
+
 def test_trend_repeat_half_versions_match_preregistration():
     from trading_agent.research import trend_test as tt
     assert list(tt.REPEAT_HALF) == ["half", "half_one", "full_one"]

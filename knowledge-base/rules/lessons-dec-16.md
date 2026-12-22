@@ -18,9 +18,15 @@ live trades over 5 sessions. Nil overrode that hold on Dec 16 at 22:24 UTC, in h
 
 ## The five rules
 
-1. **One index bet per direction.** SPY, QQQ and IWM move together, so when one already has an open
-   or waiting trade in a direction, the other two skip new entries that way. Opposite-direction
-   trades are still allowed. (Code: `INDEX_CLUSTER`, `Engine._cluster_block`.)
+1. **One index bet per direction: REMOVED Dec 22 2026.** This limit was not Nil's rule. The
+   learning expert noted on Dec 16 that SPY, QQQ and IWM firing together are close to one bet; I
+   (Claude) turned that note into a hard block after Nil's sign-off, which went further than what
+   he signed. Nil, Dec 22: "Who made the 1 index limit.. not me", then "yeah" to removing it from
+   live paper trading. Live from Tue Dec 22: SPY, QQQ and IWM may each hold a trade the same way
+   at once, so one bad index move can cost about $300 instead of $100; the 1% daily stop still
+   caps the day. Research can switch the old check back on in memory with
+   `research.trend_test.index_bet_limit_on()` so tests registered Dec 17-21 still reproduce.
+   (Code: `INDEX_CLUSTER = ()`; `Engine._cluster_block` is now a no-op.)
 2. **Lock in profit (give-back).** Once the best open profit reaches 1x the risk budget ($100), the
    stop keeps 50% of that best profit, and keeps rising with it. Exit settings `lock_from_r = 1.0`,
    `lock_keep_pct = 0.5` (human-only). The "half off at +$100, trail the rest" variant needs

@@ -1,6 +1,6 @@
 """Nil's five signed-off lessons from Dec 14-16 (his words, Dec 16: "all 5 are signed off by me").
 
-1. One index bet per direction: SPY, QQQ and IWM move together.
+1. One index bet per direction: REMOVED Dec 22 2026 at Nil's request (not his rule).
 2. Lock in profit: once the best open profit reaches lock_from_r x the risk budget, the stop
    keeps lock_keep_pct of it.
 3. Fill drift: a fill that used more than 40% of the stop room closes at the next bar.
@@ -55,14 +55,15 @@ def test_calendar_event_covers_its_groups_and_replays():
     assert "set_events" in open(__import__("trading_agent.engine", fromlist=["x"]).__file__).read()
 
 
-# -- 1. one index bet per direction -----------------------------------------------------------
-def test_second_index_etf_same_direction_is_blocked_but_opposite_is_not():
+# -- 1. one index bet per direction: REMOVED Dec 22 at Nil's request ---------------------------
+def test_index_etfs_may_each_trade_the_same_direction():
+    from trading_agent import engine as E
+    assert E.INDEX_CLUSTER == ()
     eng = _engine()
     eng.pending["SPY"] = EnterAction("SPY", Side.LONG, 10, 600.0, "orb_placeholder", "test")
-    assert eng._cluster_block("QQQ", Side.LONG) is not None
-    assert eng._cluster_block("IWM", Side.LONG) is not None
+    assert eng._cluster_block("QQQ", Side.LONG) is None
+    assert eng._cluster_block("IWM", Side.LONG) is None
     assert eng._cluster_block("QQQ", Side.SHORT) is None
-    assert eng._cluster_block("GLD", Side.LONG) is None
 
 
 # -- 4. costs ---------------------------------------------------------------------------------
