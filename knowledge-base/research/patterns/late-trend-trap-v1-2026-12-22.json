@@ -1,0 +1,144 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "pbo": 1.0,
+ "n_trials": 3499,
+ "strong_days_total": 1283,
+ "verdict": {
+  "rule": {
+   "net": 0,
+   "trades": 0,
+   "win_rate": 0.0,
+   "avg_trade": 0.0,
+   "by_year": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0
+   },
+   "years_up": "0/9",
+   "random": {
+    "runs": 0,
+    "beat": null,
+    "candidate_net": 0
+   },
+   "random_direction": {
+    "runs": 0,
+    "beat": null,
+    "candidate_net": 0
+   },
+   "strong_split": {
+    "strong_trades": 0,
+    "strong_with_move": 0,
+    "strong_net": 0,
+    "other_trades": 0,
+    "other_net": 0,
+    "other_win_rate": 0.0
+   },
+   "deflated_sharpe": 0.0,
+   "checks": {
+    "net": false,
+    "years": false,
+    "beat_random": false,
+    "pbo": false,
+    "deflated_sharpe": false,
+    "min_trades": false,
+    "other_days_positive": false,
+    "beat_random_direction": false,
+    "random_walk_gate": false
+   },
+   "desk_bar": false,
+   "facts": {},
+   "passed": false
+  },
+  "close": {
+   "net": 0,
+   "trades": 0,
+   "win_rate": 0.0,
+   "avg_trade": 0.0,
+   "by_year": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0
+   },
+   "years_up": "0/9",
+   "random": {
+    "runs": 0,
+    "beat": null,
+    "candidate_net": 0
+   },
+   "random_direction": {
+    "runs": 0,
+    "beat": null,
+    "candidate_net": 0
+   },
+   "strong_split": {
+    "strong_trades": 0,
+    "strong_with_move": 0,
+    "strong_net": 0,
+    "other_trades": 0,
+    "other_net": 0,
+    "other_win_rate": 0.0
+   },
+   "deflated_sharpe": 0.0,
+   "checks": {
+    "net": false,
+    "years": false,
+    "beat_random": false,
+    "pbo": false,
+    "deflated_sharpe": false,
+    "min_trades": false,
+    "other_days_positive": false,
+    "beat_random_direction": false,
+    "random_walk_gate": false
+   },
+   "desk_bar": false,
+   "facts": {},
+   "passed": false
+  }
+ },
+ "random_walk": {
+  "rule": {
+   "trades": 7,
+   "net": 337.8,
+   "random": {
+    "runs": 200,
+    "beat": 0.96,
+    "candidate_net": 337.8,
+    "random_median": 18.62
+   },
+   "ok": false
+  },
+  "close": {
+   "trades": 7,
+   "net": 337.8,
+   "random": {
+    "runs": 200,
+    "beat": 0.96,
+    "candidate_net": 337.8,
+    "random_median": 18.62
+   },
+   "ok": false
+  }
+ }
+}
