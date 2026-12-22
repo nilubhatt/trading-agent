@@ -57,3 +57,18 @@ green, worst day, beat random, cost share of the target and of the $25 risk, sig
   (half_ref; not a new trial, not judged).
 
 Code: src/trading_agent/research/trend_test.py (`--name repeat-halfstop`, action `trend`).
+
+## Status: FAILED (Dec 22 2026, run 50946892915; final, no re-tuning)
+
+Results: knowledge-base/research/patterns/trend-day-repeat-halfstop-2026-12-22.md.
+
+- tight_many: -$2,588 over 2016-2024 (2,711 trades, 2.9 a traded day, most 14), 3/9 years up, beat random
+  19%. Win rate 30% against 32% needed; 38% of traded days green; worst day -$138.
+- tight_one: -$1,398 (1,057 trades), 3/9 years, beat random 22%, 30% of traded days green, worst day -$67.
+- PBO 0.58, deflated Sharpe 0.00.
+- Wiggle-outs: 35% of stopped-out trades (641 of 1,823) still reached the target price later the same day,
+  against 32% with the old stop (half_ref re-run: -$4,998, same as Dec 22).
+- Costs about $1 a trade, 3% of the $25 risk. The live cost check (over 10% of risk = $2.50) turned down
+  hundreds more signals than at $50, which is most of why it traded less and lost less than the old stop.
+- Trial log: the trend-day tests since Dec 17 had not been written to research/patterns/trials.jsonl; all 14
+  were added on Dec 22 (file now 3,513). No verdict changes (every deflated Sharpe was 0.00).

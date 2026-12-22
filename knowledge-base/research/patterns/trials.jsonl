@@ -3497,3 +3497,17 @@
 {"key": "TRO_close|SPY+QQQ+IWM", "n": 17, "net_usd": -586.15, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
 {"key": "LTT_rule|SPY+QQQ+IWM", "n": 0, "net_usd": 0, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
 {"key": "LTT_close|SPY+QQQ+IWM", "n": 0, "net_usd": 0, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "trend:live|SPY+QQQ+IWM", "n": 497, "net_usd": -770.19, "passed": false, "run": "2026-12-17", "stage": "live-engine"}
+{"key": "trend:wide|SPY+QQQ+IWM", "n": 463, "net_usd": 120.84, "passed": false, "run": "2026-12-17", "stage": "live-engine"}
+{"key": "trend:ctx_live|SPY+QQQ+IWM", "n": 303, "net_usd": 261.64, "passed": false, "run": "2026-12-17", "stage": "live-engine"}
+{"key": "trend:ctx_wide|SPY+QQQ+IWM", "n": 285, "net_usd": 1096.2, "passed": false, "run": "2026-12-17", "stage": "live-engine"}
+{"key": "trend:pct|SPY+QQQ+IWM", "n": 2069, "net_usd": -1692.85, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "trend:pct_tight|SPY+QQQ+IWM", "n": 430, "net_usd": 93.08, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "trend:free|SPY+QQQ+IWM", "n": 3270, "net_usd": -2035.83, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "trend:free_tight|SPY+QQQ+IWM", "n": 575, "net_usd": 27.13, "passed": false, "run": "2026-12-18", "stage": "live-engine"}
+{"key": "trend:half|SPY+QQQ+IWM", "n": 4017, "net_usd": -4997.81, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "trend:half_one|SPY+QQQ+IWM", "n": 1356, "net_usd": -788.86, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "trend:full_one|SPY+QQQ+IWM", "n": 1356, "net_usd": 395.57, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "trend:half_limit|SPY+QQQ+IWM", "n": 2617, "net_usd": -2822.79, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "trend:tight_many|SPY+QQQ+IWM", "n": 2711, "net_usd": -2588.29, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
+{"key": "trend:tight_one|SPY+QQQ+IWM", "n": 1057, "net_usd": -1397.97, "passed": false, "run": "2026-12-22", "stage": "live-engine"}
