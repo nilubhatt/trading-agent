@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 5,
+  "version": 7,
   "account": {
     "risk_per_trade_usd": 100,
     "max_notional_per_trade": 50000,
@@ -35,7 +35,13 @@
         "check_from_minutes": 15,
         "lookback_days": 10,
         "min_history_days": 5,
-        "min_setup_quality": 0.5
+        "min_setup_quality": 0.5,
+        "chop_filter": false,
+        "wild_pace": 1.5,
+        "chop_min_bars": 6,
+        "trend_efficiency": 0.5,
+        "trend_max_mid_crosses": 2,
+        "wild_trend_with_only": false
       },
       "bias": {
         "trend_filter": false,
@@ -185,6 +191,156 @@
             "by": "human:nil",
             "on": "2026-12-17"
           }
+        },
+        "trend_day_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_day_pullback_ctx": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat_tight": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat_halfstop": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "early_extreme_reversal": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "early_extreme_reversal_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "noise_band_breakout": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "noise_band_breakout_band": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_range_breakout": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_range_breakout_direct": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "gap_ema_continuation": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "gap_ema_continuation_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "h2_trend_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "h2_trend_pullback_nodaily": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "ema60_double": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "ema60_double_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "tr_open_edge": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "tr_open_edge_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_trend_trap": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_trend_trap_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "half_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "half_pullback_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "final_flag_fail": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "final_flag_fail_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_bounce_late": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_bounce_late_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_fade_late": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_fade_late_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "qqq_pair": {
+          "enabled": false,
+          "params": {},
+          "approval": null
         }
       }
     },
@@ -212,7 +368,13 @@
         "check_from_minutes": 15,
         "lookback_days": 10,
         "min_history_days": 5,
-        "min_setup_quality": 0.5
+        "min_setup_quality": 0.5,
+        "chop_filter": false,
+        "wild_pace": 1.5,
+        "chop_min_bars": 6,
+        "trend_efficiency": 0.5,
+        "trend_max_mid_crosses": 2,
+        "wild_trend_with_only": false
       },
       "bias": {
         "trend_filter": false,
@@ -359,6 +521,156 @@
           "enabled": false,
           "params": {},
           "approval": null
+        },
+        "trend_day_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_day_pullback_ctx": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat_tight": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat_halfstop": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "early_extreme_reversal": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "early_extreme_reversal_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "noise_band_breakout": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "noise_band_breakout_band": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_range_breakout": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_range_breakout_direct": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "gap_ema_continuation": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "gap_ema_continuation_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "h2_trend_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "h2_trend_pullback_nodaily": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "ema60_double": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "ema60_double_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "tr_open_edge": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "tr_open_edge_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_trend_trap": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_trend_trap_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "half_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "half_pullback_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "final_flag_fail": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "final_flag_fail_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_bounce_late": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_bounce_late_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_fade_late": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_fade_late_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "qqq_pair": {
+          "enabled": false,
+          "params": {},
+          "approval": null
         }
       }
     },
@@ -386,7 +698,13 @@
         "check_from_minutes": 15,
         "lookback_days": 10,
         "min_history_days": 5,
-        "min_setup_quality": 0.5
+        "min_setup_quality": 0.5,
+        "chop_filter": false,
+        "wild_pace": 1.5,
+        "chop_min_bars": 6,
+        "trend_efficiency": 0.5,
+        "trend_max_mid_crosses": 2,
+        "wild_trend_with_only": false
       },
       "bias": {
         "trend_filter": true,
@@ -536,6 +854,156 @@
             "by": "human:nil",
             "on": "2026-12-17"
           }
+        },
+        "trend_day_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_day_pullback_ctx": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat_tight": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "trend_repeat_halfstop": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "early_extreme_reversal": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "early_extreme_reversal_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "noise_band_breakout": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "noise_band_breakout_band": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_range_breakout": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_range_breakout_direct": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "gap_ema_continuation": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "gap_ema_continuation_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "h2_trend_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "h2_trend_pullback_nodaily": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "ema60_double": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "ema60_double_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "tr_open_edge": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "tr_open_edge_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_trend_trap": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "late_trend_trap_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "half_pullback": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "half_pullback_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "final_flag_fail": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "final_flag_fail_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_bounce_late": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_bounce_late_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_fade_late": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "open_fade_late_close": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
+        "qqq_pair": {
+          "enabled": false,
+          "params": {},
+          "approval": null
         }
       }
     }
@@ -544,6 +1012,21 @@
     "UNG": {
       "sizing": {
         "risk_scale": 0.5
+      }
+    },
+    "QQQ": {
+      "strategies": {
+        "qqq_pair": {
+          "enabled": true,
+          "approval": {
+            "by": "human:nil",
+            "on": "2026-12-22"
+          }
+        },
+        "climax_range_fade": {
+          "enabled": false,
+          "approval": null
+        }
       }
     }
   }
