@@ -129,3 +129,7 @@ stop-hit share on real data and on the walk, results by year, by ETF and by side
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 22 2026, run 50939014486): FAILED, final
+
+Only 13 trades in nine years (needs 300): rule -$169 (23% wins, 2/9 years up, beat random 22%), control -$24. A morning double test of the 60-minute EMA after opening on its far side almost never lines up. Full report: knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md. The rule stays off; no re-tuning.

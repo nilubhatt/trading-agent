@@ -89,3 +89,12 @@ meets the combined desk's joining test (net > 0 and beat random 95%).
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's signature.
 Nothing live changes in this round. A fail is final for that set's exits: no re-tuning of these pairs.
+
+## Result (Dec 22 2026, run 50956717170): no entry set passed
+
+On the unseen years 2019-2024, with the pair picked each year from earlier years only:
+- **NBB** (noise-band breakout, SPY/QQQ): $1,768 a year ($10,609, 1,142 trades), up in 4 of 6 years, 42% of trading days green, worst drop -$1,838, beat random 100%, deflated Sharpe 0.34. Failed years up and deflated Sharpe. From 2021 the pick was E3 (1R stop, hold to 15:55), which was also the best pair over 2016-2024 ($14,759 vs $11,886 for its own trail).
+- **B9A** (Brooks hourly confluence, QQQ): $861 a year ($5,167, 644 trades), up in 5 of 6 years, 54% green days, worst drop -$1,336, beat random 100%, deflated Sharpe 0.13, PBO 0.26. Failed deflated Sharpe and PBO. Its own exit (no stop, hold to 15:55) stayed best.
+- No Dec 21 candidate beat random, so there was no third set.
+
+What it shows: on both entry sets, holding to the close beat every fixed target (1R, 2R, breakeven, 30-minute scalp, wide or tight stops); the 1R scalp won 53-55% of the time but made the least. Noise-band entries made most of their move early: QQQ entries before 10:30 reached +1R before -1R 59% of the time, after 14:00 only 47%. Both sets meet the combined desk's joining test (net > 0 and beat random 95% on unseen years). Full report: knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md. These pairs are not re-tuned.

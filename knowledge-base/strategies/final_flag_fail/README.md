@@ -74,3 +74,7 @@ combined desk's joining test).
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 22 2026, run 50950955116): FAILED, final
+
+Only 10 trades in nine years (needs 300): rule -$120 (30% wins, 1/9 years up, beat random 28%), control -$231. Full report: knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md. The rule stays off; no re-tuning.

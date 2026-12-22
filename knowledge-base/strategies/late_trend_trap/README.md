@@ -137,3 +137,7 @@ A fail is final: no re-tuning; a new idea needs a new page.
 
 Trades, win rate, average win and loss, exits by reason (share of stops hit), cost per trade as a share of risk,
 results by year, by ETF and by side, and the strong-trend-day split for both versions.
+
+## Result (Dec 22 2026, run 50945767682): FAILED, final
+
+No trades at all in nine years, on real data or on the random walk. The conditions nearly rule each other out: a late pullback 1.5 times deeper than the day's earlier largest one, on a day closing in its top 30% at 14:00, that still holds the upper half of the day. Full report: knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md. The rule stays off; no re-tuning.

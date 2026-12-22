@@ -73,3 +73,7 @@ combined desk's joining test).
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 22 2026, run 50953316507): FAILED, final
+
+Only 4 trades in nine years (needs 300): rule -$65, 0/9 years up, beat random 22%. Full report: knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md. The rule stays off; no re-tuning.

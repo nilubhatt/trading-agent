@@ -76,3 +76,7 @@ combined desk's joining test).
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 22 2026, run 50939160996): FAILED, final
+
+Only 17 trades in nine years (needs 300): rule -$629 (12% wins, 0/9 years up, beat random 0%, target never reached), control -$586. Quiet trading-range opens with an opening range of 2 x R20 or more almost never happen. Full report: knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md. The rule stays off; no re-tuning.

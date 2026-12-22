@@ -86,3 +86,7 @@ combined desk's joining test).
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning; a new idea needs a new page.
+
+## Result (Dec 22 2026, run 50948860478): FAILED, final
+
+FAILED at step 1, so the 50%-pullback idea is closed. On 2,005 fills the target came before the stop 46.6% of the time (752 vs 863; 390 open at 15:55), against 48.5% on the random walk (z = -0.95). Brooks's 60/40 claim did not hold on SPY, QQQ or IWM in any year or either way. Full report: knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md. The rule stays off; no re-tuning.

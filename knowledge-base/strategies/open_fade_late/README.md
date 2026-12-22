@@ -122,3 +122,7 @@ share of risk, results by year, by ETF and by way.
 
 A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's
 signature. A fail is final: no re-tuning, and the open-as-a-magnet idea is closed.
+
+## Result (Dec 22 2026, run 50955238253): FAILED, final
+
+Only 4 trades in nine years (needs 300): rule +$21 (2/9 years up, beat random 58%), control -$67. As pre-registered, the open-as-a-magnet idea is closed. Full report: knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md. The rule stays off; no re-tuning.
