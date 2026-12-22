@@ -500,7 +500,11 @@ def cmd_research(a) -> int:
         if base is None:
             from . import params as _pm
             base = _pm.default_params()
-        res = ct.run(bars, base, files)
+        # the Dec 21 candidates were pre-registered while the one-index-bet limit was live (removed from
+        # live trading Dec 22): keep it on here so every candidate runs exactly as written down
+        from .research.trend_test import index_bet_limit_on
+        with index_bet_limit_on():
+            res = ct.run(bars, base, files)
         md = ct.report(res, stamp)
         out = f"knowledge-base/research/patterns/{ct.FILE_PREFIX}-{a.name + '-' if a.name else ''}{stamp}"
         files.write(out + ".md", md, f"{ct.FILE_PREFIX} test")
