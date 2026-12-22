@@ -71,6 +71,13 @@ jobs:
       - name: AWS -> repo (data, journal, review results, signed settings)
         run: eval aws s3 sync "s3://$BUCKET/repo/" . --no-progress $(PYTHONPATH=src python -m trading_agent.sync_paths s3-to-repo)
 
+      - name: Signed files, always a fresh copy (the sync above can skip a same-size file)
+        run: |
+          # read-only toward the bucket: copies the signed settings and rule table down, never up
+          for f in config/params.json config/params.sig config/rulebook.json config/rulebook.sig; do
+            aws s3 cp "s3://$BUCKET/repo/$f" "$f" --no-progress --only-show-errors 2>/dev/null || echo "no $f in the bucket"
+          done
+
       - name: Commit what AWS wrote
         run: |
           git config user.name "trading-agent sync"
