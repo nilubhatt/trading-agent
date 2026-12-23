@@ -83,7 +83,7 @@ jobs:
           git config user.name "trading-agent sync"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # add only folders that exist: one missing folder makes "git add" add nothing at all
-          for d in data signals knowledge-base review control audit reports config; do [ -e "$d" ] && git add -A "$d"; done
+          for d in data signals knowledge-base review control audit reports config decisions; do [ -e "$d" ] && git add -A "$d"; done
           if git diff --cached --quiet; then echo "nothing new from AWS"; exit 0; fi
           git commit -q -m "Sync from AWS $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do

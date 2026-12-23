@@ -32,6 +32,8 @@ AWS_OWNED = [
     "review/inbox/*/learning-packet.md",
     "audit/",
     "reports/",
+    # the bar-by-bar decision log (features, rule, signals, actions per ETF per bar); Nil "Yes, add the log" Dec 23
+    "decisions/",
     "config/params.json",
     "config/params.sig",
     "config/rulebook.json",

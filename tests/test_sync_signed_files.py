@@ -21,3 +21,10 @@ def test_sync_copies_signed_files_down_every_run():
 def test_signed_files_stay_aws_owned():
     for f in SIGNED:
         assert f in sync_paths.AWS_OWNED
+
+
+def test_decision_log_comes_back_from_aws():
+    assert "decisions/" in sync_paths.AWS_OWNED
+    assert "'decisions/*'" in " ".join(repr(a) for a in sync_paths.s3_to_repo_args())
+    wf = (ROOT / ".github/workflows/sync.yml").read_text()
+    assert "reports config decisions; do" in wf
