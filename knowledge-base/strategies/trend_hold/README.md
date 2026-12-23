@@ -49,3 +49,16 @@ and the comparison with SPY buy-and-hold in dollars, at equal exposure and at eq
 
 A pass earns 3 independent reviewers, then one vault run, then Nil's decision (holding overnight would also change
 the live rule "flat by the close", which is his call). A fail is final for these rules.
+
+## Result (Dec 23 2026, run 51223591102): nothing passed; final for these rules
+
+From 2016-06-27. SPY in up-trends + QQQ pair: $11,379 a year, up 7 of 9 years, worst drop -$20,910, yearly Sharpe
+1.05; SPY in up-trends alone $9,751 a year, Sharpe 0.90; 8 funds + pair $7,530 a year, 8 of 9 years, worst drop
+-$14,199 and the only one that never hit the 10% stop. SPY bought and held: $25,993 a year, worst drop -$63,846,
+Sharpe 0.81, hit the 10% stop on 2018-02-08. All four FAILED beat-random (0-4%: random holding spells of the same
+length in the same year did as well) and deflated Sharpe (0.04-0.30); the two without the pair also had too few
+trades. Hard years: worst drop in 2020 -$12,799 (SPY + pair) vs -$60,482 bought and held; 2022 -$10,496 vs -$63,846;
+missed most of the 2019 rise (+$746 vs +$40,368). Caveat: these rules put a fixed $ amount in at each entry, so their
+dollars don't compound the way buy-and-hold's do; Sharpe and worst drop are the fairer comparison. Report:
+knowledge-base/research/patterns/trend-hold-2026-12-23.md. Diagnosis that led here:
+knowledge-base/research/patterns/diagnosis-2026-12-23.md.
