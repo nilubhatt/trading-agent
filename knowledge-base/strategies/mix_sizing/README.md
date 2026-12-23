@@ -32,3 +32,14 @@ his 1% day stop costs; that is not a pick.
 
 For each mix at its largest allowed size: average month, worst drop, worst year, years up, worst day, each piece's
 size, and the limit that binds; how far the best is from $1,100 a month.
+
+## Result (Dec 23 2026, run 51394031460; report knowledge-base/research/patterns/mix-sizing-2026-12-23.md)
+
+Fresh count now 20 (old count on record 3,552). Sized on the same years it is judged on, so it flatters.
+- Best: M1 (QQQ pair x1.51, overnight hold $9,675 a fund): $389 a month, worst drop -$2,612, worst year 2019 (+$836),
+  9 of 9 years up, Sharpe 1.95. $711 a month short of $1,100. Its worst day sits exactly at the $1,000 limit, so there
+  is no room on that rule, and $9,675 a fund is above the overnight hold's own room limit ($5,000 a fund, from the
+  1987-size night), so the honest figure is a little lower.
+- What limits it: Nil's 1% day stop binds for every mix. Without it (information only) the best is M2 at $865 a month,
+  where the $6,000 worst-drop room and the pair's 3x cap bind instead. So even without the day stop, $1,100 a month
+  isn't reachable with these pieces inside the 10% stop with room: the strategies, not only the rules, are the limit.
