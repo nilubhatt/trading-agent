@@ -95,8 +95,10 @@ def _engine(params, early=None, halted=False):
                            guard=SimpleNamespace(state=SimpleNamespace(halted=halted, day_halted=False)))
 
 
-def test_off_without_the_guardrail_exception(tmp_path):
-    assert on.caps() is None   # the locked exception is not in guardrails.py yet
+def test_off_without_the_guardrail_exception(tmp_path, monkeypatch):
+    for n in ("OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", "OVERNIGHT_MAX_NOTIONAL_TOTAL"):
+        monkeypatch.delattr(guardrails, n, raising=False)   # as on main until Nil says yes to the exact lines
+    assert on.caps() is None
     files, b, state = LocalFileStore(tmp_path), Broker(), {}
     on.evening(b, state, _engine(_params("SPY")), files, DAY, et(15, 56), None, _log)
     assert b.sent == []
