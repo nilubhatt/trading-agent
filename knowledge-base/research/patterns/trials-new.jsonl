@@ -12,3 +12,5 @@
 {"key": "CH|PAIR+CR1", "net_usd": 24457.57, "passed": false, "run": "2026-12-23", "stage": "crash-hold"}
 {"key": "CH|CR2", "net_usd": 11550.27, "passed": true, "run": "2026-12-23", "stage": "crash-hold"}
 {"key": "CH|PAIR+CR2", "net_usd": 24726.92, "passed": true, "run": "2026-12-23", "stage": "crash-hold"}
+{"key": "FL2|ON_NOSELL", "net_usd": 8816.63, "passed": false, "run": "2026-12-23", "stage": "overnight-vaultprep"}
+{"key": "FL2|PAIR+ON_NOSELL", "net_usd": 21993.28, "passed": false, "run": "2026-12-23", "stage": "overnight-vaultprep"}
