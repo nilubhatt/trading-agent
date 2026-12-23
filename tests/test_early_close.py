@@ -59,12 +59,16 @@ def test_flatten_on_the_clock_after_the_flat_time():
     close = datetime(2026, 12, 14, 18, 0, tzinfo=timezone.utc)
     at_1240 = datetime(2026, 12, 14, 17, 40, tzinfo=timezone.utc)
     at_1256 = datetime(2026, 12, 14, 17, 56, tzinfo=timezone.utc)
-    assert runner.early_close_actions(engine, Clock(True, at_1240, at_1240, close), at_1240) == []
-    acts = runner.early_close_actions(engine, Clock(True, at_1256, at_1256, close), at_1256)
+    assert runner.close_out_actions(engine, Clock(True, at_1240, at_1240, close), at_1240) == []
+    acts = runner.close_out_actions(engine, Clock(True, at_1256, at_1256, close), at_1256)
     assert [a.symbol for a in acts] == ["GLD"] and "early close" in acts[0].reason
-    # an ordinary day never triggers it
+    # an ordinary day doesn't close at 12:56, but does at 15:55 on the clock
     normal = datetime(2026, 12, 14, 21, 0, tzinfo=timezone.utc)
-    assert runner.early_close_actions(engine, Clock(True, at_1256, at_1256, normal), at_1256) == []
+    engine2, *_ = _setup()
+    assert runner.close_out_actions(engine2, Clock(True, at_1256, at_1256, normal), at_1256) == []
+    at_1555 = datetime(2026, 12, 14, 20, 55, tzinfo=timezone.utc)
+    acts = runner.close_out_actions(engine2, Clock(True, at_1555, at_1555, normal), at_1555)
+    assert [a.symbol for a in acts] == ["GLD"] and acts[0].reason == "flat by the close"
 
 
 def test_a_whole_early_close_session_ends_flat_before_1_pm(tmp_path):
