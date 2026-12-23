@@ -21,8 +21,16 @@ DAILY_LOSS_LIMIT_PCT = 0.01
 # Only a human can clear this (``trading-agent reset-halt``).
 MAX_DRAWDOWN_PCT = 0.10
 
-# Flat by the close: every position is closed by this time (US/Eastern). No overnight risk.
+# Flat by the close: every position is closed by this time (US/Eastern), except the overnight hold below.
 FLATTEN_BY_ET = time(15, 55)
+
+# The one exception to flat by the close (Nil, <date he says yes>): the overnight hold may keep SPY, QQQ and IWM from
+# its 15:55 buy to the next session's open, at most $9,700 a fund and $29,100 in all. Every other strategy, and
+# anything above these caps, is still closed by FLATTEN_BY_ET.
+OVERNIGHT_STRATEGY = "overnight_hold"
+OVERNIGHT_SYMBOLS = frozenset({"SPY", "QQQ", "IWM"})
+OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL = 9_700.0
+OVERNIGHT_MAX_NOTIONAL_TOTAL = 29_100.0
 
 # Paper trading only. The live broker refuses any other endpoint.
 ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
@@ -38,7 +46,8 @@ HARD_MAX_TRADES_PER_DAY = 30
 LOCKED_NAMES = frozenset(
     {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL",
      "HARD_MAX_RISK_PER_TRADE_USD", "HARD_MAX_NOTIONAL_PER_TRADE", "HARD_MAX_OPEN_POSITIONS",
-     "HARD_MAX_TRADES_PER_DAY"}
+     "HARD_MAX_TRADES_PER_DAY", "OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS",
+     "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", "OVERNIGHT_MAX_NOTIONAL_TOTAL"}
 )
 
 

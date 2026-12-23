@@ -14,6 +14,10 @@ def test_guardrail_values_are_pinned():
     assert guardrails.HARD_MAX_NOTIONAL_PER_TRADE == 100_000.0
     assert guardrails.HARD_MAX_OPEN_POSITIONS == 6
     assert guardrails.HARD_MAX_TRADES_PER_DAY == 30
+    assert guardrails.OVERNIGHT_STRATEGY == "overnight_hold"
+    assert guardrails.OVERNIGHT_SYMBOLS == frozenset({"SPY", "QQQ", "IWM"})
+    assert guardrails.OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL == 9_700.0
+    assert guardrails.OVERNIGHT_MAX_NOTIONAL_TOTAL == 29_100.0
 
 
 def test_guardrails_are_not_tunable():
