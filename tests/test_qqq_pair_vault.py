@@ -50,3 +50,15 @@ def test_dry_run_module_on_a_seen_year(monkeypatch):
     shifted = [b for b in shifted if b.ts.date().isoformat() < "2025-01-01"]
     r = qc.run(shifted, base)
     assert "design_path_2024_net" in r and "dry run on 2024" in qc.report(r, "x") and qc.trial_lines(r, "x") == ""
+
+
+def test_gap_split_runs_and_restores_the_engine():
+    import trading_agent.engine as E
+    import trading_agent.sizing as S
+    from trading_agent.research import qqq_pair_gap_test as gp
+    before = (E.Engine._news_block, E.MAX_COST_SHARE, S.ENTRY_SLIP_ATR, S.ENTRY_SLIP_MIN_USD)
+    base = json.loads((ROOT / "config" / "params.json").read_text())
+    r = gp.run(vol_shock_walk(["QQQ"], date(2001, 1, 2), 150, seed=9), base)
+    assert len(r["live"]) == 6 and len(r["research"]) == 2
+    assert (E.Engine._news_block, E.MAX_COST_SHARE, S.ENTRY_SLIP_ATR, S.ENTRY_SLIP_MIN_USD) == before
+    assert "why the live version" in gp.report(r, "x") and gp.trial_lines(r, "x") == ""
