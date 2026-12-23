@@ -1,0 +1,274 @@
+{
+ "day": "2026-12-23",
+ "symbols": {
+  "SPY": {
+   "prior_close": 728.7,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": null,
+   "direction": "unclear",
+   "trend": {
+    "direction": "up",
+    "strength": 0.83,
+    "days": 3,
+    "why": "up-leg for 3 sessions"
+   },
+   "volatility": "normal",
+   "inputs": [],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  },
+  "QQQ": {
+   "prior_close": 669.19,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": null,
+   "direction": "unclear",
+   "trend": {
+    "direction": "up",
+    "strength": 0.87,
+    "days": 4,
+    "why": "up-leg for 4 sessions"
+   },
+   "volatility": "normal",
+   "inputs": [],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  },
+  "IWM": {
+   "prior_close": 265.58,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": null,
+   "direction": "unclear",
+   "trend": {
+    "direction": "up",
+    "strength": 0.17,
+    "days": 2,
+    "why": "up-leg for 2 sessions"
+   },
+   "volatility": "normal",
+   "inputs": [],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  },
+  "XLK": {
+   "prior_close": 164.74,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": null,
+   "direction": "unclear",
+   "trend": {
+    "direction": "none",
+    "strength": 0.79,
+    "days": 0,
+    "why": "no clear multi-day direction"
+   },
+   "volatility": "normal",
+   "inputs": [],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  },
+  "XLF": {
+   "prior_close": 55.25,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": null,
+   "direction": "unclear",
+   "trend": {
+    "direction": "up",
+    "strength": 0.39,
+    "days": 2,
+    "why": "up-leg for 2 sessions"
+   },
+   "volatility": "normal",
+   "inputs": [],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  },
+  "XLE": {
+   "prior_close": 61.45,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": null,
+   "direction": "unclear",
+   "trend": {
+    "direction": "up",
+    "strength": 0.55,
+    "days": 2,
+    "why": "up-leg for 2 sessions"
+   },
+   "volatility": "normal",
+   "inputs": [],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  },
+  "UNG": {
+   "prior_close": 10.31,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": 0.5,
+   "direction": "up",
+   "trend": {
+    "direction": "none",
+    "strength": -0.49,
+    "days": 0,
+    "why": "no clear multi-day direction"
+   },
+   "volatility": "normal",
+   "inputs": [
+    "14-day heating demand +28 degree days vs yesterday's forecast"
+   ],
+   "headlines": 0,
+   "conviction": {
+    "score": 1,
+    "high": false,
+    "direction": null,
+    "reasons": [
+     "an outside driver agrees"
+    ]
+   }
+  },
+  "GLD": {
+   "prior_close": 329.68,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0,
+   "score": -0.06,
+   "direction": "flat",
+   "trend": {
+    "direction": "down",
+    "strength": -0.64,
+    "days": 3,
+    "why": "down-leg for 3 sessions"
+   },
+   "volatility": "normal",
+   "inputs": [
+    "trend down-leg for 3 sessions"
+   ],
+   "headlines": 0,
+   "conviction": {
+    "score": 0,
+    "high": false,
+    "direction": null,
+    "reasons": []
+   }
+  }
+ },
+ "groups": {
+  "equity_index": {
+   "direction": "unclear",
+   "volatility": "normal",
+   "events": [],
+   "high_impact_day": false
+  },
+  "sectors": {
+   "direction": "unclear",
+   "volatility": "normal",
+   "events": [
+    {
+     "time": "10:30",
+     "name": "EIA weekly oil inventories (usual day; holiday weeks can shift it)",
+     "groups": [
+      "sectors"
+     ],
+     "impact": "medium",
+     "symbols": [
+      "XLE"
+     ]
+    }
+   ],
+   "high_impact_day": false
+  },
+  "commodities": {
+   "direction": "mixed",
+   "volatility": "normal",
+   "events": [],
+   "high_impact_day": false
+  }
+ },
+ "overseas": [],
+ "futures": [],
+ "events": [
+  {
+   "time": "10:30",
+   "name": "EIA weekly oil inventories (usual day; holiday weeks can shift it)",
+   "groups": [
+    "sectors"
+   ],
+   "impact": "medium",
+   "symbols": [
+    "XLE"
+   ]
+  }
+ ],
+ "eia_storage": null,
+ "weather": {
+  "hdd_14d": 412.2,
+  "cities": 6,
+  "revision": 27.5
+ },
+ "as_of": "04:00 ET",
+ "news": [],
+ "missing": [
+  "Nikkei 225 (ValueError)",
+  "Hang Seng (ValueError)",
+  "DAX (ValueError)",
+  "FTSE 100 (ValueError)",
+  "CAC 40 (ValueError)",
+  "S&P 500 futures (ValueError)",
+  "Nasdaq 100 futures (ValueError)",
+  "EIA gas storage numbers (no EIA API key stored yet)"
+ ],
+ "drivers": {
+  "UUP": {
+   "prior_close": 29.68,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0
+  },
+  "IEF": {
+   "prior_close": 90.76,
+   "last": null,
+   "gap_pct": null,
+   "premarket_volume": 0
+  }
+ }
+}
