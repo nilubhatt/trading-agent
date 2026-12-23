@@ -185,7 +185,7 @@ def test_auction_sale_not_filled_is_cancelled_then_sold_at_market(tmp_path, exce
     on.morning(b, st, files, nxt, et(9, 33, nxt), _log)
     assert b.cancelled and len(b.sent) == 1                 # no second sale while the first may still fill
     on.morning(b, st, files, nxt, et(9, 34, nxt), _log)
-    assert b.sent[-1][1:5] == ("sell", 21, "ta-on-mkt-2026-12-29-IWM", "day")
+    assert b.sent[-1][1:5] == ("sell", 21, "ta-on-mkt-2026-12-29-IWM-1", "day")
     assert on.morning(b, st, files, nxt, et(9, 35, nxt), _log) == set()
 
 
@@ -251,3 +251,41 @@ def test_runner_sells_overnight_shares_at_the_open_without_a_leftover_alert(tmp_
     assert "left open from an earlier session" not in journal
     assert on.read_holdings(files)["SPY"]["sold"] is True
     assert json.loads(files.read(on.FILLS))[0]["symbol"] == "SPY"
+
+
+def test_rejected_market_sale_is_sent_again_and_unreadable_sale_waits(tmp_path):
+    files, b = LocalFileStore(tmp_path), Broker()
+    nxt = "2026-12-29"
+    on.write_holdings(files, {"SPY": {"buy_day": DAY, "qty": 8, "buy_fill": 600.0, "sold": False}})
+    b.pos["SPY"] = 8
+    st = {}
+    on.morning(b, st, files, nxt, et(9, 33, nxt), _log)           # no auction sale: market sale at once
+    first = b.sent[-1][5]
+    b.pos["SPY"] = 8                                               # pretend it did not fill...
+    b.orders[first].status = "rejected"
+    b.orders[first].filled_qty = 0
+    on.morning(b, st, files, nxt, et(9, 34, nxt), _log)
+    assert len(b.sent) == 2 and b.sent[-1][1] == "sell"           # ...so it is sent again
+    real = b.order
+    b.order = lambda oid: (_ for _ in ()).throw(RuntimeError("timeout"))
+    on.morning(b, st, files, nxt, et(9, 35, nxt), _log)
+    assert len(b.sent) == 2                                        # never a blind second sale
+    b.order = real
+
+
+def test_auction_sale_never_sells_more_than_held(tmp_path):
+    files, b = LocalFileStore(tmp_path), Broker()
+    on.write_holdings(files, {"QQQ": {"buy_day": DAY, "qty": 9, "buy_fill": 520.0, "sold": False}})
+    assert on.place_open_sales(b, files, "2026-12-29") == [] and b.sent == []
+    b.pos["QQQ"] = 4
+    on.write_holdings(files, {"QQQ": {"buy_day": DAY, "qty": 9, "buy_fill": 520.0, "sold": False}})
+    on.place_open_sales(b, files, "2026-12-29")
+    assert b.sent[-1][2] == 4
+
+
+def test_unsold_holding_at_the_close_raises_an_alert(tmp_path):
+    files = LocalFileStore(tmp_path)
+    on.write_holdings(files, {"IWM": {"buy_day": DAY, "qty": 21, "buy_fill": 230.0, "sold": False}})
+    st = {}
+    held = on.settle_evening(Broker(), st, files, "2026-12-29", [], _log)
+    assert held == {"IWM": 21} and any("NOT sold" in a for a in st["alerts"])

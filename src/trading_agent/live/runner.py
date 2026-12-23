@@ -165,7 +165,7 @@ def _tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | N
     actions = retry_exits(engine, orders) + actions  # an exit the broker refused last time goes again
     _execute(actions, engine, broker, orders, state, now)
     try:  # the overnight hold's 15:55 buy (off unless the guardrail exception exists and Nil signed it on)
-        overnight.evening(broker, state, engine, files, day, now, paused, _log)
+        overnight.evening(broker, state, engine, files, day, now, paused, _log, state.get("today_bars"))
     except Exception as e:  # noqa: BLE001  try again next minute, until 15:58
         _log(state, f"ERROR overnight hold evening step: {type(e).__name__}: {e}")
     tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars, paused)

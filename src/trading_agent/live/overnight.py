@@ -137,7 +137,7 @@ def _alert(state: dict, msg: str, log) -> None:
 
 # -- evening: the 15:55 buy -----------------------------------------------------------------------------------------
 
-def evening(broker, state: dict, engine, files, day: str, now: datetime, paused, log) -> None:
+def evening(broker, state: dict, engine, files, day: str, now: datetime, paused, log, day_bars=None) -> None:
     o = state.setdefault("overnight", {})
     if o.get("done_day") == day:
         return
@@ -172,11 +172,12 @@ def evening(broker, state: dict, engine, files, day: str, now: datetime, paused,
         o["closes"] = daily_closes(broker, funds, day)
         o["closes_day"] = day
     prices = broker.latest_prices(funds)
+    positions = broker.positions()
     spent = sum(x.get("qty", 0) * x.get("price_at_order", 0.0) for x in handled.values())
     for sym in funds:
         if sym in handled:
             continue
-        busy = sym in engine.open_trades or sym in engine.pending or broker.positions().get(sym, 0)
+        busy = sym in engine.open_trades or sym in engine.pending or positions.get(sym, 0)
         if busy and not late:
             continue  # the day's own trade in this ETF is still closing; try again next minute
         if busy:
@@ -186,11 +187,12 @@ def evening(broker, state: dict, engine, files, day: str, now: datetime, paused,
             handled[sym] = {"skipped": "not bought by 15:58"}
             continue
         p = float(prices.get(sym) or 0.0)
+        p55 = _bar_open(day_bars or [], sym, day, BUY_FROM) or p   # the test judged the trend on the 15:55 open
         closes = o["closes"].get(sym, [])
         if len(closes) < HISTORY_SESSIONS or not p:
             handled[sym] = {"skipped": f"not enough daily history ({len(closes)} sessions)"}
             continue
-        if not trend_ok(closes, p):
+        if not trend_ok(closes, p55):
             handled[sym] = {"skipped": "no up-trend"}
             continue
         qty = int(min(c["per"], c["total"] - spent) // p)
@@ -208,9 +210,13 @@ def evening(broker, state: dict, engine, files, day: str, now: datetime, paused,
 def settle_evening(broker, state: dict, files, day: str, day_bars: list, log) -> dict[str, int]:
     """After the close: record tonight's buys and write the holdings file. Returns symbol -> shares expected overnight."""
     o = state.get("overnight") or {}
-    if o.get("handled_day") != day:
-        return {s: x["qty"] for s, x in read_holdings(files).items() if not x.get("sold")}
     holdings = {s: x for s, x in read_holdings(files).items() if not x.get("sold")}
+    for sym, x in holdings.items():
+        if x.get("buy_day", "") < day:
+            _alert(state, f"ALERT: overnight hold: {sym} {x.get('qty')} shares bought {x.get('buy_day')} were NOT sold "
+                          f"today ({x.get('sell_error') or x.get('sell_kind') or 'no sale filled'}); check Alpaca", log)
+    if o.get("handled_day") != day:
+        return {s: x["qty"] for s, x in holdings.items()}
     recs = _ledger(files, day)
     for sym, h in (o.get("handled") or {}).items():
         if "order" not in h:
@@ -245,20 +251,33 @@ def _bar_open(bars, sym: str, day: str, at: time) -> float | None:
 # -- morning: the sale at the open ----------------------------------------------------------------------------------
 
 def place_open_sales(broker, files, day: str) -> list[str]:
-    """Premarket run: a sale at the opening auction for each fund held overnight. Never buys."""
+    """Premarket run: a sale at the opening auction for each fund held overnight. Never buys, and never sells more
+    than Alpaca shows held."""
     h = read_holdings(files)
+    todo = [s for s, x in h.items() if not (x.get("sold") or x.get("sell_order") or x.get("buy_day", "") >= day)]
+    if not todo:
+        return []
+    from . import actions as action_ledger
+    sink: dict = {}
+    broker = action_ledger.wrap(broker, sink, "premarket")
+    positions = broker.positions()
     sent = []
-    for sym, x in sorted(h.items()):
-        if x.get("sold") or x.get("sell_order") or x.get("buy_day", "") >= day:
+    for sym in sorted(todo):
+        x = h[sym]
+        qty = min(int(x["qty"]), int(positions.get(sym, 0)))
+        if qty <= 0:
+            x["sell_error"] = "Alpaca shows none held before the open"
             continue
         try:
-            x["sell_order"] = _submit(broker, sym, "sell", int(x["qty"]), f"ta-on-sell-{day}-{sym}", "opg")
+            x["sell_order"] = _submit(broker, sym, "sell", qty, f"ta-on-sell-{day}-{sym}", "opg")
             x["sell_kind"] = "opening auction"
             sent.append(sym)
         except Exception as e:  # noqa: BLE001  the first minutes of the session sell it instead
             x["sell_error"] = f"{type(e).__name__}: {e}"[:200]
-    if sent or any(x.get("sell_error") for x in h.values()):
-        write_holdings(files, h)
+    write_holdings(files, h)
+    if sink.get("actions"):
+        files.write(f"data/actions/premarket-{day}.json", json.dumps(sink["actions"], indent=1, default=str),
+                    f"Premarket orders, {day}")
     return sent
 
 
@@ -279,8 +298,13 @@ def morning(broker, state: dict, files, day: str, now: datetime, log) -> set[str
                 st = broker.order(x["sell_order"])
             except Exception:  # noqa: BLE001
                 st = None
+        if x.get("sell_order") and st is None:
+            continue  # can't read the sale: never send a second one blind; try again next minute
         if positions.get(sym, 0) <= 0 or (st is not None and st.status == "filled"):
-            x.update({"sold": True, "sell_day": day, "sell_fill": st.filled_avg_price if st else None})
+            fills = x.get("sale_fills", []) + ([[st.filled_qty, st.filled_avg_price]] if st and st.filled_qty else [])
+            q = sum(f[0] for f in fills)
+            avg = sum(f[0] * f[1] for f in fills) / q if q else None
+            x.update({"sold": True, "sell_day": day, "sell_fill": round(avg, 4) if avg else None})
             changed = True
             _record_night(state, files, sym, x, log)
             continue
@@ -288,16 +312,22 @@ def morning(broker, state: dict, files, day: str, now: datetime, log) -> set[str
                 and now < opened + SELL_WAIT:
             continue  # the auction sale is working
         if x.get("market_sell"):
-            continue
+            if st is None or st.status not in ("canceled", "expired", "rejected"):
+                continue  # the market sale is working
+            x["market_sell"] = False   # the market sale ended unfilled: sell again
+            changed = True
         try:
             if x.get("sell_order") and st is not None and st.status not in ("filled", "canceled", "expired", "rejected"):
                 broker.cancel(x["sell_order"])   # never two sales at once: the market sale waits for the cancel
                 log(state, f"overnight hold: {sym} not sold at the auction; cancelling it to sell at market")
                 continue
+            if st is not None and st.filled_qty:
+                x.setdefault("sale_fills", []).append([st.filled_qty, st.filled_avg_price])
             held = int(broker.positions().get(sym, 0))
             if held <= 0:
                 continue  # sold meanwhile; recorded next minute
-            x["sell_order"] = _submit(broker, sym, "sell", held, f"ta-on-mkt-{day}-{sym}")
+            x["sell_try"] = int(x.get("sell_try", 0)) + 1   # a new id each try: a resend must not adopt the dead order
+            x["sell_order"] = _submit(broker, sym, "sell", held, f"ta-on-mkt-{day}-{sym}-{x['sell_try']}")
             x["market_sell"] = True
             x["sell_kind"] = "market order after the open"
             changed = True
@@ -340,17 +370,20 @@ def fill_check(files, day_bars: list, day: str) -> dict:
         fills = json.loads(files.read(FILLS) or "[]")
     except Exception:  # noqa: BLE001
         return {"nights": 0, "avg_worse": None, "alert": None}
+    changed = False
     for r in fills:
         if r.get("sell_day") == day and r.get("test_sell") is None:
             r["test_sell"] = _bar_open(day_bars, r["symbol"], day, time(9, 30))
-    files.write(FILLS, json.dumps(fills, indent=1, default=str), "Overnight fills")
+            changed = True
+    if changed:
+        files.write(FILLS, json.dumps(fills, indent=1, default=str), "Overnight fills")
     worse = []
     for r in fills[-30:]:
         if r.get("buy_fill") and r.get("test_buy") and r.get("sell_fill") and r.get("test_sell"):
             worse.append((r["buy_fill"] - r["test_buy"]) / r["test_buy"] + (r["test_sell"] - r["sell_fill"]) / r["test_sell"])
     avg = sum(worse) / len(worse) if worse else None
     alert = None
-    if avg is not None and len(worse) >= FILL_MIN_NIGHTS and avg > FILL_TRIGGER:
+    if avg is not None and len(worse) >= FILL_MIN_NIGHTS and avg > FILL_TRIGGER and not files.read(STOP_FILE):
         alert = (f"ALERT: overnight hold fills average {avg:.4%} worse than the test over {len(worse)} nights "
                  f"(review trigger {FILL_TRIGGER:.3%}); buys stop until a review")
         stop(files, alert)
