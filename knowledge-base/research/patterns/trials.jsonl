@@ -3546,3 +3546,7 @@
 {"key": "SWT|C|gap", "n": 1491, "net_usd": 893.56, "passed": false, "run": "2026-12-23", "stage": "swing"}
 {"key": "SWT|together|plan", "n": 3087, "net_usd": 5393.59, "passed": false, "run": "2026-12-23", "stage": "swing"}
 {"key": "SWT|together|gap", "n": 3087, "net_usd": 3413.89, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "THD|H8", "n": 292, "net_usd": 53117.91, "passed": false, "run": "2026-12-23", "stage": "trend-hold"}
+{"key": "THD|HS", "n": 30, "net_usd": 87757.98, "passed": false, "run": "2026-12-23", "stage": "trend-hold"}
+{"key": "THD|H8+pair", "n": 2136, "net_usd": 67771.35, "passed": false, "run": "2026-12-23", "stage": "trend-hold"}
+{"key": "THD|HS+pair", "n": 1874, "net_usd": 102411.42, "passed": false, "run": "2026-12-23", "stage": "trend-hold"}
