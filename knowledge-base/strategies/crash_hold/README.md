@@ -56,9 +56,13 @@ are crash-size, and the trend check kept the hold out of March 2020.
   too small to matter. Exits: 41 half back, 26 stopped, 22 at 15:55.
 - Every bad morning, 2016-2024: half the fall came back by 15:55 on 51-61%; all of it on 23-28%; it kept falling to
   15:55 on 46-52%, the same as ordinary mornings.
-- One split known at the time stood out (information only, a pattern in years already seen): price at 10:00 above the
-  open -> open to 15:55 +0.5 to +0.7%, kept falling 27-41%; below the open at 10:00 -> -0.4 to -0.9%, kept falling
-  62-74%. Up-trend and fall size gave no consistent answer.
+- ~~One split known at the time stood out: price at 10:00 above the open -> open to 15:55 +0.5 to +0.7%; below -> -0.4
+  to -0.9%.~~ CORRECTED Dec 23 (recheck, knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md): those were
+  measured from the open, so the head start to 10:00 was built in. Measured from the 10:00 price, mornings above the open
+  at 10:00 went nowhere after it (-0.01 to -0.07%, rose about half the time); mornings below kept sliding (-0.17 to
+  -0.46%, fell 56-67%). On the 89 held bad nights: 54 above (-0.10% after 10:00), 35 below (-0.40%, fell 66%). Keeping
+  the hold when above at 10:00 gains nothing, so the 10:00 check is not worth a test; selling at the open stays.
+  Up-trend and fall size gave no consistent answer.
 - Long history (daily, before 2016): in 2000-02 bad mornings rose to the close (+1.2 to +2.4%); in 2008 mixed (SPY
   -0.3%, kept falling 57%). S&P 500 days down 5% or more since 1970: the next day was up 15 of 21 times, but Oct 16
   1987 was followed by -20.5%, and Nov 5 2008 by -5.0% and -10.5% over five days.
