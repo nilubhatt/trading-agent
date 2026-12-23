@@ -62,3 +62,25 @@ with T first.
 Size alone is a scale: it doesn't change a piece's Sharpe or its luck tests, so sizes are not counted as versions.
 Each stop set with each structure is counted in the fresh count: 5 stop sets x 3 structures (ON alone, PAIR alone,
 together) = 15 entries.
+
+## Result (Dec 23 2026, run 51445611725; report knowledge-base/research/patterns/sizes-stops-2026-12-23.md)
+
+Fresh count now 35 (old count on record 3,567). Sized on the same years it is judged on, so it flatters.
+- Inside the room rule with today's stops: hold $9,700 a fund + pair $200 risk, $696 a month, worst drop -$4,555,
+  9/9 years. The pair at $200 needs the locked $150 per-trade risk cap raised, and 13% of its trades are above the
+  $100,000 per-trade notional cap. Hold $9,700 + pair $100 (inside today's caps): $452 a month, worst drop -$2,646, 9/9.
+- The room rule's 1987 line (20% on everything held) is what binds the hold. The trend check was off before both
+  10% S&P days since 1950 (1987-10-19, 2020-03-16), before 24 of the 29 days that fell 5% or more, and before every
+  5%-plus overnight fall in SPY (7, since 1993) and QQQ (10, since 1999); IWM 1 of 7.
+- Near $1,100 a month: hold $33,333 a fund + pair $200: $1,182 (today's stops; 15 day-stop days) to $1,202 (night not
+  counted), worst drop about -$8,700 to -$9,000 (close to the 10% stop), worst night -$3,294. Hold $15,000 + pair $400:
+  $1,297 with a 3% / 20% stop, worst drop -$9,940.
+- The pair at $400 with today's stops hit the 10% stop in Feb 2017; what followed would have made $108,112.
+- Costs: one extra basis point a side cuts hold $33,333 alone from $694 to $408 a month, and hold $9,700 + pair $100
+  from $452 to $277. The edge per trade is thin, so fills decide it.
+- Weekend and holiday holds at $5,000 a fund, per fund and night: 2016-2024 single 3,437 avg $2.81 worst -$171;
+  weekend 777 avg $2.95 worst -$257; holiday 166 avg -$2.27 worst -$208. 2025-2026 (same trades as the one run,
+  vault-overnight-hold-weekends-2026-12-23.json): single 743 avg $2.33 worst -$131; weekend 172 avg $5.99 worst
+  -$165; holiday 40 avg -$2.02 worst -$89.
+- Scaling check: $45,000 held -> about $727 a month and a -$9,626 drop at $100,000; tested at $33,333 a fund:
+  $714 a month, -$9,514. The figure Nil was told is right.
