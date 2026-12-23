@@ -302,6 +302,26 @@ def cmd_research(a) -> int:
         # vault-run.yml); each lead is logged before any result, and a second run is refused
         from .research import final_exam as fe
         leads = [x for x in a.rules.split(",") if x]
+        if any(x.startswith("ONH|") for x in leads):
+            # the overnight hold's one run (plan: knowledge-base/research/patterns/vault-plan-overnight-hold.md)
+            from .research import overnight_vault as ovt
+            bars = [b for b in history.load(files, ["IWM", "QQQ", "SPY"], 2023, None)
+                    if b.ts.date().isoformat() >= ovt.LOOKBACK_FROM]
+            print(f"{len(bars)} bars loaded (look-back from {ovt.LOOKBACK_FROM}, trades {ovt.START} to {ovt.END})")
+            raw = files.read("config/params.json")
+            if raw:
+                base = _json.loads(raw)
+            else:
+                from . import params as _pm
+                base = _pm.default_params()
+            stamp = date.today().isoformat()
+            res = ovt.run(bars, files, base)
+            md = ovt.report(res, stamp)
+            out = f"knowledge-base/research/patterns/vault-overnight-hold-{stamp}"
+            files.write(out + ".md", md, "Vault run")
+            files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Vault run")
+            print(md)
+            return 0
         if any(x.startswith("QQP|") for x in leads):
             # the QQQ pair's one run (plan: knowledge-base/research/patterns/vault-plan-qqq-pair.md);
             # BENCH|SPY only brings SPY in for the buy-and-hold comparison

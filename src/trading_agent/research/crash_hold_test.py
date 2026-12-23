@@ -42,6 +42,8 @@ def is_bad(rows, j) -> bool:
 def exit_price(rows, j, version: str, bad: bool) -> tuple[float, str]:
     """(price, how) for leaving on session j."""
     d, o = rows[j]["d"], rows[j]["o"]
+    if version == "NOSELL":   # never sell at the open (vault plan for the overnight hold): out at the 15:55 open
+        return (d.o[S1555] if d.o[S1555] is not None else d.close_upto(S1555)), "15:55"
     if version == "base" or not bad:
         return o, "open"
     p1555 = d.o[S1555] if d.o[S1555] is not None else d.close_upto(S1555)

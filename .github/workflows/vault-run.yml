@@ -48,7 +48,7 @@ jobs:
         with:
           role-to-assume: ${{ vars.AWS_SYNC_ROLE_ARN }}
           aws-region: us-east-2
-      - name: Download the lead ETFs from 2024 (look-back) through the vault
+      - name: Download the lead ETFs from 2023 (look-back) through the vault
         env:
           ROLE: ${{ vars.AWS_SYNC_ROLE_ARN }}
           LEADS: ${{ inputs.leads }}
@@ -57,7 +57,7 @@ jobs:
           SYMS=$(echo "$LEADS" | tr ',' '\n' | cut -d'|' -f2 | sort -u)
           for s in $SYMS; do
             case "$s" in *[!A-Z]*|"") echo "bad symbol"; exit 1;; esac
-            for y in 2024 2025 2026; do
+            for y in 2023 2024 2025 2026; do
               aws s3 cp "s3://$BUCKET/repo/history/5min/$s/$y.csv" "history/5min/$s/$y.csv" --no-progress --only-show-errors || echo "missing $s/$y"
             done
           done
