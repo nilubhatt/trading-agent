@@ -56,6 +56,8 @@ class Broker(Protocol):
     def account(self) -> Account: ...
     def positions(self) -> dict[str, int]: ...  # symbol -> signed qty
     def submit_entry(self, symbol: str, side: Side, qty: int, stop_price: float, client_id: str) -> str: ...
+
+    def order_id_by_client_id(self, client_id: str) -> str | None: ...
     def order(self, order_id: str) -> OrderStatus: ...
     def replace_stop(self, stop_order_id: str, stop_price: float) -> str: ...  # returns the new id
     def open_order_ids(self, symbol: str) -> list[str]: ...
@@ -137,6 +139,15 @@ class AlpacaPaperBroker:
             stop_leg_id=legs[0]["id"] if legs else None,
             replaced_by=o.get("replaced_by"),
         )
+
+    def order_id_by_client_id(self, client_id: str) -> str | None:
+        """The order sent earlier with this client id (Alpaca: GET /v2/orders:by_client_order_id), or None."""
+        from urllib.parse import quote
+        try:
+            o = self._api("GET", f"/v2/orders:by_client_order_id?client_order_id={quote(client_id)}") or {}
+        except Exception:  # noqa: BLE001  not found or not reachable
+            return None
+        return o.get("id")
 
     def replace_stop(self, stop_order_id: str, stop_price: float) -> str:
         """Move a stop. Alpaca replaces the order and gives the new one a new id, which is returned:

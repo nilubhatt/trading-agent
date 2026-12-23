@@ -61,19 +61,46 @@ def early_close_hhmm(clock, now: datetime) -> str | None:
     return close_et.strftime("%H:%M")
 
 
-def early_close_actions(engine: Engine, clock, now: datetime) -> list:
-    """On an early-close day: no entries in the last 30 minutes, and everything flat 5 minutes before the close, on
-    the clock (not only when a bar arrives). Ordinary days: nothing."""
+def close_out_actions(engine: Engine, clock, now: datetime) -> list:
+    """Flat by the close on the clock, not only when a price bar arrives: at 15:55 ET, or 5 minutes before an early
+    close (when the early close also stops new entries 30 minutes before it). Nothing to do when nothing is open."""
     early = early_close_hhmm(clock, now)
-    if not early:
-        return []
-    engine.set_early_close(early)
-    if now.astimezone(ET).time() >= engine.flat_time():
-        return engine.flatten_all(f"flat 5 minutes before the early close ({early} ET)")
+    if early:
+        engine.set_early_close(early)
+    if (engine.open_trades or engine.pending) and now.astimezone(ET).time() >= engine.flat_time():
+        why = f"flat 5 minutes before the early close ({early} ET)" if early else "flat by the close"
+        return engine.flatten_all(why)
     return []
 
 
 def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | None = None) -> dict:
+    """One minute of trading. If anything in it fails, the last saved state gets an alert and an error count
+    (so the evening report and the desk show it), and the error is raised again (so the AWS error count shows it)."""
+    try:
+        return _tick(broker, store, files, now)
+    except Exception as e:
+        record_tick_error(store, e, now)
+        raise
+
+
+def record_tick_error(store: StateStore, err: Exception, now: datetime | None = None) -> None:
+    try:
+        state = store.load() or {}
+        when = (now or datetime.now(timezone.utc)).isoformat(timespec="seconds")
+        state["tick_errors"] = int(state.get("tick_errors", 0)) + 1
+        state["last_tick_error"] = f"{when} {type(err).__name__}: {err}"[:300]
+        msg = f"ALERT: a trading minute failed ({type(err).__name__}: {str(err)[:160]}); errors so far today: " \
+              f"{state['tick_errors']}"
+        alerts = state.setdefault("alerts", [])
+        if not any(str(a).startswith(f"ALERT: a trading minute failed ({type(err).__name__}") for a in alerts):
+            alerts.append(msg)
+        _log(state, f"ERROR tick failed: {type(err).__name__}: {err}")
+        store.save(state)
+    except Exception:  # noqa: BLE001  the store itself failing: nothing more can be written
+        pass
+
+
+def _tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | None = None) -> dict:
     state = store.load() or {}
     clock = broker.clock()
     now = now or clock.timestamp
@@ -111,7 +138,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     state["today_bars"].extend(minute_bars)
 
     actions = list(engine.check_guard(acct.equity, now))
-    actions += early_close_actions(engine, clock, now)
+    actions += close_out_actions(engine, clock, now)
     for b in five:
         actions += engine.on_bar(b, acct.equity)
     actions = _apply_holds(actions, files, day, state)
@@ -411,8 +438,21 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
         results.append((True, "sent"))
         try:
             if isinstance(a, EnterAction):
-                cid = f"ta-{a.symbol}-{uuid.uuid4().hex[:10]}"
-                oid = broker.submit_entry(a.symbol, a.side, a.qty, a.stop_price, cid)
+                # the id repeats if a tick sends an entry and then fails before saving, so Alpaca refuses the
+                # second copy and the earlier order is taken over instead of doubled
+                seq = state.setdefault("entry_seq", {})
+                seq[a.symbol] = int(seq.get(a.symbol, 0)) + 1
+                cid = f"ta-{state.get('day', '')}-{a.symbol}-{seq[a.symbol]}"
+                try:
+                    oid = broker.submit_entry(a.symbol, a.side, a.qty, a.stop_price, cid)
+                except Exception as e:  # noqa: BLE001
+                    text = str(e).lower()
+                    if "client_order_id" not in text and "unique" not in text:
+                        raise
+                    oid = broker.order_id_by_client_id(cid)
+                    if not oid:
+                        raise
+                    _log(state, f"entry {a.symbol} was already sent by a minute that failed to save; took it over")
                 orders[a.symbol] = {"entry": oid}
                 _log(state, f"enter {a.side.value} {a.qty} {a.symbol} stop {a.stop_price} ({a.reason})")
             elif isinstance(a, MoveStopAction):
