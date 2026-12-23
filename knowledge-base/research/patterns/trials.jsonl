@@ -3538,3 +3538,11 @@
 {"key": "EXR1_E7|B9A", "n": 1127, "net_usd": 3587.81, "passed": false, "run": "2026-12-22", "stage": "exits-round"}
 {"key": "EXR1_wf|B9A", "n": 644, "net_usd": 5167.06, "passed": false, "run": "2026-12-22", "stage": "exits-round"}
 {"key": "QQP|QQQ", "n": 1276, "net_usd": 11832.02, "passed": false, "run": "2026-12-22", "stage": "pair"}
+{"key": "SWT|A|plan", "n": 571, "net_usd": 679.19, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|A|gap", "n": 571, "net_usd": 432.16, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|B|plan", "n": 1025, "net_usd": 3338.84, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|B|gap", "n": 1025, "net_usd": 2088.17, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|C|plan", "n": 1491, "net_usd": 1375.56, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|C|gap", "n": 1491, "net_usd": 893.56, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|together|plan", "n": 3087, "net_usd": 5393.59, "passed": false, "run": "2026-12-23", "stage": "swing"}
+{"key": "SWT|together|gap", "n": 3087, "net_usd": 3413.89, "passed": false, "run": "2026-12-23", "stage": "swing"}

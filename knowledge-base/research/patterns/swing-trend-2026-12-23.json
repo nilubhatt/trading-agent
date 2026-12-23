@@ -1,0 +1,507 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "n_trials": 3548,
+ "pbo": 0.027,
+ "configs": {
+  "A|plan": {
+   "trades": 571,
+   "net": 679.19,
+   "per_year": 75.47,
+   "by_year": {
+    "2016": -6.31,
+    "2017": 455.63,
+    "2018": -84.52,
+    "2019": -399.23,
+    "2020": 105.04,
+    "2021": 305.14,
+    "2022": -75.28,
+    "2023": -150.58,
+    "2024": 529.3
+   },
+   "up": 4,
+   "years_up": "4/9",
+   "green_days": 0.498,
+   "worst_drop": -782.41,
+   "daily_sd": 21.3,
+   "right": 0.543,
+   "win_rate": 0.623,
+   "avg_win": 18.5,
+   "avg_loss": -27.48,
+   "stops": 76,
+   "gap_fills": 15,
+   "worst_r": -1.594,
+   "worst_loss": -77.66,
+   "worst_gap_r": -1.594,
+   "borrow": 13.65,
+   "same_days_long": 18.88,
+   "long": {
+    "trades": 383,
+    "net": 349.29,
+    "right": 0.556,
+    "win_rate": 0.624,
+    "same_days_long": 367.77
+   },
+   "short": {
+    "trades": 188,
+    "net": 329.9,
+    "right": 0.516,
+    "win_rate": 0.622,
+    "same_days_long": -348.89
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.365,
+    "candidate_net": 679.19,
+    "random_median": 843.32
+   },
+   "deflated_sharpe": 0.002,
+   "checks": {
+    "net": true,
+    "years": false,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "A|gap": {
+   "trades": 571,
+   "net": 432.16,
+   "per_year": 48.02,
+   "by_year": {
+    "2016": -15.21,
+    "2017": 300.76,
+    "2018": -72.54,
+    "2019": -263.5,
+    "2020": 48.84,
+    "2021": 224.28,
+    "2022": -42.96,
+    "2023": -94.19,
+    "2024": 346.68
+   },
+   "up": 4,
+   "years_up": "4/9",
+   "green_days": 0.5,
+   "worst_drop": -554.7,
+   "daily_sd": 14.42,
+   "right": 0.543,
+   "win_rate": 0.623,
+   "avg_win": 12.39,
+   "avg_loss": -18.5,
+   "stops": 76,
+   "gap_fills": 15,
+   "worst_r": -1.594,
+   "worst_loss": -53.23,
+   "worst_gap_r": -1.594,
+   "borrow": 9.04,
+   "same_days_long": -112.37,
+   "long": {
+    "trades": 383,
+    "net": 160.07,
+    "right": 0.556,
+    "win_rate": 0.624,
+    "same_days_long": 172.26
+   },
+   "short": {
+    "trades": 188,
+    "net": 272.09,
+    "right": 0.516,
+    "win_rate": 0.622,
+    "same_days_long": -284.63
+   },
+   "random": {
+    "runs": 0,
+    "beat": null
+   },
+   "deflated_sharpe": 0.001,
+   "checks": {},
+   "passed": false
+  },
+  "B|plan": {
+   "trades": 1025,
+   "net": 3338.84,
+   "per_year": 370.98,
+   "by_year": {
+    "2016": -43.74,
+    "2017": 497.42,
+    "2018": 1259.76,
+    "2019": 325.58,
+    "2020": 220.24,
+    "2021": -112.91,
+    "2022": 82.52,
+    "2023": 840.04,
+    "2024": 269.93
+   },
+   "up": 7,
+   "years_up": "7/9",
+   "green_days": 0.524,
+   "worst_drop": -618.41,
+   "daily_sd": 35.97,
+   "right": 0.556,
+   "win_rate": 0.54,
+   "avg_win": 32.71,
+   "avg_loss": -31.25,
+   "stops": 202,
+   "gap_fills": 48,
+   "worst_r": -1.962,
+   "worst_loss": -93.59,
+   "worst_gap_r": -1.962,
+   "borrow": 32.95,
+   "same_days_long": 2958.81,
+   "long": {
+    "trades": 806,
+    "net": 3142.93,
+    "right": 0.579,
+    "win_rate": 0.562,
+    "same_days_long": 3195.03
+   },
+   "short": {
+    "trades": 219,
+    "net": 195.91,
+    "right": 0.47,
+    "win_rate": 0.457,
+    "same_days_long": -236.22
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.03,
+    "candidate_net": 3338.84,
+    "random_median": 5653.96
+   },
+   "deflated_sharpe": 0.052,
+   "checks": {
+    "net": true,
+    "years": true,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "B|gap": {
+   "trades": 1025,
+   "net": 2088.17,
+   "per_year": 232.02,
+   "by_year": {
+    "2016": -18.13,
+    "2017": 350.88,
+    "2018": 872.1,
+    "2019": 139.26,
+    "2020": 169.06,
+    "2021": -75.98,
+    "2022": 15.8,
+    "2023": 456.92,
+    "2024": 178.26
+   },
+   "up": 7,
+   "years_up": "7/9",
+   "green_days": 0.521,
+   "worst_drop": -327.47,
+   "daily_sd": 22.39,
+   "right": 0.556,
+   "win_rate": 0.54,
+   "avg_win": 20.27,
+   "avg_loss": -19.33,
+   "stops": 202,
+   "gap_fills": 48,
+   "worst_r": -1.962,
+   "worst_loss": -65.19,
+   "worst_gap_r": -1.962,
+   "borrow": 19.82,
+   "same_days_long": 1737.8,
+   "long": {
+    "trades": 806,
+    "net": 1909.35,
+    "right": 0.579,
+    "win_rate": 0.562,
+    "same_days_long": 1941.18
+   },
+   "short": {
+    "trades": 219,
+    "net": 178.82,
+    "right": 0.47,
+    "win_rate": 0.457,
+    "same_days_long": -203.38
+   },
+   "random": {
+    "runs": 0,
+    "beat": null
+   },
+   "deflated_sharpe": 0.052,
+   "checks": {},
+   "passed": false
+  },
+  "C|plan": {
+   "trades": 1491,
+   "net": 1375.56,
+   "per_year": 152.84,
+   "by_year": {
+    "2016": 137.41,
+    "2017": -59.75,
+    "2018": 720.0,
+    "2019": -473.99,
+    "2020": 571.78,
+    "2021": 593.16,
+    "2022": 304.65,
+    "2023": -38.96,
+    "2024": -378.74
+   },
+   "up": 5,
+   "years_up": "5/9",
+   "green_days": 0.513,
+   "worst_drop": -813.61,
+   "daily_sd": 30.6,
+   "right": 0.539,
+   "win_rate": 0.533,
+   "avg_win": 22.0,
+   "avg_loss": -23.09,
+   "stops": 149,
+   "gap_fills": 34,
+   "worst_r": -1.714,
+   "worst_loss": -85.58,
+   "worst_gap_r": -1.714,
+   "borrow": 36.01,
+   "same_days_long": 2224.14,
+   "long": {
+    "trades": 1074,
+    "net": 1794.27,
+    "right": 0.551,
+    "win_rate": 0.543,
+    "same_days_long": 1855.25
+   },
+   "short": {
+    "trades": 417,
+    "net": -418.71,
+    "right": 0.506,
+    "win_rate": 0.506,
+    "same_days_long": 368.89
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.03,
+    "candidate_net": 1375.56,
+    "random_median": 4099.74
+   },
+   "deflated_sharpe": 0.004,
+   "checks": {
+    "net": true,
+    "years": false,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "C|gap": {
+   "trades": 1491,
+   "net": 893.56,
+   "per_year": 99.28,
+   "by_year": {
+    "2016": 114.34,
+    "2017": 9.73,
+    "2018": 526.79,
+    "2019": -321.47,
+    "2020": 295.78,
+    "2021": 349.21,
+    "2022": 150.04,
+    "2023": 28.19,
+    "2024": -259.05
+   },
+   "up": 7,
+   "years_up": "7/9",
+   "green_days": 0.51,
+   "worst_drop": -530.39,
+   "daily_sd": 19.83,
+   "right": 0.539,
+   "win_rate": 0.533,
+   "avg_win": 14.06,
+   "avg_loss": -14.74,
+   "stops": 149,
+   "gap_fills": 34,
+   "worst_r": -1.714,
+   "worst_loss": -54.95,
+   "worst_gap_r": -1.714,
+   "borrow": 21.72,
+   "same_days_long": 1669.98,
+   "long": {
+    "trades": 1074,
+    "net": 1277.96,
+    "right": 0.551,
+    "win_rate": 0.543,
+    "same_days_long": 1316.43
+   },
+   "short": {
+    "trades": 417,
+    "net": -384.4,
+    "right": 0.506,
+    "win_rate": 0.506,
+    "same_days_long": 353.55
+   },
+   "random": {
+    "runs": 0,
+    "beat": null
+   },
+   "deflated_sharpe": 0.004,
+   "checks": {},
+   "passed": false
+  },
+  "together|plan": {
+   "trades": 3087,
+   "net": 5393.59,
+   "per_year": 599.29,
+   "by_year": {
+    "2016": 87.36,
+    "2017": 893.3,
+    "2018": 1895.24,
+    "2019": -547.64,
+    "2020": 897.06,
+    "2021": 785.39,
+    "2022": 311.89,
+    "2023": 650.5,
+    "2024": 420.49
+   },
+   "up": 8,
+   "years_up": "8/9",
+   "green_days": 0.533,
+   "worst_drop": -1277.1,
+   "daily_sd": 62.54,
+   "right": 0.545,
+   "win_rate": 0.552,
+   "avg_win": 24.75,
+   "avg_loss": -26.55,
+   "stops": 427,
+   "gap_fills": 97,
+   "worst_r": -1.962,
+   "worst_loss": -93.59,
+   "worst_gap_r": -1.962,
+   "borrow": 82.61,
+   "same_days_long": 5201.83,
+   "long": {
+    "trades": 2263,
+    "net": 5286.49,
+    "right": 0.562,
+    "win_rate": 0.563,
+    "same_days_long": 5418.05
+   },
+   "short": {
+    "trades": 824,
+    "net": 107.1,
+    "right": 0.499,
+    "win_rate": 0.519,
+    "same_days_long": -216.22
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.0,
+    "candidate_net": 5393.59,
+    "random_median": 10323.31
+   },
+   "deflated_sharpe": 0.039,
+   "checks": {
+    "net": true,
+    "years": true,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "together|gap": {
+   "trades": 3087,
+   "net": 3413.89,
+   "per_year": 379.32,
+   "by_year": {
+    "2016": 81.0,
+    "2017": 661.37,
+    "2018": 1326.35,
+    "2019": -445.71,
+    "2020": 513.68,
+    "2021": 497.51,
+    "2022": 122.88,
+    "2023": 390.92,
+    "2024": 265.89
+   },
+   "up": 8,
+   "years_up": "8/9",
+   "green_days": 0.532,
+   "worst_drop": -785.69,
+   "daily_sd": 39.89,
+   "right": 0.545,
+   "win_rate": 0.552,
+   "avg_win": 15.73,
+   "avg_loss": -16.89,
+   "stops": 427,
+   "gap_fills": 97,
+   "worst_r": -1.962,
+   "worst_loss": -65.19,
+   "worst_gap_r": -1.962,
+   "borrow": 50.58,
+   "same_days_long": 3295.41,
+   "long": {
+    "trades": 2263,
+    "net": 3347.38,
+    "right": 0.562,
+    "win_rate": 0.563,
+    "same_days_long": 3429.87
+   },
+   "short": {
+    "trades": 824,
+    "net": 66.51,
+    "right": 0.499,
+    "win_rate": 0.519,
+    "same_days_long": -134.46
+   },
+   "random": {
+    "runs": 0,
+    "beat": null
+   },
+   "deflated_sharpe": 0.037,
+   "checks": {},
+   "passed": false
+  }
+ },
+ "spy": {
+  "by_year": {
+   "2016": 13311.4,
+   "2017": 20899.21,
+   "2018": -5267.4,
+   "2019": 33340.93,
+   "2020": 17707.45,
+   "2021": 28218.41,
+   "2022": -18407.34,
+   "2023": 25551.01,
+   "2024": 25703.22
+  },
+  "net": 237596.19
+ },
+ "random_walk": {
+  "trades": 814,
+  "net": 352.61,
+  "random": {
+   "runs": 200,
+   "beat": 0.1,
+   "candidate_net": 352.61,
+   "random_median": 1582.15
+  },
+  "ok": true
+ },
+ "passed_any": []
+}
