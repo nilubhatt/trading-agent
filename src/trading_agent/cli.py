@@ -154,12 +154,19 @@ def cmd_sign_params(a) -> int:
     for path in a.disable or []:
         params = params_mod.enable_by_human(params, path, False, a.who, date.today().isoformat())
     for item in a.set or []:
-        path, _, raw = item.partition("=")
+        path, eq, raw = item.partition("=")
+        if not eq or not path.strip() or not raw.strip():
+            print(f"--set needs PATH=VALUE, got {item!r}")
+            return 2
         try:
             value = json.loads(raw)
         except ValueError:
             value = raw
-        params = params_mod.set_by_human(params, path.strip(), value)
+        try:
+            params = params_mod.set_by_human(params, path.strip(), value)
+        except (KeyError, ValueError) as e:
+            print(f"cannot set {path.strip()}: {e}")
+            return 2
     if a.dry_run:   # show what would change; sign nothing
         before = params_mod.merged(json.loads(text))
 

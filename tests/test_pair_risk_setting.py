@@ -25,7 +25,6 @@ def test_review_may_not_touch_it():
 
 def test_a_person_can_set_it_within_range():
     p = pm.set_by_human(pm.default_params(), PATH, 1.0)
-    assert pm.resolve(p, "QQQ")["blocked"] == {} or True
     assert pm.get_path(p, PATH) == 1.0
     with pytest.raises(ValueError):
         pm.set_by_human(pm.default_params(), PATH, 1.5)   # never more than the account's budget
@@ -52,3 +51,30 @@ def test_sign_params_dry_run_shows_the_change(tmp_path):
                          capture_output=True, text=True, env={"PYTHONPATH": "src", "PATH": "/usr/bin:/bin"})
     assert "risk_share: None -> 1.0" in out.stdout and "nothing signed" in out.stdout, out.stdout + out.stderr
     assert not (tmp_path / "config" / "params.sig").exists()
+
+
+def test_set_refuses_nan_and_on_off_paths():
+    with pytest.raises(ValueError):
+        pm.set_by_human(pm.default_params(), PATH, float("nan"))
+    with pytest.raises(ValueError):
+        pm.set_by_human(pm.default_params(), "account.min_stop_atr", float("inf"))
+    with pytest.raises(KeyError):
+        pm.set_by_human(pm.default_params(), "symbols.QQQ.strategies.qqq_pair.enabled", True)
+
+
+def test_the_pair_trades_about_twice_the_shares_at_full_share():
+    from datetime import date
+
+    from trading_agent.backtest.simulator import run_backtest
+    from trading_agent.backtest.synthetic import generate
+
+    bars = generate(["QQQ"], date(2026, 3, 2), 40, bar_minutes=5, seed=7)
+    p = pm.enable_by_human(pm.default_params(), "symbols.QQQ.strategies.qqq_pair", True, "nil", "2026-12-24")
+    for name in pm.resolve(p, "QQQ")["strategies"]:
+        if name != "qqq_pair":
+            p = pm.enable_by_human(p, f"symbols.QQQ.strategies.{name}", False, "nil", "2026-12-24")
+    half = run_backtest(bars, p, symbols=["QQQ"]).trades
+    full = run_backtest(bars, pm.set_by_human(p, PATH, 1.0), symbols=["QQQ"]).trades
+    assert half and full
+    ratio = sum(t.qty for t in full) / sum(t.qty for t in half)
+    assert 1.7 < ratio < 2.3

@@ -69,6 +69,8 @@ class ParamSpec:
         if isinstance(self.default, (int, float)):
             if isinstance(value, bool) or not isinstance(value, (int, float)):
                 raise ValueError(f"expected a number, got {value!r}")
+            if value != value or value in (float("inf"), float("-inf")):
+                raise ValueError(f"expected a finite number, got {value!r}")
             if self.low is not None and value < self.low:
                 raise ValueError(f"{value} is below the minimum {self.low}")
             if self.high is not None and value > self.high:
@@ -209,6 +211,8 @@ def set_by_human(params: dict, path: str, value: Any) -> dict:
     from .strategies import registry
 
     p = path.split(".")
+    if p[-1] in ("enabled", "approval") or "approval" in p:
+        raise KeyError("use --enable / --disable to turn a strategy on or off, not --set")
     if len(p) == 6 and p[0] in ("groups", "symbols") and p[2] == "strategies" and p[4] == "params":
         cls = registry.get(p[3])
         if p[5] in getattr(cls, "human_only_params", ()):
