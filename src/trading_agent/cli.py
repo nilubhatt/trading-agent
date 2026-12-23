@@ -153,11 +153,36 @@ def cmd_sign_params(a) -> int:
         params = params_mod.enable_by_human(params, path, True, a.who, date.today().isoformat())
     for path in a.disable or []:
         params = params_mod.enable_by_human(params, path, False, a.who, date.today().isoformat())
+    for item in a.set or []:
+        path, _, raw = item.partition("=")
+        try:
+            value = json.loads(raw)
+        except ValueError:
+            value = raw
+        params = params_mod.set_by_human(params, path.strip(), value)
+    if a.dry_run:   # show what would change; sign nothing
+        before = params_mod.merged(json.loads(text))
+
+        def flat(d, pre=""):
+            out = {}
+            for k, v in d.items():
+                if isinstance(v, dict):
+                    out.update(flat(v, f"{pre}{k}."))
+                else:
+                    out[f"{pre}{k}"] = v
+            return out
+        fb, fa = flat(before), flat(params)
+        for k in sorted(set(fb) | set(fa)):
+            if fb.get(k) != fa.get(k) and not k.endswith(".approval.on"):
+                print(f"{k}: {fb.get(k)!r} -> {fa.get(k)!r}")
+        print(f"dry run: nothing signed (would be v{params['version']})")
+        return 0
     signing.write_signed(files, params, f"human:{a.who}", f"Settings v{params['version']} signed by {a.who}",
                          key=_signing_key(a))
     from .review import discipline
     discipline.log_override(files, "sign-params", a.who, f"signed settings v{params['version']}",
-                            {"approve": a.approve, "enable": a.enable or [], "disable": a.disable or []})
+                            {"approve": a.approve, "enable": a.enable or [], "disable": a.disable or [],
+                             "set": a.set or []})
     where = f"s3://{a.bucket or 'STATE_BUCKET'}/repo/" if a.s3 else a.repo
     print(f"signed settings v{params['version']} as {a.who} and wrote them to {where}")
     return 0
@@ -695,6 +720,9 @@ def main(argv=None) -> int:
                          "symbols.SYM.strategies.S does it for one ETF only")
     sp.add_argument("--disable", action="append", metavar="groups.G.strategies.S",
                     help="turn a strategy off (repeatable); symbols.SYM.strategies.S for one ETF only")
+    sp.add_argument("--set", action="append", metavar="PATH=VALUE",
+                    help="set one value in your name (repeatable), e.g. symbols.QQQ.strategies.qqq_pair.params.risk_share=1.0")
+    sp.add_argument("--dry-run", action="store_true", help="print what would change and sign nothing")
     sp.add_argument("--ssm-param", default="/trading-app/params-signing-key")
     sp.add_argument("--region", default="us-east-2")
     where(sp)

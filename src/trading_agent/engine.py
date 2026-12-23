@@ -657,7 +657,10 @@ class Engine:
         if size_mult != 1.0:  # a rule can only scale the budget down (0 < size_mult <= 1)
             budget = budget * min(1.0, max(size_mult, 0.0))
         strat = next((s for s in self.strategies.get(sig.symbol, []) if s.name == sig.strategy), None)
-        mult = float(getattr(strat, "risk_mult", 1.0) or 1.0)
+        if strat is not None and "risk_share" in getattr(strat, "param_space", {}):
+            mult = float(strat.p.get("risk_share", getattr(strat, "risk_mult", 1.0)) or 1.0)  # signed by a person
+        else:
+            mult = float(getattr(strat, "risk_mult", 1.0) or 1.0)
         if mult != 1.0:  # a strategy can only ask for smaller trades
             budget = budget * min(1.0, max(mult, 0.0))
         slip = entry_slip_per_share(atr)
