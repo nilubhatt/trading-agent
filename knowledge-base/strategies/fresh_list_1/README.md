@@ -57,3 +57,15 @@ Sharpe each would have under it.
 
 Reported as well: dollars a year, years up, green days, worst drop, yearly Sharpe, long and short apart for IM,
 and the four's daily P&L correlation with the QQQ pair. A passer goes to Nil for the one locked-years run.
+
+## Result (Dec 23 2026, run 51233812368): nothing passed; final for these rules
+
+Fresh count 4 (old count on record 3,552). PBO 0.03, random-walk gate ok.
+- IM lost $11,560 (-$1,284 a year, 2 of 9 years up; longs -$11,080, shorts -$480). Failed nearly every check.
+- ON made $35,316 ($3,924 a year), 8 of 9 years up, 57% green days, worst drop -$4,332, yearly Sharpe 1.34, deflated
+  Sharpe 1.00 under the fresh count (0.66 under the old), correlation with the QQQ pair 0.00. It FAILED only
+  beat-random (24%): random nights without the trend check earned as much, so the profit is the overnight rise
+  itself, not the trend timing. Our random check is built to reject that kind of profit (owning the market).
+- TOM made $10,471 ($1,163 a year) but only 5 of 9 years up, beat random 62%, deflated Sharpe 0.49.
+- All three together: $3,803 a year, 7 of 9 years up, worst drop -$8,611, beat random 24%, deflated Sharpe 0.86.
+Report: knowledge-base/research/patterns/fresh-list1-2026-12-23.md.
