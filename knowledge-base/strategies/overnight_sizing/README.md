@@ -44,3 +44,29 @@ versions: every night (FL2|ON_EVERY), and the pair together with each of the fiv
 
 Pick the largest size that stays inside his rules with room to spare (point 3). If even $5,000 a fund fails that, or
 the mix with the pair at that size has a lower Sharpe than the pair alone, the report says it isn't worth it.
+
+## Result (Dec 23 2026, run 51247757683; two earlier runs crashed before any result, at trial logging)
+
+Report: knowledge-base/research/patterns/overnight-sizing-2026-12-23.md. Fresh count now 10 (old count on record 3,558).
+- Pick by the rule above: **$5,000 a fund** ($15,000 overnight in all). Worst night in the data -$494 (Feb 24 2020);
+  a March-2020-size night -$1,654; a 1987-size night -$3,000. Larger sizes fail the room rule.
+- With the QQQ pair as it trades live: $2,749 a year, up 9 of 9 years, worst drop -$1,360 (smaller than the pair alone,
+  -$1,821), Sharpe 1.98 (pair alone 1.44); no day over 1%; 10% stop never hit. SPY held, scaled to the same worst drop,
+  made $555 a year.
+- Every night instead of the trend check ($15,000 a fund): $5,262 a year but worst drop -$15,617 and the 10% stop hit
+  on Mar 16 2020; the trend check kept the hold out of March 2020.
+- Fills: buying at the 4:00 close made slightly more than the tested 15:55 bar ($37,212 vs $35,316 at $15,000 a fund).
+
+## What paper would take (from reading the code, Dec 23)
+
+- guardrails.py: FLATTEN_BY_ET = 15:55 is a locked guardrail ("No overnight risk"). The repo rules forbid editing it;
+  any overnight sleeve needs Nil's explicit decision and a reviewed change to that guardrail and its lock test.
+- live/runner.py treats any position left from an earlier session as a leftover and closes it each morning; it would
+  have to know the sleeve's positions.
+- live/broker.py sends only market/day orders; the sleeve needs a market-on-close order (in before 3:50 PM ET) and an
+  opening order (OPG, in before 9:28 AM ET) or a market order at 9:30.
+- Stops: the 10% drop from the high is checked on account value every minute, so it sees an overnight loss at the open.
+  The 1% day stop does not: the day's starting value is taken after the gap, so a night's loss never counts toward it,
+  and nothing can stop a loss while the market is closed.
+- Nil signs: the guardrail change (his decision), then new settings (overnight_hold on SPY, QQQ, IWM at $5,000 each).
+- Left out of the costs: auction price impact (small at $5,000), taxes. Dividends are earned (adjusted prices).
