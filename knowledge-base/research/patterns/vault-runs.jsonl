@@ -12,3 +12,4 @@
 {"at": "2026-12-23T02:46:42+00:00", "beat_random": 0.955, "candidate": "QQP|QQQ", "net_usd": 2587.91, "passed": true, "status": "result", "trades": 431, "verdict": "held up"}
 {"at": "2026-12-23T17:18:12+00:00", "candidate": "ONH|SPY+QQQ+IWM", "status": "started"}
 {"at": "2026-12-23T17:18:15+00:00", "candidate": "ONH|SPY+QQQ+IWM", "net_usd": 2680.46, "passed": true, "status": "result", "trades": 955, "verdict": "held up"}
+{"at": "2026-12-23T22:08:15+00:00", "candidate": "ONHB|SPY+QQQ+IWM", "status": "reporting replay of ONH|SPY+QQQ+IWM MAIN (same trades)"}
