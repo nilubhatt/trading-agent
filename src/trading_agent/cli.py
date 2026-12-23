@@ -532,7 +532,7 @@ def cmd_research(a) -> int:
         out = f"knowledge-base/research/patterns/{ct.FILE_PREFIX}-{a.name + '-' if a.name else ''}{stamp}"
         files.write(out + ".md", md, f"{ct.FILE_PREFIX} test")
         files.write(out + ".json", _json.dumps(res, indent=1, default=str), f"{ct.FILE_PREFIX} test")
-        files.append(ct.tt.TRIALS_FILE, ct.trial_lines(res, stamp), f"{ct.FILE_PREFIX} trials")
+        files.append(getattr(ct, "TRIALS_FILE", ct.tt.TRIALS_FILE), ct.trial_lines(res, stamp), f"{ct.FILE_PREFIX} trials")
         print(md)
         return 0
     if a.action == "ladder":
