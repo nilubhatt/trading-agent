@@ -2,3 +2,9 @@
 {"key": "FL1|ON", "n": 4380, "net_usd": 35315.87, "passed": false, "run": "2026-12-23", "stage": "fresh-list-1"}
 {"key": "FL1|TOM", "n": 321, "net_usd": 10470.96, "passed": false, "run": "2026-12-23", "stage": "fresh-list-1"}
 {"key": "FL1|ALL", "n": 9185, "net_usd": 34226.43, "passed": false, "run": "2026-12-23", "stage": "fresh-list-1"}
+{"key": "FL2|ON_EVERY", "net_usd": 47360.49, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
+{"key": "FL2|PAIR+ON_5k", "net_usd": 24736.55, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
+{"key": "FL2|PAIR+ON_10k", "net_usd": 36614.36, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
+{"key": "FL2|PAIR+ON_15k", "net_usd": 48492.52, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
+{"key": "FL2|PAIR+ON_25k", "net_usd": 72262.48, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
+{"key": "FL2|PAIR+ON_33k", "net_usd": 91232.46, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
