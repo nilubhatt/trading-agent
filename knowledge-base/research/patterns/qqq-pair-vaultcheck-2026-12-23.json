@@ -1,0 +1,85 @@
+{
+ "window": [
+  "2024-01-02",
+  "2024-12-31"
+ ],
+ "sessions": 252,
+ "verdict": "unclear",
+ "as_tested": {
+  "trades": 228,
+  "net": 1224.63,
+  "per_year": 1224.63,
+  "by_year": {
+   "2024": 1224.63
+  },
+  "win_rate": 0.404,
+  "green_days": 0.43,
+  "worst_drop": -1413.22,
+  "sharpe": 0.86,
+  "random": {
+   "runs": 200,
+   "beat": 0.9,
+   "candidate_net": 1224.63,
+   "random_median": -483.15
+  }
+ },
+ "noise_band": {
+  "trades": 169,
+  "net": 360.76,
+  "per_year": 360.76,
+  "by_year": {
+   "2024": 360.76
+  },
+  "win_rate": 0.379,
+  "green_days": 0.439,
+  "worst_drop": -725.72,
+  "sharpe": 0.33
+ },
+ "brooks": {
+  "trades": 124,
+  "net": 1179.45,
+  "per_year": 1179.45,
+  "by_year": {
+   "2024": 1179.45
+  },
+  "win_rate": 0.5,
+  "green_days": 0.5,
+  "worst_drop": -682.47,
+  "sharpe": 1.12
+ },
+ "live_version": {
+  "trades": 215,
+  "net": 362.19,
+  "per_year": 362.19,
+  "by_year": {
+   "2024": 362.19
+  },
+  "win_rate": 0.386,
+  "green_days": 0.429,
+  "worst_drop": -980.57,
+  "sharpe": 0.38
+ },
+ "spy": {
+  "net": 25617.18,
+  "by_year": {
+   "2024": 25617.18
+  },
+  "worst_drop": -10075.96,
+  "per_year": 25617.18
+ },
+ "design": {
+  "sharpe": 1.27,
+  "worst_drop": -2237.0,
+  "per_year_2019_2024": 1972.0
+ },
+ "overlap": {
+  "days_both": 66,
+  "skipped_open": {
+   "NB": 41,
+   "BH": 16
+  },
+  "same_bar_agree": 16,
+  "same_bar_clash": 0
+ },
+ "design_path_2024_net": 1187.16
+}
