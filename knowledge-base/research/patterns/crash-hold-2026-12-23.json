@@ -1,0 +1,854 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "n_new": 14,
+ "n_old": 3556,
+ "versions": {
+  "base": {
+   "alone": {
+    "net": 11415.57,
+    "per_year": 1268.4,
+    "by_year": {
+     "2016": 976.83,
+     "2017": 1930.9,
+     "2018": 448.17,
+     "2019": 632.29,
+     "2020": 2872.16,
+     "2021": 1415.15,
+     "2022": -314.28,
+     "2023": 547.16,
+     "2024": 2907.19
+    },
+    "years_up": "8/9",
+    "green_days": 0.575,
+    "worst_drop": -1423.85,
+    "sharpe": 1.33,
+    "hit_10pct": null,
+    "days_over_1pct": 0
+   },
+   "mix": {
+    "net": 24592.22,
+    "per_year": 2732.47,
+    "by_year": {
+     "2016": 964.33,
+     "2017": 2302.56,
+     "2018": 3634.75,
+     "2019": 375.94,
+     "2020": 4624.69,
+     "2021": 5607.57,
+     "2022": 2210.54,
+     "2023": 1602.46,
+     "2024": 3269.38
+    },
+    "years_up": "9/9",
+    "green_days": 0.524,
+    "worst_drop": -1359.7,
+    "sharpe": 1.96,
+    "hit_10pct": null,
+    "days_over_1pct": 0
+   },
+   "bad_n": 89,
+   "bad_net": -6837.83,
+   "bad_extra_mean": 0.0,
+   "worst_cases": [
+    {
+     "day": "2024-08-05",
+     "sym": "IWM",
+     "net": -257.41,
+     "how": "open"
+    },
+    {
+     "day": "2020-09-08",
+     "sym": "QQQ",
+     "net": -207.67,
+     "how": "open"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "QQQ",
+     "net": -182.95,
+     "how": "open"
+    },
+    {
+     "day": "2024-08-05",
+     "sym": "SPY",
+     "net": -178.69,
+     "how": "open"
+    },
+    {
+     "day": "2024-08-02",
+     "sym": "IWM",
+     "net": -170.79,
+     "how": "open"
+    },
+    {
+     "day": "2024-02-13",
+     "sym": "IWM",
+     "net": -167.64,
+     "how": "open"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "IWM",
+     "net": -158.86,
+     "how": "open"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "SPY",
+     "net": -152.29,
+     "how": "open"
+    },
+    {
+     "day": "2020-03-06",
+     "sym": "QQQ",
+     "net": -150.85,
+     "how": "open"
+    },
+    {
+     "day": "2021-11-26",
+     "sym": "IWM",
+     "net": -140.27,
+     "how": "open"
+    }
+   ],
+   "exits": {
+    "open": 89,
+    "15:55": 0,
+    "stop": 0,
+    "half back": 0
+   }
+  },
+  "CR1": {
+   "alone": {
+    "net": 11280.92,
+    "per_year": 1253.44,
+    "by_year": {
+     "2016": 976.83,
+     "2017": 2073.28,
+     "2018": 445.67,
+     "2019": 480.95,
+     "2020": 2915.3,
+     "2021": 1456.47,
+     "2022": -439.35,
+     "2023": 547.16,
+     "2024": 2824.6
+    },
+    "years_up": "8/9",
+    "green_days": 0.577,
+    "worst_drop": -1342.27,
+    "sharpe": 1.26,
+    "hit_10pct": null,
+    "days_over_1pct": 0
+   },
+   "mix": {
+    "net": 24457.57,
+    "per_year": 2717.51,
+    "by_year": {
+     "2016": 964.33,
+     "2017": 2444.94,
+     "2018": 3632.25,
+     "2019": 224.6,
+     "2020": 4667.83,
+     "2021": 5648.89,
+     "2022": 2085.47,
+     "2023": 1602.46,
+     "2024": 3186.79
+    },
+    "years_up": "9/9",
+    "green_days": 0.526,
+    "worst_drop": -1278.13,
+    "sharpe": 1.94,
+    "hit_10pct": null,
+    "days_over_1pct": 0
+   },
+   "bad_n": 89,
+   "bad_net": -6972.47,
+   "bad_extra_mean": -0.00031,
+   "worst_cases": [
+    {
+     "day": "2020-09-08",
+     "sym": "QQQ",
+     "net": -240.43,
+     "how": "15:55"
+    },
+    {
+     "day": "2020-02-27",
+     "sym": "QQQ",
+     "net": -227.42,
+     "how": "15:55"
+    },
+    {
+     "day": "2021-11-26",
+     "sym": "IWM",
+     "net": -222.11,
+     "how": "15:55"
+    },
+    {
+     "day": "2024-02-13",
+     "sym": "IWM",
+     "net": -221.64,
+     "how": "15:55"
+    },
+    {
+     "day": "2018-02-05",
+     "sym": "SPY",
+     "net": -190.33,
+     "how": "15:55"
+    },
+    {
+     "day": "2018-02-05",
+     "sym": "QQQ",
+     "net": -188.3,
+     "how": "15:55"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "QQQ",
+     "net": -184.93,
+     "how": "15:55"
+    },
+    {
+     "day": "2018-02-05",
+     "sym": "IWM",
+     "net": -179.78,
+     "how": "15:55"
+    },
+    {
+     "day": "2024-07-24",
+     "sym": "QQQ",
+     "net": -172.13,
+     "how": "15:55"
+    },
+    {
+     "day": "2024-08-02",
+     "sym": "IWM",
+     "net": -169.18,
+     "how": "15:55"
+    }
+   ],
+   "exits": {
+    "open": 0,
+    "15:55": 89,
+    "stop": 0,
+    "half back": 0
+   },
+   "ordinary_extra_mean": -0.00012,
+   "checks": {
+    "loses_less_on_bad_nights": false,
+    "worst_drop_no_worse": true,
+    "days_over_1pct_no_more": true,
+    "never_10pct": true,
+    "beats_ordinary_mornings": false
+   },
+   "enough_cases": true,
+   "helps": false
+  },
+  "CR2": {
+   "alone": {
+    "net": 11550.27,
+    "per_year": 1283.36,
+    "by_year": {
+     "2016": 976.83,
+     "2017": 1898.88,
+     "2018": 594.71,
+     "2019": 392.08,
+     "2020": 3191.82,
+     "2021": 1358.02,
+     "2022": -377.09,
+     "2023": 547.16,
+     "2024": 2967.86
+    },
+    "years_up": "8/9",
+    "green_days": 0.575,
+    "worst_drop": -1414.68,
+    "sharpe": 1.33,
+    "hit_10pct": null,
+    "days_over_1pct": 0
+   },
+   "mix": {
+    "net": 24726.92,
+    "per_year": 2747.44,
+    "by_year": {
+     "2016": 964.33,
+     "2017": 2270.54,
+     "2018": 3781.29,
+     "2019": 135.73,
+     "2020": 4944.35,
+     "2021": 5550.44,
+     "2022": 2147.73,
+     "2023": 1602.46,
+     "2024": 3330.05
+    },
+    "years_up": "9/9",
+    "green_days": 0.525,
+    "worst_drop": -1350.53,
+    "sharpe": 1.98,
+    "hit_10pct": null,
+    "days_over_1pct": 0
+   },
+   "bad_n": 89,
+   "bad_net": -6703.16,
+   "bad_extra_mean": 0.00034,
+   "worst_cases": [
+    {
+     "day": "2024-02-13",
+     "sym": "IWM",
+     "net": -234.6,
+     "how": "stop"
+    },
+    {
+     "day": "2021-11-26",
+     "sym": "IWM",
+     "net": -205.13,
+     "how": "stop"
+    },
+    {
+     "day": "2020-02-27",
+     "sym": "QQQ",
+     "net": -189.89,
+     "how": "stop"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "QQQ",
+     "net": -184.93,
+     "how": "15:55"
+    },
+    {
+     "day": "2024-08-02",
+     "sym": "IWM",
+     "net": -169.18,
+     "how": "15:55"
+    },
+    {
+     "day": "2019-08-05",
+     "sym": "QQQ",
+     "net": -168.63,
+     "how": "stop"
+    },
+    {
+     "day": "2019-05-13",
+     "sym": "QQQ",
+     "net": -162.54,
+     "how": "15:55"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "SPY",
+     "net": -158.05,
+     "how": "15:55"
+    },
+    {
+     "day": "2020-02-24",
+     "sym": "IWM",
+     "net": -151.18,
+     "how": "15:55"
+    },
+    {
+     "day": "2021-09-20",
+     "sym": "QQQ",
+     "net": -147.41,
+     "how": "stop"
+    }
+   ],
+   "exits": {
+    "open": 0,
+    "15:55": 22,
+    "stop": 26,
+    "half back": 41
+   },
+   "ordinary_extra_mean": -0.0001,
+   "checks": {
+    "loses_less_on_bad_nights": true,
+    "worst_drop_no_worse": true,
+    "days_over_1pct_no_more": true,
+    "never_10pct": true,
+    "beats_ordinary_mornings": true
+   },
+   "enough_cases": true,
+   "helps": true
+  }
+ },
+ "mornings": {
+  "SPY": {
+   "bad": {
+    "n": 67,
+    "r1030": 0.00109,
+    "r1555": 0.00062,
+    "half": 0.507,
+    "full": 0.239,
+    "half_median_min": 77.5,
+    "kept_falling": 0.463,
+    "next_below": 0.522
+   },
+   "ordinary": {
+    "n": 2010,
+    "r1030": 6e-05,
+    "r1555": 0.0001,
+    "half": 0.926,
+    "full": 0.851,
+    "half_median_min": 0.0,
+    "kept_falling": 0.461,
+    "next_below": 0.437
+   },
+   "splits": {
+    "still in an up-trend: yes": {
+     "n": 37,
+     "r1555": -0.00136,
+     "kept_falling": 0.486
+    },
+    "still in an up-trend: no": {
+     "n": 30,
+     "r1555": 0.00307,
+     "kept_falling": 0.433
+    },
+    "fall over 2x gap95: yes": {
+     "n": 14,
+     "r1555": 0.008,
+     "kept_falling": 0.286
+    },
+    "fall over 2x gap95: no": {
+     "n": 53,
+     "r1555": -0.00133,
+     "kept_falling": 0.509
+    },
+    "up at 10:00: yes": {
+     "n": 33,
+     "r1555": 0.00544,
+     "kept_falling": 0.303
+    },
+    "up at 10:00: no": {
+     "n": 34,
+     "r1555": -0.00406,
+     "kept_falling": 0.618
+    }
+   },
+   "worst": [
+    {
+     "day": "2020-03-16",
+     "gap": -0.1098,
+     "r1555": 0.001
+    },
+    {
+     "day": "2020-03-09",
+     "gap": -0.0744,
+     "r1555": 0.0097
+    },
+    {
+     "day": "2020-03-18",
+     "gap": -0.0706,
+     "r1555": 0.011
+    },
+    {
+     "day": "2020-03-12",
+     "gap": -0.0669,
+     "r1555": -0.0141
+    },
+    {
+     "day": "2024-08-05",
+     "gap": -0.04,
+     "r1555": 0.0081
+    }
+   ]
+  },
+  "QQQ": {
+   "bad": {
+    "n": 69,
+    "r1030": 0.003,
+    "r1555": 0.00214,
+    "half": 0.609,
+    "full": 0.232,
+    "half_median_min": 62.5,
+    "kept_falling": 0.522,
+    "next_below": 0.536
+   },
+   "ordinary": {
+    "n": 1995,
+    "r1030": 9e-05,
+    "r1555": 0.00012,
+    "half": 0.924,
+    "full": 0.858,
+    "half_median_min": 0,
+    "kept_falling": 0.459,
+    "next_below": 0.417
+   },
+   "splits": {
+    "still in an up-trend: yes": {
+     "n": 35,
+     "r1555": 1e-05,
+     "kept_falling": 0.486
+    },
+    "still in an up-trend: no": {
+     "n": 34,
+     "r1555": 0.00434,
+     "kept_falling": 0.559
+    },
+    "fall over 2x gap95: yes": {
+     "n": 12,
+     "r1555": 0.01479,
+     "kept_falling": 0.333
+    },
+    "fall over 2x gap95: no": {
+     "n": 57,
+     "r1555": -0.00052,
+     "kept_falling": 0.561
+    },
+    "up at 10:00: yes": {
+     "n": 46,
+     "r1555": 0.00649,
+     "kept_falling": 0.413
+    },
+    "up at 10:00: no": {
+     "n": 23,
+     "r1555": -0.00655,
+     "kept_falling": 0.739
+    }
+   },
+   "worst": [
+    {
+     "day": "2020-03-16",
+     "gap": -0.1021,
+     "r1555": -0.0017
+    },
+    {
+     "day": "2020-03-09",
+     "gap": -0.0702,
+     "r1555": 0.0148
+    },
+    {
+     "day": "2020-03-12",
+     "gap": -0.0676,
+     "r1555": -0.0111
+    },
+    {
+     "day": "2020-03-18",
+     "gap": -0.057,
+     "r1555": 0.0125
+    },
+    {
+     "day": "2024-08-05",
+     "gap": -0.0535,
+     "r1555": 0.0224
+    }
+   ]
+  },
+  "IWM": {
+   "bad": {
+    "n": 57,
+    "r1030": 0.00045,
+    "r1555": -0.00042,
+    "half": 0.561,
+    "full": 0.281,
+    "half_median_min": 42.5,
+    "kept_falling": 0.456,
+    "next_below": 0.474
+   },
+   "ordinary": {
+    "n": 2000,
+    "r1030": -0.00015,
+    "r1555": -0.00026,
+    "half": 0.917,
+    "full": 0.856,
+    "half_median_min": 0,
+    "kept_falling": 0.489,
+    "next_below": 0.484
+   },
+   "splits": {
+    "still in an up-trend: yes": {
+     "n": 17,
+     "r1555": 0.00133,
+     "kept_falling": 0.353
+    },
+    "still in an up-trend: no": {
+     "n": 40,
+     "r1555": -0.00117,
+     "kept_falling": 0.5
+    },
+    "fall over 2x gap95: yes": {
+     "n": 13,
+     "r1555": -0.00884,
+     "kept_falling": 0.538
+    },
+    "fall over 2x gap95: no": {
+     "n": 44,
+     "r1555": 0.00206,
+     "kept_falling": 0.432
+    },
+    "up at 10:00: yes": {
+     "n": 33,
+     "r1555": 0.0058,
+     "kept_falling": 0.273
+    },
+    "up at 10:00: no": {
+     "n": 24,
+     "r1555": -0.00899,
+     "kept_falling": 0.708
+    }
+   },
+   "worst": [
+    {
+     "day": "2020-03-16",
+     "gap": -0.1188,
+     "r1555": -0.0252
+    },
+    {
+     "day": "2020-03-12",
+     "gap": -0.0726,
+     "r1555": -0.0304
+    },
+    {
+     "day": "2020-03-09",
+     "gap": -0.0711,
+     "r1555": -0.0184
+    },
+    {
+     "day": "2020-03-18",
+     "gap": -0.0533,
+     "r1555": -0.0515
+    },
+    {
+     "day": "2024-08-05",
+     "gap": -0.0529,
+     "r1555": 0.0195
+    }
+   ]
+  }
+ },
+ "pair": {
+  "net": 13176.65,
+  "per_year": 1464.07,
+  "by_year": {
+   "2016": -12.5,
+   "2017": 371.66,
+   "2018": 3186.58,
+   "2019": -256.35,
+   "2020": 1752.53,
+   "2021": 4192.42,
+   "2022": 2524.82,
+   "2023": 1055.3,
+   "2024": 362.19
+  },
+  "years_up": "7/9",
+  "green_days": 0.46,
+  "worst_drop": -1820.63,
+  "sharpe": 1.44,
+  "hit_10pct": null,
+  "days_over_1pct": 0
+ },
+ "long": {
+  "SPY": {
+   "available": true,
+   "first": "1993-01-29",
+   "periods": {
+    "2000-02": {
+     "bad_n": 21,
+     "bad_open_to_close": 0.01189,
+     "bad_kept_falling": 0.286,
+     "ordinary_open_to_close": -0.00123
+    },
+    "2008": {
+     "bad_n": 28,
+     "bad_open_to_close": -0.00315,
+     "bad_kept_falling": 0.571,
+     "ordinary_open_to_close": -0.00137
+    },
+    "other years": {
+     "bad_n": 127,
+     "bad_open_to_close": 0.00139,
+     "bad_kept_falling": 0.472,
+     "ordinary_open_to_close": 0.00012
+    }
+   }
+  },
+  "QQQ": {
+   "available": true,
+   "first": "1999-03-10",
+   "periods": {
+    "2000-02": {
+     "bad_n": 19,
+     "bad_open_to_close": 0.0241,
+     "bad_kept_falling": 0.263,
+     "ordinary_open_to_close": -0.00278
+    },
+    "2008": {
+     "bad_n": 18,
+     "bad_open_to_close": 0.00478,
+     "bad_kept_falling": 0.444,
+     "ordinary_open_to_close": -0.00147
+    },
+    "other years": {
+     "bad_n": 66,
+     "bad_open_to_close": -0.00101,
+     "bad_kept_falling": 0.5,
+     "ordinary_open_to_close": 0.00028
+    }
+   }
+  },
+  "IWM": {
+   "available": true,
+   "first": "2000-05-26",
+   "periods": {
+    "2000-02": {
+     "bad_n": 12,
+     "bad_open_to_close": 0.01964,
+     "bad_kept_falling": 0.25,
+     "ordinary_open_to_close": -0.00153
+    },
+    "2008": {
+     "bad_n": 23,
+     "bad_open_to_close": 0.00969,
+     "bad_kept_falling": 0.391,
+     "ordinary_open_to_close": -0.00174
+    },
+    "other years": {
+     "bad_n": 72,
+     "bad_open_to_close": 5e-05,
+     "bad_kept_falling": 0.486,
+     "ordinary_open_to_close": 0.0002
+    }
+   }
+  },
+  "sp500_big_falls": {
+   "available": true,
+   "first": "1970-01-02",
+   "cases": [
+    {
+     "day": "1987-10-16",
+     "fall": -0.0516,
+     "next_day": -0.2047,
+     "next_5": -0.122
+    },
+    {
+     "day": "1987-10-19",
+     "fall": -0.2047,
+     "next_day": 0.0533,
+     "next_5": 0.0126
+    },
+    {
+     "day": "1987-10-26",
+     "fall": -0.0828,
+     "next_day": 0.0242,
+     "next_5": 0.1233
+    },
+    {
+     "day": "1988-01-08",
+     "fall": -0.0677,
+     "next_day": 0.0168,
+     "next_5": 0.0355
+    },
+    {
+     "day": "1989-10-13",
+     "fall": -0.0612,
+     "next_day": 0.0276,
+     "next_5": 0.0405
+    },
+    {
+     "day": "1997-10-27",
+     "fall": -0.0687,
+     "next_day": 0.0512,
+     "next_5": 0.0707
+    },
+    {
+     "day": "1998-08-31",
+     "fall": -0.068,
+     "next_day": 0.0386,
+     "next_5": 0.0691
+    },
+    {
+     "day": "2000-04-14",
+     "fall": -0.0583,
+     "next_day": 0.0331,
+     "next_5": 0.054
+    },
+    {
+     "day": "2008-09-29",
+     "fall": -0.0881,
+     "next_day": 0.0542,
+     "next_5": -0.0448
+    },
+    {
+     "day": "2008-10-07",
+     "fall": -0.0574,
+     "next_day": -0.0113,
+     "next_5": 0.0018
+    },
+    {
+     "day": "2008-10-09",
+     "fall": -0.0762,
+     "next_day": -0.0118,
+     "next_5": 0.0401
+    },
+    {
+     "day": "2008-10-15",
+     "fall": -0.0903,
+     "next_day": 0.0425,
+     "next_5": -0.0122
+    },
+    {
+     "day": "2008-10-22",
+     "fall": -0.061,
+     "next_day": 0.0126,
+     "next_5": 0.0371
+    },
+    {
+     "day": "2008-11-05",
+     "fall": -0.0527,
+     "next_day": -0.0503,
+     "next_5": -0.1055
+    },
+    {
+     "day": "2008-11-06",
+     "fall": -0.0503,
+     "next_day": 0.0289,
+     "next_5": 0.0071
+    },
+    {
+     "day": "2008-11-12",
+     "fall": -0.0519,
+     "next_day": 0.0692,
+     "next_5": -0.0536
+    },
+    {
+     "day": "2008-11-19",
+     "fall": -0.0612,
+     "next_day": -0.0671,
+     "next_5": 0.1005
+    },
+    {
+     "day": "2008-11-20",
+     "fall": -0.0671,
+     "next_day": 0.0632,
+     "next_5": 0.1911
+    },
+    {
+     "day": "2008-12-01",
+     "fall": -0.0893,
+     "next_day": 0.0399,
+     "next_5": 0.1145
+    },
+    {
+     "day": "2009-01-20",
+     "fall": -0.0528,
+     "next_day": 0.0435,
+     "next_5": 0.0503
+    },
+    {
+     "day": "2011-08-08",
+     "fall": -0.0666,
+     "next_day": 0.0474,
+     "next_5": 0.076
+    }
+   ]
+  }
+ }
+}

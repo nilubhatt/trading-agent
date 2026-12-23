@@ -8,3 +8,7 @@
 {"key": "FL2|PAIR+ON_15k", "net_usd": 48492.52, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
 {"key": "FL2|PAIR+ON_25k", "net_usd": 72262.48, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
 {"key": "FL2|PAIR+ON_33k", "net_usd": 91232.46, "passed": false, "run": "2026-12-23", "stage": "overnight-sizing"}
+{"key": "CH|CR1", "net_usd": 11280.92, "passed": false, "run": "2026-12-23", "stage": "crash-hold"}
+{"key": "CH|PAIR+CR1", "net_usd": 24457.57, "passed": false, "run": "2026-12-23", "stage": "crash-hold"}
+{"key": "CH|CR2", "net_usd": 11550.27, "passed": true, "run": "2026-12-23", "stage": "crash-hold"}
+{"key": "CH|PAIR+CR2", "net_usd": 24726.92, "passed": true, "run": "2026-12-23", "stage": "crash-hold"}
