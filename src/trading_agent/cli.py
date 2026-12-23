@@ -302,6 +302,17 @@ def cmd_research(a) -> int:
         # vault-run.yml); each lead is logged before any result, and a second run is refused
         from .research import final_exam as fe
         leads = [x for x in a.rules.split(",") if x]
+        if any(x.startswith("ONHB|") for x in leads):
+            # weekend/holiday split of the overnight hold's one run (same trades, reporting only)
+            from .research import overnight_vault as ovt
+            bars = [b for b in history.load(files, ["IWM", "QQQ", "SPY"], 2023, None)
+                    if b.ts.date().isoformat() >= ovt.LOOKBACK_FROM]
+            res = ovt.breakdown(bars, files)
+            stamp = date.today().isoformat()
+            out = f"knowledge-base/research/patterns/vault-overnight-hold-weekends-{stamp}.json"
+            files.write(out, _json.dumps(res, indent=1, default=str), "Vault breakdown")
+            print(_json.dumps(res, indent=1, default=str))
+            return 0
         if any(x.startswith("ONH|") for x in leads):
             # the overnight hold's one run (plan: knowledge-base/research/patterns/vault-plan-overnight-hold.md)
             from .research import overnight_vault as ovt

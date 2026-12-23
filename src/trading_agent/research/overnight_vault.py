@@ -94,3 +94,20 @@ def report(r: dict, stamp: str, title: str = "Overnight hold: the one run on the
     for v, x in r["versions"].items():
         L.append(f"- {NAMES[v]}: " + ", ".join(f"{d} {u(n)}" for d, n in x["worst_nights"]))
     return "\n".join(L) + "\n"
+
+
+BREAKDOWN_LEAD = "ONHB|SPY+QQQ+IWM"
+
+
+def breakdown(bars, files) -> dict:
+    """Weekend and holiday holds against single nights for MAIN on the locked years: the same trades as the one run,
+    broken out for reporting. No new version and nothing chosen; logged as a reporting replay."""
+    from . import sizes_stops_test as ss
+    if not any(r.get("candidate") == LEAD and r.get("status") == "result" for r in read_log(files)):
+        raise VaultLocked("the breakdown only reports trades of a run already made")
+    log_runs(files, [{"candidate": BREAKDOWN_LEAD, "status": "reporting replay of " + LEAD + " MAIN (same trades)"}])
+    bars = [b for b in bars if b.symbol in ch.SYMS and session_day(b.ts) <= END]
+    ser = fl._ser(bars)
+    tr = [t for t in ch.trades(ser, "base") if t["day"] >= START and t["exit_day"] <= END]
+    return {"window": [START, END], "trades": len(tr), "net": round(sum(t["net"] for t in tr), 2),
+            "weekends": ss.weekends(tr)}
