@@ -69,6 +69,9 @@ def test_behavior_lock_default_rulebook_trades_exactly_as_before(seed, monkeypat
         # climax_range_fade on purpose, so pin the strategies the fingerprints were taken with.
         for name, st in g["strategies"].items():
             st["enabled"] = name == "orb_placeholder"
+    for over in p.get("symbols", {}).values():
+        # settings v7 (Dec 22) turned strategies on and off for single ETFs (QQQ) on purpose; pin those too
+        over.pop("strategies", None)
     r = run_backtest(bars, p)
     n, net, sha = LOCK[seed]
     assert (len(r.trades), round(sum(t.net_pnl for t in r.trades), 2), _fingerprint(r)) == (n, net, sha)
