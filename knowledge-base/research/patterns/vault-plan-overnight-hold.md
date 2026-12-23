@@ -47,3 +47,16 @@ stop was hit, Sharpe, and alone and with the pair; SPY bought and held with $100
 
 The same code on 2024 (a design year), with look-back from 2022: MAIN, CR1 and CR2 must give the design runs' own
 2024 results before the locked years are touched.
+
+## Result (Dec 23 2026, vault run 51390491079; report vault-overnight-hold-2026-12-23.md): MAIN HELD UP
+
+Prep first (run 51387859252): never-sell on 2016-2024 made $980 a year against $1,268 for selling at the open, worst
+drop -$2,692; the dry run on 2024 matched the design runs to the cent. Fresh count 16.
+
+Locked years, 2025-01-02 to 2026-12-21 (494 sessions):
+- MAIN (sell at the open): +$2,680 ($1,340 a year), 2025 +$2,077, 2026 +$603, worst drop -$719, Sharpe 1.32 (design
+  1.35), no night over 1%, 10% stop never hit. With the QQQ pair (live version): +$3,986, worst drop -$1,096.
+- Beside it: hold to 15:55 after a bad night +$2,888; wait for half back +$3,010; never sell at the open +$1,702 (worst).
+  The two bad-night exits did a little better here, as best of several: leads for paper, not passes.
+- SPY bought and held with $100,000: +$26,566, worst drop -$19,454 (the hold has at most $15,000 in).
+These years are now used for the overnight hold; nothing is re-tuned on them.
