@@ -11,6 +11,7 @@ from .base import BarContext, Strategy  # noqa: F401
 from . import orb_placeholder  # noqa: F401,E402
 from . import tradingview  # noqa: F401,E402
 from . import manual  # noqa: F401,E402  (Nil's trading-desk orders, off until he signs it on)
+from . import overnight_hold  # noqa: F401,E402  (off until the guardrail exception exists and Nil signs it on)
 from . import course  # noqa: F401,E402  (course-derived setups, all off by default)
 from . import own  # noqa: F401,E402  (our own research strategies, all off by default)
 from . import climax_range  # noqa: F401,E402  (paper-learning only, off until Nil signs it on)

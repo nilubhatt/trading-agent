@@ -132,7 +132,8 @@ def desk_handler(event, context):
 
 
 def premarket_handler(event, context):
-    """04:00, 08:00 and 09:15 ET on weekdays: write the morning market bias. Never trades."""
+    """04:00, 08:00 and 09:15 ET on weekdays: write the morning market bias, and place the overnight hold's sale at
+    the opening auction (a sale of shares already held; it never buys)."""
     _load_secrets()
     from . import premarket
     from .live.broker import AlpacaPaperBroker
@@ -146,6 +147,11 @@ def premarket_handler(event, context):
         day = now.astimezone(ET).date().isoformat()
         if not clk.is_open and clk.next_open.astimezone(ET).date().isoformat() != day:
             return {"skipped": f"no session on {day}"}
+    try:  # the overnight hold's sale at the opening auction (only funds bought on an earlier day)
+        from .live import overnight
+        overnight.place_open_sales(broker, _files(), day)
+    except Exception:  # noqa: BLE001  the first minutes of the session sell them instead
+        pass
     b = premarket.run(broker, _files(), day, now, eia_key=os.environ.get("EIA_API_KEY"))
     return {"day": day, "groups": {g: i["direction"] for g, i in b["groups"].items()}, "missing": b["missing"]}
 

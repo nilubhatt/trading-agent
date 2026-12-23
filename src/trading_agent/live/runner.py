@@ -37,6 +37,7 @@ from ..models import EnterAction, ExitAction, MoveStopAction, Side
 from ..risk_gate import RiskGate
 from ..storage import FileStore
 from . import actions as action_ledger
+from . import overnight
 from .broker import Broker
 from .state import StateStore
 
@@ -115,10 +116,19 @@ def _tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | N
         state = _start_session(state, broker, files, day, acct.last_equity, now)
         state["previous_open"] = {s: _trade_note(t) for s, t in previous.items()}
     broker = action_ledger.wrap(broker, state)  # every order sent, changed or cancelled is written down
+    try:  # the overnight hold's shares are sold at the open (never treated as leftovers)
+        if state.get("overnight_morning_done") != day:
+            state["overnight_unsold"] = sorted(overnight.morning(broker, state, files, day, now, _log))
+            if not state["overnight_unsold"]:
+                state["overnight_morning_done"] = day
+    except Exception as e:  # noqa: BLE001  try again next minute; day trades in those funds wait
+        state["overnight_unsold"] = sorted(overnight.unsold(files))
+        _log(state, f"ERROR overnight hold morning step: {type(e).__name__}: {e}")
     if not state.get("leftovers_checked"):  # flat by the close: anything still open is a leftover
         try:
             close_leftovers(broker, state, files, day, known=set(state["engine"].open_trades)
-                            | set(state["engine"].pending), previous=state.get("previous_open"))
+                            | set(state["engine"].pending) | set(state.get("overnight_unsold") or [])
+                            | overnight.unsold(files), previous=state.get("previous_open"))
             # done only once every leftover is flat at Alpaca; until then, try again each minute
             state["leftovers_checked"] = not unresolved_leftovers(state)
         except Exception as e:  # noqa: BLE001  try again next minute
@@ -154,6 +164,10 @@ def _tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | N
 
     actions = retry_exits(engine, orders) + actions  # an exit the broker refused last time goes again
     _execute(actions, engine, broker, orders, state, now)
+    try:  # the overnight hold's 15:55 buy (off unless the guardrail exception exists and Nil signed it on)
+        overnight.evening(broker, state, engine, files, day, now, paused, _log)
+    except Exception as e:  # noqa: BLE001  try again next minute, until 15:58
+        _log(state, f"ERROR overnight hold evening step: {type(e).__name__}: {e}")
     tv = _tradingview(engine, broker, orders, state, files, day, now, acct.equity, minute_bars, paused)
     desk = _desk(engine, broker, orders, state, files, day, now, acct.equity, {}, paused)
     store.save(state)
@@ -418,7 +432,7 @@ def _execute(actions, engine: Engine, broker: Broker, orders: dict, state: dict,
     gate: RiskGate = state["gate"]
     now = now or datetime.now(timezone.utc)
     results: list[tuple[bool, str]] = []
-    blocked = set(unresolved_leftovers(state))
+    blocked = set(unresolved_leftovers(state)) | set(state.get("overnight_unsold") or [])
     for a in actions:
         if isinstance(a, EnterAction) and a.symbol in blocked:
             # Dec 15: new XLE/XLF trades overlapped Monday's unclosed shorts, so neither was tracked
@@ -741,8 +755,22 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
         msg = f"ALERT: {sym} {lo['qty']:+d} left from an earlier session was NOT closed today: {lo.get('error', '?')}"
         state.setdefault("alerts", []).append(msg)
         _log(state, msg)
-    try:  # Dec 15: what Alpaca really holds after the close (should be nothing)
-        real = {s: q for s, q in broker.positions().items() if q}
+    expected: dict = {}
+    try:  # the overnight hold: record tonight's buys, check fills (these shares are meant to be held)
+        day_bars0 = [b for b in state["today_bars"]]
+        expected = overnight.settle_evening(broker, state, files, day, day_bars0, _log)
+        fc = overnight.fill_check(files, day_bars0, day)
+        if fc.get("alert"):
+            state.setdefault("alerts", []).append(fc["alert"])
+            _log(state, fc["alert"])
+        if expected:
+            _log(state, f"overnight hold: holding {expected} until the open")
+    except Exception as e:  # noqa: BLE001
+        msg = f"ALERT: overnight hold end-of-day step failed ({type(e).__name__}: {e})"
+        state.setdefault("alerts", []).append(msg)
+        _log(state, msg)
+    try:  # Dec 15: what Alpaca really holds after the close (should be nothing but the overnight hold)
+        real = {s: q for s, q in broker.positions().items() if q and q != expected.get(s)}
         state["eod_positions"] = real
         if real:
             msg = f"ALERT: Alpaca still shows positions after the close: {real}; the next session closes them at the open"

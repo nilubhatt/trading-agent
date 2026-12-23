@@ -58,6 +58,7 @@ class Broker(Protocol):
     def submit_entry(self, symbol: str, side: Side, qty: int, stop_price: float, client_id: str) -> str: ...
 
     def order_id_by_client_id(self, client_id: str) -> str | None: ...
+    def submit_market(self, symbol: str, side: str, qty: int, client_id: str, time_in_force: str = "day") -> str: ...
     def order(self, order_id: str) -> OrderStatus: ...
     def replace_stop(self, stop_order_id: str, stop_price: float) -> str: ...  # returns the new id
     def open_order_ids(self, symbol: str) -> list[str]: ...
@@ -127,6 +128,15 @@ class AlpacaPaperBroker:
             "order_class": "oto", "stop_loss": {"stop_price": f"{stop_price:.2f}"},
             "client_order_id": client_id,
         })
+        return o["id"]
+
+    def submit_market(self, symbol: str, side: str, qty: int, client_id: str, time_in_force: str = "day") -> str:
+        """A plain market order with no stop: only the overnight hold uses it (its buy at 15:55, and its sale
+        at the opening auction with time_in_force "opg")."""
+        if side not in ("buy", "sell") or time_in_force not in ("day", "opg") or qty <= 0:
+            raise ValueError(f"bad market order: {side} {qty} {symbol} ({time_in_force})")
+        o = self._api("POST", "/v2/orders", {"symbol": symbol, "qty": str(qty), "side": side, "type": "market",
+                                             "time_in_force": time_in_force, "client_order_id": client_id})
         return o["id"]
 
     def order(self, order_id: str) -> OrderStatus:
