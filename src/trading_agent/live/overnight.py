@@ -15,8 +15,8 @@ The tested rule (knowledge-base/strategies/fresh_list_1, overnight_sizing): on a
 - First minutes of the session: if a held fund is still held two minutes after the open, its auction sale is
   cancelled and a market sale is sent. New day trades in that fund wait until it is sold.
 - Ledger: data/overnight/<buy day>.json, each night's fills beside the test's prices (the 15:55 bar's open, the
-  9:30 bar's open). Alerts: any night losing more than $500, and fills averaging more than 0.015% worse than the test
-  over the last 10 or more nights.
+  9:30 bar's open). Buys stop for a review when a whole night loses more than 3.5% of what was held, or fills
+  average more than 0.015% worse than the test over the last 10 or more nights.
 """
 
 from __future__ import annotations
@@ -34,7 +34,9 @@ BUY_FROM, BUY_UNTIL = time(15, 55), time(15, 58)
 SELL_WAIT = timedelta(minutes=2)
 HOLDINGS = "data/overnight/holdings.json"
 FILLS = "data/overnight/fills.json"
-REVIEW_NIGHT_USD = 500.0
+REVIEW_NIGHT_SHARE = 0.035   # a whole night (all funds) losing more than 3.5% of what was held: just past the
+#   worst night of 2016-2024 (3.3%); $1,019 at $9,700 a fund, $3,500 at $33,333 (the approved plan said $1,000 at
+#   $5,000 a fund, a limit that never fired in 2016-2024)
 FILL_TRIGGER = 0.00015
 FILL_MIN_NIGHTS = 10
 HISTORY_SESSIONS = 120
@@ -351,11 +353,16 @@ def _record_night(state: dict, files, sym: str, x: dict, log) -> None:
         fills = json.loads(files.read(FILLS) or "[]")
     except Exception:  # noqa: BLE001
         fills = []
+    rec["held_usd"] = round((bf or 0.0) * qty, 2)
     fills.append(rec)
     files.write(FILLS, json.dumps(fills, indent=1, default=str), "Overnight fills")
-    if net is not None and net < -REVIEW_NIGHT_USD:
-        _alert(state, f"ALERT: overnight hold: {sym} lost ${-net:,.0f} last night; buys stop until a review", log)
-        stop(files, f"{sym} lost ${-net:,.0f} on the night to {x.get('sell_day')}")
+    night = [r for r in fills if r.get("sell_day") == x.get("sell_day") and r.get("buy_day") == x.get("buy_day")]
+    loss = sum(r.get("net_before_fees") or 0.0 for r in night)
+    held = sum(r.get("held_usd") or 0.0 for r in night)
+    if held and loss < -REVIEW_NIGHT_SHARE * held and not files.read(STOP_FILE):
+        _alert(state, f"ALERT: overnight hold: the night to {x.get('sell_day')} lost ${-loss:,.0f} "
+                      f"({-loss / held:.1%} of ${held:,.0f} held); buys stop until a review", log)
+        stop(files, f"the night to {x.get('sell_day')} lost ${-loss:,.0f} ({-loss / held:.1%} of what was held)")
 
 
 def stop(files, why: str) -> None:

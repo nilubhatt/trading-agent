@@ -193,10 +193,15 @@ def test_big_night_loss_stops_buys(tmp_path, exception_on):
     files, b = LocalFileStore(tmp_path), Broker()
     on.write_holdings(files, {"SPY": {"buy_day": DAY, "qty": 50, "buy_fill": 600.0, "sold": False,
                                       "sell_order": "s1"}})
-    b.orders["s1"] = OrderStatus("s1", "filled", 50, 588.0, None)
+    b.orders["s1"] = OrderStatus("s1", "filled", 50, 588.0, None)      # -2% of $30,000 held: no stop
     st = {}
     on.morning(b, st, files, "2026-12-29", et(9, 31, "2026-12-29"), _log)
-    assert files.read(on.STOP_FILE) and any("lost $600" in a for a in st["alerts"])
+    assert not files.read(on.STOP_FILE)
+    on.write_holdings(files, {"QQQ": {"buy_day": "2026-12-29", "qty": 50, "buy_fill": 600.0, "sold": False,
+                                      "sell_order": "s2"}})
+    b.orders["s2"] = OrderStatus("s2", "filled", 50, 576.0, None)      # -4%: stop
+    on.morning(b, st, files, "2026-12-30", et(9, 31, "2026-12-30"), _log)
+    assert files.read(on.STOP_FILE) and any("lost $1,200" in a for a in st["alerts"])
 
 
 def test_fill_check_alert(tmp_path):
