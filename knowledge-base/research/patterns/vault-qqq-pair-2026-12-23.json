@@ -1,0 +1,89 @@
+{
+ "window": [
+  "2025-01-02",
+  "2026-12-21"
+ ],
+ "sessions": 494,
+ "verdict": "held up",
+ "as_tested": {
+  "trades": 431,
+  "net": 2587.91,
+  "per_year": 1320.15,
+  "by_year": {
+   "2025": 350.37,
+   "2026": 2237.54
+  },
+  "win_rate": 0.42,
+  "green_days": 0.458,
+  "worst_drop": -758.66,
+  "sharpe": 1.02,
+  "random": {
+   "runs": 200,
+   "beat": 0.955,
+   "candidate_net": 2587.91,
+   "random_median": -821.47
+  }
+ },
+ "noise_band": {
+  "trades": 307,
+  "net": 2194.76,
+  "per_year": 1119.59,
+  "by_year": {
+   "2025": -458.76,
+   "2026": 2653.52
+  },
+  "win_rate": 0.355,
+  "green_days": 0.402,
+  "worst_drop": -1248.99,
+  "sharpe": 0.86
+ },
+ "brooks": {
+  "trades": 234,
+  "net": -605.38,
+  "per_year": -308.82,
+  "by_year": {
+   "2025": -438.35,
+   "2026": -167.03
+  },
+  "win_rate": 0.474,
+  "green_days": 0.474,
+  "worst_drop": -956.83,
+  "sharpe": -0.58
+ },
+ "live_version": {
+  "trades": 413,
+  "net": 1306.02,
+  "per_year": 666.23,
+  "by_year": {
+   "2025": 153.66,
+   "2026": 1152.36
+  },
+  "win_rate": 0.373,
+  "green_days": 0.43,
+  "worst_drop": -957.47,
+  "sharpe": 0.62
+ },
+ "spy": {
+  "net": 26565.88,
+  "by_year": {
+   "2025": 17042.23,
+   "2026": 9523.65
+  },
+  "worst_drop": -19453.85,
+  "per_year": 13551.83
+ },
+ "design": {
+  "sharpe": 1.27,
+  "worst_drop": -2237.0,
+  "per_year_2019_2024": 1972.0
+ },
+ "overlap": {
+  "days_both": 107,
+  "skipped_open": {
+   "NB": 73,
+   "BH": 31
+  },
+  "same_bar_agree": 24,
+  "same_bar_clash": 0
+ }
+}
