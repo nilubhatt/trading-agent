@@ -79,7 +79,7 @@ def test_warm_up_gives_a_fresh_engine_its_history():
                 cfg["approval"] = {"by": "human:test", "on": "2026-12-22"}
     eng = Engine(p, RiskGuard(GuardState(high_water_mark=100_000.0)), symbols=["QQQ"])
     assert eng.warmup_sessions() == {"QQQ": 20}
-    eng.warm_strategies(hist)
+    assert eng.warm_strategies(hist) == {"QQQ": 16}     # sessions fed, for the morning log
     strat = eng.strategies["QQQ"][0]
     eng.start_day(days[-1].isoformat(), 100_000.0)
     assert len(strat.nb.history) == 14 and len(strat.past) == 16

@@ -213,14 +213,19 @@ class Engine:
                 out[sym] = n
         return out
 
-    def warm_strategies(self, bars) -> None:
+    def warm_strategies(self, bars) -> dict[str, int]:
         """Feed earlier sessions' 5-minute bars to the strategies that asked for them. Call before
-        start_day; the live runner does, so the morning copy for the replay check already has them."""
+        start_day; the live runner does, so the morning copy for the replay check already has them.
+        Returns symbol -> how many earlier sessions were fed (for the morning log)."""
+        fed = {}
         for sym, strats in self.strategies.items():
             mine = [b for b in bars if b.symbol == sym]
+            if any(getattr(s, "warmup_sessions", 0) for s in strats):
+                fed[sym] = len({session_day(b.ts) for b in mine})
             for s in strats:
                 if getattr(s, "warmup_sessions", 0) and mine:
                     s.warm_up(mine)
+        return fed
 
     # -- day lifecycle -------------------------------------------------------------------------
     @_journaled

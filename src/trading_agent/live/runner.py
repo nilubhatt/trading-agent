@@ -245,13 +245,20 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     # Strategies that need earlier sessions of 5-minute bars (live engines are built fresh each morning).
     # If this fails they have no history and don't trade today, which is the safe side.
     want = engine.warmup_sessions()
-    _warm_alert = None
+    _warm_alert = _warm_note = None
     if want:
         try:
             back = timedelta(days=int(max(want.values()) * 1.6) + 7)
             hist = broker.bars(sorted(want), session_open - back, session_open)
             hist = [b for b in resample(hist, BAR_MINUTES) if in_regular_session(b.ts)]
-            engine.warm_strategies(hist)
+            fed = engine.warm_strategies(hist)
+            short = {s: n for s, n in fed.items() if n < want.get(s, 0)}
+            _warm_note = "earlier sessions loaded for " + ", ".join(
+                f"{s}: {n} (wanted {want.get(s, 0)})" for s, n in sorted(fed.items()))
+            if short:
+                _warm_alert = ("ALERT: fewer earlier sessions than needed for "
+                               + ", ".join(f"{s} ({n} of {want[s]})" for s, n in sorted(short.items()))
+                               + "; strategies that need them may not trade today")
         except Exception as e:  # noqa: BLE001
             _warm_note = (f"ALERT: could not load earlier sessions for {', '.join(sorted(want))} "
                           f"({type(e).__name__}); strategies that need them won't trade today")
@@ -314,6 +321,8 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
     if _log_later:
         state["alerts"].append(_log_later)
         _log(state, _log_later)
+    if _warm_note and not _warm_note.startswith("ALERT"):
+        _log(state, _warm_note)
     if _warm_alert:
         state["alerts"].append(_warm_alert)
         _log(state, _warm_alert)
