@@ -50,6 +50,29 @@ def _log(state: dict, msg: str) -> None:
     state["log"] = state["log"][-500:]
 
 
+def early_close_hhmm(clock, now: datetime) -> str | None:
+    """'HH:MM' (ET) when today's session closes before 16:00 by the exchange calendar Alpaca's clock gives, else None."""
+    nc = getattr(clock, "next_close", None)
+    if not nc:
+        return None
+    close_et = nc.astimezone(ET)
+    if close_et.date() != now.astimezone(ET).date() or close_et.hour >= 16 or nc <= now:
+        return None
+    return close_et.strftime("%H:%M")
+
+
+def early_close_actions(engine: Engine, clock, now: datetime) -> list:
+    """On an early-close day: no entries in the last 30 minutes, and everything flat 5 minutes before the close, on
+    the clock (not only when a bar arrives). Ordinary days: nothing."""
+    early = early_close_hhmm(clock, now)
+    if not early:
+        return []
+    engine.set_early_close(early)
+    if now.astimezone(ET).time() >= engine.flat_time():
+        return engine.flatten_all(f"flat 5 minutes before the early close ({early} ET)")
+    return []
+
+
 def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | None = None) -> dict:
     state = store.load() or {}
     clock = broker.clock()
@@ -88,6 +111,7 @@ def tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | No
     state["today_bars"].extend(minute_bars)
 
     actions = list(engine.check_guard(acct.equity, now))
+    actions += early_close_actions(engine, clock, now)
     for b in five:
         actions += engine.on_bar(b, acct.equity)
     actions = _apply_holds(actions, files, day, state)
