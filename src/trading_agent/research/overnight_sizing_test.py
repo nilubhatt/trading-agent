@@ -14,6 +14,7 @@ from ..review.ladder import deflated_sharpe
 from ..universe import costs_for, sell_fees
 from . import fresh_list1_test as fl
 from . import swing_trend_test as sw
+from . import trend_test as tt  # noqa: F401  (the cand handler reads tt.TRIALS_FILE as a fallback)
 from . import trial_count as tc
 from .vault import assert_design
 
