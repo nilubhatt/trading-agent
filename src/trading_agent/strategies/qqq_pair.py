@@ -3,7 +3,8 @@
 The rule was written before its test in ``knowledge-base/strategies/qqq_pair/README.md`` and tested on
 2016-2024 (run 50979455657): it beat random entries in 200 of 200 draws but FAILED the luck checks
 (deflated Sharpe 0.57, PBO 0.93). Nil said "Yes for paper" (Dec 22 2026) so it can be proven on new data;
-only his signature turns it on. No tunable settings (``param_space`` is empty).
+only his signature turns it on. One setting, ``risk_share`` (the share of the account's risk budget a trade uses,
+0.5 = $50 at today's $100 budget, up to 1.0 = $100), which only a named person can change (sign-params --set).
 
 What it does, QQQ only, one position at a time:
 
@@ -38,6 +39,7 @@ from ..sizing import entry_slip_per_share, shares_for_risk
 from ..universe import costs_for, round_trip_cost_per_share
 from .base import BarContext, Strategy
 from .noise_band import NoiseBandBreakout
+from ..params import ParamSpec
 from .registry import register
 
 SYMBOL = "QQQ"
@@ -88,9 +90,12 @@ class QQQPair(Strategy):
     summary = "QQQ: noise-band breakout and the Brooks hourly pattern as one strategy, held to the close"
     source = ("Pre-registered pair of the two entries that beat random (Dec 22 2026, run 50979455657); "
               "failed the luck checks; paper only to prove it on new data")
-    param_space = {}
+    param_space = {
+        "risk_share": ParamSpec(0.5, 0.25, 1.0, help="Share of the account's risk budget per trade (0.5 = $50 at $100)."),
+    }
+    human_only_params = frozenset({"risk_share"})
     hold_exits = True        # stop never moves, held to 15:55 (as tested)
-    risk_mult = 0.5          # half the account's risk budget: $50 = 0.05% of $100k
+    risk_mult = 0.5          # default share (risk_share setting): half the account's risk budget, $50 = 0.05% of $100k
     warmup_sessions = KEEP_DAYS
 
     def __init__(self, params: dict, symbol: str):
