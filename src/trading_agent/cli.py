@@ -552,7 +552,16 @@ def cmd_research(a) -> int:
         out = f"knowledge-base/research/patterns/{ct.FILE_PREFIX}-{a.name + '-' if a.name else ''}{stamp}"
         files.write(out + ".md", md, f"{ct.FILE_PREFIX} test")
         files.write(out + ".json", _json.dumps(res, indent=1, default=str), f"{ct.FILE_PREFIX} test")
-        files.append(getattr(ct, "TRIALS_FILE", ct.tt.TRIALS_FILE), ct.trial_lines(res, stamp), f"{ct.FILE_PREFIX} trials")
+        trials_file = getattr(ct, "TRIALS_FILE", None) or ct.tt.TRIALS_FILE
+        files.append(trials_file, ct.trial_lines(res, stamp), f"{ct.FILE_PREFIX} trials")
+        if hasattr(ct, "records"):   # the common record of every test (knowledge-base/rules/test-records.md)
+            from pathlib import Path as _P
+            from .research import records as _rec
+            years = sorted({b.ts.date().isoformat()[:4] for b in bars})
+            for path, blob in _rec.build(ct.records(res), ct.FILE_PREFIX, stamp, years).items():
+                fp = _P(a.root) / path
+                fp.parent.mkdir(parents=True, exist_ok=True)
+                fp.write_bytes(blob)
         print(md)
         return 0
     if a.action == "ladder":
