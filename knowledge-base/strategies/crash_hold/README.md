@@ -46,3 +46,19 @@ A version helps only if all hold, against selling at the open (the base):
   2000, and the S&P 500 index for 1987), fetched at run time and not stored. Daily bars only show the open and the
   close, so only CR1 can be checked there: open to close on bad mornings vs ordinary ones, with 2000-02, 2008 and
   1987 shown apart. If the data can't be fetched, the report says so.
+
+## Result (Dec 23 2026, run 51380972131); report knowledge-base/research/patterns/crash-hold-2026-12-23.md
+
+Fresh count now 14 (old count on record 3,552). 89 bad-night cases while the hold was in (2016-2024); only a handful
+are crash-size, and the trend check kept the hold out of March 2020.
+- Selling at the open: -$6,838 on the 89 bad nights. CR1 (hold to 15:55): -$6,972, worse; failed. CR2 (half back or
+  stop): -$6,703, so it passed the written checks, but by $135 over nine years (about $15 a year, $1.50 a case):
+  too small to matter. Exits: 41 half back, 26 stopped, 22 at 15:55.
+- Every bad morning, 2016-2024: half the fall came back by 15:55 on 51-61%; all of it on 23-28%; it kept falling to
+  15:55 on 46-52%, the same as ordinary mornings.
+- One split known at the time stood out (information only, a pattern in years already seen): price at 10:00 above the
+  open -> open to 15:55 +0.5 to +0.7%, kept falling 27-41%; below the open at 10:00 -> -0.4 to -0.9%, kept falling
+  62-74%. Up-trend and fall size gave no consistent answer.
+- Long history (daily, before 2016): in 2000-02 bad mornings rose to the close (+1.2 to +2.4%); in 2008 mixed (SPY
+  -0.3%, kept falling 57%). S&P 500 days down 5% or more since 1970: the next day was up 15 of 21 times, but Oct 16
+  1987 was followed by -20.5%, and Nov 5 2008 by -5.0% and -10.5% over five days.
