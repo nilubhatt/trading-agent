@@ -1,0 +1,77 @@
+{
+ "all": {
+  "SPY": {
+   "above": {
+    "n": 33,
+    "from_open": 0.00544,
+    "from_10": -0.00065,
+    "median_from_10": 0.001,
+    "fell_from_10": 0.455,
+    "up_share_from_10": 0.545
+   },
+   "below": {
+    "n": 34,
+    "from_open": -0.00406,
+    "from_10": -0.00169,
+    "median_from_10": -0.00292,
+    "fell_from_10": 0.588,
+    "up_share_from_10": 0.412
+   }
+  },
+  "QQQ": {
+   "above": {
+    "n": 46,
+    "from_open": 0.00649,
+    "from_10": -0.00037,
+    "median_from_10": -0.00096,
+    "fell_from_10": 0.522,
+    "up_share_from_10": 0.478
+   },
+   "below": {
+    "n": 23,
+    "from_open": -0.00655,
+    "from_10": -0.00247,
+    "median_from_10": -0.00257,
+    "fell_from_10": 0.565,
+    "up_share_from_10": 0.435
+   }
+  },
+  "IWM": {
+   "above": {
+    "n": 33,
+    "from_open": 0.0058,
+    "from_10": -9e-05,
+    "median_from_10": 0.0,
+    "fell_from_10": 0.485,
+    "up_share_from_10": 0.485
+   },
+   "below": {
+    "n": 24,
+    "from_open": -0.00899,
+    "from_10": -0.00465,
+    "median_from_10": -0.00725,
+    "fell_from_10": 0.667,
+    "up_share_from_10": 0.333
+   }
+  }
+ },
+ "held": {
+  "above": {
+   "n": 54,
+   "from_open": 0.00367,
+   "from_10": -0.00103,
+   "median_from_10": 0.00055,
+   "fell_from_10": 0.463,
+   "up_share_from_10": 0.519
+  },
+  "below": {
+   "n": 35,
+   "from_open": -0.00645,
+   "from_10": -0.00395,
+   "median_from_10": -0.00574,
+   "fell_from_10": 0.657,
+   "up_share_from_10": 0.343
+  }
+ },
+ "held_n": 89
+}
