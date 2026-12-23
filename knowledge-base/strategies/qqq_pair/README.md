@@ -97,3 +97,12 @@ What it does is the rule above, QQQ only, with these points where live trading d
 
 Replay check (live code vs the test, same bars, design years): `research cand --rules qqq_pair_replay`; report
 in knowledge-base/research/patterns/qqq-pair-replay-<date>.md.
+
+## Vault run (Dec 23 2026, run 51230021498, plan vault-plan-qqq-pair.md): HELD UP, narrowly
+
+Sessions 2025-01-02 to 2026-12-21, the rule exactly as first tested: net $2,588 ($1,320 a year), 431 trades, beat
+random entries in 95.5% of 200 draws (needed 95%), win rate 42%, 46% of trade days green, worst drop -$759, yearly
+Sharpe 1.02 (design 1.27). 2025 +$350, 2026 +$2,238. The noise-band part alone made $2,195 and the Brooks part
+alone lost $605. The live version (quiet-market rule on, real stop on the Brooks part) made $1,306. SPY bought and
+held made $26,566 (worst drop -$19,454). These years are now used for the pair; nothing is to be re-tuned on them.
+Report: knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md.
