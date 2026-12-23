@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
-RECORDED = ("submit_entry", "replace_stop", "cancel", "close_position")
+RECORDED = ("submit_entry", "submit_market", "replace_stop", "cancel", "close_position")
 
 
 def _now() -> str:
@@ -56,6 +56,11 @@ def _describe(name: str, args: tuple, kwargs: dict) -> dict:
         d.update({k: v for k, v in kwargs.items() if k in keys})
         side = d.get("side")
         d["side"] = getattr(side, "value", side)
+        return d
+    if name == "submit_market":   # the overnight hold's buy at 15:55 and sale at the open
+        keys = ("symbol", "side", "qty", "client_id", "time_in_force")
+        d = dict(zip(keys, a))
+        d.update({k: v for k, v in kwargs.items() if k in keys})
         return d
     if name == "replace_stop":
         d = dict(zip(("order_id", "stop_price"), a))
