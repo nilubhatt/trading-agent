@@ -24,7 +24,7 @@ from __future__ import annotations
 import functools
 import json
 from dataclasses import asdict, is_dataclass, replace
-from datetime import datetime, timedelta
+from datetime import datetime, time, timedelta
 from enum import Enum
 
 from . import features as features_mod
@@ -136,6 +136,7 @@ class Engine:
         self.guard = guard
         self.bar = timedelta(minutes=bar_minutes)
         self.no_entries_after = parse_hhmm(self.account["no_new_entries_after"])
+        self.early_flatten = None   # set by set_early_close() on an early-close day
 
         wanted = set(symbols) if symbols is not None else set(UNIVERSE)
         self.settings: dict[str, dict] = {}
@@ -227,6 +228,8 @@ class Engine:
     def start_day(self, day: str, equity: float) -> None:
         self.day = day
         self.trades_today = 0
+        self.no_entries_after = parse_hhmm(self.account["no_new_entries_after"])   # an early close lasts one day
+        self.early_flatten = None
         self.guard.start_day(day, equity)
         self.bias_floor = {}
         self.trend_dir = {}
@@ -264,6 +267,23 @@ class Engine:
         if self.guard.update(equity, ts.isoformat()):
             return self.flatten_all(self.guard.state.halt_reason or self.guard.state.day_halt_reason)
         return []
+
+    @_journaled
+    def set_early_close(self, close_hhmm: str) -> None:
+        """An early-close day (the exchange closes before 16:00, e.g. 13:00 on Christmas Eve): no new entries in the
+        last 30 minutes and every position flat 5 minutes before the close. Only ever earlier than the normal times
+        (guardrails.FLATTEN_BY_ET and no_new_entries_after); ordinary days never call this."""
+        h, m = (int(x) for x in close_hhmm.split(":"))
+        close_min = h * 60 + m
+        flat = time((close_min - 5) // 60, (close_min - 5) % 60)
+        cutoff = time((close_min - 30) // 60, (close_min - 30) % 60)
+        self.early_flatten = min(flat, guardrails.FLATTEN_BY_ET)
+        self.no_entries_after = min(self.no_entries_after, cutoff)
+
+    def flat_time(self):
+        """When positions must be flat today: 15:55, or 5 minutes before an early close."""
+        early = getattr(self, "early_flatten", None)
+        return min(early, guardrails.FLATTEN_BY_ET) if early else guardrails.FLATTEN_BY_ET
 
     @_journaled
     def flatten_all(self, reason: str) -> list[Action]:
@@ -585,8 +605,9 @@ class Engine:
         return out
 
     def _manage_open_trade(self, trade: OpenTrade, bar: Bar, ctx: BarContext, end_t) -> list[Action]:
-        if end_t >= guardrails.FLATTEN_BY_ET:
-            return [ExitAction(trade.symbol, "flat by the close")]
+        if end_t >= self.flat_time():
+            return [ExitAction(trade.symbol, "flat by the close" if end_t >= guardrails.FLATTEN_BY_ET
+                               else "flat before the early close")]
         strat = self._strategy(trade)
         hold = bool(getattr(strat, "hold_exits", False))
         why = None if hold else getattr(trade, "close_reason", None)
