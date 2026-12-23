@@ -79,3 +79,16 @@ SPY buy-and-hold and against holding the same ETF long for the same days, and wh
 steadier (daily P&L spread, worst drop, years up) than each alone.
 
 A pass earns 3 independent reviewers, then one vault run, then a decision by Nil. A fail is final for these rules.
+
+## Result (Dec 23 2026, run 51211416199): nothing passed; final for these rules
+
+At plan size ($50 risk), 2016-2024: all three together $599 a year ($5,394, 3,087 trades), up in 8 of 9 years, 53%
+of held days green, worst drop -$1,277; A $75 a year (4/9), B $371 (7/9), C $153 (5/9). Every one FAILED beat-random
+(0-36% against random entries on the same side) and deflated Sharpe (0.00-0.05); PBO 0.03 and the random-walk gate
+were fine. The trades read the direction right 55% of the time over the hold (longs 56%, shorts 50%), with average
+win $25 vs loss $27, but holding the same ETFs long on the same days made about the same ($5,418 vs $5,286 for the
+longs): the profit is the market's upward drift, not timing. Shorts made $107 in total. Overnight: 97 of 427 stops
+(23%) filled at an open beyond the stop; worst loss 1.96x the planned risk ($94 on $50). Sizing for the gap cut the
+worst loss to $65 and the profit to $379 a year. SPY buy-and-hold with $100,000 made $237,596 over the same years.
+Together vs alone: more years up (8/9) than any one alone, but not a better return per dollar of worst drop than B
+alone. Full report: knowledge-base/research/patterns/swing-trend-2026-12-23.md.
