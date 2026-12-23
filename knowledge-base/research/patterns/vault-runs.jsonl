@@ -10,3 +10,5 @@
 {"at": "2026-12-16T18:32:54+00:00", "beat_random": 1.0, "candidate": "Q60f_5|UNG", "net_bps_total": 104.6, "passed": true, "status": "result", "trades": 90}
 {"at": "2026-12-23T02:46:38+00:00", "candidate": "QQP|QQQ", "status": "started"}
 {"at": "2026-12-23T02:46:42+00:00", "beat_random": 0.955, "candidate": "QQP|QQQ", "net_usd": 2587.91, "passed": true, "status": "result", "trades": 431, "verdict": "held up"}
+{"at": "2026-12-23T17:18:12+00:00", "candidate": "ONH|SPY+QQQ+IWM", "status": "started"}
+{"at": "2026-12-23T17:18:15+00:00", "candidate": "ONH|SPY+QQQ+IWM", "net_usd": 2680.46, "passed": true, "status": "result", "trades": 955, "verdict": "held up"}
