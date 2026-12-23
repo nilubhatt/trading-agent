@@ -1,0 +1,100 @@
+[
+ {
+  "symbol": "IWM",
+  "side": "short",
+  "qty": 187,
+  "entry_ts": "2026-12-23T14:55:42.488845+00:00",
+  "entry_price": 266.1095,
+  "exit_ts": "2026-12-23T15:00:45.033171+00:00",
+  "exit_price": 266.34,
+  "strategy": "climax_range_fade",
+  "entry_reason": "climax pair 265.92-266.47; bear signal bar near the high end; target the middle 266.20",
+  "exit_reason": "setup no longer valid",
+  "gross_pnl": -43.11,
+  "fees": 1.41,
+  "spread_cost": 1.87,
+  "net_pnl": -44.52,
+  "initial_risk_usd": 78.62,
+  "tags": {
+   "locked_in": false
+  },
+  "decision": {
+   "entry": {
+    "bar": {
+     "start": "2026-12-23T14:50:00+00:00",
+     "minutes": 5,
+     "open": 266.52,
+     "high": 266.6,
+     "low": 266.2,
+     "close": 266.25,
+     "volume": 121665
+    },
+    "atr": 0.2683,
+    "vwap": 266.1745,
+    "minutes_since_open": 20,
+    "movement": "moving at 106% of normal pace",
+    "movement_needed": 0.75,
+    "morning_bias": {
+     "direction": "flat",
+     "gap_pct": 0.1,
+     "volatility": "normal",
+     "premarket_volume": 195920
+    },
+    "high_conviction": null,
+    "trend": "up",
+    "trend_filter": null,
+    "regime": "trend",
+    "day_pnl_pct": 0.0,
+    "drawdown_pct": -0.0014,
+    "trades_today": 0,
+    "open_positions": 0,
+    "signal": "climax pair 265.92-266.47; bear signal bar near the high end; target the middle 266.20",
+    "strategy": "climax_range_fade",
+    "side": "short",
+    "quality": null,
+    "signal_at": "2026-12-23T14:50:00+00:00",
+    "sizing": {
+     "price": 266.25,
+     "est_entry": 266.245,
+     "half_spread": 0.005,
+     "stop": 266.48,
+     "stop_distance": 0.235,
+     "stop_atr": 0.88,
+     "qty": 187,
+     "risk_usd": 53.28,
+     "risk_budget_usd": 100.0,
+     "fill_buffer": {
+      "per_share": 0.0403,
+      "risk_if_fill_that_much_worse_usd": 60.81
+     },
+     "notional": 49787.82,
+     "max_notional": 50000,
+     "open_risk_before_usd": 0.0,
+     "spread_round_trip_usd": 1.87
+    },
+    "fill": {
+     "price": 266.109465,
+     "qty": 187,
+     "at": "2026-12-23T14:55:42.488845+00:00",
+     "vs_estimate": 0.1355
+    }
+   },
+   "stop_moves": [],
+   "exit": {
+    "reason": "setup no longer valid",
+    "price": 266.34,
+    "at": "2026-12-23T15:00:00+00:00",
+    "initial_stop": 266.48,
+    "final_stop": 266.48,
+    "best_price": 266.109465,
+    "best_unrealized_usd": -0.0,
+    "gain_locked": false,
+    "r_multiple": -0.57,
+    "why": "climax_range_fade says the setup is gone",
+    "bar_close": 266.26,
+    "atr": 0.2769,
+    "vwap": 266.174
+   }
+  }
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "ts": "2026-12-23T14:55:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "IWM",
+  "side": "short",
+  "qty": 187,
+  "stop_price": 266.48,
+  "client_id": "ta-IWM-fea83d1b2b",
+  "result_id": "374e1e63-d197-44ae-bae2-6223ad5c119b"
+ },
+ {
+  "ts": "2026-12-23T15:00:41+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "43c28134-2354-439a-a703-795a6e18dfe9"
+ },
+ {
+  "ts": "2026-12-23T15:00:43+00:00",
+  "action": "close_position",
+  "source": "runner",
+  "symbol": "IWM",
+  "result_id": "ca5447da-94af-40b1-b664-ffedc7edca09"
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "GLD": {
+  "best_pace": 1.27,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "IWM": {
+  "best_pace": 1.264,
+  "checks": 70,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "QQQ": {
+  "best_pace": 2.283,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "SPY": {
+  "best_pace": 1.937,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "UNG": {
+  "best_pace": 1.228,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "XLE": {
+  "best_pace": 3.345,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "XLF": {
+  "best_pace": 1.254,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "XLK": {
+  "best_pace": 2.743,
+  "checks": 71,
+  "from": "2026-12-23T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ }
+}
