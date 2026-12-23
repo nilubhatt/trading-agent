@@ -1,0 +1,11 @@
+{
+ "step": "learner",
+ "who": "learner",
+ "at": "2026-12-23T21:33:25+00:00",
+ "inputs": {},
+ "output_sha256": "e4493eede983ebd75389e87a8b580d55114312bdb8ea5581757650b63d7c355b",
+ "note": "",
+ "output": {
+  "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKNejFZQu5e5c1vE3cxf, path: /v1/messages, type: invalid_request_error)"
+ }
+}
