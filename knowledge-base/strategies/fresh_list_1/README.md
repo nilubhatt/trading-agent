@@ -69,3 +69,10 @@ Fresh count 4 (old count on record 3,552). PBO 0.03, random-walk gate ok.
 - TOM made $10,471 ($1,163 a year) but only 5 of 9 years up, beat random 62%, deflated Sharpe 0.49.
 - All three together: $3,803 a year, 7 of 9 years up, worst drop -$8,611, beat random 24%, deflated Sharpe 0.86.
 Report: knowledge-base/research/patterns/fresh-list1-2026-12-23.md.
+
+## Correction (Dec 23 2026, after the three reviews)
+
+Under knowledge-base/rules/trial-count.md rule 3, the overnight hold reuses the up-trend rule of tests that failed
+(trend_hold, swing_trend), so its deflated Sharpe belongs on the old count: 0.66, a fail, not 1.00. The "Deflated
+Sharpe (fresh)" figures for it, CR1, CR2 and never-sell are not support. "CH|CR2 passed: true" in trials-new.jsonl
+means "helped on bad nights", not a strategy pass.

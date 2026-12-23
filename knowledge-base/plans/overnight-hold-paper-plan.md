@@ -87,3 +87,27 @@ deploy changes until he signs.
   handling and the 1% baseline; behavior fingerprints refreshed. pytest -q before any commit.
 - Costs left out of the tests: opening-auction price impact (small at $5,000) and taxes once money is real. Dividends are
   in (adjusted prices; a holder over the ex-date gets them).
+
+## Corrections after the three reviews (Dec 23 2026; knowledge-base/reviews/2026-12-23-overnight-hold.md)
+
+- **The 1% day stop already counts a night's loss.** I said it didn't; that was wrong. The day starts from Alpaca's value
+  at the prior close. No guardrail change is needed for it. Two side effects to handle: a halt must also sell the
+  overnight shares (today the morning halt only sells what the engine opened that day), and a bad night leaves less room
+  for the day's other trades, so the QQQ pair can be blocked that day.
+- **The 15:55 buy needs its own step.** As the code stands, the 3:30 PM no-new-trades time, the one-position-per-fund
+  rule (the pair or the climax-bar strategy holding a fund at 3:55), the open-position cap and the quiet-market and news
+  filters would block or skip it. It gets a dedicated step after the day's exits, a written list of what it bypasses,
+  and a count of skipped nights. A market order at 3:55 PM, not a market-on-close order (those must be in by 3:50 PM).
+- **A step before the open** places the sale at the opening auction; today nothing runs before 9:30 AM.
+- **A ledger of each night**: the fills beside the test's prices, so the 50 trades and the fill check can be counted.
+- **The fill trigger was too loose.** The edge is about $2.60 a trade (0.05% of $5,000), so fills 0.05% worse would wipe
+  it out. Stop for a review if fills average more than 0.015% worse than the test, and review any night past $500. Fifty
+  trades can't judge profit (one night swings $40-50); the trial checks that fills and operations match the test.
+- **Dividends:** about $100 a year of the tested $1,270 is dividends; paper trading may not credit them, so paper runs a
+  little low.
+- **Half days:** the test held through them; live will sell at the half day's open (with the early-close fix).
+- **Trend inputs:** the live trend check needs about 125 adjusted daily closes; the live system loads 45 unadjusted.
+- **Counting:** under the test-count rules the overnight hold's deflated Sharpe belongs on the old count (0.66, a fail),
+  because it reuses the up-trend rule of tests that failed. It stays what it was called: owning the market overnight.
+- **The exact guardrail lines** are in knowledge-base/plans/overnight-hold-guardrail-lines.md: only the exception to
+  flat by the close, four locked numbers.

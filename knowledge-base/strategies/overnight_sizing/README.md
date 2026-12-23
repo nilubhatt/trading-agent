@@ -70,3 +70,10 @@ Report: knowledge-base/research/patterns/overnight-sizing-2026-12-23.md. Fresh c
   and nothing can stop a loss while the market is closed.
 - Nil signs: the guardrail change (his decision), then new settings (overnight_hold on SPY, QQQ, IWM at $5,000 each).
 - Left out of the costs: auction price impact (small at $5,000), taxes. Dividends are earned (adjusted prices).
+
+## Correction (Dec 23 2026, after the three reviews)
+
+Under knowledge-base/rules/trial-count.md rule 3, the overnight hold reuses the up-trend rule of tests that failed
+(trend_hold, swing_trend), so its deflated Sharpe belongs on the old count: 0.66, a fail, not 1.00. The "Deflated
+Sharpe (fresh)" figures for it, CR1, CR2 and never-sell are not support. "CH|CR2 passed: true" in trials-new.jsonl
+means "helped on bad nights", not a strategy pass.
