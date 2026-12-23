@@ -302,6 +302,28 @@ def cmd_research(a) -> int:
         # vault-run.yml); each lead is logged before any result, and a second run is refused
         from .research import final_exam as fe
         leads = [x for x in a.rules.split(",") if x]
+        if any(x.startswith("QQP|") for x in leads):
+            # the QQQ pair's one run (plan: knowledge-base/research/patterns/vault-plan-qqq-pair.md);
+            # BENCH|SPY only brings SPY in for the buy-and-hold comparison
+            from .research import qqq_pair_vault as qv
+            vsyms = sorted({x.split("|")[1] for x in leads})
+            bars = [b for b in history.load(files, vsyms, vault.DESIGN_LAST_YEAR, None)
+                    if b.ts.date().isoformat() >= f"{vault.DESIGN_LAST_YEAR}-10-01"]
+            print(f"{len(bars)} bars loaded (look-back from Oct {vault.DESIGN_LAST_YEAR}, trades {qv.START} to {qv.END})")
+            raw = files.read("config/params.json")
+            if raw:
+                base = _json.loads(raw)
+            else:
+                from . import params as _pm
+                base = _pm.default_params()
+            stamp = date.today().isoformat()
+            res = qv.run(bars, files, base)
+            md = qv.report(res, stamp)
+            out = f"knowledge-base/research/patterns/vault-qqq-pair-{stamp}"
+            files.write(out + ".md", md, "Vault run")
+            files.write(out + ".json", _json.dumps(res, indent=1, default=str), "Vault run")
+            print(md)
+            return 0
         vault.check_unused(files, leads)
         vsyms = sorted({x.split("|")[1] for x in leads})
         bars = [b for b in history.load(files, vsyms, vault.DESIGN_LAST_YEAR, None)
