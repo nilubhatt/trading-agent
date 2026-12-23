@@ -1,0 +1,65 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "live": {
+  "all live features (as live trades)": {
+   "trades": 1728,
+   "net": 13176.65,
+   "per_year": 1464.07,
+   "worst_drop": -1820.63
+  },
+  "without quiet-market rule": {
+   "trades": 1874,
+   "net": 14805.31,
+   "per_year": 1645.03,
+   "worst_drop": -1821.01
+  },
+  "without release blackout": {
+   "trades": 1728,
+   "net": 13176.65,
+   "per_year": 1464.07,
+   "worst_drop": -1820.63
+  },
+  "without cost check": {
+   "trades": 1737,
+   "net": 12973.52,
+   "per_year": 1441.5,
+   "worst_drop": -1860.6
+  },
+  "without fill buffer in sizing": {
+   "trades": 1668,
+   "net": 15276.23,
+   "per_year": 1697.36,
+   "worst_drop": -1803.09
+  },
+  "without all four": {
+   "trades": 1830,
+   "net": 15992.43,
+   "per_year": 1776.94,
+   "worst_drop": -2096.97
+  }
+ },
+ "research": {
+  "as tested (Brooks part with no stop)": {
+   "trades": 1844,
+   "net": 15225.38,
+   "per_year": 1691.71,
+   "worst_drop": -2322.51
+  },
+  "as tested, with the real Brooks stop": {
+   "trades": 1870,
+   "net": 15743.52,
+   "per_year": 1749.28,
+   "worst_drop": -2103.6
+  }
+ }
+}
