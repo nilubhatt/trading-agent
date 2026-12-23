@@ -1,0 +1,225 @@
+{
+ "years": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "n_new": 4,
+ "n_old": 3556,
+ "pbo": 0.033,
+ "random_walk": {
+  "trades": 2986,
+  "random": {
+   "runs": 200,
+   "beat": 0.765,
+   "candidate_net": 497.92,
+   "random_median": -3538.92
+  },
+  "ok": true
+ },
+ "configs": {
+  "IM": {
+   "trades": 4484,
+   "net": -11560.4,
+   "per_year": -1284.49,
+   "by_year": {
+    "2016": -1267.67,
+    "2017": -1631.46,
+    "2018": -1023.74,
+    "2019": -1308.05,
+    "2020": 215.58,
+    "2021": -3813.59,
+    "2022": -3224.95,
+    "2023": 558.9,
+    "2024": -65.42
+   },
+   "up": 2,
+   "years_up": "2/9",
+   "green_days": 0.472,
+   "worst_drop": -12942.92,
+   "sharpe": -0.65,
+   "win_rate": 0.472,
+   "long": {
+    "trades": 2462,
+    "net": -11080.16
+   },
+   "short": {
+    "trades": 2022,
+    "net": -479.72
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.31,
+    "candidate_net": -11559.88,
+    "random_median": -9301.68
+   },
+   "dsr_fresh": 0.002,
+   "dsr_old_count": 0.0,
+   "corr_with_pair": 0.065,
+   "checks": {
+    "net": false,
+    "years": false,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "ON": {
+   "trades": 4380,
+   "net": 35315.87,
+   "per_year": 3923.99,
+   "by_year": {
+    "2016": 2954.41,
+    "2017": 5856.15,
+    "2018": 1345.39,
+    "2019": 1889.25,
+    "2020": 8783.84,
+    "2021": 4336.64,
+    "2022": -969.96,
+    "2023": 1709.69,
+    "2024": 9410.46
+   },
+   "up": 8,
+   "years_up": "8/9",
+   "green_days": 0.574,
+   "worst_drop": -4331.57,
+   "sharpe": 1.34,
+   "win_rate": 0.578,
+   "long": {
+    "trades": 4380,
+    "net": 35316.05
+   },
+   "short": {
+    "trades": 0,
+    "net": 0
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.245,
+    "candidate_net": 35316.05,
+    "random_median": 40605.94
+   },
+   "dsr_fresh": 0.998,
+   "dsr_old_count": 0.661,
+   "corr_with_pair": -0.003,
+   "checks": {
+    "net": true,
+    "years": true,
+    "beat_random": false,
+    "deflated_sharpe": true,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "TOM": {
+   "trades": 321,
+   "net": 10470.96,
+   "per_year": 1163.44,
+   "by_year": {
+    "2016": -1053.52,
+    "2017": 813.04,
+    "2018": -374.63,
+    "2019": 1979.41,
+    "2020": 8762.04,
+    "2021": 2827.01,
+    "2022": -301.46,
+    "2023": 1475.36,
+    "2024": -3656.28
+   },
+   "up": 5,
+   "years_up": "5/9",
+   "green_days": 0.51,
+   "worst_drop": -6605.99,
+   "sharpe": 0.34,
+   "win_rate": 0.53,
+   "long": {
+    "trades": 321,
+    "net": 10470.96
+   },
+   "short": {
+    "trades": 0,
+    "net": 0
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.615,
+    "candidate_net": 10470.96,
+    "random_median": 8958.68
+   },
+   "dsr_fresh": 0.488,
+   "dsr_old_count": 0.005,
+   "corr_with_pair": -0.019,
+   "checks": {
+    "net": true,
+    "years": false,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  },
+  "ALL": {
+   "trades": 9185,
+   "net": 34226.43,
+   "per_year": 3802.94,
+   "by_year": {
+    "2016": 633.22,
+    "2017": 5037.73,
+    "2018": -52.98,
+    "2019": 2560.61,
+    "2020": 17761.46,
+    "2021": 3350.06,
+    "2022": -4496.36,
+    "2023": 3743.95,
+    "2024": 5688.76
+   },
+   "up": 7,
+   "years_up": "7/9",
+   "green_days": 0.539,
+   "worst_drop": -8610.56,
+   "sharpe": 0.72,
+   "win_rate": 0.525,
+   "long": {
+    "trades": 7163,
+    "net": 34706.85
+   },
+   "short": {
+    "trades": 2022,
+    "net": -479.72
+   },
+   "random": {
+    "runs": 200,
+    "beat": 0.235,
+    "candidate_net": 34227.13,
+    "random_median": 41518.07
+   },
+   "dsr_fresh": 0.865,
+   "dsr_old_count": 0.079,
+   "corr_with_pair": 0.011,
+   "checks": {
+    "net": true,
+    "years": true,
+    "beat_random": false,
+    "deflated_sharpe": false,
+    "pbo": true,
+    "random_walk_gate": true,
+    "min_trades": true
+   },
+   "passed": false
+  }
+ },
+ "passed_any": []
+}
