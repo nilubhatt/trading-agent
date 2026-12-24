@@ -1,0 +1,41 @@
+{
+ "actions": 0,
+ "day": "2026-12-24",
+ "feature_set_version": 1,
+ "lag_s": {
+  "max": 40.7,
+  "p50": 40.4,
+  "p95": 40.6
+ },
+ "params_version": 7,
+ "records": 328,
+ "rows": {
+  "GLD": {
+   "default": 41
+  },
+  "IWM": {
+   "default": 41
+  },
+  "QQQ": {
+   "default": 41
+  },
+  "SPY": {
+   "default": 41
+  },
+  "UNG": {
+   "default": 41
+  },
+  "XLE": {
+   "default": 41
+  },
+  "XLF": {
+   "default": 41
+  },
+  "XLK": {
+   "default": 41
+  }
+ },
+ "rulebook": "b699bd793d1c9ef5",
+ "rulebook_version": 0,
+ "signals": 58
+}

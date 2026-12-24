@@ -1,0 +1,22 @@
+{
+ "day": "2026-12-24",
+ "equity": 99955.58,
+ "day_pnl": -7.28,
+ "closed": [
+  {
+   "day": "2026-12-24",
+   "symbol": "GLD",
+   "side": "short",
+   "entered": "2026-12-23",
+   "entry": 331.44,
+   "exit": 332.49,
+   "qty": 7,
+   "net_pnl": -7.42,
+   "why": "trend ended (no clear multi-day direction)"
+  }
+ ],
+ "open": {},
+ "entries_allowed": true,
+ "stopped": false,
+ "high_conviction": {}
+}

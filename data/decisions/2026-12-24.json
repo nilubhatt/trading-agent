@@ -1,0 +1,1396 @@
+{
+ "signals_not_taken": [
+  {
+   "ts": "2026-12-24T14:45:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $14.37 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 167.94 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2219,
+    "movement": "moving at 122% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 167.94
+   }
+  },
+  {
+   "ts": "2026-12-24T14:50:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $13.68 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.09 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2363,
+    "movement": "moving at 134% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.09
+   }
+  },
+  {
+   "ts": "2026-12-24T14:55:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $13.11 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.07 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2441,
+    "movement": "moving at 122% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.07
+   }
+  },
+  {
+   "ts": "2026-12-24T15:00:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $13.64 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.03 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1149,
+    "movement": "moving at 187% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.035
+   }
+  },
+  {
+   "ts": "2026-12-24T15:00:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.54 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.14 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2595,
+    "movement": "moving at 113% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.14
+   }
+  },
+  {
+   "ts": "2026-12-24T15:05:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $13.33 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.13 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1206,
+    "movement": "moving at 205% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.1303
+   }
+  },
+  {
+   "ts": "2026-12-24T15:05:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.34 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.12 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2624,
+    "movement": "moving at 106% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.116
+   }
+  },
+  {
+   "ts": "2026-12-24T15:10:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.84 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.08 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1242,
+    "movement": "moving at 196% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.08
+   }
+  },
+  {
+   "ts": "2026-12-24T15:10:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $16.15 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.94 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0594,
+    "movement": "moving at 109% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.935
+   }
+  },
+  {
+   "ts": "2026-12-24T15:10:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $11.52 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.25 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2859,
+    "movement": "moving at 102% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.25
+   }
+  },
+  {
+   "ts": "2026-12-24T15:15:00+00:00",
+   "symbol": "SPY",
+   "strategy": "climax_range_fade",
+   "why": "stop is on the wrong side of the entry",
+   "side": "short",
+   "signal": "climax pair 737.89-739.06; bear signal bar near the high end; target the middle 738.48",
+   "inputs": {
+    "atr": 0.6293,
+    "movement": "moving at 89% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.33,
+     "volatility": "normal",
+     "premarket_volume": 379921
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 739.56
+   }
+  },
+  {
+   "ts": "2026-12-24T15:15:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.68 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.13 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.128,
+    "movement": "moving at 189% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.1327
+   }
+  },
+  {
+   "ts": "2026-12-24T15:15:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $16.14 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.91 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0591,
+    "movement": "moving at 103% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.915
+   }
+  },
+  {
+   "ts": "2026-12-24T15:15:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $10.94 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 167.97 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.3042,
+    "movement": "moving at 97% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 167.965
+   }
+  },
+  {
+   "ts": "2026-12-24T15:20:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.58 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.15 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1279,
+    "movement": "moving at 180% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.145
+   }
+  },
+  {
+   "ts": "2026-12-24T15:20:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $10.81 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.01 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.3096,
+    "movement": "moving at 92% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.01
+   }
+  },
+  {
+   "ts": "2026-12-24T15:25:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.59 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.20 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1332,
+    "movement": "moving at 181% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.205
+   }
+  },
+  {
+   "ts": "2026-12-24T15:25:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $15.00 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.94 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0644,
+    "movement": "moving at 94% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.935
+   }
+  },
+  {
+   "ts": "2026-12-24T15:25:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $10.43 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.03 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.3171,
+    "movement": "moving at 88% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.03
+   }
+  },
+  {
+   "ts": "2026-12-24T15:30:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.10 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.16 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1371,
+    "movement": "moving at 174% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.155
+   }
+  },
+  {
+   "ts": "2026-12-24T15:30:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $15.00 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.95 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0655,
+    "movement": "moving at 93% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.945
+   }
+  },
+  {
+   "ts": "2026-12-24T15:30:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $10.12 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.20 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.3335,
+    "movement": "moving at 85% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.2
+   }
+  },
+  {
+   "ts": "2026-12-24T15:35:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.58 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.13 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1311,
+    "movement": "moving at 168% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.135
+   }
+  },
+  {
+   "ts": "2026-12-24T15:35:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $15.00 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.95 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0662,
+    "movement": "moving at 98% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.955
+   }
+  },
+  {
+   "ts": "2026-12-24T15:35:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $10.11 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.02 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.3307,
+    "movement": "moving at 82% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.02
+   }
+  },
+  {
+   "ts": "2026-12-24T15:40:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $15.24 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.16 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.1032,
+    "movement": "moving at 162% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.16
+   }
+  },
+  {
+   "ts": "2026-12-24T15:40:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $16.15 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.98 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0591,
+    "movement": "moving at 96% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.975
+   }
+  },
+  {
+   "ts": "2026-12-24T15:40:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $11.26 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.07 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2908,
+    "movement": "moving at 79% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.07
+   }
+  },
+  {
+   "ts": "2026-12-24T15:45:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $15.64 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.20 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0971,
+    "movement": "moving at 159% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.205
+   }
+  },
+  {
+   "ts": "2026-12-24T15:45:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $16.05 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.98 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0548,
+    "movement": "moving at 94% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.9759
+   }
+  },
+  {
+   "ts": "2026-12-24T15:45:00+00:00",
+   "symbol": "XLK",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $12.21 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 168.02 above opening range high 167.88",
+   "inputs": {
+    "atr": 0.2686,
+    "movement": "moving at 76% of normal pace",
+    "trend": "none",
+    "regime": "range",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.34,
+     "volatility": "normal",
+     "premarket_volume": 14233
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 168.02
+   }
+  },
+  {
+   "ts": "2026-12-24T15:50:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $16.41 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.16 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0925,
+    "movement": "moving at 154% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.155
+   }
+  },
+  {
+   "ts": "2026-12-24T15:50:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $17.49 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.98 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0517,
+    "movement": "moving at 91% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.975
+   }
+  },
+  {
+   "ts": "2026-12-24T15:55:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.26 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.16 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.08,
+    "movement": "moving at 150% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.165
+   }
+  },
+  {
+   "ts": "2026-12-24T15:55:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $17.48 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.95 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.048,
+    "movement": "moving at 89% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.945
+   }
+  },
+  {
+   "ts": "2026-12-24T16:00:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.25 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.08 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0788,
+    "movement": "moving at 146% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.075
+   }
+  },
+  {
+   "ts": "2026-12-24T16:05:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.25 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.08 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0753,
+    "movement": "moving at 142% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.075
+   }
+  },
+  {
+   "ts": "2026-12-24T16:10:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $19.35 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.09 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0678,
+    "movement": "moving at 139% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.085
+   }
+  },
+  {
+   "ts": "2026-12-24T16:10:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.94 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.91 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0423,
+    "movement": "moving at 82% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.91
+   }
+  },
+  {
+   "ts": "2026-12-24T16:15:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $20.59 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.09 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.061,
+    "movement": "moving at 135% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.085
+   }
+  },
+  {
+   "ts": "2026-12-24T16:15:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.92 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.94 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0412,
+    "movement": "moving at 80% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.9436
+   }
+  },
+  {
+   "ts": "2026-12-24T16:20:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $21.26 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.04 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0592,
+    "movement": "moving at 132% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.04
+   }
+  },
+  {
+   "ts": "2026-12-24T16:20:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.93 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.96 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0391,
+    "movement": "moving at 79% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.96
+   }
+  },
+  {
+   "ts": "2026-12-24T16:25:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $21.26 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.03 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0574,
+    "movement": "moving at 130% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.03
+   }
+  },
+  {
+   "ts": "2026-12-24T16:25:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.93 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.97 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0387,
+    "movement": "moving at 77% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.965
+   }
+  },
+  {
+   "ts": "2026-12-24T16:30:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $22.78 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.04 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0549,
+    "movement": "moving at 127% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.0398
+   }
+  },
+  {
+   "ts": "2026-12-24T16:30:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.92 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 55.95 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.038,
+    "movement": "moving at 75% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 55.95
+   }
+  },
+  {
+   "ts": "2026-12-24T16:35:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $23.56 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.02 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0531,
+    "movement": "moving at 125% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.025
+   }
+  },
+  {
+   "ts": "2026-12-24T16:40:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $22.75 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.03 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0521,
+    "movement": "moving at 122% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.03
+   }
+  },
+  {
+   "ts": "2026-12-24T16:55:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $22.75 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.03 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0539,
+    "movement": "moving at 116% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.03
+   }
+  },
+  {
+   "ts": "2026-12-24T17:00:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.92 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 56.03 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0371,
+    "movement": "moving at 76% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 56.0275
+   }
+  },
+  {
+   "ts": "2026-12-24T17:05:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $23.56 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.05 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0531,
+    "movement": "moving at 112% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.055
+   }
+  },
+  {
+   "ts": "2026-12-24T17:05:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.91 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 56.02 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0371,
+    "movement": "moving at 77% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 56.015
+   }
+  },
+  {
+   "ts": "2026-12-24T17:10:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $23.56 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.05 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0493,
+    "movement": "moving at 111% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.055
+   }
+  },
+  {
+   "ts": "2026-12-24T17:10:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.91 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 56.01 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0364,
+    "movement": "moving at 76% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 56.005
+   }
+  },
+  {
+   "ts": "2026-12-24T17:15:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $24.48 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.11 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0493,
+    "movement": "moving at 109% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.11
+   }
+  },
+  {
+   "ts": "2026-12-24T17:20:00+00:00",
+   "symbol": "XLE",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $24.48 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 62.14 above opening range high 62.01",
+   "inputs": {
+    "atr": 0.0497,
+    "movement": "moving at 107% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "down",
+     "gap_pct": -0.19,
+     "volatility": "normal",
+     "premarket_volume": 53531
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 62.14
+   }
+  },
+  {
+   "ts": "2026-12-24T17:20:00+00:00",
+   "symbol": "XLF",
+   "strategy": "orb_placeholder",
+   "why": "round-trip costs $18.92 are over 10% of the $100 risk budget",
+   "side": "long",
+   "signal": "close 56.03 above opening range high 55.90",
+   "inputs": {
+    "atr": 0.0371,
+    "movement": "moving at 77% of normal pace",
+    "trend": "up",
+    "regime": "trend",
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.36,
+     "volatility": "normal",
+     "premarket_volume": 17636
+    },
+    "day_pnl_pct": 0.0,
+    "trades_today": 0,
+    "open_positions": 0,
+    "price": 56.03
+   }
+  }
+ ]
+}
