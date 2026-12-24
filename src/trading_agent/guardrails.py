@@ -18,7 +18,7 @@ from datetime import time
 DAILY_LOSS_LIMIT_PCT = 0.01
 
 # The overnight hold's night (its shares from the prior close to their sale at the open) does not count toward the
-# 1% day stop (Nil, <date he says yes>: option 2). It still counts toward the total stop below.
+# 1% day stop (Nil, Dec 24 2026: option 2). It still counts toward the total stop below.
 DAY_STOP_COUNTS_OVERNIGHT_HOLD = False
 
 # Stop trading entirely once the account falls 15% below its highest value (10% until Nil's option 2).
@@ -28,7 +28,7 @@ MAX_DRAWDOWN_PCT = 0.15
 # Flat by the close: every position is closed by this time (US/Eastern), except the overnight hold below.
 FLATTEN_BY_ET = time(15, 55)
 
-# The one exception to flat by the close (Nil, <date he says yes>): the overnight hold may keep SPY, QQQ and IWM from
+# The one exception to flat by the close (Nil, Dec 24 2026): the overnight hold may keep SPY, QQQ and IWM from
 # its 15:55 buy to the next session's open, at most $33,333 a fund and $100,000 in all. Every other strategy, and
 # anything above these caps, is still closed by FLATTEN_BY_ET.
 OVERNIGHT_STRATEGY = "overnight_hold"
@@ -43,7 +43,7 @@ ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
 # They sit at or above the top of each tunable range, so a bad settings file or a buggy
 # strategy still cannot exceed them.
 HARD_MAX_RISK_PER_TRADE_USD = 150.0
-# The one higher cap (Nil, <date he says yes>: option 2): a strategy whose own risk share a person has signed above 1
+# The one higher cap (Nil, Dec 24 2026: option 2): a strategy whose own risk share a person has signed above 1
 # (only the QQQ pair has one), $200 a trade plus 5% for fills. Every other trade keeps the $150 cap above.
 HARD_MAX_RISK_SIGNED_SHARE_USD = 210.0
 HARD_MAX_NOTIONAL_PER_TRADE = 100_000.0
