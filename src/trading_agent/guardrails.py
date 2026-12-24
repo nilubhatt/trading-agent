@@ -17,9 +17,13 @@ from datetime import time
 # (realized + open) reaches 1% of the account value at the start of the day.
 DAILY_LOSS_LIMIT_PCT = 0.01
 
-# Stop trading entirely once the account falls 10% below its highest value.
+# The overnight hold's night (its shares from the prior close to their sale at the open) does not count toward the
+# 1% day stop (Nil, <date he says yes>: option 2). It still counts toward the total stop below.
+DAY_STOP_COUNTS_OVERNIGHT_HOLD = False
+
+# Stop trading entirely once the account falls 15% below its highest value (10% until Nil's option 2).
 # Only a human can clear this (``trading-agent reset-halt``).
-MAX_DRAWDOWN_PCT = 0.10
+MAX_DRAWDOWN_PCT = 0.15
 
 # Flat by the close: every position is closed by this time (US/Eastern), except the overnight hold below.
 FLATTEN_BY_ET = time(15, 55)
@@ -46,7 +50,7 @@ HARD_MAX_TRADES_PER_DAY = 30
 LOCKED_NAMES = frozenset(
     {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL",
      "HARD_MAX_RISK_PER_TRADE_USD", "HARD_MAX_NOTIONAL_PER_TRADE", "HARD_MAX_OPEN_POSITIONS",
-     "HARD_MAX_TRADES_PER_DAY", "OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS",
+     "HARD_MAX_TRADES_PER_DAY", "OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "DAY_STOP_COUNTS_OVERNIGHT_HOLD",
      "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", "OVERNIGHT_MAX_NOTIONAL_TOTAL"}
 )
 
@@ -61,6 +65,7 @@ class GuardState:
     day_halted: bool = False
     day_halt_reason: str = ""
     halted: bool = False  # permanent until a human resets it
+    night_usd: float = 0.0  # the overnight hold's night result today (left out of the day stop when so set)
     halt_reason: str = ""
     events: list = field(default_factory=list)
 
@@ -83,6 +88,11 @@ class RiskGuard:
         self.state.day_start_equity = equity
         self.state.day_halted = False
         self.state.day_halt_reason = ""
+        self.state.night_usd = 0.0
+
+    def set_night_result(self, usd: float) -> None:
+        """The overnight hold's result for last night (its shares from the prior close to the sale at the open)."""
+        self.state.night_usd = float(usd)
 
     # -- checks ----------------------------------------------------------------------------
     @property
@@ -91,8 +101,11 @@ class RiskGuard:
         return self.state.day_start_equity * DAILY_LOSS_LIMIT_PCT
 
     def day_pnl(self, equity: float) -> float:
+        """The day's result for the 1% day stop: the account since the prior close, less the overnight hold's night
+        when DAY_STOP_COUNTS_OVERNIGHT_HOLD is False."""
         assert self.state.day_start_equity is not None, "start_day() not called"
-        return equity - self.state.day_start_equity
+        night = 0.0 if DAY_STOP_COUNTS_OVERNIGHT_HOLD else float(getattr(self.state, "night_usd", 0.0) or 0.0)
+        return equity - self.state.day_start_equity - night
 
     def update(self, equity: float, ts_label: str = "") -> bool:
         """Feed the latest account value. Returns True if trading must stop now (flatten)."""

@@ -296,3 +296,20 @@ def test_unsold_holding_at_the_close_raises_an_alert(tmp_path):
     st = {}
     held = on.settle_evening(Broker(), st, files, "2026-12-29", [], _log)
     assert held == {"IWM": 21} and any("NOT sold" in a for a in st["alerts"])
+
+
+def test_night_result_from_the_prior_close(tmp_path):
+    files, b = LocalFileStore(tmp_path), Broker()
+    b.positions_detail = lambda: [{"symbol": "SPY", "lastday_price": "601.0"}]
+    on.write_holdings(files, {"SPY": {"buy_day": DAY, "qty": 10, "buy_fill": 600.0, "sold": False}})
+    b.pos["SPY"] = 10
+    nxt = "2026-12-29"
+    on.place_open_sales(b, files, nxt)
+    assert on.read_holdings(files)["SPY"]["prior_close"] == 601.0
+    b.price["SPY"] = 590.0
+    assert on.night_result(b, files, nxt) == -110.0          # still held: marked at the latest price
+    h = on.read_holdings(files)
+    h["SPY"].update({"sold": True, "sell_day": nxt, "sell_fill": 595.0})
+    on.write_holdings(files, h)
+    assert on.night_result(b, files, nxt) == -60.0
+    assert on.night_result(b, files, "2026-12-30") is None    # an earlier night is not today's

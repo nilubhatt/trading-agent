@@ -119,6 +119,9 @@ def _tick(broker: Broker, store: StateStore, files: FileStore, now: datetime | N
     try:  # the overnight hold's shares are sold at the open (never treated as leftovers)
         if state.get("overnight_morning_done") != day:
             state["overnight_unsold"] = sorted(overnight.morning(broker, state, files, day, now, _log))
+            night = overnight.night_result(broker, files, day)   # before the guard sees today's equity
+            if night is not None:
+                state["engine"].guard.set_night_result(night)
             if not state["overnight_unsold"]:
                 state["overnight_morning_done"] = day
     except Exception as e:  # noqa: BLE001  try again next minute; day trades in those funds wait

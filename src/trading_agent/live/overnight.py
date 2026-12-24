@@ -263,9 +263,15 @@ def place_open_sales(broker, files, day: str) -> list[str]:
     sink: dict = {}
     broker = action_ledger.wrap(broker, sink, "premarket")
     positions = broker.positions()
+    try:  # each fund's prior close, for the night's result (the day stop may leave it out)
+        last = {p["symbol"]: float(p["lastday_price"]) for p in broker.positions_detail() if p.get("lastday_price")}
+    except Exception:  # noqa: BLE001
+        last = {}
     sent = []
     for sym in sorted(todo):
         x = h[sym]
+        if last.get(sym) and x.get("prior_close") is None:
+            x["prior_close"] = last[sym]
         qty = min(int(x["qty"]), int(positions.get(sym, 0)))
         if qty <= 0:
             x["sell_error"] = "Alpaca shows none held before the open"
@@ -339,6 +345,36 @@ def morning(broker, state: dict, files, day: str, now: datetime, log) -> set[str
     if changed:
         write_holdings(files, h)
     return {s for s, x in h.items() if not x.get("sold") and x.get("buy_day", "") < day}
+
+
+def night_result(broker, files, day: str) -> float | None:
+    """Last night's result for the overnight hold, from the prior close to the sale (or the latest price while still
+    held), in dollars; None when nothing was held overnight. Records each fund's prior close the first time."""
+    h = read_holdings(files)
+    held = {s: x for s, x in h.items() if x.get("buy_day", "") < day and (not x.get("sold") or x.get("sell_day") == day)}
+    if not held:
+        return None
+    changed = False
+    need = [s for s, x in held.items() if x.get("prior_close") is None]
+    if need:
+        try:
+            last = {p["symbol"]: float(p["lastday_price"]) for p in broker.positions_detail()
+                    if p.get("symbol") in need and p.get("lastday_price")}
+        except Exception:  # noqa: BLE001
+            last = {}
+        for s in need:
+            held[s]["prior_close"] = last.get(s) or held[s].get("buy_fill")
+            changed = True
+    unsold = [s for s, x in held.items() if not x.get("sold")]
+    prices = broker.latest_prices(unsold) if unsold else {}
+    total = 0.0
+    for s, x in held.items():
+        now_px = x.get("sell_fill") if x.get("sold") else prices.get(s)
+        if now_px and x.get("prior_close"):
+            total += (float(now_px) - float(x["prior_close"])) * int(x.get("qty") or 0)
+    if changed:
+        write_holdings(files, h)
+    return round(total, 2)
 
 
 def _record_night(state: dict, files, sym: str, x: dict, log) -> None:
