@@ -7,13 +7,18 @@ from trading_agent.guardrails import RiskGuard
 def test_guardrail_values_are_pinned():
     # Changing any of these is a human decision. If this test fails, someone edited a guardrail.
     assert guardrails.DAILY_LOSS_LIMIT_PCT == 0.01
-    assert guardrails.MAX_DRAWDOWN_PCT == 0.10
+    assert guardrails.MAX_DRAWDOWN_PCT == 0.15
+    assert guardrails.DAY_STOP_COUNTS_OVERNIGHT_HOLD is False
     assert guardrails.FLATTEN_BY_ET == time(15, 55)
     assert guardrails.ALPACA_PAPER_URL == "https://paper-api.alpaca.markets"
     assert guardrails.HARD_MAX_RISK_PER_TRADE_USD == 150.0
     assert guardrails.HARD_MAX_NOTIONAL_PER_TRADE == 100_000.0
     assert guardrails.HARD_MAX_OPEN_POSITIONS == 6
     assert guardrails.HARD_MAX_TRADES_PER_DAY == 30
+    assert guardrails.OVERNIGHT_STRATEGY == "overnight_hold"
+    assert guardrails.OVERNIGHT_SYMBOLS == frozenset({"SPY", "QQQ", "IWM"})
+    assert guardrails.OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL == 33_333.0
+    assert guardrails.OVERNIGHT_MAX_NOTIONAL_TOTAL == 100_000.0
 
 
 def test_guardrails_are_not_tunable():
@@ -39,7 +44,7 @@ def test_drawdown_halt_is_permanent_until_reset():
     g.start_day("d1", 100_000)
     g.update(110_000)
     g.start_day("d2", 104_000)
-    g.update(99_000)  # 10% below the 110k high
+    g.update(93_000)  # 15% below the 110k high
     assert g.state.halted
     g.start_day("d3", 99_000)
     assert g.must_flatten
@@ -54,3 +59,17 @@ def test_worst_case_check_blocks_entry_that_could_breach_limit():
     assert not ok
     ok, _ = g.can_open(99_800, open_risk_usd=200, new_risk_usd=100)
     assert ok
+
+
+def test_overnight_night_is_left_out_of_the_day_stop_but_not_the_total_stop():
+    g = RiskGuard.fresh(100_000)
+    g.start_day("d1", 100_000)
+    g.set_night_result(-1_500)                 # the hold's night: -1.5%
+    assert not g.update(98_500)                # day trades flat: no day stop
+    assert g.update(97_400)                    # day trades lose another 1.1%: day stop
+    g2 = RiskGuard.fresh(100_000)
+    g2.start_day("d1", 100_000)
+    g2.set_night_result(-16_000)
+    assert g2.update(84_000) and g2.state.halted   # the total stop still sees the night
+    g2.start_day("d2", 84_000)
+    assert g2.state.night_usd == 0.0

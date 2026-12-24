@@ -296,3 +296,41 @@ def test_unsold_holding_at_the_close_raises_an_alert(tmp_path):
     st = {}
     held = on.settle_evening(Broker(), st, files, "2026-12-29", [], _log)
     assert held == {"IWM": 21} and any("NOT sold" in a for a in st["alerts"])
+
+
+def test_night_result_from_the_prior_close(tmp_path):
+    files, b = LocalFileStore(tmp_path), Broker()
+    nxt = "2026-12-29"
+
+    def bars(syms, start, end, timeframe="1Min", adjustment="raw"):
+        assert timeframe == "1Day" and adjustment == "raw"   # the official, unadjusted close
+        return [Bar(et(16, 0, DAY) - timedelta(hours=16), s, 0, 0, 0, 601.0) for s in syms]
+    b.bars = bars
+    on.write_holdings(files, {"SPY": {"buy_day": DAY, "qty": 10, "buy_fill": 600.0, "sold": False}})
+    b.pos["SPY"] = 10
+    on.place_open_sales(b, files, nxt)
+    assert on.read_holdings(files)["SPY"]["prior_close"] == 601.0
+    assert on.night_result(b, files, nxt, et(9, 25, nxt)) == 0.0       # before the open: not marked yet
+    b.price["SPY"] = 590.0
+    assert on.night_result(b, files, nxt, et(9, 31, nxt)) == -110.0    # still held: marked at the open price
+    b.price["SPY"] = 560.0
+    assert on.night_result(b, files, nxt, et(10, 30, nxt)) == -110.0   # frozen: later moves count as the day's
+    h = on.read_holdings(files)
+    h["SPY"].update({"sold": True, "sell_day": nxt, "sell_fill": 595.0})
+    on.write_holdings(files, h)
+    assert on.night_result(b, files, nxt) == -60.0
+    assert on.night_result(b, files, "2026-12-30") is None    # an earlier night is not today's
+
+
+def test_second_night_refreshes_the_prior_close(tmp_path):
+    files, b = LocalFileStore(tmp_path), Broker()
+    closes = {"2026-12-29": 601.0, "2026-12-30": 580.0}
+
+    def bars(syms, start, end, timeframe="1Min", adjustment="raw"):
+        day = (end.astimezone(ET).date()).isoformat()
+        return [Bar(end - timedelta(hours=20), s, 0, 0, 0, closes[day]) for s in syms]
+    b.bars = bars
+    on.write_holdings(files, {"SPY": {"buy_day": DAY, "qty": 10, "buy_fill": 600.0, "sold": False}})
+    on.night_result(b, files, "2026-12-29", et(9, 31, "2026-12-29"))
+    on.night_result(b, files, "2026-12-30", et(9, 31, "2026-12-30"))
+    assert on.read_holdings(files)["SPY"]["prior_close"] == 580.0
