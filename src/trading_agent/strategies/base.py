@@ -57,6 +57,9 @@ class Strategy(ABC):
     #: trail, giveback, profit lock, R target or fill-drift close); still flat by 15:55 and out when
     #: ``setup_valid`` says so. For strategies tested that way; turning one on is a human decision.
     hold_exits: bool = False
+    #: Settings in ``param_space`` that only a named person may change (sign-params ``--set``); the nightly review
+    #: may not propose them.
+    human_only_params: frozenset = frozenset()
     #: Share of the symbol's risk budget this strategy's trades use. Can only make trades smaller (0-1].
     risk_mult: float = 1.0
     #: Earlier sessions of 5-minute bars the live runner feeds ``warm_up`` before the first bar of the

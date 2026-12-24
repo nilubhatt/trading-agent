@@ -69,6 +69,8 @@ class ParamSpec:
         if isinstance(self.default, (int, float)):
             if isinstance(value, bool) or not isinstance(value, (int, float)):
                 raise ValueError(f"expected a number, got {value!r}")
+            if value != value or value in (float("inf"), float("-inf")):
+                raise ValueError(f"expected a finite number, got {value!r}")
             if self.low is not None and value < self.low:
                 raise ValueError(f"{value} is below the minimum {self.low}")
             if self.high is not None and value > self.high:
@@ -196,9 +198,34 @@ def spec_for(path: str) -> ParamSpec:
                 if cls.human_only:
                     raise KeyError(f"only a named person can turn '{p[3]}' on or off")
                 return ParamSpec(True)
+            if len(p) == 6 and p[4] == "params" and p[5] in getattr(cls, "human_only_params", ()):
+                raise KeyError(f"only a named person can change '{p[3]}.{p[5]}' (sign-params --set)")
             if len(p) == 6 and p[4] == "params" and p[5] in cls.param_space:
                 return cls.param_space[p[5]]
     raise KeyError(f"'{path}' is not a tunable parameter")
+
+
+def set_by_human(params: dict, path: str, value: Any) -> dict:
+    """A person sets one value (``sign-params --set``): any tunable path, plus settings only a person may change
+    (a strategy's ``human_only_params``). Validated against its range; version bumped."""
+    from .strategies import registry
+
+    p = path.split(".")
+    if p[-1] in ("enabled", "approval") or "approval" in p:
+        raise KeyError("use --enable / --disable to turn a strategy on or off, not --set")
+    if len(p) == 6 and p[0] in ("groups", "symbols") and p[2] == "strategies" and p[4] == "params":
+        cls = registry.get(p[3])
+        if p[5] in getattr(cls, "human_only_params", ()):
+            value = cls.param_space[p[5]].validate(value)
+            new = copy.deepcopy(params)
+            node = new
+            for part in p[:-1]:
+                node = node.setdefault(part, {})
+            node[p[-1]] = value
+            validate(new)
+            new["version"] = int(params.get("version", 0)) + 1
+            return new
+    return with_change(params, path, value)
 
 
 def allowed_paths(scope: str | None = None) -> list[str]:
@@ -213,7 +240,8 @@ def allowed_paths(scope: str | None = None) -> list[str]:
         for name, cls in registry.all_strategies().items():
             if not cls.human_only:
                 paths.append(f"{kind}.{owner}.strategies.{name}.enabled")
-            paths += [f"{kind}.{owner}.strategies.{name}.params.{k}" for k in cls.param_space]
+            paths += [f"{kind}.{owner}.strategies.{name}.params.{k}" for k in cls.param_space
+                      if k not in getattr(cls, "human_only_params", ())]
     return [p for p in paths if scope is None or scope_of(p) == scope]
 
 
