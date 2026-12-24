@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "version": 7,
+  "version": 12,
   "account": {
     "risk_per_trade_usd": 100,
-    "max_notional_per_trade": 50000,
+    "max_notional_per_trade": 100000,
     "max_concurrent_positions": 3,
     "max_trades_per_day": 12,
     "min_stop_atr": 0.5,
@@ -78,6 +78,11 @@
           },
           "approval": null
         },
+        "overnight_hold": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
         "false_break_fade": {
           "enabled": false,
           "params": {
@@ -339,7 +344,9 @@
         },
         "qqq_pair": {
           "enabled": false,
-          "params": {},
+          "params": {
+            "risk_share": 0.5
+          },
           "approval": null
         }
       }
@@ -411,6 +418,11 @@
           },
           "approval": null
         },
+        "overnight_hold": {
+          "enabled": false,
+          "params": {},
+          "approval": null
+        },
         "false_break_fade": {
           "enabled": false,
           "params": {
@@ -669,7 +681,9 @@
         },
         "qqq_pair": {
           "enabled": false,
-          "params": {},
+          "params": {
+            "risk_share": 0.5
+          },
           "approval": null
         }
       }
@@ -739,6 +753,11 @@
           "params": {
             "stop_atr_mult": 1.5
           },
+          "approval": null
+        },
+        "overnight_hold": {
+          "enabled": false,
+          "params": {},
           "approval": null
         },
         "false_break_fade": {
@@ -1002,7 +1021,9 @@
         },
         "qqq_pair": {
           "enabled": false,
-          "params": {},
+          "params": {
+            "risk_share": 0.5
+          },
           "approval": null
         }
       }
@@ -1021,11 +1042,43 @@
           "approval": {
             "by": "human:nil",
             "on": "2026-12-22"
+          },
+          "params": {
+            "risk_share": 2.0
           }
         },
         "climax_range_fade": {
           "enabled": false,
           "approval": null
+        },
+        "overnight_hold": {
+          "enabled": true,
+          "approval": {
+            "by": "human:nil",
+            "on": "2026-12-24"
+          }
+        }
+      }
+    },
+    "SPY": {
+      "strategies": {
+        "overnight_hold": {
+          "enabled": true,
+          "approval": {
+            "by": "human:nil",
+            "on": "2026-12-24"
+          }
+        }
+      }
+    },
+    "IWM": {
+      "strategies": {
+        "overnight_hold": {
+          "enabled": true,
+          "approval": {
+            "by": "human:nil",
+            "on": "2026-12-24"
+          }
         }
       }
     }
