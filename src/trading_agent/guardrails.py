@@ -30,14 +30,17 @@ ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
 # Absolute caps enforced by the risk gate on every order, whatever the settings file says.
 # They sit at or above the top of each tunable range, so a bad settings file or a buggy
 # strategy still cannot exceed them.
-HARD_MAX_RISK_PER_TRADE_USD = 210.0   # $200 for the QQQ pair (Nil, <date he says yes>: option 2) plus 5% for fills
+HARD_MAX_RISK_PER_TRADE_USD = 150.0
+# The one higher cap (Nil, <date he says yes>: option 2): a strategy whose own risk share a person has signed above 1
+# (only the QQQ pair has one), $200 a trade plus 5% for fills. Every other trade keeps the $150 cap above.
+HARD_MAX_RISK_SIGNED_SHARE_USD = 210.0
 HARD_MAX_NOTIONAL_PER_TRADE = 100_000.0
 HARD_MAX_OPEN_POSITIONS = 6
 HARD_MAX_TRADES_PER_DAY = 30
 
 LOCKED_NAMES = frozenset(
     {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL",
-     "HARD_MAX_RISK_PER_TRADE_USD", "HARD_MAX_NOTIONAL_PER_TRADE", "HARD_MAX_OPEN_POSITIONS",
+     "HARD_MAX_RISK_PER_TRADE_USD", "HARD_MAX_RISK_SIGNED_SHARE_USD", "HARD_MAX_NOTIONAL_PER_TRADE", "HARD_MAX_OPEN_POSITIONS",
      "HARD_MAX_TRADES_PER_DAY"}
 )
 

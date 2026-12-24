@@ -35,6 +35,17 @@ from .universe import UNIVERSE, costs_for
 RISK_ROUNDING_ALLOWANCE = 1.05  # sizing rounds down, but fills can move a little
 
 
+def signed_share(engine, symbol: str, strategy: str) -> float:
+    """A strategy's own share of the risk budget when a person signed it above 1 (only the QQQ pair has a share);
+    1.0 for everything else."""
+    if engine is None:
+        return 1.0
+    strat = next((s for s in getattr(engine, "strategies", {}).get(symbol, []) if s.name == strategy), None)
+    if strat is None or "risk_share" not in getattr(strat, "param_space", {}):
+        return 1.0
+    return max(1.0, float(strat.p.get("risk_share", 1.0) or 1.0))
+
+
 @dataclass
 class GateDecision:
     allowed: bool
@@ -91,12 +102,9 @@ class RiskGate:
         if wrong:
             return self._refuse(a, "stop is on the wrong side of the price", ts)
         risk = risk_usd(a.symbol, est_entry, a.stop_price, a.qty)
-        share = 1.0   # a strategy's own share of the budget, signed by a person (only the QQQ pair has one)
-        strat = next((s for s in engine.strategies.get(a.symbol, []) if s.name == a.strategy), None) if engine else None
-        if strat is not None and "risk_share" in getattr(strat, "param_space", {}):
-            share = max(1.0, float(strat.p.get("risk_share", 1.0) or 1.0))
-        cap = min(settings["risk_per_trade_usd"] * share * RISK_ROUNDING_ALLOWANCE,
-                  guardrails.HARD_MAX_RISK_PER_TRADE_USD)
+        share = signed_share(engine, a.symbol, a.strategy)
+        hard = guardrails.HARD_MAX_RISK_SIGNED_SHARE_USD if share > 1.0 else guardrails.HARD_MAX_RISK_PER_TRADE_USD
+        cap = min(settings["risk_per_trade_usd"] * share * RISK_ROUNDING_ALLOWANCE, hard)
         if risk > cap:
             return self._refuse(a, f"risk ${risk:.2f} is above the ${cap:.2f} cap", ts)
         notional = est_entry * a.qty
@@ -111,7 +119,9 @@ class RiskGate:
         if engine.guard.must_flatten:
             return self._refuse(a, "a guardrail has stopped trading", ts)
         equity = engine.last_equity
-        other_pending = sum(resolve(self.params, s)["risk_per_trade_usd"] for s in engine.pending if s != a.symbol)
+        other_pending = sum(resolve(self.params, s)["risk_per_trade_usd"]
+                            * signed_share(engine, s, getattr(engine.pending[s], "strategy", ""))
+                            for s in engine.pending if s != a.symbol)
         open_risk = engine.open_trade_risk_usd() + other_pending
         ok, why = engine.guard.can_open(equity, open_risk, risk)
         if not ok:

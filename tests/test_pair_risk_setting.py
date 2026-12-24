@@ -105,3 +105,27 @@ def test_gate_lets_only_the_pair_reach_200():
     assert not gate.check(other, ts=ts, price=600.0, engine=eng).allowed          # still capped at $105
     huge = EnterAction("QQQ", Side.LONG, 120, 518.0, "qqq_pair", "t")
     assert not gate.check(huge, ts=ts, price=520.0, engine=eng).allowed           # over $210
+
+
+def test_other_trades_keep_the_150_cap_and_pair_shrinks_not_refused_at_higher_account_risk():
+    from datetime import datetime, timezone
+
+    from trading_agent import guardrails
+    from trading_agent.engine import Engine
+    from trading_agent.guardrails import RiskGuard
+    from trading_agent.models import EnterAction, Side
+    from trading_agent.risk_gate import RiskGate
+
+    ts = datetime(2026, 12, 14, 16, 0, tzinfo=timezone.utc)
+    p = pm.set_by_human(pm.default_params(), "account.risk_per_trade_usd", 150)
+    gate = RiskGate(p)
+    eng = Engine(p, RiskGuard.fresh(100_000))
+    eng.start_day("2026-12-14", 100_000)
+    eng.last_equity = 100_000
+    spy = EnterAction("SPY", Side.LONG, 100, 598.4, "orb_placeholder", "t")      # about $157 at risk
+    assert not gate.check(spy, ts=ts, price=600.0, engine=eng).allowed            # $150 hard cap still holds
+    assert guardrails.HARD_MAX_RISK_PER_TRADE_USD == 150.0
+    q = pm.set_by_human(pm.enable_by_human(p, "symbols.QQQ.strategies.qqq_pair", True, "nil", "2026-12-24"), PATH, 2.0)
+    eng2 = Engine(q, RiskGuard.fresh(100_000))
+    strat = next(s for s in eng2.strategies["QQQ"] if s.name == "qqq_pair")
+    assert eng2._signed_share("QQQ", "qqq_pair") == 2.0 and strat.p["risk_share"] == 2.0

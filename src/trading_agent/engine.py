@@ -258,7 +258,15 @@ class Engine:
         return total
 
     def open_risk_usd(self) -> float:
-        return self.open_trade_risk_usd() + sum(self.risk_for(s) for s in self.pending)
+        return self.open_trade_risk_usd() + sum(self.risk_for(s) * self._signed_share(s, self.pending[s].strategy)
+                                                for s in self.pending)
+
+    def _signed_share(self, symbol: str, strategy: str) -> float:
+        """A strategy's own risk share when a person signed it above 1 (only the QQQ pair); 1.0 otherwise."""
+        strat = next((x for x in self.strategies.get(symbol, []) if x.name == strategy), None)
+        if strat is None or "risk_share" not in getattr(strat, "param_space", {}):
+            return 1.0
+        return max(1.0, float(strat.p.get("risk_share", 1.0) or 1.0))
 
     @_journaled
     def check_guard(self, equity: float, ts: datetime) -> list[Action]:
@@ -660,7 +668,10 @@ class Engine:
         if strat is not None and "risk_share" in getattr(strat, "param_space", {}):
             # signed by a person (range checked); larger than 1.0 only for the QQQ pair, and the risk gate's
             # locked cap still applies to every order
-            budget = budget * max(float(strat.p.get("risk_share", getattr(strat, "risk_mult", 1.0)) or 1.0), 0.0)
+            share = max(float(strat.p.get("risk_share", getattr(strat, "risk_mult", 1.0)) or 1.0), 0.0)
+            budget = budget * share
+            if share > 1.0:  # never more than the locked cap allows, so a trade is sized down, not refused
+                budget = min(budget, guardrails.HARD_MAX_RISK_SIGNED_SHARE_USD / 1.05)
         else:
             mult = float(getattr(strat, "risk_mult", 1.0) or 1.0)
             if mult != 1.0:  # a strategy can only ask for smaller trades

@@ -10,7 +10,8 @@ def test_guardrail_values_are_pinned():
     assert guardrails.MAX_DRAWDOWN_PCT == 0.10
     assert guardrails.FLATTEN_BY_ET == time(15, 55)
     assert guardrails.ALPACA_PAPER_URL == "https://paper-api.alpaca.markets"
-    assert guardrails.HARD_MAX_RISK_PER_TRADE_USD == 210.0
+    assert guardrails.HARD_MAX_RISK_PER_TRADE_USD == 150.0
+    assert guardrails.HARD_MAX_RISK_SIGNED_SHARE_USD == 210.0
     assert guardrails.HARD_MAX_NOTIONAL_PER_TRADE == 100_000.0
     assert guardrails.HARD_MAX_OPEN_POSITIONS == 6
     assert guardrails.HARD_MAX_TRADES_PER_DAY == 30
