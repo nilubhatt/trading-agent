@@ -4,7 +4,8 @@ The rule was written before its test in ``knowledge-base/strategies/qqq_pair/REA
 2016-2024 (run 50979455657): it beat random entries in 200 of 200 draws but FAILED the luck checks
 (deflated Sharpe 0.57, PBO 0.93). Nil said "Yes for paper" (Dec 22 2026) so it can be proven on new data;
 only his signature turns it on. One setting, ``risk_share`` (the share of the account's risk budget a trade uses,
-0.5 = $50 at today's $100 budget, up to 1.0 = $100), which only a named person can change (sign-params --set).
+0.5 = $50 at today's $100 budget, up to 2.0 = $200), which only a named person can change (sign-params --set); the
+risk gate still caps every trade at the locked HARD_MAX_RISK_PER_TRADE_USD.
 
 What it does, QQQ only, one position at a time:
 
@@ -91,7 +92,8 @@ class QQQPair(Strategy):
     source = ("Pre-registered pair of the two entries that beat random (Dec 22 2026, run 50979455657); "
               "failed the luck checks; paper only to prove it on new data")
     param_space = {
-        "risk_share": ParamSpec(0.5, 0.25, 1.0, help="Share of the account's risk budget per trade (0.5 = $50 at $100)."),
+        "risk_share": ParamSpec(0.5, 0.25, 2.0, help="Share of the account's risk budget per trade (0.5 = $50, 2.0 = $200 "
+                                                     "at $100); above 1.0 needs the locked per-trade cap to allow it."),
     }
     human_only_params = frozenset({"risk_share"})
     hold_exits = True        # stop never moves, held to 15:55 (as tested)

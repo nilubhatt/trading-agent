@@ -27,7 +27,7 @@ def test_a_person_can_set_it_within_range():
     p = pm.set_by_human(pm.default_params(), PATH, 1.0)
     assert pm.get_path(p, PATH) == 1.0
     with pytest.raises(ValueError):
-        pm.set_by_human(pm.default_params(), PATH, 1.5)   # never more than the account's budget
+        pm.set_by_human(pm.default_params(), PATH, 2.5)   # never more than twice the account's budget
 
 
 def test_engine_sizes_the_pair_from_the_signed_share(monkeypatch):
@@ -62,7 +62,7 @@ def test_set_refuses_nan_and_on_off_paths():
         pm.set_by_human(pm.default_params(), "symbols.QQQ.strategies.qqq_pair.enabled", True)
 
 
-def test_the_pair_trades_about_twice_the_shares_at_full_share():
+def test_the_pair_trades_about_four_times_the_shares_at_200():
     from datetime import date
 
     from trading_agent.backtest.simulator import run_backtest
@@ -74,7 +74,34 @@ def test_the_pair_trades_about_twice_the_shares_at_full_share():
         if name != "qqq_pair":
             p = pm.enable_by_human(p, f"symbols.QQQ.strategies.{name}", False, "nil", "2026-12-24")
     half = run_backtest(bars, p, symbols=["QQQ"]).trades
-    full = run_backtest(bars, pm.set_by_human(p, PATH, 1.0), symbols=["QQQ"]).trades
+    big = pm.set_by_human(pm.set_by_human(p, PATH, 2.0), "account.max_notional_per_trade", 100_000)
+    full = run_backtest(bars, big, symbols=["QQQ"]).trades
+    trimmed = run_backtest(bars, pm.set_by_human(p, PATH, 2.0), symbols=["QQQ"]).trades   # $50,000 cap trims
     assert half and full
     ratio = sum(t.qty for t in full) / sum(t.qty for t in half)
-    assert 1.7 < ratio < 2.3
+    assert 3.4 < ratio < 4.4, ratio
+    assert sum(t.qty for t in trimmed) < sum(t.qty for t in full)
+
+
+def test_gate_lets_only_the_pair_reach_200():
+    from datetime import datetime, timezone
+
+    from trading_agent.engine import Engine
+    from trading_agent.guardrails import RiskGuard
+    from trading_agent.models import EnterAction, Side
+    from trading_agent.risk_gate import RiskGate
+
+    ts = datetime(2026, 12, 14, 16, 0, tzinfo=timezone.utc)
+    p = pm.enable_by_human(pm.default_params(), "symbols.QQQ.strategies.qqq_pair", True, "nil", "2026-12-24")
+    p = pm.set_by_human(p, PATH, 2.0)
+    eng = Engine(p, RiskGuard.fresh(100_000))
+    eng.start_day("2026-12-14", 100_000)
+    eng.last_equity = 100_000
+    gate = RiskGate(p)
+    # 100 shares, $1.95 stop distance: about $200 at risk with costs
+    pair = EnterAction("QQQ", Side.LONG, 100, 518.0, "qqq_pair", "t")
+    assert gate.check(pair, ts=ts, price=520.0, engine=eng).allowed
+    other = EnterAction("SPY", Side.LONG, 100, 598.0, "orb_placeholder", "t")
+    assert not gate.check(other, ts=ts, price=600.0, engine=eng).allowed          # still capped at $105
+    huge = EnterAction("QQQ", Side.LONG, 120, 518.0, "qqq_pair", "t")
+    assert not gate.check(huge, ts=ts, price=520.0, engine=eng).allowed           # over $210

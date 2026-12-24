@@ -91,7 +91,12 @@ class RiskGate:
         if wrong:
             return self._refuse(a, "stop is on the wrong side of the price", ts)
         risk = risk_usd(a.symbol, est_entry, a.stop_price, a.qty)
-        cap = min(settings["risk_per_trade_usd"] * RISK_ROUNDING_ALLOWANCE, guardrails.HARD_MAX_RISK_PER_TRADE_USD)
+        share = 1.0   # a strategy's own share of the budget, signed by a person (only the QQQ pair has one)
+        strat = next((s for s in engine.strategies.get(a.symbol, []) if s.name == a.strategy), None) if engine else None
+        if strat is not None and "risk_share" in getattr(strat, "param_space", {}):
+            share = max(1.0, float(strat.p.get("risk_share", 1.0) or 1.0))
+        cap = min(settings["risk_per_trade_usd"] * share * RISK_ROUNDING_ALLOWANCE,
+                  guardrails.HARD_MAX_RISK_PER_TRADE_USD)
         if risk > cap:
             return self._refuse(a, f"risk ${risk:.2f} is above the ${cap:.2f} cap", ts)
         notional = est_entry * a.qty

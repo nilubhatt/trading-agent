@@ -658,11 +658,13 @@ class Engine:
             budget = budget * min(1.0, max(size_mult, 0.0))
         strat = next((s for s in self.strategies.get(sig.symbol, []) if s.name == sig.strategy), None)
         if strat is not None and "risk_share" in getattr(strat, "param_space", {}):
-            mult = float(strat.p.get("risk_share", getattr(strat, "risk_mult", 1.0)) or 1.0)  # signed by a person
+            # signed by a person (range checked); larger than 1.0 only for the QQQ pair, and the risk gate's
+            # locked cap still applies to every order
+            budget = budget * max(float(strat.p.get("risk_share", getattr(strat, "risk_mult", 1.0)) or 1.0), 0.0)
         else:
             mult = float(getattr(strat, "risk_mult", 1.0) or 1.0)
-        if mult != 1.0:  # a strategy can only ask for smaller trades
-            budget = budget * min(1.0, max(mult, 0.0))
+            if mult != 1.0:  # a strategy can only ask for smaller trades
+                budget = budget * min(1.0, max(mult, 0.0))
         slip = entry_slip_per_share(atr)
         qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
                               budget, self.account["max_notional_per_trade"], slip=slip)
