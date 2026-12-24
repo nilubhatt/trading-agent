@@ -1,14 +1,14 @@
-# Past-data test, 2026-12-23
+# Past-data test, 2026-12-24
 
-Period: 2016-01-04 to 2026-12-22 (2759 sessions).
+Period: 2016-01-04 to 2026-12-23 (2760 sessions).
 
 **The strategy is still the opening-range placeholder, so these figures test the machinery (data, rules, risk limits, logging), not a real trading edge.**
 
 ## Portfolio
 
-- Net after spread and fees: $-5,320 (-5.3% of $100,000). SPY bought and held with $100,000: $328,056.
+- Net after spread and fees: $-5,320 (-5.3% of $100,000). SPY bought and held with $100,000: $331,460.
 - Largest drop from a high: $9,615 (9.4%).
-- Days with no trades at all: 591 of 2759.
+- Days with no trades at all: 592 of 2760.
 - Trades: 4615, win rate 36%, average win $79, average loss $-46 (target at least $100 a win, risk about $100 a trade). Wins of $100 or more: 412. Losses worse than the $100 risk: 0 (stop slippage and gaps).
 - 1% daily loss stop fired on 0 days. 10% drawdown halt fired never.
 
@@ -16,22 +16,22 @@ Period: 2016-01-04 to 2026-12-22 (2759 sessions).
 
 | ETF | Group | Net | Buy-and-hold | Trades | Win rate | Days sat out |
 |---|---|---|---|---|---|---|
-| GLD | commodities | $-242 | $109,856 | 5 | 20% | 20 |
-| UNG | commodities | $-225 | $-46,318 | 18 | 39% | 23 |
-| IWM | equity_index | $33 | $87,560 | 66 | 50% | 7 |
-| QQQ | equity_index | $14,325 | $280,942 | 2213 | 40% | 15 |
-| SPY | equity_index | $-565 | $164,028 | 70 | 41% | 43 |
-| XLE | sectors | $-5,520 | $105,230 | 494 | 30% | 5 |
-| XLF | sectors | $-8,788 | $98,401 | 938 | 29% | 10 |
-| XLK | sectors | $-4,338 | $387,832 | 811 | 32% | 12 |
+| GLD | commodities | $-242 | $110,623 | 5 | 20% | 20 |
+| UNG | commodities | $-225 | $-46,306 | 18 | 39% | 23 |
+| IWM | equity_index | $33 | $88,171 | 66 | 50% | 7 |
+| QQQ | equity_index | $14,325 | $284,898 | 2213 | 40% | 15 |
+| SPY | equity_index | $-565 | $165,730 | 70 | 41% | 43 |
+| XLE | sectors | $-5,520 | $105,445 | 494 | 30% | 5 |
+| XLF | sectors | $-8,788 | $99,140 | 938 | 29% | 10 |
+| XLK | sectors | $-4,338 | $393,146 | 811 | 32% | 12 |
 
 ## By group
 
 | Group | Net | Buy-and-hold | Trades |
 |---|---|---|---|
-| commodities | $-468 | $63,538 | 23 |
-| equity_index | $13,793 | $532,529 | 2349 |
-| sectors | $-18,646 | $591,463 | 2243 |
+| commodities | $-468 | $64,317 | 23 |
+| equity_index | $13,793 | $538,799 | 2349 |
+| sectors | $-18,646 | $597,731 | 2243 |
 
 ## By year
 
@@ -47,7 +47,7 @@ Period: 2016-01-04 to 2026-12-22 (2759 sessions).
 | 2023 | $373 | $25,551 | 379 | 37% | 47 of 250 | $978 |
 | 2024 | $730 | $25,703 | 420 | 38% | 42 of 252 | $1,519 |
 | 2025 | $-1,589 | $17,043 | 524 | 36% | 38 of 250 | $1,715 |
-| 2026 | $-2,647 | $7,451 | 749 | 33% | 4 of 245 | $5,118 |
+| 2026 | $-2,647 | $8,306 | 749 | 33% | 5 of 246 | $5,118 |
 
 ## Each year as a fresh $100,000 account
 
@@ -67,7 +67,7 @@ Years with a profit: 5 of 11. Years that beat SPY buy-and-hold: 2 of 11.
 | 2023 | $522 | $25,551 | $1,245 | $-683 | $-40 | 360 | 38% | 53 of 250 | 0 | no | $958 |
 | 2024 | $754 | $25,703 | $-348 | $1,101 | $0 | 404 | 38% | 50 of 252 | 0 | no | $1,489 |
 | 2025 | $-1,289 | $17,043 | $-293 | $-826 | $-169 | 504 | 37% | 43 of 250 | 0 | no | $1,715 |
-| 2026 | $-2,524 | $7,451 | $1,006 | $-3,457 | $-74 | 724 | 33% | 9 of 245 | 0 | no | $4,657 |
+| 2026 | $-2,524 | $8,306 | $1,006 | $-3,457 | $-74 | 724 | 33% | 10 of 246 | 0 | no | $4,657 |
 
 ## Profit lock (Dec 16 lesson): on vs off
 
@@ -101,8 +101,8 @@ Total net with the lock: $-5,984; without: $-7,066. The lock did better in 7 of 
 
 | Group | Strategy net | Random median | Share of random runs beaten | Runs |
 |---|---|---|---|---|
-| equity_index | $2 | $-2,672 | 95% | 100 |
-| sectors | $-4,585 | $-1,477 | 0% | 100 |
-| commodities | $-242 | $-113 | 36% | 100 |
+| equity_index | $2 | $-2,819 | 96% | 100 |
+| sectors | $-4,585 | $-1,276 | 0% | 100 |
+| commodities | $-242 | $-113 | 37% | 100 |
 
 A change only goes live if it beats random entries in at least 95% of runs, wins in at least 70% of years, and passes the overfitting checks (see knowledge-base/rules/decision-loop.md).
