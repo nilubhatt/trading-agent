@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+ "hash": "4b57e3ad0ec51d4e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:20:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; no test results reported. Major vs minor higher low not defined numerically by Brooks (definition is the note-taker's). Minimum scalp is in Emini ticks/forex pips; ETF mapping max($0.10, 0.5 x R20) and all filter thresholds (0.25 x R20, 1.5 x R20) are the note-taker's. Stop for strong-breakout close entries not specified. Review slide does not recap management or market-cycle sections.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "No perfect trades: risk/reward vs probability trade-off",
+   "timeframe": "any",
+   "context": "All trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Good risk/reward means low probability, and high probability means poor risk/reward, usually a scalp",
+   "id": "courses-brooks-trading-course-lessons-51a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Market is never random; noise is someone else's trade",
+   "timeframe": "any",
+   "context": "Computer scalps and institutional orders create apparent noise",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"Noise\" is someone else's trade, such as computer scalps and institutional orders",
+   "id": "courses-brooks-trading-course-lessons-51a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Both sides can make money ~90% of the time",
+   "timeframe": "any",
+   "context": "Requires wide stops, scaling in and good management",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Both sides can make money about 90% of the time.** That needs wide stops, scaling in and good management",
+   "id": "courses-brooks-trading-course-lessons-51a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hope is not a plan: exit when wrong",
+   "timeframe": "any",
+   "context": "Losing trade held on hope",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit as soon as you see you are wrong",
+   "avoid": "Treating a losing trade as an exception",
+   "quote": "Beginners hold losing trades on hope, often knowing better and treating the trade as an exception. Once you see you are wrong, get out",
+   "id": "courses-brooks-trading-course-lessons-51a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Major-higher-low stop for bull-trend pullback buys",
+   "timeframe": "5-minute",
+   "context": "Pullback buy in a bull trend",
+   "entry": "Pullback buy with trend",
+   "stop": "Below the major higher low (swing low the last strong breakout to a new high started from); not below signal bar or minor higher low",
+   "exit": "",
+   "avoid": "Skip the trade if unwilling to risk that stop; never tighten instead",
+   "quote": "The right stop for a pullback buy in a bull trend is below the major higher low.** It is not below the signal bar or a minor higher low, which a High 2 pullback can break while the trend continues. If you won't risk that stop, skip the trade",
+   "id": "courses-brooks-trading-course-lessons-51a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing vs tightened-stop odds",
+   "timeframe": "5-minute",
+   "context": "Swing trade in a strong rally",
+   "entry": "",
+   "stop": "Tightening to signal bar converts swing to scalp",
+   "exit": "",
+   "avoid": "Tightening a swing stop to the signal bar",
+   "quote": "A swing wins about 40% (50-60% for any buy in a strong rally with the right stop). Tightening to the signal bar makes it a scalp that needs 70-80% but is only about 50/50",
+   "id": "courses-brooks-trading-course-lessons-51a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Manage a swing as a swing",
+   "timeframe": "5-minute",
+   "context": "Swing-classed entry",
+   "entry": "",
+   "stop": "Keep swing stop",
+   "exit": "Only at stop or a clear bearish turn",
+   "avoid": "Exiting on two bars of weak follow-through",
+   "quote": "51A says a swing is exited only at the stop or on a clear bearish turn, and that two bars of weak follow-through are not a reason to exit",
+   "id": "courses-brooks-trading-course-lessons-51a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Widening a scalp stop",
+   "timeframe": "5-minute",
+   "context": "Scalp whose stop was moved to a minor low",
+   "entry": "",
+   "stop": "Never widen beyond initial stop",
+   "exit": "",
+   "avoid": "Beginners should not scalp at all",
+   "quote": "Widening a scalp's stop to a minor low lost 4x the target, which needs 80% to break even and over 90% to profit. Beginners should not scalp at all.",
+   "id": "courses-brooks-trading-course-lessons-51a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit bad scalp at close of bear reversal bar",
+   "timeframe": "5-minute",
+   "context": "Buy-the-close scalp that turns bad",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at once, even at the close of the bear reversal bar",
+   "avoid": "",
+   "quote": "A scalp that turns bad is exited at once, even at the close of the bear reversal bar",
+   "id": "courses-brooks-trading-course-lessons-51a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Bad BTC location: buy vacuum test of day's high close / wedge",
+   "timeframe": "5-minute",
+   "context": "Buying the close at a retest of the day's highest close or on a third smaller push",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buy-the-close at day's high close retest (scaled-in bulls exit at breakeven) or wedge third push",
+   "quote": "The bad BTC buy was a buy vacuum test of the day's high close (scaled-in bulls exit there at breakeven) and a third, smaller push (wedge top)",
+   "id": "courses-brooks-trading-course-lessons-51a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong-breakout buy the close to measured move",
+   "timeframe": "5-minute",
+   "context": "~10% of bars in strong bull breakouts",
+   "entry": "Buy close of strong bull bars, or of the follow-through bar after a double-bottom breakout",
+   "stop": "Not specified beyond actual risk",
+   "exit": "Measured move (60-80%, ~70%); reward 1x actual risk but at least a minimum scalp, or 2-3 minimum scalps if MM allows",
+   "avoid": "",
+   "quote": "There, buy the close of the strong bars (or of the follow-through bar after a double-bottom breakout) for a 60-80% (about 70%) measured move. The reward is 1x actual risk but at least a minimum scalp, or 2-3 minimum scalps if the MM allows",
+   "id": "courses-brooks-trading-course-lessons-51a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double-bottom neckline close + follow-through: 70% second leg",
+   "timeframe": "5-minute",
+   "context": "Close above double-bottom neckline followed by follow-through bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the double-bottom neckline close plus follow-through: 70% second leg",
+   "id": "courses-brooks-trading-course-lessons-51a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't fade strong breakouts; cover on 2nd-4th bull close",
+   "timeframe": "5-minute",
+   "context": "Short caught in strong bull breakout",
+   "entry": "Buy the bull flags instead",
+   "stop": "",
+   "exit": "Cover on 2nd-4th bull close",
+   "avoid": "Fading the breakout / adding to counter-trend position",
+   "quote": "Fading the breakout can at best avoid a loss through scaling in and exiting at the average price. A beginner should instead cover on the 2nd-4th bull close and buy the bull flags",
+   "id": "courses-brooks-trading-course-lessons-51a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channels/ranges: 40-60% odds, 2x risk target",
+   "timeframe": "5-minute",
+   "context": "~90% of bars in channels or trading ranges",
+   "entry": "Either side",
+   "stop": "",
+   "exit": "2x actual risk",
+   "avoid": "Expecting a 70% trade in a range",
+   "quote": "The other 90% of bars are channels or ranges with 40-60% odds either way and no 70% trade. With at least 40%, exiting at 2x actual risk wins",
+   "id": "courses-brooks-trading-course-lessons-51a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Management = size, stop, target",
+   "timeframe": "any",
+   "context": "Every trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Management means three decisions:** position size, risk (stop) and reward (target). A mistake in any one loses money",
+   "id": "courses-brooks-trading-course-lessons-51a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Beginners look only at risk",
+   "timeframe": "any",
+   "context": "Small accounts and outside pressure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Ignoring probability and reward",
+   "quote": "Beginners look only at risk.** Small accounts and outside pressure make them ignore probability and reward",
+   "id": "courses-brooks-trading-course-lessons-51a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

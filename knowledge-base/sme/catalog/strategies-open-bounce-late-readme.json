@@ -1,0 +1,112 @@
+{
+ "source": "knowledge-base/strategies/open_bounce_late/README.md",
+ "hash": "3a5ed45d5391bf9c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:46:42+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "R20 is not defined in this source (referred to as 'as above'). CPI, jobs and megacap earnings days are not filtered. Lessons 48h, 48k, B03 are referenced but not described in detail. Strategy produced only 4 trades, so the setup's actual behavior is essentially untested.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Late sell-vacuum bounce off the open on range days (long; short mirrored)",
+   "timeframe": "5-minute bars, bars 54-72 (14:00-15:35 ET), exit by 15:55",
+   "context": "At bar 54 close (14:00) close >= open + 1.0 x R20 and day's range so far <= 1.0 x daily ATR(14); a late sell-off of >= 2 bear trend bars (range >= 1.0 x R20, close in lower third) brings a low in bars 55-72 within 0.25 x R20 of the open, pierce no more than 0.5 x R20 below",
+   "entry": "Within 6 bars after the test bar (no later than bar 72), first good bull bar (body >= 40% of range, close upper third) with low within 0.5 x R20 of the open; next bar closes above its high -> market at following open. One shot",
+   "stop": "1 cent below lowest low since sell-off began (through trigger bar), fixed; skip if risk > 1.5 x R20 or stop not below trigger close",
+   "exit": "2R from trigger close (checked at bar closes) or 15:55",
+   "avoid": "FOMC days, days opening 1.5%+ from prior close, days after an outsized day (prior range > 2.5 x the 20 days before); one trade per ETF per day",
+   "quote": "Signal: in the 6 bars after the test bar (and no later than bar 72), the first good bull bar (body\n  >= 40% of its range, close in the upper third) whose low is within 0.5 x R20 of the open.",
+   "id": "strategies-open-bounce-late-readme-01",
+   "source": "knowledge-base/strategies/open_bounce_late/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test result: open_bounce_late FAILED",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Pre-registered test Dec 22 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "Only 4 trades in nine years (needs 300): rule -$65, 0/9 years up, beat random 22%.",
+   "id": "strategies-open-bounce-late-readme-02",
+   "source": "knowledge-base/strategies/open_bounce_late/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier fade-to-the-open tests failed",
+   "timeframe": "5-minute intraday",
+   "context": "Fading strong first 30 min back to open lost on every ETF; middle-third fade had nothing pass",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "our measurement shows strong opens return to the open less often than a random walk (54% vs 66%)",
+   "id": "strategies-open-bounce-late-readme-03",
+   "source": "knowledge-base/strategies/open_bounce_late/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registered pass rules for strategy tests",
+   "timeframe": "design years 2016-2024; 2025-2026 locked vault",
+   "context": "Net profit after costs, >= 7 of 9 years positive, beat random in >= 95% of 200 draws, PBO < 0.2, deflated Sharpe >= 0.95, fail random-walk gate, >= 300 trades, stop-hit share below random walk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-open-bounce-late-readme-04",
+   "source": "knowledge-base/strategies/open_bounce_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Converting stop/limit orders for live engine",
+   "timeframe": "5-minute",
+   "context": "Live engine has no resting stop or limit orders",
+   "entry": "Next bar closes beyond signal bar -> market at following open",
+   "stop": "",
+   "exit": "Bar closes beyond target -> out at next open",
+   "avoid": "",
+   "quote": "the live engine has no resting stop or limit orders",
+   "id": "strategies-open-bounce-late-readme-05",
+   "source": "knowledge-base/strategies/open_bounce_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test sizing",
+   "timeframe": "",
+   "context": "Risk 0.05% of the account, fixed stop, $50,000 notional cap, fresh $100,000 account per year",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Risk 0.05% of the account (Nil, Dec 18),\nfixed stop.",
+   "id": "strategies-open-bounce-late-readme-06",
+   "source": "knowledge-base/strategies/open_bounce_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

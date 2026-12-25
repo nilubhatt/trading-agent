@@ -1,0 +1,152 @@
+{
+ "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+ "hash": "52c039ad8f0bdf73",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:34:19+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Exact entry, stop and EMA rules for the setup are only in the referenced README, not this source. Very small sample (13 trades) makes results inconclusive beyond failing checks. Only index ETFs tested; no sectors or commodities.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Opening EMA60 double top/bottom reversal: history test FAILED",
+   "timeframe": "intraday, 60-minute EMA; design years 2016-2024",
+   "context": "Opening reversal at the 60-minute EMA, second entry (double top/bottom). Risk 0.05% of account, fixed stop, 2R target at bar closes; spread, fees, stop slippage counted",
+   "entry": "Rule defined in knowledge-base/strategies/opening_ema60_double/README.md (not in this source)",
+   "stop": "fixed stop (level not given here)",
+   "exit": "2R target at bar closes, or setup no longer valid; control held to 15:55",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: the rule version did not pass every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version results",
+   "timeframe": "2016-2024",
+   "context": "Only 13 trades in 9 years; needs at least 300",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | -$169 | 13 | 23% | -$13 | 2/9 | 22% | 0.00 | 77% | ok | no |",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Close control version results",
+   "timeframe": "2016-2024",
+   "context": "Same entries held to 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "held to 15:55",
+   "avoid": "",
+   "quote": "| close | -$24 | 13 | 23% | -$2 | 2/9 | 50% | 0.00 | 77% | ok | control |",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting and trade-count checks",
+   "timeframe": "",
+   "context": "PBO 0.47 vs required under 0.2; deflated Sharpe trials 3495",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.47 (needs under 0.2).",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakdown by ETF and side (rule)",
+   "timeframe": "",
+   "context": "Shorts lost most; IWM worst. Avg win $91, avg loss -$44, cost 1% of risk; 10 of 13 exits were stop losses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $91 | -$44 | $1 | 1% | IWM -$126, QQQ $0, SPY -$43 | long $6, short -$175 | stop loss 10, setup no longer valid 3 |",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stops hit more on real data than random walk",
+   "timeframe": "",
+   "context": "Rule version stop-hit 77% real vs 50% on random walk; check failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | 2 | $43 | 64% | yes | 50% | 77% | no |",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pre-check: Q21 opening climax reversal at 5-min EMA negative",
+   "timeframe": "5-minute",
+   "context": "Opening climax reversal at 5-minute EMA and prior-day levels was negative but not significant",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Q21s_5 IWM -9.4 bps (t -1.56), QQQ -3.5 (t -0.63), SPY +0.9 (t 0.16); Q21f_5 IWM -0.3, QQQ -5.0 (t -1.87), SPY -2.8 (t -1.18)",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-07",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for history tests",
+   "timeframe": "",
+   "context": "Pass rules written before the run; 2025-2026 locked out-of-sample",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Needs at least 300 trades. Stop-hit share on real data must be lower than on the random walk.",
+   "id": "research-patterns-ema60-double-v1-2026-12-22-08",
+   "source": "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,739 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+ "hash": "48e804e1123dc178",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:32:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Every ruling is untested unless a result is cited. Many measurements (#6, #7, #8, #9, #10, #11, #12, #15, #16, #17, #27, #28) have not run. Emini-to-ETF conversions are the authors' own. Brooks's figures are often inconsistent and some are 'felt, not counted'; member backtest figures unverified. Exact definitions of R20, phases P1-P4, setup codes (B.., X.., F..) live in rules.md, not this source. 104 lower-priority lessons and Brooks's books not read.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "House rules override Brooks",
+   "timeframe": "intraday",
+   "context": "Any conflict between Brooks and house guardrails",
+   "entry": "",
+   "stop": "Hard stop on every trade; 1% daily loss stop; 10% drawdown halt",
+   "exit": "Flat by 15:55 ET",
+   "avoid": "Averaging down; scaling except pre-budgeted with one shared stop",
+   "quote": "House rules never get a *Follow Brooks* ruling: paper only; a hard stop on every trade; the 1% daily loss stop",
+   "id": "courses-brooks-trading-course-sources-reconciliation-01",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Emini-to-ETF clock mapping",
+   "timeframe": "5m",
+   "context": "78 five-minute ETF bars in ET vs Brooks's 81 Emini bars in PT",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "12:00 PT = 15:00 ET = bar 67; 12:30 PT = 15:30 ET = bar 73; bar 75 = 15:40 ET.",
+   "id": "courses-brooks-trading-course-sources-reconciliation-02",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late entry cutoffs",
+   "timeframe": "5m",
+   "context": "Research: no new signal bar after 15:00 ET; live: no new entries after 15:30 ET; both Nil's settings",
+   "entry": "No new entries after 15:30 ET live",
+   "stop": "",
+   "exit": "",
+   "avoid": "Final-hour Brooks runs only as history tests (incl. bar-75 variant); waits on Nil",
+   "quote": "the live signed setting in `config/params.json` v5 (no new entries after 15:30).",
+   "id": "courses-brooks-trading-course-sources-reconciliation-03",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Default initial stop: structural plus minimum-distance guard",
+   "timeframe": "5m",
+   "context": "Until measurement #27 (signal-bar vs structural stop) reports",
+   "entry": "",
+   "stop": "Beyond structure (leg start / major higher low or lower high) with minimum-distance guard; live min_stop_atr 0.5",
+   "exit": "",
+   "avoid": "Tight signal-bar stops (cost data punishes them)",
+   "quote": "Test head to head (#27). Until it reports, new candidates use the Dec 18 default (structural",
+   "id": "courses-brooks-trading-course-sources-reconciliation-04",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight-stop scalps lost after costs",
+   "timeframe": "5m",
+   "context": "Scalp history tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "every tight-stop scalp lost after costs; the best rule still lost $10-17 a day",
+   "id": "courses-brooks-trading-course-sources-reconciliation-05",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Widening or skunk stops",
+   "timeframe": "any",
+   "context": "Stop handling after entry",
+   "entry": "",
+   "stop": "Stop rests in the market; never widened or moved to an in-between level",
+   "exit": "",
+   "avoid": "Widening stop (turned normal loss into ~4x); skunk stops",
+   "quote": "widening a stop turned a normal loss into about four times that",
+   "id": "courses-brooks-trading-course-sources-reconciliation-06",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size from stop; skip if too small",
+   "timeframe": "any",
+   "context": "About $100 risk; size = floor(100 / initial risk)",
+   "entry": "Wider stop means fewer shares",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trade when size rounds too small; tightening stop to raise size",
+   "quote": "Size comes from the stop: a wider stop means fewer shares; if size is too small, skip the trade",
+   "id": "courses-brooks-trading-course-sources-reconciliation-07",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No breakeven moves in candidate tests",
+   "timeframe": "5m",
+   "context": "Candidate strategy history tests; live engine breakeven/trail tested only as separate run",
+   "entry": "",
+   "stop": "",
+   "exit": "Candidate's own exit, no breakeven move",
+   "avoid": "Changing live exit engine without Nil",
+   "quote": "Follow the Dec 18 ruling (no breakeven in candidate tests). Any change to the live exit engine",
+   "id": "courses-brooks-trading-course-sources-reconciliation-08",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakeven/trail gave back open profit live",
+   "timeframe": "5m",
+   "context": "Live paper trades Dec 15-16",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "all four Dec 16 winners gave back most of their open profit once breakeven and the",
+   "id": "courses-brooks-trading-course-sources-reconciliation-09",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "0.1% scalps lost on index ETFs",
+   "timeframe": "5m",
+   "context": "Scalp tests; best S6 on QQQ won 64% and still lost $13/day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "every 0.1% scalp on SPY, QQQ and IWM lost after costs; the best, S6 on QQQ with a 0.2% stop,",
+   "id": "courses-brooks-trading-course-sources-reconciliation-10",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend-day repeat rarely reached 0.1% target",
+   "timeframe": "5m",
+   "context": "Trend-day repeat test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "test only 15% of trades reached the 0.1% target",
+   "id": "courses-brooks-trading-course-sources-reconciliation-11",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "2R floor; 1R only if #7 passes",
+   "timeframe": "5m",
+   "context": "1R needs break-even win rate p* at most 70% per ETF and hour (#7); Brooks: scalps need 70-80% wins",
+   "entry": "",
+   "stop": "",
+   "exit": "2R target on initial risk minimum",
+   "avoid": "1R/scalp targets unless #7 passes for that ETF and hour",
+   "quote": "no 1R or scalp target goes forward unless #7 passes for that ETF and hour; 2R",
+   "id": "courses-brooks-trading-course-sources-reconciliation-12",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks staff SPY scalp size",
+   "timeframe": "intraday",
+   "context": "Emini scalp translation; PTS: never under 10 cents on ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "Scalp 10-30 cents",
+   "avoid": "",
+   "quote": "staff give SPY scalps as 10-30 cents",
+   "id": "courses-brooks-trading-course-sources-reconciliation-13",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Targets on initial risk",
+   "timeframe": "5m",
+   "context": "Actual-risk targets only as test variants (#8)",
+   "entry": "",
+   "stop": "",
+   "exit": "2R on initial risk",
+   "avoid": "Sizing/targeting on actual risk (known only in hindsight)",
+   "quote": "The default stays 2R on IR, because AR is only known in hindsight and cannot",
+   "id": "courses-brooks-trading-course-sources-reconciliation-14",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Band/VWAP trail near miss",
+   "timeframe": "5m",
+   "context": "noise_band_breakout; failed years up 6/9, deflated Sharpe 0.53, PBO 0.29",
+   "entry": "",
+   "stop": "",
+   "exit": "Band/VWAP trail; avg win $92 vs loss $39",
+   "avoid": "",
+   "quote": "+$11,886 on 1,597 trades, 35% wins, average",
+   "id": "courses-brooks-trading-course-sources-reconciliation-15",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reversals suit measured-move exits",
+   "timeframe": "5m",
+   "context": "After a reversal, ~20% become a new trend, most become ranges (Brooks)",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move (X60/X12) tested first for reversal entries",
+   "avoid": "",
+   "quote": "only about 20% become a new trend and most become ranges (bl-21C-049), so reversals suit measured-move",
+   "id": "courses-brooks-trading-course-sources-reconciliation-16",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early-exit classes",
+   "timeframe": "5m",
+   "context": "X65 pure bracket is the benchmark; X75 disappointment exit (market exit at bar 6) only for scalp-class",
+   "entry": "",
+   "stop": "",
+   "exit": "Swings held to bracket; early exits tested head to head",
+   "avoid": "X75 on swing trades",
+   "quote": "X75 counts as a scalp-class exit only",
+   "id": "courses-brooks-trading-course-sources-reconciliation-17",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No adds after loss or widened stops",
+   "timeframe": "any",
+   "context": "Pre-budgeted adds (one shared stop, total ≤$100) only as history variants after single-entry passes",
+   "entry": "Single entry per signal",
+   "stop": "",
+   "exit": "",
+   "avoid": "Averaging down; widening stops; live scale-ins without Nil",
+   "quote": "Adds after a loss and stops that widen are out.",
+   "id": "courses-brooks-trading-course-sources-reconciliation-18",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop entries by default",
+   "timeframe": "5m",
+   "context": "Close entries tested only inside P1/P2; limit entries variants only",
+   "entry": "Stop order after pattern and good signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit entries as default",
+   "quote": "For beginners, traders should only trade with stop orders.",
+   "id": "courses-brooks-trading-course-sources-reconciliation-19",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax-range fade loses with correct fills",
+   "timeframe": "5m",
+   "context": "Earlier wins were fill-model errors",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fills fixed it loses 1.5-5.8 bps a trade",
+   "id": "courses-brooks-trading-course-sources-reconciliation-20",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No limit entries late",
+   "timeframe": "5m",
+   "context": "Final hour; exception only on verified strong-trend days once a test exists",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit entries or limit adds after bar 66",
+   "quote": "no limit entries or limit adds after bar 66 in any research variant (O)",
+   "id": "courses-brooks-trading-course-sources-reconciliation-21",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late quiet-range breakout failed",
+   "timeframe": "5m",
+   "context": "Held to close; most trades flat at 15:55 with $18-22 wins/losses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the late quiet-range breakout held to the close FAILED: -$195 on 236 trades and -$587 on 653;",
+   "id": "courses-brooks-trading-course-sources-reconciliation-22",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Brooks late-day runs timing (untested)",
+   "timeframe": "5m",
+   "context": "Best start 12:00-12:35 PT (bars 67-74); runs ~11:00 PT usually fail in ~5 bars; strong trend days exception; history only, waits on Nil",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Range-day runs starting before 12:30 PT",
+   "quote": "on a range day a run starting before 12:30 PT reverses about 70% of the",
+   "id": "courses-brooks-trading-course-sources-reconciliation-23",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong open returns to open less than random",
+   "timeframe": "5m",
+   "context": "Strong first 30 minutes; fading back to open (O3f) lost everywhere",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading strong opens back to the open",
+   "quote": "a strong first 30 minutes later trades back to the open on 54% of ETF-days vs 66% on a random",
+   "id": "courses-brooks-trading-course-sources-reconciliation-24",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening base rates on ETFs",
+   "timeframe": "5m",
+   "context": "Day's extreme by bar 7 69%, bar 18 88%, bar 30 95%; beats random; trend-from-open 14% no better than random",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "on 17,994 ETF-days, trend from the open 14% (random walk 13%); day's extreme in by bar 1 35%",
+   "id": "courses-brooks-trading-course-sources-reconciliation-25",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening-range breakout: far end holds, target rarely hit",
+   "timeframe": "5m",
+   "context": "First 18 bars' range break; no range-height target; plain ORB tests stopped",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Range-height targets on opening breakouts",
+   "quote": "the other end holds 87% (random 63%), but the range-height target is reached on only 18% of",
+   "id": "courses-brooks-trading-course-sources-reconciliation-26",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Strong opens: no edge either way",
+   "timeframe": "5m",
+   "context": "F12/F21 only as rule-out filters",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading strong opens or assuming trend day",
+   "quote": "neither *fade strong opens* nor *strong open means a trend day* has an edge on",
+   "id": "courses-brooks-trading-course-sources-reconciliation-27",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range-edge fades no edge",
+   "timeframe": "5m",
+   "context": "Course strategies; breakout failure rate #10 not measured",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Plain range-edge fades in the course strategies showed no edge",
+   "id": "courses-brooks-trading-course-sources-reconciliation-28",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fade vs follow failed breakout (Brooks, untested)",
+   "timeframe": "5m",
+   "context": "Range breakouts",
+   "entry": "Fade if breakout still below bars to the left; follow if far beyond",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fade while the breakout is still below the bars to the left, follow when",
+   "id": "courses-brooks-trading-course-sources-reconciliation-29",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early-extreme reversal failed",
+   "timeframe": "5m",
+   "context": "Probe of established early extreme usually kept going",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "117-129 of 191 trades hit the stop, 28-37% wins",
+   "id": "courses-brooks-trading-course-sources-reconciliation-30",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend blocked in trends",
+   "timeframe": "5m",
+   "context": "Phases P1/P2 (trend) until #9 reports",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Counter-trend entries in P1/P2",
+   "quote": "counter-trend entries in P1/P2 stay blocked (F55; Dec 18).",
+   "id": "courses-brooks-trading-course-sources-reconciliation-31",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Second-entry tests lost",
+   "timeframe": "5m",
+   "context": "Q90; also H2 trend pullback failed (36% wins, PBO 0.48)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Q90 (second entry after a new 20-bar low or high) lost every year on XLE, XLF and XLK",
+   "id": "courses-brooks-trading-course-sources-reconciliation-32",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "XLE",
+    "XLF",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Climax fades lost",
+   "timeframe": "5m",
+   "context": "Late-climax and consecutive-climax fades; at-close B61 fade not re-run",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "late-climax and consecutive-climax fades (Q61, B52) lost on XLF, UNG, GLD and XLE",
+   "id": "courses-brooks-trading-course-sources-reconciliation-33",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "XLF",
+    "UNG",
+    "GLD",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Wait after climax (Brooks)",
+   "timeframe": "5m",
+   "context": "F40 currently blocks same-side entries 10 bars (12 after second climax); variants to test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-side entries right after a climax",
+   "quote": "bulls wait about 10 bars, often 10-20, sometimes only 5",
+   "id": "courses-brooks-trading-course-sources-reconciliation-34",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel break base rate (Brooks)",
+   "timeframe": "5m",
+   "context": "Measure first (#17); tight channels exception",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "75% of channels break against the trend or go sideways",
+   "id": "courses-brooks-trading-course-sources-reconciliation-35",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Course range fades failed",
+   "timeframe": "5m",
+   "context": "False-break fade, Bollinger third pierce; low prior for range tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the course range fades (false-break fade, Bollinger third pierce) showed no edge over 10+",
+   "id": "courses-brooks-trading-course-sources-reconciliation-36",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Block entries in tight trading ranges (F81)",
+   "timeframe": "5m",
+   "context": "TTR span ≤3.0 x R20; Brooks: scalpable only if ≥3x avg bar and 3x min scalp",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop and close entries in TTR (except B92)",
+   "quote": "a range is scalpable only when it is at least 3x the average bar and 3x the minimum scalp",
+   "id": "courses-brooks-trading-course-sources-reconciliation-37",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Choppy-day sit-out filter failed",
+   "timeframe": "daily",
+   "context": "Filter test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the choppy-day sit-out filter FAILED (PBO 0.88, beat random only 91%)",
+   "id": "courses-brooks-trading-course-sources-reconciliation-38",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ii/ioi/OO breakout (Brooks, untested)",
+   "timeframe": "5m",
+   "context": "Best ioi flags near EMA; first breakout fails ~50%",
+   "entry": "Stop 1 tick beyond last bar; last bar's body picks side",
+   "stop": "",
+   "exit": "2R vs X12 vs 10-20 bar trail to test",
+   "avoid": "Doji last bars; taking both sides",
+   "quote": "Entry is 1 tick beyond the last bar, not the mother bar",
+   "id": "courses-brooks-trading-course-sources-reconciliation-39",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend-repeat depends on day label",
+   "timeframe": "5m",
+   "context": "Day type only known at close; build bars 1-54 classifier first",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the trend-day repeat rule made $19,488 on 561 strong trend ETF-days and lost $21,181 on the",
+   "id": "courses-brooks-trading-course-sources-reconciliation-40",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late close buying",
+   "timeframe": "5m",
+   "context": "B85/B41 untested; gates to test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying bull closes at new highs after 20+ bars; buying late big breakouts",
+   "quote": "buying bull closes at new highs after 20+ bars is risky",
+   "id": "courses-brooks-trading-course-sources-reconciliation-41",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "5-minute chart only",
+   "timeframe": "5m",
+   "context": "Higher-TF filters only as counted variants; overnight holds out",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Porting daily/4H patterns; overnight holds",
+   "quote": "5-minute only; F1 and any higher-time-frame filter only as",
+   "id": "courses-brooks-trading-course-sources-reconciliation-42",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Higher-timeframe patterns failed",
+   "timeframe": "60m/15m",
+   "context": "Best scan numbers but failed deflated Sharpe and PBO",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60-minute QQQ/XLK confluence and double patterns and the 15-minute UNG triangle had the best",
+   "id": "courses-brooks-trading-course-sources-reconciliation-43",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "QQQ",
+    "XLK",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Re-entry is a new trade",
+   "timeframe": "5m",
+   "context": "History-only tests; live max 12 trades/day; Brooks skips third signal after two stop-outs",
+   "entry": "Re-entry after failed opposite breakout (test)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating re-entry as scale-in",
+   "quote": "Any re-entry is a new trade counted against the 1% daily stop",
+   "id": "courses-brooks-trading-course-sources-reconciliation-44",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Skip third signal after two stop-outs (Brooks)",
+   "timeframe": "5m",
+   "context": "Re-entry behavior",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Third signal after two stop-outs",
+   "quote": "skip the third signal after two stop-outs",
+   "id": "courses-brooks-trading-course-sources-reconciliation-45",
+   "source": "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

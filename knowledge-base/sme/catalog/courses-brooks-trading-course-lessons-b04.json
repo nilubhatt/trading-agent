@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+ "hash": "8f7d56daa7c2a6ee",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:25:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrase of a Brooks video; candidate rules and numeric thresholds marked O (EMA+0.5xR20, 70% closes, bar 66, 0.5xR20 steps) are the note-writer's, untested. No targets/stop for many setups; stairs scale-in has no stated stop. Odds are Brooks's statements (Emini), not tested on these ETFs. Late setups conflict with the 15:00 guardrail. No position sizing or test results.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Breakout phase ends at first pullback after a bull body",
+   "timeframe": "5-minute",
+   "context": "Bear trend start: one or more big bear trend bars (breakout).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The breakout phase ends at the first pullback (a bar with a high above the prior bar's high) once a bull body has printed; the channel is the lower highs and lower lows that follow.",
+   "id": "courses-brooks-trading-course-lessons-b04-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% of bear channels become trading ranges",
+   "timeframe": "5-minute",
+   "context": "Bear channel acts like a bull flag; most wedge bottoms are minor.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 75% of bear channels eventually break above the trend line, test the channel's start and turn into a trading range; most wedge bottoms along the way are minor",
+   "id": "courses-brooks-trading-course-lessons-b04-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Default bear-channel short",
+   "timeframe": "5-minute",
+   "context": "Bear channel, especially below the EMA, after a pullback.",
+   "entry": "Sell 1 tick below a bear bar closing near its low.",
+   "stop": "Above the signal bar or above the most recent major lower high (no preference given).",
+   "exit": "Hold or scalp (no target specified).",
+   "avoid": "",
+   "quote": "In a bear channel, especially below the EMA, wait for a pullback and sell 1 tick below a bear bar closing near its low; hold or scalp; stop above the signal bar or the most recent major lower high",
+   "id": "courses-brooks-trading-course-lessons-b04-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Only-sell signs",
+   "timeframe": "5-minute",
+   "context": "Bear channel with these signs: only sell, no longs.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying when these signs are present.",
+   "quote": "Most bars below the EMA, pullbacks not far above it and only 1-3 bars long, no consecutive big bull bars closing above the EMA, losing stop-entry buys, and pullbacks that stay below breakout points (gaps)",
+   "id": "courses-brooks-trading-course-lessons-b04-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Stairs limit-order bull scale-in (experienced only)",
+   "timeframe": "5-minute",
+   "context": "Stairs: pullbacks rise above breakout points.",
+   "entry": "Limit buy at and below prior lows, scale in lower ('a couple of points' lower).",
+   "stop": "No stop stated by source.",
+   "exit": "Exit at the first entry price.",
+   "avoid": "Beginners; tight/micro channels.",
+   "quote": "When pullbacks rise above the breakout points, limit-order bulls buy at and below prior lows, scale in lower and exit at their first entry. Only experienced traders should do it; beginners should only sell",
+   "id": "courses-brooks-trading-course-lessons-b04-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade breakout below bear channel (sell climax buy)",
+   "timeframe": "5-minute",
+   "context": "Breakout below a bear channel; big bear bar late in trend is usually exhaustion.",
+   "entry": "Buy above a bull bar after the sell climax.",
+   "stop": "",
+   "exit": "At least to the channel top; a couple of legs.",
+   "avoid": "When 1-3 big bear bars close on their lows below the channel.",
+   "quote": "A breakout below a bear channel reverses up 75% of the time, at least to the channel top; a big bear bar late in the trend is usually exhaustion; buy the sell climax above a bull bar for a couple of legs.",
+   "id": "courses-brooks-trading-course-lessons-b04-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Join strong breakout below bear channel",
+   "timeframe": "5-minute",
+   "context": "One to three big bear bars close on their lows below the channel (the 25% case).",
+   "entry": "Sell at once.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "But if one to three big bear bars close on their lows below the channel, sell at once: that is the 25%",
+   "id": "courses-brooks-trading-course-lessons-b04-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Micro and tight channel: only sell",
+   "timeframe": "5-minute",
+   "context": "Micro channel (no bar above prior high) or tight channel (1-3 bar pullbacks) = higher-timeframe breakout.",
+   "entry": "Sell below bear bars, at their close, above the prior bar's high, at the close of any bull bar, or at market.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying.",
+   "quote": "tight channel (Small Pullback Bear Trend, 1-3 bar pullbacks): also a higher-timeframe breakout, only sell; sell below bear bars, at their close, above the prior bar's high, at the close of any bull bar, or at the market",
+   "id": "courses-brooks-trading-course-lessons-b04-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Ordinary channel: sell rallies to EMA",
+   "timeframe": "5-minute",
+   "context": "Ordinary bear channel.",
+   "entry": "Sell rally to EMA via stop, bull-bar close, or limit at EMA.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bulls only scalp.",
+   "quote": "ordinary channel: sell rallies to the EMA (stop, bull-bar close or limit at the EMA); bulls only scalp",
+   "id": "courses-brooks-trading-course-lessons-b04-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Broad channel: trade as range",
+   "timeframe": "5-minute",
+   "context": "Broad bear channel = trading range tilted down.",
+   "entry": "Buy low, sell high, prefer second signals; lean short if mostly below EMA.",
+   "stop": "",
+   "exit": "Scalp.",
+   "avoid": "Selling low.",
+   "quote": "broad channel: a trading range tilted down; buy low, sell high, scalp, prefer second signals, lean short if mostly below the EMA",
+   "id": "courses-brooks-trading-course-lessons-b04-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bear/bull asymmetry in bear channels",
+   "timeframe": "5-minute",
+   "context": "Bear channel.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bears can swing or scalp and have more setups and larger average wins; bulls can only scalp",
+   "id": "courses-brooks-trading-course-lessons-b04-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-day short-covering rally",
+   "timeframe": "5-minute",
+   "context": "Late session; stop-entry bulls keep profiting buying new lows; several failed wedge bottoms.",
+   "entry": "Look for a final-hour bull swing.",
+   "stop": "",
+   "exit": "By the close.",
+   "avoid": "",
+   "quote": "When stop-entry bulls keep making money buying new lows, expect bears to take profits and a rally by the close; after several failed wedge bottoms, look for a final-hour bull swing",
+   "id": "courses-brooks-trading-course-lessons-b04-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Double top bear flag 40%",
+   "timeframe": "5-minute",
+   "context": "Double top bear flag in bear channel.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "40% neckline break and measured move after a double top bear flag",
+   "id": "courses-brooks-trading-course-lessons-b04-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B04.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

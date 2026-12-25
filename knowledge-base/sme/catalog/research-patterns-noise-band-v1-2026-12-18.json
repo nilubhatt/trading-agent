@@ -1,0 +1,129 @@
+{
+ "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+ "hash": "2a19ae7e22f08f8b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:36:53+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not describe the noise-band rule itself (band construction, entry trigger, stop placement, VWAP filter); these are in knowledge-base/strategies/noise_band_breakout/README.md. Exact pass thresholds other than PBO <0.2 are not stated, nor which specific checks each version failed beyond PBO.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Noise-band breakout test verdict: FAILED",
+   "timeframe": "intraday, design years 2016-2024",
+   "context": "Live engine settings v5, risk 0.05% of account ($50 on $100k), fresh $100k account each year, spread/fees/stop slippage counted; 2025-2026 locked",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-noise-band-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "PBO too high across versions",
+   "timeframe": "2016-2024",
+   "context": "PBO 0.29 vs required under 0.2; 3483 trials counted for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.29 (needs under 0.2). Trials counted for deflated Sharpe: 3483.",
+   "id": "research-patterns-noise-band-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "band_vwap version results",
+   "timeframe": "2016-2024",
+   "context": "Net $11,886, 1597 trades, 35% win, avg trade $7, 6/9 years up, top year 31%, beat random 100%, deflated Sharpe 0.53; avg win $92, avg loss -$39, cost $1 (1% of risk)",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop 808, flat by close 536, setup invalid 253",
+   "avoid": "Did not pass",
+   "quote": "| band_vwap | $11,886 | 1597 | 35% | $7 | 6/9 | 31% | 100% | 0.53 | ok | no |",
+   "id": "research-patterns-noise-band-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "band version results",
+   "timeframe": "2016-2024",
+   "context": "Net $10,945, 1594 trades, 35% win, avg $7, 6/9 years up, top year 30%, deflated Sharpe 0.42; avg win $91, avg loss -$40",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop 817, flat by close 581, setup invalid 196",
+   "avoid": "Did not pass",
+   "quote": "| band | $10,945 | 1594 | 35% | $7 | 6/9 | 30% | 100% | 0.42 | ok | no |",
+   "id": "research-patterns-noise-band-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit concentrated in QQQ, SPY near flat",
+   "timeframe": "2016-2024",
+   "context": "band_vwap: QQQ $11,460 vs SPY $426; band: QQQ $10,505 vs SPY $440",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "QQQ $11,460, SPY $426",
+   "id": "research-patterns-noise-band-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Losing years",
+   "timeframe": "2016-2024",
+   "context": "Both versions lost in 2016, 2019, 2024; best years 2018 and 2021 (~$3.2-3.6k)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2024 | -$136 | -$216 |",
+   "id": "research-patterns-noise-band-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate passed",
+   "timeframe": "2016-2024",
+   "context": "On random-walk data band_vwap lost $1,897 over 1296 trades (beat random 28%); band lost $1,296 over 1256 (39%); gate OK",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| band_vwap | 1296 | -$1,897 | 28% | yes |",
+   "id": "research-patterns-noise-band-v1-2026-12-18-07",
+   "source": "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  }
+ ]
+}

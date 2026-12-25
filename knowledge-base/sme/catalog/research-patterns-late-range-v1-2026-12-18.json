@@ -1,0 +1,129 @@
+{
+ "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+ "hash": "1068c3fc0a9811c3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:36:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Exact entry trigger for 'confirm' vs 'direct' versions, stop placement and settings v5 are defined elsewhere (README) and not in this source. Random-walk gate numbers (confirm 156 trades -$455, direct 380 trades -$774) are listed without explanation of method. 2025-2026 holdout not read.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Late-day 13:00-14:30 range breakout failed history test",
+   "timeframe": "intraday, 13:00-15:55",
+   "context": "Design years 2016-2024; risk 0.05% of account ($50), fixed stop, held to 15:55, costs and stop slippage counted",
+   "entry": "Breakout of the 13:00-14:30 range (confirm and direct versions; exact trigger defined in README, not in this source)",
+   "stop": "Fixed stop (level not given)",
+   "exit": "Flat at 15:55 or stop",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-late-range-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting stats for late-range breakout",
+   "timeframe": "intraday",
+   "context": "2 versions tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.62 (needs under 0.2). Trials counted for deflated Sharpe: 3485.",
+   "id": "research-patterns-late-range-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Confirm version results",
+   "timeframe": "intraday",
+   "context": "2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "221 flat-by-close exits, 15 stop losses",
+   "avoid": "",
+   "quote": "| confirm | -$195 | 236 | 47% | -$1 | 3/9 | 35% | 0.00 | ok | no |",
+   "id": "research-patterns-late-range-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Direct version results",
+   "timeframe": "intraday",
+   "context": "2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "583 flat-by-close exits, 70 stop losses",
+   "avoid": "",
+   "quote": "| direct | -$587 | 653 | 49% | -$1 | 2/9 | 39% | 0.00 | ok | no |",
+   "id": "research-patterns-late-range-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Net by ETF and win/loss sizes",
+   "timeframe": "intraday",
+   "context": "Confirm: avg win $18, avg loss -$17, QQQ +$24, SPY -$219; cost/risk 1%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| confirm | $18 | -$17 | $0 | 1% | QQQ $24, SPY -$219 | flat by the close 221, stop loss 15 |",
+   "id": "research-patterns-late-range-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Direct version by ETF",
+   "timeframe": "intraday",
+   "context": "Direct: avg win $21, avg loss -$22, both ETFs negative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| direct | $21 | -$22 | $0 | 1% | QQQ -$214, SPY -$373 | flat by the close 583, stop loss 70 |",
+   "id": "research-patterns-late-range-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best year 2022 for both versions",
+   "timeframe": "intraday",
+   "context": "Only 2022 strongly positive for both; regime-dependent",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2022 | $187 | $550 |",
+   "id": "research-patterns-late-range-v1-2026-12-18-07",
+   "source": "knowledge-base/research/patterns/late-range-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  }
+ ]
+}

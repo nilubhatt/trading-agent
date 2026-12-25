@@ -1,0 +1,98 @@
+{
+ "source": "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md",
+ "hash": "f9d712826996f1ae",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:37:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no entry/stop/trigger definitions for the setup (what a 'late sell-vacuum' or 'range day' is); those are in the README not provided. Sample is only 4 trades, so results are statistically meaningless beyond failing min_trades. 2025-2026 data locked and not tested. Random-walk gate numbers (3 trades) not explained.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Open bounce late (late sell-vacuum test of the open on range days): history test FAILED",
+   "timeframe": "intraday, design years 2016-2024",
+   "context": "Live engine settings v5, risk 0.05% ($50 on $100k), fixed stop, 2R target at bar closes, costs and stop slippage counted",
+   "entry": "Not described in this source (rule in strategies/open_bounce_late/README.md)",
+   "stop": "fixed stop (details not given)",
+   "exit": "2R target at bar closes or flat by the close",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: the rule version did not pass every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-open-bounce-late-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Open bounce late results: only 4 trades in 9 years",
+   "timeframe": "2016-2024",
+   "context": "Rule version: net -$65, 4 trades, 25% win rate, avg trade -$16, 0/9 years up, beat random 22%, deflated Sharpe 0.00; needs at least 300 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | -$65 | 4 | 25% | -$16 | 0/9 | 22% | 0.00 | 50% / 33% | ok | no |",
+   "id": "research-patterns-open-bounce-late-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Open bounce late: breakdown by ETF, side and exit",
+   "timeframe": "2016-2024",
+   "context": "Avg win $27, avg loss -$31, avg cost $1 (2% of risk); IWM -$3, QQQ $27, SPY -$90; long -$49, short -$16; exits: 2 stop loss, 2 flat by close; losses only in 2022 (-$46) and 2023 (-$19)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $27 | -$31 | $1 | 2% | IWM -$3, QQQ $27, SPY -$90 | long -$49, short -$16 | stop loss 2, flat by the close 2 |",
+   "id": "research-patterns-open-bounce-late-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Open bounce late: stop share above random walk; PBO 1.00",
+   "timeframe": "2016-2024",
+   "context": "Stop share 50% real vs 33% random walk (FAIL); PBO 1.00 across 2 versions (needs under 0.2); 3519 trials counted for deflated Sharpe; random-walk gate ok",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 1.00 (needs under 0.2). Only the rule version can pass; close is the control. Needs at least 300 trades. Trials counted for deflated Sharpe: 3519.",
+   "id": "research-patterns-open-bounce-late-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Desk joining bar",
+   "timeframe": "",
+   "context": "Combined desk joining test: rule version net > 0 AND beat random >= 95%; this strategy: no",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "desk_bar (rule version net > 0 AND beat random >= 95%; the combined desk's joining test, not a pass rule): no.",
+   "id": "research-patterns-open-bounce-late-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

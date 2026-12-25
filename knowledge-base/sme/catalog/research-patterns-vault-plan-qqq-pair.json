@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+ "hash": "8599558be97ae5a0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:42:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "This is a pre-registration plan; it reports no vault results. The noise_band_breakout and Brooks B9a signal definitions are not given here (they are referenced in qqq_pair/README.md). The quiet-market rule, release blackout and cost check are named but not specified, and the size of the live Brooks stop is not given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair design-year luck checks",
+   "timeframe": "5-minute / hourly",
+   "context": "Design-year test of the QQQ pair (noise-band breakout + Brooks B9a hourly)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The pair failed the design-year luck checks (deflated Sharpe 0.57, PBO 0.93) but beat random\nentries in 200 of 200 draws; it has traded on paper since Dec 22 2026.",
+   "id": "research-patterns-vault-plan-qqq-pair-01",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "QQQ pair (judged rule as first tested)",
+   "timeframe": "5-minute (NB) and hourly (BH)",
+   "context": "Two parts on QQQ, one QQQ position at a time; each backtest year starts fresh",
+   "entry": "NB: noise_band_breakout signal on QQQ; BH: first Brooks B9a hourly signal of the day. Same bar same way = one trade; opposite ways = no trade",
+   "stop": "NB: 1R stop; BH: no stop (live v7 adds a real stop on the Brooks part)",
+   "exit": "Both held to 15:55",
+   "avoid": "Opposite-direction signals on the same bar (take none)",
+   "quote": "NB = noise_band_breakout on QQQ through the engine, held to 15:55 with a 1R stop; BH = the first Brooks B9a hourly\nsignal of the day, no stop, held to 15:55; one QQQ position at a time; same bar same way = one trade, opposite ways =\nnone",
+   "id": "research-patterns-vault-plan-qqq-pair-02",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "QQQ pair sizing and costs",
+   "timeframe": "intraday",
+   "context": "Test assumptions",
+   "entry": "$50 risk per trade (0.05% of $100,000), $50,000 notional cap",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$50 risk (0.05% of $100,000), $50,000 notional cap, spread, fees, stop slippage.",
+   "id": "research-patterns-vault-plan-qqq-pair-03",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Live v7 version settings",
+   "timeframe": "intraday",
+   "context": "Live paper version: quiet-market rule on, real stop on Brooks part, release blackout, cost check",
+   "entry": "",
+   "stop": "Real stop on the Brooks part",
+   "exit": "",
+   "avoid": "Quiet markets (Nil's quiet-market rule), news release blackout, trades failing the cost check",
+   "quote": "Nil's quiet-market rule on, the real stop\non the Brooks part, the release blackout and the cost check.",
+   "id": "research-patterns-vault-plan-qqq-pair-04",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Vault verdict criteria",
+   "timeframe": "2025-01-02 to 2026-12-21",
+   "context": "Held up / failed / unclear definitions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Held up:** net profit after costs above 0 AND beat random entries in at least 95% of 200 draws",
+   "id": "research-patterns-vault-plan-qqq-pair-05",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Random-entry benchmark definition",
+   "timeframe": "5-minute",
+   "context": "Comparison for the luck check",
+   "entry": "Random QQQ day in year, random entry 10:00-15:30, random direction, same trades per year",
+   "stop": "Same R",
+   "exit": "Same exit kind",
+   "avoid": "",
+   "quote": "same trades per\n  year, random QQQ day in that year, random entry 10:00-15:30, random way, same exit kind and R",
+   "id": "research-patterns-vault-plan-qqq-pair-06",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Design-period stats 2016-2024",
+   "timeframe": "2016-2024",
+   "context": "Reference figures for the pair",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "worst drop (design: -$2,237 over 2016-2024), yearly Sharpe (design: 1.27)",
+   "id": "research-patterns-vault-plan-qqq-pair-07",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Statistical power of ~430 trades",
+   "timeframe": "two years",
+   "context": "Interpreting the vault result",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the design Sharpe of 1.27 were real, two years would show a profit about\n96% of the time; if there were no edge, about half the time. So a loss is strong evidence against the pair",
+   "id": "research-patterns-vault-plan-qqq-pair-08",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No live change from the vault result",
+   "timeframe": "",
+   "context": "Post-result actions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Whatever the result, nothing live changes and nothing is deployed. Failed: switching off the paper trading is\nNil's call. Held up or unclear: the paper trading goes on toward 50 trades",
+   "id": "research-patterns-vault-plan-qqq-pair-09",
+   "source": "knowledge-base/research/patterns/vault-plan-qqq-pair.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

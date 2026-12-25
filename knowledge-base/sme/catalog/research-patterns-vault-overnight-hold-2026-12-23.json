@@ -1,0 +1,171 @@
+{
+ "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+ "hash": "76e74edbec873670",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:41:46+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry time, definition of 'bad night', the 'half the fall back' rule details and stop level, and what 'the pair' strategy is are not specified here (referenced to vault-plan-overnight-hold.md). Overnight holding conflicts with the flat-by-close constraint; the note says nothing live changes. No per-trade percentage sizing given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Overnight hold MAIN (sell at the open) held up on locked years",
+   "timeframe": "overnight (buy near close, sell at next open)",
+   "context": "Locked out-of-sample sessions 2025-01-02 to 2026-12-21 (494), $5,000 per fund in SPY, QQQ, IWM, spread and fees included; plan fixed before the run",
+   "entry": "Own the market overnight (exact entry time not given in this note; see vault-plan-overnight-hold.md)",
+   "stop": "",
+   "exit": "Sell at the open",
+   "avoid": "",
+   "quote": "MAIN sell at the open (judged) | $2,680 | $1,340 | -$719 | 1.32 | 0 | never | $3,986 | -$1,096 | 0 |",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Design-years comparison for MAIN",
+   "timeframe": "overnight",
+   "context": "Design years Sharpe 1.35 vs locked-years 1.32; worst drop -$1,424 design vs -$719 locked",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years for comparison: Sharpe 1.35, worst drop -$1,424.",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overnight hold failed random-entry check on 2016-2024",
+   "timeframe": "overnight",
+   "context": "Strategy is essentially owning the market overnight; it did not beat random entry in 2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "This is owning the market overnight (it failed the random-entry check on 2016-2024). Nothing live changes.",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Variant: hold to 15:55 after a bad night",
+   "timeframe": "overnight + intraday",
+   "context": "Locked years 2025-2026",
+   "entry": "Overnight hold",
+   "stop": "",
+   "exit": "Sell at open normally; after a bad night hold to 15:55 ('bad night' not defined here)",
+   "avoid": "",
+   "quote": "Hold to 15:55 after a bad night | $2,888 | $1,444 | -$651 | 1.45 | 0 | never | $4,194 | -$1,028 | 0 |",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Variant: wait for half the fall back, with a stop",
+   "timeframe": "overnight + intraday",
+   "context": "Locked years 2025-2026; best Sharpe of versions tested",
+   "entry": "Overnight hold",
+   "stop": "A stop is used (level not given)",
+   "exit": "After a down night, wait for half the overnight fall to be recovered",
+   "avoid": "",
+   "quote": "Wait for half the fall back, with a stop | $3,010 | $1,505 | -$629 | 1.53 | 0 | never | $4,316 | -$1,006 | 0 |",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Variant: never sell at the open (out at 15:55) is weakest",
+   "timeframe": "overnight + next day",
+   "context": "Locked years 2025-2026",
+   "entry": "Overnight hold",
+   "stop": "",
+   "exit": "15:55 next day",
+   "avoid": "Lower Sharpe 0.55 and larger worst nights (e.g., 2026-06-05 -$478)",
+   "quote": "Never sell at the open (out at 15:55) | $1,702 | $851 | -$934 | 0.55 | 0 | never | $3,008 | -$1,365 | 0 |",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ pair alone and SPY buy-and-hold benchmark",
+   "timeframe": "intraday / daily",
+   "context": "Same 494 days; buy-and-hold uses $100,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "QQQ pair alone (live version): $1,306, worst drop -$957.\nSPY bought and held with $100,000, same days: $26,566, worst drop -$19,454.",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Yearly results: 2026 much weaker than 2025",
+   "timeframe": "overnight",
+   "context": "MAIN $2,077 in 2025 vs $603 in 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2026 | $603 | $626 | $762 | $309 | $9,524 |",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Worst single nights for MAIN",
+   "timeframe": "overnight",
+   "context": "Worst night about -$305 on $15k total; no night over 1% loss, 10% stop never hit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MAIN sell at the open (judged): 2025-01-27 -$305, 2026-06-23 -$278, 2025-02-03 -$265, 2026-01-20 -$252, 2026-03-03 -$212",
+   "id": "research-patterns-vault-overnight-hold-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

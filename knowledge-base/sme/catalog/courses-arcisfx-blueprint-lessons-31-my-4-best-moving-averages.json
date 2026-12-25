@@ -1,0 +1,138 @@
+{
+ "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+ "hash": "75137c879c9fb3a4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:01:46+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Notes from on-screen frames only; speech not captured. No exit/target rules, no specific candle trigger definition, no definition of 'strong' vs 'normal' trend or 'tangled' MAs, no test results. Examples are daily/weekly S&P 500 swing charts; the intraday 5-min/60-min version is the note-taker's adaptation, untested. Swing content flagged for Nil.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "The four moving averages used",
+   "timeframe": "daily/weekly (source charts)",
+   "context": "All simple MAs: 20 (green), 50 (red), 100 (black), 200 (blue)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**20 SMA (green), 50 SMA (red), 100 SMA (black), 200 SMA (blue).** All simple moving averages.",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-01",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trend direction from MA order",
+   "timeframe": "any",
+   "context": "Bull trend when price and MAs are stacked 20 > 50 > 100 > 200",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trend direction = price and MA order (20 > 50 > 100 > 200 is a bull trend).",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-02",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MA pullback entry (20 in strong trend, 50 in normal trend)",
+   "timeframe": "daily/weekly in source",
+   "context": "Trending market; MAs act as dynamic support/resistance",
+   "entry": "First pullback to the 20 SMA (strong trend) or 50 SMA (normal trend), confirmed by a candle trigger (trigger not specified)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the first pullback to the 20 in a strong trend, or to the 50 in a normal one, is the entry area, confirmed by a candle trigger.",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-03",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Longer MA = more important level",
+   "timeframe": "any",
+   "context": "Order of importance among 20/50/100/200",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The longer the MA, the more important the level (\"order of importance\").",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-04",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Intraday codable MA pullback with higher-timeframe filter",
+   "timeframe": "5-min trading TF, 60-min higher TF",
+   "context": "Long only when 60-min 20 SMA > 50 SMA and price > 50 SMA; mirror for shorts",
+   "entry": "Pullback to 20 or 50 SMA with a bar close back above it",
+   "stop": "Below the MA / swing low",
+   "exit": "Not specified",
+   "avoid": "Shorts only when mirrored conditions hold",
+   "quote": "Long only when the higher-timeframe 20 > 50 and price > 50; buy the pullback to the 20 or 50 with a close back above it; stop below the MA/swing low. Mirror for shorts.",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-05",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "MA stack as regime filter",
+   "timeframe": "intraday",
+   "context": "Stacked MAs = trend day, trend strategies on; tangled MAs = range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trend strategies when MAs are tangled (mean-reversion only or sit out)",
+   "quote": "stacked MAs = trend day (trend strategies on); tangled MAs = range (mean-reversion only, or sit out).",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-06",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "S&P 500 2023 autumn pullback example",
+   "timeframe": "daily",
+   "context": "Falling channel from July high; price broke 20/50, held near 200 SMA and channel bottom, rebounded above 20/50 toward 100",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "price fell through the 20 and 50, found support near the 200 SMA and the bottom of the channel, then rebounded hard back above the 20/50 toward the 100.",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-07",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Weekly uptrend behaviour around MAs",
+   "timeframe": "weekly",
+   "context": "Strong trend rides above 20; deeper pullbacks bought at 50; 100 is long-term floor",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a strong trend price rides above the 20; pullbacks are bought at the 20 or, when deeper, at the 50",
+   "id": "courses-arcisfx-blueprint-lessons-31-my-4-best-moving-averages-08",
+   "source": "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

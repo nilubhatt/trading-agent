@@ -1,0 +1,220 @@
+{
+ "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+ "hash": "3750827bd7377ac1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:39:34+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not define the 'hold' strategy (which funds, entry/exit times) or the 'QQQ pair' strategy (what it pairs with, entry/stop/exit rules). Stop-set codes T/X/L2/L3/N are only implied by the summary table; 'Inside', 'Halt cost' and '1987 night' columns are not explained. Overnight holds conflict with the flat-by-close rule but the source only reports results. Long-history counts are given as raw JSON without interpretation; in_uptrend_before definition not given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Test design and caveat",
+   "timeframe": "2016-2024 backtest",
+   "context": "$100,000 account; sizes chosen on the same years tested, so results are flattering; no live changes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years 2016-2024, $100,000 account, sized on the same years (so it flatters). Nothing live changes.",
+   "id": "research-patterns-sizes-stops-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Multiple-testing count",
+   "timeframe": "",
+   "context": "Fresh count of tests after this run is 35; old count on record is 3567",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fresh count after this run: 35 (old count on record: 3567).",
+   "id": "research-patterns-sizes-stops-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best set under today's stops: overnight hold $9,700/fund + QQQ pair $200 risk",
+   "timeframe": "overnight hold + intraday pair",
+   "context": "1% daily stop (overnight counts) and 10% total stop; same best set for the 2%/15% stop set",
+   "entry": "Not specified in source",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| today: 1% day (night counts), 10% total | hold $9,700 a fund + pair $200 risk | $696 | -$4,555 | -$959 | 9/9 | 52% | 0 |",
+   "id": "research-patterns-sizes-stops-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best set with 3% day / 20% total stops",
+   "timeframe": "overnight hold + intraday pair",
+   "context": "Looser stops allow hold $15,000/fund + pair $400 risk: $1,297/month, worst drop -$9,940, worst night -$1,482, 8/9 years up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 3% day, 20% total | hold $15,000 a fund + pair $400 risk | $1,297 | -$9,940 | -$1,482 | 8/9 | 52% | 0 |",
+   "id": "research-patterns-sizes-stops-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold benchmark",
+   "timeframe": "2016-2024",
+   "context": "$2,198/month but worst drop -$64,505 on $100,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY bought and held with $100,000: $2,198 a month, worst drop -$64,505.",
+   "id": "research-patterns-sizes-stops-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Pair at $400 risk hits total stop under today's stops",
+   "timeframe": "intraday",
+   "context": "Under today's (T) stops pair $400 risk: -$25/month, 0/9 years up, total stop hit 2017-02-01, halt cost $108,112; with looser L2/L3 it made $976/month",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pair risk $400 with 1%/10% stops",
+   "quote": "| pair $400 risk | T | -$25 | -$10,993 | $0 | -$1,127 | 0/9 | 4 | 2017-02-01 | $108,112 | $-0 | no |",
+   "id": "research-patterns-sizes-stops-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Large overnight hold trips daily stops",
+   "timeframe": "overnight",
+   "context": "Hold $33,333/fund under today's stops hit the day stop 15 times; worst night -$3,294; 1987-style night estimated -$20,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| hold $33,333 a fund | T | $694 | -$8,855 | -$3,294 | -$3,294 | 8/9 | 15 | no | $0 | -$20,000 | no |",
+   "id": "research-patterns-sizes-stops-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair alone at $100 risk",
+   "timeframe": "intraday",
+   "context": "$244/month, worst drop -$3,641, worst day -$356, 7/9 years up, no overnight exposure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| pair $100 risk | T | $244 | -$3,641 | $0 | -$356 | 7/9 | 0 | no | $0 | $-0 | yes |",
+   "id": "research-patterns-sizes-stops-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Cost stress: +1 bp a side",
+   "timeframe": "",
+   "context": "With 1 bp extra per side, best set falls from $696 to $425/month with worst drop -$8,024; all pair $400 sets turn negative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| hold $9,700 a fund + pair $200 risk | $425 | -$8,024 |",
+   "id": "research-patterns-sizes-stops-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Pair notional size per trade",
+   "timeframe": "intraday",
+   "context": "$200 risk: median notional $54,606, largest $164,195, 13% of trades above $100,000; $400 risk: 55% above $100,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| $200 | $54,606 | $164,195 | 13.0% | 0.0% |",
+   "id": "research-patterns-sizes-stops-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Holiday holds lose on average",
+   "timeframe": "overnight/weekend/holiday",
+   "context": "$5,000/fund holds 2016-2024: single nights avg $3 (total $9,645), weekends avg $3 (worst -$257), holidays avg -$2, total -$377 over 166 holds",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holiday holds were net negative in test",
+   "quote": "| holiday | 166 | -$2 | -$208 | -$377 |",
+   "id": "research-patterns-sizes-stops-2026-12-23-11",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scaling check at full $100k",
+   "timeframe": "",
+   "context": "Scaled result $726.66/month with drop -$9,625.71 vs tested $33k/fund $713.7 and -$9,513.7",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"per_month_100k\": 726.66,",
+   "id": "research-patterns-sizes-stops-2026-12-23-12",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Long-history overnight crash frequency",
+   "timeframe": "overnight, daily",
+   "context": "SPY 1993-2024: 20 overnight falls >=3%, 7 >=5%, 1 >=10% (2020-03-16 -10.45%). QQQ 1999-2024: 37 >=3%, 10 >=5%. IWM 2000-2024: 32 >=3%, 7 >=5%. Most big falls were not preceded by an uptrend. S&P500 1950-2024: 129 one-day falls >=3%, worst 1987-10-19 -20.47%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"from\": \"1993-01-29\",",
+   "id": "research-patterns-sizes-stops-2026-12-23-13",
+   "source": "knowledge-base/research/patterns/sizes-stops-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "source": "knowledge-base/strategies/tr_open_edge/README.md",
+ "hash": "c88d37679a98909b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:48:42+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "10:00-release clause (start at bar 8) not applied: release days untagged; CPI, jobs and megacap report days not filtered. B13 has no index-ETF result. Live engine has no resting stop/limit orders, so entries/targets were converted to close-confirmation + next-open market orders. Test failed on sample size (17 trades), so edge itself remains unmeasured.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "TR-open edge reversal to opening-range middle (long; short mirror)",
+   "timeframe": "5-minute regular-hours bars; signals bars 7-24 (10:00-11:30), time exit bar 36 (12:30)",
+   "context": "TR-open test at close of bar 6: >=4 of bars 1-6 body <50% of range; >=3 of bars 2-6 overlap prior bar >=50% of smaller range; bar 6 closes in middle 50% of bars 1-6 range; at most one good trend bar (body>=60%, range>=R20). R20 = mean range of last 20 bars, carried across days. OR_t height >= 2 x R20.",
+   "entry": "Bull signal bar (close>open, close in top half, range<=R20) with low in bottom 25% of OR_t and high NOT in top third; next bar closes above signal high -> market at following open. Max 2 trades/ETF/day, one open at a time.",
+   "stop": "1 cent below OR low at entry (today's low through trigger bar), fixed. Skip if risk >1.5 x R20 or stop not below trigger close.",
+   "exit": "Target OR midpoint at entry: a bar closes 1 cent through it -> out at next open; skip if target <1R away. Otherwise exit at close of bar 36 (12:30).",
+   "avoid": "Trend/breakout opens; TR state ends once a bar from bar 7 closes >=0.5 x R20 beyond OR_t. Skip FOMC days, opens 1.5%+ from prior close, days after outsized day (prior range >2.5 x 20 days before).",
+   "quote": "Signal bar t in 7-24: OR_t height >= 2 x R20; a bull bar (close > open, close in the top half of its\n  range, range <= R20) with its low inside the bottom 25% of OR_t and its high NOT in the top third of OR_t.",
+   "id": "strategies-tr-open-edge-readme-01",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "TR-open edge test result: FAILED",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Run Dec 22 2026 with live engine costs, risk 0.05% of account",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "Only 17 trades in nine years (needs 300): rule -$629 (12% wins, 0/9 years up, beat random 0%, target never reached), control -$586.",
+   "id": "strategies-tr-open-edge-readme-02",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Quiet TR opens with wide opening range are rare",
+   "timeframe": "5-minute, first 30 minutes",
+   "context": "Combination of TR-open filter and OR >= 2 x R20",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Quiet trading-range opens with an opening range of 2 x R20 or more almost never happen.",
+   "id": "strategies-tr-open-edge-readme-03",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "18-bar range edges hold; measured-move targets rarely reached",
+   "timeframe": "5-minute",
+   "context": "After an 18-bar range breaks",
+   "entry": "",
+   "stop": "",
+   "exit": "Far (measured-move) targets reached only 18% vs 40% random walk",
+   "avoid": "",
+   "quote": "after an 18-bar range breaks, the other end holds 87% of the time versus 63% on a random walk, while the measured-move target is reached only 18% versus 40%.",
+   "id": "strategies-tr-open-edge-readme-04",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Brooks TR-open trading: fade edges toward middle, scalp targets",
+   "timeframe": "5-minute, bars 1-10",
+   "context": "Bars 1-10 look like a range",
+   "entry": "Stop entries off small or good bars near the bottom (mirror at top)",
+   "stop": "",
+   "exit": "Scalp-size targets",
+   "avoid": "Never stop buys in the top third",
+   "quote": "when bars 1-10 look like a range the right trades are reversals near the edges toward the middle, with stop entries off small or good bars near the bottom (mirror at the top), never stop buys in the top third, and scalp-size targets.",
+   "id": "strategies-tr-open-edge-readme-05",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier related fades failed",
+   "timeframe": "5-minute/15-minute",
+   "context": "Prior tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Early-extreme reversal after 11:00; false_break_fade at OR/prior-day levels; B11 breakout-mode open; O1/O3/O4 open rules",
+   "quote": "the early-extreme reversal after 11:00 (fade the day's extreme, target the day's midpoint) failed because probes of the extreme kept going; the course false_break_fade at opening-range and prior-day levels had no edge",
+   "id": "strategies-tr-open-edge-readme-06",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registered pass criteria",
+   "timeframe": "2016-2024 design years",
+   "context": "Strategy testing protocol",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's signature. A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-tr-open-edge-readme-07",
+   "source": "knowledge-base/strategies/tr_open_edge/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

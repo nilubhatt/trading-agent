@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+ "hash": "eabc8d54ae4239ff",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:38:52+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no entry, stop or exit rules for NB or BH; these are in knowledge-base/strategies/qqq_pair/README.md (not provided). No time-of-day, regime or news context stated. Checks list says pair beats each alone, but PBO 0.93 indicates overfitting; no explanation given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair (noise-band breakout + Brooks hourly) test verdict: FAILED",
+   "timeframe": "5-minute bars, judged 2019-2024",
+   "context": "Combined strategy of NB (noise-band breakout) and BH (Brooks hourly pattern) on QQQ; risk 0.05% of account ($50), $50k notional cap, spread/fees/stop slippage included",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not promoted: failed deflated Sharpe and PBO checks",
+   "quote": "FAILED: deflated_sharpe, pbo.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Deflated Sharpe and PBO results",
+   "timeframe": "5-minute",
+   "context": "Deflated Sharpe 0.57 vs required 0.95 with 3540 trials counted; PBO 0.93 across pair / NB alone / BH alone",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Deflated Sharpe 0.57 (needs 0.95, 3540 trials counted). PBO across pair / NB alone / BH alone: 0.93.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair passed desk bar and beat random",
+   "timeframe": "5-minute",
+   "context": "Net > 0 and beat random 95%: yes; beat 100% of 200 random-entry draws (random median -$1,770)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beat random entries: 100% of 200 draws (random median -$1,770).",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair 2019-2024 performance",
+   "timeframe": "5-minute",
+   "context": "Pair: $1,972/yr, net $11,832, 212.7 trades/yr, 5/6 years up, 49% green days, 44% win rate, worst drop -$2,323; only 2019 negative (-$155)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Pair | $1,972 | $11,832 | 212.7 | 5/6 | 49% | 44% | -$2,323 |",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "NB alone 2019-2024 performance",
+   "timeframe": "5-minute",
+   "context": "NB alone: $1,668/yr, net $10,011, 152 trades/yr, 5/6 years up, 43% green days, 38% win rate, worst drop -$1,134; 2019 -$668",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| NB alone (QQQ) | $1,668 | $10,011 | 152.0 | 5/6 | 43% | 38% | -$1,134 |",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "BH alone 2019-2024 performance",
+   "timeframe": "5-minute",
+   "context": "BH alone: $1,064/yr, net $6,381, 127.8 trades/yr, 6/6 years up, 54% green days, 54% win rate, worst drop -$1,336; 2023 only $151",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| BH alone | $1,064 | $6,381 | 127.8 | 6/6 | 54% | 54% | -$1,336 |",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pre-judging years 2016-2018",
+   "timeframe": "5-minute",
+   "context": "Pair $3,393, 3/3 years up, 568 trades (not judged)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "2016-2018 (not judged): pair $3,393, 3/3 years up, 568 trades.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-07",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overlap handling between NB and BH",
+   "timeframe": "5-minute",
+   "context": "2016-2024: NB 1269 entries, BH 1127; 508 days with both; skipped while QQQ position open: NB 279, BH 168; same bar same direction counted as one trade (105); opposite directions = no trade (0 cases)",
+   "entry": "One QQQ position at a time; signals while a position is open are skipped",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same bar, same way (one trade): 105; same bar, opposite ways (no trade): 0.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-08",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate passed",
+   "timeframe": "5-minute",
+   "context": "819 trades, net $3,027, beat random 80%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "819 trades, net $3,027, beat random 80%: ok.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-09",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "In-sample exits; pass would only mean worth forward proof",
+   "timeframe": "",
+   "context": "Design years already examined for both parts and exits derived from them",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat results as proven edge",
+   "quote": "These years were already looked at for both parts and their exits came from them, so a pass here means 'worth a forward proof', not a proven edge.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-10",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Test setup: sizing and holdout",
+   "timeframe": "5-minute",
+   "context": "Risk 0.05% of account per trade, $50,000 notional cap; 2025-2026 locked holdout; rule written before test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Risk 0.05% of the account ($50 on $100,000), $50,000 notional cap, spread, fees and stop slippage.",
+   "id": "research-patterns-qqq-pair-v1-2026-12-22-11",
+   "source": "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+ "hash": "a115b7c9211e3a64",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:19:39+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased lesson notes; stops and targets for several setups are the analyst's candidate rules, not Brooks's. Numeric thresholds marked O (R20 multiples, bar mappings, tick conversions) are the note-taker's. Brooks's charts are Emini Pacific time; ETF mapping untested. Odds (50%, 60%, 75%) are Brooks's claims, not tested results. Many trades fire after the system's 15:00 no-new-signal guardrail. No calendar flags exist for last day of week/month.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Late bull-trap short (failed late High 2)",
+   "timeframe": "5-min, final 2 hours",
+   "context": "Range day; nested High 2 at bottom of range with only one close above MA and lower highs still forming; about 50/50 until a follow-through bull bar closes",
+   "entry": "Sell below the bear reversal bar, or after 2-3 bear closes (higher-probability form)",
+   "stop": "Candidate rule: above the bull signal bar",
+   "exit": "Measured move near the day's low",
+   "avoid": "Treating the H2 as a BTC run before a follow-through bull bar closes",
+   "quote": "When a bear reversal bar comes instead, bears sell below it or after 2-3 bear closes (the higher-probability form), targeting a measured move near the day's low",
+   "id": "courses-brooks-trading-course-lessons-48k-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late bear-trap long (first MA gap bar fails)",
+   "timeframe": "5-min, final 2 hours",
+   "context": "Small-pullback or tight-channel bull trend; first late reversal is minor (slide: 60% trap and resumption); big late correction around 11:00-12:00 PT is normal",
+   "entry": "Buy above the first MA gap bar or on the second bull close",
+   "stop": "Candidate rule: below the selloff low",
+   "exit": "Buy vacuum to the day's high as trapped bears cover",
+   "avoid": "Shorting the first late reversal unless at least a micro double top has formed",
+   "quote": "The first moving-average gap bar usually fails. Bulls buy above it or on the second bull close, and trapped bears cover, giving a buy vacuum to the high",
+   "id": "courses-brooks-trading-course-lessons-48k-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% channel-bottom test",
+   "timeframe": "5-min",
+   "context": "Breakout above a bull channel; in a tight channel the test is near",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A breakout above a bull channel has a 75% chance of testing the channel bottom. In a tight channel that test is near.",
+   "id": "courses-brooks-trading-course-lessons-48k-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Final-hour test of the open",
+   "timeframe": "5-min, final hour",
+   "context": "Range day (a reversal day counts as a range day); final-hour selloff to the open",
+   "entry": "Buy a good reversal bar, often a small double bottom with a strong signal bar; mirror: sell rally to the open from below",
+   "stop": "Candidate rule: below the test low",
+   "exit": "Candidate rule: day's high or 2R",
+   "avoid": "Starting an STC around 11:30 PT (too early)",
+   "quote": "On a range day, a final-hour selloff to the open is bought on a good reversal bar, often a small double bottom with a strong signal bar. Sell the mirror rally to the open from below.",
+   "id": "courses-brooks-trading-course-lessons-48k-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Higher-timeframe magnets late in the day",
+   "timeframe": "5-min, final hours; Friday final 1-3 hours; month-end final 2-4 hours",
+   "context": "Levels already reasonably close: yesterday's close; Fridays last week's H/L/C and earlier weeks' extremes; month end last month's H/L/C and this month's open",
+   "entry": "Trade the 5-minute trend toward the level",
+   "stop": "",
+   "exit": "At the level",
+   "avoid": "Candidate rule: no new entry within 0.25 x R20 of the level",
+   "quote": "Late in the day the market is drawn to levels it is already reasonably close to",
+   "id": "courses-brooks-trading-course-lessons-48k-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late BTC/STC trades are scalps",
+   "timeframe": "5-min, final hour",
+   "context": "Final-hour runs last 4-6 bars; reversal likely after 3-5",
+   "entry": "Buy the first 1-3 closes; stop adding after the 3rd-4th",
+   "stop": "",
+   "exit": "3-4 ticks (≈0.3-0.4 x R20) beyond a with-trend bar or 1 tick beyond an opposite bar, or at the final minute",
+   "avoid": "Starting to sell closes with about 4 bars left (too late)",
+   "quote": "Exit 3-4 ticks beyond a with-trend bar or 1 tick beyond an opposite bar, or at the final minute.",
+   "id": "courses-brooks-trading-course-lessons-48k-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed higher-timeframe breakout into the close",
+   "timeframe": "5-min, Friday/month-end late",
+   "context": "Breakout only a little beyond a weekly level that stalls may fail back through by the close; far breakouts succeed",
+   "entry": "Sell below a bear bar rather than a doji",
+   "stop": "Candidate rule: above post-breakout high",
+   "exit": "Candidate rule: flat at 15:55",
+   "avoid": "Fading breakouts that go far beyond the level",
+   "quote": "A breakout far beyond a weekly level succeeds. One that goes only a little beyond and stalls may fail back through by the close.",
+   "id": "courses-brooks-trading-course-lessons-48k-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Close entries vs stop entries",
+   "timeframe": "5-min",
+   "context": "Both acceptable",
+   "entry": "Waiting for 2-3 trend closes is higher probability",
+   "stop": "Wider stop for close entries",
+   "exit": "",
+   "avoid": "",
+   "quote": "Waiting for 2-3 trend closes is higher probability with a wider stop. Brooks calls both acceptable",
+   "id": "courses-brooks-trading-course-lessons-48k-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Strong tight bear trend into close: sell for any reason",
+   "timeframe": "5-min, late day",
+   "context": "Strong, tight bear trend into the close only",
+   "entry": "Sell closes, breakouts below bear flags, above bull bars, strong bull closes at the MA, double-top flags",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating the first reversal up as more than minor; limit-style sells on days not passing a strong-trend test (analyst note)",
+   "quote": "In a strong, tight bear trend into the close, sell for any reason.",
+   "id": "courses-brooks-trading-course-lessons-48k-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Review: traps both ways and know the magnets",
+   "timeframe": "final hour",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "be ready for traps in both directions in the final hour, and always know the day's, prior day's, week's and month's magnets",
+   "id": "courses-brooks-trading-course-lessons-48k-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48K.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "source": "knowledge-base/strategies/final_flag_fail/README.md",
+ "hash": "1cf21cec143191db",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:44:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Pattern was far too rare (10 trades in 9 years) to evaluate edge; per-instrument breakdown not given here (full report elsewhere). Exact definition of 'good bear bar' from senior text (body >=40%, close lower third); R20 defined only 'as above' without explicit formula in this source.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Late-trend final flag failed breakout (bull leg, short trade; mirrored for bear legs)",
+   "timeframe": "5-minute regular-hours bars",
+   "context": "Late leg: pattern P (ii, ioi, or 3-6 bars span <=1.5xR20) completes at bar 25-70; P's first bar >=20 bars after day's low S; >=75% of closes since S above EMA20; P's high within 0.25xR20 of day's high. Ordinary sessions only.",
+   "entry": "Breakout bar B in p+1..p+6 with high >=1 cent above P's high; then a good bear bar (body >=40% range, close lower third) in B+1..B+4 closing below P's high; next bar closes below its low -> market at following open.",
+   "stop": "1 cent above highest high from B through trigger bar; fixed. Skip if stop not above trigger close or risk >1.5xR20.",
+   "exit": "Bar closes beyond P's low (out next open), or after close of 12th bar held, or 15:55.",
+   "avoid": "Skip if P's low <1R from trigger close; FOMC days; days opening 1.5%+ from prior close; days after outsized day (range >2.5x prior 20 days). One trade per ETF per day.",
+   "quote": "Failure: a good bear bar in B+1..B+4 closing below P's high; the next bar closes below its low -> market\n  at the following open (the live engine has no resting stop entry).",
+   "id": "strategies-final-flag-fail-readme-01",
+   "source": "knowledge-base/strategies/final_flag_fail/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test result: FAILED, final",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Run 50950955116, Dec 22 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning.",
+   "quote": "Only 10 trades in nine years (needs 300): rule -$120 (30% wins, 1/9 years up, beat random 28%), control -$231.",
+   "id": "strategies-final-flag-fail-readme-02",
+   "source": "knowledge-base/strategies/final_flag_fail/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier related climax/reversal fades failed",
+   "timeframe": "5-minute",
+   "context": "Late-climax fade lost on XLF, UNG, GLD, XLE; tight-channel reversal failed walk-forward on IWM; two-bar reversal at 12-bar extreme lost on sectors.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the late-climax fade (Q61, fade the biggest bar of a 30-bar run) lost on XLF, UNG, GLD and XLE and the UNG hold form failed deflated Sharpe; the reversal after a tight channel (Q65) failed walk-forward on IWM",
+   "id": "strategies-final-flag-fail-readme-03",
+   "source": "knowledge-base/strategies/final_flag_fail/README.md",
+   "instruments": [
+    "XLF",
+    "UNG",
+    "GLD",
+    "XLE",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass criteria for pre-registered tests",
+   "timeframe": "2016-2024 design years",
+   "context": "Rule version must meet all; a fail is final.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Net profit after all costs over 2016-2024.",
+   "id": "strategies-final-flag-fail-readme-04",
+   "source": "knowledge-base/strategies/final_flag_fail/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk per trade 0.05% of account",
+   "timeframe": "intraday",
+   "context": "Live engine v5 settings with $50,000 notional cap, 1% day stop, 10% halt.",
+   "entry": "",
+   "stop": "fixed stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Risk 0.05% of the account (Nil, Dec 18),\nfixed stop.",
+   "id": "strategies-final-flag-fail-readme-05",
+   "source": "knowledge-base/strategies/final_flag_fail/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "News filter limitation",
+   "timeframe": "daily",
+   "context": "CPI, jobs and megacap report days not tagged in history, so not filtered.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "CPI and jobs days and megacap report days are\nnot tagged in our history, so they are not filtered.",
+   "id": "strategies-final-flag-fail-readme-06",
+   "source": "knowledge-base/strategies/final_flag_fail/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

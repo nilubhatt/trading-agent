@@ -1,0 +1,179 @@
+{
+ "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+ "hash": "c03a76ca7887e47d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:49:31+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Bar timeframe, definitions of Always In, pullback, tight channel and R are only in the referenced trend_repeat README, not here. Instrument scope not explicitly stated beyond SPY/QQQ/IWM index limit. Some quotes span line breaks in the source.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Trend-day repeat without one-index-bet limit (free / free_tight) - FAILED",
+   "timeframe": "intraday (5-min implied, not stated)",
+   "context": "Always In context on trend days; free_tight version needs a tight channel; SPY, QQQ, IWM may each hold a same-direction trade at once (max 3 open positions)",
+   "entry": "Pullback entry in Always In direction, both ways; re-entry with no limit of its own",
+   "stop": "Past the pullback and at least 0.6 x R; risk 0.05% of account",
+   "exit": "Fixed target 2R = 0.1% of account; flat by 15:55",
+   "avoid": "Stop re-entering after Always In is lost, two stop-outs in a row, or 15:30",
+   "quote": "Always In context, pullback entry, stop past the pullback and at\nleast 0.6 x R, risk 0.05% of the account, fixed target 2R = 0.1% of the account, re-entry with no limit of\nits own",
+   "id": "strategies-trend-repeat-free-readme-01",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Free version test result: failed",
+   "timeframe": "2016-2024 backtest",
+   "context": "Pre-registered test, final, no re-tuning",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "free: -$2,036 over 2016-2024 (3,270 trades), 4/9 years up, beat random 48%, PBO 0.68, deflated Sharpe 0.00.",
+   "id": "strategies-trend-repeat-free-readme-02",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "free_tight test result: failed",
+   "timeframe": "2016-2024 backtest",
+   "context": "Tight channel required",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "free_tight: +$27 (575 trades), 4/9 years up, beat random 57%.",
+   "id": "strategies-trend-repeat-free-readme-03",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Extra re-entries lose on non-trend days",
+   "timeframe": "intraday",
+   "context": "Lifting the one-index-bet limit raised trades to 2.7/traded day and enlarged losses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Days that look like trend days but are not",
+   "quote": "Lifting the limit raised trades from 1.7 to 2.7 a traded day (most 13) and made the loss bigger, as written\n  down beforehand: +$31,081 on strong trend ETF-days, -$33,117 on other days.",
+   "id": "strategies-trend-repeat-free-readme-04",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win rate and target hits",
+   "timeframe": "intraday",
+   "context": "Costs about $1/trade, 1% of $100 target",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Win rate 38% against 38% needed; only 15% of trades reached the target. No day reached +1% (best +$616),\n  none hit the 1% stop. Costs (spread and fees) about $1 a trade, 1% of the $100 target.",
+   "id": "strategies-trend-repeat-free-readme-05",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$10k account case",
+   "timeframe": "2016-2024",
+   "context": "Facts only, not judged",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$10,000 account: free -$159, free_tight +$118 (6/9 years, beat random 85%; facts only, not judged).",
+   "id": "strategies-trend-repeat-free-readme-06",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Index moves together: one index bet per direction (live lesson)",
+   "timeframe": "intraday",
+   "context": "Live Dec 16 lesson; changing it in code is Nil's call",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding same-direction trades in SPY, QQQ, IWM simultaneously",
+   "quote": "the live\nDec 16 lesson \"one index bet per direction\" (SPY, QQQ and IWM move together)",
+   "id": "strategies-trend-repeat-free-readme-07",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Other Dec 16 lessons kept",
+   "timeframe": "intraday",
+   "context": "Risk controls applied in test",
+   "entry": "Skip if costs > 10% of risk; news blackout",
+   "stop": "Fill > 40% of stop room closes",
+   "exit": "",
+   "avoid": "",
+   "quote": "fill >\n40% of stop room closes, skip if costs > 10% of risk, news blackout",
+   "id": "strategies-trend-repeat-free-readme-08",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for strategy tests",
+   "timeframe": "2016-2024",
+   "context": "Each version must meet all",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Made money in at least 70% of the 9 years.\n3. Beat random entries in at least 95% of 200 draws",
+   "id": "strategies-trend-repeat-free-readme-09",
+   "source": "knowledge-base/strategies/trend_repeat_free/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

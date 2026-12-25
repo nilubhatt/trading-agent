@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+ "hash": "dd96b46677be8c51",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:05:29+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All numbers (thirds, 60-70%, 60/40, 75%, 5 bars, 10 trades) are Brooks's own claims from Emini examples; no test results reported and all candidate rules are untested. No ETF-specific or time-of-day guidance beyond end-of-session exit. 'Middle third' and 'reversal up' are not precisely defined; R20 bands, bar windows and k-swing definitions are the note-taker's own (O). Stop for buying big bear bar close is unspecified. Unresolved conflict with rules.md on P4 trigger (any lower swing low vs major HL).",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Buy zone: middle third in strong leg / tight channel",
+   "timeframe": "5-min",
+   "context": "Bull breakout or tight bull channel (lesson example: multi-day Emini 5-min channel)",
+   "entry": "Buy the middle third of the last bull leg: a limit order (around 50%) or on a reversal up",
+   "stop": "Below the major higher low (default)",
+   "exit": "At or above the prior high",
+   "avoid": "Brooks dismisses Fibonacci levels; zones are thirds/50%",
+   "quote": "In a strong leg or tight channel, bulls buy the middle third of the last bull leg, with a limit order or on a reversal up.",
+   "id": "courses-brooks-trading-course-lessons-45e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy zone: bottom third when channel is range-like",
+   "timeframe": "5-min",
+   "context": "Broad bull channel where pullbacks exceed 50% and fall below prior lows",
+   "entry": "Buy the bottom third: limit at about 60-70% retracement, or buy stop on a reversal up (higher probability, better for beginners)",
+   "stop": "Below the major higher low; may be far (below the trend's start)",
+   "exit": "At or above the prior high",
+   "avoid": "Buying breakouts in a broad channel",
+   "quote": "When the channel looks like a range (PBs > 50% and below prior lows), they buy the bottom third instead: a limit at about 60-70%, or a stop entry on a reversal up. The stop entry has the higher probability and is better for beginners.",
+   "id": "courses-brooks-trading-course-lessons-45e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "50% pullback limit buy at 1:1",
+   "timeframe": "5-min",
+   "context": "Bull trend, even if weak; also the 50% PB of any strong rally off the channel bottom",
+   "entry": "Limit buy at 50% of the last bull leg (or reversal-up stop entry, slightly more likely to work)",
+   "stop": "Below the major low of the leg",
+   "exit": "At the leg high (risk = reward); exit if two legs stall",
+   "avoid": "",
+   "quote": "In a bull trend a new high is more likely than a new major low, often about 60% vs 40%, so a limit buy at 50% with the stop below the major low has a good Trader's Equation.",
+   "id": "courses-brooks-trading-course-lessons-45e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Buy low, sell high in broad channel; not breakouts",
+   "timeframe": "5-min",
+   "context": "Broad bull channel = a range sloped up",
+   "entry": "Prefer pullbacks; any entry works if stop below most recent major higher low",
+   "stop": "Below the most recent major higher low",
+   "exit": "",
+   "avoid": "Buying breakouts above highs",
+   "quote": "But a broad channel is a range sloped up, so buy low and sell high, not breakouts",
+   "id": "courses-brooks-trading-course-lessons-45e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout buy works with scale-in",
+   "timeframe": "5-min",
+   "context": "Bull trend",
+   "entry": "Buy stop 1 tick above the high, scaling in",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Even a breakout buy 1 tick above the high works with a scale-in.",
+   "id": "courses-brooks-trading-course-lessons-45e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Long exit menu at prior high",
+   "timeframe": "5-min",
+   "context": "Every prior high is a profit-taking zone in a bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Limit at/above prior high; reversal down near it; end of session below a late bear bar; or second-entry sell",
+   "avoid": "",
+   "quote": "Exit with a limit at or above it, on a reversal down near it, at the end of the session (below a late bear bar), or on a second-entry sell.",
+   "id": "courses-brooks-trading-course-lessons-45e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bears scalp shorts at prior high",
+   "timeframe": "5-min",
+   "context": "Prior high in bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bears sell the same spot for scalps, and occasionally the market turns Always In Short",
+   "id": "courses-brooks-trading-course-lessons-45e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop lower in spike and channel",
+   "timeframe": "5-min",
+   "context": "Spike and channel bull trend",
+   "entry": "",
+   "stop": "Below the channel's start rather than at it (default otherwise: major higher low)",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a spike and channel the channel's start is often undercut, so put the stop lower.",
+   "id": "courses-brooks-trading-course-lessons-45e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight vs wide stops earn about the same",
+   "timeframe": "5-min",
+   "context": "Brooks's claim over 10 trades each; untested here",
+   "entry": "",
+   "stop": "Either reasonable tight (minor HL) or wide (major HL)",
+   "exit": "",
+   "avoid": "Stops too tight or too wide lose",
+   "quote": "Tight and wide stops make about the same money over 10 trades if both are reasonable; too tight or too wide loses.",
+   "id": "courses-brooks-trading-course-lessons-45e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Re-enter after stop-out if channel valid",
+   "timeframe": "5-min",
+   "context": "Stopped out while bull channel is still valid",
+   "entry": "Buy the next reversal up",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If stopped out while the channel is still valid, buy the next reversal up",
+   "id": "courses-brooks-trading-course-lessons-45e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy close of big bear bar at bottom (2nd leg trap)",
+   "timeframe": "5-min",
+   "context": "Deep, fast pullback (sell vacuum) in broad bull channel; bulls buy hard in bottom two thirds",
+   "entry": "Buy the close of a big bear bar at the bottom of the pullback",
+   "stop": "Wide (needs own test under $100 cap)",
+   "exit": "",
+   "avoid": "Counter-bar close entry not covered by existing rules",
+   "quote": "Some buy the close of a big bear bar at the bottom as a 2nd leg trap",
+   "id": "courses-brooks-trading-course-lessons-45e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ranges in bull trend are breakout mode ~50/50",
+   "timeframe": "5-min",
+   "context": "Trading ranges stair-stepping up inside a bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Each is in breakout mode: about 50/50 for a reversal, and 50% for the first breakout failing. The trend gives a slight edge, which fades toward 50/50 as the range grows.",
+   "id": "courses-brooks-trading-course-lessons-45e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy failed top for measured move",
+   "timeframe": "5-min",
+   "context": "Range inside bull trend whose top sell signal failed",
+   "entry": "Buy bull breakout above the range after the top fails",
+   "stop": "",
+   "exit": "Measured move of the range/top height",
+   "avoid": "Shorting tops gives bears only small wins or losses",
+   "quote": "The tops mostly give the bears small wins or losses, and a failed top is bought for a measured move.",
+   "id": "courses-brooks-trading-course-lessons-45e-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear breakout below bull flag usually reverses",
+   "timeframe": "5-min",
+   "context": "Range (bull flag) inside bull trend; trend inertia",
+   "entry": "Buy the failed bear breakout back into the range",
+   "stop": "",
+   "exit": "Range high",
+   "avoid": "",
+   "quote": "A bear breakout below a bull flag usually reverses, because trends have inertia",
+   "id": "courses-brooks-trading-course-lessons-45e-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% channel breakout failure / channel evolution",
+   "timeframe": "5-min",
+   "context": "Bull channels",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying bull breakouts above a bull channel",
+   "quote": "About 75% of bull breakouts above a bull channel reverse within about 5 bars, and about 75% of bull channels end with a bear breakout and a big range or bear trend.",
+   "id": "courses-brooks-trading-course-lessons-45e-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit and stop buying below major higher lows",
+   "timeframe": "5-min",
+   "context": "Bull channel breaks below major higher lows",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit longs",
+   "avoid": "No more buying; lower highs too = bear channel",
+   "quote": "Below major higher lows it is no longer a bull trend: exit and stop buying. Lower highs as well make it a bear channel",
+   "id": "courses-brooks-trading-course-lessons-45e-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Day traders trade the 5-min day",
+   "timeframe": "5-min",
+   "context": "5-min bear trend day inside a bigger bull channel",
+   "entry": "Sell the 5-min bear trend day",
+   "stop": "",
+   "exit": "",
+   "avoid": "Conflicts with higher-timeframe phase filters (F55-style); test both",
+   "quote": "A 5-min bear trend day inside a bigger bull channel is still sold by day traders",
+   "id": "courses-brooks-trading-course-lessons-45e-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fibonacci dismissed",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fibonacci levels",
+   "quote": "Brooks dismisses Fibonacci levels",
+   "id": "courses-brooks-trading-course-lessons-45e-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops force very small size",
+   "timeframe": "5-min",
+   "context": "Stops below the bull trend's start can be far away",
+   "entry": "",
+   "stop": "Never widen later",
+   "exit": "",
+   "avoid": "",
+   "quote": "Under the $100 rule that means very small size; never widen them later.",
+   "id": "courses-brooks-trading-course-lessons-45e-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict: 50% vs 80% range breakout failure",
+   "timeframe": "5-min",
+   "context": "rules.md #10 says 80% of range breakout attempts fail; Brooks says ~50%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks says a TR in breakout mode has about a 50% chance that the first breakout fails",
+   "id": "courses-brooks-trading-course-lessons-45e-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

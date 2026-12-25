@@ -1,0 +1,474 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+ "hash": "ba0ca6e3cc7abefe",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:27:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All odds are Brooks's estimates; no backtest results reported. Examples are mostly Emini 5-minute charts, not the listed ETFs. Candidate-rule thresholds (R20 multiples, bar counts, tail %, bars 69-78) are the analyst's own and untested. Stops and targets are mostly qualitative (above pattern/bar high, swing/10x/measured move); no fixed R values. Several figures are slide-only text. Definitions of ii/ioi/OO are in B15, not here.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Context decides ii/ioi/OO quality",
+   "timeframe": "5-minute",
+   "context": "Good: after a climax, flag early in trend, at moving average. Poor: tight range, late trend, last bars of day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tight ranges, late in trend, last bars of the day",
+   "quote": "The same pattern is a good trade after a climax, as a flag early in a trend, or at the moving average. It is a poor one in a tight range, late in a trend, or in the last bars of the day.",
+   "id": "courses-brooks-trading-course-lessons-b16-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Usual odds of ii/ioi/OO",
+   "timeframe": "5-minute",
+   "context": "Brooks's estimate, not a test result",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Usual odds: about 50-60% with a good trader's equation (bl-B16-004, -008).",
+   "id": "courses-brooks-trading-course-lessons-b16-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ii in tight range odds",
+   "timeframe": "5-minute",
+   "context": "Tight range, nothing to reverse",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "ii in tight range",
+   "quote": "ii in a tight range with nothing to reverse: 50% or less (bl-B16-031).",
+   "id": "courses-brooks-trading-course-lessons-b16-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening ii buy after sell climax",
+   "timeframe": "5-minute, on the open",
+   "context": "Sell climax on the open (candidate: >= 4 consecutive bear bars, threshold is analyst's own); Brooks ~60%",
+   "entry": "Buy above an ii of two bull-bodied bars",
+   "stop": "Not specified in this item",
+   "exit": "Target the start of the climax",
+   "avoid": "",
+   "quote": "Buy side, on the open: buy above an ii of two bull bodies after >= 4 consecutive bear bars, targeting the climax start.",
+   "id": "courses-brooks-trading-course-lessons-b16-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ii sell after bull climax (candidate)",
+   "timeframe": "5-minute",
+   "context": "Within 10 bars (analyst's threshold) of a bull climax (CBB)",
+   "entry": "Sell below a bear second ii bar closing in its bottom third",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Sell side: within 10 bars (O) of a bull CBB, sell below a bear second ii bar closing in its bottom third.",
+   "id": "courses-brooks-trading-course-lessons-b16-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pick side by the bar, not OCO",
+   "timeframe": "5-minute",
+   "context": "Any ii/ioi/OO",
+   "entry": "Sell below bear bar closing near low; buy above bull bar closing near high",
+   "stop": "",
+   "exit": "",
+   "avoid": "Placing both-side OCO stops blindly",
+   "quote": "Sell below a bear bar closing near its low, and buy above a bull bar closing near its high (bl-B16-003, -023, -032).",
+   "id": "courses-brooks-trading-course-lessons-b16-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait for breakout bar when signal is poor",
+   "timeframe": "5-minute",
+   "context": "Last bar points wrong way or entry bar weak",
+   "entry": "Wait for a good breakout bar, enter beyond it",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on weak/wrong-direction signal bar",
+   "quote": "If the last bar points the wrong way, or the entry bar is weak, wait for a good breakout bar and enter beyond it",
+   "id": "courses-brooks-trading-course-lessons-b16-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Doji clusters: no stop entries",
+   "timeframe": "5-minute",
+   "context": "Doji clusters/tight range are limit-order markets; OO or iii there is meaningless",
+   "entry": "No stop entries either way",
+   "stop": "",
+   "exit": "",
+   "avoid": "4 of 5 dojis, 4 in a row, 6 of 7, 3 dojis in pattern, 5 in a row, 7-10 overlapping bars",
+   "quote": "The counts Brooks gives: 4 of 5 bars, 4 in a row, 6 of 7, 3 dojis in the pattern, 5 in a row, 7-10 overlapping bars.",
+   "id": "courses-brooks-trading-course-lessons-b16-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Lower-tail cluster filter",
+   "timeframe": "5-minute",
+   "context": "Cluster of bars with big lower tails (candidate: >=3 of last 5 with tails >=40% of range, analyst's threshold; mirror for buys)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling below such a cluster",
+   "quote": "Don't sell below a cluster of bars with big lower tails (bl-B16-024).",
+   "id": "courses-brooks-trading-course-lessons-b16-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late-trend reversal / failed final flag",
+   "timeframe": "5-minute",
+   "context": "Small pattern 20-30 bars into a trend",
+   "entry": "Candidate: if with-trend breakout reverses back through pattern within 3-4 bars, enter the other way",
+   "stop": "Not specified",
+   "exit": "Price usually returns to the pattern",
+   "avoid": "",
+   "quote": "A small pattern 20-30 bars into a trend often ends it, either by reversing or by a with-trend breakout that fails within 1-4 bars",
+   "id": "courses-brooks-trading-course-lessons-b16-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip patterns late in the day",
+   "timeframe": "5-minute, final 5-10 bars",
+   "context": "Dojis in final 5-10 bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "New ii/ioi/OO entries in final 5-10 bars with dojis",
+   "quote": "In the final 5-10 bars, dojis mean low probability, little time for reward and big bars, so Brooks waits for tomorrow",
+   "id": "courses-brooks-trading-course-lessons-b16-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ioi buy at EMA in bull trend",
+   "timeframe": "5-minute",
+   "context": "Bull trend; ioi at the EMA",
+   "entry": "Buy above the ioi",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "ioi buy far from EMA later in the day (trend maturing)",
+   "quote": "An ioi at the EMA in a bull trend is a credible buy (bl-B16-034).",
+   "id": "courses-brooks-trading-course-lessons-b16-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trends weaken as they mature",
+   "timeframe": "5-minute",
+   "context": "Later in the day pullbacks go closer to the EMA",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "ioi buys far from EMA late in day",
+   "quote": "Expect pullbacks closer to the moving average later in the day, so an ioi buy far from the EMA is lower probability",
+   "id": "courses-brooks-trading-course-lessons-b16-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bull-surprise wait",
+   "timeframe": "5-minute",
+   "context": "After a major bull surprise bar",
+   "entry": "Sell only after 2-3 bear bars close near lows",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling immediately after a bull surprise",
+   "quote": "After a major bull surprise, don't sell until 2-3 bear bars close near their lows (bl-B16-053).",
+   "id": "courses-brooks-trading-course-lessons-b16-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Perfect OO early in trend",
+   "timeframe": "5-minute",
+   "context": "Early in a (bull) trend",
+   "entry": "Buy (high probability per Brooks)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "A perfect OO early in a trend is a high-probability buy (bl-B16-039).",
+   "id": "courses-brooks-trading-course-lessons-b16-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "OO bull trap reversal",
+   "timeframe": "5-minute",
+   "context": "OO traps bulls",
+   "entry": "Reverse to short",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An OO that traps bulls becomes an obvious reverse (bl-B16-044).",
+   "id": "courses-brooks-trading-course-lessons-b16-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "OOO two-sided trap",
+   "timeframe": "5-minute",
+   "context": "Earlier buy stop and sell stop both triggered and stopped; Brooks ~60%",
+   "entry": "Candidate: sell below a bear OOO bar closing in its bottom third",
+   "stop": "Not specified",
+   "exit": "Next breakout likely a swing",
+   "avoid": "",
+   "quote": "An OOO that has trapped both sides makes the next breakout a likely swing (bl-B16-045).",
+   "id": "courses-brooks-trading-course-lessons-b16-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Consecutive outside bars = micro double top/bottom",
+   "timeframe": "5-minute",
+   "context": "OO forms micro double top/bottom; expanding triangle on smaller timeframe",
+   "entry": "Sell below bear bar closing near its low, not below neckline",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sell below a bear bar closing near its low, not below the neckline (bl-B16-043).",
+   "id": "courses-brooks-trading-course-lessons-b16-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs reward trade-off",
+   "timeframe": "5-minute",
+   "context": "Confirmation entries",
+   "entry": "",
+   "stop": "Waiting widens stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Waiting for consecutive big bear bars raises probability, but it costs reward and widens the stop",
+   "id": "courses-brooks-trading-course-lessons-b16-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Low-probability swing can be excellent",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing target ~10x risk",
+   "avoid": "",
+   "quote": "A 50% swing with 10x reward is still an excellent trade (bl-B16-036).",
+   "id": "courses-brooks-trading-course-lessons-b16-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop placement used by Brooks",
+   "timeframe": "5-minute",
+   "context": "Shorts",
+   "entry": "",
+   "stop": "Above the ii or trend top, or above the bar or pattern high",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks's stops are above the ii or the trend top (bl-B16-004), and above the bar or the pattern high (bl-B16-036)",
+   "id": "courses-brooks-trading-course-lessons-b16-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing targets argued",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "Measured move after consecutive bear bars; two legs after climax",
+   "avoid": "",
+   "quote": "measured moves after consecutive bear bars (bl-B16-005), two legs after a climax (bl-B16-014)",
+   "id": "courses-brooks-trading-course-lessons-b16-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "EMA as location, not side filter",
+   "timeframe": "5-minute",
+   "context": "Brooks sells final-flag tops above EMA and buys OO bottoms below EMA after sell climax",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The EMA should be a location score, not a side filter.",
+   "id": "courses-brooks-trading-course-lessons-b16-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening breakouts reverse ~50% (slide)",
+   "timeframe": "5-minute, open",
+   "context": "Slide text only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "50% of strong breakouts on the open are tests of support or resistance and reverse",
+   "id": "courses-brooks-trading-course-lessons-b16-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First breakout in middle of range fails ~50% (slide)",
+   "timeframe": "5-minute",
+   "context": "Slide text only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Middle of Trading Range or Triangle so 50% chance 1st breakout will fail",
+   "id": "courses-brooks-trading-course-lessons-b16-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bull trends pull back to EMA after 13:30 ET (slide)",
+   "timeframe": "5-minute, after bar 48",
+   "context": "Slide text; 10:30 PST = 13:30 ET",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "most strong bull trends pull back to EMA after 10:30 am PST",
+   "id": "courses-brooks-trading-course-lessons-b16-26",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "OO in bear trend is buy setup (slide)",
+   "timeframe": "5-minute",
+   "context": "Bear trend; slide text",
+   "entry": "Buy",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "OO in bear trend is buy setup, usually means exhausted bears",
+   "id": "courses-brooks-trading-course-lessons-b16-27",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Spike and channel breaks trend line ~75%",
+   "timeframe": "5-minute",
+   "context": "Not measured",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Spike and channel breaks the trend line about 75% of the time",
+   "id": "courses-brooks-trading-course-lessons-b16-28",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Charts are Emini; thresholds are analyst's",
+   "timeframe": "5-minute",
+   "context": "Not ETF data; numeric rule thresholds are the note-writer's own",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every R20, percentage and bar threshold in the rule fields is ours (O).",
+   "id": "courses-brooks-trading-course-lessons-b16-29",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B16.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

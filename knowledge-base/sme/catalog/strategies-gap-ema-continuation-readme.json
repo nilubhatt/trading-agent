@@ -1,0 +1,167 @@
+{
+ "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+ "hash": "1c5b04a36ca1081b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:45:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Gap up rule only stated as mirror. Per-ETF breakdown of the 21 trades not given; full report is in a separate file. Random-entry, deflated Sharpe and random-walk gate results not reported. Theory attributed to Brooks/Nison without detail.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Gap-day failed counter-move into 20-bar EMA, trade with the gap (gap down version; gap up mirror)",
+   "timeframe": "5-minute regular-hours bars, bars 2-12 (first hour)",
+   "context": "Gap down: open <= prior close - 0.3 x 14-day ATR and open below EMA (20-bar EMA of 5m closes, carried across days). Setup dies once any bar closes above EMA.",
+   "entry": "Signal bar: first bar in 2-12 that is a good bear bar (body >= 40% of range, close in lower third) with high within 0.25 x R20 of EMA. Trigger: next bar closes below signal bar's low -> market at following open.",
+   "stop": "1 cent above highest high from the day's low before the signal bar through the trigger bar; fixed.",
+   "exit": "target version: the day's low at signal bar's close (checked at bar closes, out next open) or 15:55; close version: hold to 15:55.",
+   "avoid": "Risk > 1.5 x R20, target < 1R from trigger close, stop not beyond trigger close; open >= 1.5% from prior close; FOMC days; days after prior range > 2.5 x the 20 days before. One trade per ETF per day. FAILED test: rule stays off.",
+   "quote": "Signal bar: the first bar in 2-12 that is a good bear bar (body >= 40% of its range, close in the lower\n  third) with its high within 0.25 x R20 of the EMA",
+   "id": "strategies-gap-ema-continuation-readme-01",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap EMA continuation test result: FAILED",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Run 50229277700, Dec 18 2026, live engine settings v5 with costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning.",
+   "quote": "Only 21 trades in nine years across SPY, QQQ and IWM, far below the 300 the senior set as the minimum to\njudge it",
+   "id": "strategies-gap-ema-continuation-readme-02",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap EMA continuation version results",
+   "timeframe": "2016-2024",
+   "context": "target version -$50, close version +$211, 3-4 of 9 years up, PBO 0.61",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "target -$50, close +$211; 3-4/9 years up;\nPBO 0.61.",
+   "id": "strategies-gap-ema-continuation-readme-03",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Setup almost never occurs on ordinary days",
+   "timeframe": "first hour, 5-minute",
+   "context": "Combination of 0.3 ATR gap, EMA stall, good signal bar, no close beyond EMA is rare",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "almost never happens on ordinary days",
+   "id": "strategies-gap-ema-continuation-readme-04",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q30 opening flag at EMA on gap days: mixed index results",
+   "timeframe": "5-minute, bars 6-30",
+   "context": "QQQ about +17 bps/trade before costs, ~40 trades, not significant; SPY and IWM negative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "QQQ was positive (about +17 bps\na trade before costs, about 40 trades, not significant), SPY and IWM negative.",
+   "id": "strategies-gap-ema-continuation-readme-05",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Related earlier gap tests failed or uncertain",
+   "timeframe": "intraday",
+   "context": "XLE big-gap fade and continuation failed luck checks; QQQ gap-and-go could be luck; fading strong first 30 minutes lost",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the XLE big-gap fade and continuation failed the luck checks; gap-and-go on QQQ could be luck; fading\na strong first 30 minutes lost.",
+   "id": "strategies-gap-ema-continuation-readme-06",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "XLE",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registered pass rules for strategy tests",
+   "timeframe": "2016-2024 design years",
+   "context": "Net profit after costs, >=70% of 9 years profitable, beat random in >=95% of 200 draws, PBO < 0.2, deflated Sharpe >= 0.95, must not beat random on random walk, minimum trade count",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's\nsignature. A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-gap-ema-continuation-readme-07",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Index trades in same direction count as one bet; size 0.05% risk",
+   "timeframe": "intraday",
+   "context": "Engine lesson; whole shares",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "index trades the same way count as one bet (engine lesson).",
+   "id": "strategies-gap-ema-continuation-readme-08",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "CPI and jobs days not filtered in history",
+   "timeframe": "daily",
+   "context": "CPI/jobs days not tagged in data; engine release blackout at 08:30 before open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "CPI and jobs days are not tagged in our history\n  (that download never landed), so they are not filtered",
+   "id": "strategies-gap-ema-continuation-readme-09",
+   "source": "knowledge-base/strategies/gap_ema_continuation/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

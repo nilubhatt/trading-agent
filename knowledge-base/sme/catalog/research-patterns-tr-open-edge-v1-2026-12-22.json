@@ -1,0 +1,118 @@
+{
+ "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+ "hash": "a1cc915ef1afd045",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:39:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not define the entry trigger, the opening-range length, what counts as the range 'edge', the trading-range regime filter, or the stop distance; these are in the referenced README, not here. Only 17 trades, so results are thin.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trading-range open edge reversal (target OR middle) history test: FAILED",
+   "timeframe": "5-minute, design years 2016-2024",
+   "context": "Edge reversal inside the opening range; target opening-range middle or time exit after bar 36 (12:30); risk 0.05% ($50 on $100k), fixed stop; costs and slippage counted",
+   "entry": "Not specified in this source (rules in knowledge-base/strategies/tr_open_edge/README.md)",
+   "stop": "Fixed stop (level not given here)",
+   "exit": "OR middle traded through by 1 cent at bar close, or close of bar 36 (12:30)",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: the rule version did not pass every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-tr-open-edge-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version results",
+   "timeframe": "2016-2024",
+   "context": "Rule version: net -$629, 17 trades, 12% win rate, avg trade -$37, 0/9 years up, beat random 0%, target hit 0%",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop loss 14, 12:30 time exit 3",
+   "avoid": "",
+   "quote": "| rule | -$629 | 17 | 12% | -$37 | 0/9 | 0% | 0.00 | ok | 0% | FAIL | no | no |",
+   "id": "research-patterns-tr-open-edge-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Control (hold to 15:55) results",
+   "timeframe": "2016-2024",
+   "context": "Same entries held to 15:55: net -$586, 17 trades, 6% win rate, avg -$34, 0/9 years up",
+   "entry": "",
+   "stop": "",
+   "exit": "stop loss 15, flat by the close 2",
+   "avoid": "",
+   "quote": "| close (control) | -$586 | 17 | 6% | -$34 | 0/9 | 6% | 0.00 | ok | 0% | FAIL | no | no |",
+   "id": "research-patterns-tr-open-edge-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Target never hit; avg win far smaller than avg loss",
+   "timeframe": "5-minute",
+   "context": "Rule avg win $6 vs avg loss -$43; avg cost $1 (2% of risk); losses by ETF IWM -$271, QQQ -$221, SPY -$137",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $6 | -$43 | $1 | 2% | IWM -$271, QQQ -$221, SPY -$137 | stop loss 14, 12:30 time exit 3 |",
+   "id": "research-patterns-tr-open-edge-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Too few trades and overfit probability",
+   "timeframe": "2016-2024",
+   "context": "Only 17 trades in 9 years (needs 300+); PBO 1.00 (needs under 0.2); 3497 trials for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 1.00 (needs under 0.2).",
+   "id": "research-patterns-tr-open-edge-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate produced zero trades",
+   "timeframe": "",
+   "context": "On random-walk data the rule took 0 trades, so target-hit comparison was undefined but marked FAIL",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Target-hit rate (rule version): 0% on real data vs - on the random walk (must be higher): FAIL.",
+   "id": "research-patterns-tr-open-edge-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

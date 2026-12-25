@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+ "hash": "b276cd575309cf75",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:19:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased summary; no stop placements or profit targets from Brooks (stop above breakout bar, 1R/2R, bar numbers, R20 thresholds are the note-taker's own untested candidate rules). Timing statements conflict slightly (final hour vs >30 min left). Emini Pacific times converted to ETF bars by the note-taker. No test results reported. Conflicts with the system's 'no new signal bar after 15:00' guardrail are noted but unresolved. No instrument-specific guidance.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "End of day defined; trade only the chart",
+   "timeframe": "5-minute, final 60-90 min",
+   "context": "Final hour (bars 67-78 ET), maybe final 90 minutes (bars 61-78)",
+   "entry": "First decide whether the late market is a trend or a trading range",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading on the reasons for late moves or late news",
+   "quote": "Ignore the reasons; trade only what the chart shows, and first decide whether it is a trend or a trading range",
+   "id": "courses-brooks-trading-course-lessons-48i-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Midday trends are held as trends, not end-of-day trades",
+   "timeframe": "5-minute",
+   "context": "Reversal or breakout 2-3 hours before the close",
+   "entry": "Trade as a trend (per 48G/48H)",
+   "stop": "",
+   "exit": "Can hold to the close",
+   "avoid": "",
+   "quote": "A reversal or breakout 2-3 hours before the close can trend to the close; keep trading it as a trend, as in 48G/48H.",
+   "id": "courses-brooks-trading-course-lessons-48i-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Final 30-60 minute opportunities almost daily",
+   "timeframe": "5-minute",
+   "context": "Final 30-60 minutes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Several final 30-60 minute opportunities come almost every day",
+   "id": "courses-brooks-trading-course-lessons-48i-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy-the-close / sell-the-close late trend finish",
+   "timeframe": "5-minute, final hour",
+   "context": "Strong late trend, e.g. late bear breakout from a range with a pair of bear bars, or final-hour double bottom followed by a series of bull bars",
+   "entry": "Enter on bar closes in strong runs, or stop entries on pullbacks",
+   "stop": "Not specified by source",
+   "exit": "Swing to close or scalp (both allowed)",
+   "avoid": "Runs starting about 2 hours before the close, especially climactic",
+   "quote": "Examples: a late bear breakout from a range with a pair of bear bars, and a final-hour double bottom followed by a series of bull bars",
+   "id": "courses-brooks-trading-course-lessons-48i-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Time is part of risk: no late limit entries or scale-ins",
+   "timeframe": "5-minute, final hour",
+   "context": "End of day",
+   "entry": "Late: close entries in strong runs or stop entries on pullbacks",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit-order entries and scaling in late; wide stops and scale-ins only earlier in the day",
+   "quote": "Late limit-order entries bet on a reversal that may not have time to happen, and scaling in can become an ever-growing loser.",
+   "id": "courses-brooks-trading-course-lessons-48i-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trends last longer than seems reasonable",
+   "timeframe": "intraday",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trends last longer than seems reasonable",
+   "id": "courses-brooks-trading-course-lessons-48i-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakouts or ranges, not channels; sideways in final 30 min = no trade",
+   "timeframe": "5-minute, final 30 min",
+   "context": "Sideways market in final 30 minutes (bars 73-78)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading late sideways markets; usually stays sideways (limit-order market)",
+   "quote": "Sideways in the final 30 minutes usually stays sideways: a limit-order market, do not trade",
+   "id": "courses-brooks-trading-course-lessons-48i-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Channel start time decides hold vs skip",
+   "timeframe": "5-minute",
+   "context": "Channel starting with 2+ hours left = small-pullback trend; tight bull channel after earlier bull trend = buy-and-hold",
+   "entry": "With-trend in channels started with 2+ hours left",
+   "stop": "",
+   "exit": "Hold to the close",
+   "avoid": "Channels starting in the final hour, especially with alternating bull, bear and doji bars (likely become a range)",
+   "quote": "One that starts with 2+ hours left is a small-pullback trend you can hold to the close",
+   "id": "courses-brooks-trading-course-lessons-48i-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final-hour channels: let them go",
+   "timeframe": "5-minute",
+   "context": "Channel starting in final hour",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-channel entries",
+   "quote": "One that starts in the final hour, especially with alternating bull, bear and doji bars, is likely to become a range: let it go",
+   "id": "courses-brooks-trading-course-lessons-48i-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "BTC/STC runs must start late to last",
+   "timeframe": "5-minute",
+   "context": "Run starting about 2 hours before close usually reverses or ranges; final-hour start has reasonable chance; review: more than 30-60 min left, assume it won't last",
+   "entry": "Only hold runs that start in the final hour",
+   "stop": "",
+   "exit": "",
+   "avoid": "Early or climactic runs ~2 hours before close",
+   "quote": "A run starting about 2 hours before the close, especially a climactic one, usually reverses or turns into a range; one starting in the final hour has a reasonable chance",
+   "id": "courses-brooks-trading-course-lessons-48i-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No trading late tight ranges / limit-order markets",
+   "timeframe": "5-minute, end of day",
+   "context": "Late tight trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any limit-order market at end of day",
+   "quote": "Most traders should not trade limit orders at the end of the day",
+   "id": "courses-brooks-trading-course-lessons-48i-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Review summary",
+   "timeframe": "5-minute, end of day",
+   "context": "Breakouts and broad ranges",
+   "entry": "Stop entries or bar-close entries in buy-the-close and sell-the-close finishes",
+   "stop": "",
+   "exit": "",
+   "avoid": "Channels",
+   "quote": "look for breakouts (and broad ranges), enter with stops or on bar closes in buy-the-close and sell-the-close finishes",
+   "id": "courses-brooks-trading-course-lessons-48i-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48I.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

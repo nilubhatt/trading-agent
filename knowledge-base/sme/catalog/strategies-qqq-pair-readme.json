@@ -1,0 +1,267 @@
+{
+ "source": "knowledge-base/strategies/qqq_pair/README.md",
+ "hash": "dff8c26fc1f6419b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:47:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Noise-band and Brooks B9a entry definitions are only referenced (noise_band.py, brooks.py), not described; band width/VWAP formula and B9a confluence criteria unknown. Cost magnitudes not given. Test did not model 1% daily stop or fill-drift lessons. Status is contradictory/ambiguous: design test FAILED (final) yet a paper version was approved and vault run 'held up narrowly'; live is OFF until Nil signs. Climax-bar strategy not described.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "QQQ pair: noise-band breakout + Brooks hourly combined",
+   "timeframe": "5-minute regular-hours bars; BH on 60-minute bars",
+   "context": "QQQ only, one QQQ position at a time; entries taken in time order through the day",
+   "entry": "NB: noise-band breakout band_vwap version (strategies/noise_band.py). BH: Brooks confluence B9a, first signal of day, entered at open of next 60-min bar. Max one NB and one BH entry per day.",
+   "stop": "NB: 1R from entry (R = entry minus band/VWAP first stop). BH: none in test (sized as 1R to signal's protective stop); live uses real stop one tick beyond signal bar",
+   "exit": "Both out at 15:55, no target",
+   "avoid": "New entries while a position is open are skipped; same-bar opposite signals = no trade",
+   "quote": "Exits (the pair the exits round's walk-forward picked for each part in its last year):\n- NB: stop 1R below (above) entry, no target, out at 15:55 (pair E3).\n- BH: no stop, out at 15:55 (its own exit, pair E0), sized as if risking 1R.",
+   "id": "strategies-qqq-pair-readme-01",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Combining rules for same-bar signals",
+   "timeframe": "5-minute",
+   "context": "NB and BH signal on the same bar",
+   "entry": "Same direction: one trade with NB's stop and exit; opposite directions: no trade",
+   "stop": "",
+   "exit": "",
+   "avoid": "Taking any new entry while a position is open",
+   "quote": "Both enter at the same bar the same way: one trade, with NB's stop and exit.\n- Both enter at the same bar opposite ways: no trade on either.",
+   "id": "strategies-qqq-pair-readme-02",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sizing for QQQ pair",
+   "timeframe": "intraday",
+   "context": "Test and live paper version",
+   "entry": "Risk 0.05% of account on R, whole shares, $50,000 notional cap; live risk_mult 0.5 of $100 budget = $50",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size: risk 0.05% of the account on R (Nil, Dec 18), whole shares, $50,000 notional cap.",
+   "id": "strategies-qqq-pair-readme-03",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Design test result 2019-2024: FAILED",
+   "timeframe": "5-minute",
+   "context": "Judged on 2019-2024 at 0.05% risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On 2019-2024 at 0.05% risk: $1,972 a year ($11,832, 213 trades a year), up in 5 of 6 years, 49% of trading days\ngreen, 44% wins, worst drop -$2,323, beat random entries in 100% of 200 draws",
+   "id": "strategies-qqq-pair-readme-04",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failure reasons: deflated Sharpe and PBO",
+   "timeframe": "",
+   "context": "Pass rules required DSR>=0.95 and PBO<0.2",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It failed deflated Sharpe (0.57, needs 0.95 with 3,540 trials counted) and PBO (0.93 across the pair and each part\nalone).",
+   "id": "strategies-qqq-pair-readme-05",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair beat each part alone",
+   "timeframe": "",
+   "context": "2019-2024; also 2016-2018 +$3,393, 3/3 years up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "more than either part alone\n(noise-band alone $1,668 a year, Brooks hourly alone $1,064)",
+   "id": "strategies-qqq-pair-readme-06",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overlap statistics",
+   "timeframe": "",
+   "context": "Design years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Overlap: 508 days with entries from both; 279 noise-band and 168 Brooks entries skipped while a position\nwas open; 105 same-bar agreements, no same-bar clashes.",
+   "id": "strategies-qqq-pair-readme-07",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Vault run 2025-2026 held up narrowly",
+   "timeframe": "5-minute",
+   "context": "Unseen sessions 2025-01-02 to 2026-12-21, rule as first tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "net $2,588 ($1,320 a year), 431 trades, beat\nrandom entries in 95.5% of 200 draws (needed 95%), win rate 42%, 46% of trade days green, worst drop -$759, yearly\nSharpe 1.02 (design 1.27).",
+   "id": "strategies-qqq-pair-readme-08",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Vault: NB part carried, Brooks part lost; live version less; SPY hold far more",
+   "timeframe": "",
+   "context": "2025-2026 vault",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The noise-band part alone made $2,195 and the Brooks part\nalone lost $605. The live version (quiet-market rule on, real stop on the Brooks part) made $1,306. SPY bought and\nheld made $26,566 (worst drop -$19,454).",
+   "id": "strategies-qqq-pair-readme-09",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Real BH stop costs vs no stop",
+   "timeframe": "60-minute",
+   "context": "Exits round 2016-2024",
+   "entry": "",
+   "stop": "One tick beyond signal bar",
+   "exit": "",
+   "avoid": "",
+   "quote": "In the exits round this stop cost the\n  Brooks hourly entries about $420 over 2016-2024 ($5,427 vs $5,850).",
+   "id": "strategies-qqq-pair-readme-10",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Hold exits as tested; no trade management",
+   "timeframe": "intraday",
+   "context": "Live paper qqq_pair",
+   "entry": "",
+   "stop": "Stop never moves",
+   "exit": "Held to 15:55; breakeven, trail, giveback, profit lock, 40%-stop-room fill close do not apply",
+   "avoid": "Adding live management lessons (no longer the tested rule)",
+   "quote": "the engine leaves its trades alone after entry: the stop\n  never moves and the trade is held to 15:55.",
+   "id": "strategies-qqq-pair-readme-11",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entry checks still applied live",
+   "timeframe": "",
+   "context": "Live paper",
+   "entry": "Must pass sit-out quiet filter, release blackout, cost check, stop-distance check, 1% daily stop, 10% drawdown stop",
+   "stop": "",
+   "exit": "",
+   "avoid": "Quiet markets (sit-out filter will block some Brooks entries)",
+   "quote": "the sit-out filter for quiet markets (Nil's rule), the release blackout,\n  the cost check, the stop-distance check, the 1% daily stop and the 10% drawdown stop.",
+   "id": "strategies-qqq-pair-readme-12",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Warm-up history requirement",
+   "timeframe": "5-minute",
+   "context": "Live engine starts fresh daily",
+   "entry": "Feed last 20 sessions of 5-min bars first",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade that day if history load fails",
+   "quote": "the runner feeds it the last 20 sessions of 5-minute\n  bars first. If that fails it doesn't trade that day (alert in the log).",
+   "id": "strategies-qqq-pair-readme-13",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sharing QQQ with climax-bar strategy",
+   "timeframe": "intraday",
+   "context": "One position per ETF",
+   "entry": "Whichever strategy signals first takes QQQ",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pair trade held to 15:55 blocks climax-bar on QQQ rest of day",
+   "quote": "whichever signals first\n  takes QQQ, and a pair trade held to 15:55 keeps the climax-bar strategy out of QQQ for the rest of the day.",
+   "id": "strategies-qqq-pair-readme-14",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Reused data can only justify forward proof",
+   "timeframe": "",
+   "context": "Exits chosen from the same years tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-tuning on vault years 2025-2026",
+   "quote": "So this test can at best say\n\"worth a forward proof\". It cannot by itself show an edge; only new data can",
+   "id": "strategies-qqq-pair-readme-15",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registration and pass gates",
+   "timeframe": "",
+   "context": "Strategy testing process",
+   "entry": "Pass requires net profit, >=5/6 years up, beat random >=95% of 200 draws, DSR>=0.95, PBO<0.2, random-walk gate, >=300 trades, pair beats parts",
+   "stop": "",
+   "exit": "",
+   "avoid": "Changing rules after results",
+   "quote": "Written and committed BEFORE this test runs. Nothing below changes after a result; a fail is final.",
+   "id": "strategies-qqq-pair-readme-16",
+   "source": "knowledge-base/strategies/qqq_pair/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

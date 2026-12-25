@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+ "hash": "d4f131f65f0d2ecf",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:25:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules untested; ETF bar/tick/point conversions and thresholds marked O are the note-writer's. Day-type labels (strong trend day so far, range day, open important) not defined in rules.md. Daily-trend filter definition is proposed only. 60% and 70% odds are Brooks's Emini claims, not measured on ETFs. No instrument-specific results.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Final hour matters: institutional volume, trade daily trend direction late",
+   "timeframe": "5-min, daily",
+   "context": "Final 8-10 bars; daily bull/bear trend",
+   "entry": "Look for late rally (selloff) on 5-min in daily trend direction",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Daily bull (bear) trends are built from days that rally (sell off) in their final 8-10 bars, so on the 5-minute chart look for a late move in the daily trend's direction",
+   "id": "courses-brooks-trading-course-lessons-b03-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Final-hour fatigue and fast bars",
+   "timeframe": "5-min",
+   "context": "Final hour; big bars, far stops, bars flip in seconds",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not drop to 1-min or 15-sec charts to shrink risk",
+   "quote": "Do not drop to a 1-minute or 15-second chart to shrink risk; you will lose money",
+   "id": "courses-brooks-trading-course-lessons-b03-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late range is limit-order market: stop entries only",
+   "timeframe": "5-min",
+   "context": "Final hour in a trading range",
+   "entry": "Enter only with stops",
+   "stop": "",
+   "exit": "",
+   "avoid": "Never buy stops near range top or sell stops near range bottom",
+   "quote": "In the final hour, enter only with stops. Never buy with stops near the top of a range or sell with stops near the bottom.",
+   "id": "courses-brooks-trading-course-lessons-b03-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late big-bull-bar H&S buy: 60% scalp but negative math",
+   "timeframe": "5-min",
+   "context": "Late range, buy above big bull bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Big risk, no time for reward",
+   "quote": "A late head-and-shoulders buy above a big bull bar may scalp 60% of the time but has negative math: big risk, no time for reward.",
+   "id": "courses-brooks-trading-course-lessons-b03-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight range at 12:45 PT (bar 76): stop for the day",
+   "timeframe": "5-min",
+   "context": "4-5 sideways small-bodied tailed bars at 12:45 PT (~bar 76 ETF mapping, ours)",
+   "entry": "No new entries",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading the late tight range",
+   "quote": "A tight range at 12:45 PT (4-5 sideways, small-bodied, tailed bars) usually lasts to the close; wait for tomorrow",
+   "id": "courses-brooks-trading-course-lessons-b03-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "BTC / STC late trend entry",
+   "timeframe": "5-min",
+   "context": "Final hour; 2+ decent trend bars closing near extremes; best if starts after 12:30-12:35 PT (bar 73) unless strong trend day",
+   "entry": "Buy the close or (preferred) stop above such a bull bar; STC mirror; MA pullback or Low 2 can get in earlier",
+   "stop": "1 tick below any bear bar plus resting stop ~0.3 x R20 (4-8 ticks) below any bar",
+   "exit": "Scalp repeatedly or hold one swing; exit at close of biggest bar 5-6 bars in",
+   "avoid": "Runs starting before 12:30-12:35 PT on non-trend days",
+   "quote": "BTC = 2+ decent bull bars closing near their highs; buy the close or (Brooks's preference) on a stop above such a bar. Scalp repeatedly or hold one swing. STC is the mirror.",
+   "id": "courses-brooks-trading-course-lessons-b03-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early BTC/STC runs fail ~70%",
+   "timeframe": "5-min",
+   "context": "Run starting before 12:30-12:35 PT; exception strong trend day starting 11:55-12:05 PT can last to close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Early runs; early STC lasts <=6 bars",
+   "quote": "A BTC or STC that starts before 12:30-12:35 PT usually fails (about 70%) unless the day is a strong trend day, where it can start at 11:55-12:05 PT and last to the close. Early STC runs usually last no more than 6 bars",
+   "id": "courses-brooks-trading-course-lessons-b03-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Run-climax bar exit and late counter-trend short",
+   "timeframe": "5-min",
+   "context": "Biggest bar 5-6 bars into a late run (even 10-bar micro channel)",
+   "entry": "Counter: short after that bar plus a bear bar closing on its low",
+   "stop": "Candidate: beyond run extreme (untested proposal)",
+   "exit": "With-run: exit at its close or beyond next opposite bar",
+   "avoid": "Do not buy (sell) the climax bar",
+   "quote": "Do not buy (sell) it; exit at its close or beyond the next opposite bar.",
+   "id": "courses-brooks-trading-course-lessons-b03-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late test of the open on range days",
+   "timeframe": "5-min",
+   "context": "Range day, open in middle third; after 11 am PT (bar 55)",
+   "entry": "Sell reversals down above open (wedge, second signal, no doji); buy reversals up below; buy reversal from sell-vacuum test; or limit buy ~0.3 x ADR below open",
+   "stop": "Equal to limit distance (1R) for limit variant",
+   "exit": "Target the open (candidate: exit if stalls within 0.2 x R20, ours)",
+   "avoid": "Doji signal bars",
+   "quote": "On a range day, especially with the open in the middle third, there is a 70% chance of a test of the open after 11 am PT. Most range days close near the open (a daily doji).",
+   "id": "courses-brooks-trading-course-lessons-b03-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late exit set for longs",
+   "timeframe": "5-min",
+   "context": "After bar 67",
+   "entry": "",
+   "stop": "1 tick below any bear bar plus resting stop 4-8 ticks (~30% of bar, 0.3 x R20; 0.6 x R20 after big bars) below any bar; shorts mirror",
+   "exit": "",
+   "avoid": "Waiting only for a bear bar",
+   "quote": "Longs: 1 tick below any bear bar, plus a resting stop 4-8 ticks (about 30% of a bar) below any bar. Waiting for a bear bar alone can give back too much when a huge bear bar follows.",
+   "id": "courses-brooks-trading-course-lessons-b03-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Guardrail conflict: no new signal after 15:00 excludes preferred late trades",
+   "timeframe": "5-min",
+   "context": "Brooks's preferred runs start after bar 73 (15:30 ET)",
+   "entry": "Candidate variant: cutoff at bar 75 for BTC/STC and open-test only, flat 15:55",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "So our guardrail keeps exactly the entries Brooks calls low-odds and excludes the ones he prefers.",
+   "id": "courses-brooks-trading-course-lessons-b03-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B03.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

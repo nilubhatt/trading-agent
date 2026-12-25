@@ -1,0 +1,145 @@
+{
+ "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+ "hash": "ce2e96801b7b9f21",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:46:30+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not report per-year P&L, drawdowns, or separate long/short or time-of-day breakdowns; band-only version results given only as net total. Half-days unfiltered. Details in the linked full report not included.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Noise-band breakout from the open (band_vwap version) - FAILED",
+   "timeframe": "5-minute bars, decisions at half-hour bar closes 10:00-15:00",
+   "context": "Trend-day participation; sigma_t = mean of |close at t / day open - 1| over prior 14 sessions; Upper_t = max(open, prior close) x (1+sigma_t), Lower_t = min(open, prior close) x (1-sigma_t)",
+   "entry": "If flat and half-hour close above Upper_t, buy next bar open at market; below Lower_t, sell short. Re-entry allowed; one position per ETF",
+   "stop": "Initial stop max(Upper_t, VWAP) for longs (min(Lower_t, VWAP) shorts); skip if not on the right side of entry close or distance under 0.05% of price; stop never moved",
+   "exit": "At later half-hour check if close back inside trail level max(Upper_t, VWAP) (never loosens); flat by 15:55; no target",
+   "avoid": "FOMC days 13:30-14:30 no entries; release blackout; no trade until 14 sessions of history. Rule is off after failing",
+   "quote": "If flat and the close is above\n  Upper_t: buy at the next bar's open (market order, as the engine trades live). Below Lower_t: sell short.",
+   "id": "strategies-noise-band-breakout-readme-01",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise band sigma and band definition",
+   "timeframe": "5-minute",
+   "context": "Threshold grows through the day with the normal move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Upper_t = max(today's open, prior close) x (1 + sigma_t); Lower_t = min(today's open, prior close) x (1 - sigma_t).",
+   "id": "strategies-noise-band-breakout-readme-02",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size 0.05% account risk to initial stop",
+   "timeframe": "intraday",
+   "context": "Per Nil Dec 18",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size: risk 0.05% of the account to the initial stop (Nil, Dec 18), whole shares.",
+   "id": "strategies-noise-band-breakout-readme-03",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "SPY and QQQ same direction count as one bet",
+   "timeframe": "intraday",
+   "context": "Engine's Dec 16 lesson",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY and QQQ the same\n  way count as one bet (the engine's Dec 16 lesson).",
+   "id": "strategies-noise-band-breakout-readme-04",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise-band test result: failed",
+   "timeframe": "2016-2024",
+   "context": "band_vwap $11,886 on 1,597 trades, 35% wins, $92 avg win vs $39 avg loss; band $10,945; beat random 100%; lost on random walk; failed years up 6/9, DSR 0.53/0.42, PBO 0.29",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No re-tuning; rule stays off",
+   "quote": "They failed on years\nup (6/9, needs 7), deflated Sharpe (0.53 and 0.42, needs 0.95) and PBO (0.29, needs under 0.2).",
+   "id": "strategies-noise-band-breakout-readme-05",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit concentrated in QQQ",
+   "timeframe": "2016-2024",
+   "context": "QQQ $10.5-11.5k vs SPY ~$430; no year over 31% of profit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A QQQ-only version would need a new page and carry all trials in its deflated Sharpe",
+   "quote": "QQQ made\nalmost all of it ($10.5-11.5k); SPY about $430.",
+   "id": "strategies-noise-band-breakout-readme-06",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier opening-range tests failed",
+   "timeframe": "intraday",
+   "context": "Opening-range placeholder lost every year; 30-min ORB scalp lost under all stops/exits; first-candle ORB about zero; SPY 60-min ORB near miss; trend-day pullback failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fixed opening range / first-bar direction with fixed targets or tight stops",
+   "quote": "the opening-range placeholder lost every\nyear; the 30-minute opening-range breakout scalp (S6) lost under every stop and exit; the first-candle ORB\nreplication was about zero net",
+   "id": "strategies-noise-band-breakout-readme-07",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registration: fail is final",
+   "timeframe": "",
+   "context": "Pass needs net profit, 70% years up, no year >50%, beat random 95%, PBO <0.2, DSR >=0.95, fail random-walk gate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-tuning after a result",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-noise-band-breakout-readme-08",
+   "source": "knowledge-base/strategies/noise_band_breakout/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

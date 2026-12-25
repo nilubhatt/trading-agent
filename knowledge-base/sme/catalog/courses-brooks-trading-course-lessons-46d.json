@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+ "hash": "945d55cbba668e6e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:07:22+00:00",
+ "dropped_unquoted": 1,
+ "gaps": "All numbers are Emini examples (ticks/points) needing R20 translation for ETFs; candidate rules are untested and thresholds marked (O) are the note author's. Which lower high is 'major' is unclear per Brooks. The 50/50 second-leg trap figure is rough. Multi-day chart examples (11/3-11/13) fall outside intraday scope. No test results reported.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Major lower highs define the bear trend",
+   "timeframe": "5-min (Emini example)",
+   "context": "Bear trend / broad bear channel",
+   "entry": "",
+   "stop": "Bears trail stop above the most recent major lower high after each strong bear breakout",
+   "exit": "",
+   "avoid": "Above a major lower high it is a range or bull trend",
+   "quote": "Bears trail the stop above the most recent one after each strong bear breakout; which high is major is often unclear, and tight or wide choices are both fine if a stopped-out bear sells again on the next reversal down.",
+   "id": "courses-brooks-trading-course-lessons-46d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell minor lower highs in broad bear channel",
+   "timeframe": "5-min",
+   "context": "Broad bear channel, rallies below truly major lower highs",
+   "entry": "Sell limit orders at minor lower highs, scale in higher",
+   "stop": "Above the major lower high",
+   "exit": "Profit at prior low or about half a breakout below it",
+   "avoid": "Rallies above truly major lower highs",
+   "quote": "They sell limit orders at minor lower highs, scale in higher, keep the stop above the major high, and take only sell signals while rallies stay below truly major lower highs",
+   "id": "courses-brooks-trading-course-lessons-46d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60% of MTRs fail to become trends",
+   "timeframe": "5-min",
+   "context": "Even a 30-40 bar higher-low MTR in a broad bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "even a 30-40 bar higher-low MTR is still more likely a bull leg (60% of MTRs fail to become trends)",
+   "id": "courses-brooks-trading-course-lessons-46d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Second-leg trap probabilities",
+   "timeframe": "5-min / multi-day",
+   "context": "Broad bear channel behaves like a range sloped down",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling the close after a sell climax (disappointing follow-through)",
+   "quote": "rallies that make the chart Always In Long (60% for one more leg) still have about 40% for a fast major reversal back down, after which it is Always In Short with 60% for a measured move down",
+   "id": "courses-brooks-trading-course-lessons-46d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout-size ruler for longs and short targets",
+   "timeframe": "5-min",
+   "context": "Broad bear channel; measure how far each new low goes below prior low (examples 26, 24, 62 ticks)",
+   "entry": "Bulls limit-buy about one prior breakout depth (20-26 ticks in example) below prior low, trade small",
+   "stop": "About twice the biggest prior breakout (26 -> 52 ticks)",
+   "exit": "Bulls: prior low, reversal down or new high; bears: prior low or ~half a breakout below",
+   "avoid": "",
+   "quote": "Bulls limit-buy about that far below the prior low; bears take profits at the prior low or about half a breakout below it; stops go at about twice the biggest prior breakout",
+   "id": "courses-brooks-trading-course-lessons-46d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "If bear gaps, only sell; stairs allow long scalps",
+   "timeframe": "5-min",
+   "context": "Bear legs leaving gaps vs pullbacks overlapping breakout points",
+   "entry": "After stairs: bulls scalp longs from prior low",
+   "stop": "",
+   "exit": "Back to the breakout point or mid-leg",
+   "avoid": "Longs while bear legs leave gaps",
+   "quote": "If bear legs leave gaps, only sell: bears swing and bulls wait. Once pullbacks overlap breakout points (stairs), bulls can scalp longs from the prior low back to the breakout point or mid-leg, though selling is still better",
+   "id": "courses-brooks-trading-course-lessons-46d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bull stops and targets in bear channel",
+   "timeframe": "5-min",
+   "context": "Counter-trend longs in broad bear channel",
+   "entry": "Prefer second reversal up",
+   "stop": "Below support or just below a measured move down",
+   "exit": "At least 1-pt minimum scalp and 1-2x actual risk (1x only at 60%+), fixed 4 pts, 50% pullback or prior lower high, or swing exited on reversal down; aim higher in tall channel",
+   "avoid": "",
+   "quote": "Stops below support or just below a measured move down; targets at least a 1-point minimum scalp and 1-2 x actual risk (1 x only at 60%+), a fixed 4 points, a 50% pullback or prior lower high, or a swing exited on a reversal down",
+   "id": "courses-brooks-trading-course-lessons-46d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling in trades risk/reward for probability",
+   "timeframe": "5-min",
+   "context": "Stop not hit and premise still valid",
+   "entry": "Trade small; add at fixed intervals, halfway to stop, or above strong bull bar",
+   "stop": "Exit all at the stop",
+   "exit": "Target first entry price",
+   "avoid": "Bear breakout getting too big; beginners should not scale in",
+   "quote": "Trade small so total risk matches any other trade; add at fixed intervals, halfway to the stop, or above a strong bull bar; exit all at the stop.",
+   "id": "courses-brooks-trading-course-lessons-46d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Skip first entry, buy where scale-in bulls add",
+   "timeframe": "5-min",
+   "context": "Broad bear channel with scale-in bulls",
+   "entry": "Buy where scale-in bulls add",
+   "stop": "",
+   "exit": "Their first entry price",
+   "avoid": "",
+   "quote": "Brooks often skips the first entry and buys where the scale-in bulls add, targeting their first entry price.",
+   "id": "courses-brooks-trading-course-lessons-46d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Stop-out and re-entry example",
+   "timeframe": "5-min",
+   "context": "62-tick breakout vs 52-tick stop",
+   "entry": "Re-buy the reversal up",
+   "stop": "52 ticks",
+   "exit": "+45 ticks on re-entry",
+   "avoid": "",
+   "quote": "A 62-tick breakout stopped a 52-tick stop; re-buying the reversal up cut the net loss to about 7 ticks",
+   "id": "courses-brooks-trading-course-lessons-46d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide 2x-breakout stops vs $100 cap and costs",
+   "timeframe": "5-min",
+   "context": "Translating Emini numbers to ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 52-tick-style stop (bl-46D-055) makes the position very small under the $100 cap and may make the 1-point minimum scalp uneconomic after ETF costs (#7).",
+   "id": "courses-brooks-trading-course-lessons-46d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

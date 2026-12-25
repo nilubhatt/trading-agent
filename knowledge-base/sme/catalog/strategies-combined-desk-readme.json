@@ -1,0 +1,267 @@
+{
+ "source": "knowledge-base/strategies/combined_desk/README.md",
+ "hash": "e04e818b861c2a6e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:43:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry/stop/exit details of each part are on their own pages, not here. Per-part trade counts and Sharpe values are not given except deflated Sharpe. Weekly release list is not specified. Contribution of h2 and early_extreme_reversal individually not stated.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Combined desk v1 failed (final)",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Mix of noise_band_breakout, trend_repeat, h2_trend_pullback, early_extreme_reversal with day-kind selector",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No re-tuning of this mix or selector; fail is final",
+   "quote": "Both desk versions failed 3 of 9 pass rules: deflated Sharpe (desk_open 0.30, desk_pct 0.22; needs 0.95",
+   "id": "strategies-combined-desk-readme-01",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Mix did not beat its best part",
+   "timeframe": "2016-2024",
+   "context": "desk_open $9,913 vs noise-band breakout alone $11,886; desk_pct $7,469 vs $9,796",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"the mix adds\" (desk_open $9,913 vs the noise-band breakout alone $11,886;",
+   "id": "strategies-combined-desk-readme-02",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise-band breakout carries the desk",
+   "timeframe": "2016-2024",
+   "context": "Noise band made $10.9k inside the desk; other three parts lost about $1k together; dropping trend_repeat would have made $10.8k",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the noise-band breakout carries the desk ($10.9k of the $9.9k; the other three parts",
+   "id": "strategies-combined-desk-readme-03",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Selector helped vs no selector",
+   "timeframe": "2016-2024",
+   "context": "Desk $9.9k and 8/9 years up vs same mix every day $7.1k and 5/9; noise band 6/9 years became 8/9",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The selector helped the mix (desk $9.9k and 8/9 years vs the same\nmix every day $7.1k and 5/9)",
+   "id": "strategies-combined-desk-readme-04",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Desk passed other rules",
+   "timeframe": "2016-2024",
+   "context": "Net positive, 8/9 (open) and 7/9 (pct) years up, beat random 100% of 200 draws, PBO 0.05, no day stops or halts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "beat random entries in\n100% of 200 draws, PBO 0.05, honest on the random walk, no year over half the total, no day stops or halts.",
+   "id": "strategies-combined-desk-readme-05",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Gap past sizing price breaks risk budget",
+   "timeframe": "5-minute",
+   "context": "2 QQQ trades risked $50.81 and $58.93 vs $50 budget because the open gapped past the sizing price",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "2 QQQ trades risked $50.81 and $58.93 against the $50 budget:\nthe open gapped past the sizing price",
+   "id": "strategies-combined-desk-readme-06",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Benchmarks: SPY buy-hold and $10k account",
+   "timeframe": "daily, 2016-2024",
+   "context": "SPY buy-and-hold on fresh $100k each year made ~$141k over 9 years; desk at $10k made $983, 9/9 years up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY buy-and-hold on the same fresh $100,000 each year made about $141k over the 9 years.\nA $10,000 account works mechanically ($983 over 9 years, 9/9 years up).",
+   "id": "strategies-combined-desk-readme-07",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Day-kind classification at 09:30 ET",
+   "timeframe": "daily + first 5-minute open",
+   "context": "First match: shock (SPY prior range >=2.5x 20-session mean range or SPY open >=1.5% from prior close); trend_likely (gap_atr>=0.5, NR7 or inside yesterday); range_likely (gap_atr<0.25 and yesterday trend or wide day); neutral; no kind if <21 sessions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No new entries with fewer than 21 completed sessions",
+   "quote": "2. **trend_likely**: gap_atr >= 0.5, or yesterday was NR7, or yesterday was an inside day.",
+   "id": "strategies-combined-desk-readme-08",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Day-kind definitions",
+   "timeframe": "daily",
+   "context": "ATR = mean true range of 14 sessions ending yesterday; gap_atr=|open-prior close|/ATR; trend day = |close-open|>=0.75 ATR closing in outer 20% of range; wide day = TR>=1.25x prior 14-session ATR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "trend day = yesterday |close - open| >= 0.75 x ATR and it closed in the outer 20% of its range in that direction",
+   "id": "strategies-combined-desk-readme-09",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Selector table",
+   "timeframe": "5-minute",
+   "context": "shock: noise_band_breakout only; trend_likely: noise band, trend_repeat, h2; range_likely: early_extreme_reversal; neutral: noise band, h2, early_extreme_reversal; no kind: nothing",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| range_likely | early_extreme_reversal |",
+   "id": "strategies-combined-desk-readme-10",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Brooks/Crabel day-kind rationale",
+   "timeframe": "daily",
+   "context": "Large gaps often lead to trend days; NR7/inside days precede range expansion; after trend day most next days go sideways in two legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks 42C: after a trend day, most next days go sideways in two legs; after a range day a strong break fails often.",
+   "id": "strategies-combined-desk-readme-11",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Desk risk and sizing",
+   "timeframe": "intraday",
+   "context": "Risk 0.05% of account per trade, whole shares, cap 30 trades/day, one position per ETF, one index bet per direction, no entries 30 min before to 10 min after releases",
+   "entry": "",
+   "stop": "",
+   "exit": "desk_pct target 2R = 0.1% of account; desk_open no target, stop never moves",
+   "avoid": "",
+   "quote": "Size: risk 0.05% of the account per trade (Nil, Dec 18), whole shares, hard cap 30 trades a day.",
+   "id": "strategies-combined-desk-readme-12",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Excluded parts",
+   "timeframe": "5-minute",
+   "context": "Late-day range breakout lost 7 of 9 years; gap-day EMA 21 trades in 9 years; climax-range fade failed review; sector/commodity ETFs set aside",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Left out: late-day range breakout (lost in 7 of 9 years), gap-day EMA (21 trades in 9 years), climax-range\nfade (failed review)",
+   "id": "strategies-combined-desk-readme-13",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Combining failed rules rarely wins",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Putting failed rules together rarely makes a winner.",
+   "id": "strategies-combined-desk-readme-14",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "How a new part joins",
+   "timeframe": "",
+   "context": "New strategy must be net positive and beat random >=95% on its own page; then new desk page (v2...) written before combined run; deflated Sharpe counts all trials; reviewers, vault needs Nil's yes, live needs signature",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No second mix chosen from v1 result",
+   "quote": "No second mix is chosen from the v1 result. The desk waits for new strategies from the senior expert's\nnightly list",
+   "id": "strategies-combined-desk-readme-15",
+   "source": "knowledge-base/strategies/combined_desk/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

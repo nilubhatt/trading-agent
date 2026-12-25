@@ -1,0 +1,118 @@
+{
+ "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+ "hash": "c596b9d6a013148e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:34:07+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not define the setup itself (what an 'early extreme' is, entry trigger, stop placement, 'mid' vs 'close' targets); those are in knowledge-base/strategies/early_extreme_reversal/README.md, not provided. Random-walk gate and 'beat random' methods not explained. 2025-2026 untested (locked).",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Early-extreme reversal after 11:00 failed history test",
+   "timeframe": "intraday, after 11:00",
+   "context": "Design years 2016-2024, settings v5, risk 0.05% ($50 on $100k), fixed stop, costs and stop slippage counted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-early-extreme-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting check: PBO 0.39 vs needed <0.2",
+   "timeframe": "",
+   "context": "2 versions tested; 3481 trials counted for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.39 (needs under 0.2). Trials counted for deflated Sharpe: 3481.",
+   "id": "research-patterns-early-extreme-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "'mid' version results",
+   "timeframe": "intraday",
+   "context": "191 trades, 37% win rate, net -$95, 4/9 years up, beat random 48%, deflated Sharpe 0.00",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop loss 117, setup no longer valid 66, flat by close 8",
+   "avoid": "",
+   "quote": "| mid | -$95 | 191 | 37% | -$0 | 4/9 | 48% | 0.00 | ok | no |",
+   "id": "research-patterns-early-extreme-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "'close' version results",
+   "timeframe": "intraday",
+   "context": "191 trades, 28% win rate, net -$562, avg trade -$3, 4/9 years up, beat random 38%",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop loss 129, flat by close 62",
+   "avoid": "",
+   "quote": "| close | -$562 | 191 | 28% | -$3 | 4/9 | 38% | 0.00 | ok | no |",
+   "id": "research-patterns-early-extreme-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Net by ETF: QQQ lost most, SPY positive",
+   "timeframe": "intraday",
+   "context": "mid: IWM +$142, QQQ -$740, SPY +$502; close: IWM -$167, QQQ -$638, SPY +$242. Avg cost $1 = 1% of risk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "IWM $142, QQQ -$740, SPY $502",
+   "id": "research-patterns-early-extreme-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Losing years 2019-2022",
+   "timeframe": "",
+   "context": "Both versions lost 2019-2022 and 2024; gains in 2016-2018 and 2023",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2021 | -$439 | -$492 |",
+   "id": "research-patterns-early-extreme-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+ "hash": "2aa8513f0f387519",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:16:30+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary of Emini charts; no tested results on ETFs. Stops/targets for most setups not given by Brooks; numeric thresholds in candidate rules are analyst's own (marked O). Test-of-open window ambiguous (final 2 hours vs midday). Swing window 90 vs 120 min conflicts with 48A. 60-min EMA on 5-min bars is approximate. Panel 3 text of buy-climax slide not captured. Wide stop variant for gap short may not fit risk cap.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Context matters less on the open; odds distorted",
+   "timeframe": "5-minute, open",
+   "context": "Opening bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Setups that look unlikely work more often than expected and likely ones less often.",
+   "id": "courses-brooks-trading-course-lessons-48c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Daily TTR implies range day that tests the open",
+   "timeframe": "daily context, 5-minute execution",
+   "context": "Daily chart of dojis and two-day reversals",
+   "entry": "Sell a reversal far above the open; buy a bounce from the open",
+   "stop": "",
+   "exit": "Target a test of the open (final 2 hours per slide; midday per review)",
+   "avoid": "",
+   "quote": "If the daily chart is dojis and two-day reversals, strong moves reverse and the day tries to close near its open, so sell a reversal far above the open and buy a bounce from the open.",
+   "id": "courses-brooks-trading-course-lessons-48c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bear breakout below daily TTR probably fails",
+   "timeframe": "daily",
+   "context": "Big bear breakout below a daily tight trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big bear breakout below a daily TTR probably fails and leads to an early low tomorrow",
+   "id": "courses-brooks-trading-course-lessons-48c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy early selloffs after daily bull run",
+   "timeframe": "daily context, 5-minute execution",
+   "context": "Several daily bull bars (example had 4); today likely early low, close near high",
+   "entry": "Buy early selloffs / failed bear breakout on the open, even at a strong bear close",
+   "stop": "Not specified",
+   "exit": "Not specified; day expected to close near its high",
+   "avoid": "",
+   "quote": "90% of a bull day's low tail comes from an early selloff, a failed bear breakout on the open, so buy early selloffs, even at a strong bear close.",
+   "id": "courses-brooks-trading-course-lessons-48c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell reversals down after daily bear run",
+   "timeframe": "daily context, 5-minute execution",
+   "context": "Run of daily bear bars without bull bodies",
+   "entry": "Sell reversals down from an early failed rally high",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "A run of bear bars without bull bodies means an early high from a failed rally, and selling reversals down",
+   "id": "courses-brooks-trading-course-lessons-48c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Double top at 60-minute EMA (second-entry sell)",
+   "timeframe": "5-minute with 60-minute EMA",
+   "context": "Strong opening rally into the 60-minute EMA",
+   "entry": "Sell the double top as second entry (candidate: sell stop below second good bear signal bar)",
+   "stop": "Candidate: above the higher top",
+   "exit": "Candidate: 2R (analyst's threshold, untested)",
+   "avoid": "60-min S/R gives few 5-min signals",
+   "quote": "even a very strong opening rally can reverse at the 60-minute EMA. A double top there is a second-entry sell.",
+   "id": "courses-brooks-trading-course-lessons-48c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong opening move reverses ~50%",
+   "timeframe": "5-minute, open",
+   "context": "Any strong opening move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any strong opening move has about a 50% chance to reverse",
+   "id": "courses-brooks-trading-course-lessons-48c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Yesterday's climax: 50/75/25 odds",
+   "timeframe": "5-minute, first 2 hours (bars 1-24)",
+   "context": "Yesterday ended in tight bull channel into close (buy climax); sell climax mirrors",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bull-inertia hold-to-close may be inappropriate after a climax (possible conflict with F20)",
+   "quote": "today has a 50% chance of follow-through buying in the first 2 hours. It has a 75% chance of at least 2 hours sideways to down, starting by the end of the 2nd hour, and a 25% chance of an early reversal into an opposite trend.",
+   "id": "courses-brooks-trading-course-lessons-48c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-up bear bar 1 short (trend from the open)",
+   "timeframe": "5-minute, open",
+   "context": "Big gap up; bar 1 is big bear bar closing on its low",
+   "entry": "Sell below bar 1 or bar 2; re-sell after stop-out",
+   "stop": "Tight above bar 1, or wider (exit only on consecutive big bull bars); must fit risk cap",
+   "exit": "Not specified by source; candidate X12 or 2R",
+   "avoid": "",
+   "quote": "A big gap up with a big bear bar 1 closing on its low is a possible bear trend from the open. Sell below bar 1 or bar 2. Re-sell after a stop-out.",
+   "id": "courses-brooks-trading-course-lessons-48c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Two consecutive big trend bars rule out opposite trend day",
+   "timeframe": "5-minute, open",
+   "context": "Two consecutive big trend bars on the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Avoid setups needing the opposite trend day",
+   "quote": "Two consecutive big trend bars on the open make the opposite trend day unlikely",
+   "id": "courses-brooks-trading-course-lessons-48c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-up pullback to MA flag buy",
+   "timeframe": "5-minute",
+   "context": "Big gap up pulling back to the MA",
+   "entry": "Buy double bottom or wedge bull flag at the MA",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "A big gap up often pulls back to the MA as a double bottom or wedge bull flag, which is a buy",
+   "id": "courses-brooks-trading-course-lessons-48c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Example entry/exit mechanics",
+   "timeframe": "5-minute",
+   "context": "Strong opening moves",
+   "entry": "Buy limits below a second bull bar; buy close of follow-through or third strong bars",
+   "stop": "",
+   "exit": "Exit longs on two strong bear bars",
+   "avoid": "Wait when price is far above the MA after dojis",
+   "quote": "buy limits below a second bull bar",
+   "id": "courses-brooks-trading-course-lessons-48c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First swing: 90% of days, half fail",
+   "timeframe": "5-minute, first 90 minutes (bars 1-18)",
+   "context": "Opening swings",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "90% of days have a swing that starts in the first 90 minutes, but the first swing fails about half the time and an opposite swing follows. If a range is likely, expect 2-3 hours each way",
+   "id": "courses-brooks-trading-course-lessons-48c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Range leg vs trend signs",
+   "timeframe": "5-minute",
+   "context": "Classifying the opening move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "**Signs of a range leg:** bad follow-through, three buy climaxes, a wedge, deep pullbacks.",
+   "id": "courses-brooks-trading-course-lessons-48c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "After tight-channel selloff",
+   "timeframe": "5-minute",
+   "context": "Tight bear channel selloff",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A tight-channel selloff often goes sideways for hours. Resumption is slightly favored, and a reversal up is usually minor",
+   "id": "courses-brooks-trading-course-lessons-48c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

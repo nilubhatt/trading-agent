@@ -1,0 +1,166 @@
+{
+ "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+ "hash": "2b2461e4e44a4a39",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:47:11+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source reports only headline results (13 trades); per-ETF/side breakdown is in a separate report not included. CPI, jobs and megacap earnings days were not filtered as they are untagged. Signal-bar definition for long side is only 'mirror'.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Opening reversal at 60-min EMA, double top/bottom second entry (FAILED test)",
+   "timeframe": "5-minute bars, first two hours (bars 1-24, entry by 11:35 open)",
+   "context": "Open far from EMA60 (20-period EMA of 60-min closes): short when open <= EMA60 - 0.5xR20; long mirror when open >= EMA60 + 0.5xR20. R20 = mean range of last 20 5-min bars. Ordinary days only.",
+   "entry": "H1 fixed inside [EMA60-0.25xR20, EMA60+0.5xR20] after a 0.5xR20 pullback; H2 within 0.25xR20 of H1; first good bear signal bar (body>=40%, close lower third) among H2 bar + next 3; next bar closes below signal low -> short at following open.",
+   "stop": "1 cent above highest high since H1; fixed; skip if risk > 1.5xR20.",
+   "exit": "2R target from trigger close (bar close through by 1 cent, out next open), else 15:55.",
+   "avoid": "H1 above band (no setup today); FOMC days, opens >=1.5% from prior close, days after outsized day (range > 2.5x 20-day avg).",
+   "quote": "Only 13 trades in nine years (needs 300): rule -$169 (23% wins, 2/9 years up, beat random 22%), control -$24.",
+   "id": "strategies-opening-ema60-double-readme-01",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Result: setup almost never occurs",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Test run Dec 22 2026; failed, final, no re-tuning.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A morning double test of the 60-minute EMA after opening on its far side almost never lines up.",
+   "id": "strategies-opening-ema60-double-readme-02",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day's extreme set early",
+   "timeframe": "intraday",
+   "context": "Own open measurements cited as motivation.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the day's high or low is in by 10:05 on 69% of days\nversus 37% on a random walk",
+   "id": "strategies-opening-ema60-double-readme-03",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier related reversal tests showed no edge",
+   "timeframe": "intraday",
+   "context": "candle_at_level and false_break_fade at prior-day, opening-range, VWAP levels: no edge; Q14f lost on XLE/XLK; early-extreme reversal after 11:00 failed (~1/3 won).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The early-extreme reversal after 11:00 failed because probes of the day's extreme usually kept going\n  (only about a third won",
+   "id": "strategies-opening-ema60-double-readme-04",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Q21 opening climax reversal pre-check on index ETFs",
+   "timeframe": "5-minute",
+   "context": "Used 5-min EMA and prior-day/week/month levels; negative but not significant.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Q21s_5: IWM -9.4 bps (t -1.56), QQQ -3.5 (t -0.63), SPY +0.9 (t 0.16).",
+   "id": "strategies-opening-ema60-double-readme-05",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Size 0.05% risk per trade",
+   "timeframe": "intraday",
+   "context": "Whole shares, engine fill buffer, $50,000 notional cap.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size: risk 0.05% of the account ($50 on $100,000), whole shares, with the engine's fill buffer",
+   "id": "strategies-opening-ema60-double-readme-06",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Correlated index signals count as one bet",
+   "timeframe": "intraday",
+   "context": "One trade per ETF per day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Same-direction SPY/QQQ/IWM signals count as one bet",
+   "id": "strategies-opening-ema60-double-readme-07",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Release blackout",
+   "timeframe": "intraday",
+   "context": "Engine rule around news releases.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No entries 30 min before to 10 min after a release.",
+   "quote": "no entries 30 minutes before to 10 after a release",
+   "id": "strategies-opening-ema60-double-readme-08",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for strategy tests",
+   "timeframe": "2016-2024 design years",
+   "context": "Net profit after costs, >=7/9 years up, beat random >=95% of 200 draws, PBO<0.2, deflated Sharpe>=0.95, fail random-walk gate, >=300 trades; fail is final.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-opening-ema60-double-readme-09",
+   "source": "knowledge-base/strategies/opening_ema60_double/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

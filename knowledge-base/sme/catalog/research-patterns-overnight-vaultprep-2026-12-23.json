@@ -1,0 +1,98 @@
+{
+ "source": "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md",
+ "hash": "798ab110c3db94ea",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:38:02+00:00",
+ "dropped_unquoted": 1,
+ "gaps": "Source gives no entry time or rules for the overnight hold, no stop logic, and does not define 'the pair', CR1, CR2, or units of the 2024 figures. Overnight holding conflicts with the system's flat-by-close rule; source does not address this. Locked 2025-2026 results not yet reported.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Overnight hold MAIN (sell at the open) test result 2016-2024",
+   "timeframe": "overnight, daily",
+   "context": "Design years 2016-2024; $5,000 per fund in SPY, QQQ, IWM; 2025-2026 locked",
+   "entry": "Not stated in source (overnight hold)",
+   "stop": "Not stated; 10% stop never hit",
+   "exit": "Sell at the open",
+   "avoid": "",
+   "quote": "| MAIN sell at the open (judged) | $11,416 | $1,268 | 8/9 | -$1,424 | 1.33 | 0 | never | $2,732 | -$1,360 | 0 |",
+   "id": "research-patterns-overnight-vaultprep-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overnight hold variant: never sell at the open (out at 15:55)",
+   "timeframe": "multi-day, exit 15:55",
+   "context": "Same design years 2016-2024, $5,000 a fund",
+   "entry": "Not stated",
+   "stop": "Not stated; 10% stop never hit",
+   "exit": "Out at 15:55 instead of selling at the open",
+   "avoid": "Weaker than MAIN: $980/yr vs $1,268, 6/9 years up, worst drop -$2,692, Sharpe 0.63",
+   "quote": "| Never sell at the open (out at 15:55) | $8,817 | $980 | 6/9 | -$2,692 | 0.63 | 0 | never | $2,444 | -$2,078 | 0 |",
+   "id": "research-patterns-overnight-vaultprep-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Worst nights for MAIN overnight hold",
+   "timeframe": "overnight",
+   "context": "Largest single-night losses cluster in 2020 and 2024 shocks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MAIN sell at the open (judged): 2020-02-24 -$494, 2024-08-05 -$436, 2020-09-08 -$359, 2024-02-13 -$318, 2024-08-02 -$312",
+   "id": "research-patterns-overnight-vaultprep-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Worst nights for never-sell-at-open variant",
+   "timeframe": "overnight/multi-day",
+   "context": "Worst losses up to -$616 per night",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Never sell at the open (out at 15:55): 2020-09-03 -$616, 2018-02-05 -$558, 2020-10-28 -$517, 2020-02-24 -$494, 2020-02-25 -$465",
+   "id": "research-patterns-overnight-vaultprep-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Multiple-testing count",
+   "timeframe": "",
+   "context": "Fresh test count 16 after this run; old count on record 3554",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fresh count after this run: 16 (old count on record: 3554).",
+   "id": "research-patterns-overnight-vaultprep-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

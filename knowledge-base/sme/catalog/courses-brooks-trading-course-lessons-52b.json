@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+ "hash": "ba03adad985c7e43",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:23:35+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is paraphrased notes on a Brooks video. Numeric thresholds in R20 units, the minimum scalp, 'late in session' (bar 66+) and the tight-range definition are the analyst's own mappings (O); Brooks gave only Forex/Emini distances. Exit bar counts vary (2nd, 3rd, 3rd-4th bar; 2-5 bars) and are kept as variants. The parabolic wedge count is unresolved. No timeframe or instrument is specified. No backtest results; the 90% figure is Brooks's claim and untested. Profit targets for most setups and the stop for the trapped-traders counter-trade are unspecified.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Premise change: trend became trading range, so change style",
+   "timeframe": "intraday bars (not specified)",
+   "context": "A trend leg goes sideways with tails and dojis, or 'big up, big down'.",
+   "entry": "Stop with-trend buying at any price. Buy low, sell high.",
+   "stop": "While still always-in, exiting is optional and the resting stop may be relied on.",
+   "exit": "Exiting is OK once the premise has changed.",
+   "avoid": "Buying at any price after the market has become a range.",
+   "quote": "A bear trend that goes sideways with tails and dojis, or \"big up, big down\", is a trading range. Stop buying at any price and buy low, sell high.",
+   "id": "courses-brooks-trading-course-lessons-52b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout: first pullback will be bought",
+   "timeframe": "intraday bars",
+   "context": "Double bottom (DB) after a double top (DT), with a strong breakout.",
+   "entry": "Buy the close of the breakout bar or of its follow-through bar.",
+   "stop": "Below the DB low.",
+   "exit": "Not specified on the slide.",
+   "avoid": "Not specified.",
+   "quote": "Strong BO: 1st PB Will Be Bought (03:00-04:39): DB after DT, buy the close of the BO or FT bar, stop below the DB low",
+   "id": "courses-brooks-trading-course-lessons-52b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Disappointment management by a single scale-in",
+   "timeframe": "intraday bars",
+   "context": "A reasonable entry gets disappointing follow-through.",
+   "entry": "Scale in once, at least one minimum scalp away. Sell-the-close entries add 1-2x by limit. Deep pullbacks add 2-3x above a reversal bar.",
+   "stop": "Total risk no more than a normal trade.",
+   "exit": "Exit both units at the first entry price, or at the average price if very disappointed.",
+   "avoid": "Scaling in unless the add is pre-budgeted.",
+   "quote": "Scale in once, at least a minimum scalp away: 1-2x by limit for sell-the-close entries, 2-3x above a reversal bar for a deep pullback.",
+   "id": "courses-brooks-trading-course-lessons-52b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-ins only in pre-budgeted form",
+   "timeframe": "intraday",
+   "context": "$100 risk cap.",
+   "entry": "All units share one stop.",
+   "stop": "Total risk <= $100, measured from the first entry's stop.",
+   "exit": "",
+   "avoid": "Adding units beyond the budget.",
+   "quote": "all units share one stop, total <= $100 from the first entry's stop",
+   "id": "courses-brooks-trading-course-lessons-52b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakeven limit fill behavior",
+   "timeframe": "intraday",
+   "context": "Exiting a scaled-in or disappointed position at breakeven.",
+   "entry": "",
+   "stop": "",
+   "exit": "The limit fills only if price trades through it. Disappointed traders raise it a tick or two.",
+   "avoid": "Assuming a touch fills the limit.",
+   "quote": "A breakeven limit fills only if price trades through it, and disappointed traders raise it a tick or two",
+   "id": "courses-brooks-trading-course-lessons-52b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trapped twice = reversal",
+   "timeframe": "intraday bars",
+   "context": "Bears sold the close. They fail to exit at their entry, raise the limit, and fail again.",
+   "entry": "Other side: buy where the trapped traders exit, by limit at the close or on a stop above a pair of bull bars.",
+   "stop": "Not specified.",
+   "exit": "Expect a reversal and at least two legs the other way.",
+   "avoid": "Staying on the trapped side waiting for the stop.",
+   "quote": "Bears who fail to exit at their close, raise the limit and fail again give up, and that usually creates a reversal and at least two legs the other way.",
+   "id": "courses-brooks-trading-course-lessons-52b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "If trapped, take the loss at market",
+   "timeframe": "intraday",
+   "context": "You are on the trapped side.",
+   "entry": "",
+   "stop": "Do not wait for the stop.",
+   "exit": "Exit at the market.",
+   "avoid": "Waiting for the resting stop.",
+   "quote": "If you are still on the trapped side, take the loss at the market rather than wait for the stop.",
+   "id": "courses-brooks-trading-course-lessons-52b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tests of entry: about 90% exit without loss (Brooks claim)",
+   "timeframe": "intraday bars",
+   "context": "A reasonable entry reverses immediately. Managed with an appropriate stop plus a scale-in.",
+   "entry": "",
+   "stop": "Appropriate (often wide) stop.",
+   "exit": "Price usually returns near the entry within 1-3 bars, otherwise within about 20, sometimes 10-30 bars. A test means near the entry, not through it.",
+   "avoid": "",
+   "quote": "correct management (appropriate stop plus scale-in) gets you out without a loss about 90% of the time. The test usually comes within 1-3 bars, otherwise within about 20, and sometimes 10-30 bars later.",
+   "id": "courses-brooks-trading-course-lessons-52b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "90% claim not yet verified under the $100 cap",
+   "timeframe": "intraday",
+   "context": "Wide stops under the $100 cap mean small share counts.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming the 90% applies to single-entry trades.",
+   "quote": "the claim must be measured for single-entry and pre-budgeted versions separately, not assumed.",
+   "id": "courses-brooks-trading-course-lessons-52b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit choices for disappointed buy-the-close bulls",
+   "timeframe": "intraday bars",
+   "context": "Long from buying the close, then bear bars appear.",
+   "entry": "",
+   "stop": "Hold and rely on the stop if the bear bars are small and the selloff is weaker than the rally.",
+   "exit": "Options: breakeven limit after a big bear bar; below a micro DT or a bear bar on its low; below the bear bar after a parabolic wedge; on the 2nd, 3rd or 4th big bear close below its midpoint.",
+   "avoid": "",
+   "quote": "or hold and rely on the stop when the bear bars are small and the selloff is weaker than the rally",
+   "id": "courses-brooks-trading-course-lessons-52b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Strong reversal: exit early, before the stop",
+   "timeframe": "intraday bars",
+   "context": "2-5 big bear bars with good reversal context make the market always-in short.",
+   "entry": "",
+   "stop": "Do not wait for the stop.",
+   "exit": "Exit longs by the close of the third bear bar closing on its low. No need to see the topping pattern. Expect at least 10 bars and two legs down. Can buy again later.",
+   "avoid": "Letting losses grow.",
+   "quote": "2-5 big bear bars with good reversal context make the market always-in short. Exit longs by the close of the third bear bar closing on its low, without waiting for the stop and without needing to see the topping pattern.",
+   "id": "courses-brooks-trading-course-lessons-52b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Appropriate stops are wide; size down instead",
+   "timeframe": "intraday",
+   "context": "Stops go below the DB low, above the bear reversal top, or below the range bottom when buying a likely range top.",
+   "entry": "",
+   "stop": "Structural (wide) stop. Reduce size to stay within $100.",
+   "exit": "",
+   "avoid": "Tightening stops to fit the risk cap.",
+   "quote": "Under our $100 cap that means smaller size, not tighter stops",
+   "id": "courses-brooks-trading-course-lessons-52b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Three reasonable stops for one buy-the-close entry",
+   "timeframe": "intraday",
+   "context": "Buy-the-close entry out of a tight range.",
+   "entry": "",
+   "stop": "Tight-range low, breakout bar, or bull swing low.",
+   "exit": "",
+   "avoid": "",
+   "quote": "three \"all reasonable\" stops for one buy-the-close entry (tight-range low, breakout bar, bull swing low)",
+   "id": "courses-brooks-trading-course-lessons-52b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Patient holds versus a bar-6 exit",
+   "timeframe": "intraday bars",
+   "context": "A bull relying on the stop after disappointment got out about 7 bars later. Tests can take up to 20 bars, which is in tension with X75's bar-6 market exit.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks says a patient bull relying on the stop got out about 7 bars later",
+   "id": "courses-brooks-trading-course-lessons-52b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): trapped-twice detection",
+   "timeframe": "intraday bars",
+   "context": "Analyst's (O) quantification.",
+   "entry": "Counter-entry: buy on a stop above a pair of bull bars closing in their upper third, or by limit at the close + 0.1-0.2 x R20.",
+   "stop": "",
+   "exit": "A short exits at market at the next close, or 1 tick above the 2nd bull bar.",
+   "avoid": "Scalp-target versions are gated by #7.",
+   "quote": "Detect: after a sell-the-close entry, two retests stop within 0.2 x R20 of the entry close without trading through (O).",
+   "id": "courses-brooks-trading-course-lessons-52b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): premise-to-range switch",
+   "timeframe": "intraday bars",
+   "context": "Analyst's (O) trigger.",
+   "entry": "Turn on F80: no buys in the upper third, no sells in the lower third. Block new with-trend close entries until a second leg completes.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trigger: an intraday bull leg >= 4 x R20 followed by a retracement >= 2/3 (O), or >= 5 bars down with growing bear bodies.",
+   "id": "courses-brooks-trading-course-lessons-52b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate filters for buy/sell-the-close entries",
+   "timeframe": "intraday bars",
+   "context": "B41/B85 entries.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji closes; a tight channel with a big tail and no follow-through after the new high; two-leg moves with two buy climaxes (low quality).",
+   "quote": "Skip a doji close. Do not count a tight channel with a big tail and no follow-through after the new high as a close trend. Flag two-leg moves with two buy climaxes as low quality.",
+   "id": "courses-brooks-trading-course-lessons-52b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

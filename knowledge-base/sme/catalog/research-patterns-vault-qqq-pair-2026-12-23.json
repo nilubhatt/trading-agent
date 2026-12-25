@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+ "hash": "43ec9be21d6e216c",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:42:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no entry/stop/exit rules for the noise-band or Brooks components; those are in the referenced plan file (vault-plan-qqq-pair.md). Difference between 'as tested' and 'live version' is not explained. Meaning of 'skipped_open' not defined. Timeframe (5-min etc.) not stated.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair out-of-sample (locked years) result: held up",
+   "timeframe": "intraday; sessions 2025-01-02 to 2026-12-21 (494)",
+   "context": "Plan fixed before run; $50 risk/trade (0.05% of $100k), spread, fees, stop slippage included",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Judged version (as first tested): net $2,588, beat random entries in 96% of 200 draws.",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair as tested: stats",
+   "timeframe": "intraday, 2025-2026",
+   "context": "431 trades, 42% win rate, 46% green days, worst drop -$759, Sharpe 1.02, $1,320/yr",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Pair, as tested (judged) | $1,320 | $2,588 | 431 | 42% | 46% | -$759 | 1.02 |",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise-band component alone carried the result",
+   "timeframe": "intraday, 2025-2026",
+   "context": "Net $2,195, 307 trades, 36% win, worst drop -$1,249, Sharpe 0.86; 2025 -$459, 2026 +$2,654",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Noise-band part alone | $1,120 | $2,195 | 307 | 36% | 40% | -$1,249 | 0.86 |",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Brooks component alone lost money",
+   "timeframe": "intraday, 2025-2026",
+   "context": "Net -$605, 234 trades, 47% win, Sharpe -0.58; negative both years (-$438, -$167)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Brooks part alone | -$309 | -$605 | 234 | 47% | 47% | -$957 | -0.58 |",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Live version of pair underperformed judged version",
+   "timeframe": "intraday, 2025-2026",
+   "context": "Live version (not judged): net $1,306, 413 trades, 37% win, Sharpe 0.62, worst drop -$957",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Pair, live version (not judged) | $666 | $1,306 | 413 | 37% | 43% | -$957 | 0.62 |",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Locked-year results weaker than design years and uneven by year",
+   "timeframe": "2016-2024 design vs 2025-2026",
+   "context": "Design Sharpe 1.27, $1,972/yr; locked 2025 only $350 vs 2026 $2,238",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years for comparison: Sharpe 1.27, worst drop -$2,237 (2016-2024), $1,972 a year (2019-2024).",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold comparison",
+   "timeframe": "2025-2026",
+   "context": "Buy-and-hold $100k made $26,566 with worst drop -$19,454",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY bought and held, same dates: $26,566, worst drop -$19,454.",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Component overlap",
+   "timeframe": "intraday",
+   "context": "Both components traded on 107 days; open skipped NB 73, BH 31; same-bar agree 24, clash 0",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Overlap: {'days_both': 107, 'skipped_open': {'NB': 73, 'BH': 31}, 'same_bar_agree': 24, 'same_bar_clash': 0}",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No live changes from this test",
+   "timeframe": "",
+   "context": "Research result only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing live changes.",
+   "id": "research-patterns-vault-qqq-pair-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

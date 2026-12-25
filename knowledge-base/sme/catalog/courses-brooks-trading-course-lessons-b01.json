@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+ "hash": "49564150e309355b",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:24:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; numeric thresholds (bar numbers, 0.5 x R20, outer third, 40%/50% body rules, 1.5-2.0x pullback) are the note author's, not Brooks's. Bar mapping converts 81-bar Emini Pacific-time charts to 78-bar ETF day (approximate). No test results reported. Brooks's example sizes are in Emini points, only relative to average range. Intraday day-type labels (small-pullback trend so far, TR day so far, largest pullback so far) are not defined in rules.md. Exit targets for range-day trade and stop placement for range-day/failure-switch setups are unspecified. No instrument-specific guidance for the 8 ETFs.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Trap = failed breakout; context decides who is trapped",
+   "timeframe": "5-min",
+   "context": "Any trend bar or run of trend bars is a breakout attempt; inside a range nobody is really trapped because failure is expected",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Inside a range nobody is really trapped, because traders expect the failure",
+   "id": "courses-brooks-trading-course-lessons-b01-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% inertia rule",
+   "timeframe": "intraday",
+   "context": "About 80% of reversals in a trend fail; about 80% of breakouts from a range fail",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "about 80% of reversals in a trend fail, and about 80% of breakouts from a range fail",
+   "id": "courses-brooks-trading-course-lessons-b01-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late bull-trap short in a bear trend (candidate, untested)",
+   "timeframe": "5-min, bars 53-74",
+   "context": "Bear trend; late run of 2-5+ bull trend bars or one surprise bar reaching within 0.5 x R20 of EMA or prior lower high (thresholds are the note author's, not Brooks's); look left for double top, lower high, MA test, buy-vacuum test of resistance",
+   "entry": "Sell stop 1 tick below first bear bar closing in its bottom third; variant: second signal after micro double top",
+   "stop": "Above the run high",
+   "exit": "Day's low or 2R",
+   "avoid": "Doji signal bars; triggers later than 1-2 bars",
+   "quote": "Entry: sell stop 1 tick below the first bear bar closing in its bottom third. Variant: the second such signal after a micro double top.",
+   "id": "courses-brooks-trading-course-lessons-b01-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit/sell signals for end-of-day bull trap",
+   "timeframe": "5-min",
+   "context": "Late strong bull breakout from short covering in bear trend or range rally",
+   "entry": "Below a bear bar closing near its low, or after 2-3 bear bars; micro double top gives second signal",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Exit or sell below a bear bar closing near its low, or after 2-3 bear bars. A micro double top gives the second signal",
+   "id": "courses-brooks-trading-course-lessons-b01-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Late counter-trend moves are profit-taking",
+   "timeframe": "intraday, late session",
+   "context": "Bears cover when stop is far (short covering); bulls sell part of longs (long liquidation). Becomes a trend only if covering is large, persistent and other side lacks good signal bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It only becomes a trend when the covering is large and persistent and the other side cannot produce good signal bars",
+   "id": "courses-brooks-trading-course-lessons-b01-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal-bar discipline",
+   "timeframe": "5-min",
+   "context": "All trap entries",
+   "entry": "Sell only below a bear bar closing near its low, only if triggered within 1-2 bars; mirror for buys",
+   "stop": "",
+   "exit": "",
+   "avoid": "Dojis; small bull bars not closing near highs are weak buys",
+   "quote": "Sell only below a bear bar closing near its low, never below a doji, and only if it triggers within 1-2 bars.",
+   "id": "courses-brooks-trading-course-lessons-b01-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal-bar validity filter (candidate thresholds)",
+   "timeframe": "5-min",
+   "context": "Applies to all trap entries; numeric thresholds are the note author's",
+   "entry": "Signal bar closes in outer third with body >= 40% of range; stop order lives max 2 bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Dojis; for bear-trap buys, bull signal bar with body under 50% of average preceding bear body",
+   "quote": "The signal bar must close in its outer third with body >= 40% of range; dojis are rejected.",
+   "id": "courses-brooks-trading-course-lessons-b01-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Do not sell reversal from tight bull channel",
+   "timeframe": "5-min",
+   "context": "Reversal from tight bull channel is usually minor; candidate: block shorts unless micro double top formed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting after a tight bull channel without a micro double top",
+   "quote": "Do not sell a reversal from a tight bull channel, because it is usually minor. Bull trends always form wedge tops.",
+   "id": "courses-brooks-trading-course-lessons-b01-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late bear-trap long in small-pullback bull trend (candidate, untested)",
+   "timeframe": "5-min, bars 55-72",
+   "context": "Small-pullback bull trend; late pullback 1.5-2.0 x largest earlier pullback (Brooks: 50-100% bigger, usually a trap), or one holding above prior higher low or EMA",
+   "entry": "Buy stop 1 tick above first bull bar closing in its top third",
+   "stop": "Below the pullback low",
+   "exit": "Day's high",
+   "avoid": "",
+   "quote": "Entry: buy stop 1 tick above the first bull bar closing in its top third. Stop below the pullback low; target the day's high.",
+   "id": "courses-brooks-trading-course-lessons-b01-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late pullback size in small-pullback trends",
+   "timeframe": "intraday",
+   "context": "Small-pullback trend usually gets a late pullback 50-100% bigger than biggest earlier one; usually a trap, buy the reversal",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A small-pullback trend usually gets a late pullback 50-100% bigger than its biggest earlier one. That pullback is usually a trap; buy the reversal",
+   "id": "courses-brooks-trading-course-lessons-b01-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Range-day edge trap (candidate, untested)",
+   "timeframe": "5-min, bars 53+",
+   "context": "Trading range day; late breakouts are tests of range edges; ~40% chance of bear trend but large reward-to-risk",
+   "entry": "Sell below a bear bar where late rally stalls at prior lower high; mirror buy at range low, prefer second signal",
+   "stop": "",
+   "exit": "Range-height measured move; sellers of late selloff only target range bottom",
+   "avoid": "Tight trading ranges (F81)",
+   "quote": "On a TR day in bars 53+, sell below a bear bar where a late rally stalls at a prior lower high, targeting the range-height measured move. Buy the mirror at the range low, preferring the second signal.",
+   "id": "courses-brooks-trading-course-lessons-b01-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Break-even win rate at 2R",
+   "timeframe": "",
+   "context": "Default 2R target with signal-bar stops needs >= 34% win rate to break even before costs; range-day short has ~40% odds",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Our default 2R target with signal-bar stops needs >= 34% to break even before costs.",
+   "id": "courses-brooks-trading-course-lessons-b01-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trap-failure switch (candidate)",
+   "timeframe": "5-min",
+   "context": "Trap fails and becomes trend when consecutive big bars close on extremes and price never trades beyond good opposite signal bar; expect at least measured move",
+   "entry": "If 2+ surprise bars against the trap print before trap signal bar triggers, cancel trap entry and trade with breakout",
+   "stop": "",
+   "exit": "X12 measured move",
+   "avoid": "",
+   "quote": "If 2+ surprise bars against the trap print before the trap's signal bar triggers, cancel the trap entry and trade with the breakout.",
+   "id": "courses-brooks-trading-course-lessons-b01-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measuring gap from held pullback",
+   "timeframe": "5-min",
+   "context": "Pullback holding above breakout point can become measuring gap; candidate: measure first-leg MM hit rate by 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pullback that holds above the breakout point can become a measuring gap",
+   "id": "courses-brooks-trading-course-lessons-b01-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Risk cap on big-range days",
+   "timeframe": "",
+   "context": "Correct stop can be too far on big-range days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades needing 4-5% account risk; never risk more than 2-3%",
+   "quote": "On big-range days the correct stop can be too far away. Never risk more than 2-3% of the account; skip trades that need 4-5%",
+   "id": "courses-brooks-trading-course-lessons-b01-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Gate late-day counter-trend entries (B51, B85)",
+   "timeframe": "5-min",
+   "context": "Late selloffs in bull trends usually traps; B85 late close-buying can buy a bull trap in bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "B51 shorts at/after bar 55; B85 entries against the day's trend",
+   "quote": "Gate B51 to before bar 55.",
+   "id": "courses-brooks-trading-course-lessons-b01-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Guardrail conflict: no new signal after 15:00",
+   "timeframe": "5-min",
+   "context": "Many B01 trades fire after 15:00 ET; proposed variant moves cutoff to bar 75 for trap setups only, still flat at 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Count a variant with the cutoff moved to bar 75 for trap setups only, still flat at 15:55.",
+   "id": "courses-brooks-trading-course-lessons-b01-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B01.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

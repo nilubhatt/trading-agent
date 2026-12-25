@@ -1,0 +1,220 @@
+{
+ "source": "knowledge-base/strategies/sizes_stops/README.md",
+ "hash": "0e31a56c352c0050",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:48:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Up-trend rule definition and QQQ pair mechanics are in other files, not here. Sized on same years as judged (in-sample). X/L2/L3 results only partially reported. Overnight holds conflict with live flat-by-close rule; Nil decision pending.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scope: sizing study only, live unchanged",
+   "timeframe": "daily data",
+   "context": "Sizes two already-tested pieces (overnight hold, QQQ pair); design years 2016-2024 only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing live changes:\nthe live pair stays at $50 risk, the 1% and 10% stops stand, and live stays flat by the close until Nil decides.",
+   "id": "strategies-sizes-stops-readme-01",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Overnight hold (ON) as tested",
+   "timeframe": "daily / overnight",
+   "context": "Up-trend nights only; sizes tested $5,000, $9,700, $15,000, $33,333 per fund",
+   "entry": "Buy at 15:55",
+   "stop": "Account day/total stops per stop set",
+   "exit": "Sell at next open",
+   "avoid": "Non-up-trend nights; conflicts with live flat-by-close rule",
+   "quote": "ON: the overnight hold, SPY, QQQ and IWM, up-trend nights only, buy at 15:55, sell at the next open",
+   "id": "strategies-sizes-stops-readme-02",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop sets compared",
+   "timeframe": "daily",
+   "context": "T: 1% day stop of prior close equity incl. night loss, 10% below high-water; X: night excluded from day stop; L2: 2%/15%; L3: 3%/20%; N: none",
+   "entry": "",
+   "stop": "Once day loss reaches limit, skip rest of day's trades and evening overnight buy; total stop ends trading for good",
+   "exit": "",
+   "avoid": "",
+   "quote": "once the day's loss reaches\nthe limit, the rest of that day's trades and that evening's overnight buy are skipped. A total stop ends all trading\nfor good",
+   "id": "strategies-sizes-stops-readme-03",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Room rule",
+   "timeframe": "2016-2024",
+   "context": "Size set acceptable only if total stop never hit, worst drop <=60% of total stop, a 20% overnight fall costs <=60% of total stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "(1) the total stop is never hit; (2) the worst drop is\nat most 60% of the total stop; (3) a 1987-size night (a 20% fall on everything held overnight) costs at most 60% of\nthe total stop.",
+   "id": "strategies-sizes-stops-readme-04",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best inside-rule with today's stops",
+   "timeframe": "2016-2024",
+   "context": "In-sample sizing, flatters",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pair $200 needs $150 risk cap raised; 13% trades over $100k notional cap",
+   "quote": "hold $9,700 a fund + pair $200 risk, $696 a month, worst drop -$4,555,\n  9/9 years.",
+   "id": "strategies-sizes-stops-readme-05",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Inside current caps result",
+   "timeframe": "2016-2024",
+   "context": "Hold $9,700/fund + pair $100",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Hold $9,700 + pair $100 (inside today's caps): $452 a month, worst drop -$2,646, 9/9.",
+   "id": "strategies-sizes-stops-readme-06",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend filter off before big crashes",
+   "timeframe": "overnight",
+   "context": "Up-trend rule was off before both 10% S&P days, 24/29 5%+ days, all 5%+ SPY/QQQ overnight falls; IWM only 1 of 7",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The trend check was off before both\n  10% S&P days since 1950 (1987-10-19, 2020-03-16), before 24 of the 29 days that fell 5% or more, and before every\n  5%-plus overnight fall in SPY (7, since 1993) and QQQ (10, since 1999); IWM 1 of 7.",
+   "id": "strategies-sizes-stops-readme-07",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Larger sizes near 10% stop",
+   "timeframe": "2016-2024",
+   "context": "Hold $33,333 + pair $200",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Worst drop close to 10% stop",
+   "quote": "hold $33,333 a fund + pair $200: $1,182 (today's stops; 15 day-stop days) to $1,202 (night not\n  counted), worst drop about -$8,700 to -$9,000 (close to the 10% stop), worst night -$3,294.",
+   "id": "strategies-sizes-stops-readme-08",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Pair $400 hit total stop",
+   "timeframe": "intraday",
+   "context": "Today's stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Pair risk $400 with 10% stop",
+   "quote": "The pair at $400 with today's stops hit the 10% stop in Feb 2017; what followed would have made $108,112.",
+   "id": "strategies-sizes-stops-readme-09",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Cost sensitivity",
+   "timeframe": "daily",
+   "context": "+1bp a side",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "one extra basis point a side cuts hold $33,333 alone from $694 to $408 a month, and hold $9,700 + pair $100\n  from $452 to $277. The edge per trade is thin, so fills decide it.",
+   "id": "strategies-sizes-stops-readme-10",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Holiday holds negative",
+   "timeframe": "overnight",
+   "context": "$5,000 per fund per night",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holiday holds averaged negative",
+   "quote": "single 3,437 avg $2.81 worst -$171;\n  weekend 777 avg $2.95 worst -$257; holiday 166 avg -$2.27 worst -$208.",
+   "id": "strategies-sizes-stops-readme-11",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scaling check confirmed",
+   "timeframe": "daily",
+   "context": "$33,333 per fund",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "tested at $33,333 a fund:\n  $714 a month, -$9,514. The figure Nil was told is right.",
+   "id": "strategies-sizes-stops-readme-12",
+   "source": "knowledge-base/strategies/sizes_stops/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

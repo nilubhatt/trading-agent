@@ -1,0 +1,173 @@
+{
+ "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+ "hash": "1a30efe9184f4392",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:39:47+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry/stop/exit rules for A pullback, B breakout and C quiet day are only in the referenced README, not this source. Swing holds also conflict with the flat-by-close rule. 'Gap-allowed size' is not defined. Years shown are 2016-2024; 2025-2026 locked.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Swing trend 2-5 day holds: nothing passed",
+   "timeframe": "5-minute bars, 2-5 day holds",
+   "context": "Design years 2016-2024; three strategies (A pullback, B breakout, C quiet day) plus combined; $50 risk per trade, costs included",
+   "entry": "At the 15:55 open (rules in strategies/swing_trend/README.md, not in this source)",
+   "stop": "Checked every 5-min bar; gap beyond stop exits at open",
+   "exit": "",
+   "avoid": "None of the configurations passed; all failed beat_random and deflated_sharpe",
+   "quote": "Nothing passed.",
+   "id": "research-patterns-swing-trend-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing trend results per strategy",
+   "timeframe": "2-5 day holds",
+   "context": "Plan size, net over 9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| B breakout | $371 | $3,339 | 1025 | 7/9 | 52% | -$618 | 56% | $33 / -$31 | 3% | 0.05 | no |",
+   "id": "research-patterns-swing-trend-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined swing plan: $599/yr, deflated Sharpe 0.04",
+   "timeframe": "2-5 day holds",
+   "context": "All three together: 3087 trades, 8/9 years up, worst drop -$1,277",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| All three together | $599 | $5,394 | 3087 | 8/9 | 53% | -$1,277 | 55% | $25 / -$27 | 0% | 0.04 | no |",
+   "id": "research-patterns-swing-trend-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overnight gaps blow through stops",
+   "timeframe": "Overnight holds",
+   "context": "97 of 427 stops filled at an open beyond the stop; worst loss up to -1.96R of planned risk",
+   "entry": "",
+   "stop": "Stops can't protect against gaps; losses reached ~2x planned risk",
+   "exit": "",
+   "avoid": "",
+   "quote": "| All three together, plan size | 427 | 97 | -$94 | -1.96R | -1.96R |",
+   "id": "research-patterns-swing-trend-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Edge was mostly long-side beta",
+   "timeframe": "2-5 day holds",
+   "context": "Long net $5,286 vs holding the ETF long on those days $5,418; shorts net $107 (C quiet day shorts -$419)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Short side added little or lost",
+   "quote": "| All three together | 2263 | $5,286 | 56% | $5,418 | 824 | $107 | 50% |",
+   "id": "research-patterns-swing-trend-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Far below SPY buy-and-hold",
+   "timeframe": "Daily",
+   "context": "SPY buy-and-hold $100k made $237,596 over the years vs $5,394 combined net",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY buy-and-hold with the whole $100,000: $237,596 over these years. Holding each traded ETF long on the same days and size as all three together: $5,202.",
+   "id": "research-patterns-swing-trend-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combining raises years up but also drawdown",
+   "timeframe": "2-5 day holds",
+   "context": "Combined daily P&L spread $63 vs $21-36 alone; worst drop -$1,277",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| All three together | $63 | -$1,277 | 8/9 |",
+   "id": "research-patterns-swing-trend-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test method gates",
+   "timeframe": "",
+   "context": "Deflated Sharpe over 3548 trials; PBO 0.03 (needs under 0.2); random-walk gate ok",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Deflated Sharpe counts 3548 trials; PBO across the 8 configurations 0.03 (needs under 0.2). Random-walk gate: ok (beat random 10%).",
+   "id": "research-patterns-swing-trend-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/swing-trend-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

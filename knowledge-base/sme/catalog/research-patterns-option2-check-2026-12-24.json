@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+ "hash": "cc70c62e6d5a8519",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:37:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a raw results table only. It does not name the instruments, define the 'pair' or 'hold' strategies, 'option 2 stops' vs 'today stops', what 'trimmed at $100,000/$50,000' means, entry/exit rules, position sizing, timeframe of bars, or whether spread/fees are included. Units are presumed dollars. The hold component shows overnight losses, which implies holding past the close, but the source does not explain this.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Option 2 combined (pair + hold), untrimmed, option 2 stops",
+   "timeframe": "backtest 2016-2024, daily P&L stats",
+   "context": "Pair and hold run together, no trimming, using 'option 2' stops; reporting only",
+   "entry": "not described",
+   "stop": "'option 2 stops' (not defined in source)",
+   "exit": "not described",
+   "avoid": "",
+   "quote": "together, untrimmed, option 2 stops",
+   "id": "research-patterns-option2-check-2026-12-24-01",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined untrimmed, option 2 stops: results",
+   "timeframe": "2016-2024",
+   "context": "per_month 1201.73, net 129786.43, worst_drop -8962.53, worst_day -3372.61, 9 of 9 years up, 54.3% green days, 0 day stops, never halted; weakest year 2019 +3230.62",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"per_month\": 1201.73,",
+   "id": "research-patterns-option2-check-2026-12-24-02",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined untrimmed, today stops: results",
+   "timeframe": "2016-2024",
+   "context": "per_month 1182.23, net 127681.27, worst_drop -8665.61, worst_day -3293.97, 9 years up, 54.2% green, 15 day stops triggered; 2020 lower (21849.42 vs 26188.86 with option 2 stops)",
+   "entry": "",
+   "stop": "'today stops' (not defined); 15 day stops hit",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"day_stops\": 15,",
+   "id": "research-patterns-option2-check-2026-12-24-03",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair alone, untrimmed (same under both stop types)",
+   "timeframe": "2016-2024",
+   "context": "per_month 488.02, net 52706.6, worst_drop -7282.52, worst_night 0, worst_day -711.96, 7 of 9 years up (2016 -50.0, 2019 -1025.4), 46% green days, 0 day stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pair alone, untrimmed, option 2 stops",
+   "id": "research-patterns-option2-check-2026-12-24-04",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trimmed at $100,000 changes little",
+   "timeframe": "2016-2024",
+   "context": "Combined option 2 stops: per_month 1195.55, net 129118.92, worst_drop -8891.85; today stops: 1177.32, worst_drop -8594.94, 15 day stops. Pair alone: 481.84/month, worst_drop -7262.02, 7 years up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "together, trimmed at $100,000, option 2 stops",
+   "id": "research-patterns-option2-check-2026-12-24-05",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trimmed at $50,000: combined results",
+   "timeframe": "2016-2024",
+   "context": "Option 2 stops: per_month 1116.33, net 120563.73, worst_drop -8800.47, 55.6% green, 9 years up. Today stops: 1104.24/month, worst_drop -8471.25, 14 day stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "together, trimmed at $50,000, option 2 stops",
+   "id": "research-patterns-option2-check-2026-12-24-06",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair alone trimmed at $50,000",
+   "timeframe": "2016-2024",
+   "context": "per_month 402.63, net 43483.9, worst_drop -5347.1 (smallest of all cases), worst_day -581.88, 8 of 9 years up (2017 -180.05), 46.9% green; identical under both stop types",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pair alone, trimmed at $50,000, option 2 stops",
+   "id": "research-patterns-option2-check-2026-12-24-07",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Hold alone, option 2 stops",
+   "timeframe": "2016-2024",
+   "context": "per_month 713.7, net 77079.83, worst_drop -9513.7 (largest of all cases), worst_night/worst_day -3293.97, 8 of 9 years up (2022 -2097.78), 57.8% green days, 0 day stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "hold alone, option 2 stops",
+   "id": "research-patterns-option2-check-2026-12-24-08",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overnight gap loss from hold component",
+   "timeframe": "overnight",
+   "context": "Every case including the hold has worst_night -3293.97 on 2020-02-24; pair-alone cases show worst_night 0.0",
+   "entry": "",
+   "stop": "day stops do not prevent the overnight loss",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"worst_night_day\": \"2020-02-24\",",
+   "id": "research-patterns-option2-check-2026-12-24-09",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No case triggered a halt",
+   "timeframe": "2016-2024",
+   "context": "halted_on is null in every case tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"halted_on\": null,",
+   "id": "research-patterns-option2-check-2026-12-24-10",
+   "source": "knowledge-base/research/patterns/option2-check-2026-12-24.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

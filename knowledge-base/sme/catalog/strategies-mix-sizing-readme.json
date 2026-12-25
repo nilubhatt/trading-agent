@@ -1,0 +1,124 @@
+{
+ "source": "knowledge-base/strategies/mix_sizing/README.md",
+ "hash": "18a8898cf82864b9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:46:16+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Results for M2, M3, M4 at their largest allowed sizes (with rule 2) are not given, only M1 and M2-without-day-stop. Details of the QQQ pair, overnight hold and trend hold strategies live in other files. Piece sizes for M2 without day stop not stated. No intraday entry/exit rules here.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Mix sizing study scope",
+   "timeframe": "daily P&L, 2016-2024",
+   "context": "Sizes already-tested pieces (QQQ pair, overnight hold, SPY trend hold, SPY buy-and-hold); not a new strategy. Design years 2016-2024 only.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "This sizes pieces already tested; it is not a new strategy and not a second try at anything that failed. Design years\n2016-2024 only",
+   "id": "strategies-mix-sizing-readme-01",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Mix weighting method",
+   "timeframe": "daily",
+   "context": "Each piece is sized so its own 2016-2024 worst drop is $1,000; the whole mix is then scaled by one factor up to the room rule.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "each piece is first set to the size at which its own 2016-2024 worst drop is $1,000 (equal worst drops).",
+   "id": "strategies-mix-sizing-readme-02",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Room rule on $100k account",
+   "timeframe": "daily",
+   "context": "Worst drop <= $6,000 (40% of 10% stop spare); no day losing > $1,000 including the night before; <= $100,000 held overnight; pair <= 3x today's size ($150 hard cap per trade).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Worst drop over 2016-2024 at most $6,000 (leaves 40% of the 10% stop spare).",
+   "id": "strategies-mix-sizing-readme-03",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Best mix M1 result (PAIR + ON)",
+   "timeframe": "daily, 2016-2024",
+   "context": "QQQ pair x1.51, overnight hold $9,675 a fund: $389/month, worst drop -$2,612, worst year 2019 +$836, 9 of 9 years up, Sharpe 1.95; $711/month short of $1,100. In-sample, so flattering.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$389 a month, worst drop -$2,612, worst year 2019 (+$836),\n  9 of 9 years up, Sharpe 1.95. $711 a month short of $1,100.",
+   "id": "strategies-mix-sizing-readme-04",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "M1 figure overstated",
+   "timeframe": "daily",
+   "context": "M1 worst day sits exactly at the $1,000 limit, and $9,675 a fund exceeds the overnight hold's own room limit of $5,000 a fund (from the 1987-size night), so the honest figure is lower.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$9,675 a fund is above the overnight hold's own room limit ($5,000 a fund, from the\n  1987-size night), so the honest figure is a little lower.",
+   "id": "strategies-mix-sizing-readme-05",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "1% day stop binds for every mix",
+   "timeframe": "daily",
+   "context": "Without the day stop (information only) best is M2 at $865/month, bound by $6,000 worst-drop room and pair 3x cap; $1,100/month not reachable with these pieces.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the strategies, not only the rules, are the limit.",
+   "id": "strategies-mix-sizing-readme-06",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "In-sample sizing flatters",
+   "timeframe": "daily",
+   "context": "Mixes sized and judged on the same 2016-2024 years will look better than they would later.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Mixes sized on these years will look better than they would do later.",
+   "id": "strategies-mix-sizing-readme-07",
+   "source": "knowledge-base/strategies/mix_sizing/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+ "hash": "eafd6df50f011e87",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:33:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The rules (noise-band, Brooks hourly, QQQ pair, swing breakout) are not defined here: no entry/stop/exit details. Results use $50 risk per trade, not the agent's $100 or % sizing. Time-of-day and regime figures are long-only fund moves, not strategy results; no short-side breakdown. The 100-day trend rule is only referenced to the swing test. No conclusions or recommendations are drawn by the source.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Scope: diagnosis on design years only, not a test",
+   "timeframe": "2016-2024",
+   "context": "Pattern review on already-seen years; 2025-2026 held out (locked)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat these numbers as a validated test or trial",
+   "quote": "Design years 2016-2024 only (2025-2026 locked). Not a test of a new rule and not a trial. Everything here is a pattern in years we have already looked at.",
+   "id": "research-patterns-diagnosis-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most fund growth came overnight, not in regular hours",
+   "timeframe": "overnight vs 09:30-16:00",
+   "context": "2016-2024 total growth: overnight GLD 161.6%, IWM 280.0%, XLE 293.5%; regular hours GLD -10.0%, IWM -40.5%, XLE -48.0%, UNG -60.9%. Only XLK (163.1%) gained more in regular hours than overnight (131.4%)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| IWM | 280.0% | -40.5% |",
+   "id": "research-patterns-diagnosis-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "GLD",
+    "IWM",
+    "XLE",
+    "UNG",
+    "SPY",
+    "QQQ",
+    "XLF",
+    "XLK"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "XLK and XLF strong in first half hour",
+   "timeframe": "09:30-10:00",
+   "context": "09:30-10:00 growth: XLK 98.4%, XLF 63.1%, QQQ 40.9%, SPY 25.0%; negative for GLD -20.1%, XLE -29.0%, UNG -55.2%, IWM -4.8%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| XLK | 131.4% | 163.1% | 98.4% |",
+   "id": "research-patterns-diagnosis-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Midday 12:00-14:00 mostly negative",
+   "timeframe": "12:00-14:00",
+   "context": "Negative for all except XLF (2.9%): XLE -33.1%, UNG -21.9%, IWM -14.3%, QQQ -11.5%, XLK -9.9%, SPY -7.4%, GLD -2.5%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| XLE | 293.5% | -48.0% | -29.0% | 10.6% | -33.1% | 24.0% | -20.1% |",
+   "id": "research-patterns-diagnosis-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "14:00-15:30 positive for all eight funds",
+   "timeframe": "14:00-15:30",
+   "context": "UNG 51.5%, XLK 35.0%, QQQ 32.3%, SPY 28.1%, XLE 24.0%, XLF 22.0%, IWM 8.0%, GLD 2.4%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| UNG | -68.4% | -60.9% | -55.2% | -29.7% | -21.9% | 51.5% | 4.9% |",
+   "id": "research-patterns-diagnosis-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Last half hour 15:30-16:00 negative for all but UNG",
+   "timeframe": "15:30-16:00",
+   "context": "XLF -38.4%, IWM -27.9%, XLE -20.1%, SPY -14.5%, XLK -9.6%, QQQ -9.4%, GLD -3.6%; UNG +4.9%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| XLF | 96.3% | 28.7% | 63.1% | 1.9% | 2.9% | 22.0% | -38.4% |",
+   "id": "research-patterns-diagnosis-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Regime split: trend and volatility",
+   "timeframe": "daily regime",
+   "context": "QQQ up-trend days 204.2%, down-trend -1.0%; SPY up 118.0%; IWM down-trend 83.0% vs up 3.6%; XLE calm -3.9% vs volatile 89.7%; UNG negative in every regime",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trend is the 100-day rule of the swing test, read at the prior day's 15:55; calm vs volatile is the prior 14-day range against its own 250-day median.",
+   "id": "research-patterns-diagnosis-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise-band rule (SPY, QQQ) results",
+   "timeframe": "intraday, 2016-2024",
+   "context": "$50 risk/trade; 1597 trades; $19,396 before costs, net $14,759 (spread -$1,448, stop slippage -$2,173, fees -$1,015); stop added $2,659 before costs; 5.03% time in market; Sharpe 1.17; worst drop -$1,831. Beat SPY at same exposure ($11,942)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Noise-band (SPY, QQQ) | 1597 | $19,396 | -$1,448 | -$2,173 | -$1,015 | $14,759 | $2,659 | $1,480 | 5.03% | 1.17 | -$1,831 |",
+   "id": "research-patterns-diagnosis-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks hourly (QQQ) results",
+   "timeframe": "hourly, 2016-2024",
+   "context": "1127 trades; $6,920 before costs, net $5,850; Sharpe 0.80; worst drop -$1,827; below SPY at same exposure ($7,930)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Brooks hourly (QQQ) | 1127 | $6,920 | -$694 | $0 | -$375 | $5,850 | - | $477 | 3.34% | 0.80 | -$1,827 |",
+   "id": "research-patterns-diagnosis-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ pair results",
+   "timeframe": "intraday, 2016-2024",
+   "context": "1756 trades; $17,352 before costs, net $14,019; stop added $2,023; 5.68% in market; Sharpe 1.27; worst drop -$2,237; slightly above SPY at same exposure ($13,485)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ pair | 1756 | $17,352 | -$1,405 | -$1,095 | -$834 | $14,019 | $2,023 | - | 5.68% | 1.27 | -$2,237 |",
+   "id": "research-patterns-diagnosis-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing breakout (8 funds) results",
+   "timeframe": "swing, 2016-2024",
+   "context": "1025 trades; net $3,339; Sharpe 0.74; worst drop -$509; well below SPY at same exposure ($9,473)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Swing breakout (8 funds) | 1025 | $4,078 | -$597 | -$49 | -$92 | $3,339 | - | - | 3.99% | 0.74 | -$509 |",
+   "id": "research-patterns-diagnosis-2026-12-23-11",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold benchmark",
+   "timeframe": "2016-2024",
+   "context": "$100,000 grew to $237,418; worst drop -$64,505; Sharpe 0.79",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY bought and held with $100,000: $237,418, worst drop -$64,505, Sharpe 0.79 a year.",
+   "id": "research-patterns-diagnosis-2026-12-23-12",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Deflated Sharpe bar with 3548 trials",
+   "timeframe": "yearly Sharpe",
+   "context": "At 3548 trials, passing deflated Sharpe 0.95 needs yearly Sharpe 1.75 (9 yrs) or 2.15 (6 yrs); with 1 trial 0.55/0.67. Listed rules range 0.74-1.27; real edges are often 0.5-1.0",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trials counted now: 3548. For scale: SPY bought and held had a yearly Sharpe of 0.79 over these years, and a good, real trading edge is often 0.5 to 1.0.",
+   "id": "research-patterns-diagnosis-2026-12-23-13",
+   "source": "knowledge-base/research/patterns/diagnosis-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

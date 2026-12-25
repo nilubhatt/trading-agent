@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+ "hash": "b2f9f2b17d90f336",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:16:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The lesson is paraphrased from captions; no test results are reported. Entries, stops and targets for the three opening patterns (trend from open, breakout mode, opening reversal) are not specified. Swing size is in Emini points (the 0.20% conversion is the notes'). Candidate-rule thresholds marked (O) are the notes', not Brooks's. Two conflicting trend-from-open base rates: ~10% (48B) vs ~20% (rules.md #3). Wedge-bottom failure rate (~50%) vs #10's 80% for range breakouts. No ETF-specific guidance, and no position sizing or risk figures in % of account.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "The open is the best time for a swing",
+   "timeframe": "5-min, first 1-2 hours",
+   "context": "Session open. 4 Emini points; notes convert this to 0.20% of price.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The open has the highest chance of a swing of at least 4 Emini points, usually in the first hour or two",
+   "id": "courses-brooks-trading-course-lessons-48b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily-bar tails are made early",
+   "timeframe": "5-min vs daily",
+   "context": "Bull days: low tail from an early reversal up (~90%), top tail from late profit-taking. Bear days mirror this. The daily bar alone cannot show which tail came first.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 90% of the time, the low tail of a bull day comes from an early reversal up and the top tail from late profit-taking; about 10% of bull days get the low late.",
+   "id": "courses-brooks-trading-course-lessons-48b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend from the open",
+   "timeframe": "5-min, bars 1-3",
+   "context": "Trend starts on bar 1 or bars 2-3. Review gives ~10% of days; rules.md #3 has ~20% (conflict).",
+   "entry": "Not specified in detail",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "trend from the open, starting on bar 1 or bars 2-3",
+   "id": "courses-brooks-trading-course-lessons-48b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Breakout-mode open",
+   "timeframe": "5-min, at least 10 bars",
+   "context": "Early range: a new low reverses up and a new high reverses down. Range must be at least 10 bars.",
+   "entry": "Not specified",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "Ranges shorter than 10 bars",
+   "quote": "breakout-mode open: an early range with a new low that reverses up and a new high that reverses down; Brooks wants at least 10 bars",
+   "id": "courses-brooks-trading-course-lessons-48b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening reversal at support/resistance",
+   "timeframe": "5-min open",
+   "context": "Reversal at the MA or yesterday's high/low. Often a wedge bull flag or a double-top bear flag.",
+   "entry": "Not specified (second entries after a strong rally)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "opening reversal from support or resistance (the MA, yesterday's extreme), often a wedge bull flag or a double-top bear flag",
+   "id": "courses-brooks-trading-course-lessons-48b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Bar counting on the open",
+   "timeframe": "5-min, first 3 bars",
+   "context": "Double top = low 2. Low 3 = triangle or wedge. Micro double tops/bottoms in bars 1-3 are second entries.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every double top is a low 2 and every low 3 is a triangle or wedge. Micro double tops and bottoms in the first three bars are second entries.",
+   "id": "courses-brooks-trading-course-lessons-48b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed wedge-bottom breakdown re-buy",
+   "timeframe": "5-min",
+   "context": "A three-push wedge bottom breaks below its low. About 50% of these breakouts fail.",
+   "entry": "Re-buy the failed breakout. Candidate rule: buy stop above a good bull signal bar that closes back above the wedge low within 5 bars (threshold is the notes', not Brooks's).",
+   "stop": "An existing long exits below the wedge low. Candidate rule: stop below the new low (X10).",
+   "exit": "Candidate rule: 2R or the wedge top",
+   "avoid": "",
+   "quote": "About 50% of breakouts below a wedge bottom fail, so a long exits below the wedge low and re-buys the failed breakout",
+   "id": "courses-brooks-trading-course-lessons-48b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failed breakout below a double bottom is a wedge bottom",
+   "timeframe": "5-min",
+   "context": "The pattern has three pushes and is traded as a wedge.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It has three pushes, and computers trade it as a wedge",
+   "id": "courses-brooks-trading-course-lessons-48b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop and limit orders both work in broad ranges",
+   "timeframe": "5-min",
+   "context": "Broad range with micro channels, big bodies and little overlap. Limit examples: buy limit at the low of a bad sell signal bar at support; sell limit above an H2 in a tight bear channel; selling the close of a strong reversal or breakout.",
+   "entry": "Buy limit at the bar's low after 3 consecutive bull bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a broad range with micro channels, big bodies and little overlap, stops and limits both work.",
+   "id": "courses-brooks-trading-course-lessons-48b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Tight ranges: most traders should wait",
+   "timeframe": "5-min",
+   "context": "Prominent tails, overlap and reversals every 1-3 bars. Only extreme scalpers fade these with limits, scale-ins and wide stops.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit fades and scale-ins in tight ranges",
+   "quote": "With prominent tails, overlap and reversals every 1-3 bars, only extreme scalpers fade with limits, scale-ins and wide stops",
+   "id": "courses-brooks-trading-course-lessons-48b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "About 10% of days have no good stop entry",
+   "timeframe": "5-min, all day",
+   "context": "An all-day tight range, a couple of days a month.",
+   "entry": "Wait for a rare reversal at a range edge or a strong breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "Forcing stop entries",
+   "quote": "About 10% of days, a couple a month, are like this all day with no good stop entry; stop traders wait for a rare reversal at an edge or a strong breakout",
+   "id": "courses-brooks-trading-course-lessons-48b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop entries on trending days; close-entry fallback",
+   "timeframe": "5-min",
+   "context": "Trending day. The close entry is a fallback for strong breakouts when no good stop entry exists.",
+   "entry": "Wait for a pattern and a good signal bar; enter on a stop. Fallback: buy the close of the follow-through bar.",
+   "stop": "Not specified",
+   "exit": "Exit on dojis or give-up bars",
+   "avoid": "",
+   "quote": "Wait for a pattern and a good signal bar and enter on a stop. Without a good stop entry, buy the close of the follow-through bar in a strong breakout, and exit on dojis or give-up bars",
+   "id": "courses-brooks-trading-course-lessons-48b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners use stop orders only",
+   "timeframe": "any",
+   "context": "Stop orders are better for all traders. The notes count the system as a beginner, which argues against B40 limit fades.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit-fade scale-ins",
+   "quote": "Brooks says stop orders are better for all traders and that beginners, which our system is, should use only stops",
+   "id": "courses-brooks-trading-course-lessons-48b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Big up then big down means a trading range",
+   "timeframe": "5-min",
+   "context": "Large moves both ways signal confusion.",
+   "entry": "Buy low, sell high",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "",
+   "quote": "usually a trading range, so buy low, sell high and scalp",
+   "id": "courses-brooks-trading-course-lessons-48b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "About 50% of strong opening moves reverse",
+   "timeframe": "5-min open",
+   "context": "The market may test up and down 1-3 times before choosing a direction.",
+   "entry": "Expect to need several entries before a good swing",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding an opinion; trading the news",
+   "quote": "Any strong opening move has about a 50% chance to reverse. Have no opinion, ignore the news, and expect to need several entries before a good swing",
+   "id": "courses-brooks-trading-course-lessons-48b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Strong early bull bars do not guarantee a trend",
+   "timeframe": "5-min, bars 1-6",
+   "context": "In one example, 4 strong bull bars in the first 6 still reversed down sharply. This cautions against F21 (≥3 big bull bars in bars 1-6) as a trend-day marker by itself.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "One example had 4 strong bull bars in the first 6 and still reversed down sharply before the buy",
+   "id": "courses-brooks-trading-course-lessons-48b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong-run limit continuation (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "A strong run of 3 good bull bars. All thresholds are the notes', not Brooks's. The bear mirror is a separate trial.",
+   "entry": "Buy limit at the third bar's low, live for 3 bars",
+   "stop": "1.0 × R20 below",
+   "exit": "The run's high + 0.5 × R20",
+   "avoid": "",
+   "quote": "buy limit at the third bar's low, live for 3 bars (O)",
+   "id": "courses-brooks-trading-course-lessons-48b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "TTR-day close entry (candidate, untested)",
+   "timeframe": "5-min, bars 1-24",
+   "context": "F81 tight range is on for most of bars 1-24; stop entries are blocked. Measure the 10% TTR-day share first.",
+   "entry": "After 2 consecutive big bull bars closing in their top third with <50% overlap, buy at the second bar's close",
+   "stop": "Not specified",
+   "exit": "X75: exit when follow-through disappoints (dojis or give-up bars)",
+   "avoid": "",
+   "quote": "after 2 consecutive big bull bars closing in their top third with < 50% overlap, buy at the second bar's close",
+   "id": "courses-brooks-trading-course-lessons-48b-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell above an H2 in a tight bear channel (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "At most 1 bull bar in the last 7; an H2 buy signal below the EMA.",
+   "entry": "Sell limit at the signal bar's high",
+   "stop": "1.0 × R20 above (notes' threshold)",
+   "exit": "2R (notes' threshold)",
+   "avoid": "",
+   "quote": "at most 1 bull bar in the last 7, and an H2 buy signal below the EMA",
+   "id": "courses-brooks-trading-course-lessons-48b-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar-count difference",
+   "timeframe": "5-min",
+   "context": "Brooks's bar numbers (Emini, 81 bars) are used as given for the ETF day (78 bars).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Emini day has 81 bars and our ETF day 78.",
+   "id": "courses-brooks-trading-course-lessons-48b-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

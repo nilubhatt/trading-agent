@@ -1,0 +1,248 @@
+{
+ "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+ "hash": "83cdc5717a3c0b51",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:49:48+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry details (Always In definition, pullback definition) are only referenced to strategies/trend_repeat/README.md, not defined here. 'Strong trend ETF-days' not defined. Random-walk gate result and cost share of target and $10k account case not reported in this page (in results file). Exact random-entry method referenced elsewhere.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Trend-day repeat, half target (0.05%, 1R), many trades — FAILED",
+   "timeframe": "5-minute intraday",
+   "context": "Always In trend context, both directions; same entry rule as trend_repeat",
+   "entry": "Pullback entry in Always In direction; re-entry with no limit of its own, up to 30 trades/day (code cap)",
+   "stop": "Past the pullback and at least 0.6 x R; risk 0.05% of account; stop never moves",
+   "exit": "Target 1R = 0.05% of account ($50 on $100k); flat by 15:55",
+   "avoid": "Stop re-entering after Always In is lost, after two stop-outs in a row, or after 15:30",
+   "quote": "| half | 1R = 0.05% of the account ($50 on $100k) | up to 30 (the code's hard cap) |",
+   "id": "strategies-trend-repeat-half-readme-01",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "half version test result: loss",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Fresh $100k account each year, all costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "half (0.05% target, many trades): -$4,998 over 2016-2024 (4,017 trades, 3.3 a traded day, most 15),\n  3/9 years up, beat random 18%. Win rate 44% against 46% needed; 42% of traded days green; worst day -$271.",
+   "id": "strategies-trend-repeat-half-readme-02",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "half_one (0.05% target, first entry only) result",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "One trade a day",
+   "entry": "Day's first entry only",
+   "stop": "",
+   "exit": "1R target",
+   "avoid": "",
+   "quote": "half_one (0.05% target, one trade a day): -$789 (1,356 trades), 4/9 years, beat random 50%, 45% green.",
+   "id": "strategies-trend-repeat-half-readme-03",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "full_one (0.1% target, first entry only) result",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "One trade a day",
+   "entry": "Day's first entry only",
+   "stop": "",
+   "exit": "2R = 0.1% target",
+   "avoid": "",
+   "quote": "full_one (0.1% target, one trade a day): +$396 (1,356 trades), 4/9 years, beat random 65%, 38% green.",
+   "id": "strategies-trend-repeat-half-readme-04",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "All versions failed overfitting checks",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO 0.43, deflated Sharpe 0.00 for all.",
+   "id": "strategies-trend-repeat-half-readme-05",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Smaller target is not easier after costs",
+   "timeframe": "intraday",
+   "context": "Halving target raises hit rate but break-even win rate rises equally",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a smaller target creates an edge; more trades lose more",
+   "quote": "0.05% is NOT easier after costs: the target is hit more often (44% vs 38% wins) but the break-even win\n  rate rises by the same amount (46% vs 37%), so the edge is the same (none), and more trades lose more.",
+   "id": "strategies-trend-repeat-half-readme-06",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Costs heavier on 1R target",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With the target at 1R a win is about the size of a loss, so the break-even win rate rises to about 50% plus\n  costs, and each trade's costs are a larger share of a $50 target than of a $100 target.",
+   "id": "strategies-trend-repeat-half-readme-07",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "One-index-bet limit cut the loss",
+   "timeframe": "5-minute",
+   "context": "half_limit comparison, not judged",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With the live one-index-bet limit on (half_limit, not judged): -$2,823, 2,617 trades, 2/9 years.\n  The limit cut the loss because every extra trade lost money on average.",
+   "id": "strategies-trend-repeat-half-readme-08",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend-day rules win only on strong trend days",
+   "timeframe": "intraday",
+   "context": "Strong trend ETF-days vs others",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Non-trend days",
+   "quote": "Same shape as every trend-day rule: +$24,724 on strong trend ETF-days, -$29,722 on others (half).",
+   "id": "strategies-trend-repeat-half-readme-09",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Entry rule trade frequency",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The entry rule averaged 1.7 to 2.7 trades a traded day (13 at most) on Dec 18.",
+   "id": "strategies-trend-repeat-half-readme-10",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Daily-count check bug on same-bar entries",
+   "timeframe": "",
+   "context": "Multiple ETFs signalling same bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the one-trade versions allowed up to 3 entries on 13% of days when several ETFs signalled\n  on the same bar (the engine checks the daily count before same-bar entries are counted)",
+   "id": "strategies-trend-repeat-half-readme-11",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for pre-registered tests",
+   "timeframe": "",
+   "context": "Each version judged alone",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Made money in at least 70% of the 9 years.",
+   "id": "strategies-trend-repeat-half-readme-12",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fail is final; pass leads to reviewers, vault run, paper on Nil's signature",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's\nsignature. A fail is final.",
+   "id": "strategies-trend-repeat-half-readme-13",
+   "source": "knowledge-base/strategies/trend_repeat_half/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

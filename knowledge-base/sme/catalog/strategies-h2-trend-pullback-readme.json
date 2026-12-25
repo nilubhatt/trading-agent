@@ -1,0 +1,114 @@
+{
+ "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+ "hash": "6d72e3dc356b711e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:45:23+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Pass rules quoted only partially; detailed per-instrument results are in the external report not included. fib_pullback_trend remains untested. EMA carried across days; R20 is mean range of last 20 bars.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "H2/L2 two-legged pullback to 20 EMA with daily trend (FAILED test)",
+   "timeframe": "5-minute regular-hours bars, daily trend filter",
+   "context": "Daily trend up: last daily close > 10-day average AND > close 5 sessions back. Intraday: >=15 of last 20 5-min closes above 20-bar EMA. Short is the mirror.",
+   "entry": "After leg high: H1 (high > prior high), then second leg (high < prior high), then good bull signal bar (body >=40% of range, close in upper third) closing 10:00-14:30 (bars 7-60); pullback low within 0.25xR20 of EMA. Next bar closes above signal bar high -> market at following open.",
+   "stop": "1 cent below pullback low, fixed; skip if risk > 1.5xR20 or stop not below trigger close",
+   "exit": "2R target from trigger close checked at bar closes (out next open), else 15:55",
+   "avoid": "Any close below EMA - 0.25xR20 since leg high ends setup; FOMC days, 1.5%+ gap opens, days after outsized day (range > 2.5x prior 20 days)",
+   "quote": "Signal bar: after the second leg starts, a good bull bar (body >= 40% of its range, close in the upper\n  third) closing between 10:00 and 14:30 (bars 7-60).",
+   "id": "strategies-h2-trend-pullback-readme-01",
+   "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "H2 trend pullback test result: failed",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Pre-registered test with live engine v5 costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "daily +$57 on 67 trades (36% wins, 6/9 years up, beat random 60%); the nodaily control -$379 on 181 trades\n(4/9 years, 41%).",
+   "id": "strategies-h2-trend-pullback-readme-02",
+   "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily trend filter helped but no edge overall",
+   "timeframe": "5-minute",
+   "context": "Deflated Sharpe 0, PBO 0.48, SPY lost in both versions, ~7 trades/year with filter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The daily trend filter did beat the control (pass rule 7), but the rule itself has no edge:\ndeflated Sharpe 0, PBO 0.48, and SPY lost in both versions. Only about 7 trades a year with the filter.",
+   "id": "strategies-h2-trend-pullback-readme-03",
+   "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier pullback rules all failed",
+   "timeframe": "intraday",
+   "context": "EMA20 scalp S2, first EMA touch Q50, trend-day pullback, fib_pullback late trail, VWAP pullback C08p",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Our earlier pullback rules (EMA20 scalp S2, first EMA touch Q50,\ntrend-day pullback, fib_pullback with a late trail, VWAP pullback C08p) all failed",
+   "id": "strategies-h2-trend-pullback-readme-04",
+   "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade limits and sizing",
+   "timeframe": "intraday",
+   "context": "Index trades in same direction count as one bet",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "More than 2 trades per ETF per day",
+   "quote": "At most 2 trades per ETF per day; index trades the same way count as one bet (engine lesson).",
+   "id": "strategies-h2-trend-pullback-readme-05",
+   "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for pre-registered strategies",
+   "timeframe": "2016-2024 design years",
+   "context": "Net profit after costs, >=70% years up, beat random >=95% of 200 draws, PBO <0.2, deflated Sharpe >=0.95, fail random-walk gate, filter beats control",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-h2-trend-pullback-readme-06",
+   "source": "knowledge-base/strategies/h2_trend_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

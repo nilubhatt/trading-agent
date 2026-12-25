@@ -1,0 +1,238 @@
+{
+ "source": "knowledge-base/strategies/trend_repeat/README.md",
+ "hash": "fec78410fd880e5e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:49:18+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Strategy failed and is final. Dec 17 illustration used only 2-3 sessions of daily ATR (not part of test). Per-year results and trades on winning vs losing days are in the separate results file, not here. Engine details (risk gate, sit-out rule, fill buffer) are referenced, not defined. Strong trend days can't be identified in advance per this source.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Trend-day repeat (pct version) - FAILED",
+   "timeframe": "5-minute",
+   "context": "Always In Long: last two closes above OR high (first 6 bars 09:30-10:00); close - day's open >= 0.5 x D (14-session daily ATR); >=70% of today's closes above 20-bar EMA. Short is mirror.",
+   "entry": "After >=1 pullback bar (no new high of day), first bull bar closing above prior bar's high; market order next bar open; signal bars ending 10:05-15:30 ET. Re-enter after each target exit.",
+   "stop": "1 cent below pullback low and at least 0.6 x R (14-bar 5m ATR) below signal close; risk 0.05% of account; stop never moves",
+   "exit": "Fixed target 2R = 0.1% of account, checked at bar close, exit next open; flat by 15:55",
+   "avoid": "Stop re-entering ETF when no longer Always In that way, after two stops in a row, or after 15:30. Tested and failed: pass rules not met.",
+   "quote": "while Always In Long, after at least one pullback bar (a bar\nthat does not make a new high of the day), the first bull bar that closes above the prior bar's high.",
+   "id": "strategies-trend-repeat-readme-01",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trend-day repeat pct_tight variant - FAILED",
+   "timeframe": "5-minute",
+   "context": "Same as pct plus tight channel required",
+   "entry": "Same as pct, only if pullbacks <= 3 bars, <= 2R deep, <= half the leg",
+   "stop": "Same as pct",
+   "exit": "Same as pct",
+   "avoid": "Failed: +$93 over 430 trades, 4/9 years up, beat random 61%",
+   "quote": "pct_tight | yes (pullbacks <= 3 bars, <= 2R deep, <= half the leg, as in the pullback rule)",
+   "id": "strategies-trend-repeat-readme-02",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "pct test result 2016-2024",
+   "timeframe": "5-minute",
+   "context": "Run 50223444358, failed, final",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pct: -$1,693 over 2016-2024 (2,069 trades), 4/9 years up, beat random 50%, PBO 0.46, deflated Sharpe 0.00.",
+   "id": "strategies-trend-repeat-readme-03",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win rate equals breakeven; few targets hit",
+   "timeframe": "5-minute",
+   "context": "38% vs 38% needed (pct); 33% vs 33% (tight); 15% hit target, 53% stop, 32% closed at 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Only 15% of trades reached the 0.1% target;\n  53% hit the stop and 32% were closed at 15:55.",
+   "id": "strategies-trend-repeat-readme-04",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profits on strong trend days, losses elsewhere",
+   "timeframe": "5-minute",
+   "context": "Strong trend day = open to close 1%+, close in outer fifth",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pct made $19,488 on 561 strong trend ETF-days and lost $21,181 on other days.",
+   "id": "strategies-trend-repeat-readme-05",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trade frequency and one-index-bet blocking",
+   "timeframe": "5-minute",
+   "context": "1.7 trades per traded day, max 7, no day reached +1% (best +$331)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The live \"one index bet per direction\"\n  lesson turned down about 5,600 re-entry signals while another index ETF was already held.",
+   "id": "strategies-trend-repeat-readme-06",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Costs not the cause of failure",
+   "timeframe": "5-minute",
+   "context": "Cost filter skips trades with round trip >10% of risk; 982 signals turned down at $50 risk; report cost column was fees only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "every trade taken cost under $5 (5% of the $100 target). That check turned down 982 signals at $50 risk.",
+   "id": "strategies-trend-repeat-readme-07",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$10,000 account result",
+   "timeframe": "5-minute",
+   "context": "$5 risk, $10 target, notional capped $10k; ~8.5 shares/trade; 880 skipped for cost, 4 for size; $5 risk would need settings change (signed range $50-150)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "pct -$77, pct_tight +$74. The signed settings allow risk of $50-150 per trade, so $5 risk would need a\n  settings change by Nil.",
+   "id": "strategies-trend-repeat-readme-08",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other five ETFs mostly lost",
+   "timeframe": "5-minute",
+   "context": "Side table, no luck checks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Other five ETFs: mostly losses (XLF -$1,700, UNG -$1,481, XLE -$807 on pct).",
+   "id": "strategies-trend-repeat-readme-09",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier 0.1% scalps lost mostly to costs",
+   "timeframe": "intraday",
+   "context": "Traded every day both directions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The earlier 0.1% scalps (research/patterns/scalp-facts-2026-12-16.md) all lost, mostly to costs: they\ntraded every day in both directions.",
+   "id": "strategies-trend-repeat-readme-10",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for pre-registered strategies",
+   "timeframe": "",
+   "context": "Net profit 2016-2024, >=70% years up, beat random >=95% of 200 draws, PBO <0.2, deflated Sharpe >=0.95, must not beat random on random walk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's\nsignature. A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-trend-repeat-readme-11",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trades per day cap above 12 needs signature",
+   "timeframe": "",
+   "context": "Signed settings allow 12; test used hard cap 30",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the signed settings allow 12; Nil said no upper limit, so the test uses the code's hard cap of 30\n(in memory only; going live above 12 needs his signature).",
+   "id": "strategies-trend-repeat-readme-12",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Dec 16 live engine lessons",
+   "timeframe": "",
+   "context": "Applied in engine settings v5",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "one index bet per direction, fill > 40% of stop room closes, skip if costs > 10% of\nrisk, news blackout",
+   "id": "strategies-trend-repeat-readme-13",
+   "source": "knowledge-base/strategies/trend_repeat/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

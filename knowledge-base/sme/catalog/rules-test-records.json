@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/rules/test-records.md",
+ "hash": "f7f91107ace87101",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:43:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a record-keeping audit/format spec; it contains no trading setups, entries, stops or test performance results. Old trial lines don't name the code commit. The context tags are defined in a separate file (brooks-context-tags.md) not included here.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Record every test try, including failures",
+   "timeframe": "n/a",
+   "context": "All research test runs, for later deep analysis to find a mix that works",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Failures are kept the same way as passes.",
+   "id": "rules-test-records-01",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Common record folder per test run",
+   "timeframe": "n/a",
+   "context": "Every test run writes a folder knowledge-base/research/records/<prefix>-<date>/ beside its report",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every test run writes, beside its report, one folder: knowledge-base/research/records/<prefix>-<date>/ with",
+   "id": "rules-test-records-02",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "index.jsonl contents",
+   "timeframe": "n/a",
+   "context": "One line per tested version: key, stage, rule page, code commit, settings, design years, old/fresh trial count, summary numbers, pass/fail, file names",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "`index.jsonl`: one line per tested version: key, stage, rule page, code commit, settings used, design years, whether",
+   "id": "rules-test-records-03",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "daily.csv.gz contents",
+   "timeframe": "daily",
+   "context": "One row per day and version with dollar P&L after costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "`daily.csv.gz`: one row per day and version: date, key, profit and loss in dollars after costs.",
+   "id": "rules-test-records-04",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "trades.csv.gz contents with context tags",
+   "timeframe": "per trade",
+   "context": "One row per trade incl. side, entry/exit time and price, shares, costs, net, exit reason, Brooks context tags at entry",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "`trades.csv.gz`: one row per trade: key, fund, side, entry and exit time and price, shares, costs, net, exit reason,",
+   "id": "rules-test-records-05",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Locked 2025-2026 years excluded except vault runs",
+   "timeframe": "n/a",
+   "context": "Holdout data protection",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not put 2025-2026 data in record files outside a logged vault run",
+   "quote": "The 2025-2026 locked years never appear in these files except through a logged vault run.",
+   "id": "rules-test-records-06",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Total trial count 3,572",
+   "timeframe": "n/a",
+   "context": "3,552 old count + 20 fresh, each with one summary line in trials.jsonl or trials-new.jsonl",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "All 3,572 tests (3,552 old count + 20 fresh) have one line in knowledge-base/research/patterns/trials.jsonl or trials-new.jsonl.",
+   "id": "rules-test-records-07",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Dec 14-16 scans keep only thin summaries",
+   "timeframe": "n/a",
+   "context": "3,479 tests keep only trade count, avg gross bps, t and p; no rule pages, only code and short names",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "3,479 of them (the Dec 14-16 scans) keep only trade count, average gross basis points, t and p; the other 93 keep dollars and pass/fail.",
+   "id": "rules-test-records-08",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Past tests lack daily, trade and context data",
+   "timeframe": "n/a",
+   "context": "Only 3 rounds kept daily series; no trade-level results kept; market context not kept",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Not kept for any test (computed in the run, then dropped).",
+   "id": "rules-test-records-09",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Count every try in later analysis",
+   "timeframe": "n/a",
+   "context": "Join daily files on date to compare tests; join trades on context tags to see where a rule earns; index gives trial count membership",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The index says which count a version belongs to, so a later analysis can count every try it looks at.",
+   "id": "rules-test-records-10",
+   "source": "knowledge-base/rules/test-records.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

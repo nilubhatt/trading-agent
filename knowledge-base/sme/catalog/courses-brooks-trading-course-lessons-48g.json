@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+ "hash": "ee885bd1eaacd45e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:18:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; no test results reported. Thresholds marked (O) and ETF bar conversions (78 vs Emini 81 bars, Pacific times) are the analyst's, not Brooks's. 'Measured move' stop size, 'big' bar, 'good bear bar', and Brooks's ~60% figure for the no-bull-body exit are not defined precisely. No ETF-specific guidance; source is Emini-based. Underlying record file contents not included.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Few days trend all day",
+   "timeframe": "intraday, 5-min",
+   "context": "Strong opening trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a strong open will trend all day",
+   "quote": "About 10% of days (a couple a month) trend all day. About 90% of strong opening trends become a range or an opposite trend, usually with a range in the middle",
+   "id": "courses-brooks-trading-course-lessons-48g-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Change method only when the market changes",
+   "timeframe": "intraday",
+   "context": "Most days change behaviour after 1-3 hours, often again late",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Switching approach before a transition shows",
+   "quote": "The three segments are not equal in time. Change your method only once the market changes",
+   "id": "courses-brooks-trading-course-lessons-48g-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Range-age resumption curve",
+   "timeframe": "5-min",
+   "context": "Range after a trend leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a range after a trend, the first 5-10 bars favour resumption at 60% or more. After about 20 bars the market is in breakout mode and close to 50/50. After 30-40 bars, reversal is about as likely as resumption.",
+   "id": "courses-brooks-trading-course-lessons-48g-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Cues that the opening move is a leg in a range",
+   "timeframe": "5-min",
+   "context": "First hours of the day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating such a move as a trend",
+   "quote": "Leg in a range: no consecutive big trend bars closing on their extremes, bad follow-through, dojis, deep pullbacks that close the gaps, many big opposite bars, overlapping channels, and still inside yesterday's range",
+   "id": "courses-brooks-trading-course-lessons-48g-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Cues of a small pullback trend",
+   "timeframe": "5-min",
+   "context": "Move may look weak",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Denying the trend because it looks weak",
+   "quote": "Small pullback trend: 2-4 bar pullbacks, no big opposite bars, and gaps or negative gaps that stay open, even when the move looks weak",
+   "id": "courses-brooks-trading-course-lessons-48g-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Climax/wedge leads to sideways",
+   "timeframe": "5-min",
+   "context": "Parabolic wedge or consecutive climaxes, weaker third leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying after the climax; expect ~10 bars, two legs sideways/opposite",
+   "quote": "A parabolic wedge or consecutive climaxes with a weaker third leg usually bring ten bars and two legs sideways to the opposite side. A tight range after a bull trend raises the odds of a double top reversal",
+   "id": "courses-brooks-trading-course-lessons-48g-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trading the midday range (BLSHS)",
+   "timeframe": "5-min",
+   "context": "Market in a trading range; buy only in bottom half while always-in-long",
+   "entry": "Buy low/sell high scalps; fade at range edges and on strong closes",
+   "stop": "Wide, about a measured move",
+   "exit": "Take profits at range edges",
+   "avoid": "Tight ranges (most traders skip); swinging before a strong breakout",
+   "quote": "Buy low, sell high and scalp, buying only in the bottom half while always-in-long. Both sides take profits or fade at the range edges and on strong closes, using wide stops of about a measured move.",
+   "id": "courses-brooks-trading-course-lessons-48g-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Early breakout from a range",
+   "timeframe": "5-min",
+   "context": "Range; consecutive bull bars with growing bodies, give-up breakout bar; yesterday's close and low as magnets",
+   "entry": "Buy close of breakout bar, or of follow-through bar with no bear body",
+   "stop": "Trail below each pullback low",
+   "exit": "Trailing stop; magnets yesterday's close/low",
+   "avoid": "",
+   "quote": "Look for consecutive bull bars with growing bodies and a give-up breakout bar, with yesterday's close and low as magnets. Buy the close of the breakout bar, or of a follow-through bar with no bear body, and trail the stop below each pullback low",
+   "id": "courses-brooks-trading-course-lessons-48g-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No-bull-body exit",
+   "timeframe": "5-min",
+   "context": "Long position late in the day",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at close once 5-7 bars show no bull body, without waiting for stop",
+   "avoid": "",
+   "quote": "Bulls exit without waiting for the stop once 5-7 bars show no bull body.",
+   "id": "courses-brooks-trading-course-lessons-48g-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Final-third breakouts often fail",
+   "timeframe": "5-min, bars ~55-78",
+   "context": "Last couple of hours",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trusting the first late breakout",
+   "quote": "The final third often starts with a breakout, frequently a failed one.",
+   "id": "courses-brooks-trading-course-lessons-48g-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big-up big-down day is a range day",
+   "timeframe": "daily type",
+   "context": "Reversal days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big-up, big-down reversal day is, to Brooks, a range day",
+   "id": "courses-brooks-trading-course-lessons-48g-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Reversal bar ending a leg in a range",
+   "timeframe": "5-min",
+   "context": "Leg in a range, after a late climax; bull reversal bar making higher low or micro DB",
+   "entry": "Buy stop above the reversal bar; early entry preferred in a range",
+   "stop": "At the reversal low once swing starts",
+   "exit": "Swing can last 20+ bars",
+   "avoid": "",
+   "quote": "A medium-size reversal bar can start a 20+ bar swing. Entering early is lower probability but the better choice in a range.",
+   "id": "courses-brooks-trading-course-lessons-48g-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Give-up bar short after first hours (candidate, untested)",
+   "timeframe": "5-min, bars 24-36",
+   "context": "Bull-leg-in-TR morning, failed upside breakout",
+   "entry": "Sell close of a good bear bar",
+   "stop": "Above that bar's high vs above leg high (variants)",
+   "exit": "1 x leg height or 2R",
+   "avoid": "",
+   "quote": "On a bull-leg-in-TR morning, in bars 24-36, sell the close of a good bear bar after a failed upside breakout.",
+   "id": "courses-brooks-trading-course-lessons-48g-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late breakout of midday range (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Range in bars 13-54 (thresholds analyst's, not Brooks)",
+   "entry": "First close >=1.0 x R20 beyond range in bars 55-66; strong version 3+ big trend bars, entry at close",
+   "stop": "",
+   "exit": "Range-height measured move; opposite trades exit after 5 bars without with-trade body",
+   "avoid": "",
+   "quote": "Range in bars 13-54 (O). Take the first close at least 1.0 x R20 beyond it in bars 55-66.",
+   "id": "courses-brooks-trading-course-lessons-48g-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Small-pullback gap override (candidate)",
+   "timeframe": "5-min",
+   "context": "Leg-in-TR label but pullback leaves gap",
+   "entry": "Allow with-trend H1/H2 or L1/L2 if gap holds 6 bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "and the gap holds for 6 bars (O), lift the label and allow with-trend H1/H2 (or L1/L2) entries",
+   "id": "courses-brooks-trading-course-lessons-48g-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Block buys after three-push wedge (candidate)",
+   "timeframe": "5-min",
+   "context": "Three-push rally, smaller-bodied third leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "New buys for 10 bars",
+   "quote": "After a three-push rally with a smaller-bodied third leg, block new buys for 10 bars",
+   "id": "courses-brooks-trading-course-lessons-48g-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Afternoon breakout of ~40-bar range near 50/50",
+   "timeframe": "5-min",
+   "context": "B55 setup conflict",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming resumption; test reversal twin",
+   "quote": "48G puts a 30-40 bar range at about 50/50 for resumption vs reversal",
+   "id": "courses-brooks-trading-course-lessons-48g-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48G.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+ "hash": "06ed8f3538e3935f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:38:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no definition of the BH and NB parts, the pair signal, entry rules, the sit-out filter, targets or position sizing; bar numbers are unexplained (likely 5-min bar index). It does not explain why live-only trades occur or draw conclusions about which setting to use. Per-trade risk and fees assumptions not stated.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair replay: purpose and method",
+   "timeframe": "5-minute",
+   "context": "Not a new test or trial; test entries vs live strategy (strategies/qqq_pair.py) run through the backtest engine on the same QQQ 5-min bars, design years only, each year starting fresh",
+   "entry": "",
+   "stop": "Live code holds BH trades with a real stop at the signal bar; the test held them with no stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "The live code holds BH trades with a real stop at the signal bar; the test held them with no stop.",
+   "id": "research-patterns-qqq-pair-replay-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Original test result",
+   "timeframe": "5-minute",
+   "context": "Research test, design years 2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Test: 1844 trades, net $15,225.",
+   "id": "research-patterns-qqq-pair-replay-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Live code, signed settings (sit-out filter on) vs test",
+   "timeframe": "5-minute",
+   "context": "1728 trades; 1662 match test day/bar/side (90.1%), BH 678, NB 984; 182 test-only (176 BH, 6 NB); 66 live-only",
+   "entry": "",
+   "stop": "815 exits by stop loss",
+   "exit": "911 flat by the close, 2 session end",
+   "avoid": "",
+   "quote": "Net: $13,177. Exits: {'stop loss': 815, 'flat by the close': 911, 'session end': 2}.",
+   "id": "research-patterns-qqq-pair-replay-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Most mismatches with filter on are BH entries",
+   "timeframe": "5-minute",
+   "context": "Sit-out filter removes mostly BH trades that the test took",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In the test only: 182 (by part {'BH': 176, 'NB': 6}); in the live code only: 66.",
+   "id": "research-patterns-qqq-pair-replay-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Live code, sit-out filter off vs test",
+   "timeframe": "5-minute",
+   "context": "1874 trades; 1795 match (97.3%), BH 813, NB 982; 49 test-only (41 BH, 8 NB); 79 live-only",
+   "entry": "",
+   "stop": "871 exits by stop loss",
+   "exit": "1000 flat by the close, 3 session end",
+   "avoid": "",
+   "quote": "Net: $14,805. Exits: {'stop loss': 871, 'flat by the close': 1000, 'session end': 3}.",
+   "id": "research-patterns-qqq-pair-replay-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Yearly net by version",
+   "timeframe": "5-minute",
+   "context": "Signed/sit-out off/test: 2016 -12/167/78; 2017 372/560/612; 2018 3187/2653/2703; 2019 -256/-160/-155; 2020 1753/2123/2525; 2021 4192/4261/4324; 2022 2525/3358/3143; 2023 1055/1008/770; 2024 362/834/1225",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2019 | -$256 | -$160 | -$155 |",
+   "id": "research-patterns-qqq-pair-replay-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

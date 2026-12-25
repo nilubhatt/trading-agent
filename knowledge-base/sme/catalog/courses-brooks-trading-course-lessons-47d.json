@@ -1,0 +1,410 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+ "hash": "b1900fabfe9a4616",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:10:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Emini lesson; all sizes are in Emini points/ticks, ETF conversion (1 scalp = 0.25 x R20) and thresholds marked O are the analyst's, not Brooks's. No specific instruments from the ETF list are named. Pacific-to-ET mapping is the analyst's. Candidate rules are untested; no test results reported. Caption gap ~25:02-25:09 and an untitled chart slide at ~10:00. Stop placement for most setups is vague beyond 'reasonable/wide'. 'Wrong tails or bodies' only partly specified (candidate uses upper tail >=30%, analyst's).",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Limit entries only in the correct half of the range",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range",
+   "entry": "Bulls buy only in the lower half; bears sell only in the upper half",
+   "stop": "Reasonable, can be wide",
+   "exit": "",
+   "avoid": "Buying the upper half or selling the lower half",
+   "quote": "Bulls buy only in the lower half and bears sell only in the upper half (bl-47D-002, -003).",
+   "id": "courses-brooks-trading-course-lessons-47d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide stop for limit buyers",
+   "timeframe": "intraday 5-min",
+   "context": "Limit-order buying in a trading range",
+   "entry": "Limit buy low in range",
+   "stop": "Far, e.g. below a three-legged rally or a measured move down",
+   "exit": "",
+   "avoid": "",
+   "quote": "A limit buyer's stop can be far, for example below a three-legged rally or a measured move down",
+   "id": "courses-brooks-trading-course-lessons-47d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in spacing with fixed total risk",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range limit fades; experienced traders only",
+   "entry": "Add 1-2 points (at least one minimum scalp) beyond first entry, or above a bull bar on a second-entry wedge reversal; most add only once",
+   "stop": "Whole position risks no more than any other trade (trade smaller)",
+   "exit": "",
+   "avoid": "Inexperienced traders",
+   "quote": "Add 1-2 points (at least one minimum scalp) away, or above a bull bar on a second-entry wedge reversal (bl-47D-008 to -010). Most traders add only once (bl-47D-011). Trade smaller so the whole position risks no more than any other trade",
+   "id": "courses-brooks-trading-course-lessons-47d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Profit target scaled to actual risk",
+   "timeframe": "intraday 5-min",
+   "context": "Range trades",
+   "entry": "",
+   "stop": "",
+   "exit": "1-2x actual risk, never below the minimum scalp; 2x is the floor for a profitable Trader's Equation, not the best exit",
+   "avoid": "Targets below one minimum scalp",
+   "quote": "Exit at 1-2x actual risk, never below the minimum scalp (bl-47D-012).",
+   "id": "courses-brooks-trading-course-lessons-47d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit after scaling in",
+   "timeframe": "intraday 5-min",
+   "context": "Scaled-in range position",
+   "entry": "",
+   "stop": "",
+   "exit": "At least at the first entry price, or at 1x/2x the first buy's actual risk",
+   "avoid": "",
+   "quote": "When scaled in, exit at least at the first entry (bl-47D-015), or at 1x/2x the first buy's actual risk",
+   "id": "courses-brooks-trading-course-lessons-47d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Swing part when range legs are large",
+   "timeframe": "intraday 5-min",
+   "context": "Range legs 10-20 bars and about 10 Emini points",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing part of the position",
+   "avoid": "",
+   "quote": "When legs are 10-20 bars and about 10 points, swing part",
+   "id": "courses-brooks-trading-course-lessons-47d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Take longs off at prior highs",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range, especially after expanding triangle, micro double top or three pushes",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit longs at prior highs",
+   "avoid": "",
+   "quote": "Take longs off at prior highs, especially after an expanding triangle, micro double top or three pushes",
+   "id": "courses-brooks-trading-course-lessons-47d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Rescuing the worst entry to breakeven",
+   "timeframe": "intraday 5-min",
+   "context": "Entered at range extreme (sold low or bought high)",
+   "entry": "Add at 50% pullback or second-entry reversal",
+   "stop": "Wide stop required",
+   "exit": "Midpoint of two entries or the first entry price",
+   "avoid": "Without wide stop and scaling in",
+   "quote": "Selling the range low or buying its high is usually rescued by adding at a 50% pullback or a second-entry reversal, then exiting at the midpoint or at the first entry. This requires a wide stop and scaling in",
+   "id": "courses-brooks-trading-course-lessons-47d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Late test of the open",
+   "timeframe": "intraday 5-min, last two hours (after ~14:00 ET, analyst mapping)",
+   "context": "Range day; open in middle third of day's range; daily chart a range full of dojis",
+   "entry": "Trade back toward the open (candidate: second-entry reversal signals, untested)",
+   "stop": "",
+   "exit": "Target the open",
+   "avoid": "",
+   "quote": "Range days often come back to the open in the last two hours, especially when the open is in the middle third of the day's range and the daily chart is itself a range full of dojis",
+   "id": "courses-brooks-trading-course-lessons-47d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late test of open frequency",
+   "timeframe": "intraday",
+   "context": "Recent range days per Brooks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks puts it at \"at least half\" of recent days",
+   "id": "courses-brooks-trading-course-lessons-47d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "TTR: limit scalps only",
+   "timeframe": "intraday 5-min",
+   "context": "Tight trading range = limit order market",
+   "entry": "Scalp with limit orders only",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Stop entries; swing trades until a strong breakout",
+   "quote": "A TTR is a limit order market: scalp with limits only, never with stop entries",
+   "id": "courses-brooks-trading-course-lessons-47d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "TTR tradability threshold",
+   "timeframe": "intraday 5-min",
+   "context": "Tight trading range",
+   "entry": "Only if most bars are at least one scalp tall and range at least 3x average bar (>=3 Emini points)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Otherwise do not trade, especially late in the day",
+   "quote": "Scalping it needs most bars at least one scalp tall and a range at least 3x the average bar, so at least 3 points",
+   "id": "courses-brooks-trading-course-lessons-47d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Leave small TTRs alone",
+   "timeframe": "intraday",
+   "context": "TTR not meeting threshold",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading it, especially late in the day; swinging before strong breakout",
+   "quote": "Otherwise leave it to the computers, especially late in the day",
+   "id": "courses-brooks-trading-course-lessons-47d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade strength in range",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range as limit order market",
+   "entry": "Buy big bear bars in bottom half; sell big bull bars in top half",
+   "stop": "",
+   "exit": "Take profits in the middle third",
+   "avoid": "",
+   "quote": "Fade strength: buy big bear bars in the bottom half, sell big bull bars in the top half, take profits in the middle third",
+   "id": "courses-brooks-trading-course-lessons-47d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell prior highs, buy prior lows",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range",
+   "entry": "Limit sell at prior highs / buy at prior lows; add 1 point beyond",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sell prior highs and buy prior lows, with adds 1 point beyond",
+   "id": "courses-brooks-trading-course-lessons-47d-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade weak flags",
+   "timeframe": "intraday 5-min",
+   "context": "Range edges; signal bars with wrong tails or bodies",
+   "entry": "Fade the weak signal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fade weak flags whose signal bars have the wrong tails or bodies",
+   "id": "courses-brooks-trading-course-lessons-47d-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fade breakouts until real breakout",
+   "timeframe": "intraday 5-min",
+   "context": "Trading range",
+   "entry": "Bet on failed breakouts",
+   "stop": "",
+   "exit": "When a big breakout bar closes on its extreme with follow-through, exit at market at close of that bar or the next",
+   "avoid": "Continuing to fade after a real breakout",
+   "quote": "Bet on failed breakouts until a big breakout bar closes on its extreme and gets follow-through",
+   "id": "courses-brooks-trading-course-lessons-47d-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trapped limit traders exit at market",
+   "timeframe": "intraday 5-min",
+   "context": "Real breakout against range fade",
+   "entry": "",
+   "stop": "",
+   "exit": "Market exit at close of breakout bar or next",
+   "avoid": "",
+   "quote": "Then trapped limit traders exit at the market, at the close of that bar or the next",
+   "id": "courses-brooks-trading-course-lessons-47d-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Micro channel of small bars is a breakout",
+   "timeframe": "intraday 5-min",
+   "context": "7-10 bar micro channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Treat as breakout; stop range-trading",
+   "avoid": "Fading it as a range",
+   "quote": "A 7-10 bar micro channel of small bars is also a breakout, a trend in time rather than price",
+   "id": "courses-brooks-trading-course-lessons-47d-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop trading a range once it trends",
+   "timeframe": "intraday",
+   "context": "Every range ends in a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Range tactics after trend begins",
+   "quote": "Once it trends, stop trading it like a range",
+   "id": "courses-brooks-trading-course-lessons-47d-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout failure rates",
+   "timeframe": "intraday",
+   "context": "Ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "28:44-29:05 gives 50% for the first breakout out of an ending range failing, and the review (31:12) gives the 80% rule for breakout attempts in general.",
+   "id": "courses-brooks-trading-course-lessons-47d-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Stop entries in tight range mostly lose",
+   "timeframe": "intraday 5-min",
+   "context": "TTR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry scalps in TTR; small-bull-bar stop entry is rare",
+   "quote": "47D says scalps with stop entries in a tight range are mostly losers and calls the small-bull-bar stop entry rare",
+   "id": "courses-brooks-trading-course-lessons-47d-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Limit orders only for fast exiters",
+   "timeframe": "intraday",
+   "context": "Range limit trading",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit fast when wrong",
+   "avoid": "Beginners using limits",
+   "quote": "they are only for traders who exit fast when wrong",
+   "id": "courses-brooks-trading-course-lessons-47d-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops shrink size; small targets vs costs",
+   "timeframe": "intraday",
+   "context": "$100 risk budget",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "1-point/1x targets that fail cost check",
+   "quote": "Stops below a three-legged rally or a measured move (bl-47D-004, -005) make $100 units tiny. 1-point or 1x-actual-risk targets (bl-47D-012, -017) must pass #7's cost check.",
+   "id": "courses-brooks-trading-course-lessons-47d-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Emini size units",
+   "timeframe": "",
+   "context": "Source sizes are Emini points",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "1 point = 4 ticks = minimum scalp; TTR at least 3 points tall",
+   "id": "courses-brooks-trading-course-lessons-47d-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

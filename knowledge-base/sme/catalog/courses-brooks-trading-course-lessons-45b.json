@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+ "hash": "b7e13a1751f50c64",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:03:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results; all candidate rules untested. Lesson gives no numeric probabilities or stop/target sizes for Always In Short swings. Examples are Emini futures, not the listed ETFs. Strong breakout definitions and bar-count conversions (k=2, R20) are the note-taker's, not Brooks's. Overnight swing variant conflicts with flat-by-close.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Major vs minor higher low defines bull trend state",
+   "timeframe": "5-min (also 15/60-min)",
+   "context": "Bull trend or broad bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat a break of a minor higher low as end of trend",
+   "quote": "A low becomes major only when a strong rally from it reaches a new high. Falling below the most recent major higher low means the chart is no longer a bull trend: it is a range or a bear trend.",
+   "id": "courses-brooks-trading-course-lessons-45b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Restore bull state only above major lower high",
+   "timeframe": "5-min",
+   "context": "After major higher low broke",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It is back to bull-or-range only after breaking above a major lower high",
+   "id": "courses-brooks-trading-course-lessons-45b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy break below minor higher low",
+   "timeframe": "5-min",
+   "context": "Bull channel with most recent major higher low intact",
+   "entry": "Buy reversal up after price breaks below a minor higher low (candidate rule: buy stop above next bull signal bar)",
+   "stop": "Below the major higher low (candidate rule)",
+   "exit": "2R (candidate rule, untested)",
+   "avoid": "Major higher low broken",
+   "quote": "Breaks below them get bought, odds of a bear trend are small, and most traders do not exit there. Look left for the last major higher low",
+   "id": "courses-brooks-trading-course-lessons-45b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "First reversal in tight channel is minor",
+   "timeframe": "5-min",
+   "context": "Tight bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting trend reversal on first down move",
+   "quote": "In a tight channel every higher low is minor,** so the first reversal down is probably a bull flag or a range leg",
+   "id": "courses-brooks-trading-course-lessons-45b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell Always In Short legs inside broad bull channel",
+   "timeframe": "5-min",
+   "context": "Broad bull channel; bear swings of 10-30 bars (30-50 in channel of several hundred bars)",
+   "entry": "Sell bear trends of 10+ bars for a swing while they last",
+   "stop": "Not specified",
+   "exit": "Swing; vague",
+   "avoid": "Expect the bear reversal to usually fail and bull trend resume",
+   "quote": "Bear swings of 10-30 bars, or 30-50 bars in a channel of several hundred, are sellable while they last. Yet the bear reversal usually fails and the bull trend resumes",
+   "id": "courses-brooks-trading-course-lessons-45b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade each day's own pattern",
+   "timeframe": "5-min",
+   "context": "Multi-day broad channel looks like varied days on intraday chart",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "None of the days alone looked like part of a broad channel",
+   "id": "courses-brooks-trading-course-lessons-45b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Multi-day buy tilt after 3-5 up days",
+   "timeframe": "5-min with daily/60-min context",
+   "context": "After 3-5 days trending up",
+   "entry": "Focus on buy setups; buy reversals up from lower half of last bull leg and below minor higher lows",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After 3-5 days of trending up, focus on buy setups today. Traders who can see the channel (100-200 bars or a higher timeframe) buy reversals up from the lower half of the last bull leg and from below minor higher lows",
+   "id": "courses-brooks-trading-course-lessons-45b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bars needed to see broad channel",
+   "timeframe": "5-min",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bar counts: \"100 or 200 bars\" to see a broad channel, and \"about 100 bars\" on a typical 5-minute screen",
+   "id": "courses-brooks-trading-course-lessons-45b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Same channel by timeframe: 15-min range scalp / buy daily exit at close; 60-min only buy",
+   "timeframe": "15-min, 60-min, 5-min entries",
+   "context": "Broad on 15-min with range inside; tight on 60-min",
+   "entry": "15-min: scalp range buy low sell high, or buy each day; 60-min: only buy, using 5-min chart for earlier lower entry",
+   "stop": "Wide stop for swing",
+   "exit": "Exit by the close or on reversal",
+   "avoid": "Selling a tight channel on 60-min; overnight holds conflict with flat-by-close",
+   "quote": "It is broad with a range inside on the 15-minute chart: scalp the range, swing with a wide stop, or buy each day and exit by the close. It is tight on the 60-minute chart: only buy, since selling a tight channel rarely pays.",
+   "id": "courses-brooks-trading-course-lessons-45b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop below each major leg",
+   "timeframe": "5-min",
+   "context": "Long in bull channel",
+   "entry": "",
+   "stop": "Trail below bottom of each major leg after each strong breakout to new high, whatever the entry",
+   "exit": "",
+   "avoid": "Trailing to minor swing lows",
+   "quote": "Trail below the bottom of each major leg after each strong breakout, whatever the entry",
+   "id": "courses-brooks-trading-course-lessons-45b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Double bottom two-bar reversal tight stop and re-buy",
+   "timeframe": "5-min",
+   "context": "Two-legged dip in bull channel/range",
+   "entry": "Buy after good two-bar reversal; if tight stop hit while channel intact, buy again on reversal up",
+   "stop": "Tight stop below the double bottom",
+   "exit": "Not specified",
+   "avoid": "Channel no longer intact",
+   "quote": "After a two-legged dip and a good two-bar reversal, a tight stop below the double bottom is acceptable at once",
+   "id": "courses-brooks-trading-course-lessons-45b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip weak shorts in tight range after bull trend",
+   "timeframe": "5-min/60-min",
+   "context": "Tight range right after bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorts like lower-high double top with too many bull bars; wait for clear major trend reversal",
+   "quote": "A tight range after a bull trend favors resumption.** Many traders skip shorts such as a lower-high double top that has too many bull bars, and wait for a clear major trend reversal",
+   "id": "courses-brooks-trading-course-lessons-45b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-leg trap below range (candidate)",
+   "timeframe": "5-min",
+   "context": "Range day (P4), strong bear breakout below range low as second leg down",
+   "entry": "Buy above first bull reversal bar closing back in range",
+   "stop": "Below breakout low",
+   "exit": "Middle of range, then 2R",
+   "avoid": "",
+   "quote": "On a P4 day, after a strong bear breakout below the range low as the second leg down, buy above the first bull reversal bar closing back in the range; stop below the breakout low; target the middle, then 2R.",
+   "id": "courses-brooks-trading-course-lessons-45b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No numeric probabilities in lesson",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "No probabilities are given as numbers in this lesson.",
+   "id": "courses-brooks-trading-course-lessons-45b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

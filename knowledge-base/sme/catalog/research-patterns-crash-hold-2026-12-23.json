@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+ "hash": "741b3aa68123f218",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:33:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "CR2 stop level and exact 'half the fall back' trigger mechanics are not given (refers to strategies/crash_hold/README.md). Splits are labeled 'information only', not tested as rules. 'Still in an up-trend' definition not specified. Results on locked 2025-2026 data not reported. Only SPY, QQQ, IWM covered; sizing is $5,000 per fund, not % of account.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Bad-night definition (gap95)",
+   "timeframe": "daily open vs prior close",
+   "context": "Overnight hold at $5,000 per fund; design years 2016-2024, 2025-2026 locked",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bad night: the fund opens below its prior close by at least its gap95 (95th percentile of its opening gaps over the previous 250 sessions).",
+   "id": "research-patterns-crash-hold-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Baseline: sell at the open on bad nights",
+   "timeframe": "overnight",
+   "context": "89 bad-night cases 2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "Sell at the open",
+   "avoid": "",
+   "quote": "| Sell at the open (as now) | 89 | -$6,838 | +0.00% | - | $1,268 | -$1,424 | $2,732 | -$1,360 | 0 | never | - |",
+   "id": "research-patterns-crash-hold-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "CR1 hold to 15:55 after a bad night failed",
+   "timeframe": "open to 15:55",
+   "context": "Bad-night mornings; net -$6,972 vs -$6,838 selling at open",
+   "entry": "Already holding overnight",
+   "stop": "none",
+   "exit": "15:55",
+   "avoid": "Rejected: failed loses_less_on_bad_nights and beats_ordinary_mornings",
+   "quote": "CR1 hold to 15:55 after a bad night: failed checks: loses_less_on_bad_nights, beats_ordinary_mornings.",
+   "id": "research-patterns-crash-hold-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "CR2 wait for half the fall back, with a stop",
+   "timeframe": "intraday after bad open, exit by 15:55",
+   "context": "Overnight position opens below prior close by >= gap95",
+   "entry": "Keep holding the overnight position at the open",
+   "stop": "A stop (level not specified in source); 26 of 89 exits by stop",
+   "exit": "When half the overnight fall is regained (41 of 89), else 15:55 (22 of 89)",
+   "avoid": "",
+   "quote": "CR2 wait for half the fall back, with a stop: failed checks: none. Exits on bad nights: {'open': 0, '15:55': 22, 'stop': 26, 'half back': 41}.",
+   "id": "research-patterns-crash-hold-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "CR2 results",
+   "timeframe": "overnight + intraday",
+   "context": "Net -$6,703 on bad nights vs -$6,838 baseline; +$15/yr alone; small edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| CR2 wait for half the fall back, with a stop | 89 | -$6,703 | +0.03% | -0.01% | $1,283 | -$1,415 | $2,747 | -$1,351 | 0 | never | yes |",
+   "id": "research-patterns-crash-hold-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bad mornings: half the fall back less often than ordinary",
+   "timeframe": "open to 15:55",
+   "context": "SPY bad mornings n=67: half back 51%, all back 24%, median 77.5 min to half",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY | bad | 67 | +0.11% | +0.06% | 51% | 24% | 77.5 | 46% | 52% |",
+   "id": "research-patterns-crash-hold-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ bad mornings drift up",
+   "timeframe": "open to 10:30 / 15:55",
+   "context": "n=69: +0.30% to 10:30, +0.21% to 15:55, half back 61%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ | bad | 69 | +0.30% | +0.21% | 61% | 23% | 62.5 | 52% | 54% |",
+   "id": "research-patterns-crash-hold-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "IWM bad mornings",
+   "timeframe": "open to 15:55",
+   "context": "n=57: +0.04% to 10:30, -0.04% to 15:55, half back 56%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| IWM | bad | 57 | +0.04% | -0.04% | 56% | 28% | 42.5 | 46% | 47% |",
+   "id": "research-patterns-crash-hold-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Up at 10:00 split on bad mornings (information only)",
+   "timeframe": "10:00 check, open to 15:55",
+   "context": "Up at 10:00: SPY +0.54%, QQQ +0.65%, IWM +0.58% to 15:55; not up: SPY -0.41% (62% kept falling), QQQ -0.66% (74%), IWM -0.90% (71%)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "up at 10:00: yes (n=33): open to 15:55 +0.54%, kept falling 30%; up at 10:00: no (n=34): open to 15:55 -0.41%, kept falling 62%",
+   "id": "research-patterns-crash-hold-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Large gap (>2x gap95) split",
+   "timeframe": "open to 15:55",
+   "context": "Fall >2x gap95: SPY +0.80% (n=14), QQQ +1.48% (n=12), but IWM -0.88% (n=13)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fall over 2x gap95: yes (n=12): open to 15:55 +1.48%, kept falling 33%",
+   "id": "research-patterns-crash-hold-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Long-history: bad mornings by era",
+   "timeframe": "daily open to close",
+   "context": "2000-02 bad mornings rebounded strongly (SPY +1.19%); 2008 mixed (SPY -0.32%); other years near flat",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY (from 1993-01-29): 2000-02: 21 bad mornings, open to close +1.19%, kept falling 29% (ordinary -0.12%); 2008: 28 bad mornings, open to close -0.32%, kept falling 57% (ordinary -0.14%)",
+   "id": "research-patterns-crash-hold-2026-12-23-11",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "S&P 500 5%+ down days",
+   "timeframe": "daily close to close",
+   "context": "21 such days since 1970; next day mostly up but some followed by further large falls (e.g. 1987-10-16 then -20.5%)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "S&P 500 days that fell 5% or more (close to close, from 1970-01-02): 21",
+   "id": "research-patterns-crash-hold-2026-12-23-12",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Fresh vs old test count",
+   "timeframe": "",
+   "context": "Multiple-testing context: 14 fresh tests, 3556 on record",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fresh count after this run: 14 (old count on record: 3556).",
+   "id": "research-patterns-crash-hold-2026-12-23-13",
+   "source": "knowledge-base/research/patterns/crash-hold-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+ "hash": "bed1f91d6650b00d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:44:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not report win/loss split by IWM, results by year in detail, or cost per trade as share of risk (referenced to full report). Long-side specifics are only stated as mirror of short. Exact list of the 'five Dec 16 lessons' and engine settings v5 are not described here.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Early-extreme reversal after 11:00 (FAILED, final)",
+   "timeframe": "5-minute regular-hours bars, signals bars 19-60 (11:05-14:30 ET)",
+   "context": "Ordinary days only; H18/L18 = day high/low at close of bar 18 (11:00). R20 = mean range of last 20 bars. Short shown; long is the mirror.",
+   "entry": "Signal: bear bar, body >=40% of range, close in lower third, high between H18-0.25xR20 and H18+0.5xR20. Next bar must close below signal bar low, then short at open of following bar (market).",
+   "stop": "1 cent above highest high of day at trigger bar close; never moves.",
+   "exit": "Version mid: day's high-low midpoint at signal bar close, checked at bar close, out next open, else 15:55. Version close: hold to 15:55 unless stopped.",
+   "avoid": "Skip if risk >1.5xR20 or target <1x risk; one trade per ETF per day; rule failed testing and stays off.",
+   "quote": "a bear bar (close < open) whose body is at\n  least 40% of its range and whose close is in the lower third of its range, with its high at least\n  H18 - 0.25 x R20 and at most H18 + 0.5 x R20",
+   "id": "strategies-early-extreme-reversal-readme-01",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test result: early-extreme reversal failed",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Run 50225696701, Dec 18 2026, full costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No re-tuning allowed",
+   "quote": "Both versions lost over 2016-2024: mid -$95 on 191 trades (37% wins, 4/9 years up, beat random 48%),\nclose -$562 (28% wins, 4/9 years, 38%). PBO 0.39; deflated Sharpe 0.",
+   "id": "strategies-early-extreme-reversal-readme-02",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Per-ETF results and stop-hit rate",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "QQQ lost in both versions, SPY made money; probes of early extreme usually continued",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "QQQ lost in both (-$640 to -$740);\nSPY made $242-502. Wins averaged $75-101 against $43-44 losses, but only about a third of trades won:\nthe probe of the early extreme usually kept going (117-129 of 191 trades hit the stop).",
+   "id": "strategies-early-extreme-reversal-readme-03",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Day extreme set early",
+   "timeframe": "5-minute, open",
+   "context": "Own measurements cited from research/patterns/brooks-open-facts-2026-12-14.md",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the day's high or low is in by 10:05 on 69% of days vs 37% on a random walk, and after an 18-bar break\nthe other end holds 87% vs 63%.",
+   "id": "strategies-early-extreme-reversal-readme-04",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier related tests that lost",
+   "timeframe": "5-minute",
+   "context": "Prior tests of extreme reversals/fades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Q90 (second entry at a new 20-bar\nextreme) and Q53 (two-bar reversal at a 12-bar extreme) lost on sector ETFs; O3f (fade the first 30\nminutes back to the open) lost everywhere; the course false_break_fade at prior-day and opening-range\nlevels had no edge.",
+   "id": "strategies-early-extreme-reversal-readme-05",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Ordinary-day filter",
+   "timeframe": "daily, decided at open",
+   "context": "Used in this strategy's design",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Gap >=1.5% from prior close; prior day range >2.5x 20-day average; scheduled FOMC day; release blackout 30 min before to 10 after CPI, jobs, FOMC",
+   "quote": "skip the day if the ETF opened 1.5%\n  or more from its prior close, if the prior day's range was more than 2.5 x the average range of the\n  20 days before it, or if it is a scheduled FOMC day.",
+   "id": "strategies-early-extreme-reversal-readme-06",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sizing 0.05% risk",
+   "timeframe": "",
+   "context": "Per Nil's Dec 18 cap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size: risk 0.05% of the account ($50 on $100,000), Nil's Dec 18 cap, whole shares.",
+   "id": "strategies-early-extreme-reversal-readme-07",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registered pass rules",
+   "timeframe": "2016-2024 design years",
+   "context": "Each version must pass all: net profit, >=70% years up, beat random in >=95% of 200 draws, PBO <0.2, deflated Sharpe >=0.95, must not pass random-walk gate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-early-extreme-reversal-readme-08",
+   "source": "knowledge-base/strategies/early_extreme_reversal/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

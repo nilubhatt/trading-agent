@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+ "hash": "9324f17f3868a8c1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:07:02+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All examples come from one Emini 5-min chart (10/26-10/28); none are from the 8 ETFs. The source reports no backtest results: the 60%/40% figures are Brooks's estimates, and all other numeric thresholds are the author's own (O). Stops for the bulls' new-low buys, the wedge-top sells and the nested-wedge bottom are not specified. The candidate rules are untested. Several of Brooks's trades (buying the close, multi-day swings, wide-stop shorts held through the rally) need overnight holds, which conflicts with flat by the close. There is also no guidance on time of day, news or the regime beyond the channel phase.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Broad bear channel: sell rallies",
+   "timeframe": "5-min",
+   "context": "Weak bear trend. Early sign: a lower high below the top of a strong bear leg, after a lower low.",
+   "entry": "Sell rallies",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A broad bear channel is a weak bear trend: sell rallies.",
+   "id": "courses-brooks-trading-course-lessons-46c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell strong bull breakout below major lower highs (exhaustion gap)",
+   "timeframe": "5-min",
+   "context": "Broad bear channel. A strong bull breakout that stays below the major lower highs.",
+   "entry": "Sell the bull breakout as a likely exhaustion gap or second-leg trap",
+   "stop": "Above the strong bear breakout",
+   "exit": "Not specified",
+   "avoid": "Rallies that exceed the major lower highs",
+   "quote": "Strong bull breakouts that stay below major lower highs are sold as likely exhaustion gaps and second-leg traps, with the stop above the strong bear breakout",
+   "id": "courses-brooks-trading-course-lessons-46c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Micro-channel rallies inside the bear channel",
+   "timeframe": "5-min",
+   "context": "An 8-bar bull micro channel out of a tight channel is minor. A 9-bar micro channel that only reaches the breakout point is called Always In Long by many traders, but it is still below the major lower highs.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An 8-bar micro channel out of a tight channel is minor.",
+   "id": "courses-brooks-trading-course-lessons-46c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big down, big up",
+   "timeframe": "5-min",
+   "context": "Big down followed by big up means a range or broad channel, as long as there is no new high.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big down, big up means a range or broad channel while there is no new high",
+   "id": "courses-brooks-trading-course-lessons-46c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bulls buy new lows (stairs)",
+   "timeframe": "5-min",
+   "context": "Broad bear channel where pullbacks go back above breakout points (stairs). Deep pullback or Always In Long.",
+   "entry": "Limit buy at the prior low and scale in lower, or stop-entry buy on a micro double bottom",
+   "stop": "Not specified",
+   "exit": "At the first entry price, or hold half for a swing",
+   "avoid": "Unplanned adds; the source says scale-ins must be pre-budgeted with total risk <= $100",
+   "quote": "bulls buy each new low with limits at the prior low and scale in lower, or buy a micro double bottom on a stop. They exit at the first entry price or hold half for a swing.",
+   "id": "courses-brooks-trading-course-lessons-46c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bears sell the middle third, not new lows",
+   "timeframe": "5-min",
+   "context": "Stairs phase of a broad bear channel",
+   "entry": "Sell in the middle third of the prior leg",
+   "stop": "",
+   "exit": "Take profits at new lows",
+   "avoid": "Selling new lows",
+   "quote": "Bears stop selling new lows, take profits there and sell the middle third of the prior leg instead",
+   "id": "courses-brooks-trading-course-lessons-46c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks probability figures",
+   "timeframe": "5-min",
+   "context": "About 60%: at least 1-3 more bars down after a 50% bear-flag pullback from a parabolic wedge top. 60%: a measured move after a bear breakout with follow-through. 40%: a swing from the higher-low MTR. These are Brooks's estimates, not test results.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 60% for at least 1-3 more bars down after a 50% bear-flag pullback from a parabolic wedge top; 60% for a measured move after a bear breakout with follow-through; 40% for a swing from the higher-low MTR.",
+   "id": "courses-brooks-trading-course-lessons-46c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Higher probability means a farther stop",
+   "timeframe": "5-min",
+   "context": "Selling the close of 3 strong bear bars versus a stop entry",
+   "entry": "Sell the close of 3 strong bear bars",
+   "stop": "Farther away (above the bear leg)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Higher-probability entries such as selling the close of 3 strong bear bars always have a worse risk/reward because the stop is farther away",
+   "id": "courses-brooks-trading-course-lessons-46c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Short exit in a tight leg",
+   "timeframe": "5-min",
+   "context": "After two legs down in a very tight channel, a High 2 is probably minor",
+   "entry": "",
+   "stop": "",
+   "exit": "Above the High 2 bar, or on the 3rd-4th bull close",
+   "avoid": "Exiting on a bar above a bear doji",
+   "quote": "Bears exit above the High 2 bar or on the 3rd-4th bull close, not on a bar above a bear doji",
+   "id": "courses-brooks-trading-course-lessons-46c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Three-push wedge top below the bear leg's top",
+   "timeframe": "5-min",
+   "context": "Rally in a broad bear channel forms a three-push wedge below the bear leg's top",
+   "entry": "Bears sell the wedge top; bulls take profits there",
+   "stop": "Not specified",
+   "exit": "Scalp or swing",
+   "avoid": "",
+   "quote": "Bulls take profits at a three-push wedge top below the bear leg's top, and bears sell it for a scalp or swing.",
+   "id": "courses-brooks-trading-course-lessons-46c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Look left in breakout mode",
+   "timeframe": "5-min",
+   "context": "Tight range inside nested ranges, where many traders wait",
+   "entry": "If unclear, follow the last clear Always-In signal; in a broad bear channel a bear breakout is slightly more likely",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading the confusing tight range itself",
+   "quote": "If unclear, use the last clear Always-In signal: in a broad bear channel a bear breakout is slightly more likely.",
+   "id": "courses-brooks-trading-course-lessons-46c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "A short low in a range must be a swing",
+   "timeframe": "5-min",
+   "context": "Short taken near the bottom of a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "Swing target only",
+   "avoid": "Scalps; there is too little room",
+   "quote": "A short taken low in a range must be a swing because a scalp has too little room",
+   "id": "courses-brooks-trading-course-lessons-46c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: no 1R shorts low in a range (untested)",
+   "timeframe": "5-min",
+   "context": "Tight trading range (TTR). The 0.25 x R20 threshold is the author's own, not Brooks's.",
+   "entry": "",
+   "stop": "",
+   "exit": "Allow only 2R or measured-move targets",
+   "avoid": "1R shorts in the bottom third of a TTR or within 0.25 x R20 of a prior low",
+   "quote": "Block 1R shorts in the bottom third of a TTR or within 0.25 x R20 (O) of a prior low",
+   "id": "courses-brooks-trading-course-lessons-46c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Nested wedge plus expanding-triangle bottom",
+   "timeframe": "5-min",
+   "context": "End of the broad bear channel: a wedge whose third leg is itself a wedge, plus an expanding triangle and a micro double bottom",
+   "entry": "Bulls buy; bears cover",
+   "stop": "Not specified",
+   "exit": "Swing; in the example it paid over two days, which conflicts with flat by the close",
+   "avoid": "",
+   "quote": "A wedge whose third leg is itself a wedge, together with an expanding triangle and a micro double bottom, is a good reason for bears to cover and bulls to buy",
+   "id": "courses-brooks-trading-course-lessons-46c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Measured-move targets and measuring gap",
+   "timeframe": "5-min",
+   "context": "After a breakout. A pullback that holds above the breakout point makes the gap a likely measuring gap.",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profits at measured-move targets",
+   "avoid": "",
+   "quote": "Take profits at measured move targets; a pullback that holds above the breakout point makes the gap a likely measuring gap.",
+   "id": "courses-brooks-trading-course-lessons-46c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Buying the close implies an overnight hold",
+   "timeframe": "5-min",
+   "context": "Conflicts with the flat-by-close rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the close at the end of the day in an intraday system",
+   "quote": "Buying the close at the end of the day means holding overnight.",
+   "id": "courses-brooks-trading-course-lessons-46c-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Brooks's day-trader short exit",
+   "timeframe": "5-min",
+   "context": "Holding a short in a broad bear channel when a rally starts. Some bears instead hold with a wide stop, seeing the higher timeframe as still short.",
+   "entry": "",
+   "stop": "",
+   "exit": "On the strong bull breakout, or on consecutive bull bars closing on their highs",
+   "avoid": "",
+   "quote": "Brooks, as a day trader, exits on the strong bull breakout or on consecutive bull bars closing on their highs",
+   "id": "courses-brooks-trading-course-lessons-46c-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scale-ins average into losers",
+   "timeframe": "5-min",
+   "context": "Bulls buying new lows and scaling in lower",
+   "entry": "",
+   "stop": "One shared stop; total risk <= $100",
+   "exit": "",
+   "avoid": "Unplanned adds",
+   "quote": "Bulls buying new lows and scaling in lower (bl-46C-018, -019, -021) average into losers.",
+   "id": "courses-brooks-trading-course-lessons-46c-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+ "hash": "5770cc429fb4e333",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:34:36+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not define the NBB or B9A entry rules, or the stop/target pairs E0-E7. It only hints that NBB's E0 uses a trailing exit and that B9A's E0 has no stop and holds to 15:55. Those definitions are referenced in knowledge-base/strategies/exits_round_1/README.md and must be read there. Long/short direction, the bar timeframe and the thresholds for the deflated Sharpe and PBO checks are not stated. The years 2025-2026 were locked and not tested. Both entry sets failed the overall Pass, so the source gives no tradeable setup.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Exits round 1 test design",
+   "timeframe": "intraday",
+   "context": "Design years 2016-2024; pairs chosen walk-forward on earlier years, judged on unseen 2019-2024; risk 0.05% ($50) per trade on the stop, $50k notional cap, costs and stop slippage included",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Simulator omits the 1% daily stop, fill-drift/cost-share lessons and the one-index-bet limit",
+   "quote": "Risk 0.05% of the account ($50 on $100,000) on each pair's stop, $50,000 notional cap, spread, fees and stop slippage.",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "NBB entry set verdict: fail",
+   "timeframe": "intraday",
+   "context": "Unseen 2019-2024: $1,768/yr, net $10,609, 1142 trades, 4/6 years up, 42% green days, worst drop -$1,838, beat random 100%, deflated Sharpe 0.34, PBO 0.00",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed the years check and the deflated Sharpe check",
+   "quote": "Checks: net ok, years FAIL, beat_random ok, deflated_sharpe FAIL, pbo ok, min_trades ok, random_walk_gate ok.",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "NBB yearly results and pair choice",
+   "timeframe": "intraday",
+   "context": "Unseen-year net: 2019 -$29, 2020 $1,075, 2021 $5,302, 2022 $4,150, 2023 $329, 2024 -$219; profits concentrated in 2021-2022. Pair E0 picked 2019-2020, E3 2021-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pair picked each unseen year (best net on the years before): 2019 E0, 2020 E0, 2021 E3, 2022 E3, 2023 E3, 2024 E3.",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "NBB pairs on all design years",
+   "timeframe": "intraday",
+   "context": "1597 trades each, 2016-2024: E3 best $14,759 (37% win), E0 $11,886 (35%), E2 $7,803 (43%); higher-win-rate pairs E1/E5/E6 (53-55%) netted only $1,861-$3,692",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| E3 | $14,759 | 1597 | 37% |",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "NBB move after entry is larger early in the day",
+   "timeframe": "5-minute / intraday",
+   "context": "QQQ 09:30-10:30: median best 2.3R, +1R before -1R 59%, +2R before -1R 40%; QQQ 14:00-15:55: best 1.03R, 47%/21%. SPY 14:00-15:55: best 0.98R, 40%/20%. SPY 09:30-10:30 worst move 2.33R exceeds best 1.91R",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Late-day entries (14:00-15:55) show the smallest follow-through",
+   "quote": "| QQQ 09:30-10:30 | 281 | 2.3 | 1.62 | 0.6 | 0.4 | 59% | 40% |",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9A entry set verdict: fail",
+   "timeframe": "intraday",
+   "context": "Unseen 2019-2024: $861/yr, net $5,167, 644 trades, 5/6 years up, 54% green days, worst drop -$1,336, beat random 100%, deflated Sharpe 0.13, PBO 0.26. Pair E0 picked every year 2020-2024 (none in 2019)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed deflated Sharpe and PBO checks",
+   "quote": "Checks: net ok, years ok, beat_random ok, deflated_sharpe FAIL, pbo FAIL, min_trades ok, random_walk_gate ok.",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "B9A pairs and follow-through",
+   "timeframe": "intraday",
+   "context": "QQQ only, entries 10:30-15:55. E0 best pair $5,850 (51% win) over 2016-2024; E5 -$196. Median best move only 0.56-0.78R; +1R before -1R 26-38%; +2R before -1R 8-11%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ 10:30-12:00 | 689 | 0.72 | 0.55 | 0.43 | 0.34 | 33% | 8% |",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-07",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate results",
+   "timeframe": "intraday",
+   "context": "NBB: 816 trades, -$1,256, beat random 39%, ok. B9A: 257 trades, $580, beat random 65%, ok. NBB random draws used 1R stop and the trade's holding time; B9A no stop, held to 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "E0's random draws: for NBB a 1R stop and the trade's own holding time (its trailing exit can't be replayed on random entries); for B9A no stop, held to 15:55 as first tested.",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-08",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No third entry set qualified",
+   "timeframe": "intraday",
+   "context": "No further Dec 21 candidates beat random 95%+",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Third entry sets from the Dec 21 candidates (beat random 95%+): none.",
+   "id": "research-patterns-exits-round-1-v1-2026-12-22-09",
+   "source": "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

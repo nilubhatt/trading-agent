@@ -1,0 +1,362 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+ "hash": "6775e4080383d589",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:08:26+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All examples are Emini 5-min; nothing tested on the 8 ETFs. Candidate rules are untested and numeric thresholds marked (O) are the note-writer's, not Brooks's. Stops for the edge-fade and limit-fade setups are not specified; 'quick profits' and 'scalp' targets have no ETF size. Broad vs tight range has no numeric definition. 60%/40%/80% figures are Brooks's estimates, not measured results.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Broad vs tight range decides trading style",
+   "timeframe": "5-min (Emini example)",
+   "context": "Market in a trading range; first judge whether it is broad or tight",
+   "entry": "Broad: buy low/sell high for scalps and some swings, on stop orders (beginners) or limit orders (experienced, betting reversal attempts fail). Tight: limits, scale in, scalp",
+   "stop": "",
+   "exit": "Scalps, some swings in broad ranges; scalps in tight",
+   "avoid": "Most traders should not trade tight ranges",
+   "quote": "Broad: swing or scalp, BLSHS, enter on stops (best for beginners) or limits (experienced traders betting reversal attempts fail). Tight: most traders should not trade; experienced traders use limits, scale in and scalp.",
+   "id": "courses-brooks-trading-course-lessons-47a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Range barely bigger than a minimum scalp",
+   "timeframe": "intraday",
+   "context": "Very narrow range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading ranges only slightly larger than the minimum scalp",
+   "quote": "A range only a little bigger than a minimum scalp is very hard to make money in",
+   "id": "courses-brooks-trading-course-lessons-47a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade ranges by thirds, channels by halves",
+   "timeframe": "intraday",
+   "context": "Horizontal trading range (vs channels: buy lower half, sell upper half)",
+   "entry": "Buy in the lower third, sell in the upper third",
+   "stop": "",
+   "exit": "Quick profits; price usually returns near the extreme",
+   "avoid": "",
+   "quote": "a range is bought in the lower third and sold in the upper third, with quick profits, because price usually comes back close to the extreme.",
+   "id": "courses-brooks-trading-course-lessons-47a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Little or no trading in the middle third",
+   "timeframe": "intraday",
+   "context": "Inside a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entries in the middle third of the range",
+   "quote": "The market spends most of its time in the middle third, where traders should do little or nothing",
+   "id": "courses-brooks-trading-course-lessons-47a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade reversals at range edges",
+   "timeframe": "5-min (Emini example)",
+   "context": "Established trading range",
+   "entry": "Long: reversal up near bottom (second entry after failed bear breakout, micro double bottom). Short: reversal down near top, ideally at test of prior high with good bear signal bar",
+   "stop": "Not specified",
+   "exit": "Quick profits (per range rules)",
+   "avoid": "Selling in the middle third",
+   "quote": "Buy reversals up near the bottom (second entries after failed bear breakouts, micro double bottoms); sell reversals down near the top, ideally at a test of a prior high with a good bear signal bar rather than in the middle third.",
+   "id": "courses-brooks-trading-course-lessons-47a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit-order fades of weak signal bars",
+   "timeframe": "5-min",
+   "context": "Trading range; experienced limit traders",
+   "entry": "Buy limit below bad sell signal bars; sell limit above weak buy signal bars (bull dojis, buy climaxes); scale in",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Limit traders buy below bad sell signal bars and sell above weak buy signal bars (bull dojis, buy climaxes), and scale in",
+   "id": "courses-brooks-trading-course-lessons-47a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bars to the left: breakout vs range leg",
+   "timeframe": "5-min",
+   "context": "Strong breakout bar(s) appear",
+   "entry": "Treat as trend only if breakout is far above all bars to the left",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a strong breakout still below the recent 10-40 bars or last major lower high as a trend; it is probably a range leg",
+   "quote": "A breakout far above all the bars to the left is more likely a trend; a strong breakout that is still below the recent 10-40 bars or the last major lower high is probably a leg in a range, however strong it looks.",
+   "id": "courses-brooks-trading-course-lessons-47a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong selloff outcome split 60/40",
+   "timeframe": "intraday",
+   "context": "After a strong selloff",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming an immediate bull trend",
+   "quote": "A strong selloff is either a bear trend (about 60% measured move) or a bear leg in a range (about 40%), rarely an immediate bull trend.",
+   "id": "courses-brooks-trading-course-lessons-47a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big down, big up leads to range ~60%",
+   "timeframe": "intraday",
+   "context": "Big move down followed by big move up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Big down, big up makes big confusion and usually a range (60%).",
+   "id": "courses-brooks-trading-course-lessons-47a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "2nd-leg traps; legs strongest at edges",
+   "timeframe": "intraday",
+   "context": "Inside a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying strong second legs at the top / selling them at the bottom",
+   "quote": "2nd-leg traps catch bulls at the top and bears at the bottom; legs look strongest right at the edges",
+   "id": "courses-brooks-trading-course-lessons-47a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Inertia: 80% of breakout attempts fail",
+   "timeframe": "intraday",
+   "context": "Trading range",
+   "entry": "Fade the extremes, scale in",
+   "stop": "",
+   "exit": "Quick profits",
+   "avoid": "Betting on breakouts; only ~40% of major trend reversals become an opposite trend",
+   "quote": "About 80% of breakout attempts fail, even strong ones, and only about 40% of major trend reversals become an opposite trend; trade it as a range, fade the extremes, scale in and take quick profits.",
+   "id": "courses-brooks-trading-course-lessons-47a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Range profits offset eventual breakout loss",
+   "timeframe": "intraday",
+   "context": "Fading a range that eventually breaks out",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Traders know a breakout will eventually come, but the range profits offset the final loss",
+   "id": "courses-brooks-trading-course-lessons-47a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Probabilities near 50% signal a range",
+   "timeframe": "intraday",
+   "context": "Few high- or low-probability setups",
+   "entry": "If low-probability trades keep working both ways, assume a range and apply range rules",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "probabilities hover near 50% instead of 40/60. If low-probability trades keep working both ways, assume a range",
+   "id": "courses-brooks-trading-course-lessons-47a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "What a range looks like",
+   "timeframe": "5-min",
+   "context": "Identifying a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Support and resistance at prior lows and highs (a broken high becomes support); bulls and bears take turns; at least one Always In Long and one Always In Short swing of 10-20+ bars; reversals every 2-3 bars",
+   "id": "courses-brooks-trading-course-lessons-47a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Two legs up and two down before calling a range",
+   "timeframe": "5-min",
+   "context": "Confirming a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "usually two legs up and two legs down before you can call it a range, then sideways for 10-20+ bars or far longer.",
+   "id": "courses-brooks-trading-course-lessons-47a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early signs of a range day",
+   "timeframe": "5-min, from the open",
+   "context": "First bars of the day; more signs = more likely range",
+   "entry": "Switch to range trading when many signs appear",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Range signs often show from the first bars of the day: alternating bars, prominent tails, small bodies, trend bars just not quite strong enough, no consecutive strong trend bars, many reversals, many two-legged moves, 3-5 bar tight ranges.",
+   "id": "courses-brooks-trading-course-lessons-47a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measuring gaps inside ranges tend to close",
+   "timeframe": "intraday",
+   "context": "Inside a range after big down, big up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a gap below a prior low as a measuring gap",
+   "quote": "Inside a range after big down, big up, a gap below a prior low more likely closes than measures",
+   "id": "courses-brooks-trading-course-lessons-47a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scaling in at range extremes",
+   "timeframe": "intraday",
+   "context": "Fading range extremes",
+   "entry": "Add higher at the top / lower at the bottom",
+   "stop": "",
+   "exit": "Exit the later entry with profit, the first at breakeven",
+   "avoid": "Notes say only pre-budgeted, shared-stop form allowed",
+   "quote": "Scale in higher at the top and lower at the bottom, exit the lower entry with a profit and the first at breakeven",
+   "id": "courses-brooks-trading-course-lessons-47a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Big trend bars at range edges usually fail",
+   "timeframe": "5-min",
+   "context": "Range edges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying closes of big bars near range edges",
+   "quote": "Big trend bars near the range edges are strength that usually fails",
+   "id": "courses-brooks-trading-course-lessons-47a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Emini scalp size has no ETF equivalent",
+   "timeframe": "intraday",
+   "context": "Quick-profit range scalps",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Running 1R variants without a cost check",
+   "quote": "the 1-2 Emini point minimum scalp (bl-47A-015) has no ETF equivalent, so every 1R variant needs #7's cost check first.",
+   "id": "courses-brooks-trading-course-lessons-47a-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "2nd-leg trap fade (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Range phase (P4); second leg up closes above range high with >=3 consecutive bull bars",
+   "entry": "Sell stop below the first bear signal bar",
+   "stop": "Above the leg high",
+   "exit": "Middle of the range",
+   "avoid": "",
+   "quote": "In P4, after a second leg up that closes above the range high with >= 3 consecutive bull bars, sell stop below the first bear signal bar, stop above the leg high, target the middle.",
+   "id": "courses-brooks-trading-course-lessons-47a-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Limit fades of bad signal bars (candidate, untested)",
+   "timeframe": "5-min",
+   "context": "Range; after >=4 bull bars closing above midpoints, or bull doji after break above prior swing high in top third",
+   "entry": "Buy limit at low of first bear bar; sell limit above the bull doji; order live 1 bar",
+   "stop": "1R (size not specified)",
+   "exit": "1R",
+   "avoid": "Costs must be checked first",
+   "quote": "Buy limit at the low of the first bear bar after >= 4 bull bars closing above their midpoints; sell limit above a bull doji after a break above a prior swing high in the top third. 1 bar live, 1R; costs checked with #7.",
+   "id": "courses-brooks-trading-course-lessons-47a-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

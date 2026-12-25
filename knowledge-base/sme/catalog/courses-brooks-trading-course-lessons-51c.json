@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+ "hash": "21f3f15d294a51d0",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:21:37+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No point values, prices or bar sizes are given. Every numeric threshold marked (O) is the KB authors', not Brooks's: the 10-bar re-entry window, the 8-bar no-body rule, the 3 x R20 stop cap, the <20% win-rate rejection and body sizes. All candidate rules are untested; no test results or win rates on data are reported. The low-risk probability floor is ambiguous: the slide says 70%, the narration says 70-90%. 'Closes beyond the pattern' is not quantified in the summary (the 'new here' list says 2 closes). Possible tiny caption gap at 06:41-06:44. Instruments and timeframes are not specified; the examples come from Brooks's charts.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Avoid big losses above all",
+   "timeframe": "any",
+   "context": "Any reasonable trade has roughly 40-60% odds either way.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Letting one loss grow large; one big loss can erase about 20 good trades.",
+   "quote": "One big loss can erase about 20 good trades and take a week or two to recover. Any reasonable trade is 40-60% either way",
+   "id": "courses-brooks-trading-course-lessons-51c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opposite-signal exit with re-entry (short at possible HL MTR)",
+   "timeframe": "unspecified intraday bars",
+   "context": "In a short, after a trend line break and a 2-3 legged pullback, a higher-low major trend reversal (HL MTR) bull bar forms.",
+   "entry": "Re-enter the short if the bull reversal fails. The KB's own untested variant: one re-entry on the next sell signal within 10 bars (author threshold, not Brooks).",
+   "stop": "",
+   "exit": "Buy stop just above the HL MTR bull signal bar. Mirror for longs.",
+   "avoid": "",
+   "quote": "A reasonable opposite signal, such as a HL MTR bull bar after a trend line break and a 2-3 legged pullback. Exit above it; re-enter if the reversal fails",
+   "id": "courses-brooks-trading-course-lessons-51c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Clearly-wrong exit",
+   "timeframe": "unspecified intraday bars",
+   "context": "In a short. Signs: a bull breakout bar plus a follow-through bar, 4 consecutive bull bars, or closes beyond the pattern (2 closes per the 'new here' list). Mirror for longs.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at once, on the close of the follow-through bar.",
+   "avoid": "",
+   "quote": "Clearly wrong: a bull breakout bar plus follow-through, 4 consecutive bull bars, or closes beyond the pattern. Exit on the follow-through close",
+   "id": "courses-brooks-trading-course-lessons-51c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit when the trade unfolds differently than expected",
+   "timeframe": "any",
+   "context": "Third exit trigger in the lesson.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit as soon as the trade behaves differently from what you expected.",
+   "avoid": "",
+   "quote": "The trade unfolding differently from what you expected",
+   "id": "courses-brooks-trading-course-lessons-51c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop always resting in the market",
+   "timeframe": "any",
+   "context": "Applies to every position.",
+   "entry": "Send every entry with a resting stop order.",
+   "stop": "Actual stop order in the market, never a mental stop. KB proposal: the stop may only reduce risk and may not be cancelled while the position is open.",
+   "exit": "",
+   "avoid": "Mental stops; they never get placed and losses grow.",
+   "quote": "Mental stops never get placed and losses grow. The stop protects you from yourself",
+   "id": "courses-brooks-trading-course-lessons-51c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Average in only while the premise holds",
+   "timeframe": "unspecified intraday bars",
+   "context": "Scaling into an open position.",
+   "entry": "Add only while the original premise is still valid.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adding after a strong opposite breakout bar with follow-through, or after 8-9 bars with no body in your direction. KB threshold: 8 or more bars.",
+   "quote": "No adds after a strong opposite breakout with follow-through, or 8-9 bars without a body your way.",
+   "id": "courses-brooks-trading-course-lessons-51c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trader's Equation: weigh risk, reward and probability together",
+   "timeframe": "any",
+   "context": "A blown account means equity falling below the broker minimum.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging a trade by risk alone; low reward or low probability can blow the account as surely as large risk.",
+   "quote": "A blown account means falling below the broker minimum, and low reward or low probability can cause it as surely as risk",
+   "id": "courses-brooks-trading-course-lessons-51c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Tiny risk means low probability or tiny reward",
+   "timeframe": "any",
+   "context": "Small risk, reasonable reward and high probability cannot all hold at once, because the other side would then have the edge.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Low-risk trading; it bleeds the account through many small losses.",
+   "quote": "Small risk, reasonable reward and high probability together are impossible, because the other side would hold the edge. Low-risk trading bleeds the account through many small losses.",
+   "id": "courses-brooks-trading-course-lessons-51c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Low win-rate, big-reward math is fragile",
+   "timeframe": "any",
+   "context": "A 10% win rate at 20:1 is profitable on paper. KB proposal: reject any variant that depends on fewer than 20% winners or loses its edge when the best 5% of trades are removed (author threshold).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Strategies that need perfect management of rare winners.",
+   "quote": "A 10% win rate at 20:1 works on paper but needs perfect management of rare winners",
+   "id": "courses-brooks-trading-course-lessons-51c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Expert wedge-bottom higher-low buy",
+   "timeframe": "unspecified intraday; held to session end",
+   "context": "Higher-low buy after a wedge bottom (first entry).",
+   "entry": "Buy the higher-low buy signal after the wedge bottom.",
+   "stop": "Below the wedge bottom, not below the signal bar. The signal-bar stop is the beginner's mistake here.",
+   "exit": "Rely on the stop and hold to the end of the session; this made many times the actual risk.",
+   "avoid": "",
+   "quote": "The expert takes the same wedge-bottom HL buy with the stop below the wedge bottom.",
+   "id": "courses-brooks-trading-course-lessons-51c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Expert result on the wedge-bottom buy",
+   "timeframe": "intraday",
+   "context": "Lesson example.",
+   "entry": "",
+   "stop": "The wider stop meant more risk but a much higher probability.",
+   "exit": "Held on the stop to the end of the session.",
+   "avoid": "",
+   "quote": "He risks more for a much higher probability, holds on the stop to the end of the session, and makes many times his actual risk.",
+   "id": "courses-brooks-trading-course-lessons-51c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trade small with the appropriate stop, or skip",
+   "timeframe": "any",
+   "context": "The stop is set by the setup, not by the size you want. A 3x wider stop means 1/3 the size.",
+   "entry": "Size down so the appropriate stop fits your risk.",
+   "stop": "The appropriate (setup-based) stop.",
+   "exit": "",
+   "avoid": "Taking the trade if the loss at the appropriate stop would be too big.",
+   "quote": "Trade small with the appropriate stop. If the loss would be too big, skip the trade",
+   "id": "courses-brooks-trading-course-lessons-51c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Tight stops need about 70%+ odds",
+   "timeframe": "any",
+   "context": "Low-risk (tight-stop) trading needs 70% or more winners, or perfect management. The narration also says 70-90%.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Beginners using tight stops or scalping; only rare expert scalpers reach 80-90%.",
+   "quote": "The slide says low-risk trading needs 70% or more.",
+   "id": "courses-brooks-trading-course-lessons-51c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High-probability H2 HL MTR with signal-bar stop",
+   "timeframe": "unspecified intraday bars",
+   "context": "Wedge bull flag after three pushes down; a High 2 higher-low major trend reversal.",
+   "entry": "Buy above a good bull reversal signal bar.",
+   "stop": "Below the signal bar; reasonable here because a good trade should not trade back below it.",
+   "exit": "",
+   "avoid": "Using the signal-bar stop when the signal bar is not a good bull reversal bar.",
+   "quote": "It needs a good bull reversal signal bar after three pushes down, in a wedge bull flag. There a stop below the signal bar is reasonable, because a good trade should not trade back below that bar",
+   "id": "courses-brooks-trading-course-lessons-51c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Actual risk definition",
+   "timeframe": "any",
+   "context": "Measured from entry to just below the low of the post-entry pullback bar.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks measures it from entry to just below the low of the post-entry pullback bar.",
+   "id": "courses-brooks-trading-course-lessons-51c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second entries are probably better",
+   "timeframe": "unspecified intraday bars",
+   "context": "A second-entry buy after 3 bear bars is probably better than the first higher-low buy. The later H2 HL MTR has 'better math'.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks says a second-entry buy after 3 bear bars is \"probably better\" than the first HL buy",
+   "id": "courses-brooks-trading-course-lessons-51c-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Own and manage your own trades",
+   "timeframe": "any",
+   "context": "Learning is the only path.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Gurus and TV tips; dwelling on mistakes.",
+   "quote": "Own your mistakes without dwelling on them, ignore gurus and TV tips, and manage your trades yourself",
+   "id": "courses-brooks-trading-course-lessons-51c-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "PDT minimum as the real blow-up line (KB note)",
+   "timeframe": "any",
+   "context": "KB authors' note, not Brooks: for a US margin account that day trades, the pattern-day-trader minimum equity is the real 'death' line.",
+   "entry": "",
+   "stop": "The drawdown halt should trip well above the PDT minimum.",
+   "exit": "",
+   "avoid": "",
+   "quote": "the broker's pattern-day-trader minimum equity is the real \"death\" line, so the halt should trip well above it",
+   "id": "courses-brooks-trading-course-lessons-51c-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

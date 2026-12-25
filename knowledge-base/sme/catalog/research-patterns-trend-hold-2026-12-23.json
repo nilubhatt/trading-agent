@@ -1,0 +1,216 @@
+{
+ "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+ "hash": "4f2a9661bd735400",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:41:32+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no explicit up-trend definition (only that the 100-day average starts the test), no entry/exit or QQQ pair construction; rules are in knowledge-base/strategies/trend_hold/README.md, not provided. Strategy holds across days (trades at 15:55), conflicting with the flat-by-close intraday mandate. 'Beat random' column meaning and min_trades threshold not explained.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trend-hold backtest: nothing passed",
+   "timeframe": "5-minute bars, multi-day holds, 2016-06-27 to 2024",
+   "context": "Hold funds only in an up-trend (100-day average referenced); design years only, 2025-2026 locked; trades at 15:55 open, half spread+fees per fill",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing passed.",
+   "id": "research-patterns-trend-hold-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test statistics: trials, PBO",
+   "timeframe": "",
+   "context": "Deflated Sharpe counted 3552 trials; PBO 0.04 across 4 configurations; random-walk gate ok",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Deflated Sharpe counts 3552 trials. PBO across the 4 configurations 0.04. Random-walk gate: ok.",
+   "id": "research-patterns-trend-hold-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "8 funds in up-trends only results",
+   "timeframe": "2016-2024",
+   "context": "$5,902/yr, net $53,118, 8/9 years up, worst drop -$16,695, hit 10% stop 2019-10-02, Sharpe 0.61, 58% in market, deflated Sharpe 0.04; failed beat_random, deflated_sharpe, min_trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 8 funds, in up-trends only | $5,902 | $53,118 | 8/9 | 55% | -$16,695 | 2019-10-02 | 0.61 | 58% | 0% | 0.04 | no |",
+   "id": "research-patterns-trend-hold-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY in up-trends only results",
+   "timeframe": "2016-2024",
+   "context": "$9,751/yr, net $87,758, 7/9 years up, worst drop -$23,474, 10% stop hit 2018-05-29, Sharpe 0.90, 72% in market, beat random 4%, deflated Sharpe 0.17; failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY, in up-trends only | $9,751 | $87,758 | 7/9 | 56% | -$23,474 | 2018-05-29 | 0.90 | 72% | 4% | 0.17 | no |",
+   "id": "research-patterns-trend-hold-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "8 funds + QQQ pair results",
+   "timeframe": "2016-2024",
+   "context": "$7,530/yr, net $67,771, worst drop -$14,199, 10% stop not hit, Sharpe 0.78, deflated Sharpe 0.10; failed beat_random, deflated_sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 8 funds + QQQ pair | $7,530 | $67,771 | 8/9 | 54% | -$14,199 | no | 0.78 | 58% | 0% | 0.10 | no |",
+   "id": "research-patterns-trend-hold-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY + QQQ pair results",
+   "timeframe": "2016-2024",
+   "context": "$11,379/yr, net $102,411, worst drop -$20,910, 10% stop hit 2018-05-29, Sharpe 1.05, deflated Sharpe 0.30; failed beat_random, deflated_sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY + QQQ pair | $11,379 | $102,411 | 7/9 | 54% | -$20,910 | 2018-05-29 | 1.05 | 72% | 4% | 0.30 | no |",
+   "id": "research-patterns-trend-hold-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ pair alone results",
+   "timeframe": "2016-2024",
+   "context": "$1,628/yr, net $14,653, 7/9 years up, 48% green days, worst drop -$2,323, Sharpe 1.36, 10% stop not hit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ pair alone | $1,628 | $14,653 | 7/9 | 48% | -$2,323 | no | 1.36 | - | - | - | - |",
+   "id": "research-patterns-trend-hold-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold benchmark",
+   "timeframe": "2016-2024",
+   "context": "$100k: $25,993/yr, net $233,934, worst drop -$63,846, 10% stop hit 2018-02-08, Sharpe 0.81",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY bought and held ($100,000) | $25,993 | $233,934 | 7/9 | 55% | -$63,846 | 2018-02-08 | 0.81 | 100% | - | - | - |",
+   "id": "research-patterns-trend-hold-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Underperforms SPY at equal exposure",
+   "timeframe": "2016-2024",
+   "context": "SPY + QQQ pair net $102,411 vs SPY at same market share $169,577; scaled to SPY's worst drop $312,707",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY + QQQ pair | $102,411 | $169,577 | $312,707 |",
+   "id": "research-patterns-trend-hold-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Hard years: 2022 losses smaller than buy-and-hold",
+   "timeframe": "2018, 2020, 2022",
+   "context": "8 funds + QQQ pair 2022 -$93 (worst drop -$12,595) vs SPY held -$47,026 (worst -$63,846); SPY up-trend only 2022 -$12,171",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 8 funds + QQQ pair | $2,865 | -$10,122 | $11,762 | -$10,126 | -$93 | -$12,595 |",
+   "id": "research-patterns-trend-hold-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Trend filter lags strong up years",
+   "timeframe": "yearly",
+   "context": "2019: SPY up-trend only +$901 vs buy-and-hold +$40,368",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2019 | $542 | $901 | $388 | $746 | $40,368 |",
+   "id": "research-patterns-trend-hold-2026-12-23-11",
+   "source": "knowledge-base/research/patterns/trend-hold-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

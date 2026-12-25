@@ -1,0 +1,242 @@
+{
+ "source": "knowledge-base/strategies/swing_trend/README.md",
+ "hash": "efab9666e1516c25",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:48:28+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Per-strategy worst drops, per-ETF results and the stop slippage amount are not given here (full report referenced elsewhere). Results for B and C long/short breakdown are not separated. Only intraday-incompatible multi-day holds were tested; live system remains flat by close.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Swing trend test: nothing passed, final",
+   "timeframe": "daily signals from 5-min bars, 2-5 session holds, 2016-2024",
+   "context": "Historical test only; live trading stays flat by the close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "These rules are final as failed; not deployed",
+   "quote": "Result (Dec 23 2026, run 51211416199): nothing passed; final for these rules",
+   "id": "strategies-swing-trend-readme-01",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "A: RSI(2) pullback in the trend (failed test)",
+   "timeframe": "daily, signal at 15:55 ET, hold up to 5 sessions",
+   "context": "Up-trend: 15:55 price > SMA100 and SMA100 > its value 20 sessions ago; down-trend mirror",
+   "entry": "RSI(2) of daily closes (15:55 price as last) <10 in up-trend long; >90 in down-trend short; fill 15:55 open + half spread",
+   "stop": "2.5 ATR(14 daily) from entry",
+   "exit": "15:55 first day from 2nd session on when price back above (long)/below (short) 5-day average, or 15:55 of 5th session",
+   "avoid": "Result $75/yr, up 4/9 years; failed beat-random and deflated Sharpe",
+   "quote": "RSI(2) of daily closes (today's 15:55 price as the last value) below 10 in an\n  up-trend: long; above 90 in a down-trend: short.",
+   "id": "strategies-swing-trend-readme-02",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "B: 20-day breakout with the trend (failed test)",
+   "timeframe": "daily, signal at 15:55 ET, 5-session hold",
+   "context": "Same SMA100 trend filter",
+   "entry": "15:55 price above highest daily close of prior 20 sessions in up-trend long; below lowest in down-trend short",
+   "stop": "2 ATR from entry",
+   "exit": "15:55 of 5th session after entry",
+   "avoid": "$371/yr, up 7/9, but failed beat-random and deflated Sharpe",
+   "quote": "15:55 price above the highest daily close of the prior 20 sessions in an\n  up-trend: long; below the lowest in a down-trend: short. Exit at 15:55 of the 5th session after entry. Stop\n  2 ATR from entry.",
+   "id": "strategies-swing-trend-readme-03",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "C: NR7 quiet day in the trend (failed test)",
+   "timeframe": "daily, signal at 15:55 ET, 3-session hold",
+   "context": "Same SMA100 trend filter",
+   "entry": "Today's range to 15:55 narrowest of last 7 sessions: long in up-trend, short in down-trend",
+   "stop": "2 ATR from entry",
+   "exit": "15:55 of 3rd session after entry",
+   "avoid": "$153/yr, up 5/9; failed beat-random and deflated Sharpe",
+   "quote": "today's range to 15:55 the narrowest of the last 7 sessions (NR7) in an\n  up-trend: long; in a down-trend: short. Exit at 15:55 of the 3rd session after entry. Stop 2 ATR from entry.",
+   "id": "strategies-swing-trend-readme-04",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined results and failure reasons",
+   "timeframe": "2016-2024",
+   "context": "Plan size $50 risk per trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "all three together $599 a year ($5,394, 3,087 trades), up in 8 of 9 years, 53%\nof held days green, worst drop -$1,277",
+   "id": "strategies-swing-trend-readme-05",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit was market drift, not timing",
+   "timeframe": "2-5 day holds",
+   "context": "Direction right 55% (longs 56%, shorts 50%); avg win $25 vs loss $27; shorts made $107 total",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "holding the same ETFs long on the same days made about the same ($5,418 vs $5,286 for the\nlongs): the profit is the market's upward drift, not timing.",
+   "id": "strategies-swing-trend-readme-06",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overnight gaps through stops",
+   "timeframe": "multi-day holds",
+   "context": "Stops filled at the open when a session gapped beyond them",
+   "entry": "",
+   "stop": "Gap-allowed sizing: shares = risk / (stop distance + 95th-pct overnight gap of prior 250 sessions)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Overnight: 97 of 427 stops\n(23%) filled at an open beyond the stop; worst loss 1.96x the planned risk ($94 on $50). Sizing for the gap cut the\nworst loss to $65 and the profit to $379 a year.",
+   "id": "strategies-swing-trend-readme-07",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Short borrow fee assumptions",
+   "timeframe": "per calendar day held",
+   "context": "Costs model for overnight shorts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "0.3% a year (SPY, QQQ, IWM, XLK, XLF, XLE), 0.5% (GLD), 2% (UNG)",
+   "id": "strategies-swing-trend-readme-08",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "GLD",
+    "UNG"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No look-ahead signal timing",
+   "timeframe": "daily signals",
+   "context": "Test methodology",
+   "entry": "Use completed prior sessions plus 15:55 price; fill at 15:55 open + half spread",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reading the 16:00 close of the signal day",
+   "quote": "A signal uses completed earlier sessions plus today's price at 15:55 ET (the open of the last 5-minute bar).",
+   "id": "strategies-swing-trend-readme-09",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for strategy tests",
+   "timeframe": "",
+   "context": "Net profit, 7/9 years up, beat random in 95% of 200 draws, deflated Sharpe >=0.95, PBO <0.2, random-walk gate, >=300 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beat random entries in at least 95% of 200 draws: the same number of trades per ETF per year, the same side",
+   "id": "strategies-swing-trend-readme-10",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold benchmark",
+   "timeframe": "2016-2024",
+   "context": "Comparison",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY buy-and-hold with $100,000 made $237,596 over the same years.",
+   "id": "strategies-swing-trend-readme-11",
+   "source": "knowledge-base/strategies/swing_trend/README.md",
+   "instruments": [
+    "SPY"
+   ]
+  }
+ ]
+}

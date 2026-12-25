@@ -1,0 +1,118 @@
+{
+ "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+ "hash": "298bf278178565ad",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:35:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no entry, stop, or target definitions; it refers to knowledge-base/strategies/gap_ema_continuation/README.md for the rule. Gap size, direction, EMA touch condition, bar timeframe, and target distance are not stated. Only 21 trades per version, far below the 300 minimum. 2016 had no net result, and no explanation is given.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Gap-day failed counter-move into 20-bar EMA: test FAILED",
+   "timeframe": "intraday (bar size not stated)",
+   "context": "Design years 2016-2024, 2025-2026 locked; risk 0.05% ($50 on $100k), fixed stop, costs and stop slippage counted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-gap-ema-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting and sample size checks",
+   "timeframe": "",
+   "context": "PBO 0.61 vs required <0.2; minimum 300 trades required, only 21 per version; 3487 trials for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.61 (needs under 0.2). Needs at least 300 trades. Trials counted for deflated Sharpe: 3487.",
+   "id": "research-patterns-gap-ema-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Target-exit version results",
+   "timeframe": "2016-2024",
+   "context": "Net -$50, 21 trades, 33% win, avg -$2, 4/9 years up, beat random 42%, deflated Sharpe 0.00; avg win $79, avg loss -$43; IWM +$129, QQQ -$59, SPY -$120; exits: 14 stop, 5 setup invalid, 2 close",
+   "entry": "",
+   "stop": "",
+   "exit": "Profit target",
+   "avoid": "",
+   "quote": "| target | -$50 | 21 | 33% | -$2 | 4/9 | 42% | 0.00 | ok | no |",
+   "id": "research-patterns-gap-ema-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Hold-to-close version results",
+   "timeframe": "2016-2024",
+   "context": "Net $211, 21 trades, 24% win, avg $10, 3/9 years up, beat random 68%, deflated Sharpe 0.00; avg win $172, avg loss -$40; $377 of net from 2022; exits: 15 stop, 6 close",
+   "entry": "",
+   "stop": "",
+   "exit": "Flat by the close",
+   "avoid": "",
+   "quote": "| close | $211 | 21 | 24% | $10 | 3/9 | 68% | 0.00 | ok | no |",
+   "id": "research-patterns-gap-ema-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Costs small relative to risk",
+   "timeframe": "",
+   "context": "Avg cost $1 per trade, 1% of risk, both versions",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| target | $79 | -$43 | $1 | 1% | IWM $129, QQQ -$59, SPY -$120 | stop loss 14, setup no longer valid 5, flat by the close 2 |",
+   "id": "research-patterns-gap-ema-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate passed on 1 trade",
+   "timeframe": "",
+   "context": "Both versions: 1 trade on random walk, net -$42, beat random 24%, marked OK",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| target | 1 | -$42 | 24% | yes |",
+   "id": "research-patterns-gap-ema-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

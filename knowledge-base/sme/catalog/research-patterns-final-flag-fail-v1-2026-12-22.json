@@ -1,0 +1,136 @@
+{
+ "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+ "hash": "0bf72872d418c5df",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:34:47+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not define the setup itself (what counts as a late trend, final flag, small pattern, failed breakout, entry trigger, stop placement); it refers to knowledge-base/strategies/final_flag_fail/README.md. Bar timeframe not stated. Only 10 trades over 9 years, so the sample is tiny. 2025-2026 data was locked and not read.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Late-trend final flag failed-breakout test: FAILED",
+   "timeframe": "intraday (bar timeframe not stated)",
+   "context": "Design years 2016-2024, risk 0.05% ($50 on $100k), fixed stop, target at pattern's far side or 12-bar time exit, costs and slippage counted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: the rule version did not pass every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version results",
+   "timeframe": "2016-2024",
+   "context": "Rule version: net -$120, 10 trades, 30% win rate, avg trade -$12, 1/9 years up, beat random 28%, deflated Sharpe 0.00",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | -$120 | 10 | 30% | -$12 | 1/9 | 28% | 0.00 | 70% / 67% | ok | no |",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Close-exit control results",
+   "timeframe": "2016-2024",
+   "context": "Control holding to close: net -$231, 10 trades, 10% win rate, 90% stop share",
+   "entry": "",
+   "stop": "",
+   "exit": "Hold to close",
+   "avoid": "",
+   "quote": "| close | -$231 | 10 | 10% | -$23 | 1/9 | 18% | 0.00 | 90% / 83% | ok | control |",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting and trial count",
+   "timeframe": "",
+   "context": "PBO 0.50 vs needed under 0.2; 3517 trials counted for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.50 (needs under 0.2). Only the rule version can pass; close is the control. Trials counted for deflated Sharpe: 3517.",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version trade details by ETF",
+   "timeframe": "avg hold 4.6 bars",
+   "context": "Avg win $61, avg loss -$43, cost $1 (2% of risk), 4 long/6 short; IWM +$101, QQQ -$178, SPY -$42; exits: 7 stops, 3 setup invalid",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $61 | -$43 | $1 | 2% | 4.6 | 4 / 6 | IWM $101, QQQ -$178, SPY -$42 | stop loss 7, setup no longer valid 3 |",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Only 2022 profitable",
+   "timeframe": "yearly",
+   "context": "Rule made $184 in 2022; losses 2018-2021 and 2023; zero trades 2016, 2017, 2024",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2022 | $184 | $73 |",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failed checks list",
+   "timeframe": "",
+   "context": "Failed net, years, beat_random, pbo, deflated_sharpe, min_trades, stop_share_below_random_walk; only random_walk_gate ok",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| min_trades | FAIL |",
+   "id": "research-patterns-final-flag-fail-v1-2026-12-22-07",
+   "source": "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

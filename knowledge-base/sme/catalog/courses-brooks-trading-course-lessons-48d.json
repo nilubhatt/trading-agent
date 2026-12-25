@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+ "hash": "19b144490acb5690",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:16:52+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased note of an Emini-based lesson; no ETF-specific tests or results are reported. All candidate rules are untested; thresholds marked O (bar 48 for '4 hours', TTR definition, trend leg size) are the note author's, not Brooks's. Bar minimum (4-5 vs 5-10 vs 10) and range height wording vary. 'Average day' is undefined (note uses daily ATR(20) as proxy). No precise stop offsets for front-running entries, no exits for the bar 15-20 trades beyond measured move in candidate rules, and no win rates except the 90%, 50/50 and iii triangle 60-70% figures.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Breakout mode (BOM) open",
+   "timeframe": "5-minute",
+   "context": "After bar 1, price trades above bar 1's high and reverses down, and below bar 1's low and reverses up (either order), ideally over about 10 bars; opening range about 30-50% of an average day",
+   "entry": "OCO stop orders beyond the opening range (buy above / sell below)",
+   "stop": "Beyond the other side of the range",
+   "exit": "About a measured move (range height)",
+   "avoid": "Range over half an average day (usually a trading range day, no measured move); patterns of 3-5 bars until they grow",
+   "quote": "After bar 1, a new high reverses down and a new low below bar 1 reverses up, in either order, ideally over about 10 bars, with an opening range of about 30-50% of an average day. Traders buy above or sell below it for about a measured move.",
+   "id": "courses-brooks-trading-course-lessons-48d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "BOM checklist: range height and bar count",
+   "timeframe": "5-minute",
+   "context": "Qualifying a BOM open",
+   "entry": "Both reversals, about 10 bars (fewer is less reliable), range 30-50% of average day",
+   "stop": "",
+   "exit": "",
+   "avoid": "Range over half an average day; 3-5 bar patterns",
+   "quote": "Both reversals, about 10 bars (fewer is less reliable), and an opening range of about 30-50% of an average day. A range over half an average day usually gives a trading range day, not a measured move. Patterns of 3-5 bars are ignored until they grow",
+   "id": "courses-brooks-trading-course-lessons-48d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar minimum is inconsistent in source",
+   "timeframe": "5-minute",
+   "context": "Narration says about 10 bars; slides say 5-10; sometimes 4 or 5",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The narration and the review say about 10 bars (the second reversal on bar 10 or later). The slides say \"at least 5-10 bars\", and at 21:04 Brooks says it is sometimes only 4 or 5.",
+   "id": "courses-brooks-trading-course-lessons-48d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Loose BOM variant starting by bar 4",
+   "timeframe": "5-minute",
+   "context": "Range never went below bar 1's low is not strict BOM; range starting by about bar 4 after initial move of at most one bar still counts but is much less common",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "But a range starting by about bar 4, after an initial move of no more than one bar, is still treated as one, though it is much less common",
+   "id": "courses-brooks-trading-course-lessons-48d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait for follow-through / close entries",
+   "timeframe": "5-minute",
+   "context": "BOM breakout",
+   "entry": "Buy/sell the breakout bar's close or the follow-through bar's close; waiting for follow-through bar raises chance of measured move; or enter the pullback after breakout",
+   "stop": "Beyond other side of range",
+   "exit": "About a measured move",
+   "avoid": "",
+   "quote": "Some traders buy the breakout bar's close or the follow-through bar's close, and waiting for a follow-through bar raises the chance of the measured move. After the breakout, sell (or buy) the pullback, which is often deep and can briefly be always-in the other way",
+   "id": "courses-brooks-trading-course-lessons-48d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Front-running the BOM breakout",
+   "timeframe": "5-minute",
+   "context": "Inside BOM range near the range edge",
+   "entry": "Reversal near range edge: micro double bottom below yesterday's low, iii triangle (60-70% to reach the high), or higher-low second entry",
+   "stop": "",
+   "exit": "Range high (for iii triangle)",
+   "avoid": "",
+   "quote": "Many traders enter before the breakout, at a reversal near the range edge: a micro double bottom below yesterday's low, an iii triangle (60-70% to reach the high), or a higher-low second entry",
+   "id": "courses-brooks-trading-course-lessons-48d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "When not to trade the BOM breakout",
+   "timeframe": "5-minute",
+   "context": "Opening range filters",
+   "entry": "In an expanding triangle, enter on reversals",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tight trading range continuing yesterday's tight range (limit-order market); range big relative to prior bars; breakout after about 4 hours sideways",
+   "quote": "Skip it when the opening range is a tight trading range continuing yesterday's tight range (a limit-order market), or when the range is big relative to prior bars. A breakout after about 4 hours sideways usually fails. In an expanding triangle, enter on reversals",
+   "id": "courses-brooks-trading-course-lessons-48d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "18-bar high/low and breakout hold odds",
+   "timeframe": "5-minute",
+   "context": "At bar 18 high or low of day in ~90%; after 18-bar range breakout only ~10% break other side; bull breakout means bull trend or trading range day, often sideways/weak channel; immediate failure drops odds to ~50/50",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating a bull breakout as a bull trend call",
+   "quote": "At bar 18 the high or low of the day is in about 90% of the time. After a breakout of the 18-bar range only about 10% break the other side, so a bull breakout means a bull trend or trading range day (not a bull trend call)",
+   "id": "courses-brooks-trading-course-lessons-48d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Immediate failure of 18-bar breakout",
+   "timeframe": "5-minute",
+   "context": "After an 18-bar breakout fails at once",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If it fails at once, the odds drop to about 50/50 until the other side breaks",
+   "id": "courses-brooks-trading-course-lessons-48d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bars 15-20 edge reversal vs breakout of day's extreme",
+   "timeframe": "5-minute",
+   "context": "Around bars 15-20 (slide: 16-20), price near day's high or low",
+   "entry": "(a) Buy reversal up near day's low / sell reversal down near high (low probability, small risk); or (b) sell break of day's low (higher probability)",
+   "stop": "(a) tight; (b) wider stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Near the day's low, buy a reversal up; near the high, sell a reversal down. That is low probability but small risk. Selling the break of the day's low instead is higher probability with a wider stop and worse risk/reward, and both are reasonable",
+   "id": "courses-brooks-trading-course-lessons-48d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Day-type cues by bar 18",
+   "timeframe": "5-minute",
+   "context": "Classifying the day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expect failed breakouts when several reversals and big range by bar 18",
+   "quote": "No clear trend by bar 18 means a trend probably starts soon. A big first move (about an average day) that reverses usually gives a trading range day. Several reversals with a big range by bar 18 favor a trading range day and failed breakouts",
+   "id": "courses-brooks-trading-course-lessons-48d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Expect several small trades first",
+   "timeframe": "5-minute",
+   "context": "On the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On the open, swing traders often take one or two entries each way before catching the swing",
+   "id": "courses-brooks-trading-course-lessons-48d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Buying reversals below yesterday's low needed wide stop",
+   "timeframe": "5-minute",
+   "context": "Example in lesson",
+   "entry": "",
+   "stop": "Only worked with wide stop or scaling in lower",
+   "exit": "",
+   "avoid": "Scaling in unless pre-budgeted",
+   "quote": "Buying the reversals up below yesterday's low only worked with a wide stop or scaling in lower",
+   "id": "courses-brooks-trading-course-lessons-48d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar count difference Emini vs ETF",
+   "timeframe": "5-minute",
+   "context": "Emini day 81 bars, ETF day 78; bar 18 and bar 48 used as stated",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The Emini day has 81 bars and our ETF day 78. Bar 18 and \"4 hours\" (bar 48) are used as stated (O).",
+   "id": "courses-brooks-trading-course-lessons-48d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

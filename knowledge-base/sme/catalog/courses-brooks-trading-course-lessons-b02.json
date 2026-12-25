@@ -1,0 +1,442 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+ "hash": "aa4f3b67c67bb0dc",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:24:45+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all candidate rules are untested and numeric thresholds marked (O) are the note author's, not Brooks's. 60% measured move and 50% trend-resumption are slide-only. Only gap-down outcomes covered (4 patterns), with pattern 1-4 specifics summarized vaguely. Conflict between 'close near open' and 'dominant reversal, sideways to up' unresolved. Stop placement (reversal extreme vs signal bar) unresolved. Based on Emini, not the listed ETFs; no instrument-specific guidance; no position sizing.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trend-from-open frequency",
+   "timeframe": "5-min intraday",
+   "context": "Brooks on Emini 5-min charts; all-day trend from the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A trend from the open that lasts all day comes about once a week (~20% of days).",
+   "id": "courses-brooks-trading-course-lessons-b02-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening reversal on 80% of days",
+   "timeframe": "first 60-90 minutes",
+   "context": "Support or resistance tested early, then reversal; often becomes day's high or low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On 80% of days support or resistance is tested in the first 60-90 minutes and the market reverses, and that opening reversal often becomes the day's high or low",
+   "id": "courses-brooks-trading-course-lessons-b02-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening breakouts reverse ~50%",
+   "timeframe": "open",
+   "context": "Any breakout on the open regardless of strength; the reversal itself then fails ~half the time (slide-only for the second part)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Any breakout on the open, however strong, reverses about 50% of the time. Then the reversal itself fails about half the time",
+   "id": "courses-brooks-trading-course-lessons-b02-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Patterns work 40-60%; be ready to reverse",
+   "timeframe": "intraday",
+   "context": "Applies to all opening patterns",
+   "entry": "Trade the other way when a pattern fails",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Most patterns work 40-60% of the time. Always be ready to trade the other way when one fails",
+   "id": "courses-brooks-trading-course-lessons-b02-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull trend from the open",
+   "timeframe": "5-min, all day",
+   "context": "Strong bull trend from the open",
+   "entry": "Buy 1 tick above a big bull bar closing on its high; re-enter above bull bars closing near highs",
+   "stop": "Beyond the day's extreme (per note's B20 comparison)",
+   "exit": "Final-hour top: parabolic wedge or micro double top followed by a bear bar",
+   "avoid": "",
+   "quote": "Bull: buy 1 tick above a big bull bar closing on its high, and keep re-entering above bull bars closing near their highs. Exit on a final-hour top: a parabolic wedge or micro double top followed by a bear bar",
+   "id": "courses-brooks-trading-course-lessons-b02-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear trend from the open, second bear close",
+   "timeframe": "5-min, bars 1-2",
+   "context": "Bear trend from the open; 60% measured-move odds are slide-only, untested",
+   "entry": "Sell close of (or stop below) the second bear bar closing near its low",
+   "stop": "Above bar 1's high (candidate rule)",
+   "exit": "Bar-series measured move (X12)",
+   "avoid": "",
+   "quote": "Bear: sell the close of, or below, the second bear bar closing near its low. The slide gives a 60% chance of a bar-series measured move (X12) from that point",
+   "id": "courses-brooks-trading-course-lessons-b02-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Signal bar quality for stop entries",
+   "timeframe": "5-min",
+   "context": "All opening entries",
+   "entry": "Stop entry after bear bar closing near low (short) or bull bar closing near high (long)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Doji signal bars; any bar with merely a bull body",
+   "quote": "Enter on stops after a strong signal bar: a bear bar closing near its low, or a bull bar closing near its high. Not a doji, and not just any bar with a bull body",
+   "id": "courses-brooks-trading-course-lessons-b02-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Protective stop at reversal extreme",
+   "timeframe": "5-min",
+   "context": "Brooks says 'probably better' than signal-bar stop; conflicts with default signal-bar stop",
+   "entry": "",
+   "stop": "Beyond reversal extreme or major lower high/higher low, for whichever entry",
+   "exit": "",
+   "avoid": "",
+   "quote": "The protective stop goes beyond the reversal extreme or a major lower high or higher low, whichever entry is taken.",
+   "id": "courses-brooks-trading-course-lessons-b02-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners 1-3 swings per day",
+   "timeframe": "intraday",
+   "context": "Trade frequency",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "More than 3 swing trades a day for beginners",
+   "quote": "Beginners should take 1-3 swing trades a day",
+   "id": "courses-brooks-trading-course-lessons-b02-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No bear bar in first 9 bars filter",
+   "timeframe": "5-min, first 9 bars (Emini count)",
+   "context": "Opening pressure",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting a bear trend day",
+   "quote": "No bear bar in the first 9 bars: a bear trend day is unlikely",
+   "id": "courses-brooks-trading-course-lessons-b02-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early big bull bars and consecutive bull bodies",
+   "timeframe": "5-min, open",
+   "context": "Many early big bull bars -> trading range more likely; 8 consecutive bull bodies rare, persistent buying",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Many early big bull bars make a trading range more likely",
+   "id": "courses-brooks-trading-course-lessons-b02-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No selling below late big bear bar",
+   "timeframe": "5-min",
+   "context": "Big bear bar after 4-5 bear bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sell stop below that big bear bar; profit-taking likely",
+   "quote": "Don't sell below a big bear bar that comes after 4-5 bear bars, because profit-taking is likely",
+   "id": "courses-brooks-trading-course-lessons-b02-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Shrinking bear bodies",
+   "timeframe": "5-min",
+   "context": "Selloff losing momentum",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Shrinking bear bodies mean the selloff is losing momentum",
+   "id": "courses-brooks-trading-course-lessons-b02-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip first reversal after 4 big bear bars",
+   "timeframe": "5-min",
+   "context": "After 4 big bear bars",
+   "entry": "Wait for micro double bottom or second entry long",
+   "stop": "",
+   "exit": "",
+   "avoid": "First reversal up",
+   "quote": "After 4 big bear bars, skip the first reversal up and wait for a micro double bottom or second entry",
+   "id": "courses-brooks-trading-course-lessons-b02-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Every day tests a level on the open",
+   "timeframe": "open, daily levels",
+   "context": "Yesterday's/last week's/last month's high or low, bottom of daily gap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every day likes to test something on the open: yesterday's, last week's or last month's high or low, and even the bottom of a gap on the daily chart.",
+   "id": "courses-brooks-trading-course-lessons-b02-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second-entry failed breakout of yesterday's high/low",
+   "timeframe": "5-min, open",
+   "context": "Breakout beyond yesterday's high or low fails",
+   "entry": "Second reversal entry on stop with signal bar closing beyond its midpoint; no dojis (candidate)",
+   "stop": "Beyond the day's extreme (candidate)",
+   "exit": "2R (candidate, untested)",
+   "avoid": "Doji signal bars",
+   "quote": "Failed breakouts of yesterday's high or low with a second entry are the common setup",
+   "id": "courses-brooks-trading-course-lessons-b02-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Parabolic wedge sell climax definition",
+   "timeframe": "5-min",
+   "context": "Tight channel, at least 3 legs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A parabolic wedge sell climax is a tight channel with at least 3 legs",
+   "id": "courses-brooks-trading-course-lessons-b02-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "First reversal from tight bear channel is minor",
+   "timeframe": "5-min",
+   "context": "Long tight bear channel or strong bear trend",
+   "entry": "",
+   "stop": "",
+   "exit": "May pay a swing; expect a test of the low before major reversal",
+   "avoid": "Expecting first reversal to become major",
+   "quote": "The first reversal up from a long tight bear channel or strong bear trend is usually minor. It can still pay a swing, but a test of the low usually comes before a major reversal",
+   "id": "courses-brooks-trading-course-lessons-b02-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Consecutive sell climaxes become trading range",
+   "timeframe": "5-min",
+   "context": "Sell climaxes with tails and bad follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Consecutive sell climaxes with tails and bad follow-through become a trading range",
+   "id": "courses-brooks-trading-course-lessons-b02-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big opening selloff then reversal",
+   "timeframe": "intraday",
+   "context": "Usually trading range day closing near open; but dramatic reversal is dominant so sideways to up likely (unresolved conflict)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big opening selloff then reversal is usually a trading range day that closes near the open",
+   "id": "courses-brooks-trading-course-lessons-b02-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Never marry a position on the open",
+   "timeframe": "open",
+   "context": "Flexibility",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Never marry a position on the open",
+   "id": "courses-brooks-trading-course-lessons-b02-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Failed reversal into flag",
+   "timeframe": "5-min",
+   "context": "Reversal fails and forms a flag",
+   "entry": "Trade with the resumed trend",
+   "stop": "",
+   "exit": "Exit the reversal trade",
+   "avoid": "",
+   "quote": "When a reversal fails into a flag, exit and trade with the resumed trend",
+   "id": "courses-brooks-trading-course-lessons-b02-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exits used in examples",
+   "timeframe": "5-min",
+   "context": "Example exits",
+   "entry": "",
+   "stop": "",
+   "exit": "Bull bar (shorts); bear ii after two legs up to MA; bear bar after parabolic wedge rally; entry bar turning into bear bar",
+   "avoid": "",
+   "quote": "A bull bar for shorts, a bear ii after two legs up to the MA, a bear bar after a parabolic wedge rally, and an entry bar that turns into a bear bar",
+   "id": "courses-brooks-trading-course-lessons-b02-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap definition",
+   "timeframe": "daily/open",
+   "context": "Gap down = open below yesterday's close or below 20-bar EMA",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "B02 counts an open below yesterday's close or below the 20-bar EMA",
+   "id": "courses-brooks-trading-course-lessons-b02-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Daily-support vacuum test (candidate)",
+   "timeframe": "5-min, bars 1-24",
+   "context": "3-push sell climax near daily level; thresholds are note author's (O), untested",
+   "entry": "Buy above micro double bottom's bull signal bar",
+   "stop": "Below the low",
+   "exit": "2R",
+   "avoid": "",
+   "quote": "A 3-push sell climax in bars 1-24 ending within 0.25 x R20 (O) of a daily level (daily gap edge, or prior day, week or month low), then a buy above a micro double bottom's bull signal bar. Stop below the low; target 2R.",
+   "id": "courses-brooks-trading-course-lessons-b02-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak reversal signal bar filter (candidate)",
+   "timeframe": "5-min",
+   "context": "Reversing a big bar; threshold is note author's",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Signal bar body < 50% of big bar reversed",
+   "quote": "Skip a reversal signal bar whose body is < 50% of the big bar it reverses (O).",
+   "id": "courses-brooks-trading-course-lessons-b02-26",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Units: Emini Pacific time",
+   "timeframe": "5-min",
+   "context": "Brooks charts 81 bars; ETF day 78 bars; conversions are note author's",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Times are Pacific on Emini charts (81 bars).",
+   "id": "courses-brooks-trading-course-lessons-b02-27",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B02.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+ "hash": "665a0b8c8d7a8206",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:09:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results reported; all candidate rules are untested and numeric thresholds marked (O) are the analyst's, not Brooks's. Profits and scale-in spacing are in Emini points with no ETF conversion given. Stop placement for range fades is only 'wide' or 'the other end of the range'. Halves vs thirds unresolved. No specifics on instruments, time of day, or news context; examples are Emini 5-min.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "80% rule in trading ranges",
+   "timeframe": "5-min (Emini examples)",
+   "context": "Trading range",
+   "entry": "Trade reversals, not breakouts",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trading range breakouts",
+   "quote": "about 80% of range breakout attempts fail and reverse. Trade reversals in a range, not breakouts",
+   "id": "courses-brooks-trading-course-lessons-47b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Signs that a leg is a range leg",
+   "timeframe": "5-min",
+   "context": "Identifying a trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Moves stop and reverse after 1-3 bars, there are no consecutive strong trend bars on either side, good trend bars get bad follow-through, and breaks of prior highs and lows reverse",
+   "id": "courses-brooks-trading-course-lessons-47b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Profit test: if the counter side can profit, it is probably a range",
+   "timeframe": "5-min",
+   "context": "During a rally (mirror in a selloff for bulls)",
+   "entry": "Bears sell above weak High 1/High 2 flags or at prior highs",
+   "stop": "Wide stops, scaling in",
+   "exit": "About 1 Emini point",
+   "avoid": "",
+   "quote": "If bears can make money during a rally (selling above weak High 1/High 2 flags or at prior highs, taking about a point, scaling in with wide stops), the rally is probably a leg in a future range",
+   "id": "courses-brooks-trading-course-lessons-47b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade a weak bull leg that is probably a range leg",
+   "timeframe": "5-min",
+   "context": "Bull leg showing range signs (easy for bears to make money)",
+   "entry": "Sell above weak High 1 or 2 bull flags, above prior high, or on the reversal down; scale in higher",
+   "stop": "Wide (not specified)",
+   "exit": "Take 1 point, or exit all at the 1st entry price after scaling in",
+   "avoid": "Small pullback bull trend with gaps",
+   "quote": "sell above weak High 1 or 2 bull flags, take 1 point, sell above prior high, sell the reversal down, scale in higher, exit at the 1st entry",
+   "id": "courses-brooks-trading-course-lessons-47b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy a weak bear leg that is probably a range leg",
+   "timeframe": "5-min",
+   "context": "Bear leg showing range signs (easy for bulls to make money)",
+   "entry": "Buy below prior low, below weak Low 1 or 2, or on the reversal up; scale in lower",
+   "stop": "Wide (not specified)",
+   "exit": "Take 1 point",
+   "avoid": "Small pullback bear trend with gaps",
+   "quote": "buy below prior low, take 1 point, scale in lower, buy below weak Low 1 or 2, buy the reversal up",
+   "id": "courses-brooks-trading-course-lessons-47b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in exit at first entry",
+   "timeframe": "5-min",
+   "context": "Scaling in during a range fade",
+   "entry": "Add at a better price",
+   "stop": "Pre-budgeted shared stop (source's allowed form)",
+   "exit": "At first entry: breakeven on first unit, a point on the add",
+   "avoid": "Scaling in that is not pre-budgeted",
+   "quote": "Exit at the first entry for breakeven on the first unit and a point on the add",
+   "id": "courses-brooks-trading-course-lessons-47b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Long rally can still be a range leg; stairs signal trend turning into range",
+   "timeframe": "5-min (2-3 hours = 24-36 bars)",
+   "context": "Extended rally",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 2-3 hour rally can still be a range leg; stairs (pullbacks below breakout points) point to a trend turning into a range",
+   "id": "courses-brooks-trading-course-lessons-47b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probabilities compress to ~50% in ranges",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trend setups that are about 60% fall to about 50% in a range, and 40% setups rise to about 50%. When low-probability outcomes keep happening, assume a range.",
+   "id": "courses-brooks-trading-course-lessons-47b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Strong breakouts need wide stops",
+   "timeframe": "5-min",
+   "context": "After a strong breakout",
+   "entry": "",
+   "stop": "Wide, because range-leg pullbacks can be very deep",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong breakout is either a small-pullback trend or a range leg whose pullbacks can be very deep, so stops must be wide",
+   "id": "courses-brooks-trading-course-lessons-47b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "First reversal after strong breakout ~60%",
+   "timeframe": "5-min",
+   "context": "First reversal down after 6 strong bull bars; second leg trap",
+   "entry": "Buyers below the first reversal down",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "47B gives about 60% for buyers below the first reversal down after 6 strong bull bars and for a second leg up",
+   "id": "courses-brooks-trading-course-lessons-47b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gaps close in ranges",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a range, most gaps close, letting trapped traders out without a loss.",
+   "id": "courses-brooks-trading-course-lessons-47b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Weak-looking leg with gaps is a small pullback trend: do not fade",
+   "timeframe": "5-min",
+   "context": "Leg with bad follow-through, no consecutive big bars, but repeated gaps whose pullbacks never reach breakout point",
+   "entry": "",
+   "stop": "",
+   "exit": "Expect measured moves from the gaps",
+   "avoid": "Fading its new highs or lows",
+   "quote": "A leg that looks weak (bad follow-through, no consecutive big bars) but keeps forming gaps whose pullbacks never reach the breakout point is a small pullback trend, a very strong trend: do not fade its new highs or lows, and expect measured moves from the gaps",
+   "id": "courses-brooks-trading-course-lessons-47b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Range legs move from lack of opposition",
+   "timeframe": "5-min",
+   "context": "Range bull leg (mirror for bear leg: lack of buyers)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In a range bull leg, bulls scalp out and bears wait to sell higher, so the market rises from a lack of sellers.",
+   "id": "courses-brooks-trading-course-lessons-47b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "BLSHS: buy low half/third, sell high half/third",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "Buy bottom half (or third), sell top half (or third)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Middle third",
+   "quote": "Buy in the bottom half and sell in the top half, or use thirds because of deep pullbacks, and do nothing in the middle third",
+   "id": "courses-brooks-trading-course-lessons-47b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Range trade math is poor",
+   "timeframe": "5-min",
+   "context": "Trading range",
+   "entry": "",
+   "stop": "Far, often the other end of the range",
+   "exit": "Small targets",
+   "avoid": "Buying high or selling low for a breakout",
+   "quote": "Stops are far (often the other end of the range) and targets small, so risk/reward is poor; buying high or selling low for a breakout has bad risk, bad reward and low probability",
+   "id": "courses-brooks-trading-course-lessons-47b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stop with small target needs >50% win rate",
+   "timeframe": "5-min",
+   "context": "Range fades (analyst's note, not Brooks)",
+   "entry": "",
+   "stop": "Signal-bar vs opposite-end stop to be tested",
+   "exit": "<= 1R",
+   "avoid": "",
+   "quote": "A wide stop with a <= 1R target needs a win rate well above 50%, so the range fade only pays if the edge fades really beat 50%.",
+   "id": "courses-brooks-trading-course-lessons-47b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Limit order market: limits at edges, no stop entries, skip very tight ranges",
+   "timeframe": "5-min",
+   "context": "Ranges containing tight trading ranges",
+   "entry": "Limit orders at range edges",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop-entry scalps in TTRs; very tight ranges; big signal bars",
+   "quote": "Ranges contain many tight trading ranges where stop-entry scalps lose; use limits at the edges, and in a very tight range most traders should not trade. Big signal bars in a range force bad entries",
+   "id": "courses-brooks-trading-course-lessons-47b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): gap override for weak-looking legs",
+   "timeframe": "5-min",
+   "context": "Leg without consecutive big trend bars but >= 2 gaps",
+   "entry": "",
+   "stop": "",
+   "exit": "Project measured moves from gaps",
+   "avoid": "Range fades against it",
+   "quote": "A leg with no two consecutive big trend bars but >= 2 gaps (pullbacks that stay beyond the breakout point) is classed as a small-pullback trend",
+   "id": "courses-brooks-trading-course-lessons-47b-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): probability compression flag",
+   "timeframe": "5-min",
+   "context": "Switching to range (P4) rules",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If >= 2 of the last 3 setups expected at >= 60% fail, switch to P4 entry rules",
+   "id": "courses-brooks-trading-course-lessons-47b-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): limit entries and big-signal-bar block in ranges",
+   "timeframe": "5-min",
+   "context": "P4 (range) phase",
+   "entry": "Buy limit below prior bar's low in bottom part; sell limit above its high in top part",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop entries off signal bars >= 1.5 x R20 (threshold is analyst's)",
+   "quote": "Replace stop entries with limits (buy below the prior bar's low in the bottom part, sell above its high in the top part) and skip stop entries off signal bars >= 1.5 x R20 (O)",
+   "id": "courses-brooks-trading-course-lessons-47b-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+ "hash": "6fcbb48d66bc69d4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:40:30+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The actual entry rule for the trend-day repeat is not described here (refers to strategies/trend_repeat_half/README.md). Other five ETFs table is empty. Random-walk gate passed for all versions but its method is not explained. 2025-2026 locked data not tested.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trend-day repeat at 0.05% risk: all three versions failed",
+   "timeframe": "intraday, 2016-2024 design years",
+   "context": "Risk 0.05% ($50), stop never moves. half = 1R target up to 30 trades/day; half_one = 1R first trade only; full_one = 2R first trade only. Costs counted.",
+   "entry": "Trend-day repeat rule (details in strategies/trend_repeat_half/README.md, not in this source)",
+   "stop": "Fixed, never moves; 0.05% of account",
+   "exit": "1R ($50) or 2R ($100) target, or flat by close",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Results table at $100k",
+   "timeframe": "2016-2024",
+   "context": "half -$4,998 on 4017 trades, 44% win, 3/9 years up; half_one -$789, 45% win, 4/9; full_one +$396, 38% win, 4/9. Deflated Sharpe 0.00 for all.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| half | -$4,998 | 4017 | 44% | -$1 | 3/9 | 18% | 0.00 | ok | no |",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting check: PBO 0.43",
+   "timeframe": "2016-2024",
+   "context": "PBO across 3 versions 0.43 vs required under 0.2; 3501 trials counted for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 3 versions: 0.43 (needs under 0.2). Trials counted for deflated Sharpe: 3501.",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Win rate at or below break-even",
+   "timeframe": "2016-2024",
+   "context": "half 44% vs 46% needed (avg win $50, avg loss -$42); half_one 45% vs 45%; full_one 38% vs 37% (avg win $70). Cost ~$1/trade, 1-3% of target.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| half | 1201 of 2264 | 3.3 | 15 | 44% | 46% | $50 | -$42 | $1 | 3% |",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit comes only from strong trend days; other days lose more",
+   "timeframe": "intraday",
+   "context": "Strong trend day = open-to-close 1%+, close in outer fifth (1283 index ETF-days). half: +$24,724 on strong days, -$29,722 other days; full_one +$12,694 vs -$12,299.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Non-strong-trend days lose",
+   "quote": "| half | 772 | $24,724 | -$29,722 | stop loss 1947, profit target 1347, flat by the close 721, session end 2 |",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "One-index-bet limit reduces losses for 'half' but still negative",
+   "timeframe": "2016-2024",
+   "context": "With live limit on: -$2,823 on 2617 trades, 2/9 years up, beat random 36% (vs -$4,998 without)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| half_limit (live limit on) | -$2,823 | 2617 | 2/9 | 36% |",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$10k account results",
+   "timeframe": "2016-2024",
+   "context": "0.05% = $5 risk, notional capped $10k, ~8.4 shares/trade. half -$408; half_one $3 (6/9 up); full_one $163 (6/9 up, beat random 80%).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| full_one | $163 | 1364 | 6/9 | 80% |",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-07",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Engine rejects signals where round-trip cost exceeds 10% of risk budget",
+   "timeframe": "intraday",
+   "context": "At $50 risk, costs of ~$5-7 rejected; at $5 risk, costs of ~$0.51-0.60 rejected, much more often",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades where round-trip costs > 10% of risk budget",
+   "quote": "round-trip costs $6.16 are over 10% of the $50 risk budget 19",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-08",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Nil's risk limits unchanged by tests",
+   "timeframe": "daily",
+   "context": "Risk per trade, $150 hard cap, 12-trade daily setting, 1% day stop, 10% halt are Nil's rules; nothing goes live without his signature",
+   "entry": "",
+   "stop": "1% day stop; 10% halt",
+   "exit": "",
+   "avoid": "",
+   "quote": "The risk per trade, the $150 hard cap, the 12-trade daily setting, the 1% day stop and the 10% halt are Nil's rules; this test changes them only in memory and nothing goes live without his signature.",
+   "id": "research-patterns-trend-day-repeat-half-2026-12-22-09",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

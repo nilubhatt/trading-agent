@@ -1,0 +1,166 @@
+{
+ "source": "knowledge-base/strategies/late_trend_trap/README.md",
+ "hash": "d4ed031149d369f9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:46:04+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source reports zero trades, so no performance stats (win rate, P&L, cost share) exist for this setup. CPI, jobs and megacap-earnings days are not tagged or filtered. Bear-side details are stated only as a mirror. Full report lives in a separate file not provided. Some quotes span line breaks in the source and may need whitespace-normalized matching.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Late trend-day trap (bull; bear mirror) - pre-registered, FAILED",
+   "timeframe": "5-minute bars, entries after 14:00 (bars 55-72)",
+   "context": "Bull trend day judged at 14:00 close of bar 54: close54 - open >= 0.5 x daily ATR(14); close54 in top 30% of day range; >=70% of closes bars 13-54 above EMA20. Ordinary sessions only.",
+   "entry": "Late pullback D = H - L >= 1.5 x Pmax and >= 1.0 x R20, holding upper half of day; first good bull bar (body >=40% range, close top third) with low <= L + 0.5 x R20; next bar closes above its high -> market at following open.",
+   "stop": "1 cent below lowest low since H through trigger bar; never moved. Skip if risk > 1.5 x R20.",
+   "exit": "Target H + 1 cent at bar close (out next open); skip if target < 1R; else flat 15:55.",
+   "avoid": "FOMC days, opens 1.5%+ from prior close, day after outsized day (range > 2.5 x 20-day avg). Result: zero trades in 9 years; rule stays off.",
+   "quote": "No trades at all in nine years, on real data or on the random walk.",
+   "id": "strategies-late-trend-trap-readme-01",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Why late trend trap produced no trades",
+   "timeframe": "5-minute",
+   "context": "Dec 22 2026 test, run 50945767682",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Combining deep-late-pullback with strong-close and upper-half-hold conditions",
+   "quote": "The conditions nearly rule each other out: a late pullback 1.5 times deeper than the day's earlier largest one, on a day closing in its top 30% at 14:00, that still holds the upper half of the day.",
+   "id": "strategies-late-trend-trap-readme-02",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend-day pullback test failed",
+   "timeframe": "5-minute",
+   "context": "Always In from 10:05, tight channel, entries until 14:30, trailing exit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Failed, PBO 0.56. It made money on strong\n  trend days and lost about the same on days that looked like trend days in the morning.",
+   "id": "strategies-late-trend-trap-readme-03",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trend-day repeat split strong vs look-alike days",
+   "timeframe": "5-minute",
+   "context": "trend_repeat and trend_repeat_free tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "+$19.5k / +$31.1k on strong trend ETF-days and -$21.2k / -$33.1k on the others.",
+   "id": "strategies-late-trend-trap-readme-04",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "10:30 day shape not predictive",
+   "timeframe": "5-minute",
+   "context": "Choppy-day filter test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using the 10:30 shape to forecast the rest of the day",
+   "quote": "the 10:30 shape of the day did\n  not tell what the rest of the day would do.",
+   "id": "strategies-late-trend-trap-readme-05",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late afternoon range breakout and H2/EMA-test lost",
+   "timeframe": "5-minute",
+   "context": "13:00-14:30 range breakout held to close; H2 pullback with daily trend; first-EMA-test Q50",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "late breaks of a quiet afternoon did not run.",
+   "id": "strategies-late-trend-trap-readme-06",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Close trend-day family if split repeats",
+   "timeframe": "",
+   "context": "Senior's note pending the pre-open selector",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "if this also shows the strong-day / look-alike split, the trend-day family should be closed\nuntil the pre-open selector (rank 10 on the same list) is decided.",
+   "id": "strategies-late-trend-trap-readme-07",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for pre-registered strategies",
+   "timeframe": "",
+   "context": "Design years 2016-2024; 2025-2026 locked; net profit, 7/9 years positive, beat random 95% of 200 draws, PBO < 0.2, Deflated Sharpe >= 0.95, fail random-walk gate, >= 300 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-late-trend-trap-readme-08",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Engine takes no entries from 15:30",
+   "timeframe": "5-minute",
+   "context": "Engine settings v5",
+   "entry": "Last tradable trigger bar is bar 71 (closing 15:25)",
+   "stop": "",
+   "exit": "Engine flattens 15:55",
+   "avoid": "",
+   "quote": "The engine's settings v5 take no new entries from 15:30 (a Signal at a bar that ends at 15:30 or later is not\n  taken).",
+   "id": "strategies-late-trend-trap-readme-09",
+   "source": "knowledge-base/strategies/late_trend_trap/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

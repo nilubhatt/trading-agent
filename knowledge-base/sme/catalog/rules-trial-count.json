@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/rules/trial-count.md",
+ "hash": "99ce512d882c2173",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:43:20+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No trading setups. Thresholds for the checks (PBO, random-walk gate, trade count, years up) are not given here; the exact deflated Sharpe bar under the fresh count is not stated. Diagnosis details are in a separate file.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Fresh trial count for new ideas from Dec 23 2026",
+   "timeframe": "research process",
+   "context": "New ideas logged in trials-new.jsonl; every version and every judged combination counts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "New ideas are counted from Dec 23 2026 in their own file, knowledge-base/research/patterns/trials-new.jsonl",
+   "id": "rules-trial-count-01",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Old trial count made the deflated Sharpe bar too high",
+   "timeframe": "yearly Sharpe",
+   "context": "3,552 tests counted: needed yearly Sharpe ~1.75 over 9 years, 2.15 over 6, above a real but modest edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "with 3,552 tests counted, the deflated Sharpe check needed a yearly Sharpe of about 1.75 over 9 years (2.15\nover 6), far above what a real but modest edge shows",
+   "id": "rules-trial-count-02",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Report old count beside fresh count",
+   "timeframe": "research process",
+   "context": "Each new result quotes the old count (3,552) and the deflated Sharpe under it",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every new\n   result quotes it beside the fresh count, and says what the deflated Sharpe would be under the old count.",
+   "id": "rules-trial-count-03",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No second try for failed ideas",
+   "timeframe": "research process",
+   "context": "Small changes to a failed rule (other numbers, another fund, another exit) stay under the old count",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-scoring failed rules or tweaks of them under the fresh count",
+   "quote": "A small change to a failed rule (other numbers,\n   another fund, another exit) is not a new idea and stays under the old count.",
+   "id": "rules-trial-count-04",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-register ideas with economic reason",
+   "timeframe": "research process",
+   "context": "Write each idea and why it makes money before first test; commit list before first run",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Each new idea is written down, with its reason for making money, before its first test; the list is committed\n   before the first run.",
+   "id": "rules-trial-count-05",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "All other validation checks unchanged",
+   "timeframe": "research process",
+   "context": "Net profit, years up, beat random entries, PBO, random-walk gate, trade count; then locked years once on Nil's yes, three reviewers, 50 paper trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "All other checks are unchanged: net profit, years up, beating random entries, PBO, the random-walk gate, the trade\n   count; then the locked years once (only on Nil's yes), three reviewers, and 50 paper trades.",
+   "id": "rules-trial-count-06",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Keep the idea list short",
+   "timeframe": "research process",
+   "context": "Each test raises the deflated Sharpe bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Testing many variants",
+   "quote": "Keep the list short: every test raises the bar again.",
+   "id": "rules-trial-count-07",
+   "source": "knowledge-base/rules/trial-count.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

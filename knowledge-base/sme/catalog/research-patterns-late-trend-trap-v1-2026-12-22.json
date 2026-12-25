@@ -1,0 +1,134 @@
+{
+ "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+ "hash": "87fe75aad962d68a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:36:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not state the actual entry condition or stop placement of the late trend trap; these are in strategies/late_trend_trap/README.md, which is not included. It does not explain why zero trades occurred in history (possible implementation/filter issue) or why the random-walk gate produced 7 trades and was marked not OK despite 96%. No per-ETF, side, cost, or exit data are given. 2025-2026 data was locked and not tested.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Late trend trap history test: FAILED, rule stays off",
+   "timeframe": "intraday, design years 2016-2024",
+   "context": "Live engine settings v5, risk 0.05% ($50 on $100k), fixed stop, target = day's extreme + 1 cent checked at bar closes, costs and stop slippage counted",
+   "entry": "",
+   "stop": "fixed stop (level not given in this source)",
+   "exit": "target day's extreme + 1 cent at bar closes; control version holds to 15:55",
+   "avoid": "Do not re-tune; rule stays off",
+   "quote": "FAILED: the rule version did not pass every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Zero trades in design period",
+   "timeframe": "2016-2024",
+   "context": "Both rule and close versions produced 0 trades, $0 net, 0/9 years up; all checks failed including min_trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $0 | 0 | 0% | $0 | 0/9 | - | - | 0.00 | FAIL | no |",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "PBO and trial count",
+   "timeframe": "",
+   "context": "PBO 1.00 across 2 versions (needs under 0.2); 3499 trials counted for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 1.00 (needs under 0.2).",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate result",
+   "timeframe": "",
+   "context": "On random-walk data both versions took 7 trades, net $338, beat random 96%, gate marked not OK",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | 7 | $338 | 96% | no |",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong trend day label definition and count",
+   "timeframe": "daily",
+   "context": "Strong trend day = open to close move >= 1% and close in outer fifth of day's range; 1283 index ETF-days carry the label",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strong trend day = the label of the earlier trend-day tests (open to close 1% or more, closing in the outer fifth of the day's range). Index ETF-days with that label: 1283.",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass check: must profit on non-strong days",
+   "timeframe": "",
+   "context": "Rule version must be net positive on days without the strong trend label",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pass check: the rule version must be net positive on the days without the label.",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Desk joining bar",
+   "timeframe": "",
+   "context": "To join combined desk: rule net > 0 and beat random >= 95%; not met here",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "desk_bar (rule net > 0 and beat random >= 95%; the combined desk's joining test, not a pass rule): no.",
+   "id": "research-patterns-late-trend-trap-v1-2026-12-22-07",
+   "source": "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

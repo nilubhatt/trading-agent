@@ -1,0 +1,224 @@
+{
+ "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+ "hash": "ec02cb932326b6b4",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:42:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Up-trend definition only named as 100-day trend, no formula; gap95 computed over 250 sessions but exact method not given; no stop for MAIN; overnight holding conflicts with flat-by-close rule and source states no live change; per-fund sizing $5,000 notional not % risk; SPY buy-and-hold comparison +$26,566 vs much smaller capital in.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Overnight hold MAIN: sell at the open",
+   "timeframe": "5-minute bars, overnight hold",
+   "context": "Up-trend sessions (100-day trend); $5,000 per fund; history-only test, conflicts with flat-by-close guardrail",
+   "entry": "Buy at the 15:55 bar open on up-trend sessions",
+   "stop": "Not stated for MAIN",
+   "exit": "Sell at the next session's first open",
+   "avoid": "Not an intraday strategy; not a pass of strategy checks; no live change made",
+   "quote": "in at\n   the 15:55 open on up-trend sessions, out at the next session's first open. Spread and fees.",
+   "id": "research-patterns-vault-plan-overnight-hold-01",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overnight hold failed random-entry check",
+   "timeframe": "overnight",
+   "context": "2016-2024 design years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treat good results as a reason for paper only",
+   "quote": "the overnight hold failed the random-entry check on 2016-2024; it is paid for owning the market overnight.",
+   "id": "research-patterns-vault-plan-overnight-hold-02",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass/fail criteria for MAIN",
+   "timeframe": "overnight",
+   "context": "Locked years 2025-01-02 to 2026-12-21",
+   "entry": "",
+   "stop": "Fail on net loss, any night losing over 1% of account, or 10% stop hit",
+   "exit": "",
+   "avoid": "",
+   "quote": "Sharpe at least half its 2016-2024 value (1.35, so at least 0.67); worst drop no\n  worse than 1.5 times its 2016-2024 worst drop (-$1,424, so no worse than -$2,136)",
+   "id": "research-patterns-vault-plan-overnight-hold-03",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "CR1: hold to 15:55 after a bad night",
+   "timeframe": "overnight/next session",
+   "context": "Bad night = open below prior close by at least gap95 (250-session gap percentile)",
+   "entry": "Same as MAIN",
+   "stop": "Not stated",
+   "exit": "After a bad night hold to the next session's 15:55 open instead of selling at open",
+   "avoid": "Comparison only, not judged",
+   "quote": "CR1, hold to the 15:55 open after a bad night (open below the prior close by at least gap95).",
+   "id": "research-patterns-vault-plan-overnight-hold-04",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "CR2: wait for half the fall back after a bad night",
+   "timeframe": "overnight/next session",
+   "context": "Bad night gap down by at least gap95",
+   "entry": "Same as MAIN",
+   "stop": "A further gap95 drop",
+   "exit": "Recovery of half the overnight fall, or the 15:55 open",
+   "avoid": "Comparison only, not judged",
+   "quote": "CR2, after a bad night wait for half the fall back, a further gap95 stop, or the 15:55 open.",
+   "id": "research-patterns-vault-plan-overnight-hold-05",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "NOSELL: never sell at open",
+   "timeframe": "overnight to next 15:55",
+   "context": "Up-trend",
+   "entry": "15:55 open on up-trend; re-buy at next 15:55 if still in up-trend",
+   "stop": "Not stated",
+   "exit": "Next session's 15:55 open every night",
+   "avoid": "Worst performer in tests",
+   "quote": "NOSELL, never sell at the open: out at the next session's 15:55 open on every night; if the fund is still in an\n     up-trend then, it buys again at that price",
+   "id": "research-patterns-vault-plan-overnight-hold-06",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "NOSELL design-year result",
+   "timeframe": "2016-2024",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "never-sell on 2016-2024 made $980 a year against $1,268 for selling at the open, worst\ndrop -$2,692",
+   "id": "research-patterns-vault-plan-overnight-hold-07",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MAIN locked-year result: held up",
+   "timeframe": "2025-01-02 to 2026-12-21, 494 sessions",
+   "context": "$5,000 per fund",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "MAIN (sell at the open): +$2,680 ($1,340 a year), 2025 +$2,077, 2026 +$603, worst drop -$719, Sharpe 1.32 (design\n  1.35), no night over 1%, 10% stop never hit.",
+   "id": "research-patterns-vault-plan-overnight-hold-08",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Comparison versions on locked years",
+   "timeframe": "2025-2026",
+   "context": "Best-of-several, leads for paper not passes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "hold to 15:55 after a bad night +$2,888; wait for half back +$3,010; never sell at the open +$1,702 (worst).",
+   "id": "research-patterns-vault-plan-overnight-hold-09",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "MAIN combined with QQQ pair",
+   "timeframe": "2025-2026",
+   "context": "Pair as traded live",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With the QQQ pair (live version): +$3,986, worst drop -$1,096.",
+   "id": "research-patterns-vault-plan-overnight-hold-10",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Small sample limits",
+   "timeframe": "",
+   "context": "~500 nights",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 500 nights in two years: enough to see whether it lost money, not enough to prove a small edge.",
+   "id": "research-patterns-vault-plan-overnight-hold-11",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Locked years used once, no re-tuning",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-tuning on 2025-2026",
+   "quote": "These years are now used for the overnight hold; nothing is re-tuned on them.",
+   "id": "research-patterns-vault-plan-overnight-hold-12",
+   "source": "knowledge-base/research/patterns/vault-plan-overnight-hold.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

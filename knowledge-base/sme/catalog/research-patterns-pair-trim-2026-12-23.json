@@ -1,0 +1,122 @@
+{
+ "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+ "hash": "56d10dddf40255fd",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:38:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Reporting-only data table with no prose. Does not define the 'pair' strategy (entries, stops, exits, legs), what 'hold' means (presumably a buy-and-hold position of that dollar size), the test period length, whether spread/fees are included, how 'worst_drop' and 'day_stops' are computed, or what 'trimmed_share' measures exactly. No conclusions or recommendations stated; halted_on is null in all cases.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair $100 risk, no cap: results",
+   "timeframe": "backtest, multi-year (≈9 years implied by years_up)",
+   "context": "QQQ pair strategy at $100 risk, no notional cap; alone vs combined with a hold of $9,700 or $33,333",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"pair $100 cap none\": {\n   \"trimmed_share\": 0.0,\n   \"alone\": {\n    \"per_month\": 244.01,\n    \"years_up\": 7,\n    \"worst_drop\": -3641.26,",
+   "id": "research-patterns-pair-trim-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Adding $9,700 hold to $100 pair improves results",
+   "timeframe": "backtest",
+   "context": "$100 pair with $9,700 hold: $451.70/month, 9 years up, worst drop -$2,645.92, 0 day stops (vs alone $244.01, 7 up, -$3,641.26)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"with hold $9,700\": {\n   \"per_month\": 451.7,\n   \"years_up\": 9,\n   \"worst_drop\": -2645.92,\n   \"day_stops\": 0,",
+   "id": "research-patterns-pair-trim-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "$33,333 hold raises drawdown and day stops",
+   "timeframe": "backtest",
+   "context": "$100 pair with $33,333 hold: $941.66/month but worst drop -$8,710.67 and 15 day stops; never halted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"per_month\": 941.66,\n   \"years_up\": 9,\n   \"worst_drop\": -8710.67,\n   \"day_stops\": 15,",
+   "id": "research-patterns-pair-trim-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$50k cap barely affects $100 pair",
+   "timeframe": "backtest",
+   "context": "$100 pair with $50,000 notional cap: 13% of trades trimmed; alone $240.92/month, worst -$3,631.01; $100,000 cap trims nothing (identical to no cap)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"pair $100 cap $50,000\": {\n   \"trimmed_share\": 0.13,\n   \"alone\": {\n    \"per_month\": 240.92,",
+   "id": "research-patterns-pair-trim-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$200 pair, no cap: doubled return and drawdown",
+   "timeframe": "backtest",
+   "context": "$200 risk pair alone: $488.02/month, 7 years up, worst drop -$7,282.52; with $9,700 hold $695.71/month, worst -$4,554.98, 0 day stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"pair $200 cap none\": {\n   \"trimmed_share\": 0.0,\n   \"alone\": {\n    \"per_month\": 488.02,\n    \"years_up\": 7,\n    \"worst_drop\": -7282.52,",
+   "id": "research-patterns-pair-trim-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$200 pair trimmed at $50k notional cap",
+   "timeframe": "backtest",
+   "context": "55% of trades trimmed; alone $402.63/month, 8 years up, worst -$5,347.10; with $9,700 hold $610.32/month, worst -$2,925.57, 0 day stops; with $33,333 hold $1,104.24, worst -$8,471.25, 14 day stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"pair $200 cap $50,000\": {\n   \"trimmed_share\": 0.55,\n   \"alone\": {\n    \"per_month\": 402.63,\n    \"years_up\": 8,\n    \"worst_drop\": -5347.1,",
+   "id": "research-patterns-pair-trim-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$200 pair with $100k cap",
+   "timeframe": "backtest",
+   "context": "13% trimmed; alone $481.84/month, worst -$7,262.02; with $9,700 hold $689.53, worst -$4,349.62; with $33,333 hold $1,177.32, worst -$8,594.94, 15 day stops",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"pair $200 cap $100,000\": {\n   \"trimmed_share\": 0.13,\n   \"alone\": {\n    \"per_month\": 481.84,",
+   "id": "research-patterns-pair-trim-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/pair-trim-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

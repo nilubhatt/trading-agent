@@ -1,0 +1,116 @@
+{
+ "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+ "hash": "564e091889d9cf53",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:37:14+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not state the actual entry trigger, what defines a trading-range day, what 'late' means in time of day, or the stop placement; these are in the referenced README. Sample is 4 trades, too few for conclusions. Random-walk gate details (2 trades, -$89) not explained.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Open-fade-late (open as magnet) history test FAILED",
+   "timeframe": "intraday, 2016-2024 design years",
+   "context": "Trading-range days; late test of the 09:30 open; target the open at bar closes; risk 0.05% of account, fixed stop",
+   "entry": "Not described in source (rule in strategies/open_fade_late/README.md)",
+   "stop": "Fixed stop (level not given)",
+   "exit": "Target the 09:30 open at bar closes; flat by the close",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: the rule version did not pass every check. The rule stays off; no re-tuning; the open-as-a-magnet idea is closed.",
+   "id": "research-patterns-open-fade-late-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version results: only 4 trades in 9 years",
+   "timeframe": "2016-2024",
+   "context": "Net $21, 6.6 bps/trade, 75% win rate, 2/9 years up, beat random 58%, deflated Sharpe 0.00",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $21 | 6.6 | 4 | 75% | $5 | 2/9 | 58% | 66% | 0.00 | ok | no |",
+   "id": "research-patterns-open-fade-late-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Failed checks for rule version",
+   "timeframe": "",
+   "context": "Failed years, beat_random, same-bars random, PBO (0.50 vs needed <0.2), deflated Sharpe, min trades; 3521 trials counted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Failed checks (rule): years, beat_random, beat_random_way_same_bars, pbo, deflated_sharpe, min_trades.",
+   "id": "research-patterns-open-fade-late-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Close control version lost money",
+   "timeframe": "2016-2024",
+   "context": "Net -$67, 4 trades, 50% win, 1/9 years up, beat random 18%; QQQ -$91",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| close | -$67 | -7.3 | 4 | 50% | -$17 | 1/9 | 18% | 48% | 0.00 | ok | no |",
+   "id": "research-patterns-open-fade-late-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version win/loss and cost profile",
+   "timeframe": "",
+   "context": "Avg win $22 vs avg loss -$46; cost 2% of risk; 25% stops hit; all net from shorts, mostly IWM",
+   "entry": "",
+   "stop": "",
+   "exit": "flat by close 2, setup invalid 1, stop 1",
+   "avoid": "",
+   "quote": "| rule | $22 | -$46 | $1 | 2% | 25% | IWM $23, QQQ -$2, SPY $1 | short $21 |",
+   "id": "research-patterns-open-fade-late-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "One-trial rule: a fail closes the idea",
+   "timeframe": "",
+   "context": "Pass rules written before testing; a single failed trial closes the idea without re-tuning",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Re-tuning after a failed trial",
+   "quote": "One trial only: a fail closes the open-as-a-magnet idea.",
+   "id": "research-patterns-open-fade-late-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

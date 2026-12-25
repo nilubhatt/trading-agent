@@ -1,0 +1,170 @@
+{
+ "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+ "hash": "df029f2890e57692",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:39:05+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no entry, stop or exit rules for the noise-band or Brooks components (defined in the plan file, not here). Difference between 'as tested' and 'live' versions is not explained. 2024 is already-seen data, not a vault test; reason for UNCLEAR verdict not stated. Timeframe (5-min etc.) not specified.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair (noise-band + Brooks) 2024 dry run verdict",
+   "timeframe": "intraday, 2024 full year (252 sessions)",
+   "context": "Dry run on already-seen 2024 data, not the vault; $50 risk/trade (0.05% of $100k), spread, fees, stop slippage included",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "## Verdict: UNCLEAR",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair as tested results 2024",
+   "timeframe": "intraday, 2024",
+   "context": "Judged version as first tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Judged version (as first tested): net $1,225, beat random entries in 90% of 200 draws.",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair as tested stats",
+   "timeframe": "intraday, 2024",
+   "context": "228 trades, 40% win rate, 43% green days, worst drop -$1,413, Sharpe 0.86",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Pair, as tested (judged) | $1,225 | $1,225 | 228 | 40% | 43% | -$1,413 | 0.86 |",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise-band component alone weak",
+   "timeframe": "intraday, 2024",
+   "context": "$361 net, 169 trades, 38% win, worst drop -$726, Sharpe 0.33",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Noise-band part alone | $361 | $361 | 169 | 38% | 44% | -$726 | 0.33 |",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks component alone carries most of the result",
+   "timeframe": "intraday, 2024",
+   "context": "$1,179 net, 124 trades, 50% win, worst drop -$682, Sharpe 1.12",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Brooks part alone | $1,179 | $1,179 | 124 | 50% | 50% | -$682 | 1.12 |",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Live version underperforms tested version",
+   "timeframe": "intraday, 2024",
+   "context": "Live version (not judged): $362 net, 215 trades, Sharpe 0.38 vs 0.86 as tested",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Pair, live version (not judged) | $362 | $362 | 215 | 39% | 43% | -$981 | 0.38 |",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Design-period comparison",
+   "timeframe": "2016-2024 / 2019-2024",
+   "context": "Design years Sharpe 1.27, worst drop -$2,237, $1,972/yr; 2024 Sharpe lower at 0.86",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years for comparison: Sharpe 1.27, worst drop -$2,237 (2016-2024), $1,972 a year (2019-2024).",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold benchmark 2024",
+   "timeframe": "daily, 2024",
+   "context": "$100k SPY held earned far more than the pair, with much larger drawdown",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY bought and held, same dates: $25,617, worst drop -$10,076.",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Component overlap",
+   "timeframe": "intraday, 2024",
+   "context": "66 days both components active; open skipped NB 41, BH 16; same-bar agree 16, clash 0",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Overlap: {'days_both': 66, 'skipped_open': {'NB': 41, 'BH': 16}, 'same_bar_agree': 16, 'same_bar_clash': 0}",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Dry run changes nothing live; plan fixed in advance",
+   "timeframe": "",
+   "context": "Test plan fixed before run in vault-plan-qqq-pair.md",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Plan fixed before the run: knowledge-base/research/patterns/vault-plan-qqq-pair.md. $50 risk a trade (0.05% of $100,000), spread, fees, stop slippage. Nothing live changes.",
+   "id": "research-patterns-qqq-pair-vaultcheck-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+ "hash": "567acff342d08915",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:06:08+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All of Brooks's figures come from Emini charts; nothing is tested on the 8 ETFs. The 'candidate rules' (broadness score, R20 conversions, 3-bear-bar threshold, bar-54 cutoff, 1R/2R targets) are the note-taker's own and untested. Brooks gives no precise stops or targets for most setups: the minor-high fade, bull scalps at new lows and the intraday wedge/trending-TR scalps lack exact stops and exits. The 60-min hold-for-days trade conflicts with the flat-by-close rule. The 90% figure is only a slide title; the narration says 'most of the bars'. The 'major highs and Lower Highs' caption was interpreted as major vs minor lower highs. The notes list possible conflicts with the house rules.md: P4 trigger, P3 leg length, the 20-bar cutoff, #10 at 50/50, and the higher-timeframe filter. No win rates are given except the 60% trending-TR test.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Tight vs broad bear channel decides how to trade",
+   "timeframe": "5-min",
+   "context": "Bear channel. Tight means pullbacks are small and brief. Broad means pullbacks last many bars and contain big bull bars.",
+   "entry": "Tight channel: only sell, for any reason. Broad channel: bears sell for swings or scalps; bulls may only scalp.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying for swings in a broad bear channel; any buying in a tight bear channel",
+   "quote": "Tight: pullbacks small and brief, only sell, for any reason (bl-46A-002). Broad: still a bear trend, but pullbacks last many bars with big bull bars, so bears sell for swings or scalps and bulls may only scalp",
+   "id": "courses-brooks-trading-course-lessons-46a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Broad bear channel is mostly a trading range tilted down",
+   "timeframe": "5-min",
+   "context": "Broad bear channel. Per the slide, 90% of its bars are also in ranges.",
+   "entry": "Deeper pullbacks: buy low, sell high and scalp more. Steeper channel: swing more. Selling still has the better probability and reward.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It is a range tilted down; per the slide, 90% of its bars are also in ranges. The deeper the pullbacks, the more traders buy low, sell high and scalp; the steeper the channel, the more they swing. Selling still has the better probability and reward",
+   "id": "courses-brooks-trading-course-lessons-46a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Broadness checklist",
+   "timeframe": "5-min",
+   "context": "Deciding whether a bear channel is broad. Three items: pullbacks mostly 5 or more bars; average pullback at least 3 minimum scalps (3 Emini points); legs at least 2-3 average bars.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "average pullback at least 3 minimum scalps (3 Emini points)",
+   "id": "courses-brooks-trading-course-lessons-46a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other signs a bear channel is broad",
+   "timeframe": "5-min",
+   "context": "Signs: Always In Long rallies; pullbacks over 50% (76%, 86%, nearly 100%); bulls using stop entries make money at micro double bottoms.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Other signs: Always In Long rallies, pullbacks over 50% (76%, 86%, nearly 100%), and stop-entry bulls making money at micro double bottoms",
+   "id": "courses-brooks-trading-course-lessons-46a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Checklist figures are Emini-based",
+   "timeframe": "5-min",
+   "context": "The figures come from the Emini. The R20 conversions in the notes' candidate rules are the note-taker's own, not Brooks's.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The broadness checklist slide uses Emini figures: 1-point minimum scalp, a 14-point pullback example, average bar 8-10 ticks",
+   "id": "courses-brooks-trading-course-lessons-46a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stairs: bulls buy reversals up from new lows",
+   "timeframe": "5-min",
+   "context": "Broad bear channel whose pullbacks overlap the breakout points (stepping ranges)",
+   "entry": "Bulls buy reversals up from new lows",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pullbacks overlap the breakout points (stairs), so bulls buy reversals up from new lows.",
+   "id": "courses-brooks-trading-course-lessons-46a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Ranges inside a broad bear channel break down more often",
+   "timeframe": "5-min",
+   "context": "A trading range on its own is 50/50. Inside a broad bear channel, a bear breakout is more likely.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A range alone is 50/50, but inside a broad bear channel a bear breakout is more likely.",
+   "id": "courses-brooks-trading-course-lessons-46a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Measured-move sources",
+   "timeframe": "5-min",
+   "context": "Broad bear channel. Small negative gaps, double tops and failed double bottoms project measured moves.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Small negative gaps, double tops and failed double bottoms give measured moves.",
+   "id": "courses-brooks-trading-course-lessons-46a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trending trading range 60% test",
+   "timeframe": "5-min",
+   "context": "After a bear breakout from trending ranges, there is a 60% chance price tests at least 1 tick above the prior range's low (even if the measured move is reached).",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a bear breakout from trending ranges, there is a 60% chance of a test at least 1 tick above the prior range's low",
+   "id": "courses-brooks-trading-course-lessons-46a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Intraday broad bear channel recognized late",
+   "timeframe": "5-min",
+   "context": "Within one day, a broad bear channel is usually a wedge bottom or a trending TR day. By the time it is clear, price is low in the wedge.",
+   "entry": "Scalp both ways with a short lean",
+   "stop": "",
+   "exit": "",
+   "avoid": "Swing shorts late, when little time is left for a swing down",
+   "quote": "By the time it is clear, price is low in the wedge and little time is left for a swing down, so scalp both ways with a short lean",
+   "id": "courses-brooks-trading-course-lessons-46a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bars needed to see a broad channel",
+   "timeframe": "5-min",
+   "context": "Needs 100+ bars (often 200-300), three legs each way, and 3-5 days on the 5-min chart (81 bars a day)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It needs 100+ bars (often 200-300), three legs each way, and 3-5 days on the 5-minute chart (81 bars a day).",
+   "id": "courses-brooks-trading-course-lessons-46a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Day traders trade the current segment",
+   "timeframe": "5-min",
+   "context": "Multi-day broad channel not visible on a ~100-bar screen. Each of the six days shown looked like something else.",
+   "entry": "Trade the pattern of the segment in front of you",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A day trader looking at about 100 bars overlooks it and should trade the segment in front of them",
+   "id": "courses-brooks-trading-course-lessons-46a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "60-min sell-and-hold in a 5-min broad bear channel",
+   "timeframe": "60-min",
+   "context": "A 9-day 5-min broad bear channel that is a fairly tight channel on the 60-min chart",
+   "entry": "Only sell. Sell the close of a strong follow-through bar.",
+   "stop": "Above the latest bear breakout",
+   "exit": "Trail the stop above each new major lower high; hold for days",
+   "avoid": "Conflicts with the flat-by-close rule; the notes keep it as a separate higher-timeframe test only",
+   "quote": "where you only sell, sell the close of strong follow-through with the stop above the latest bear breakout, trail above each new major lower high, and hold for days",
+   "id": "courses-brooks-trading-course-lessons-46a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Major lower highs",
+   "timeframe": "5-min",
+   "context": "A major lower high is followed by a strong selloff, usually to a new low. Above a major lower high, it is no longer a bear trend.",
+   "entry": "Below major lower highs: sell rallies",
+   "stop": "",
+   "exit": "Take profits at new lows",
+   "avoid": "Buying high while below major lower highs",
+   "quote": "A major lower high is followed by a strong selloff, usually to a new low. Above one, it is no longer a bear trend. Below them, sell rallies, take profits at new lows, and don't buy high.",
+   "id": "courses-brooks-trading-course-lessons-46a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade breaks above minor lower highs",
+   "timeframe": "5-min",
+   "context": "Bear channel. A minor high is a strong breakout above a range followed by a weak selloff with no new low.",
+   "entry": "Sell above minor lower highs; the break is expected to fail",
+   "stop": "Not given by Brooks. Untested candidate: above the breakout high.",
+   "exit": "Not given by Brooks. Untested candidate: 1R.",
+   "avoid": "",
+   "quote": "Breaks above minor lower highs are expected to fail, so traders sell above them",
+   "id": "courses-brooks-trading-course-lessons-46a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Definition of a minor high",
+   "timeframe": "5-min",
+   "context": "A strong breakout above a range, followed by a weak selloff that makes no new low, is a minor high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a strong breakout above a range followed by a weak selloff with no new low is minor",
+   "id": "courses-brooks-trading-course-lessons-46a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Stop-entry bull scalp at new lows (untested candidate)",
+   "timeframe": "5-min",
+   "context": "Broad bear channel; the last pullback overlapped its breakout point. Expected profitable only when the broadness score is >= 2.",
+   "entry": "Buy stop above a micro double bottom or bull reversal bar after a break to a new low",
+   "stop": "Not stated",
+   "exit": "1R",
+   "avoid": "Broadness score below 2 (tight channel)",
+   "quote": "Micro double bottom or bull reversal bar after a break to a new low, when the last pullback overlapped its breakout point; buy stop above the signal bar, 1R.",
+   "id": "courses-brooks-trading-course-lessons-46a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "MTRs inside the channel (untested candidate)",
+   "timeframe": "5-min",
+   "context": "Major trend reversals inside a broad bear channel",
+   "entry": "Buy a double-bottom higher-low MTR after a bull close above the bear trend line. Sell a higher-high/double-top MTR after a rally.",
+   "stop": "Not stated",
+   "exit": "2R; flat by 15:55",
+   "avoid": "",
+   "quote": "DB higher low MTR after a bull close above the bear trend line (buy, 2R), and HH/DT MTR after a rally (sell, 2R), both flat by 15:55.",
+   "id": "courses-brooks-trading-course-lessons-46a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-recognition swing block (untested candidate)",
+   "timeframe": "5-min",
+   "context": "A 5-min bear channel that first qualifies as broad (P3) late in the day. The bar-54 cutoff is the note-taker's own.",
+   "entry": "Scalp both ways",
+   "stop": "",
+   "exit": "",
+   "avoid": "New swing shorts after bar 54",
+   "quote": "If a 5-min bear channel first becomes P3 after bar 54 (O), block new swing shorts; scalp both ways.",
+   "id": "courses-brooks-trading-course-lessons-46a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

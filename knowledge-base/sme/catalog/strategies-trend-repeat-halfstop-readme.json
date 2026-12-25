@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+ "hash": "af4829968fed5541",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:50:03+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Entry rules are only referenced (strategies/trend_repeat_half/README.md), not described; no instrument-specific breakdown given; pullback/trend-day definitions absent; detailed results are in a separate file.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Trend-day repeat, half-distance stop, 2R target (tight_many / tight_one)",
+   "timeframe": "5-minute",
+   "context": "Same entries as trend_repeat_half (trend-day repeat); tested 2016-2024, one fresh $100k account a year",
+   "entry": "Same as strategies/trend_repeat_half; tight_many up to 30 trades/day, tight_one only the day's first entry",
+   "stop": "Entry bar close + half of (rule's stop - close); min stop lowered to 0.25x ATR; risk $25 (0.025%), size same as 0.05% test",
+   "exit": "Fixed target 2R ($50, 0.05%), same price as old 0.05% target test; flat by close",
+   "avoid": "Skip if round-trip costs >10% of risk budget ($2.50). FAILED, final",
+   "quote": "price stop = entry bar's close + half of (the rule's stop - that close): half the distance;",
+   "id": "strategies-trend-repeat-halfstop-readme-01",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "How trend_repeat stop and size work",
+   "timeframe": "5-minute",
+   "context": "All trend_repeat versions",
+   "entry": "",
+   "stop": "Price stop past the pullback, at least 0.6x 5-min ATR from entry bar close",
+   "exit": "",
+   "avoid": "",
+   "quote": "The position SIZE is the risk budget divided by that price\ndistance. So the percentages are of the account, and the size follows the stop.",
+   "id": "strategies-trend-repeat-halfstop-readme-02",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Cutting only the risk budget just halves size",
+   "timeframe": "",
+   "context": "Sizing tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Don't treat a smaller budget with same price stop as a new test",
+   "quote": "Cutting only the budget to\n0.025% with the same price stop would halve the size and repeat the Dec 18 test (0.05% risk, 0.1% target)\nat half size, which tells us nothing new.",
+   "id": "strategies-trend-repeat-halfstop-readme-03",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registered pass rules",
+   "timeframe": "",
+   "context": "Strategy validation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Made money in at least 70% of the 9 years.",
+   "id": "strategies-trend-repeat-halfstop-readme-04",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Random-walk gate",
+   "timeframe": "",
+   "context": "Strategy validation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Random-walk gate: on a random walk with jumping daily volatility it must NOT beat random 95%.",
+   "id": "strategies-trend-repeat-halfstop-readme-05",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Path after pass; $25 below signed minimum",
+   "timeframe": "",
+   "context": "Deployment",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "$25 risk is below the signed settings' $50 minimum, so going live would also need Nil to change\nthat. A fail is final.",
+   "id": "strategies-trend-repeat-halfstop-readme-06",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "tight_many result: FAILED",
+   "timeframe": "5-minute",
+   "context": "2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "tight_many: -$2,588 over 2016-2024 (2,711 trades, 2.9 a traded day, most 14), 3/9 years up, beat random\n  19%. Win rate 30% against 32% needed; 38% of traded days green; worst day -$138.",
+   "id": "strategies-trend-repeat-halfstop-readme-07",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "tight_one result: FAILED",
+   "timeframe": "5-minute",
+   "context": "2016-2024",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "tight_one: -$1,398 (1,057 trades), 3/9 years, beat random 22%, 30% of traded days green, worst day -$67.",
+   "id": "strategies-trend-repeat-halfstop-readme-08",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "PBO and deflated Sharpe",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO 0.58, deflated Sharpe 0.00.",
+   "id": "strategies-trend-repeat-halfstop-readme-09",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wiggle-outs with tight stops",
+   "timeframe": "5-minute",
+   "context": "Half-distance stop",
+   "entry": "",
+   "stop": "Tighter stop got shaken out more",
+   "exit": "",
+   "avoid": "",
+   "quote": "Wiggle-outs: 35% of stopped-out trades (641 of 1,823) still reached the target price later the same day,\n  against 32% with the old stop (half_ref re-run: -$4,998, same as Dec 22).",
+   "id": "strategies-trend-repeat-halfstop-readme-10",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Costs and cost filter effect",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Costs about $1 a trade, 3% of the $25 risk. The live cost check (over 10% of risk = $2.50) turned down\n  hundreds more signals than at $50, which is most of why it traded less and lost less than the old stop.",
+   "id": "strategies-trend-repeat-halfstop-readme-11",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trial log correction",
+   "timeframe": "",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "all 14\n  were added on Dec 22 (file now 3,513). No verdict changes (every deflated Sharpe was 0.00).",
+   "id": "strategies-trend-repeat-halfstop-readme-12",
+   "source": "knowledge-base/strategies/trend_repeat_halfstop/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+ "hash": "c8cdf7333bf489eb",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:10:57+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All statistics are Brooks's Emini (ES) figures, not tested on these ETFs. The source reports no backtest results. Point sizes (4-point swing, 5-10 point MA overshoot) are in Emini points; conversions to % or R20 are the notes' own. Thresholds marked (O) in the candidate rules are the notes' assumptions, not Brooks's. Stops and targets for the opening-reversal setup are not specified in Brooks's own words here beyond 'enter on stops beyond strong signal bars'. The source uses both 'prior day's range' and 'average day's range' for the initial-move measure. The time mappings (bar 7 = 10:00 ET; last 2 hours = bars 55-78) are the notes' own. All candidate rules are untested.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Day in three unequal parts",
+   "timeframe": "5-minute",
+   "context": "Intraday session structure. Swings and breakout follow-through are best in the first and last 1-2 hours. The middle is more often a trading range.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Traders focus on the first and last hour or two, when breakouts get follow-through and swings are easiest. The middle is more often a range.",
+   "id": "courses-brooks-trading-course-lessons-48a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Open defined as the opening range",
+   "timeframe": "5-minute",
+   "context": "The open lasts until the first swing ends and is often clear only 5-20 bars later. About 20% of days have no opening range because bar 1 is the day's high or low.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "It runs until the first swing ends and is often clear only 5-20 bars later. About 20% of days have no range because bar 1 is the day's extreme",
+   "id": "courses-brooks-trading-course-lessons-48a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong all-day trends are rare",
+   "timeframe": "daily/5-minute",
+   "context": "A strong all-day trend happens on only about 10% of days. About 90% of days change character during the session.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "48A adds that a strong all-day trend is only about 10% of days and that 90% of days change character",
+   "id": "courses-brooks-trading-course-lessons-48a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Minor reversal after a strong opening breakout",
+   "timeframe": "5-minute",
+   "context": "However strong the opening breakout, about 80% get a minor reversal of 5-10 bars. It typically comes within 90 minutes, after 5-6 bars. Emini data.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "about 80% get a minor reversal of 5-10 bars, typically within 90 minutes and after 5-6 bars (bl-48A-015, -016, -020)",
+   "id": "courses-brooks-trading-course-lessons-48a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Major reversal after a strong opening breakout",
+   "timeframe": "5-minute",
+   "context": "About 50% of strong opening breakouts reverse into an opposite trend. A strong open should not be read as a trend day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming a strong open means a trend day.",
+   "quote": "about 50% get a major reversal into an opposite trend",
+   "id": "courses-brooks-trading-course-lessons-48a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Four common outcomes after a big gap",
+   "timeframe": "5-minute",
+   "context": "On big gap days, about 80% show an early double top, double bottom or wedge. That is followed either by trend resumption from a flag near the EMA or by a reversal. Only about 20% trend all day.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 80% show a DT, DB, wedge top or wedge bottom early. That is followed either by trend resumption from a flag near the EMA or by a reversal. Only about 20% trend all day",
+   "id": "courses-brooks-trading-course-lessons-48a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening reversal at support/resistance",
+   "timeframe": "5-minute, first ~90 min",
+   "context": "Early reversal at a level: the EMA; the 60-minute MA (often overshot by 5-10 Emini points); yesterday's high or low (often on the second failed break); last week's low; or about a 50% retrace of the gap. The pattern is usually also a wedge, micro DT/DB, final flag or MTR.",
+   "entry": "Stop order beyond a strong signal bar in the reversal direction.",
+   "stop": "Not given explicitly here; the rules.md comparison mentions an X10 stop above the wedge top.",
+   "exit": "Depends on the initial move size (see that item).",
+   "avoid": "",
+   "quote": "They are usually also a wedge, micro DT/DB, final flag or MTR. Enter on stops beyond strong signal bars",
+   "id": "courses-brooks-trading-course-lessons-48a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening reversal level: yesterday's high/low",
+   "timeframe": "5-minute",
+   "context": "Opening reversals often happen at yesterday's high or low, often on the second failed break.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "yesterday's high or low, often on the second failed break",
+   "id": "courses-brooks-trading-course-lessons-48a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Opening reversal level: EMA or 60-minute MA",
+   "timeframe": "5-minute and 60-minute",
+   "context": "Opening reversals happen at the EMA, or at the 60-minute MA with an overshoot of 5-10 Emini points.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the EMA, or the 60-minute MA with a 5-10 point overshoot",
+   "id": "courses-brooks-trading-course-lessons-48a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Level tolerance may be too tight",
+   "timeframe": "5-minute",
+   "context": "The 5-10 point overshoot at the 60-minute MA is wider than the 0.5 × R20 tolerance used by F1 and B21. The current tolerance may miss these reversals.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "That is wider than F1's and B21's 0.5 × R20, so the current tolerance may miss these.",
+   "id": "courses-brooks-trading-course-lessons-48a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit on first strong counter bar",
+   "timeframe": "5-minute",
+   "context": "Applies to a position held after a strong opening move.",
+   "entry": "Some traders reverse on the counter bar.",
+   "stop": "If reversing, the stop goes beyond the day's extreme.",
+   "exit": "Exit when a counter bar closes beyond its midpoint.",
+   "avoid": "",
+   "quote": "After a strong opening move, a counter bar closing beyond its midpoint is a reason to exit. Some traders reverse there, with the stop beyond the day's extreme",
+   "id": "courses-brooks-trading-course-lessons-48a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Initial move size sets the reversal target",
+   "timeframe": "5-minute",
+   "context": "Measure the initial move as a share of the average daily range. Applies to all reversals.",
+   "entry": "",
+   "stop": "",
+   "exit": "Initial move of 25-50% of the average range: the reversal can become a big trend, a measured move or 3-5x the initial leg. Initial move of 50-100%: the reversal usually becomes only a trading range that retraces the leg (about 20% exceptions).",
+   "avoid": "Measured-move targets after a large (50-100%) initial move.",
+   "quote": "An initial move of 25-50% of the average range can reverse into a big trend, a measured move or 3-5x the initial leg. An initial move of 50-100% usually reverses only into a trading range that retraces the leg (about 20% exceptions).",
+   "id": "courses-brooks-trading-course-lessons-48a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "High/low-of-day timing table",
+   "timeframe": "5-minute",
+   "context": "Chance that the day's high or low has already formed, by bar number (Emini 81-bar day): bar 1 20% each side, bar 7 50%, bar 12 70%, bar 15 ~80%, bar 18 90%, bar 30 ~95%, bar 80 99.9%. After a break of the 18-bar range, the other end holds about 90% of the time.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bar 1 has a 20% chance for each side, bar 7 50%, bar 12 70%, bar 15 about 80%, bar 18 90%, bar 30 about 95% and bar 80 99.9%. A break of the 18-bar range means the other end holds about 90% of the time",
+   "id": "courses-brooks-trading-course-lessons-48a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar 18 is an arbitrary marker",
+   "timeframe": "5-minute",
+   "context": "Brooks calls bar 18 arbitrary; the probability curve rises steadily around it.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks calls bar 18 an arbitrary marker. He gives bar 15 about 80% and bar 30 about 95%",
+   "id": "courses-brooks-trading-course-lessons-48a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Swing availability by time of day",
+   "timeframe": "5-minute",
+   "context": "A swing is at least 4 Emini points (about 0.20%). The odds that a swing begins are 90% in the first 2 hours, 80% in the last 2 hours and 50% midday.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Midday trading for beginners; the middle is for limit-order scalpers.",
+   "quote": "The odds that a swing begins are 90% in the first two hours, 80% in the last two hours and 50% midday. The middle is for limit-order scalpers, and beginners should mostly sit it out",
+   "id": "courses-brooks-trading-course-lessons-48a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-down EMA bear flag (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "Gap-down day with the open at least 1.0 × R20 below the EMA. A rally of 5 or more bars reaches within 0.5 × R20 of the EMA or the opening high. The thresholds are the notes' own, not Brooks's.",
+   "entry": "Sell stop below a good bear signal bar after a DT or three-push wedge at that level.",
+   "stop": "X10",
+   "exit": "2R; variant X12.",
+   "avoid": "",
+   "quote": "Setup: a gap-down day (M12) with the open >= 1.0 × R20 (O) below the EMA; a rally of >= 5 bars (O) to within 0.5 × R20 of the EMA or the opening high; a DT or three-push wedge there.",
+   "id": "courses-brooks-trading-course-lessons-48a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Opening pullback after a strong open (candidate, untested)",
+   "timeframe": "5-minute",
+   "context": "A strong open, then a 5-10 bar counter-move ending at the EMA or a prior low.",
+   "entry": "Buy stop above a good bull signal bar.",
+   "stop": "X10",
+   "exit": "2R or X12.",
+   "avoid": "",
+   "quote": "Setup: a strong open (#4), then a 5-10 bar counter-move ending at the EMA or a prior low.",
+   "id": "courses-brooks-trading-course-lessons-48a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar count differs from the ETF day",
+   "timeframe": "5-minute",
+   "context": "Brooks's bar numbers come from an 81-bar Emini day; the ETF day has 78 bars. The mappings to ETF bars are the notes' own.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the Emini day has 81 bars in the lesson, against our 78-bar ETF day.",
+   "id": "courses-brooks-trading-course-lessons-48a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "source": "knowledge-base/rules/brooks-context-tags.md",
+ "hash": "5c4683990f1466b3",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:42:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source defines context tags only; no setups, entries, stops, exits or test results. Thresholds marked (O) are the team's own choices, not Brooks's. 'Last two hours' boundary and 'flat' gap range (|gap|<0.2 D implied) not stated explicitly; how EMA crosses are counted and how pullback depth/duration is measured are unspecified. Tagging code not yet written.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "A-tags vs H-tags separation",
+   "timeframe": "5-minute bars, regular session",
+   "context": "Tagging market context on trades/days",
+   "entry": "Rules may use only A-tags (built from bars closed by the decision moment)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any rule or test using H-tags (known only after close) is void",
+   "quote": "no rule may\n  use them, and a test that does is void.",
+   "id": "rules-brooks-context-tags-01",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Base definitions D, R, EMA, OR",
+   "timeframe": "5-minute",
+   "context": "Used by all tags",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "D = average daily range of the\nlast 14 sessions; R = 14-bar average 5-minute range; EMA = 20-bar EMA of 5-minute closes; OR = first 6 bars.",
+   "id": "rules-brooks-context-tags-02",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Always In Long/Short/Neither",
+   "timeframe": "5-minute, at each bar close",
+   "context": "Long: last two closes above OR high, close minus open >= 0.5 x D, >=70% of today's closes above EMA; Short mirrored; else Neither",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Long when the last two closes are above the OR high, close minus today's\n   open is at least 0.5 x D (O), and at least 70% of today's closes are above the EMA (O). Short mirrored.",
+   "id": "rules-brooks-context-tags-03",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Tight vs broad channel",
+   "timeframe": "5-minute",
+   "context": "While Always In: tight if no pullback since breakout lasted >3 bars, none deeper than 2 x R, none gave back > half the move; broad otherwise",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "tight when no pullback since the breakout lasted\n   more than 3 bars, none was deeper than 2 x R, and none gave back more than half the move (O); broad when Always In\n   but not tight.",
+   "id": "rules-brooks-context-tags-04",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trading range tag",
+   "timeframe": "5-minute",
+   "context": "Neither Always In, day's range so far < 0.6 x D, at least 3 EMA crosses",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Neither Always In and the day's range so far under 0.6 x D (O), with at least 3 crosses of the\n   EMA (O).",
+   "id": "rules-brooks-context-tags-05",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakout mode tag",
+   "timeframe": "5-minute",
+   "context": "Inside trading range and last 6 bars' range < 1.5 x R",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "inside a trading range and the last 6 bars' range under 1.5 x R (O).",
+   "id": "rules-brooks-context-tags-06",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Possible reversal tag",
+   "timeframe": "5-minute",
+   "context": "New high/low of day in last 3 bars, then close back inside prior 6 bars' range, against the Always In side",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a new high or low of the day in the last 3 bars that then closed back inside the prior\n   6 bars' range, against the Always In side (O).",
+   "id": "rules-brooks-context-tags-07",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Time of day, gap, higher time frame tags",
+   "timeframe": "5-minute / daily",
+   "context": "Time: first hour to 10:30, middle 10:30-14:00, last two hours. Gap in D units: down >0.5, down 0.2-0.5, flat, up 0.2-0.5, up >0.5. HTF: open above/below 20-day avg of daily closes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "open versus prior close in units of D: down over 0.5, down 0.2-0.5, flat, up 0.2-0.5, up over 0.5 (O).",
+   "id": "rules-brooks-context-tags-08",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "H-tag: trend day / trend from open",
+   "timeframe": "daily, after close",
+   "context": "Trend day: close in top/bottom 20% of range and range >= 1 x D. Trend from open: opposite extreme set in first 30 min. Explanation only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not usable in rules",
+   "quote": "close within the top or bottom 20% of the day's range and range at least 1 x D (O).",
+   "id": "rules-brooks-context-tags-09",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "H-tag: trading range day / reversal day",
+   "timeframe": "daily, after close",
+   "context": "Range day: range < 0.8 x D, close in middle 50%. Reversal day: new high/low beyond OR by >=0.3 x D then close beyond other side of OR",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not usable in rules",
+   "quote": "made a new high or low beyond the OR by at least 0.3 x D, then closed beyond the other side of\n   the OR (O).",
+   "id": "rules-brooks-context-tags-10",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Where tags are recorded",
+   "timeframe": "",
+   "context": "A-tags at entry on every trade row; H-tags on every day row; code tested so A-tags never read a later bar",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A-tags at entry go on every trade row (knowledge-base/rules/test-records.md); H-tags go on every day row.",
+   "id": "rules-brooks-context-tags-11",
+   "source": "knowledge-base/rules/brooks-context-tags.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

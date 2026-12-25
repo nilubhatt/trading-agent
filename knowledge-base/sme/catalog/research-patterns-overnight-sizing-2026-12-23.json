@@ -1,0 +1,204 @@
+{
+ "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+ "hash": "9bc1483c9f75de4f",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:37:52+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The trend check is not defined in this source (see plan README). Which funds are held overnight is implied by SPY/QQQ/IWM only. The QQQ pair strategy is not described. Exit timing (next open?) is not stated. Random-entry check details and the meaning of 'fresh count' are not explained. Deflated Sharpe 1.00 is listed without explanation.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Overnight hold is a sizing choice, not a passed strategy",
+   "timeframe": "overnight (close to next open)",
+   "context": "Overnight hold run beside the QQQ pair; design years 2016-2024; $100,000 account",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not treat as a validated strategy: it failed the random-entry check in fresh list 1",
+   "quote": "This is a choice of how much market to own overnight, not a strategy that passed** (it failed the random-entry check in fresh list 1)",
+   "id": "research-patterns-overnight-sizing-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-fixed pick: $5,000 a fund overnight",
+   "timeframe": "overnight",
+   "context": "Rule fixed before the run; the mix Sharpe was above the pair alone",
+   "entry": "Hold $5,000 per fund overnight (with the trend check)",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pick by the rule fixed before the run: **$5,000 a fund**; worth it (mix Sharpe above the pair alone): yes.",
+   "id": "research-patterns-overnight-sizing-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overnight alone at $5,000 a fund",
+   "timeframe": "overnight",
+   "context": "2016-2024 test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| $5,000 | $1,284 | 8/9 | 57% | -$1,424 | 1.35 | 0 | -$494 (2020-02-24) | -$1,654 | -$3,000 | yes |",
+   "id": "research-patterns-overnight-sizing-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Larger overnight sizes lose room to spare",
+   "timeframe": "overnight",
+   "context": "At $10,000 a fund and up, 'room to spare' is no; a Mar-2020-size night costs -$3,307 at $10k and a 1987-size night -$6,000",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sizes of $10,000 a fund or more",
+   "quote": "| $10,000 | $2,604 | 8/9 | 57% | -$2,872 | 1.35 | 0 | -$997 (2020-02-24) | -$3,307 | -$6,000 | no |",
+   "id": "research-patterns-overnight-sizing-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined with QQQ pair at $5,000 a fund",
+   "timeframe": "overnight + intraday pair",
+   "context": "Pair alone: $1,464/yr, 7/9 years up, worst drop -$1,821, Sharpe 1.44",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| $5,000 | $2,749 | 9/9 | 52% | -$1,360 | 1.98 | 0 | never | $555 a year | 1.00 |",
+   "id": "research-patterns-overnight-sizing-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "QQQ",
+    "SPY",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ pair alone baseline",
+   "timeframe": "intraday",
+   "context": "QQQ pair as it trades live",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Pair alone: $1,464 a year, 7/9 years up, worst drop -$1,821, Sharpe 1.44.",
+   "id": "research-patterns-overnight-sizing-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold comparison",
+   "timeframe": "daily",
+   "context": "$100,000 held over the design years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY bought and held with $100,000: $236,765 ($26,307 a year), worst drop -$64,395, Sharpe 0.79, 10% stop first hit 2018-02-08.",
+   "id": "research-patterns-overnight-sizing-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Holding every night without trend check",
+   "timeframe": "overnight",
+   "context": "$15,000 a fund, information only",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Skipping the trend check: worst drop -$15,617 vs -$4,332 with it, and 10% stop hit",
+   "quote": "$5,262 a year, 8/9 years up, worst drop -$15,617, Sharpe 0.94, nights over 1%: 22, 10% stop hit: 2020-03-16. With the trend check: $3,924 a year, worst drop -$4,332.",
+   "id": "research-patterns-overnight-sizing-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Market-on-close fill beats 15:55 open fill",
+   "timeframe": "5-minute / close",
+   "context": "$15,000 a fund",
+   "entry": "Buy at the 4:00 close with a market-on-close order rather than the 15:55 bar open",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bought at the 15:55 bar's open: $35,316. Bought at the 4:00 close (a market-on-close order): $37,212.",
+   "id": "research-patterns-overnight-sizing-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Largest one-night gaps ~11%",
+   "timeframe": "overnight",
+   "context": "Mar 16 2020 in data",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "- IWM: -11.9% on 2020-03-16; Mar 16 2020: -11.9%",
+   "id": "research-patterns-overnight-sizing-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Worst nights at $15,000 a fund",
+   "timeframe": "overnight",
+   "context": "Ten worst nights listed, worst -$1,505 on 2020-02-24",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "- 2020-02-24: -$1,505",
+   "id": "research-patterns-overnight-sizing-2026-12-23-11",
+   "source": "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

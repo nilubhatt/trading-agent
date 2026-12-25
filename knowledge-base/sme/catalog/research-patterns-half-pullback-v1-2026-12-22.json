@@ -1,0 +1,116 @@
+{
+ "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+ "hash": "1b0d1913b4de0038",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:35:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source does not define how a trend leg is identified, how the 50% level, target and stop are placed, or what invalidates the setup; those are in the referenced README, not included here. Step 2 had only 99 trades, below the 300 minimum. The random-walk gate table shows the rule positive ($305, 70%), but the source does not explain what that gate measures.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "50% pullback 1:1 bracket failed step 1 (target-first vs random walk)",
+   "timeframe": "intraday, 2016-2024 design years",
+   "context": "Resting limit at 50% pullback of a trend leg, symmetric 1:1 target/stop",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Target-first rate on real bars 46.6% vs random walk 48.5%; z = -0.953 (needs a rate above 55% and z >= 2.0). Step 1 FAILED.",
+   "id": "research-patterns-half-pullback-v1-2026-12-22-01",
+   "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "50% pullback idea closed, no re-tuning",
+   "timeframe": "intraday",
+   "context": "Verdict after failed history test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade or re-tune the 50% pullback rule",
+   "quote": "The rule stays off and the 50%-pullback idea is closed; no re-tuning.",
+   "id": "research-patterns-half-pullback-v1-2026-12-22-02",
+   "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks 60/40 claim not reproduced",
+   "timeframe": "intraday",
+   "context": "Expected about 60/40 target-first; per ETF rates 45.2%-47.7%, long 46.5%, short 46.7%; by year 40.8%-54.9%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "## Step 1: target first or stop first (Brooks: about 60/40)",
+   "id": "research-patterns-half-pullback-v1-2026-12-22-03",
+   "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Step 2 trading test results (record only)",
+   "timeframe": "intraday, 2016-2024",
+   "context": "Risk 0.05% ($50 on $100k), fixed stop, costs included; rule version: net -$961, 99 trades, 29% win, avg -$10, 2/9 years up, beat random 8%; close control -$1,923",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | -$961 | 99 | 29% | -$10 | 2/9 | 8% | 0.00 | ok | FAIL | no |",
+   "id": "research-patterns-half-pullback-v1-2026-12-22-04",
+   "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Rule version win/loss and exits",
+   "timeframe": "intraday",
+   "context": "Avg win $72, avg loss -$43, cost $1 (1% of risk); exits: stop 67, setup invalid 23, flat by close 9; all ETFs net negative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| rule | $72 | -$43 | $1 | 1% | IWM -$396, QQQ -$32, SPY -$533 | stop loss 67, setup no longer valid 23, flat by the close 9 |",
+   "id": "research-patterns-half-pullback-v1-2026-12-22-05",
+   "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pass criteria used",
+   "timeframe": "",
+   "context": "Step 1: target-first rate >55% and z>=2.0; step 2: PBO <0.2, at least 300 trades; desk bar net >0 and beat random >=95%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.01 (needs under 0.2). Only the rule version can pass; close is the control (same entries held to 15:55). Needs at least 300 trades.",
+   "id": "research-patterns-half-pullback-v1-2026-12-22-06",
+   "source": "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

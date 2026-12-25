@@ -1,0 +1,209 @@
+{
+ "source": "knowledge-base/strategies/trend_hold/README.md",
+ "hash": "fc7f8e7b77d7ffd6",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:48:58+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "QQQ pair rules are only referenced (knowledge-base/strategies/qqq_pair), not described. Per-year figures for 2018 and green-day share not given. HS and H8 alone worst drops/years-up partly missing. Margin buying power for pair stated but not modelled. Holding overnight conflicts with flat-by-close rule.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Up-trend definition (trend filter)",
+   "timeframe": "daily (decided at 15:55)",
+   "context": "Same definition as swing test",
+   "entry": "15:55 price above 100-day average of daily closes AND that average higher than 20 sessions earlier",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "15:55 price above the 100-day average of daily closes, and that average higher than twenty sessions earlier.",
+   "id": "strategies-trend-hold-readme-01",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "H8 trend hold (8 ETFs, $12,500 each)",
+   "timeframe": "daily decision at 15:55 on 5-min bars, multi-day holding",
+   "context": "Long only while in up-trend; holds overnight (conflicts with flat-by-close rule)",
+   "entry": "Buy at 15:55 open when fund is in up-trend and not held",
+   "stop": "None; exit is the trend check",
+   "exit": "Sell at 15:55 open first day it is no longer in up-trend",
+   "avoid": "Failed pass rules; final for these rules",
+   "quote": "Buy at the 15:55 open when it is in an up-trend and not held; sell at\n  the 15:55 open on the first day it no longer is. No leverage, no shorts, no stop (the exit is the trend check).",
+   "id": "strategies-trend-hold-readme-02",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Test result: nothing passed",
+   "timeframe": "2016-2024, daily",
+   "context": "Run 51223591102, Dec 23 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "All four configurations failed beat-random (0-4%) and deflated Sharpe (0.04-0.30); H8 and HS also too few trades",
+   "quote": "All four FAILED beat-random (0-4%: random holding spells of the same\nlength in the same year did as well) and deflated Sharpe (0.04-0.30); the two without the pair also had too few\ntrades.",
+   "id": "strategies-trend-hold-readme-03",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Per-configuration results vs SPY buy-and-hold",
+   "timeframe": "2016-06-27 to 2024",
+   "context": "Fixed $ per entry, no compounding",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY in up-trends + QQQ pair: $11,379 a year, up 7 of 9 years, worst drop -$20,910, yearly Sharpe\n1.05; SPY in up-trends alone $9,751 a year, Sharpe 0.90; 8 funds + pair $7,530 a year, 8 of 9 years, worst drop\n-$14,199",
+   "id": "strategies-trend-hold-readme-04",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "SPY buy-and-hold benchmark",
+   "timeframe": "2016-2024",
+   "context": "Benchmark",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "SPY bought and held: $25,993 a year, worst drop -$63,846,\nSharpe 0.81, hit the 10% stop on 2018-02-08.",
+   "id": "strategies-trend-hold-readme-05",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Hard-year behavior of trend filter",
+   "timeframe": "2019, 2020, 2022",
+   "context": "Trend hold cut drawdowns but missed rallies",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Hard years: worst drop in 2020 -$12,799 (SPY + pair) vs -$60,482 bought and held; 2022 -$10,496 vs -$63,846;\nmissed most of the 2019 rise (+$746 vs +$40,368).",
+   "id": "strategies-trend-hold-readme-06",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "8 funds + pair only config never hitting 10% stop",
+   "timeframe": "2016-2024",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the only one that never hit the 10% stop",
+   "id": "strategies-trend-hold-readme-07",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "XLK",
+    "XLF",
+    "XLE",
+    "UNG",
+    "GLD"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Prior rules profited only from funds rising",
+   "timeframe": "",
+   "context": "Motivation from swing_trend result",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "every rule we tested made its money, if any, from the funds rising, and SPY bought and held made far more\nthan any of them",
+   "id": "strategies-trend-hold-readme-08",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for configurations",
+   "timeframe": "",
+   "context": "Pre-registered validation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beat random holding in at least 95% of 200 draws: for each holding spell, the same fund, the same number of\n   days, a random start in the same year.",
+   "id": "strategies-trend-hold-readme-09",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Overnight holding is Nil's call",
+   "timeframe": "",
+   "context": "Conflicts with flat-by-close live rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "holding overnight would also change\nthe live rule \"flat by the close\", which is his call",
+   "id": "strategies-trend-hold-readme-10",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Dollar comparison caveat",
+   "timeframe": "",
+   "context": "Fixed $ entries don't compound",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "these rules put a fixed $ amount in at each entry, so their\ndollars don't compound the way buy-and-hold's do; Sharpe and worst drop are the fairer comparison.",
+   "id": "strategies-trend-hold-readme-11",
+   "source": "knowledge-base/strategies/trend_hold/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

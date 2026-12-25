@@ -1,0 +1,202 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+ "hash": "c0f04a300e14134d",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:17:10+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No hit rates or test results; candidate rules are untested and numeric thresholds marked (O) are the note author's, not Brooks's. No percentage given for second-entry probability. Profit target unspecified (swing vs 2R conflict). Charts are Emini (81 bars, Pacific time); ETF bar conversions are the author's. Two stop placements (signal bar vs day's low) not resolved. One chart date illegible.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Failed breakout of yesterday's high/low - second reversal",
+   "timeframe": "5-minute, opening (first couple of hours)",
+   "context": "Market breaks beyond yesterday's high or low on the open and reverses; very common opening setup leading to a swing",
+   "entry": "Take the second reversal; stop entry 1 tick beyond a good signal bar (sell: bear bar closing on its low; buy: bull bar closing on its high)",
+   "stop": "Beyond the signal bar (alternative: beyond day's low/high for reversals up)",
+   "exit": "Swing: hold with stop beyond signal bar, or exit on two-legged pullback",
+   "avoid": "Weak first signals (see skip rules)",
+   "quote": "Take the second reversal. A sell signal bar should be a bear bar closing on its low, and a buy signal bar a bull bar closing on its high. Use a stop entry 1 tick beyond it",
+   "id": "courses-brooks-trading-course-lessons-48e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Second-entry shapes and three odds factors",
+   "timeframe": "5-minute",
+   "context": "Second entries at yesterday's extremes",
+   "entry": "Reversals can be 2-3 or ~10 bars apart; micro double top = low 2, second high need not exceed first",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Three things raise the odds: a second entry, a good signal bar, and a signal from a higher high (or lower low)",
+   "id": "courses-brooks-trading-course-lessons-48e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip weak first signals",
+   "timeframe": "5-minute",
+   "context": "Opening reversal at yesterday's high/low",
+   "entry": "Wait for the better bar, which can be a third entry",
+   "stop": "",
+   "exit": "",
+   "avoid": "First reversal below a bull bar or doji; first reversal after 3 big bars or many bull bars; buy above a bear bar; signal bar with big tail against you",
+   "quote": "Skip a first reversal below a bull bar or doji, a first reversal after 3 big bars or many bull bars, a buy above a bear bar, and a signal bar with a big tail against you.",
+   "id": "courses-brooks-trading-course-lessons-48e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Context that adds odds",
+   "timeframe": "5-minute/daily",
+   "context": "Double bottom with low of two days ago + wedge bear channel; reversal beyond yesterday's high; small quiet yesterday",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A reversal from beyond yesterday's high may be the day's high. A small, quiet yesterday raises the chance of an outside day",
+   "id": "courses-brooks-trading-course-lessons-48e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Cup and handle pullback after reversal",
+   "timeframe": "5-minute",
+   "context": "After the reversal from beyond yesterday's extreme",
+   "entry": "Buy the pullback after the reversal (usually a higher-low MTR); or re-enter at a double top lower high after exiting on two-legged pullback",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "You can also buy the pullback after the reversal, which is a cup and handle and usually a higher-low MTR",
+   "id": "courses-brooks-trading-course-lessons-48e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Size of opening move predicts day type",
+   "timeframe": "5-minute/daily",
+   "context": "Opening selloff that reverses",
+   "entry": "",
+   "stop": "",
+   "exit": "Big selloff reversal: market struggles to get above the open",
+   "avoid": "",
+   "quote": "A selloff of about an average day's range that reverses usually gives a trading range day that closes near the open (a daily doji). A small selloff that reverses can give a big bull trend day.",
+   "id": "courses-brooks-trading-course-lessons-48e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong opening legs fail ~50%",
+   "timeframe": "5-minute open",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On the open, any strong leg has about a 50% chance to fail",
+   "id": "courses-brooks-trading-course-lessons-48e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Several entries often needed",
+   "timeframe": "5-minute",
+   "context": "",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treat weak higher-low MTR (4 bear bars and a bear inside bar) as only minor",
+   "quote": "It is common to need several trades before a swing, and sometimes none works.",
+   "id": "courses-brooks-trading-course-lessons-48e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Failed reversal: exit and flip",
+   "timeframe": "5-minute",
+   "context": "Second-entry short at yesterday's high is failing",
+   "entry": "Bulls buy; day can become small pullback bull trend day",
+   "stop": "",
+   "exit": "Exit short on 4 bull bars, 6 bars without bear body, holding above MA, or immediate reversal above a bull bar",
+   "avoid": "",
+   "quote": "Signs that a second-entry short is failing: 4 bull bars, 6 bars without a bear body, holding above the MA, or an immediate reversal above a bull bar.",
+   "id": "courses-brooks-trading-course-lessons-48e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Buy-the-close timing",
+   "timeframe": "5-minute late day",
+   "context": "Late rally into close; ~15:30 ET (bar 73) per source conversion",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Earlier-starting buy-the-close rallies usually reverse",
+   "quote": "A buy-the-close finish usually has to start near 12:30 PT to last into the close. One that starts earlier usually reverses",
+   "id": "courses-brooks-trading-course-lessons-48e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Too late for opening reversal",
+   "timeframe": "5-minute",
+   "context": "After first couple of hours (~bars 1-24 per source)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Calling a reversal after the first couple of hours an opening reversal",
+   "quote": "\"too late to call it an opening reversal\" after the first couple of hours",
+   "id": "courses-brooks-trading-course-lessons-48e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Failed short in strong rally above yesterday's high",
+   "timeframe": "5-minute",
+   "context": "7/14/17: strong rally above yesterday's high (all-time high) with many bull bars",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Supports gating sells with opening-pressure filters",
+   "quote": "On 7/14/17 a strong rally above yesterday's high (also the all-time high) with many bull bars gave a second-entry short that failed into a small pullback bull trend day",
+   "id": "courses-brooks-trading-course-lessons-48e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

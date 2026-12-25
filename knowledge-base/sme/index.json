@@ -133,10 +133,10 @@
    "at": "2026-12-16T23:21:07+00:00"
   },
   "knowledge-base/courses/arcisfx-blueprint/README.md": {
-   "hash": "f53912f973cf06e4",
-   "items": 17,
+   "hash": "b60c3782aae46c5a",
+   "items": 20,
    "dropped": 0,
-   "at": "2026-12-16T23:21:31+00:00"
+   "at": "2026-12-24T23:01:33+00:00"
   },
   "knowledge-base/courses/arcisfx-blueprint/lessons/01-traders-psychology.md": {
    "hash": "07f983ec63e05dc8",
@@ -319,10 +319,10 @@
    "at": "2026-12-16T23:28:01+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/README.md": {
-   "hash": "0d9a95f2e66e2f72",
-   "items": 7,
+   "hash": "7d23a1d87bdc205d",
+   "items": 6,
    "dropped": 0,
-   "at": "2026-12-16T23:28:09+00:00"
+   "at": "2026-12-24T23:01:55+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/13A.md": {
    "hash": "459cdb2fdb148084",
@@ -457,10 +457,10 @@
    "at": "2026-12-16T23:45:45+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/lessons/README.md": {
-   "hash": "b38aec52c7d3258e",
-   "items": 28,
+   "hash": "f30036649956b987",
+   "items": 79,
    "dropped": 0,
-   "at": "2026-12-18T00:51:16+00:00"
+   "at": "2026-12-24T23:29:55+00:00"
   },
   "knowledge-base/courses/brooks-trading-course/members-area-index.md": {
    "hash": "2ee0e9c0f68f5fd8",
@@ -1837,10 +1837,10 @@
    "at": "2026-12-17T02:03:25+00:00"
   },
   "knowledge-base/rules/lessons-dec-16.md": {
-   "hash": "a8782e0e594b54ca",
+   "hash": "1081205ed688ae6d",
    "items": 10,
    "dropped": 0,
-   "at": "2026-12-17T02:03:40+00:00"
+   "at": "2026-12-24T23:42:58+00:00"
   },
   "knowledge-base/rules/morning-bias-and-trends.md": {
    "hash": "c8a8f649f6f92f73",
@@ -2237,6 +2237,660 @@
    "items": 13,
    "dropped": 0,
    "at": "2026-12-18T01:01:37+00:00"
+  },
+  "knowledge-base/courses/arcisfx-blueprint/lessons/31-my-4-best-moving-averages.md": {
+   "hash": "75137c879c9fb3a4",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:01:46+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/44D.md": {
+   "hash": "f94c7b45704eb2d4",
+   "items": 26,
+   "dropped": 0,
+   "at": "2026-12-24T23:02:42+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/45A.md": {
+   "hash": "62f8910c57d5a366",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:03:01+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/45B.md": {
+   "hash": "b7e13a1751f50c64",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-24T23:03:20+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/45C.md": {
+   "hash": "590df650ff657980",
+   "items": 24,
+   "dropped": 0,
+   "at": "2026-12-24T23:04:06+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/45D.md": {
+   "hash": "a35f1cfde7b6f191",
+   "items": 28,
+   "dropped": 0,
+   "at": "2026-12-24T23:04:52+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/45E.md": {
+   "hash": "dd96b46677be8c51",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-24T23:05:29+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/46A.md": {
+   "hash": "567acff342d08915",
+   "items": 19,
+   "dropped": 0,
+   "at": "2026-12-24T23:06:08+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/46B.md": {
+   "hash": "770aeb00e23e55f1",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-24T23:06:28+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/46C.md": {
+   "hash": "9324f17f3868a8c1",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-24T23:07:02+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/46D.md": {
+   "hash": "945d55cbba668e6e",
+   "items": 11,
+   "dropped": 1,
+   "at": "2026-12-24T23:07:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/46E.md": {
+   "hash": "13b48bdba60fb1c8",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-24T23:07:46+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/47A.md": {
+   "hash": "6775e4080383d589",
+   "items": 22,
+   "dropped": 0,
+   "at": "2026-12-24T23:08:26+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/47B.md": {
+   "hash": "665a0b8c8d7a8206",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-24T23:09:03+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/47C.md": {
+   "hash": "920071d905868640",
+   "items": 23,
+   "dropped": 0,
+   "at": "2026-12-24T23:09:40+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/47D.md": {
+   "hash": "b1900fabfe9a4616",
+   "items": 25,
+   "dropped": 0,
+   "at": "2026-12-24T23:10:20+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48A.md": {
+   "hash": "c8cdf7333bf489eb",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-24T23:10:57+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48B.md": {
+   "hash": "b2f9f2b17d90f336",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-24T23:16:10+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48C.md": {
+   "hash": "2aa8513f0f387519",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-24T23:16:30+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48D.md": {
+   "hash": "19b144490acb5690",
+   "items": 14,
+   "dropped": 0,
+   "at": "2026-12-24T23:16:52+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48E.md": {
+   "hash": "c0f04a300e14134d",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:17:10+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48F.md": {
+   "hash": "4f22c877828ac280",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-24T23:17:29+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48G.md": {
+   "hash": "ee885bd1eaacd45e",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-24T23:18:05+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48H.md": {
+   "hash": "88774772ccd414a7",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-24T23:18:46+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48I.md": {
+   "hash": "b276cd575309cf75",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:19:02+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48J.md": {
+   "hash": "a0b2555789378dde",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:19:22+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/48K.md": {
+   "hash": "a115b7c9211e3a64",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:19:39+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/51A.md": {
+   "hash": "4b57e3ad0ec51d4e",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-24T23:20:01+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/51B.md": {
+   "hash": "7dd074402200193a",
+   "items": 21,
+   "dropped": 0,
+   "at": "2026-12-24T23:20:41+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/51C.md": {
+   "hash": "21f3f15d294a51d0",
+   "items": 18,
+   "dropped": 0,
+   "at": "2026-12-24T23:21:37+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/51D.md": {
+   "hash": "ee0bd4b5a9caa464",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-24T23:22:14+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/52A.md": {
+   "hash": "b7f1799f2e7894ea",
+   "items": 20,
+   "dropped": 0,
+   "at": "2026-12-24T23:22:56+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/52B.md": {
+   "hash": "ba03adad985c7e43",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-24T23:23:35+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B01.md": {
+   "hash": "49564150e309355b",
+   "items": 17,
+   "dropped": 0,
+   "at": "2026-12-24T23:24:00+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B02.md": {
+   "hash": "aa4f3b67c67bb0dc",
+   "items": 27,
+   "dropped": 0,
+   "at": "2026-12-24T23:24:45+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B03.md": {
+   "hash": "d4f131f65f0d2ecf",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:25:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B04.md": {
+   "hash": "8f7d56daa7c2a6ee",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:25:23+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B05.md": {
+   "hash": "79490cdc2167caca",
+   "items": 22,
+   "dropped": 0,
+   "at": "2026-12-24T23:26:04+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B15.md": {
+   "hash": "f235fcf33647be1a",
+   "items": 25,
+   "dropped": 0,
+   "at": "2026-12-24T23:26:51+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/lessons/B16.md": {
+   "hash": "ba0ca6e3cc7abefe",
+   "items": 29,
+   "dropped": 0,
+   "at": "2026-12-24T23:27:37+00:00"
+  },
+  "knowledge-base/courses/brooks-trading-course/sources-reconciliation.md": {
+   "hash": "48e804e1123dc178",
+   "items": 45,
+   "dropped": 0,
+   "at": "2026-12-24T23:32:36+00:00"
+  },
+  "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md": {
+   "hash": "8c201d369f7115b5",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:32:51+00:00"
+  },
+  "knowledge-base/research/patterns/crash-hold-2026-12-23.md": {
+   "hash": "741b3aa68123f218",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:33:10+00:00"
+  },
+  "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md": {
+   "hash": "41818a9e980baa45",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:33:29+00:00"
+  },
+  "knowledge-base/research/patterns/diagnosis-2026-12-23.md": {
+   "hash": "eafd6df50f011e87",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:33:58+00:00"
+  },
+  "knowledge-base/research/patterns/early-extreme-v1-2026-12-18.md": {
+   "hash": "c596b9d6a013148e",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:34:08+00:00"
+  },
+  "knowledge-base/research/patterns/ema60-double-v1-2026-12-22.md": {
+   "hash": "52c039ad8f0bdf73",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:34:19+00:00"
+  },
+  "knowledge-base/research/patterns/exits-round-1-v1-2026-12-22.md": {
+   "hash": "5770cc429fb4e333",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:34:36+00:00"
+  },
+  "knowledge-base/research/patterns/final-flag-fail-v1-2026-12-22.md": {
+   "hash": "0bf72872d418c5df",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:34:47+00:00"
+  },
+  "knowledge-base/research/patterns/fresh-list1-2026-12-23.md": {
+   "hash": "47611f6a4f31eb63",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:35:00+00:00"
+  },
+  "knowledge-base/research/patterns/gap-ema-v1-2026-12-18.md": {
+   "hash": "298bf278178565ad",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:35:10+00:00"
+  },
+  "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md": {
+   "hash": "1c15d986c781b59e",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:35:22+00:00"
+  },
+  "knowledge-base/research/patterns/half-pullback-v1-2026-12-22.md": {
+   "hash": "1b0d1913b4de0038",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:35:33+00:00"
+  },
+  "knowledge-base/research/patterns/late-range-v1-2026-12-18.md": {
+   "hash": "1068c3fc0a9811c3",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:35:43+00:00"
+  },
+  "knowledge-base/research/patterns/late-trend-trap-v1-2026-12-22.md": {
+   "hash": "87fe75aad962d68a",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:35:56+00:00"
+  },
+  "knowledge-base/research/patterns/mix-sizing-2026-12-23.md": {
+   "hash": "ce549535e683b574",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:36:11+00:00"
+  },
+  "knowledge-base/research/patterns/night-limits-2026-12-23.md": {
+   "hash": "6611858822bfa311",
+   "items": 5,
+   "dropped": 2,
+   "at": "2026-12-24T23:36:28+00:00"
+  },
+  "knowledge-base/research/patterns/noise-band-v1-2026-12-18.md": {
+   "hash": "2a19ae7e22f08f8b",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:36:40+00:00"
+  },
+  "knowledge-base/research/patterns/open-bounce-late-v1-2026-12-22.md": {
+   "hash": "f9d712826996f1ae",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:36:49+00:00"
+  },
+  "knowledge-base/research/patterns/open-fade-late-v1-2026-12-22.md": {
+   "hash": "564e091889d9cf53",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:36:59+00:00"
+  },
+  "knowledge-base/research/patterns/option2-check-2026-12-24.md": {
+   "hash": "cc70c62e6d5a8519",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:37:19+00:00"
+  },
+  "knowledge-base/research/patterns/overnight-sizing-2026-12-23.md": {
+   "hash": "9bc1483c9f75de4f",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:37:34+00:00"
+  },
+  "knowledge-base/research/patterns/overnight-vaultprep-2026-12-23.md": {
+   "hash": "798ab110c3db94ea",
+   "items": 5,
+   "dropped": 0,
+   "at": "2026-12-24T23:37:43+00:00"
+  },
+  "knowledge-base/research/patterns/pair-trim-2026-12-23.md": {
+   "hash": "56d10dddf40255fd",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:37:57+00:00"
+  },
+  "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md": {
+   "hash": "157d7d054aceb11e",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:38:08+00:00"
+  },
+  "knowledge-base/research/patterns/qqq-pair-replay-2026-12-22.md": {
+   "hash": "06ed8f3538e3935f",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:38:18+00:00"
+  },
+  "knowledge-base/research/patterns/qqq-pair-v1-2026-12-22.md": {
+   "hash": "eabc8d54ae4239ff",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:38:33+00:00"
+  },
+  "knowledge-base/research/patterns/qqq-pair-vaultcheck-2026-12-23.md": {
+   "hash": "df029f2890e57692",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:38:44+00:00"
+  },
+  "knowledge-base/research/patterns/sizes-stops-2026-12-23.md": {
+   "hash": "3750827bd7377ac1",
+   "items": 15,
+   "dropped": 1,
+   "at": "2026-12-24T23:39:20+00:00"
+  },
+  "knowledge-base/research/patterns/swing-trend-2026-12-23.md": {
+   "hash": "1a30efe9184f4392",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:39:34+00:00"
+  },
+  "knowledge-base/research/patterns/tr-open-edge-v1-2026-12-22.md": {
+   "hash": "a1cc915ef1afd045",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:39:45+00:00"
+  },
+  "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md": {
+   "hash": "a710eb1573089c86",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:40:00+00:00"
+  },
+  "knowledge-base/research/patterns/trend-day-repeat-half-2026-12-22.md": {
+   "hash": "6fcbb48d66bc69d4",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:40:15+00:00"
+  },
+  "knowledge-base/research/patterns/trend-day-repeat-halfstop-2026-12-22.md": {
+   "hash": "cd59ccde041d63c0",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:40:30+00:00"
+  },
+  "knowledge-base/research/patterns/trend-day-repeat-v1-2026-12-18.md": {
+   "hash": "8b2e0c9883854795",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:41:14+00:00"
+  },
+  "knowledge-base/research/patterns/trend-hold-2026-12-23.md": {
+   "hash": "4f2a9661bd735400",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:41:32+00:00"
+  },
+  "knowledge-base/research/patterns/vault-overnight-hold-2026-12-23.md": {
+   "hash": "76e74edbec873670",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:41:47+00:00"
+  },
+  "knowledge-base/research/patterns/vault-plan-overnight-hold.md": {
+   "hash": "ec02cb932326b6b4",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:42:03+00:00"
+  },
+  "knowledge-base/research/patterns/vault-plan-qqq-pair.md": {
+   "hash": "8599558be97ae5a0",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:42:16+00:00"
+  },
+  "knowledge-base/research/patterns/vault-qqq-pair-2026-12-23.md": {
+   "hash": "43ec9be21d6e216c",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:42:28+00:00"
+  },
+  "knowledge-base/rules/brooks-context-tags.md": {
+   "hash": "5c4683990f1466b3",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:42:43+00:00"
+  },
+  "knowledge-base/rules/test-records.md": {
+   "hash": "f7f91107ace87101",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:43:10+00:00"
+  },
+  "knowledge-base/rules/trial-count.md": {
+   "hash": "99ce512d882c2173",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:43:20+00:00"
+  },
+  "knowledge-base/strategies/combined_desk/README.md": {
+   "hash": "e04e818b861c2a6e",
+   "items": 15,
+   "dropped": 0,
+   "at": "2026-12-24T23:43:40+00:00"
+  },
+  "knowledge-base/strategies/crash_hold/README.md": {
+   "hash": "2379205a156cd7d9",
+   "items": 10,
+   "dropped": 0,
+   "at": "2026-12-24T23:43:55+00:00"
+  },
+  "knowledge-base/strategies/early_extreme_reversal/README.md": {
+   "hash": "bed1f91d6650b00d",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:44:10+00:00"
+  },
+  "knowledge-base/strategies/exits_round_1/README.md": {
+   "hash": "192477f5c8d2773b",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:44:28+00:00"
+  },
+  "knowledge-base/strategies/final_flag_fail/README.md": {
+   "hash": "1cf21cec143191db",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:44:40+00:00"
+  },
+  "knowledge-base/strategies/fresh_list_1/README.md": {
+   "hash": "70eeae7a20512bbd",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:44:56+00:00"
+  },
+  "knowledge-base/strategies/gap_ema_continuation/README.md": {
+   "hash": "1c5b04a36ca1081b",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:45:11+00:00"
+  },
+  "knowledge-base/strategies/h2_trend_pullback/README.md": {
+   "hash": "6d72e3dc356b711e",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:45:23+00:00"
+  },
+  "knowledge-base/strategies/half_pullback/README.md": {
+   "hash": "6bab868bbb85f835",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:45:38+00:00"
+  },
+  "knowledge-base/strategies/late_range_breakout/README.md": {
+   "hash": "ff662b8bf725cdfc",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:45:50+00:00"
+  },
+  "knowledge-base/strategies/late_trend_trap/README.md": {
+   "hash": "d4ed031149d369f9",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:46:04+00:00"
+  },
+  "knowledge-base/strategies/mix_sizing/README.md": {
+   "hash": "18a8898cf82864b9",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:46:16+00:00"
+  },
+  "knowledge-base/strategies/noise_band_breakout/README.md": {
+   "hash": "ce2e96801b7b9f21",
+   "items": 8,
+   "dropped": 0,
+   "at": "2026-12-24T23:46:30+00:00"
+  },
+  "knowledge-base/strategies/open_bounce_late/README.md": {
+   "hash": "3a5ed45d5391bf9c",
+   "items": 6,
+   "dropped": 0,
+   "at": "2026-12-24T23:46:42+00:00"
+  },
+  "knowledge-base/strategies/open_fade_late/README.md": {
+   "hash": "653e5b7562f03b5a",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:46:56+00:00"
+  },
+  "knowledge-base/strategies/opening_ema60_double/README.md": {
+   "hash": "2b2461e4e44a4a39",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:47:11+00:00"
+  },
+  "knowledge-base/strategies/overnight_sizing/README.md": {
+   "hash": "fe6d239c866e5aaa",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:47:27+00:00"
+  },
+  "knowledge-base/strategies/qqq_pair/README.md": {
+   "hash": "dff8c26fc1f6419b",
+   "items": 16,
+   "dropped": 0,
+   "at": "2026-12-24T23:47:51+00:00"
+  },
+  "knowledge-base/strategies/sizes_stops/README.md": {
+   "hash": "0e31a56c352c0050",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:48:08+00:00"
+  },
+  "knowledge-base/strategies/swing_trend/README.md": {
+   "hash": "efab9666e1516c25",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:48:28+00:00"
+  },
+  "knowledge-base/strategies/tr_open_edge/README.md": {
+   "hash": "c88d37679a98909b",
+   "items": 7,
+   "dropped": 0,
+   "at": "2026-12-24T23:48:42+00:00"
+  },
+  "knowledge-base/strategies/trend_hold/README.md": {
+   "hash": "fc7f8e7b77d7ffd6",
+   "items": 11,
+   "dropped": 0,
+   "at": "2026-12-24T23:48:58+00:00"
+  },
+  "knowledge-base/strategies/trend_repeat/README.md": {
+   "hash": "fec78410fd880e5e",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:49:18+00:00"
+  },
+  "knowledge-base/strategies/trend_repeat_free/README.md": {
+   "hash": "c03a76ca7887e47d",
+   "items": 9,
+   "dropped": 0,
+   "at": "2026-12-24T23:49:31+00:00"
+  },
+  "knowledge-base/strategies/trend_repeat_half/README.md": {
+   "hash": "83cdc5717a3c0b51",
+   "items": 13,
+   "dropped": 0,
+   "at": "2026-12-24T23:49:48+00:00"
+  },
+  "knowledge-base/strategies/trend_repeat_halfstop/README.md": {
+   "hash": "af4829968fed5541",
+   "items": 12,
+   "dropped": 0,
+   "at": "2026-12-24T23:50:03+00:00"
   }
  },
  "senior": {}

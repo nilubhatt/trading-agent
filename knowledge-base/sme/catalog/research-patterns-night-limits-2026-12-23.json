@@ -1,0 +1,106 @@
+{
+ "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+ "hash": "6611858822bfa311",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:36:43+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source is raw JSON with no explanation. It does not say which instruments are covered, what the units of the sizes 9700 and 33333 are, what 'fund_nights' means, what 'pair' refers to (which pair, what size units), or what 'over_50k' and 'over_100k' mean (account level vs loss, and whether the values are percentages). It gives no entry or exit rules and no conclusions. The study is about holding overnight, which differs from the system's flat-by-close rule.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Sample size of night-loss study",
+   "timeframe": "overnight (close to next open, assumed)",
+   "context": "Reporting-only study. Both sizes are tested on 1695 'nights' and 4380 'fund_nights'. The meaning of 'fund' is not explained.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"nights\": 1695,",
+   "id": "research-patterns-night-limits-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Worst overnight loss at size 9700",
+   "timeframe": "overnight",
+   "context": "Size 9700 (units not stated, likely $ position). Worst night -960.45. Worst fund night -504.1. 11 nights lost more than 500 and none lost more than 1000. Only 1 fund night lost more than 500.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"worst_night\": -960.45,",
+   "id": "research-patterns-night-limits-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Worst overnight loss at size 33333",
+   "timeframe": "overnight",
+   "context": "Size 33333. Worst night -3357.2. Worst fund night -1748.26. Nights over each loss level: 154 over 500, 42 over 1000, 16 over 1500, 6 over 2000. Fund nights: 62 over 500, 9 over 1000, 1 over 1500.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"worst_night\": -3357.2,",
+   "id": "research-patterns-night-limits-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Worst gap nights cluster on shock dates",
+   "timeframe": "overnight",
+   "context": "At both sizes the same 5 worst nights appear: 2020-02-24, 2024-08-05, 2020-09-08, 2024-02-13, 2024-08-02. At size 33333, 2024-08-05 lost -3018.92.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"2024-08-05\",\n     -3018.92",
+   "id": "research-patterns-night-limits-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pair trade loss-over-threshold rates by size",
+   "timeframe": "unspecified",
+   "context": "Pair sample: 1728 trades. Loss-over-threshold rates by pair size: size 50 shows 0.0 over 50k; size 100 shows 0.13 over 50k and 0.0 over 100k; size 200 shows 0.55 over 50k and 0.13 over 100k. Units and whether values are percentages are not stated.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"at_200_over_50k\": 0.55,",
+   "id": "research-patterns-night-limits-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "New-year holds possible",
+   "timeframe": "multi-day",
+   "context": "The report counts 12 possible new-year holds. No definition is given.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"new_year_holds_possible\": 12",
+   "id": "research-patterns-night-limits-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/night-limits-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

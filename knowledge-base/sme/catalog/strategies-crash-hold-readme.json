@@ -1,0 +1,188 @@
+{
+ "source": "knowledge-base/strategies/crash_hold/README.md",
+ "hash": "2379205a156cd7d9",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:43:55+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "PAIR+CR1 and PAIR+CR2 results (pass condition 2) and the drift comparison (condition 3) are not reported in this README; per-fund breakdown and ten worst cases are only in the linked report. History only; no live change. Ranges given across funds without per-fund attribution.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Bad night definition",
+   "timeframe": "daily open / 5-min",
+   "context": "Overnight hold base ($5,000 a fund), in at 15:55 open on up-trend sessions, out at next first open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the fund opens below its prior close by at least its gap95, the 95th percentile\nof its absolute opening gaps over the previous 250 sessions (today's gap not included).",
+   "id": "strategies-crash-hold-readme-01",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "CR1 hold to 15:55 after bad night failed",
+   "timeframe": "5-min, 2016-2024",
+   "context": "89 bad-night cases",
+   "entry": "Overnight hold base",
+   "stop": "none",
+   "exit": "15:55 open same day instead of first open",
+   "avoid": "",
+   "quote": "Selling at the open: -$6,838 on the 89 bad nights. CR1 (hold to 15:55): -$6,972, worse; failed.",
+   "id": "strategies-crash-hold-readme-02",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "CR2 half-fall-back with stop (passed but negligible)",
+   "timeframe": "5-min",
+   "context": "Bad night while holding overnight long",
+   "entry": "Already held from prior 15:55",
+   "stop": "Open minus one further gap95; stop counts first if bar touches both; fill at stop or bar open if gapped through",
+   "exit": "Target = open + half of (prior close - open), else 15:55 open",
+   "avoid": "Gain $135 over nine years, about $1.50 a case: too small to matter",
+   "quote": "CR2 (half back or\n  stop): -$6,703, so it passed the written checks, but by $135 over nine years (about $15 a year, $1.50 a case):\n  too small to matter. Exits: 41 half back, 26 stopped, 22 at 15:55.",
+   "id": "strategies-crash-hold-readme-03",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bad mornings recovery stats",
+   "timeframe": "intraday 2016-2024",
+   "context": "Every bad morning",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "half the fall came back by 15:55 on 51-61%; all of it on 23-28%; it kept falling to\n  15:55 on 46-52%, the same as ordinary mornings.",
+   "id": "strategies-crash-hold-readme-04",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "10:00 price vs open split (corrected)",
+   "timeframe": "intraday from 10:00",
+   "context": "Bad mornings; earlier result was biased by measuring from open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Not worth testing; selling at the open stays",
+   "quote": "Measured from the 10:00 price, mornings above the open\n  at 10:00 went nowhere after it (-0.01 to -0.07%, rose about half the time); mornings below kept sliding (-0.17 to\n  -0.46%, fell 56-67%).",
+   "id": "strategies-crash-hold-readme-05",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sell at the open after bad night stays",
+   "timeframe": "overnight hold",
+   "context": "Overnight hold base",
+   "entry": "",
+   "stop": "",
+   "exit": "First open of next session",
+   "avoid": "",
+   "quote": "Keeping\n  the hold when above at 10:00 gains nothing, so the 10:00 check is not worth a test; selling at the open stays.",
+   "id": "strategies-crash-hold-readme-06",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Up-trend and fall size not predictive",
+   "timeframe": "intraday",
+   "context": "Bad mornings",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Up-trend and fall size gave no consistent answer.",
+   "id": "strategies-crash-hold-readme-07",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Long-history check",
+   "timeframe": "daily pre-2016",
+   "context": "Regime-dependent: bear markets differ",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "in 2000-02 bad mornings rose to the close (+1.2 to +2.4%); in 2008 mixed (SPY\n  -0.3%, kept falling 57%).",
+   "id": "strategies-crash-hold-readme-08",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Crash day tail risk",
+   "timeframe": "daily",
+   "context": "S&P 500 days down 5%+ since 1970",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming crashes always bounce",
+   "quote": "the next day was up 15 of 21 times, but Oct 16\n  1987 was followed by -20.5%, and Nov 5 2008 by -5.0% and -10.5% over five days.",
+   "id": "strategies-crash-hold-readme-09",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Few crash-size cases; trend check avoided March 2020",
+   "timeframe": "2016-2024",
+   "context": "Sample size caveat",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "89 bad-night cases while the hold was in (2016-2024); only a handful\nare crash-size, and the trend check kept the hold out of March 2020.",
+   "id": "strategies-crash-hold-readme-10",
+   "source": "knowledge-base/strategies/crash_hold/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+ "hash": "157d7d054aceb11e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:38:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not describe the QQQ pair strategy itself (entries, exits, what the 'Brooks part' is), nor define the quiet-market rule, release blackout, cost check, or fill buffer. No conclusion or recommendation is stated; 2025-2026 out-of-sample not tested. Results are at $50 risk/trade with no per-trade or win-rate stats.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "QQQ pair: tested vs live feature ablation (2016-2024, $50 risk)",
+   "timeframe": "intraday; design years 2016-2024",
+   "context": "Diagnostic of why live QQQ pair version earns less than tested; not a trial or new rule",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years 2016-2024 only (2025-2026 not used). Not a trial and not a new rule. $50 risk a trade.",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "As-tested result (Brooks part no stop)",
+   "timeframe": "2016-2024",
+   "context": "Baseline tested version",
+   "entry": "",
+   "stop": "Brooks part with no stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "| as tested (Brooks part with no stop) | $1,692 | $15,225 | 1844 | -$2,323 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Adding real Brooks stop slightly improves tested version",
+   "timeframe": "2016-2024",
+   "context": "$1,749/yr, net $15,744, 1870 trades, worst drop -$2,104 vs -$2,323 without stop",
+   "entry": "",
+   "stop": "real Brooks stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "| as tested, with the real Brooks stop | $1,749 | $15,744 | 1870 | -$2,104 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "All live features version",
+   "timeframe": "2016-2024",
+   "context": "$1,464/yr, net $13,177, 1728 trades, worst drop -$1,821: less profit, smaller drawdown",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| all live features (as live trades) | $1,464 | $13,177 | 1728 | -$1,821 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Quiet-market rule costs ~$181/yr",
+   "timeframe": "2016-2024",
+   "context": "Removing it: $1,645/yr, 1874 trades, same worst drop -$1,821",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| without quiet-market rule | $1,645 | $14,805 | 1874 | -$1,821 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Release blackout has no effect",
+   "timeframe": "2016-2024",
+   "context": "Removing it gives identical results to all-live version",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| without release blackout | $1,464 | $13,177 | 1728 | -$1,821 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cost check slightly helps",
+   "timeframe": "2016-2024",
+   "context": "Removing it: $1,442/yr, worst drop -$1,861 (worse than with it)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| without cost check | $1,442 | $12,974 | 1737 | -$1,861 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fill buffer in sizing is largest drag (~$233/yr)",
+   "timeframe": "2016-2024",
+   "context": "Removing it: $1,697/yr, net $15,276, 1668 trades, worst drop -$1,803",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| without fill buffer in sizing | $1,697 | $15,276 | 1668 | -$1,803 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Removing all four live features",
+   "timeframe": "2016-2024",
+   "context": "$1,777/yr, net $15,992, 1830 trades, worst drop -$2,097",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| without all four | $1,777 | $15,992 | 1830 | -$2,097 |",
+   "id": "research-patterns-qqq-pair-gap-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/qqq-pair-gap-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+ "hash": "41818a9e980baa45",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:33:29+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a table only. 'Bad morning', 'bad night' and 'the hold' (crash hold rule) are not defined here. No entry/stop/exit rules, no spread/fee costs, no significance tests, small samples (23-54 cases). Returns are raw averages, not trade results. Locked 2025-2026 out-of-sample not tested. Only SPY, QQQ, IWM covered.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Above-open 10:00 split adds nothing once measured from the 10:00 price",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "Bad mornings ('bad morning' not defined), design years 2016-2024, price at 10:00 above the open",
+   "entry": "Hypothetical entry at the 10:00 price, not the open",
+   "stop": "",
+   "exit": "15:55",
+   "avoid": "",
+   "quote": "| SPY every bad morning | above the open | 33 | +0.54% | -0.07% | +0.10% | 55% | 46% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "QQQ above-open split from 10:00 is flat to negative",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "46 bad mornings, 10:00 above the open: open-to-15:55 +0.65%, but 10:00-to-15:55 mean -0.04%, median -0.10%, rose 48%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ every bad morning | above the open | 46 | +0.65% | -0.04% | -0.10% | 48% | 52% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "IWM above-open split from 10:00 is about zero",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "33 bad mornings, 10:00 above the open: 10:00-to-15:55 mean -0.01%, median +0.00%, 48% rose / 48% fell",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| IWM every bad morning | above the open | 33 | +0.58% | -0.01% | +0.00% | 48% | 48% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Below-open at 10:00 tends to keep falling into 15:55 (SPY)",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "34 bad mornings, 10:00 below the open: 10:00-to-15:55 mean -0.17%, median -0.29%, fell 59%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| SPY every bad morning | below the open | 34 | -0.41% | -0.17% | -0.29% | 41% | 59% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Below-open at 10:00 continuation (QQQ)",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "23 bad mornings, 10:00 below the open: 10:00-to-15:55 mean -0.25%, median -0.26%, fell 56%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| QQQ every bad morning | below the open | 23 | -0.66% | -0.25% | -0.26% | 44% | 56% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Below-open at 10:00 continuation strongest in IWM",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "24 bad mornings, 10:00 below the open: 10:00-to-15:55 mean -0.46%, median -0.73%, fell 67%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| IWM every bad morning | below the open | 24 | -0.90% | -0.46% | -0.73% | 33% | 67% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bad nights the hold was in: below-open at 10:00 continues lower",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "89 bad nights across all three where the hold was in; 35 with 10:00 below open: mean -0.40%, median -0.57%, fell 66%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Bad nights the hold was in (all three, 89) | below the open | 35 | -0.65% | -0.40% | -0.57% | 34% | 66% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bad nights the hold was in: above-open at 10:00 near zero afterwards",
+   "timeframe": "intraday, 10:00 to 15:55",
+   "context": "54 cases with 10:00 above open: open-to-15:55 +0.37% but 10:00-to-15:55 mean -0.10%, median +0.06%, rose 52%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Bad nights the hold was in (all three, 89) | above the open | 54 | +0.37% | -0.10% | +0.06% | 52% | 46% |",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-08",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Open-to-close figures overstate a split known only at 10:00",
+   "timeframe": "intraday",
+   "context": "The 'as first reported' open-to-15:55 returns include the move before 10:00 that defines the split; re-measured from the 10:00 price the above-open edge vanishes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not judge a 10:00-conditioned rule by open-to-close returns",
+   "quote": "Crash hold: the 10:00 split, measured from the 10:00 price",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-09",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Study status: design sample only, not a counted trial",
+   "timeframe": "",
+   "context": "Design years 2016-2024; 2025-2026 held out (locked); not counted as a trial",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Design years 2016-2024; 2025-2026 locked. Not a counted trial.",
+   "id": "research-patterns-crash-hold-recheck-2026-12-23-10",
+   "source": "knowledge-base/research/patterns/crash-hold-recheck-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

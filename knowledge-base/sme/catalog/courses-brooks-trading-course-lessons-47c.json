@@ -1,0 +1,378 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+ "hash": "920071d905868640",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:09:40+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "No test results are reported; all candidate rules are untested, and thresholds marked (O) are the note author's, not Brooks's. Bar size and timeframe are not specified. Scalp and spacing units are Emini points and ticks; the R20 conversions are the author's. Review 38:29-38:36 was not read, and one slide title is missing. Profit targets for the single-entry setups are not given. Halves vs thirds for the buy and sell zones is an open conflict. No instrument-specific guidance is given for the 8 ETFs.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Fade two-leg or wedge range swings",
+   "timeframe": "intraday (bar size not specified)",
+   "context": "Trading range. Most swings have two legs or are wedges, nested inside bigger ones.",
+   "entry": "Buy a reversal up from a wedge bottom or two legs down. Sell a reversal down from a wedge top or two legs up.",
+   "stop": "Beyond the signal bar or swing",
+   "exit": "Not specified here; scale-in exits are the midpoint, the first entry or the end of the day",
+   "avoid": "Trending market, e.g. after two stop-outs",
+   "quote": "Most swings in a range have two legs or are wedges, nested inside bigger ones.",
+   "id": "courses-brooks-trading-course-lessons-47c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "2nd Leg Trap",
+   "timeframe": "intraday",
+   "context": "Range or broad channel. A strong second leg looks like a breakout into a trend.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying closes high or selling closes low while looking only at the last few bars. Check the bars to the left.",
+   "quote": "A strong second leg looks like a breakout into a trend but reverses before a measured move.",
+   "id": "courses-brooks-trading-course-lessons-47c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Check bars to the left for range context",
+   "timeframe": "intraday",
+   "context": "After a strong second leg",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Judging the trend from the last few bars only",
+   "quote": "the bars to the left show it is still a range or broad channel",
+   "id": "courses-brooks-trading-course-lessons-47c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Fade range breakouts (80% rule)",
+   "timeframe": "intraday",
+   "context": "Trading range breakout attempts",
+   "entry": "Bet that the breakout fails",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 80% of range breakout attempts fail, so bet on failure.",
+   "id": "courses-brooks-trading-course-lessons-47c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap in a range is usually exhaustion",
+   "timeframe": "intraday",
+   "context": "Strong second leg inside a range",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating the gap as a measuring gap",
+   "quote": "In a range, a strong second leg's gap is more likely an exhaustion gap than a measuring gap.",
+   "id": "courses-brooks-trading-course-lessons-47c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Fade the breakout that needs one more bar",
+   "timeframe": "intraday",
+   "context": "Range. A breakout needs just one more strong bar to be confirmed.",
+   "entry": "Experts take the opposite side, since follow-through in a range is terrible.",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "When a breakout needs just one more strong bar, experts take the other side, and the follow-through in a range is terrible",
+   "id": "courses-brooks-trading-course-lessons-47c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Entries at range extremes",
+   "timeframe": "intraday",
+   "context": "At the range extremes",
+   "entry": "Stop entry below a bear signal bar or above a bull one. Second entries such as micro double tops or bottoms (neckline break). Closes of the 3rd-4th consecutive bar or of big reversal bars. Limit orders beyond prior highs or lows only for experienced traders.",
+   "stop": "Beyond the signal bar or swing",
+   "exit": "Not specified",
+   "avoid": "Limit entries for beginners",
+   "quote": "Stop entries below a bear signal bar or above a bull one, second entries such as micro double tops and bottoms (neckline breaks)",
+   "id": "courses-brooks-trading-course-lessons-47c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wait for the second signal after a strong leg",
+   "timeframe": "intraday",
+   "context": "Range, after a strong leg into the extreme",
+   "entry": "Skip the first reversal. Take a micro double top or bottom, a nested High 2, or a strong breakout.",
+   "stop": "",
+   "exit": "",
+   "avoid": "The first reversal, which is often not the final one",
+   "quote": "The first reversal in a range is often not the final one; wait for a micro double top or bottom, a nested High 2 or a strong breakout",
+   "id": "courses-brooks-trading-course-lessons-47c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginner rules: stop entries, right half, two tries",
+   "timeframe": "intraday",
+   "context": "Beginner trading a range",
+   "entry": "Stop entries only, in the right half of the range: buy in the lower half, sell in the upper half.",
+   "stop": "Normal stops, not wide",
+   "exit": "",
+   "avoid": "Scaling in, wide stops, and a third signal after two stop-outs, because the market is probably trending",
+   "quote": "Beginners only enter with stops in the right half of the range, never scale in or use wide stops, and skip the third signal after two stop-outs because the market is probably trending",
+   "id": "courses-brooks-trading-course-lessons-47c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Stop placement; tight vs wide stops",
+   "timeframe": "intraday",
+   "context": "Any range trade",
+   "entry": "",
+   "stop": "Beyond the signal bar or swing",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beyond the signal bar or swing; tight and wide stops earn about the same over many trades",
+   "id": "courses-brooks-trading-course-lessons-47c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Always keep a resting stop",
+   "timeframe": "intraday",
+   "context": "Even with wide stops that traders almost always exit before",
+   "entry": "",
+   "stop": "A resting protective stop always",
+   "exit": "",
+   "avoid": "Trading without a stop (black swans, emergencies)",
+   "quote": "a resting stop is still always needed for black swans and emergencies",
+   "id": "courses-brooks-trading-course-lessons-47c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Expert scale-in at range highs",
+   "timeframe": "intraday",
+   "context": "Range. Experts only.",
+   "entry": "Limit sell above highs. Add only 2-3 scalps beyond the first entry, or by the size of earlier overshoots.",
+   "stop": "Measured-move stop",
+   "exit": "At the midpoint, at the first entry, or at the end of the day",
+   "avoid": "Selling into a strong reversal with good context. Beginners.",
+   "quote": "Limit sells above highs with a measured-move stop. Add only 2-3 scalps beyond the first entry, or by the size of earlier overshoots.",
+   "id": "courses-brooks-trading-course-lessons-47c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't fade a strong reversal",
+   "timeframe": "intraday",
+   "context": "Scale-in or limit fades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling into a strong reversal with good context",
+   "quote": "Don't sell into a strong reversal with good context.",
+   "id": "courses-brooks-trading-course-lessons-47c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in exits",
+   "timeframe": "intraday",
+   "context": "After scaling in",
+   "entry": "",
+   "stop": "",
+   "exit": "At the midpoint (average price), at the first entry's price, or at the end of the day",
+   "avoid": "",
+   "quote": "Exit at the midpoint, at the first entry or at the end of the day.",
+   "id": "courses-brooks-trading-course-lessons-47c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks's 80% breakeven claim for scale-ins",
+   "timeframe": "intraday",
+   "context": "After a surprise breakout against a scaled-in position. Brooks's claim; the note says it is untested.",
+   "entry": "",
+   "stop": "",
+   "exit": "At least breakeven",
+   "avoid": "",
+   "quote": "Brooks puts the chance of getting out at least breakeven after a surprise breakout at 80%",
+   "id": "courses-brooks-trading-course-lessons-47c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Buying the 3rd-4th bull close in a range traps beginners",
+   "timeframe": "intraday",
+   "context": "Range (P4), or after a micro double top",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the close of the 3rd-4th bull bar in a range. Buying a huge bar's close after a micro double top.",
+   "quote": "in a range, beginners buying the 3rd-4th bull close are trapped, and Brooks skips a huge bar's close after a micro double top",
+   "id": "courses-brooks-trading-course-lessons-47c-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell the close of the 3rd-4th bear bar at the range top",
+   "timeframe": "intraday",
+   "context": "At the top of a range",
+   "entry": "Sell the close of the 3rd-4th consecutive bear bar",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "selling the close of the 3rd-4th bear bar at the top is a range entry for him",
+   "id": "courses-brooks-trading-course-lessons-47c-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Measured-move stop shrinks size",
+   "timeframe": "intraday",
+   "context": "$100 risk per trade",
+   "entry": "",
+   "stop": "Measured-move stop is far away",
+   "exit": "",
+   "avoid": "",
+   "quote": "A measured-move stop is far away, so sizing the shares to $100 makes each unit tiny.",
+   "id": "courses-brooks-trading-course-lessons-47c-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalp units are Emini-based",
+   "timeframe": "intraday",
+   "context": "Scale-in spacing and scalps are in Emini points and ticks",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Scale-in spacing and scalps are given in Emini points and ticks (1-point minimum scalp at 18:41; 4-tick minimum scalp at 27:52).",
+   "id": "courses-brooks-trading-course-lessons-47c-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: second signal after >=3 trend bars (untested)",
+   "timeframe": "intraday",
+   "context": "P4 range leg into an extreme. The >=3 threshold is the note author's (O).",
+   "entry": "Skip the first reversal. Take the second: micro DT/DB neckline break or nested H2.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "If the leg into the extreme had >= 3 consecutive trend bars (O), skip the first reversal and take the second",
+   "id": "courses-brooks-trading-course-lessons-47c-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: block a side after two stop-outs (untested)",
+   "timeframe": "intraday",
+   "context": "P4 fades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A third fade on the same side within one leg; reclassify the leg as P3 or P1",
+   "quote": "After two P4 fades on the same side stop out within one leg, block that side and reclassify the leg as P3 or P1.",
+   "id": "courses-brooks-trading-course-lessons-47c-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: block with-breakout entries after a big breakout bar (untested)",
+   "timeframe": "intraday",
+   "context": "P4. The 3-bar count is the note author's (O).",
+   "entry": "Test fading its close vs a stop entry on the next opposite signal",
+   "stop": "",
+   "exit": "",
+   "avoid": "With-breakout entries for 3 bars",
+   "quote": "after a big trend bar closes beyond the range, block with-breakout entries for 3 bars (O)",
+   "id": "courses-brooks-trading-course-lessons-47c-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate: no limit sell after a strong bull reversal (untested)",
+   "timeframe": "intraday",
+   "context": "After 3 consecutive strong bull bars from a DB, wedge or higher low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit sells at a prior high",
+   "quote": "Block limit sells at a prior high after 3 consecutive strong bull bars from a DB, wedge or higher low.",
+   "id": "courses-brooks-trading-course-lessons-47c-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/47C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

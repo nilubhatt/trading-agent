@@ -1,0 +1,136 @@
+{
+ "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+ "hash": "1c15d986c781b59e",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:35:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not define the H2/L2 pattern, EMA length, bar timeframe, daily-trend filter definition, stop placement, or 'setup no longer valid' exit condition; these are referenced to knowledge-base/strategies/h2_trend_pullback/README.md. Settings v5 not described. Only SPY/QQQ/IWM tested; no results for other ETFs. 2025-2026 out-of-sample not read.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "H2/L2 pullback to EMA with daily trend: history test FAILED",
+   "timeframe": "intraday (bar timeframe not stated)",
+   "context": "Design years 2016-2024, 2025-2026 locked; risk 0.05% of account, fixed stop, 2R target at bar closes, costs and stop slippage counted",
+   "entry": "H2/L2 pullback to the EMA in direction of daily trend (details in strategy README, not in this source)",
+   "stop": "fixed stop (level not stated)",
+   "exit": "2R target at bar closes; flat by the close",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting check: PBO 0.48 vs required under 0.2",
+   "timeframe": "intraday",
+   "context": "2 versions tested; nodaily is the control; 3489 trials counted for deflated Sharpe",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.48 (needs under 0.2). Only the daily version can pass; nodaily is the control it must beat. Trials counted for deflated Sharpe: 3489.",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Daily-trend version results",
+   "timeframe": "intraday",
+   "context": "2016-2024: net $57, 67 trades, 36% win, avg trade $1, 6/9 years up, beat random 60%, deflated Sharpe 0.00; avg win $79, avg loss -$43, cost/risk 1%",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop loss 41, setup no longer valid 17, flat by close 9",
+   "avoid": "",
+   "quote": "| daily | $57 | 67 | 36% | $1 | 6/9 | 60% | 0.00 | ok | no |",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "No-daily-filter control version results",
+   "timeframe": "intraday",
+   "context": "2016-2024: net -$379, 181 trades, 33% win, avg trade -$2, 4/9 years up, beat random 41%, deflated Sharpe 0.00",
+   "entry": "",
+   "stop": "",
+   "exit": "Exits: stop loss 116, setup no longer valid 48, flat by close 17",
+   "avoid": "",
+   "quote": "| nodaily | -$379 | 181 | 33% | -$2 | 4/9 | 41% | 0.00 | ok | no |",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Net by ETF: IWM positive, SPY negative",
+   "timeframe": "intraday",
+   "context": "Daily version: IWM $305, QQQ $142, SPY -$390. Nodaily: IWM $562, QQQ -$385, SPY -$557",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "IWM $305, QQQ $142, SPY -$390",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "IWM",
+    "QQQ",
+    "SPY"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate results",
+   "timeframe": "intraday",
+   "context": "On random-walk data: daily 11 trades, -$460, beat random 5%; nodaily 27 trades, -$309, beat random 26%; both marked OK",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| daily | 11 | -$460 | 5% | yes |",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Year-by-year instability",
+   "timeframe": "intraday",
+   "context": "Daily version losing years: 2019 -$26, 2021 -$276, 2023 -$212; best 2018 $139",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2021 | -$276 | -$377 |",
+   "id": "research-patterns-h2-trend-v1-2026-12-18-07",
+   "source": "knowledge-base/research/patterns/h2-trend-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

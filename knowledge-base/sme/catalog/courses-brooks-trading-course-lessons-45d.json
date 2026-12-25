@@ -1,0 +1,458 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+ "hash": "a35f1cfde7b6f191",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:04:52+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All figures are Brooks's Emini 5-min numbers (ticks/points); ETF conversions are untested. Candidate rules (breakout-size short, overshoot exit, 75% channel-line fade, major-higher-low trail, big-tail filter) are untested with no results reported. Per-breakout tick labels on the 'BO: How Big?' chart were not all captured. Stops for the bulls' failed-break buy are not specified. Definitions of P3/P4, R20 and rules.md items are referenced but not in this source. Some Brooks examples hold overnight, conflicting with flat-by-close.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Bull trend defined by major higher lows",
+   "timeframe": "5-min intraday (Emini examples)",
+   "context": "Bull trend / broad bull channel",
+   "entry": "",
+   "stop": "Swing bulls trail below each major higher low or below the bottom of the latest strong breakout",
+   "exit": "",
+   "avoid": "",
+   "quote": "A bull trend needs a series of major higher lows. Swing bulls trail the stop below each one, or below the bottom of the latest strong breakout.",
+   "id": "courses-brooks-trading-course-lessons-45d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No longs below a major higher low",
+   "timeframe": "5-min",
+   "context": "Bull trend after price breaks a major higher low",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit longs once a major higher low is broken",
+   "avoid": "Holding long below a major higher low",
+   "quote": "Below a major higher low it is probably no longer a bull trend, so don't hold long",
+   "id": "courses-brooks-trading-course-lessons-45d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Pullback bars above breakout bottom don't end trend",
+   "timeframe": "5-min",
+   "context": "Up to 5 bear bars that stay above the bull breakout's bottom; still Always In Long",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Five bear bars that stay above the bull breakout's bottom don't end the trend, and many still see Always In Long.",
+   "id": "courses-brooks-trading-course-lessons-45d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit longs before the stop",
+   "timeframe": "5-min",
+   "context": "Swing long in bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "When premise fails, on opposite signal, near channel top late in day, or after a late bear breakout with follow-through",
+   "avoid": "",
+   "quote": "Most traders exit before the stop is hit: when the premise fails, on an opposite signal, near the top of the channel late in the day, or after a late bear breakout with follow-through",
+   "id": "courses-brooks-trading-course-lessons-45d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No scalp buys after bear breakout with follow-through",
+   "timeframe": "5-min",
+   "context": "Bull trend late, bear breakout with follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scalp-buying after a bear breakout with follow-through",
+   "quote": "don't scalp-buy after a bear breakout with follow-through",
+   "id": "courses-brooks-trading-course-lessons-45d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late triangle as final flag",
+   "timeframe": "5-min",
+   "context": "Triangle forming late in a bull trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "triangle late in the trend as final flag",
+   "id": "courses-brooks-trading-course-lessons-45d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bull profit-taking spots",
+   "timeframe": "5-min",
+   "context": "Long in broad bull channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Reversals down, double tops, resistance, test of highest close, above prior highs",
+   "avoid": "",
+   "quote": "Bulls take profits on reversals down, at double tops, at resistance, at a test of the highest close, and above prior highs.",
+   "id": "courses-brooks-trading-course-lessons-45d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Overshoot-sized long profit target",
+   "timeframe": "5-min",
+   "context": "Broad bull channel; prior breakouts overshoot prior highs by similar amounts",
+   "entry": "",
+   "stop": "",
+   "exit": "Take profit about 1-2 prior overshoots above last high (Emini: 8, 16 or 17 ticks)",
+   "avoid": "",
+   "quote": "They often size that exit from prior breakout overshoots, such as 8, 16 or 17 ticks above the last high",
+   "id": "courses-brooks-trading-course-lessons-45d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy failed break below range (bulls)",
+   "timeframe": "5-min",
+   "context": "Broad bull channel / range bottom",
+   "entry": "Buy the failed break below the range",
+   "stop": "Not specified",
+   "exit": "Profit 8 or 16 ticks (Emini) above the last high",
+   "avoid": "",
+   "quote": "buy the failed break below the range, profit 8 or 16 ticks above the last high",
+   "id": "courses-brooks-trading-course-lessons-45d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Target sizing vs actual risk",
+   "timeframe": "5-min",
+   "context": "Any trade",
+   "entry": "",
+   "stop": "",
+   "exit": "2x actual risk gives positive Trader's Equation; 1x only for strong (60%+) setups; never below one minimum scalp (1 Emini point)",
+   "avoid": "Targets smaller than a minimum scalp",
+   "quote": "2x actual risk always gives a positive Trader's Equation.",
+   "id": "courses-brooks-trading-course-lessons-45d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "1x risk only for strong setups",
+   "timeframe": "5-min",
+   "context": "Strong setups (60%+ probability)",
+   "entry": "",
+   "stop": "",
+   "exit": "Target 1x actual risk acceptable",
+   "avoid": "Using 1x targets on weaker setups",
+   "quote": "1x actual risk is fine only for strong (60%+) setups.",
+   "id": "courses-brooks-trading-course-lessons-45d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bigger targets when legs are large",
+   "timeframe": "5-min",
+   "context": "Channel legs of 10+ Emini points",
+   "entry": "",
+   "stop": "",
+   "exit": "4-5 points or 50% pullback",
+   "avoid": "",
+   "quote": "When legs are 10+ points, aim bigger: 4-5 points or the 50% pullback",
+   "id": "courses-brooks-trading-course-lessons-45d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Big up, big down -> sideways",
+   "timeframe": "5-min",
+   "context": "After a big up move then big down move",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Expecting immediate trend resumption",
+   "quote": "big up, big down, at least 10 bars sideways",
+   "id": "courses-brooks-trading-course-lessons-45d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "2nd leg bull trap / big top tail",
+   "timeframe": "5-min",
+   "context": "Strong second leg up in broad channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying the close of a bar with a big top tail",
+   "quote": "A strong second leg up in a broad channel often reverses and traps buyers. Don't buy a close with a big top tail.",
+   "id": "courses-brooks-trading-course-lessons-45d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trapped buy-the-close bulls make a lower high",
+   "timeframe": "5-min",
+   "context": "After failed second leg up",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trapped buy-the-close bulls lowering their exit limits make a lower high and often a swing down.",
+   "id": "courses-brooks-trading-course-lessons-45d-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "2nd leg bear trap probabilities",
+   "timeframe": "5-min, multi-day (~8-9 days)",
+   "context": "Strong second leg down to a 200-300 bar low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong second leg down below 200-300 bars has a 60% chance of one more small leg, but the reversal up is often fast, then Always In Long with a 60% measured move",
+   "id": "courses-brooks-trading-course-lessons-45d-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bears sell new highs only after overlap",
+   "timeframe": "5-min",
+   "context": "Broad bull channel; pullbacks fall below breakout points (stairs)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling when pullback holds above breakout point (measuring gap)",
+   "quote": "They need pullbacks below breakout points (stairs). A pullback that holds above the breakout point is a likely measuring gap, so don't sell it.",
+   "id": "courses-brooks-trading-course-lessons-45d-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% of channel-line breakout attempts fail",
+   "timeframe": "5-min",
+   "context": "Broad bull channel at channel lines",
+   "entry": "Sell the top, buy the bottom",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "75% of breakout attempts at channel lines fail: sell the top, buy the bottom",
+   "id": "courses-brooks-trading-course-lessons-45d-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bear stop placement",
+   "timeframe": "5-min",
+   "context": "Bears selling new highs in broad bull channel",
+   "entry": "",
+   "stop": "Above double top's measured move or resistance; or 2x biggest prior breakout; or just above strong signal bar with micro double top",
+   "exit": "",
+   "avoid": "",
+   "quote": "at 2x the biggest prior breakout (17 ticks → about 34-36)",
+   "id": "courses-brooks-trading-course-lessons-45d-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell new high based on prior breakout size",
+   "timeframe": "5-min",
+   "context": "Broad bull channel, breakouts similar in size, after pullbacks overlap",
+   "entry": "Sell 8 ticks (Emini) above prior high, sell more 8 ticks higher",
+   "stop": "Wide; rely on stop",
+   "exit": "Breakeven on the first unit if disappointed",
+   "avoid": "Trading large",
+   "quote": "sell 8 ticks above, more 8 higher, trade small, rely on stop; breakeven on the first if disappointed",
+   "id": "courses-brooks-trading-course-lessons-45d-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Breakouts similar in size",
+   "timeframe": "5-min",
+   "context": "Broad bull channel",
+   "entry": "First sell at least the smallest prior overshoot above high, add one more step higher",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Breakouts in a channel tend to be similar in size. Bears place the first sell at least the smallest prior overshoot above the high and add one more such step higher.",
+   "id": "courses-brooks-trading-course-lessons-45d-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in budgeting and methods",
+   "timeframe": "5-min",
+   "context": "Scaling into counter-trend or channel trades",
+   "entry": "Add at fixed interval, new high, halfway to stop, or as rally turns down; at least 2-3 scalps apart",
+   "stop": "Full stop-out no bigger than a normal loss",
+   "exit": "",
+   "avoid": "",
+   "quote": "Ways to add: a fixed interval, a new high, halfway to the stop, or as the rally turns down (Brooks's preference), at least 2-3 scalps away.",
+   "id": "courses-brooks-trading-course-lessons-45d-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scale-in ~80% profit-or-no-loss",
+   "timeframe": "5-min",
+   "context": "Reasonable buy plus scale-in; lowers risk/reward",
+   "entry": "",
+   "stop": "",
+   "exit": "Many scale-ins only break even",
+   "avoid": "",
+   "quote": "Many scale-ins only break even. With a reasonable buy plus scale-in, Brooks gives about 80% to profit or not lose",
+   "id": "courses-brooks-trading-course-lessons-45d-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bears scale in after big bull BO",
+   "timeframe": "5-min",
+   "context": "Big bull breakout, bears scaling in",
+   "entry": "Scale in below a bear bar closing near its low",
+   "stop": "",
+   "exit": "Exits after the micro double bottom",
+   "avoid": "",
+   "quote": "never back below the entry, scale in below a bear bar closing near its low",
+   "id": "courses-brooks-trading-course-lessons-45d-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops force tiny size",
+   "timeframe": "5-min",
+   "context": "MM or 2x-breakout stops under $100 risk rule",
+   "entry": "",
+   "stop": "Never widen later",
+   "exit": "",
+   "avoid": "",
+   "quote": "Under the $100 rule that means very small size, and with scale-ins the first unit must be smaller still. Never widen it later.",
+   "id": "courses-brooks-trading-course-lessons-45d-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Emini numbers need ETF conversion",
+   "timeframe": "5-min",
+   "context": "Applying tick/point figures to ETFs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using Emini point/tick values directly",
+   "quote": "Brooks's 1-point minimum, 4-5 point targets and 8-17 tick overshoots are Emini numbers.",
+   "id": "courses-brooks-trading-course-lessons-45d-26",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Overnight holds conflict with flat-by-close",
+   "timeframe": "intraday",
+   "context": "Brooks's scale-in bears hold overnight",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Overnight holds; only intraday part testable",
+   "quote": "This conflicts with the 15:55 flat rule; only the intraday part can be tested.",
+   "id": "courses-brooks-trading-course-lessons-45d-27",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-ins as pre-set orders only",
+   "timeframe": "5-min",
+   "context": "Scale-in implementation",
+   "entry": "Pre-set limit orders inside one budget",
+   "stop": "",
+   "exit": "",
+   "avoid": "Discretionary adds",
+   "quote": "must be coded as pre-set limit orders inside one budget, never as discretionary adds.",
+   "id": "courses-brooks-trading-course-lessons-45d-28",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

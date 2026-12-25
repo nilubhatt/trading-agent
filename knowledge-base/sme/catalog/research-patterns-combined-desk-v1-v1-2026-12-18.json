@@ -1,0 +1,154 @@
+{
+ "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+ "hash": "8c201d369f7115b5",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:32:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source gives no rules for the parts (noise_band_breakout, trend_repeat, early_extreme_reversal, h2_trend_pullback), selector, or day-kind classification; those are in combined_desk/README.md. Difference between _open and _pct variants, 'small' runs, and what mix_adds/clean checks measure are not explained. No per-instrument breakdown.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Combined desk desk-v1 failed history test",
+   "timeframe": "intraday, design years 2016-2024",
+   "context": "Live engine settings v5, risk 0.05% of account, fresh $100k account each year, spread/fees/stop slippage counted, FOMC days and weekly releases fed in; 2025-2026 locked",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "This mix and selector is final as failed; do not re-use as-is",
+   "quote": "FAILED: no desk version passed every check. Final for this mix and selector.",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Checks failed: deflated Sharpe, mix_adds, clean",
+   "timeframe": "2016-2024",
+   "context": "Both desk_open and desk_pct pass net, years, beat_random, pbo (0.05 vs <0.2), no_year_over_half, random_walk_gate; fail deflated_sharpe, mix_adds, clean",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Deflated Sharpe | 0.30 (needs 0.95) | 0.22 (needs 0.95) |",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "desk_open / desk_pct headline results",
+   "timeframe": "2016-2024",
+   "context": "desk_open: $9,913 net, 1744 trades, 37% win, 8/9 years up, Sharpe 0.066. desk_pct: $7,469, 2066 trades, 40% win, 7/9 years up, Sharpe 0.059. 0 day stops/halts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Net | $9,913 | $7,469 |",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Noise band breakout carries the desk; best alone",
+   "timeframe": "2016-2024",
+   "context": "part_noise_band_open alone $11,886 (1597 trades, 6/9 yrs), beating the full desk; inside desk_open noise_band_breakout made $10,909 on 1240 trades; removing it (loo_noise_band_open) drops net to $1,072, 5/9 years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| noise_band_breakout | 1240 | $10,909 |",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other parts lose or add little",
+   "timeframe": "2016-2024",
+   "context": "Inside desk_open: early_extreme_reversal 101 trades $-251; h2_trend_pullback 32 trades $69; trend_repeat 371 trades $-814. Alone: early_extreme $-95, h2_daily $57, trend_repeat_open $-14, trend_repeat_pct $-1,619. Leaving out trend_repeat raises net to $10,790",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| trend_repeat | 371 | $-814 |",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profits by kind of day",
+   "timeframe": "2016-2024",
+   "context": "desk_open: neutral 778 trades $8,042; trend_likely 807 trades $1,934; shock 130 trades $59; range_likely 29 trades $-122. desk_pct shock days $-190",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "range_likely and shock days contributed ~nothing or losses",
+   "quote": "- neutral: 778 trades, $8,042",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random walk (out-of-sample style) weak for desk_open",
+   "timeframe": "walk runs, 3 years",
+   "context": "walk_open 1098 trades $-2,460, 0/3 years up, beat random 0.29; walk_pct $120, 2/3 years, beat random 0.635",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| Random walk | 1098 trades, $-2,460, beat random 0.29 | 1305 trades, $120, beat random 0.635 |",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-07",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Desk far below SPY buy-and-hold most years",
+   "timeframe": "yearly 2016-2024",
+   "context": "Desk earned most in down years (2018 $2,868 vs SPY $-5,267; 2022 $2,434 vs SPY $-18,407); small in 2019 ($128) and 2024 ($66); lost 2016",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| 2022 | $2,434 | $1,738 | $-18,407 |",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-08",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "SPY"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Risk budget exceeded on QQQ trades",
+   "timeframe": "5-min",
+   "context": "Bar/invariant check found per-trade risk above $50 budget: 2016-12-30 $50.81, 2019-09-05 $58.93",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "QQQ 2019-09-05T14:00:00+00:00: risk $58.93 above the $50 budget",
+   "id": "research-patterns-combined-desk-v1-v1-2026-12-18-09",
+   "source": "knowledge-base/research/patterns/combined-desk-v1-v1-2026-12-18.md",
+   "instruments": [
+    "QQQ"
+   ]
+  }
+ ]
+}

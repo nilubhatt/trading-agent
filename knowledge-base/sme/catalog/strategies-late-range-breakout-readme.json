@@ -1,0 +1,130 @@
+{
+ "source": "knowledge-base/strategies/late_range_breakout/README.md",
+ "hash": "ff662b8bf725cdfc",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:45:49+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Full pass rule details (random-entry, PBO, deflated Sharpe, random-walk gate) summarized in one item; source gives no per-year or per-instrument breakdown beyond totals; full report lives elsewhere.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Late-day breakout of 13:00-14:30 range (FAILED, off)",
+   "timeframe": "5-minute",
+   "context": "Last 90 minutes, ordinary days; AR = high/low of bars 43-60 (13:00-14:30 ET); R20 = mean range of last 20 bars",
+   "entry": "First bar among 61-66 (closing 14:35-15:00) closing >=0.25xR20 beyond AR. Confirm: next bar closes beyond breakout bar high/low, market at following open. Direct: market at open of bar after breakout bar",
+   "stop": "1 cent beyond other side of AR, fixed; skip if stop not beyond entry close",
+   "exit": "15:55 only, no target; one trade per ETF per day",
+   "avoid": "FOMC days, opens >=1.5% from prior close, days after outsized day (prior range >2.5x 20-day avg), release blackout",
+   "quote": "Breakout bar: in bars 61-66 (closing 14:35-15:00), the first bar that closes at least 0.25 x R20 above\n  AR high (long) or below AR low (short). Only the first breakout bar of the day counts.",
+   "id": "strategies-late-range-breakout-readme-01",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late range breakout test result: failed",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Run 50228077430, live engine v5 with costs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "Both versions lost over 2016-2024: confirm -$195 on 236 trades (47% wins, 3/9 years up, beat random 35%),\ndirect -$587 on 653 trades (49% wins, 2/9 years, 39%). PBO 0.62; deflated Sharpe 0.",
+   "id": "strategies-late-range-breakout-readme-02",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late break of quiet afternoon range did not run into close",
+   "timeframe": "5-minute",
+   "context": "Most trades ended near flat at 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "the late break of a quiet afternoon range did not run\ninto the close on SPY or QQQ.",
+   "id": "strategies-late-range-breakout-readme-03",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier related late-day tests",
+   "timeframe": "5-minute",
+   "context": "C10a QQQ enter 14:00 with move 6.0 bps/trade possibly luck; C13 last-hour drift 1.4 bps after spread; B55 only 5-8 trades; O1f 18-bar range breakout lost on sectors",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "late-day trend C10a on QQQ (enter at 14:00\nthe way of the move) was 6.0 bps a trade but could be luck; last-hour drift C13 made 1.4 bps after spread;",
+   "id": "strategies-late-range-breakout-readme-04",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY",
+    "XLK",
+    "XLF",
+    "XLE"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pre-registered pass rules",
+   "timeframe": "2016-2024 design years",
+   "context": "Each version on its own; all must hold",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Made money in at least 70% of the 9 years.",
+   "id": "strategies-late-range-breakout-readme-05",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fail is final; pass path",
+   "timeframe": "",
+   "context": "Pass -> 3 reviewers, one vault run 2025-2026, paper only on Nil's signature",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No re-tuning after a fail",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-late-range-breakout-readme-06",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sizing 0.05% risk",
+   "timeframe": "",
+   "context": "SPY and QQQ same direction count as one bet",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Size: risk 0.05% of the account (Nil, Dec 18), whole shares.",
+   "id": "strategies-late-range-breakout-readme-07",
+   "source": "knowledge-base/strategies/late_range_breakout/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ"
+   ]
+  }
+ ]
+}

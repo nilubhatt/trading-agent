@@ -1,0 +1,218 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+ "hash": "62f8910c57d5a366",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:03:01+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased lesson summary on Emini futures charts; no ETF-specific tests and no test results (candidate rules untested). Entry/stop details for bear scalps and wedge-top shorts are vague (no stop given, targets only 'toward channel start'). Point thresholds are Emini-specific; R20 conversions are the author's. 90% figure only a slide title. Intraday broad channels conflict with the system's flat-by-close rule since they often span 2-3 days.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Tight vs broad bull channel decides trading style",
+   "timeframe": "any (5-min examples)",
+   "context": "Bull channel; classify as tight or broad first",
+   "entry": "Tight: only buy, for any reason. Broad: bulls buy for swings or scalps; bears may scalp with stop or limit entries",
+   "stop": "",
+   "exit": "",
+   "avoid": "Shorting in a tight channel",
+   "quote": "Tight: pullbacks small and brief, only buy, for any reason (bl-45A-002, -003). Broad: still a bull trend, but pullbacks are longer and deeper, so bulls buy for swings or scalps and bears can scalp with stop or limit entries",
+   "id": "courses-brooks-trading-course-lessons-45a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Broad channel is mostly a trading range",
+   "timeframe": "any",
+   "context": "Broad bull channel = range tilted up; deeper pullbacks mean more range-style trading",
+   "entry": "Buy low, sell high, scalp more as pullbacks deepen",
+   "stop": "",
+   "exit": "Range-style/scalp exits rather than swing as range-likeness rises",
+   "avoid": "",
+   "quote": "a broad channel is a range tilted up, and the deeper the pullbacks, the more traders buy low, sell high and scalp and the less they swing",
+   "id": "courses-brooks-trading-course-lessons-45a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "~90% of broad-channel bars also in a range (slide title only)",
+   "timeframe": "any",
+   "context": "Slide title says 90%; narration says only 'most of the bars'",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The slide \"Broad Channel and TR: Are Same for 90% of Bars\" gives the 90% only as a title; the narration says \"most of the bars\"",
+   "id": "courses-brooks-trading-course-lessons-45a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Three-item broadness checklist",
+   "timeframe": "any (example 120-min)",
+   "context": "Testing whether a bull channel is broad",
+   "entry": "Broad if: legs mostly 5+ bars; average leg >= 3 smallest scalps (1 Emini point); legs >= 2-3 average bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "legs mostly 5 or more bars",
+   "id": "courses-brooks-trading-course-lessons-45a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Other signs of a broad channel",
+   "timeframe": "any",
+   "context": "Confirming broadness",
+   "entry": "Always In Short selloffs, pullbacks >50% (sometimes 90-100%), stop-entry bears making money",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Other signs: Always In Short selloffs, pullbacks over 50% (sometimes 90-100%), and stop-entry bears making money",
+   "id": "courses-brooks-trading-course-lessons-45a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull buys in broad bull channel",
+   "timeframe": "any",
+   "context": "Broad bull channel",
+   "entry": "High 2 at about 50% pullback, or micro double bottom higher low",
+   "stop": "Swing stop below most recent major higher low",
+   "exit": "Trail stop up after each strong breakout to a new high",
+   "avoid": "",
+   "quote": "Bulls: High 2 at about 50% pullbacks, micro double bottom higher lows; swing stop below the most recent major higher low, trailed after each strong new high",
+   "id": "courses-brooks-trading-course-lessons-45a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bear shorts in broad bull channel",
+   "timeframe": "any",
+   "context": "Broad bull channel, pullbacks overlapping breakout points (no gaps)",
+   "entry": "Sell above prior highs and scale in; or sell below a bear bar after a climax or micro double top at a new high",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "Gaps above breakout points (possible measuring gaps)",
+   "quote": "Bears: sell above prior highs and scale in when pullbacks overlap breakout points (no gaps), or sell below a bear bar after a climax or micro double top at a new high",
+   "id": "courses-brooks-trading-course-lessons-45a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Trending trading range 60% reversal",
+   "timeframe": "any",
+   "context": "Range, brief breakout, range",
+   "entry": "",
+   "stop": "",
+   "exit": "Breakout sellers usually exit without loss",
+   "avoid": "",
+   "quote": "In a trending trading range (range, brief breakout, range) about 60% reverse back into the top of the lower range, so breakout sellers usually get out without a loss",
+   "id": "courses-brooks-trading-course-lessons-45a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Intraday broad channel wedge top short",
+   "timeframe": "5-min",
+   "context": "Single-day broad channel, spike and channel with three pushes",
+   "entry": "Sell third push (second-entry wedge short shown)",
+   "stop": "",
+   "exit": "Target toward the channel start",
+   "avoid": "",
+   "quote": "Sell the third push of a spike and channel, toward the channel start; on a trending TR day scalp both ways.",
+   "id": "courses-brooks-trading-course-lessons-45a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Broadness recognized too late for a swing",
+   "timeframe": "5-min",
+   "context": "Intraday broad channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Swing trades once channel is clearly broad late in day",
+   "quote": "By the time the channel is clearly broad, little time is left for a swing",
+   "id": "courses-brooks-trading-course-lessons-45a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bars needed to see a broad channel",
+   "timeframe": "5-min (81 bars/day)",
+   "context": "About 100+ bars, 3 legs up and 3 down, often 2-3 days",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "About 100+ bars, three legs up and three down, often 2-3 days on the 5-minute chart (81 bars a day), so the same chart is often bull, bear and range at once",
+   "id": "courses-brooks-trading-course-lessons-45a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade the segment in front of you",
+   "timeframe": "5-min",
+   "context": "5-min bear channel inside multi-day broad bull channel",
+   "entry": "Trade as bear channel using today's and yesterday's patterns; a huge bull bar can set up higher low MTR",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A 5-minute bear channel inside a multi-day broad bull channel is traded as a bear channel, using today's and yesterday's patterns; a single huge bull bar can then set up a higher low MTR",
+   "id": "courses-brooks-trading-course-lessons-45a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Use higher timeframe for multi-day channels",
+   "timeframe": "60-min/daily",
+   "context": "Broad channel usually tight on higher timeframe",
+   "entry": "",
+   "stop": "",
+   "exit": "Manage buy-and-hold swings on higher timeframe chart",
+   "avoid": "Trading multi-day patterns on 5-min",
+   "quote": "Manage buy-and-hold swings on that chart, and trade multi-day patterns on the 60-minute rather than the 5-minute chart",
+   "id": "courses-brooks-trading-course-lessons-45a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

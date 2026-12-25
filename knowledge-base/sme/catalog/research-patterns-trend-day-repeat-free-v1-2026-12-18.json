@@ -1,0 +1,204 @@
+{
+ "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+ "hash": "a710eb1573089c86",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:40:15+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source does not describe the actual trend-day repeat entry signal, nor how 'free' differs from 'free_tight'; rule details are in knowledge-base/strategies/trend_repeat_free/README.md. Other five ETFs table is empty (no results for XLK, XLF, XLE, UNG, GLD). 2025-2026 holdout not read. Net-by-year shows wide swings (free: -$1,748 to +$2,272).",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Trend-day repeat (free, no one-index-bet limit) failed history test",
+   "timeframe": "intraday, 2016-2024 design years",
+   "context": "Risk 0.05% ($50), fixed 2R target (0.1%, $100), stop never moves, up to 30 trades/day, costs counted",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Rule stays off; no re-tuning",
+   "quote": "FAILED: no version passed every check. The rule stays off; no re-tuning.",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-01",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overfitting check: PBO 0.68 vs needed <0.2",
+   "timeframe": "2016-2024",
+   "context": "2 versions tested; 3491 trials counted for deflated Sharpe; deflated Sharpe 0.00 for both",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "PBO across the 2 versions: 0.68 (needs under 0.2). Trials counted for deflated Sharpe: 3491.",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-02",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Version 'free' results ($100k)",
+   "timeframe": "2016-2024",
+   "context": "Net -$2,036 on 3270 trades, 38% win rate (needed 38%), 4/9 years up, beat random 48%; avg win $66, avg loss -$41",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| free | -$2,036 | 3270 | 38% | -$1 | 4/9 | 48% | 0.00 | ok | no |",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-03",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Version 'free_tight' results ($100k)",
+   "timeframe": "2016-2024",
+   "context": "Net $27 on 575 trades, 32% win rate (needed 32%), 4/9 years up, beat random 57%; avg win $91, avg loss -$43",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| free_tight | $27 | 575 | 32% | $0 | 4/9 | 57% | 0.00 | ok | no |",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-04",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "$10k account: free_tight small positive",
+   "timeframe": "2016-2024",
+   "context": "$5 risk, $10 target; free -$159 (4/9 years, 47% beat random); free_tight +$118 on 582 trades, 6/9 years up, 85% beat random; still part of failed verdict",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| free_tight | $118 | 582 | 6/9 | 85% |",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-05",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Profit comes only from strong trend days; other days lose it back",
+   "timeframe": "intraday",
+   "context": "Strong trend day = open to close 1%+, close in outer fifth of range. free: +$31,081 on 772 strong ETF-days, -$33,117 on other days. free_tight: +$5,426 vs -$5,399",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Non-trend days erase the edge",
+   "quote": "| free | 772 | $31,081 | -$33,117 | stop loss 1753, flat by the close 1011, profit target 504, session end 2 |",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-06",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Exits mostly stop losses; 2R target rarely hit",
+   "timeframe": "intraday",
+   "context": "free: 1753 stop, 1011 flat by close, 504 target; free_tight: 367 stop, 127 target, 81 flat by close",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| free_tight | 199 | $5,426 | -$5,399 | stop loss 367, profit target 127, flat by the close 81 |",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-07",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Engine cost filter: skip if round-trip cost >10% of risk budget",
+   "timeframe": "intraday",
+   "context": "With $50 risk, signals with round-trip costs ~$5-7 were turned down; with $5 risk, costs ~$0.51-0.69 turned down (many more rejections at small size)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trades where round-trip costs exceed 10% of the risk budget",
+   "quote": "round-trip costs $6.16 are over 10% of the $50 risk budget 17",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-08",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Cost per trade ~1% of target",
+   "timeframe": "intraday",
+   "context": "$1 cost a trade at $100k, cost share of target 1%; break-even win rate equaled actual win rate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Win rate needed = the break-even win rate for the actual average win and loss after costs (33% if a win were exactly twice a loss).",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-09",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random-walk gate passed for both versions",
+   "timeframe": "",
+   "context": "free: 1384 trades, $509, 72% beat random; free_tight: 189 trades, -$264, 44%",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "| free | 1384 | $509 | 72% | yes |",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-10",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Nil's limits unchanged; nothing live without his signature",
+   "timeframe": "",
+   "context": "Risk per trade, $150 hard cap, 12-trade daily setting, 1% day stop, 10% halt changed only in memory for test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "this test changes them only in memory and nothing goes live without his signature.",
+   "id": "research-patterns-trend-day-repeat-free-v1-2026-12-18-11",
+   "source": "knowledge-base/research/patterns/trend-day-repeat-free-v1-2026-12-18.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

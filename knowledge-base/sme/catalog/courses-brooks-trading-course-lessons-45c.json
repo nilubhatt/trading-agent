@@ -1,0 +1,394 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+ "hash": "590df650ff657980",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:04:06+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All examples are Emini 5-min; no ETF tests are reported, and every candidate rule is untested. The 60% figures are Brooks's estimates, not measured results. Stops and targets are unspecified for several buy setups (double-bottom second signal, High 1, triangle buys), and for the bears' new-high short. Bar windows and R20 conversions are the note-taker's (O). The lesson gives no rules for news, time of day or instrument-specific behavior. It also leaves unresolved whether the P4 trigger is any lower swing low or a break of the major higher low or trend start, and how Low 2 shorts at 2R and swing holds fit the F55b 1R cap.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Most reversals in a broad bull channel fail",
+   "timeframe": "5-min intraday",
+   "context": "Broad bull channel: a weak trend, but still a trend. HH major trend reversals, wedge tops, double tops and expanding-triangle tops all failed on the 9-day example.",
+   "entry": "Bulls buy the failed top",
+   "stop": "Or hold the long with a wide stop",
+   "exit": "",
+   "avoid": "Do not assume a top pattern will reverse the channel",
+   "quote": "A broad bull channel is a weak trend, but still a trend, and markets have inertia.",
+   "id": "courses-brooks-trading-course-lessons-45c-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Always In Short legs live inside the channel",
+   "timeframe": "5-min intraday",
+   "context": "Strong selloffs (even 5 bear bars closing near their lows, or a second-leg trap) while price holds above the major higher low or the bull trend's start",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Selling too low after big up, big down, which means sideways",
+   "quote": "Strong selloffs, even 5 bear bars closing near their lows or a second-leg trap, are usually bear legs in a range while price holds above the major higher low or the bull trend's start.",
+   "id": "courses-brooks-trading-course-lessons-45c-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel survives deep selloffs above trend start",
+   "timeframe": "5-min intraday",
+   "context": "It is still a broad bull channel while every bear swing stays above the bottom of the whole bull trend. This is looser than 45B's major-higher-low trend-state test.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "he says the market can still be a broad bull channel as long as every bear swing stays above the bottom of the whole bull trend, even after very deep selloffs.",
+   "id": "courses-brooks-trading-course-lessons-45c-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Major higher low definition softened",
+   "timeframe": "5-min intraday",
+   "context": "A major higher low usually, not always, breaks to a new high",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At 10:11 Brooks defines a major higher low as one that breaks to a new high, then softens it to \"usually breaks to a new high\".",
+   "id": "courses-brooks-trading-course-lessons-45c-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel evolution",
+   "timeframe": "5-min intraday",
+   "context": "Trend lines are redrawn flatter. Sequence: tight channel, then broad channel, then range, then eventually bear trend.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trend lines get redrawn flatter, and tight channel becomes broad channel, then range, then eventually bear trend.",
+   "id": "courses-brooks-trading-course-lessons-45c-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Three pushes and wedge top",
+   "timeframe": "5-min intraday",
+   "context": "About 3 pushes are needed to call a broad channel, and 3 pushes are also a wedge. A failed breakout above a double top counts as a wedge top.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Three pushes are usually needed to call it a broad channel, and three pushes are also a wedge. A failed breakout above a double top counts as a wedge top",
+   "id": "courses-brooks-trading-course-lessons-45c-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Diagnose early, trade what is clear",
+   "timeframe": "5-min intraday",
+   "context": "Early diagnosis of the market-cycle phase gives an earlier entry, a closer stop and more profit potential",
+   "entry": "When the pattern is unclear, take only the clear setups",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unclear patterns",
+   "quote": "Early diagnosis gives an earlier entry, a closer stop and more profit potential. When the pattern is unclear, take the clear setups",
+   "id": "courses-brooks-trading-course-lessons-45c-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Second buy signal after failed breakout below double bottom",
+   "timeframe": "5-min intraday",
+   "context": "Not clearly a broad bull channel; a double bottom whose breakout below fails",
+   "entry": "Buy the second buy signal",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "second signal after a failed breakout below a double bottom",
+   "id": "courses-brooks-trading-course-lessons-45c-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the close of a strong bull breakout",
+   "timeframe": "5-min intraday",
+   "context": "Strong bull breakout with a follow-through bar",
+   "entry": "Buy the bar close",
+   "stop": "Wider stop, below the bull leg",
+   "exit": "Measured move from the first breakout bar's open to the last close",
+   "avoid": "",
+   "quote": "buy the close of a strong breakout, which is higher probability but needs a wider stop; the target is a measured move from the first breakout bar's open to the last close",
+   "id": "courses-brooks-trading-course-lessons-45c-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy bear close at 50% pullback",
+   "timeframe": "5-min intraday",
+   "context": "Broad bull channel treated as a bull trend; pullback to about 50% of a strong breakout (exhaustion gap)",
+   "entry": "Buy the bear bar close; higher probability buying above a bull bar (micro double bottom)",
+   "stop": "Below the strong breakout",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "Broad Bull Channel: Is Bull Trend So Buy: buy the bear close at a 50% pullback (exhaustion gap), stop below the strong breakout; higher probability above a bull bar (micro double bottom)",
+   "id": "courses-brooks-trading-course-lessons-45c-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "High 1 after bull flag breakout; triangle buy above bull bar",
+   "timeframe": "5-min intraday",
+   "context": "Broad bull channel: a bull flag breakout, or a triangle",
+   "entry": "High 1 buy after the bull flag breakout; buy stop above a bull bar in the triangle",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "High 1 after a bull flag breakout; triangle buys above bull bars",
+   "id": "courses-brooks-trading-course-lessons-45c-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bears sell the next new high like last time, scaling in",
+   "timeframe": "5-min intraday",
+   "context": "After a deep pullback or Always In Short; the last strong breakout pulled back below its breakout point",
+   "entry": "Limit sell at the next new high. Add the second entry at least 1 minimum scalp higher, better 2-3x (Emini: 1 pt min, 2-5 pt spacing).",
+   "stop": "Not specified",
+   "exit": "Unit 1 out at breakeven, unit 2 at a profit; some hold part to the close",
+   "avoid": "Selling right after a strong bull bar (Brooks waits)",
+   "quote": "If the last strong breakout pulled back below its breakout point, bears sell the next new high with limit orders and scale in higher. The second entry is at least one minimum scalp higher, better 2-3 times that.",
+   "id": "courses-brooks-trading-course-lessons-45c-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bulls take profits at new highs in stairs",
+   "timeframe": "5-min intraday",
+   "context": "Stairs pattern in a broad channel: bulls are less confident and take profits at new highs",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "stairs, bulls less confident and take profits at new highs",
+   "id": "courses-brooks-trading-course-lessons-45c-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60%: 1-3 more bars after wedge bottom",
+   "timeframe": "5-min intraday",
+   "context": "Wedge bottom with bull closes (Brooks's estimate, not a test result)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60% for 1-3 more bars up after a wedge bottom with bull closes",
+   "id": "courses-brooks-trading-course-lessons-45c-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60%: small profit on stop entry above outside up bar",
+   "timeframe": "5-min intraday",
+   "context": "Stop entry above an outside up bar, or a second entry (Brooks's estimate)",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60% for a small profit on a stop entry above an outside up bar or a second entry",
+   "id": "courses-brooks-trading-course-lessons-45c-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "60%: measured move after breakout with follow-through",
+   "timeframe": "5-min intraday",
+   "context": "Bull breakout followed by a follow-through bar (Brooks's estimate); terrible follow-through is the alternative",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "60% for a measured move after a bull breakout with follow-through",
+   "id": "courses-brooks-trading-course-lessons-45c-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Low 2 short after 5 strong bull bars only for scalp or 2x risk",
+   "timeframe": "5-min intraday",
+   "context": "5 strong bull bars in a channel that is not clearly broad; a Low 2 short there is low probability",
+   "entry": "Low 2 short; higher-probability bears instead sell the close of the 3rd consecutive bear bar",
+   "stop": "Not specified",
+   "exit": "Scalp, or hold for 2x risk",
+   "avoid": "Taking the Low 2 short for a normal target",
+   "quote": "It is OK only for a scalp or if held for 2x risk; higher-probability bears wait to sell the 3rd consecutive bear close",
+   "id": "courses-brooks-trading-course-lessons-45c-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bad follow-through after new high / late-triangle final flag",
+   "timeframe": "5-min intraday",
+   "context": "New high with poor follow-through, or a late triangle in the bull trend",
+   "entry": "Bears scalp",
+   "stop": "Not specified",
+   "exit": "Bulls take profits below a Low 2 or on the 3rd-4th bear close. A late-triangle breakout lasts 3-5 bars, then returns to the apex.",
+   "avoid": "",
+   "quote": "Bulls take profits below a Low 2 or on the 3rd-4th bear close, and bears scalp. Late triangles become final bull flags: the breakout lasts 3-5 bars, then returns to the apex",
+   "id": "courses-brooks-trading-course-lessons-45c-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "5 bear bars: Always In Short but still a higher low",
+   "timeframe": "5-min intraday",
+   "context": "After a breakout, 5 bear bars make many traders Always In Short, yet the low can still be a higher low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "5 bear bars Always In Short for many but still a higher low",
+   "id": "courses-brooks-trading-course-lessons-45c-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Trapped buy-the-close bulls add above a bull bar",
+   "timeframe": "5-min intraday",
+   "context": "Bulls who bought the close are trapped in a pullback to a higher low",
+   "entry": "Add long above a bull bar at the higher low",
+   "stop": "Not specified",
+   "exit": "Exit the first entry at breakeven; bears cover at the same place",
+   "avoid": "",
+   "quote": "at the higher low, to exit the first entry at breakeven. Bears cover at the same place",
+   "id": "courses-brooks-trading-course-lessons-45c-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scale-ins average into losers",
+   "timeframe": "5-min intraday",
+   "context": "Bears adding higher and bulls adding lower are averaging into losers. They must be pre-budgeted, with one shared stop and total risk <= $100.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unplanned adds",
+   "quote": "Bears adding higher (bl-45C-039, -041) and trapped bulls adding lower (bl-45C-052) are averaging into losers.",
+   "id": "courses-brooks-trading-course-lessons-45c-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Point figures come from Emini bars",
+   "timeframe": "5-min intraday",
+   "context": "The 1-pt minimum scalp and 2-5 pt spacing assume 5-pt Emini bars. The R20 conversions are the note-taker's and unverified on ETFs.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Using point values directly on ETFs",
+   "quote": "Brooks's 1-point minimum and 2-5 points come from 5-point Emini bars. R20 conversions are ours (O) and need checking on ETFs",
+   "id": "courses-brooks-trading-course-lessons-45c-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stop when holding through failed tops",
+   "timeframe": "5-min intraday",
+   "context": "A very wide stop below the major higher low can exceed the risk the $100 sizing assumes",
+   "entry": "",
+   "stop": "Size the position from the wide stop",
+   "exit": "",
+   "avoid": "Widening the stop later",
+   "quote": "Size from that wide stop, never widen it later.",
+   "id": "courses-brooks-trading-course-lessons-45c-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No limit sell right after a strong bull bar",
+   "timeframe": "5-min intraday",
+   "context": "Selling prior highs in a bull phase",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit-selling a new high immediately after a good bull signal bar",
+   "quote": "Brooks himself waits after a strong bull bar (bl-45C-037), which supports a filter that blocks the limit sell right after a good bull signal bar.",
+   "id": "courses-brooks-trading-course-lessons-45c-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/45C.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

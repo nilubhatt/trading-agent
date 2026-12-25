@@ -1,0 +1,266 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+ "hash": "13b48bdba60fb1c8",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:07:46+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All figures are Brooks's Emini examples (points, 15/60-min, multi-day); ETF translation (R20) and the candidate-rule thresholds are the note-taker's own and untested. The 5-bar failure window is rough. No tested results on our ETFs. Minor vs major high definition is qualitative. Conflicts with rules.md (P4 trigger, 80% vs 50/50 range breakouts, counter-bar close entry, HTF bias) unresolved.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "50% pullback limit short in bear trend",
+   "timeframe": "5-min (Brooks used Emini 15-min/5-min)",
+   "context": "Bear trend / bear channel; after strong selloff or in tight channel",
+   "entry": "Sell limit at 50% retracement of last bear leg, or sell stop below a bear bar on reversal down",
+   "stop": "Above the leg's high (major lower high)",
+   "exit": "At or below prior low (1:1)",
+   "avoid": "",
+   "quote": "In a bear trend a new low is more likely than a move above a major lower high, about 60% vs 40%, so a limit short at 50% with the stop above the leg's high has a positive Trader's Equation.",
+   "id": "courses-brooks-trading-course-lessons-46e-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell zone: middle third of last bear leg",
+   "timeframe": "5-min",
+   "context": "After strong selloff or in a tight bear channel",
+   "entry": "Sell rallies into middle third of last bear leg: limit at 50% or stop below a bear bar on reversal down; most traders should use stop entry",
+   "stop": "Above most recent major lower high",
+   "exit": "At/below prior low",
+   "avoid": "",
+   "quote": "bears sell rallies into the middle third of the last bear leg, either with a limit at 50% or with a stop below a bear bar on a reversal down.",
+   "id": "courses-brooks-trading-course-lessons-46e-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Top-third sell zone when channel looks like a range",
+   "timeframe": "5-min",
+   "context": "Broad bear channel where rallies exceed 50% and prior highs",
+   "entry": "Limits above prior highs or at 50-70% retracement, or stop entry when upper third turns down (preferred for most traders)",
+   "stop": "Above most recent major lower high",
+   "exit": "At/below prior low",
+   "avoid": "",
+   "quote": "When the channel looks like a range (rallies above 50% and above prior highs), they sell the top third instead: limits above prior highs or at 50-70%, or a stop entry when the upper third turns down.",
+   "id": "courses-brooks-trading-course-lessons-46e-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Broad bear channel: sell pullbacks, not breakouts to new lows",
+   "timeframe": "5-min",
+   "context": "Broad bear channel (weakest bear trend)",
+   "entry": "Prefer deep pullbacks for entry",
+   "stop": "Above most recent major lower high",
+   "exit": "",
+   "avoid": "Selling breakout below prior low; sellers at new lows are mostly stopped-out bulls",
+   "quote": "Selling a breakout to a new low is allowed, but the deep pullbacks give better prices, and most traders do not sell those breakouts.",
+   "id": "courses-brooks-trading-course-lessons-46e-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Short profit-taking at prior low",
+   "timeframe": "5-min",
+   "context": "Short in broad bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "Limit at or below prior low; or on reversal up (micro double bottom or second-entry buy); or end of session",
+   "avoid": "",
+   "quote": "Every prior low is a profit-taking zone. Bears exit with a limit at or below it, on a reversal up (especially a micro double bottom or a second-entry buy), or at the end of the session.",
+   "id": "courses-brooks-trading-course-lessons-46e-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bull scalp at prior low in bear channel",
+   "timeframe": "5-min",
+   "context": "Broad bear channel at prior low",
+   "entry": "Buy at prior low for scalp",
+   "stop": "",
+   "exit": "Scalp",
+   "avoid": "",
+   "quote": "Bulls buy the same spot for scalps",
+   "id": "courses-brooks-trading-course-lessons-46e-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement and trailing in bear channel",
+   "timeframe": "5-min",
+   "context": "Short in bear channel",
+   "entry": "",
+   "stop": "Above most recent major lower high; move down after each strong breakout to new low. High is minor if selloff from it lacks consecutive big bear bars and no strong new low",
+   "exit": "",
+   "avoid": "",
+   "quote": "The stop goes above the most recent major lower high and moves down after each strong breakout to a new low.",
+   "id": "courses-brooks-trading-course-lessons-46e-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Tight vs wide stops similar profit",
+   "timeframe": "any",
+   "context": "When two stops are both reasonable",
+   "entry": "",
+   "stop": "Either tight or wide",
+   "exit": "",
+   "avoid": "",
+   "quote": "When two stops are both reasonable, either is fine: tight and wide make about the same money over 10 trades.",
+   "id": "courses-brooks-trading-course-lessons-46e-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Re-entry after being stopped out",
+   "timeframe": "5-min",
+   "context": "Stopped out but bear channel still valid",
+   "entry": "Sell next reversal down; late in day sell close after bear bar and its follow-through",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A stopped-out bear sells the next reversal down. Late in the day, the re-entry is selling the close after a bear bar and its follow-through",
+   "id": "courses-brooks-trading-course-lessons-46e-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell sharp rallies stalling in sell zone",
+   "timeframe": "5-min",
+   "context": "Deep rally / buy vacuum in broad bear channel, may turn Always In Long",
+   "entry": "Sell close of big bull bars in sell zone; sell double top at last lower high",
+   "stop": "Above major lower high (per stop rule)",
+   "exit": "",
+   "avoid": "",
+   "quote": "Bears sell the close of big bull bars there and sell double tops at the last lower high",
+   "id": "courses-brooks-trading-course-lessons-46e-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Every range in bear trend is bear flag holding failed bottom",
+   "timeframe": "5-min",
+   "context": "Ranges inside broad bear channel, breakout mode ~50/50, slight bear edge with lower highs",
+   "entry": "Bears sell sharp breakout after failed bottom for measured move",
+   "stop": "",
+   "exit": "Measured move down",
+   "avoid": "",
+   "quote": "Every range held a bottom (triangle, expanding triangle, wedge, DB higher-low MTR) that failed. The stopped-out bulls gave up, which made sharp breakouts that bears sold for a measured move.",
+   "id": "courses-brooks-trading-course-lessons-46e-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Day traders trade both sides on 5-min",
+   "timeframe": "5-min vs higher TF",
+   "context": "Multi-day bear channel",
+   "entry": "Day traders buy Always-In-Long rallies",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "On the 5-min chart, buying is about as profitable as selling, and day traders buy the Always-In-Long rallies",
+   "id": "courses-brooks-trading-course-lessons-46e-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "75% of bear breakouts below bear channel fail",
+   "timeframe": "Highest TF showing the channel",
+   "context": "Breakout below bear channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Assuming breakout below channel continues; window of ~5 bars is rough (inset showed 9 bars on 60-min)",
+   "quote": "About 75% of bear breakouts below a bear channel fail and test the channel top, usually within about 5 bars on the highest timeframe showing the channel.",
+   "id": "courses-brooks-trading-course-lessons-46e-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Strong breakout (25% case) and negative-gap measured move",
+   "timeframe": "5-min",
+   "context": "Strong bear breakout below channel; first pullback slightly overlaps breakout point",
+   "entry": "Trade like any breakout",
+   "stop": "",
+   "exit": "Measured move projected from midpoint of the overlap",
+   "avoid": "",
+   "quote": "In the 25% case, a strong breakout is traded like any breakout, and a negative gap still projects a measured move.",
+   "id": "courses-brooks-trading-course-lessons-46e-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Bear channel end: higher highs exit shorts",
+   "timeframe": "5-min",
+   "context": "Bear channel is a bull flag, 75% becomes bull trend or big range",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit shorts and stop selling on higher highs; higher lows mean bull channel",
+   "avoid": "",
+   "quote": "A bear channel is a bull flag (75% bull trend or big range). Higher highs mean exiting shorts and stopping selling; higher lows mean a bull channel",
+   "id": "courses-brooks-trading-course-lessons-46e-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Wide stops force tiny size",
+   "timeframe": "5-min",
+   "context": "Broad channel with $100 risk cap",
+   "entry": "",
+   "stop": "Never widen later",
+   "exit": "",
+   "avoid": "Stops far above major lower high may fail cost check",
+   "quote": "Under the $100 rule that means very small size, and it may fail #7's cost check. Never widen them later.",
+   "id": "courses-brooks-trading-course-lessons-46e-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46E.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

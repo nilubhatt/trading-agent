@@ -1,0 +1,188 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+ "hash": "a0b2555789378dde",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:19:22+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All rules are untested candidates; no test results reported. Tick values are Emini; ETF conversions (0.3-0.5 x R20) and numeric thresholds (big bar >=2xR20, near resistance <=0.5xR20, doji body <=25%) are the notetaker's, not Brooks's. Strong-trend-day test is undefined in source. Start window has three slightly different wordings (12:00-12:35 vs ~12:30). Charts are Emini 81 bars mapped to 78 ETF bars. No instrument-specific guidance for sectors or commodities; % sizing not addressed.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Buy-the-close / sell-the-close late run (BTC/STC)",
+   "timeframe": "5-minute, final hour",
+   "context": "Late trend run toward a resistance (BTC) or support (STC) level; best start 12:00-12:35 PT (bars 67-74), usually ~12:30 PT",
+   "entry": "Find the level first; enter at a bar close early in the run, on run bar 3-4; 1-3 close entries (usually 1-2)",
+   "stop": "Exit 1 tick below a bear bar with real body closing on its low (STC: above bull bar closing on its high), or 3-5 ticks below a bull bar",
+   "exit": "Be ready to exit after bars 4-6; take profits when the level is reached; big bar after 5-6 bars at resistance = likely end",
+   "avoid": "Entering on bar 6-7, adding as price nears the level, runs starting too late (few bars left)",
+   "quote": "Find the level first, buy or sell early in the run, and stop adding as price nears it",
+   "id": "courses-brooks-trading-course-lessons-48j-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "BTC/STC are vacuum tests of a level",
+   "timeframe": "5-minute, end of day",
+   "context": "Level may be prior high/low, double-top lower high, measured-move target, channel line, or the open",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A BTC rally is always pulled toward resistance and an STC selloff toward support, even when the level is not obvious",
+   "id": "courses-brooks-trading-course-lessons-48j-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Magnet accelerates then switches off",
+   "timeframe": "5-minute, end of day",
+   "context": "Near target, opposite traders step aside and HFTs push a few ticks, often a big bar at the level",
+   "entry": "",
+   "stop": "",
+   "exit": "Once reached, expect breakout, reversal or range; take profits",
+   "avoid": "",
+   "quote": "Once it is reached, expect a breakout, reversal or range and take profits",
+   "id": "courses-brooks-trading-course-lessons-48j-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Mechanical BTC exit",
+   "timeframe": "5-minute",
+   "context": "In a BTC run (mirror for STC)",
+   "entry": "",
+   "stop": "1 tick below a bear bar with real body closing on its low (not a small doji), or 3-5 ticks below a bull bar depending on run size",
+   "exit": "Always exit below a strong bear bar; 4-5 tick drop below the bear bar means run is over",
+   "avoid": "Treating a small bear doji as an exit signal",
+   "quote": "In a BTC run, exit 1 tick below a bear bar (one with a real body closing on its low, not a small doji), or 3-5 ticks below a bull bar depending on the size of the run. Always exit below a strong bear bar.",
+   "id": "courses-brooks-trading-course-lessons-48j-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Run bar-count limits",
+   "timeframe": "5-minute",
+   "context": "Late BTC/STC runs last 4-6 bars",
+   "entry": "Enter on bar 3-4 (takes 2-3 bars to believe); sell one or two closes, not every close",
+   "stop": "",
+   "exit": "Be ready to exit after bars 4-6",
+   "avoid": "Entering on bar 6 or 7",
+   "quote": "It takes 2-3 bars to believe in the run, so enter on bar 3-4. Sell one or two closes, not every close. Do not enter on bar 6 or 7",
+   "id": "courses-brooks-trading-course-lessons-48j-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Start time decides whether a run lasts",
+   "timeframe": "5-minute",
+   "context": "Run starting ~11:00 PT (bar 55) on sideways or opposite-trend day is a climax ending within ~5 bars; strong trend days excepted (with-trend run at 11:00 PT can be swung)",
+   "entry": "Prefer runs starting 12:00-12:35 PT (15:00-15:35 ET, bars 67-74)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Early climax runs on non-trend days; runs starting with only a few bars left",
+   "quote": "A run starting around 11:00 PT on a sideways or opposite-trend day is a climax that usually ends within about 5 bars. One starting with only a few bars left is too late.",
+   "id": "courses-brooks-trading-course-lessons-48j-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fading the end of a run is rare",
+   "timeframe": "5-minute",
+   "context": "Selling where BTC bulls exit or buying where STC bears exit",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "For experienced traders only",
+   "quote": "works about once or twice a month and is for experienced traders only",
+   "id": "courses-brooks-trading-course-lessons-48j-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late tight range is a no-trade zone",
+   "timeframe": "5-minute, final hour",
+   "context": "Day ending in tight-range limit-order market; bars big and reverse fast; traders tired",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Any trade: bad risk/reward and bad probability; sideways in final hour means wait for tomorrow",
+   "quote": "Sideways in the final hour means no good trades for the rest of the day: wait for tomorrow",
+   "id": "courses-brooks-trading-course-lessons-48j-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Late range trades need widest stop",
+   "timeframe": "5-minute, final hour",
+   "context": "If trading a late range anyway",
+   "entry": "",
+   "stop": "About a measured move beyond the range; signal-bar stop reasonable only for two-legged 50% pullback in bull trend",
+   "exit": "",
+   "avoid": "Tight stops (almost always hit); selling a late high in a bull trend",
+   "quote": "Tight stops almost always get hit; the slide puts the stop about a measured move beyond the range.",
+   "id": "courses-brooks-trading-course-lessons-48j-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Final-hour order types",
+   "timeframe": "5-minute, final hour",
+   "context": "Final hour",
+   "entry": "Only on the close (market) or with a stop in trend direction, e.g., buy stop as bull pullback resumes",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit orders and counter-trend entries at end of day",
+   "quote": "Enter only on the close (market) or with a stop, in the trend's direction, for example a buy stop as a bull pullback resumes",
+   "id": "courses-brooks-trading-course-lessons-48j-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Conflict with no-signal-after-15:00 guardrail",
+   "timeframe": "5-minute",
+   "context": "Best start window begins at 15:00 ET; guardrail would exclude lasting BTC/STC trades and keep only early climaxes",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Under the guardrail every lasting BTC/STC trade in 48J is excluded, and only the early runs he calls climaxes (bars 55-66) remain.",
+   "id": "courses-brooks-trading-course-lessons-48j-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48J.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "source": "knowledge-base/strategies/overnight_sizing/README.md",
+ "hash": "fe6d239c866e5aaa",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:47:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Annual dollars/years up for each standalone size not given here (in separate report). Auction price impact and taxes excluded from costs. 2025-2026 data locked/untested. No intraday stop possible overnight. Not deployed; requires Nil's guardrail change and sign-off.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Overnight trend hold (ON rule)",
+   "timeframe": "5-minute bar entry, daily trend filter, overnight hold",
+   "context": "Fund in up-trend: 15:55 price above 100-day average and the average higher than 20 sessions earlier",
+   "entry": "Buy at the 15:55 bar open",
+   "stop": "None intraday; nothing can stop a loss while market is closed",
+   "exit": "Sell at next session's first open",
+   "avoid": "Days not in up-trend; paper currently must be flat by close until Nil signs a change",
+   "quote": "On a session the fund is in an up-trend (15:55 price above its 100-day average, the average higher than\ntwenty sessions earlier), buy at the 15:55 open, sell at the next session's first open.",
+   "id": "strategies-overnight-sizing-readme-01",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ON rule failed random-entry check",
+   "timeframe": "overnight",
+   "context": "Fresh list 1 test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The rule FAILED the\nrandom-entry check in fresh list 1 (random nights earned as much): it is paid for owning the market, not for timing.",
+   "id": "strategies-overnight-sizing-readme-02",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Sizing room rule for overnight hold",
+   "timeframe": "overnight",
+   "context": "$100k account; defined before run",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Sizes where worst data night >=0.5% of account or 1987-size night >=5%",
+   "quote": "the worst night in the data under 0.5% of the account, and a 1987-size night under 5% (half the 10% stop).",
+   "id": "strategies-overnight-sizing-readme-03",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Size pick: $5,000 per fund",
+   "timeframe": "overnight",
+   "context": "2016-2024 design years",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Larger sizes fail room rule",
+   "quote": "Pick by the rule above: **$5,000 a fund** ($15,000 overnight in all). Worst night in the data -$494 (Feb 24 2020);\n  a March-2020-size night -$1,654; a 1987-size night -$3,000. Larger sizes fail the room rule.",
+   "id": "strategies-overnight-sizing-readme-04",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined with QQQ pair results",
+   "timeframe": "intraday + overnight",
+   "context": "QQQ pair as traded live plus $5k/fund overnight",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With the QQQ pair as it trades live: $2,749 a year, up 9 of 9 years, worst drop -$1,360 (smaller than the pair alone,\n  -$1,821), Sharpe 1.98 (pair alone 1.44); no day over 1%; 10% stop never hit.",
+   "id": "strategies-overnight-sizing-readme-05",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "QQQ",
+    "SPY",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Every-night hold without trend check",
+   "timeframe": "overnight",
+   "context": "$15,000 a fund, no trend filter",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Holding every night without trend filter",
+   "quote": "Every night instead of the trend check ($15,000 a fund): $5,262 a year but worst drop -$15,617 and the 10% stop hit\n  on Mar 16 2020; the trend check kept the hold out of March 2020.",
+   "id": "strategies-overnight-sizing-readme-06",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Close fill vs 15:55 bar fill",
+   "timeframe": "overnight",
+   "context": "$15,000 a fund",
+   "entry": "Market-on-close at 4:00 vs 15:55 bar open",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fills: buying at the 4:00 close made slightly more than the tested 15:55 bar ($37,212 vs $35,316 at $15,000 a fund).",
+   "id": "strategies-overnight-sizing-readme-07",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "1% day stop blind to overnight gaps",
+   "timeframe": "overnight",
+   "context": "Live system stop logic",
+   "entry": "",
+   "stop": "10% drawdown sees open gap; 1% day stop does not",
+   "exit": "",
+   "avoid": "",
+   "quote": "The 1% day stop does not: the day's starting value is taken after the gap, so a night's loss never counts toward it,\n  and nothing can stop a loss while the market is closed.",
+   "id": "strategies-overnight-sizing-readme-08",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Locked flatten guardrail",
+   "timeframe": "intraday",
+   "context": "guardrails.py",
+   "entry": "",
+   "stop": "",
+   "exit": "Flatten by 15:55 ET",
+   "avoid": "Editing without Nil's explicit decision",
+   "quote": "guardrails.py: FLATTEN_BY_ET = 15:55 is a locked guardrail (\"No overnight risk\"). The repo rules forbid editing it;",
+   "id": "strategies-overnight-sizing-readme-09",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Order types needed for sleeve",
+   "timeframe": "overnight",
+   "context": "broker.py only sends market/day orders",
+   "entry": "MOC order before 3:50 PM ET",
+   "stop": "",
+   "exit": "OPG order before 9:28 AM ET or market at 9:30",
+   "avoid": "",
+   "quote": "the sleeve needs a market-on-close order (in before 3:50 PM ET) and an\n  opening order (OPG, in before 9:28 AM ET) or a market order at 9:30.",
+   "id": "strategies-overnight-sizing-readme-10",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Correction: deflated Sharpe fails on old count",
+   "timeframe": "overnight",
+   "context": "Reuses up-trend rule from failed tests",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating fresh deflated Sharpe as support",
+   "quote": "its deflated Sharpe belongs on the old count: 0.66, a fail, not 1.00.",
+   "id": "strategies-overnight-sizing-readme-11",
+   "source": "knowledge-base/strategies/overnight_sizing/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  }
+ ]
+}

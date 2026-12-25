@@ -1,0 +1,282 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+ "hash": "4f22c877828ac280",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:17:29+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All rules are untested; numeric thresholds marked O are the note-taker's, not Brooks's. Stops/targets for MA flag setups unspecified. Gap-day split counts trend days of any start time. Brooks's examples are Emini, not these ETFs. No ETF-specific results. Two chart dates lack year; ~2 s unsampled.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Broad gap definition",
+   "timeframe": "5-minute",
+   "context": "Open vs prior day",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks counts an open beyond yesterday's final 5-minute bar as a gap, not only an open beyond yesterday's high or low",
+   "id": "courses-brooks-trading-course-lessons-48f-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Gap levels are magnets/targets",
+   "timeframe": "5-minute intraday",
+   "context": "Gap days",
+   "entry": "",
+   "stop": "",
+   "exit": "Targets: yesterday's high/low, final bar, close, closing range",
+   "avoid": "",
+   "quote": "Yesterday's high or low, the final bar, the close and the closing range are all targets.",
+   "id": "courses-brooks-trading-course-lessons-48f-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Gap-day outcome split",
+   "timeframe": "daily",
+   "context": "Gap days; gap reverses ~half the time; bigger gap gives only slight trend edge",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks's rough split for gap days: about 50% sideways, 25% bull trend, 25% bear trend",
+   "id": "courses-brooks-trading-course-lessons-48f-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade the bars, not the gap or news",
+   "timeframe": "5-minute",
+   "context": "After a gap open",
+   "entry": "Side decided by bars after the gap",
+   "stop": "",
+   "exit": "",
+   "avoid": "Picking side from gap or news",
+   "quote": "The bars after the gap decide the side",
+   "id": "courses-brooks-trading-course-lessons-48f-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Early consecutive trend bars rule out opposite trend day",
+   "timeframe": "5-minute, early bars",
+   "context": "3-5 big bull bars closing near highs (mirror for bear), even against a big gap",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Trend-day trades on the opposite side",
+   "quote": "Three to five big bull bars closing near their highs mean it is probably not a bear trend day, and the mirror holds for bear bars, even against a big gap",
+   "id": "courses-brooks-trading-course-lessons-48f-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bars 1-2 micro double top on gap days",
+   "timeframe": "5-minute, bars 1-2",
+   "context": "Gap day; bar 1 a bear bar; bar 2 goes up and back down, no higher high needed (mirror for gap downs/buys)",
+   "entry": "Sell stop below bar 2's low",
+   "stop": "Above the day's high",
+   "exit": "Not specified (candidate test: 2R)",
+   "avoid": "If the 4 bars before it are all bull bars",
+   "quote": "Bar 1 is a bear bar. Bar 2 goes up and back down (no higher high needed). Sell stop below bar 2's low (B). Stop above the day's high.",
+   "id": "courses-brooks-trading-course-lessons-48f-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Skip first reversal against strong run",
+   "timeframe": "5-minute",
+   "context": "Opening",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "First micro-DT short after 4 consecutive bull bars; first wedge buy in a tight bear channel",
+   "quote": "Skip the first micro-DT short after 4 consecutive bull bars, and skip the first wedge buy in a tight bear channel",
+   "id": "courses-brooks-trading-course-lessons-48f-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Entry order types on the open",
+   "timeframe": "5-minute",
+   "context": "Opening trades",
+   "entry": "Close of follow-through bar; stop beyond signal bar; limit sell at prior bar's high; neckline of bars 1-2 micro DT",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "sells below bear bars are higher probability than sells below bull bars",
+   "id": "courses-brooks-trading-course-lessons-48f-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exits on opening trades",
+   "timeframe": "5-minute",
+   "context": "Long after reversal",
+   "entry": "",
+   "stop": "Trail below latest pullback bar once reversal makes a new high",
+   "exit": "Exit long on bear bar closing near its low; exit at a final flag",
+   "avoid": "",
+   "quote": "Exit a long on a bear bar closing near its low",
+   "id": "courses-brooks-trading-course-lessons-48f-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trailing stop after new high",
+   "timeframe": "5-minute",
+   "context": "Reversal long making new high",
+   "entry": "",
+   "stop": "Below the latest pullback bar",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trail the stop below the latest pullback bar once a reversal makes a new high",
+   "id": "courses-brooks-trading-course-lessons-48f-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Average-range selloff reversal caps day",
+   "timeframe": "intraday/daily",
+   "context": "Selloff ~ average day's range that reverses",
+   "entry": "",
+   "stop": "",
+   "exit": "Cap reversal-long targets near opening-range high",
+   "avoid": "",
+   "quote": "A selloff of about an average day's range that reverses usually cannot get much above the early high and closes near the opening-range high, so the day is a doji.",
+   "id": "courses-brooks-trading-course-lessons-48f-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong early rally then sideways; trending TR day",
+   "timeframe": "5-minute",
+   "context": "Strong 30-60 min rally; or early range plus brief 3-5 bar breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A strong 30-60 minute rally often goes sideways for hours. An early range followed by a brief 3-5 bar breakout often becomes a trending trading range day",
+   "id": "courses-brooks-trading-course-lessons-48f-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-up pullback to MA: DB or wedge bull flag",
+   "timeframe": "5-minute, first hour",
+   "context": "Gap up and rally, then ~50% pullback to MA and day's low",
+   "entry": "Buy the double bottom or wedge bull flag (wedge = high 2 with three bottoms)",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "After a gap up and a rally, a pullback of about 50% to the MA and the day's low forms a double bottom or wedge bull flag to buy.",
+   "id": "courses-brooks-trading-course-lessons-48f-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Gap-down rally to MA: DT or wedge bear flag",
+   "timeframe": "5-minute, first hour",
+   "context": "Gap down then rally to just below MA",
+   "entry": "Sell DT or wedge bear flag; possible high of day; prefer bear signal bars",
+   "stop": "Not specified",
+   "exit": "Not specified",
+   "avoid": "",
+   "quote": "After a gap down and a rally, a double top or wedge bear flag just below the MA is a possible high of the day to sell",
+   "id": "courses-brooks-trading-course-lessons-48f-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Negative gaps mark small pullback trend",
+   "timeframe": "5-minute",
+   "context": "Rally that looks weak",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating it as a range leg",
+   "quote": "A rally that looks weak but leaves gaps or negative gaps between bars is probably a small pullback bull trend, not a leg in a range.",
+   "id": "courses-brooks-trading-course-lessons-48f-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Counter-example: gap down reversal became bull trend",
+   "timeframe": "5-minute",
+   "context": "Big gap down, big bear bar, immediate two big bull bars",
+   "entry": "Buy the close",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A big gap down, a big bear bar and an immediate reversal with two big bull bars became a buy-the-close bull trend for half the day",
+   "id": "courses-brooks-trading-course-lessons-48f-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Bar count units",
+   "timeframe": "5-minute",
+   "context": "Brooks uses Emini Pacific time charts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks's times are Pacific and his charts are Emini (81 bars). The ETF day has 78 bars, and the bar conversions are ours (O).",
+   "id": "courses-brooks-trading-course-lessons-48f-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/48F.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

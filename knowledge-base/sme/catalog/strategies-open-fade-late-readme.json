@@ -1,0 +1,160 @@
+{
+ "source": "knowledge-base/strategies/open_fade_late/README.md",
+ "hash": "653e5b7562f03b5a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:46:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Full report (open-fade-late-v1-2026-12-22.md) not included; only 4 trades so no win rate, cost or per-ETF breakdown given. Some quotes contain line breaks from the source formatting. Brooks context sources referenced but not reproduced.",
+ "items": [
+  {
+   "kind": "setup",
+   "name": "Late open fade (second entry from day's extreme toward the 09:30 open) - FAILED",
+   "timeframe": "5-minute, signal bars 55-72 (after 14:00)",
+   "context": "Daily trading range: >=5 of last 10 daily bodies <=40% of range, OR >=6 direction changes in last 10 close-to-close moves; at 14:00 close of bar 54 the 09:30 open lies in middle third of day's range. Ordinary sessions only.",
+   "entry": "Short: S1 = first good bear bar (close<open, body>=40% range, close lower third) with high >= day high-0.5xR20 and close >=1.0xR20 above open (not traded). S2 = later good bear bar within 10 bars, high >= day high-0.25xR20 and <= day high at S1+0.5xR20. Next bar closes below S2 low -> short at open of following bar. Long mirror. Latest entry 15:25 open.",
+   "stop": "1 cent above highest high since S1 (through trigger bar), never moves; risk 0.05% of account",
+   "exit": "Bar closes at/through the 09:30 open -> out at next bar open; else 15:55",
+   "avoid": "Skip if risk >1.5xR20, stop not above trigger close, or open less than 1x risk beyond trigger close; skip FOMC days, gaps >=1.5%, days after prior range >2.5x 20-day avg; one trade per ETF per day",
+   "quote": "Only 4 trades in nine years (needs 300): rule +$21 (2/9 years up, beat random 58%), control -$67. As pre-registered, the open-as-a-magnet idea is closed.",
+   "id": "strategies-open-fade-late-readme-01",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Result: open_fade_late failed, idea closed",
+   "timeframe": "5-minute, 2016-2024",
+   "context": "Pre-registered single trial Dec 21 2026, run Dec 22 2026",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "No re-tuning; no further fade-to-the-open variants",
+   "quote": "FAILED, final",
+   "id": "strategies-open-fade-late-readme-02",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Pre-check Q31 middle-third fade to open negative",
+   "timeframe": "5-minute, bars 27-52",
+   "context": "Trading-range daily days, fade held to 15:55",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "mean gross bps per trade IWM -3.6 (t -1.02), QQQ -6.1 (t -1.74), SPY -1.7 (t -0.53)",
+   "id": "strategies-open-fade-late-readme-03",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Strong first 30 minutes returns to open less than random walk",
+   "timeframe": "intraday",
+   "context": "Own open facts measurement",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "a strong first 30 minutes trades back to\n  the open on 54% of days vs 66% on a random walk, and the day closes on the other side of the open 26% vs 34%.",
+   "id": "strategies-open-fade-late-readme-04",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "O3f fade of strong first 30 min to open lost",
+   "timeframe": "intraday",
+   "context": "Earlier test",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "O3f (fade a strong first 30 minutes back to the open) lost everywhere",
+   "id": "strategies-open-fade-late-readme-05",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Early-extreme reversal failed: probe kept going",
+   "timeframe": "intraday after 11:00",
+   "context": "Fade day's extreme, target midpoint",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "117-129 of 191 trades hit the stop",
+   "id": "strategies-open-fade-late-readme-06",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for new strategy tests",
+   "timeframe": "2016-2024 design years",
+   "context": "Pre-registered gates",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Made money in at least 70% of the 9 years (7 of 9).",
+   "id": "strategies-open-fade-late-readme-07",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Minimum trade count",
+   "timeframe": "",
+   "context": "Pass rule 8",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At least 300 trades across the three ETFs.",
+   "id": "strategies-open-fade-late-readme-08",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass path: reviewers, vault run, paper on Nil's signature",
+   "timeframe": "",
+   "context": "After pass",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A pass earns the 3 independent reviewers, then ONE vault run (2025-2026), then paper only on Nil's\nsignature. A fail is final: no re-tuning",
+   "id": "strategies-open-fade-late-readme-09",
+   "source": "knowledge-base/strategies/open_fade_late/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

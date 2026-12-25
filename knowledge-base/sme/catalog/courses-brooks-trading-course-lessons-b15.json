@@ -1,0 +1,410 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+ "hash": "f235fcf33647be1a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:26:51+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source reports no test results; every candidate rule is untested. Thresholds marked (O) are the note-writer's own, not Brooks's: 3-bar waits, 10 bars after a climax, 0.5 x R20, 12-bar apex return, 20+ bars into a leg. Brooks's examples are mostly Emini, plus Bitcoin and FX; nothing is ETF-specific. Profit targets are vague: only a possible 10-20 bar swing, with 2R vs trail vs measured move still open. 'Tight trading range' and 'good context' are not defined numerically. The OO-only-with-signal-bar rule is slide text and was never spoken. Conflicts with rules.md remain open: strict vs inclusive outside bar, the ioi definition, entry beyond the last bar vs the pattern extreme, the EMA-side filter vs the body-side selector, and 80% vs 50% breakout failure.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Pattern definitions: ii, ioi, OO",
+   "timeframe": "5-minute (any time frame)",
+   "context": "Small sideways patterns. Inside bar: H[t]<=H[t-1] and L[t]>=L[t-1]. Outside bar (inclusive): H[t]>=H[t-1] and L[t]<=L[t-1]. ii = inside(t-1) and inside(t). ioi = outside(t-1) and inside(t). OO = outside(t-1) and outside(t). Signal bar = the pattern's last bar.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "ii (two inside bars in a row), ioi (an outside bar followed by an inside bar) and OO (two outside bars in a row)",
+   "id": "courses-brooks-trading-course-lessons-b15-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "ETF tick size and equality",
+   "timeframe": "any",
+   "context": "Brooks's examples are Emini. For ETFs, 1 tick = $0.01, and bar highs and lows are compared to the cent for inside/outside tests.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "For ETFs, 1 tick = $0.01 and price equality is tested to the cent.",
+   "id": "courses-brooks-trading-course-lessons-b15-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Equal bars carry multiple labels",
+   "timeframe": "5-minute",
+   "context": "A bar with the same high and low as the prior bar is both inside and outside. The notes count it as one pattern.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "an ioi can be an OO, and three identical bars are ii, ioi and OO at once",
+   "id": "courses-brooks-trading-course-lessons-b15-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "iii / iiii is still one breakout-mode pattern",
+   "timeframe": "5-minute",
+   "context": "Three or four inside bars in a row count as a single ii-family pattern.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "count doesn't matter; still one BOM",
+   "id": "courses-brooks-trading-course-lessons-b15-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "All three are breakout mode",
+   "timeframe": "5-minute",
+   "context": "Applies to ii, ioi and OO.",
+   "entry": "Buy above the pattern or sell below it.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "In theory buy above, sell below, and reverse if the first breakout fails (bl-B15-007).",
+   "id": "courses-brooks-trading-course-lessons-b15-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout odds about 50/50",
+   "timeframe": "5-minute",
+   "context": "Without special context, the odds are about 50% each way, and the first breakout fails about 50% of the time.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Odds are about 50% each way, with a 50% chance that the first breakout fails (bl-B15-010, -040).",
+   "id": "courses-brooks-trading-course-lessons-b15-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Odds up to about 60% with good context",
+   "timeframe": "5-minute",
+   "context": "Good context means after a climax or at a double top, plus a good signal bar. The notes keep 60% as an upper bound.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "With good context (after a climax, at a double top) and a good signal bar, the odds can reach 60% (bl-B15-011).",
+   "id": "courses-brooks-trading-course-lessons-b15-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trader's equation appeal",
+   "timeframe": "5-minute",
+   "context": "The stop is small (just beyond the pattern) against a possible swing of 10-20 bars.",
+   "entry": "",
+   "stop": "Small stop, just beyond the pattern.",
+   "exit": "Possible 10-20 bar swing. The notes suggest testing a 10-20 bar trail or a measured-move target beside 2R.",
+   "avoid": "",
+   "quote": "The appeal is the trader's equation: a small stop beyond the pattern against a possible 10-20 bar swing (bl-B15-009).",
+   "id": "courses-brooks-trading-course-lessons-b15-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Where they work: trends, as flags or reversals",
+   "timeframe": "5-minute",
+   "context": "Use them in trends, either as with-trend flags or as reversals. A trend rarely reverses without first pausing in a small range like these.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Use them in trends, as flags or reversals (bl-B15-016, -019, -058). A trend rarely reverses without first pausing in a small range like these (bl-B15-012).",
+   "id": "courses-brooks-trading-course-lessons-b15-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No stop entries in a tight trading range",
+   "timeframe": "5-minute",
+   "context": "Inside a tight trading range these are limit-order patterns.",
+   "entry": "Wait for a strong breakout or a failed breakout.",
+   "stop": "",
+   "exit": "",
+   "avoid": "Stop entries in a tight range, especially when the bars and bodies are tiny.",
+   "quote": "In a tight trading range they are limit-order patterns. Don't enter on stops there, especially with tiny bars and bodies. Wait for a strong breakout or a failed breakout",
+   "id": "courses-brooks-trading-course-lessons-b15-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "ii/ioi/OO breakout entry",
+   "timeframe": "5-minute (any time frame)",
+   "context": "Pattern forms in a trend, as a flag or a reversal.",
+   "entry": "Stop order 1 tick beyond the last bar of the pattern, favouring the side its body points to.",
+   "stop": "Beyond the first (larger) ii bar or the ioi/OO extreme, or beyond the leg extreme.",
+   "exit": "Possible 10-20 bar swing (not specified further).",
+   "avoid": "Tight trading ranges.",
+   "quote": "Enter 1 tick (or 1 pip) beyond the last bar, on any time frame (bl-B15-013, -029, -045).",
+   "id": "courses-brooks-trading-course-lessons-b15-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Favour the side of the last bar's body",
+   "timeframe": "5-minute",
+   "context": "Side selection for the breakout entry.",
+   "entry": "Trade in the direction the signal bar's body points.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Favour the side the last bar's body points to (bl-B15-020, -027).",
+   "id": "courses-brooks-trading-course-lessons-b15-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Wait for an entry bar when the signal bar points the wrong way",
+   "timeframe": "5-minute",
+   "context": "The last bar opposes the trade: a bear inside bar on a buy, or a bull bar or big lower tail on a sell.",
+   "entry": "Wait for an entry bar that closes near its extreme, then enter 1 tick beyond that bar.",
+   "stop": "Farther away than the standard stop.",
+   "exit": "",
+   "avoid": "",
+   "quote": "many wait for an entry bar closing near its extreme and enter beyond it. That is higher probability with a farther stop",
+   "id": "courses-brooks-trading-course-lessons-b15-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Signal-bar quality thresholds (notes' own)",
+   "timeframe": "5-minute",
+   "context": "\"Closing near its high\" = close in the top third. \"Weak sell bar\" = close above the midpoint or a big lower tail.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "close in the top third (rules.md good signal bar)",
+   "id": "courses-brooks-trading-course-lessons-b15-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement options",
+   "timeframe": "5-minute",
+   "context": "Brooks prefers the leg-extreme stop when it is not much farther away.",
+   "entry": "",
+   "stop": "Beyond the first (larger) ii bar or the ioi/OO extreme, or beyond the leg extreme (a little more risk for higher probability).",
+   "exit": "",
+   "avoid": "",
+   "quote": "Beyond the first (larger) ii bar or the ioi/OO top, or beyond the extreme of the leg. The leg stop risks a little more for higher probability",
+   "id": "courses-brooks-trading-course-lessons-b15-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Failed-breakout reversal",
+   "timeframe": "5-minute",
+   "context": "The first breakout from the pattern fails (about 50% of the time).",
+   "entry": "Reverse at the stop, or enter beyond the reversal bar or the follow-through bar.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a failed breakout, reverse at the stop, or buy above the reversal bar or the follow-through bar",
+   "id": "courses-brooks-trading-course-lessons-b15-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Probability vs reward trade-off",
+   "timeframe": "any",
+   "context": "Choosing a higher-probability entry or stop means accepting a worse risk/reward.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Higher probability always means a worse risk/reward (bl-B15-018).",
+   "id": "courses-brooks-trading-course-lessons-b15-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Perfect patterns are better",
+   "timeframe": "5-minute",
+   "context": "Strict inside and outside bars (no equal highs or lows) have higher odds than imperfect ones.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Strict inside and outside bars have higher odds, and obvious patterns draw computers and chasers",
+   "id": "courses-brooks-trading-course-lessons-b15-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Perfect OO third breakout",
+   "timeframe": "5-minute",
+   "context": "Perfect OO that traps both bulls and bears. Candidate rule: bar t-2 bull, bar t-1 a bear outside bar closing in its bottom third, bar t a bull outside bar closing in its top third. Untested.",
+   "entry": "Buy stop 1 tick above H[t].",
+   "stop": "Below L[t]. Fixed $100 risk.",
+   "exit": "",
+   "avoid": "Weaker if the sell never triggered, i.e. L[t] not below L[t-1].",
+   "quote": "A perfect OO traps both bulls and bears, so its third breakout is the better trade. If the sell never triggered, the OO is weaker",
+   "id": "courses-brooks-trading-course-lessons-b15-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "After an OO, trade only with the signal bar's direction",
+   "timeframe": "5-minute",
+   "context": "Slide text only, never spoken. OO = a failed outside bar.",
+   "entry": "Sell below a bear bar or buy above a bull bar.",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "OO is failed Outside Bar; once OO, better to only sell below bear bar or buy above bull bar",
+   "id": "courses-brooks-trading-course-lessons-b15-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "OO has bigger risk: trade smaller",
+   "timeframe": "5-minute",
+   "context": "The OO signal bar is a big outside bar, so the stop is farther. Fixed-risk sizing already shrinks the position.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An OO's signal bar is a big outside bar, so risk is bigger. Trade smaller so that every trade risks the same",
+   "id": "courses-brooks-trading-course-lessons-b15-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Hidden structure: micro DT/DB, triangles",
+   "timeframe": "5-minute / smaller time frame",
+   "context": "Every pattern holds a micro double top and a micro double bottom. On a smaller time frame, ii = contracting triangle and OO = expanding triangle; Brooks says there is no need to check.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Every ii, ioi and OO holds at least a micro DT and a micro DB",
+   "id": "courses-brooks-trading-course-lessons-b15-22",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Late-trend triangle as final flag",
+   "timeframe": "5-minute",
+   "context": "A triangle late in a bear trend is usually the final flag, and price tends to return to its apex.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A triangle late in a bear trend is usually the final flag, and price tends to return to its apex",
+   "id": "courses-brooks-trading-course-lessons-b15-23",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Higher iii figure from lesson 48D",
+   "timeframe": "5-minute",
+   "context": "Lesson 48D gives 60-70% for an iii triangle in a range ending with a bull bar, above B15's 50-60%. The notes say to measure rather than pick one.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "An iii triangle in a range ending with a bull bar closing on its high is about 60-70% to reach the high",
+   "id": "courses-brooks-trading-course-lessons-b15-24",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate context gate (untested)",
+   "timeframe": "5-minute",
+   "context": "Take patterns only with trend context or shortly after a climax. The 10-bar threshold is the notes' own.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Tight range or barbwire (F81/F43), and patterns where 2+ of the 3 bars are dojis.",
+   "quote": "Take patterns only with trend context or within 10 bars after a CBB climax (O).",
+   "id": "courses-brooks-trading-course-lessons-b15-25",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/B15.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

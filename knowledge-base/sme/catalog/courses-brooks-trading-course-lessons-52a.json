@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+ "hash": "b7f1799f2e7894ea",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:22:56+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "All candidate rules are untested; the source reports no backtest results, win rates on these ETFs, or instrument-specific findings. Brooks's bar sizes ('big', 'medium', 'small') are vague in the lesson. The R20 multiples, tick/pip conversions and bar-66 'late session' timing are the note-taker's own mappings. For late BTC runs, Brooks gave varying bar counts (3-4, 4-6, 'five or six closes'). The exact scale-in depth (1-3 vs 2-3 scalp sizes) and order type (limit vs stop above a bull bar) are unresolved. A possible summary slide at about 27:07 was not read. The source gives no regime, news or time-of-day conditions beyond 'late session'.",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Good trades can lose from market risk",
+   "timeframe": "intraday",
+   "context": "Good entry and logic, but the market does the less likely thing. Most losses are still mistakes.",
+   "entry": "",
+   "stop": "",
+   "exit": "Experts exit fast when wrong and are not attached to being right.",
+   "avoid": "",
+   "quote": "Good trades go bad; that is market risk, not a mistake.",
+   "id": "courses-brooks-trading-course-lessons-52a-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Three protections on every trade",
+   "timeframe": "intraday",
+   "context": "Applies to every trade.",
+   "entry": "",
+   "stop": "A resting stop at the broker; never a mental stop.",
+   "exit": "Exit on any reasonable opposite signal, or on a strong opposite breakout.",
+   "avoid": "Mental stops",
+   "quote": "a resting stop (never a mental one), exit on any reasonable opposite signal, exit on a strong opposite breakout",
+   "id": "courses-brooks-trading-course-lessons-52a-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Trail stop to major swing after strong breakouts",
+   "timeframe": "intraday",
+   "context": "After each strong breakout to a new extreme in the trade's direction.",
+   "entry": "",
+   "stop": "Trail to the most recent major HL (longs) or LH (shorts). If the stop is far, trade smaller.",
+   "exit": "",
+   "avoid": "",
+   "quote": "Trail the stop to the major HL/LH after each strong breakout; if the stop is far, trade small",
+   "id": "courses-brooks-trading-course-lessons-52a-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Stop placement beyond the major swing",
+   "timeframe": "intraday",
+   "context": "Choosing the initial or structural stop.",
+   "entry": "",
+   "stop": "Beyond the most recent major HL/LH or the start of the leg, not beyond the signal bar.",
+   "exit": "",
+   "avoid": "",
+   "quote": "stops go beyond the most recent major HL/LH or the leg's start, not the signal bar",
+   "id": "courses-brooks-trading-course-lessons-52a-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Momentum exit ladder (no opposite signal)",
+   "timeframe": "5m bars",
+   "context": "Position open and no opposite signal bar has formed.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at market, without waiting for the stop, after 1 big bar, 2 medium bars, or 3-5 small bars against the position.",
+   "avoid": "",
+   "quote": "One big bar, two medium bars, or 3-5 small bars against you means exit at market without waiting for the stop.",
+   "id": "courses-brooks-trading-course-lessons-52a-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Momentum exit ladder, quantified (candidate, untested)",
+   "timeframe": "5m bars",
+   "context": "Candidate exit variant. The bar sizes are the notes' own mapping (O), not Brooks's.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit at market on the close of any one of: (a) 1 opposite bar >= 2xR20 closing in its outer third; (b) 2 consecutive opposite trend bars each >= 1xR20; (c) 3-5 consecutive opposite bars with >= 2 closing in their outer third.",
+   "avoid": "",
+   "quote": "Exit at market on the close of: one opposite bar >= 2 x R20 closing in its outer third; or 2 consecutive opposite trend bars each >= 1 x R20; or 3-5 consecutive opposite bars with >= 2 closing in their outer third (O for all sizes).",
+   "id": "courses-brooks-trading-course-lessons-52a-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Surprise bar odds",
+   "timeframe": "intraday",
+   "context": "A surprise bar forms against the position.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A surprise bar against you has at least 60-70% odds of another leg",
+   "id": "courses-brooks-trading-course-lessons-52a-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Hold while always-in direction is unchanged",
+   "timeframe": "5m bars",
+   "context": "In the worked example, a bear-trend short was held through 5 bars up, a micro DB and a 12-bar rally, with price above entry.",
+   "entry": "",
+   "stop": "Rely on the structural stop above the major LH.",
+   "exit": "Exit once the premise is wrong, i.e. always-in flips.",
+   "avoid": "",
+   "quote": "The test is the always-in direction: 5 bars up, a micro DB or even a 12-bar rally did not make a bear trend always-in-long, so the short was held with price above entry",
+   "id": "courses-brooks-trading-course-lessons-52a-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Always-in hold filter (candidate, untested)",
+   "timeframe": "5m bars",
+   "context": "Counter-move against an open position. The notes say to test this against the default opposite-signal exit.",
+   "entry": "",
+   "stop": "Structural stop",
+   "exit": "Suppress early exits while there is no strong opposite signal bar and fewer than 3 strong opposite trend bars.",
+   "avoid": "",
+   "quote": "Suppress discretionary/early exits while the counter-move has no strong opposite signal bar and fewer than 3 strong opposite trend bars; rely on the structural stop.",
+   "id": "courses-brooks-trading-course-lessons-52a-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Re-entry after an opposite-signal exit",
+   "timeframe": "5m bars",
+   "context": "Stopped or signaled out, but still always-in in the original direction (e.g. still always-in-long).",
+   "entry": "Buy again above a bull bar, ideally a second entry or a wedge bull flag (mirror for shorts).",
+   "stop": "",
+   "exit": "",
+   "avoid": "If always-in has flipped.",
+   "quote": "After exiting on a signal, buy again above a bull bar (ideally a second entry or wedge bull flag) while still always-in-long",
+   "id": "courses-brooks-trading-course-lessons-52a-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Re-entry rule, quantified (candidate, untested)",
+   "timeframe": "5m bars",
+   "context": "Always-in unchanged after an exit.",
+   "entry": "Buy stop above the next bull bar closing in its upper third. Prefer a second entry or a 3-leg pullback.",
+   "stop": "",
+   "exit": "",
+   "avoid": "More than 1 re-entry per leg (O).",
+   "quote": "If always-in is unchanged, re-enter on a stop above the next bull bar closing in its upper third (second entry or 3-leg pullback preferred), one re-entry per leg (O).",
+   "id": "courses-brooks-trading-course-lessons-52a-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "End of session: get out faster",
+   "timeframe": "5m bars, late session",
+   "context": "Buy-the-close (BTC) positions late in the day. Late BTC runs usually last 4-6 bars.",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit below a bear bar closing near its low, or a few ticks below any bar. Many bulls just exit at their entry price.",
+   "avoid": "",
+   "quote": "Late BTC runs usually last 4-6 bars; exit below a bear bar closing near its low or a few ticks below any bar; many bulls simply exit at their entry late in the day",
+   "id": "courses-brooks-trading-course-lessons-52a-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Late-session BTC exit, quantified (candidate, untested)",
+   "timeframe": "5m bars, bar 66+ (final hour)",
+   "context": "Bar 66 and the R20 multiples are the notes' own mapping (O).",
+   "entry": "",
+   "stop": "",
+   "exit": "After bar 66: exit 1 tick below any bear bar closing in its lower third, or 0.3xR20 below any bar. After 5 closes in the trade's direction, trail 1 tick beyond each bar. If a disappointment bar is followed by a return to entry, exit at entry.",
+   "avoid": "",
+   "quote": "After bar 66 (O), exit 1 tick below any bear bar closing in its lower third, or 0.3 x R20 below any bar; after 5 closes in the trade's direction, trail 1 tick beyond each bar; if a disappointment bar is followed by a return to entry, exit at entry.",
+   "id": "courses-brooks-trading-course-lessons-52a-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Every trend eventually disappoints",
+   "timeframe": "intraday",
+   "context": "Long trends.",
+   "entry": "",
+   "stop": "",
+   "exit": "Warning signs: smaller breakouts, tails, small bodies, and opposite bars closing on their extremes.",
+   "avoid": "Assuming a BTC trend continues; BTC trends always have a final trend bar.",
+   "quote": "Smaller breakouts, tails, small bodies and opposite bars closing on their extremes are the warnings; BTC trends always have a final trend bar",
+   "id": "courses-brooks-trading-course-lessons-52a-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "After disappointment: breakeven limit or expert scale-in",
+   "timeframe": "intraday",
+   "context": "Trade disappoints after entry. Alternative is to rely on the stop and place a breakeven limit.",
+   "entry": "Experts only: add once, 2-3 scalp sizes lower, above a bull bar.",
+   "stop": "Whole position risks no more than a normal trade.",
+   "exit": "Exit unit 1 at breakeven and the added unit at a profit.",
+   "avoid": "Beginners should never scale in.",
+   "quote": "add once, 2-3 scalp sizes lower above a bull bar, then exit unit 1 at breakeven and the add at a profit. Only if the whole position risks no more than a normal trade; beginners should never scale in",
+   "id": "courses-brooks-trading-course-lessons-52a-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in depth rule (candidate, untested)",
+   "timeframe": "5m bars",
+   "context": "Variant of B85b.",
+   "entry": "One add only, on a buy stop above a bull bar >= 2x minimum scalp below unit 1.",
+   "stop": "Same stop for both units; total risk <= $100.",
+   "exit": "If the add never triggers, exit unit 1 at its entry.",
+   "avoid": "",
+   "quote": "One add only, on a buy stop above a bull bar >= 2 x minimum scalp below unit 1, same stop, total <= $100; if the add never triggers, exit unit 1 at its entry.",
+   "id": "courses-brooks-trading-course-lessons-52a-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Counter-trend signal filter (candidate, untested)",
+   "timeframe": "5m bars",
+   "context": "Taken from the beginner mistake of selling a DT bear flag after 6 bull bars.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "A short when >= 6 of the last 8 bars are bull bars and the signal bar is a bull bar closing above its midpoint (mirror for longs).",
+   "quote": "Block a short when >= 6 of the last 8 bars are bull bars and the signal bar is a bull bar closing above its midpoint (mirror for longs).",
+   "id": "courses-brooks-trading-course-lessons-52a-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "One mistake undoes many good trades",
+   "timeframe": "",
+   "context": "The notes link this to the per-trade cap and the 1% daily stop.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "One mistake can quickly undo 10 good trades",
+   "id": "courses-brooks-trading-course-lessons-52a-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Scalper example: 90% win rate, stop beyond measured move",
+   "timeframe": "5m bars",
+   "context": "Scalper selling at the prior high of a tight range (limit fade).",
+   "entry": "Sell at the prior high.",
+   "stop": "Beyond a measured move of the tight range.",
+   "exit": "Small targets.",
+   "avoid": "",
+   "quote": "The 52A scalper's stop beyond a measured move of the tight range (bl-52A-019) is a new choice for limit fades (B40)",
+   "id": "courses-brooks-trading-course-lessons-52a-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Units are the notes' mapping, not Brooks's",
+   "timeframe": "",
+   "context": "All thresholds in the candidate rules.",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Brooks gives no ETF values in this lesson. All R20-based thresholds and bar-66 timing are ours (O).",
+   "id": "courses-brooks-trading-course-lessons-52a-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/52A.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

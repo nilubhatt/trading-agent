@@ -1,0 +1,234 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+ "hash": "770aeb00e23e55f1",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:06:27+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a summary of a Brooks video on Emini, not specific to listed ETFs. Few exact stop/target levels; candidate rules thresholds (R multiples, bar counts) are the note-writer's own and untested. No test results reported. Caption slips noted at 04:10 and 19:30. Wide vs tight stop placement left unresolved.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Broad bear channels last days",
+   "timeframe": "5-min, 15-min, 60-min",
+   "context": "Broad bear channel lasts at least a few days, 200-300+ bars on 5-min; day traders watching 1-2 days won't see it",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "At least a few days, 200-300+ bars on the 5-minute chart. A day trader watching 1-2 days won't see one; traders who want to trade it use 15- or 60-minute charts and drop to the 5-minute chart only for earlier entries",
+   "id": "courses-brooks-trading-course-lessons-46b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell rallies in broad bear channel",
+   "timeframe": "5-min",
+   "context": "Broad bear channel",
+   "entry": "Sell pullback to middle third of last bear leg, reversals down from its upper half, or failed breakouts above minor lower highs/prior highs",
+   "stop": "Wide stop if selling at the high",
+   "exit": "",
+   "avoid": "Selling new lows",
+   "quote": "Sell rallies, not new lows: a pullback to the middle third of the last bear leg, reversals down from its upper half, and failed breakouts above minor lower highs or prior highs (sell the reversal, or sell at the high with a wide stop)",
+   "id": "courses-brooks-trading-course-lessons-46b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "15-min range inside channel traded as range",
+   "timeframe": "15-min",
+   "context": "200+ bar range inside broad bear channel",
+   "entry": "Buy low, sell high, scalp",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "15-minute: the 200+ bar range inside it is traded as a range (buy low, sell high, scalp)",
+   "id": "courses-brooks-trading-course-lessons-46b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Sell every day, exit by close",
+   "timeframe": "5-min/15-min",
+   "context": "Multi-day broad bear channel",
+   "entry": "Sell each day (candidate rule: first short on a rally or opening pullback)",
+   "stop": "",
+   "exit": "By the close (15:55) or on a reversal up from a prior low",
+   "avoid": "",
+   "quote": "Or sell every day and exit by the close or on a reversal up from a prior low",
+   "id": "courses-brooks-trading-course-lessons-46b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Overnight swing short (breaks flat-by-close rule)",
+   "timeframe": "15/60-min",
+   "context": "Broad bear channel; variant only, conflicts with 15:55 flat rule",
+   "entry": "Sell and hold overnight",
+   "stop": "Above most recent major lower high",
+   "exit": "",
+   "avoid": "Breaks the 15:55 flat rule",
+   "quote": "Holding the 15/60-minute swing short overnight with a wide stop (bl-46B-012) breaks the 15:55 flat rule; it is a variant only.",
+   "id": "courses-brooks-trading-course-lessons-46b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "60-min tight channel: only sell, trail",
+   "timeframe": "60-min",
+   "context": "Same 9 days are a tight channel on 60-min",
+   "entry": "Only sell; re-sell after stop-out; when tight again sell at prior bar's high",
+   "stop": "Trail above the high that started each strong leg down",
+   "exit": "",
+   "avoid": "Buying",
+   "quote": "60-minute: the same 9 days are a tight channel. Only sell, trail the stop above the high that started each strong leg down, re-sell after a stop-out, and when the channel is tight again sell at the prior bar's high",
+   "id": "courses-brooks-trading-course-lessons-46b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "80% of bear-trend reversal attempts fail",
+   "timeframe": "5-min",
+   "context": "Bear trend; bottoms of all kinds keep failing into bear flags or ranges",
+   "entry": "Sell failed bottom",
+   "stop": "Or hold with wide stop",
+   "exit": "Bet on new low",
+   "avoid": "Buying reversal attempts",
+   "quote": "In a bear trend about 80% of reversal attempts fail, so sell them rather than buy them.",
+   "id": "courses-brooks-trading-course-lessons-46b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Skip first sell after Always In Long rally",
+   "timeframe": "5-min",
+   "context": "Strong rally inside broad channel ranges becomes bull swing",
+   "entry": "Bears sell 2nd-4th reversal down or a strong bear breakout",
+   "stop": "",
+   "exit": "",
+   "avoid": "First reversal down; second-leg traps",
+   "quote": "Bears usually skip the first reversal down and sell the 2nd-4th or a strong bear breakout. Watch for second-leg traps",
+   "id": "courses-brooks-trading-course-lessons-46b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Major vs minor lower highs",
+   "timeframe": "5-min",
+   "context": "Major LH = followed by strong breakout to new low",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Treating minor LH breaks as trend end",
+   "quote": "Above a major lower high (one followed by a strong breakout to a new low) the bear trend is over, unless a strong reversal down follows. Breaks of minor lower highs are common and do not end it.",
+   "id": "courses-brooks-trading-course-lessons-46b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Channel broadens into range; long no-lower-low stretches",
+   "timeframe": "5-min",
+   "context": "Each trend-line break + reversal down gives flatter, broader channel",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "The channel can go 100-200 bars with no lower low, while being a bull trend, a bear trend and a range at once",
+   "id": "courses-brooks-trading-course-lessons-46b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Three pushes to call broad bear channel; wedge bottom",
+   "timeframe": "5-min",
+   "context": "Diagnose early; when unclear trade only clear pieces of legs",
+   "entry": "Third push often a wedge bottom to buy; higher-probability entries wait for consecutive big trend bars",
+   "stop": "",
+   "exit": "",
+   "avoid": "Unclear structure",
+   "quote": "About three pushes down are needed to call it a broad bear channel, and the third push is often a wedge bottom to buy",
+   "id": "courses-brooks-trading-course-lessons-46b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Bottom buy after tight bear leg",
+   "timeframe": "5-min",
+   "context": "First reversal up probably minor; expect a range",
+   "entry": "High 2 or wedge higher-low MTR; if not already long, buy a pullback",
+   "stop": "",
+   "exit": "Reward at least 2 x actual risk",
+   "avoid": "Taking it without 2x reward",
+   "quote": "A High 2 or a wedge higher-low MTR is about a 40% trade, acceptable only with a reward of 2 x actual risk; if not already long, buy a pullback",
+   "id": "courses-brooks-trading-course-lessons-46b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy close of 3rd-4th consecutive bull bar",
+   "timeframe": "5-min",
+   "context": "Strong reversal up; higher-probability buy",
+   "entry": "Buy close of 3rd-4th consecutive bull bar",
+   "stop": "Wide stop",
+   "exit": "",
+   "avoid": "Scale-in variant untested (Conflict 7)",
+   "quote": "The higher-probability buy (3rd-4th consecutive bull close) uses a wide stop and scales in on a pullback",
+   "id": "courses-brooks-trading-course-lessons-46b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Re-entry counts against daily stop",
+   "timeframe": "intraday",
+   "context": "Selling again after stop-out",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Selling again after being stopped out (bl-46B-018, -021) is a new trade and counts against the daily stop, not a scale-in.",
+   "id": "courses-brooks-trading-course-lessons-46b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/46B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

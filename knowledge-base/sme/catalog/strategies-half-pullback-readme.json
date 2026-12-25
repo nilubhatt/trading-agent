@@ -1,0 +1,164 @@
+{
+ "source": "knowledge-base/strategies/half_pullback/README.md",
+ "hash": "6bab868bbb85f835",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:45:38+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Step 2 trading-test numbers (net bps, yearly results, Sharpe, PBO) are not given here; only referenced in the full report. The step 1 implementation counts a both-touch bar as stop without a 1-minute look, while the senior's text used 1-minute bars; the effect is unstated. CPI, jobs and megacap report days were not filtered.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "50% pullback 1:1 bracket test FAILED at step 1",
+   "timeframe": "5-minute",
+   "context": "2016-2024, trend legs per rule; measured target-first rate vs random walk",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Idea closed; no re-tuning",
+   "quote": "On 2,005 fills the target came before the stop 46.6% of the time (752 vs 863; 390 open at 15:55), against 48.5% on the random walk (z = -0.95).",
+   "id": "strategies-half-pullback-readme-01",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Brooks 60/40 claim for 50% pullback did not hold",
+   "timeframe": "5-minute",
+   "context": "Every year 2016-2024, both long and short",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Do not trade the 50% pullback limit with stop at leg start / target at leg extreme",
+   "quote": "Brooks's 60/40 claim did not hold on SPY, QQQ or IWM in any year or either way.",
+   "id": "strategies-half-pullback-readme-02",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "50% pullback of intraday trend leg, symmetric bracket (tested, failed)",
+   "timeframe": "5-minute",
+   "context": "Bull leg (bear mirrored): H = k=2 swing high that is the day's high, confirmed at close of bar h+2 within bars 7-66; L = most recent k=2 swing low before h; H-L >= 3.0 x R20; at bar h at least 14 of last 20 closes above EMA20",
+   "entry": "Buy limit at M = L + 0.5x(H-L), live 12 bars, only if no bar since h traded at/below M; cancel if a bar trades above H; fill only 1 cent through M",
+   "stop": "1 cent below L",
+   "exit": "Target H + 1 cent, only when traded through; else 15:55",
+   "avoid": "FOMC days, days opening 1.5%+ from prior close, days after outsized day (prior range > 2.5x the 20 days before); max 2 trades per ETF per day. Result: FAILED",
+   "quote": "M = L + 0.5 x (H - L), on a whole cent (a half cent goes deeper into the pullback). If no bar after h up\n  to the confirmation bar traded at or below M, a buy limit at M is live for the next 12 bars",
+   "id": "strategies-half-pullback-readme-03",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Random walk gives 50% for 1:1 bracket geometry",
+   "timeframe": "any",
+   "context": "Baseline for symmetric stop/target tests; index spreads under 1 bp make cost hurdle a few points of win rate",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A random walk gives exactly 50% for this geometry, so the claim can be checked cleanly before any trading test; with index spreads under 1 bp the cost hurdle is a few points of win rate.",
+   "id": "strategies-half-pullback-readme-04",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Earlier related pullback tests also failed",
+   "timeframe": "5-minute",
+   "context": "fib_pullback lost in every group; late-wide-trail form about break-even and failed random-entry/deflated-Sharpe; H2 pullback with daily trend failed; trend-day pullback failed",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "fib_pullback (first 38.2-61.8% pullback after a 4-ATR impulse, confirmation-bar entry, stop beyond 78.6%, breakeven/trailing exits) lost in every group",
+   "id": "strategies-half-pullback-readme-05",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Step 1 measurement pass criterion",
+   "timeframe": "5-minute",
+   "context": "Pre-trading check of a bracket's win-rate claim",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Bars touching both target and stop count as stop",
+   "quote": "Step 1 passes only if the\nreal rate is above 55% (cost break-even plus a margin) AND above the random-walk rate with a two-proportion\nz of at least 2.0.",
+   "id": "strategies-half-pullback-readme-06",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Pass rules for step 2 trading test",
+   "timeframe": "5-minute",
+   "context": "Net profit after costs 2016-2024; 7 of 9 years positive; beat random entries in 95% of 200 draws; PBO < 0.2; deflated Sharpe >= 0.95; >= 300 trades",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Step 2: net bps per trade <= 0 after costs; fewer than 7 of 9 years positive; deflated Sharpe < 0.95 or PBO >= 0.2; fails random entries with the same geometry in 95% of runs; fewer than about 300 trades.",
+   "id": "strategies-half-pullback-readme-07",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Fail is final, no re-tuning",
+   "timeframe": "any",
+   "context": "Pre-registered research process",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "A fail is final: no re-tuning; a new idea needs a new page.",
+   "id": "strategies-half-pullback-readme-08",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Risk per trade 0.05% of account",
+   "timeframe": "any",
+   "context": "Live engine settings v5, $50,000 notional cap",
+   "entry": "",
+   "stop": "Fixed stop",
+   "exit": "",
+   "avoid": "",
+   "quote": "Risk 0.05% of the account (Nil, Dec 18),\nfixed stop.",
+   "id": "strategies-half-pullback-readme-09",
+   "source": "knowledge-base/strategies/half_pullback/README.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

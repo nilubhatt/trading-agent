@@ -1,0 +1,132 @@
+{
+ "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+ "hash": "47611f6a4f31eb63",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:35:00+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "The source gives only results; the entry/exit rules for intraday momentum, overnight-in-up-trend and turn-of-the-month are in knowledge-base/strategies/fresh_list_1/README.md and are not included. The trend definition, holding times, the exact meaning of 'beat random' and the pass thresholds are not stated. No 2025-2026 holdout results are given. The overnight and turn-of-month strategies appear to hold positions outside the session; the source does not say whether they can run flat by the close.",
+ "items": [
+  {
+   "kind": "fact",
+   "name": "Fresh list 1 overall verdict: nothing passed",
+   "timeframe": "intraday / overnight / daily (history 2016-2024)",
+   "context": "Design years 2016-2024, 2025-2026 locked; spread, fees, short borrow included; 4 fresh trials, PBO 0.03",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Nothing passed.",
+   "id": "research-patterns-fresh-list1-2026-12-23-01",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Intraday momentum (SPY, IWM) test result",
+   "timeframe": "intraday",
+   "context": "$25,000 a fund; 2016-2024",
+   "entry": "Rules not in this file (see fresh_list_1 README)",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed net, years, beat_random, deflated_sharpe",
+   "quote": "| Intraday momentum (SPY, IWM) | -$1,284 | -$11,560 | 4484 | 2/9 | 47% | -$12,943 | -0.65 | 31% | 0.00 | 0.00 | 0.07 | no |",
+   "id": "research-patterns-fresh-list1-2026-12-23-02",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Intraday momentum long vs short split",
+   "timeframe": "intraday",
+   "context": "2016-2024 net by side",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Long side lost most: -$11,080 on 2462 trades; short -$480 on 2022",
+   "quote": "Intraday momentum, long -$11,080 on 2462 trades, short -$480 on 2022.",
+   "id": "research-patterns-fresh-list1-2026-12-23-03",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Overnight in an up-trend test result",
+   "timeframe": "overnight (held past close)",
+   "context": "$15,000 a fund; +$3,924/yr, 8/9 years up, Sharpe 1.34, worst drop -$4,332; deflated Sharpe 1.00 fresh but 0.66 under old count",
+   "entry": "Rules not in this file",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed beat_random (24%); holds overnight, which conflicts with flat-by-close",
+   "quote": "| Overnight in an up-trend (SPY, QQQ, IWM) | $3,924 | $35,316 | 4380 | 8/9 | 57% | -$4,332 | 1.34 | 24% | 1.00 | 0.66 | -0.00 | no |",
+   "id": "research-patterns-fresh-list1-2026-12-23-04",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Turn of the month test result",
+   "timeframe": "daily",
+   "context": "$15,000 a fund; +$1,163/yr, 321 trades, 5/9 years up, Sharpe 0.34; 2020 alone +$8,762, 2024 -$3,656",
+   "entry": "Rules not in this file",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed years, beat_random, deflated_sharpe",
+   "quote": "| Turn of the month (SPY, QQQ, IWM) | $1,163 | $10,471 | 321 | 5/9 | 51% | -$6,606 | 0.34 | 62% | 0.49 | 0.01 | -0.02 | no |",
+   "id": "research-patterns-fresh-list1-2026-12-23-05",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Combined three strategies result",
+   "timeframe": "mixed",
+   "context": "+$3,803/yr, 7/9 years up, Sharpe 0.72, worst drop -$8,611; 2022 -$4,496",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Failed beat_random, deflated_sharpe",
+   "quote": "| All three together | $3,803 | $34,226 | 9185 | 7/9 | 54% | -$8,611 | 0.72 | 24% | 0.86 | 0.08 | 0.01 | no |",
+   "id": "research-patterns-fresh-list1-2026-12-23-06",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "SPY",
+    "QQQ",
+    "IWM"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Multiple-testing context",
+   "timeframe": "",
+   "context": "4 fresh trials vs 3556 on record; PBO 0.03; random-walk gate ok",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Fresh count: 4 trials (old count on record: 3556). PBO across the four 0.03. Random-walk gate: ok.",
+   "id": "research-patterns-fresh-list1-2026-12-23-07",
+   "source": "knowledge-base/research/patterns/fresh-list1-2026-12-23.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+ "hash": "7dd074402200193a",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:20:41+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Source is a paraphrased Brooks lesson on Emini/forex charts; no ETF-specific tests or results. Most odds (70% continuation, ~30% bad High 2, 70-90% for risk>reward, ~70% measured move) are spoken estimates, not measured. All numeric thresholds marked (O) and all candidate rules are the note-writers' own and untested. 'Minimum scalp', 'tick', 'tight channel', 'climax' and 'big bar' are not precisely defined for ETFs. Brooks's claim that 60% at 1R loses is disputed by the notes (positive before costs).",
+ "items": [
+  {
+   "kind": "principle",
+   "name": "Bad management causes most losses; 40% with >=2x reward wins in channels/ranges",
+   "timeframe": "intraday bars (Brooks charts)",
+   "context": "About 90% of bars are channels or trading ranges with 40-60% odds either way",
+   "entry": "",
+   "stop": "",
+   "exit": "Reward at least 2 x actual risk",
+   "avoid": "",
+   "quote": "In the 90% of bars that are channels or ranges (40-60% either way), a 40% trade with reward >= 2 x actual risk wins.",
+   "id": "courses-brooks-trading-course-lessons-51b-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Good management turns ~90% of range trades into breakeven, small loss or profit",
+   "timeframe": "intraday",
+   "context": "Channels and trading ranges",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Managed well, about 90% of trades there end at breakeven, a small loss or a profit",
+   "id": "courses-brooks-trading-course-lessons-51b-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Planned scale-in",
+   "timeframe": "intraday",
+   "context": "Channels/ranges; examples: double-top neckline sell adding higher, ii bull flag buy adding on the High 2",
+   "entry": "First entry, then add 2-3 minimum scalps away against the position",
+   "stop": "Wide stop set in advance",
+   "exit": "First unit out at breakeven, second at a profit",
+   "avoid": "Small account, size too big, fear causing exit at the give-up bar; if you can't manage the trade, don't take it",
+   "quote": "Wide stop, adds two to three minimum scalps away, first unit out at breakeven and the second at a profit. Beginners can't do it: the account is too small, the size too big, and fear makes them exit at the give-up bar.",
+   "id": "courses-brooks-trading-course-lessons-51b-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Scaling into a bad trade",
+   "timeframe": "intraday",
+   "context": "Adding to a poor-quality trade",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Adding to bad trades / doubling size",
+   "quote": "One double-size loss can equal four or five average wins",
+   "id": "courses-brooks-trading-course-lessons-51b-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Exit a mistaken breakout entry on opposite follow-through",
+   "timeframe": "intraday bars",
+   "context": "Short entered on a bear breakout",
+   "entry": "",
+   "stop": "",
+   "exit": "If next bar is a bull follow-through bar, exit at its close or above its high",
+   "avoid": "",
+   "quote": "A bull follow-through bar after a bear breakout entry is the signal to get out, at its close or above its high.",
+   "id": "courses-brooks-trading-course-lessons-51b-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Breakeven limits slightly worse than entry",
+   "timeframe": "intraday",
+   "context": "Getting out of a trade at breakeven",
+   "entry": "",
+   "stop": "",
+   "exit": "Place breakeven limit slightly worse than entry price (notes suggest 1-2 ticks, their own threshold)",
+   "avoid": "Exact-entry-price breakeven limits that may not fill",
+   "quote": "Place breakeven limits slightly worse than entry, or they may never fill",
+   "id": "courses-brooks-trading-course-lessons-51b-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Low risk means low probability; scalping needs high win rate",
+   "timeframe": "intraday",
+   "context": "Trader's equation",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Reward equal to risk at ~60%; risk above reward without 70-90% odds; beginners scalping",
+   "quote": "If you have great risk/reward, the other side has great probability. With reward equal to risk, 60% is not enough; risk above reward needs 70-90%. Beginners should not scalp",
+   "id": "courses-brooks-trading-course-lessons-51b-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Notes' caveat on 60% at 1R",
+   "timeframe": "",
+   "context": "Analyst reading of Brooks's claim",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "Before costs, 60% at 1:1 is positive. We read it as costs plus the beginner's actual-risk slippage and management.",
+   "id": "courses-brooks-trading-course-lessons-51b-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Don't buy a High 2 in a tight bear channel",
+   "timeframe": "intraday bars",
+   "context": "Tight bear channel",
+   "entry": "Experts sell above the High 2 signal bar instead of buying",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying a High 2 with bear-bodied signal bar, 8 bars without a bull body, on a bear breakout's follow-through (~30% odds, minor-reversal reward)",
+   "quote": "A High 2 with a bear-bodied signal bar, 8 bars without a bull body and a bear breakout's follow-through has about 30% odds and only minor-reversal reward. Experts sell above that bar instead",
+   "id": "courses-brooks-trading-course-lessons-51b-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Avoid late climactic with-trend entries",
+   "timeframe": "intraday bars",
+   "context": "20+ bars into a trend, climactic bar",
+   "entry": "Experts fade with limits or wait for a higher-low major trend reversal",
+   "stop": "",
+   "exit": "",
+   "avoid": "Buying high/selling low on momentum late in the leg: far stop, little left, trading range likely",
+   "quote": "Momentum is not probability 20+ bars into a trend: the stop is far, little is left in the leg, and a trading range is likely. Experts fade with limits or wait for a higher-low major trend reversal",
+   "id": "courses-brooks-trading-course-lessons-51b-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy close of two big bull bars after bear trap",
+   "timeframe": "intraday bars",
+   "context": "After a bear trap, early in the move",
+   "entry": "Buy the close of two big bull bars",
+   "stop": "",
+   "exit": "Measured move (~70% odds, spoken)",
+   "avoid": "Same close entries 10-20+ bars into a trend",
+   "quote": "Buying the close of two big bull bars after a bear trap for a ~70% measured move",
+   "id": "courses-brooks-trading-course-lessons-51b-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Breakout continuation odds",
+   "timeframe": "intraday",
+   "context": "Strong breakout; bear breakout with bear-bodied follow-through",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Fading strong breakouts",
+   "quote": "51B gives 70% continuation after a strong breakout and ~70% lower after a bear breakout with a bear-bodied follow-through bar",
+   "id": "courses-brooks-trading-course-lessons-51b-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Omission: mental stops and not exiting",
+   "timeframe": "intraday",
+   "context": "Trade management",
+   "entry": "",
+   "stop": "Use real stops in the market, never mental; don't cancel",
+   "exit": "Exit when you know you should",
+   "avoid": "Mental stops, cancelling stops to work out of a trade",
+   "quote": "Mental stops, not exiting when you know you should, and cancelling stops to \"work out\" of a trade. Stops protect you from yourself",
+   "id": "courses-brooks-trading-course-lessons-51b-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Wide structural stop with proportionally smaller size, decided before entry",
+   "timeframe": "intraday",
+   "context": "Selling low in a strong bear trend (mirror for bulls)",
+   "entry": "",
+   "stop": "Above the bear leg's top or the whole trend's top",
+   "exit": "Don't exit early on an excuse; set stop and walk away",
+   "avoid": "Stops too tight, size too big; skip if the stop is too far",
+   "quote": "Selling low in a strong bear trend needs a wide stop above the leg or the trend, so with a 3x stop trade 1/3 the size, or skip. Decide that before entry, and don't exit early on an excuse.",
+   "id": "courses-brooks-trading-course-lessons-51b-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): fixed-dollar sizing on structural stop",
+   "timeframe": "5-minute",
+   "context": "Analyst's candidate rule, not tested",
+   "entry": "shares = floor(100 / (entry - stop)); skip if < 1",
+   "stop": "Structural stop computed before order; never tightened or widened after entry",
+   "exit": "",
+   "avoid": "",
+   "quote": "Compute the X10 structural stop before sending the order; shares = floor(100 / (entry - stop)); skip if < 1.",
+   "id": "courses-brooks-trading-course-lessons-51b-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): stop as resting order",
+   "timeframe": "intraday",
+   "context": "Analyst's proposed guardrail",
+   "entry": "",
+   "stop": "Placed with entry, may only reduce risk, never cancelled while open",
+   "exit": "",
+   "avoid": "",
+   "quote": "the stop is a resting order placed with the entry, may only reduce risk, and cannot be cancelled while the position is open.",
+   "id": "courses-brooks-trading-course-lessons-51b-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): tight-channel counter-trend block",
+   "timeframe": "5-minute",
+   "context": "Analyst thresholds (O); mirror for shorts",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Longs when two of: bear-bodied signal bar, >=8 bars without bull body, tight bear channel, signal bar is bear SBO follow-through",
+   "quote": "Block longs when two of these hold: a bear-bodied signal bar, >= 8 bars without a bull body, a tight bear channel, the signal bar being a bear SBO's follow-through bar (O).",
+   "id": "courses-brooks-trading-course-lessons-51b-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): late-trend climax block",
+   "timeframe": "5-minute",
+   "context": ">=20 bars into a trend",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Same-side close entries for 10 bars after a big same-side trend bar following a wedge or final flag",
+   "quote": ">= 20 bars into a trend, a big same-side trend bar after a wedge or final flag blocks same-side close entries for 10 bars.",
+   "id": "courses-brooks-trading-course-lessons-51b-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): pre-budgeted scale-in",
+   "timeframe": "5-minute",
+   "context": "First entry passed every filter",
+   "entry": "Add >= 2 x minimum scalp beyond first entry",
+   "stop": "One shared stop, total risk <= $100",
+   "exit": "All units out at first entry's price",
+   "avoid": "Adds in P1 counter-trend or small pullback trend",
+   "quote": "Adds only on a first entry that passed every filter, >= 2 x minimum scalp beyond it, one shared stop, total <= $100; all units out at the first entry's price (X31).",
+   "id": "courses-brooks-trading-course-lessons-51b-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): hands-off swing hold",
+   "timeframe": "5-minute",
+   "context": "Swing-classed with-trend close entries",
+   "entry": "",
+   "stop": "Initial stop only",
+   "exit": "Only stop, target or 15:55 for first 6-12 bars (O)",
+   "avoid": "Discretionary early exits",
+   "quote": "For swing-classed with-trend close entries, no discretionary or X75 exits for the first 6-12 bars (O); only stop, target or 15:55.",
+   "id": "courses-brooks-trading-course-lessons-51b-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Minimum scalp unit mapping to ETFs",
+   "timeframe": "",
+   "context": "Analyst mapping of Emini/forex units",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target floor max($0.10, 0.5 x R20)",
+   "avoid": "",
+   "quote": "Minimum scalp 10 forex pips / 1 Emini point is mapped, as in 51A, to the X80 floor, max($0.10, 0.5 x R20) (O).",
+   "id": "courses-brooks-trading-course-lessons-51b-21",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51B.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}

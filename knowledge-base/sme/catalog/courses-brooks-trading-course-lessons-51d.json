@@ -1,0 +1,330 @@
+{
+ "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+ "hash": "ee0bd4b5a9caa464",
+ "who": "kb_analyst agent (claude-api:claude-opus-5-5)",
+ "at": "2026-12-24T23:22:14+00:00",
+ "dropped_unquoted": 0,
+ "gaps": "Paraphrased notes of a Brooks video; no point values given, all R20/bar-count thresholds (0.5 x R20, 30-bar lookback, bar 66, 10-bar window) are the note-taker's own. Candidate rules are untested; no backtest results reported. 'Minimum scalp', 'premise', 'obvious stop', 'too far' and 'late in the day' are not quantified by Brooks. Probabilities (60/50/40%) are Brooks's estimates, not measured. No instrument-, regime- or time-of-day-specific context; not tied to any of the 8 ETFs. One slide line near 19:06 unread.",
+ "items": [
+  {
+   "kind": "rule",
+   "name": "Correct stop: beyond the start of the leg",
+   "timeframe": "5-minute (entry timeframe)",
+   "context": "Any entry in the first leg of a swing",
+   "entry": "",
+   "stop": "Beyond the start of the leg being traded, not the signal bar, wherever you entered",
+   "exit": "",
+   "avoid": "Skip the trade if the stop is too far even at reduced size; skipping is always fine",
+   "quote": "For any entry in the first leg of a swing, the stop goes beyond that leg's start, wherever you entered. If it is too far, trade small; if still too far, skip.",
+   "id": "courses-brooks-trading-course-lessons-51d-01",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Far stop means smaller size, else skip",
+   "timeframe": "any",
+   "context": "Stop k times larger than normal",
+   "entry": "",
+   "stop": "Keep the structural stop and cut size to 1/k",
+   "exit": "",
+   "avoid": "Trading full size with a wide stop; if under 1 share, skip",
+   "quote": "\"Stop k x larger = 1/k size, else skip\" (bl-51D-016, -054) is exactly floor(100 / risk), with a skip below 1 share.",
+   "id": "courses-brooks-trading-course-lessons-51d-02",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "No skunk stops",
+   "timeframe": "5-minute",
+   "context": "A losing swing trade, e.g. a wedge-bottom buy inside a developing range",
+   "entry": "",
+   "stop": "Only the swing stop, a trail defined by rule, or a defined early-exit trigger",
+   "exit": "Either exit early on a defined trigger or rely on the swing stop",
+   "avoid": "An intermediate stop, e.g. below the latest bull bar inside a range: it gets hit, you can't re-enter, and you miss the trend",
+   "quote": "A stop in between, such as below the latest bull bar inside a developing range, is low probability. It gets hit, you can't re-enter, and you miss the trend",
+   "id": "courses-brooks-trading-course-lessons-51d-03",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Structural trailing triggers",
+   "timeframe": "5-minute",
+   "context": "Trade working in your direction",
+   "entry": "",
+   "stop": "Short: after a breakout pair closes at a new low, trail to above the lower high. Long: after the 4th consecutive bull bar makes a new high, trail below the higher low",
+   "exit": "",
+   "avoid": "",
+   "quote": "After a breakout pair closes at a new low, trail to above the lower high. After the 4th consecutive bull bar makes a new high, trail below the higher low",
+   "id": "courses-brooks-trading-course-lessons-51d-04",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Partial profits at obvious spots",
+   "timeframe": "5-minute",
+   "context": "Swing trade in profit",
+   "entry": "",
+   "stop": "",
+   "exit": "Take partials at a wedge + micro double bottom, or below a bear bar at a nested wedge and measured-move target late in the day",
+   "avoid": "",
+   "quote": "Take partials at a wedge + micro double bottom, or below a bear bar at a nested wedge and MM target late in the day",
+   "id": "courses-brooks-trading-course-lessons-51d-05",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Aim above the minimum target",
+   "timeframe": "any",
+   "context": "Profit targets",
+   "entry": "",
+   "stop": "",
+   "exit": "Minimum target = max(2 x actual risk, minimum scalp); the minimum is rarely best",
+   "avoid": "Routinely grabbing the minimum scalp; swings are needed to pay for mistakes",
+   "quote": "The minimum profit is max(2 x actual risk, minimum scalp), and minimum is rarely best. You need swings to pay for mistakes",
+   "id": "courses-brooks-trading-course-lessons-51d-06",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Trade the 'I don't care' size",
+   "timeframe": "any",
+   "context": "Fear of a far stop leads to premature exits",
+   "entry": "Size small enough that hitting the full stop does not matter emotionally",
+   "stop": "",
+   "exit": "",
+   "avoid": "Exiting on the first opposite bar or at a minimum scalp out of fear; after 8 bear bars the first reversal is probably minor",
+   "quote": "Fear of a far stop makes beginners exit on the first bull bar or at a minimum scalp. They never meant to risk to the stop. After 8 bear bars, the first reversal is probably minor",
+   "id": "courses-brooks-trading-course-lessons-51d-07",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Scale-in sizing",
+   "timeframe": "any",
+   "context": "Scaling in raises probability but raises risk more; not cutting size is the costliest mistake",
+   "entry": "3 entries = 1/3 size each; with a 2x stop and 3 entries = 1/6 size each",
+   "stop": "All units share one stop; total risk within the per-trade cap",
+   "exit": "",
+   "avoid": "Otherwise skip the trade or don't scale in",
+   "quote": "3 entries = 1/3 size each; a 2x stop with 3 entries = 1/6 size each.",
+   "id": "courses-brooks-trading-course-lessons-51d-08",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "How to add when scaling in",
+   "timeframe": "5-minute",
+   "context": "Position on, pullback against it",
+   "entry": "Add only while the premise holds, on a stop above a reversal bar",
+   "stop": "",
+   "exit": "",
+   "avoid": "Limit adds at fixed distances below; adding after the premise is gone",
+   "quote": "Add only while the premise holds, and only above a reversal bar, never with limits at fixed distances below",
+   "id": "courses-brooks-trading-course-lessons-51d-09",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Beginners should not scale in",
+   "timeframe": "any",
+   "context": "Review slide of the lesson",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in unless experienced",
+   "quote": "scaling in only for experts; beginners should never scale in",
+   "id": "courses-brooks-trading-course-lessons-51d-10",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Small accounts can't scale in",
+   "timeframe": "any",
+   "context": "Account size limits scale-in feasibility",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Scaling in when units would be too small",
+   "quote": "Small accounts can't scale in",
+   "id": "courses-brooks-trading-course-lessons-51d-11",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "One big loss wipes out many good trades",
+   "timeframe": "any",
+   "context": "Big losses from wrong stops or oversized scale-ins",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "",
+   "quote": "\"One big loss wipes out 10-20 good trades\" (bl-51D-025)",
+   "id": "courses-brooks-trading-course-lessons-51d-12",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "setup",
+   "name": "Buy the close after a HL major trend reversal: two stop choices",
+   "timeframe": "5-minute",
+   "context": "Bull breakout after a higher-low major trend reversal",
+   "entry": "Buy the close of the breakout bar",
+   "stop": "Either below the breakout bottom or below the trend bottom; roughly equal money over 10 trades",
+   "exit": "",
+   "avoid": "",
+   "quote": "For a buy-the-close after a HL MTR, a stop at the breakout bottom vs the trend bottom gives roughly equal money over 10 trades. If the tight stop is hit, re-enter above the next bull bar",
+   "id": "courses-brooks-trading-course-lessons-51d-13",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "risk",
+   "name": "Second-leg trap in a trading range",
+   "timeframe": "5-minute",
+   "context": "Trading range; strong second leg that does not break far beyond the range, tails on every bar",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit below the bear bar closing on its low, or on the 2nd/3rd bear close",
+   "avoid": "Treating it as a new rally; it may be a test of the range top",
+   "quote": "A strong leg that does not break far beyond the range, with tails on every bar, may be a test of the range top.",
+   "id": "courses-brooks-trading-course-lessons-51d-14",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Second-leg trap probabilities",
+   "timeframe": "5-minute",
+   "context": "Buy-the-close at a second leg inside a range",
+   "entry": "",
+   "stop": "",
+   "exit": "Exit below that bear bar, or on the 2nd/3rd bear close",
+   "avoid": "",
+   "quote": "About 60% at the BTC close, 50/50 after a bear bar closing on its low, worse with each bear bar.",
+   "id": "courses-brooks-trading-course-lessons-51d-15",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "fact",
+   "name": "Fading the second-leg trap",
+   "timeframe": "5-minute",
+   "context": "Bears selling the top of a second-leg trap",
+   "entry": "Sell at the trap",
+   "stop": "",
+   "exit": "Target about 2x risk",
+   "avoid": "",
+   "quote": "Bears selling there have about 40% with 2x reward.",
+   "id": "courses-brooks-trading-course-lessons-51d-16",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "principle",
+   "name": "Another leg only if breakout clearly beyond the range",
+   "timeframe": "5-minute",
+   "context": "Range breakouts; there is always a valid case for the other side",
+   "entry": "",
+   "stop": "",
+   "exit": "",
+   "avoid": "Entering on momentum alone",
+   "quote": "Another leg is likely only if the breakout is clearly beyond the range",
+   "id": "courses-brooks-trading-course-lessons-51d-17",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Manage on the entry timeframe",
+   "timeframe": "5-minute",
+   "context": "5-minute trend trade; sell-the-close trend",
+   "entry": "",
+   "stop": "Do not base the stop on the 1-minute chart",
+   "exit": "In a sell-the-close trend, exit above a bull bar or a few ticks above any bar",
+   "avoid": "Smaller-timeframe stops: a 5-minute trend always looks like it is reversing on the 1-minute",
+   "quote": "A 5-minute trend is always \"reversing\" on the 1-minute chart. In a sell-the-close trend, exit above a bull bar or a few ticks above any bar",
+   "id": "courses-brooks-trading-course-lessons-51d-18",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): second-leg-trap filter for buy-the-close",
+   "timeframe": "5-minute",
+   "context": "Note-taker's proposed variant; thresholds are the note-taker's own, not Brooks's",
+   "entry": "Buy the close only if above the 30-bar highest high by >= 0.5 x R20",
+   "stop": "",
+   "exit": "Otherwise exit 1 tick below a following bear bar closing in its lower third",
+   "avoid": "",
+   "quote": "Only buy the close if it is above the highest high of the prior 30 bars by >= 0.5 x R20 (O).",
+   "id": "courses-brooks-trading-course-lessons-51d-19",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  },
+  {
+   "kind": "rule",
+   "name": "Candidate (untested): scale-in unit sizing",
+   "timeframe": "5-minute",
+   "context": "Note-taker's proposed variant",
+   "entry": "Units 2+ only on a buy stop above a bull reversal bar",
+   "stop": "N units share one stop",
+   "exit": "Unit 1 exits at its entry",
+   "avoid": "If any unit would be < 1 share, run only the single-entry version",
+   "quote": "N units share one stop; each is sized at floor(100 / (N x risk)), total <= $100.",
+   "id": "courses-brooks-trading-course-lessons-51d-20",
+   "source": "knowledge-base/courses/brooks-trading-course/lessons/51D.md",
+   "instruments": [
+    "any"
+   ]
+  }
+ ]
+}
