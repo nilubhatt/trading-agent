@@ -28,6 +28,10 @@ def _params(sit_out=True):
     base = json.loads((ROOT / "config" / "params.json").read_text())
     p = lab_params(base, "equity_index", "qqq_pair", exits=et.EXITS)
     p["account"] = {**p["account"], **et.ACCOUNT, "risk_per_trade_usd": 100}
+    # The tested size: half the budget (risk_share 0.5, the default). Nil's v12 (Dec 24) signs 2.0 for QQQ;
+    # test_signed_v12_share_trades_qqq_at_twice_the_budget covers that size.
+    p.setdefault("symbols", {}).setdefault("QQQ", {}).setdefault("strategies", {}).setdefault("qqq_pair", {}) \
+        .setdefault("params", {})["risk_share"] = 0.5
     if not sit_out:
         p["groups"]["equity_index"].setdefault("sit_out", {})["enabled"] = False
     return p
@@ -55,6 +59,15 @@ def test_trades_qqq_at_half_the_budget_and_holds_to_the_close():
     assert t.side == "long" and t.entry_ts.startswith(days[-1].isoformat())
     assert t.exit_reason.startswith("flat by the close")      # no trail, lock or breakeven exit on a trend day
     assert t.initial_risk_usd <= 50.0 + 1e-6                   # $100 budget x 0.5
+
+
+def test_signed_v12_share_trades_qqq_at_twice_the_budget():
+    p = _live_exits_params()
+    p["symbols"]["QQQ"]["strategies"]["qqq_pair"]["params"]["risk_share"] = 2.0
+    res, _ = _trend_run(p)
+    trades = [t for t in res.trades if t.strategy == "qqq_pair"]
+    assert trades, res.rejections[-5:]
+    assert 50.0 < trades[0].initial_risk_usd <= 200.0 + 1e-6    # $100 budget x 2.0, never past the locked cap
 
 
 def test_other_symbols_never_trade():

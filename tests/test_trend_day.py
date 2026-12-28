@@ -45,7 +45,11 @@ def _days(n):
 
 def _params():
     base = json.loads((ROOT / "config" / "params.json").read_text())
-    return lab_params(base, "equity_index", "trend_day_pullback")
+    p = lab_params(base, "equity_index", "trend_day_pullback")
+    # Written against the $50,000 per-trade cap of settings v5-v7; Nil's v12 (Dec 24) raised it to $100,000, which
+    # sizes these synthetic trades past the cost check. Pin the cap the test was written with.
+    p["account"] = {**p["account"], "max_notional_per_trade": 50_000}
+    return p
 
 
 def test_daily_atr_needs_15_sessions():
