@@ -51,3 +51,5 @@
 {"key": "TDS2|CONTROL", "n": 6350, "net_usd": 5365.6, "passed": false, "run": "2026-12-28", "stage": "trend-selector-2"}
 {"key": "GROW|G1", "net_usd": 254876.42, "passed": false, "run": "2026-12-28", "stage": "grow-with-account"}
 {"key": "GROW|G2", "net_usd": 129117.4, "passed": false, "run": "2026-12-28", "stage": "grow-with-account"}
+{"key": "TDS4|TRADE", "n": 1489, "net_usd": -10269.33, "passed": false, "run": "2026-12-28", "stage": "trend-selector-4"}
+{"key": "TDS4|CONTROL", "n": 5846, "net_usd": -33349.93, "passed": false, "run": "2026-12-28", "stage": "trend-selector-4"}
