@@ -33,3 +33,6 @@
 {"key": "SZ|BOTH|L2", "net_usd": 182236.65, "passed": false, "run": "2026-12-23", "stage": "sizes-stops"}
 {"key": "SZ|BOTH|L3", "net_usd": 182493.03, "passed": false, "run": "2026-12-23", "stage": "sizes-stops"}
 {"key": "SZ|BOTH|N", "net_usd": 182493.03, "passed": false, "run": "2026-12-23", "stage": "sizes-stops"}
+{"key": "FL2|DW1", "n": 6088, "net_usd": -25629.56, "passed": false, "run": "2026-12-28", "stage": "fresh-list-2"}
+{"key": "FL2|DW2", "n": 3234, "net_usd": -24697.22, "passed": false, "run": "2026-12-28", "stage": "fresh-list-2"}
+{"key": "FL2|DW1+DW2", "n": 9322, "net_usd": -50326.78, "passed": false, "run": "2026-12-28", "stage": "fresh-list-2"}

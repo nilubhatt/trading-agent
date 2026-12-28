@@ -24602,11 +24602,11 @@
 "trade_war": {}
 },
 "errors": [
-"iran 20260701: datetime=20260701000000&enddatetime=20261231235959: <urlopen error [Errno 110] Connection timed out>",
-"russia_ukraine 20220701: esmooth=0&startdatetime=20220701000000&enddatetime=20221231235959: HTTP Error 429: Too Many Requests",
+"iran 20260701: esmooth=0&startdatetime=20260701000000&enddatetime=20261231235959: HTTP Error 429: Too Many Requests",
+"russia_ukraine 20220701: datetime=20220701000000&enddatetime=20221231235959: <urlopen error [Errno 110] Connection timed out>",
 "russia_ukraine 20240101: esmooth=0&startdatetime=20240101000000&enddatetime=20240630235959: HTTP Error 429: Too Many Requests",
 "russia_ukraine 20250101: esmooth=0&startdatetime=20250101000000&enddatetime=20250630235959: HTTP Error 429: Too Many Requests",
-"russia_ukraine 20250701: esmooth=0&startdatetime=20250701000000&enddatetime=20251231235959: HTTP Error 429: Too Many Requests",
+"russia_ukraine 20250701: not asked (stopped early; next run fills it)",
 "russia_ukraine 20260101: not asked (stopped early; next run fills it)",
 "russia_ukraine 20260701: not asked (stopped early; next run fills it)",
 "oil_opec 20170101: not asked (stopped early; next run fills it)",
@@ -24770,7 +24770,7 @@
 "trade_war 20260101: not asked (stopped early; next run fills it)",
 "trade_war 20260701: not asked (stopped early; next run fills it)"
 ],
-"fetched_at": "2026-12-24T07:47:11+00:00",
+"fetched_at": "2026-12-28T09:09:10+00:00",
 "source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)",
 "themes": {
 "bank_stress": "(bank OR banks) (collapse OR failure OR crisis OR bailout)",
