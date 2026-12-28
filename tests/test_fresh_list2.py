@@ -33,3 +33,15 @@ def test_condition_needs_the_prior_up_trend():
     assert not f2.condition("DW1", rows, 1)
     rows[0]["p"] = 11.0
     assert f2.condition("DW1", rows, 1)
+
+
+def test_half_share_pins_the_research_pair_at_50():
+    base = json.loads((ROOT / "config" / "params.json").read_text())
+    b = f2.half_share(base)
+    q = b.get("symbols", {}).get("QQQ", {}).get("strategies", {}).get("qqq_pair", {})
+    assert q.get("params", {}).get("risk_share", 0.5) == 0.5
+
+
+def test_sizing_correction_logs_no_trials():
+    from trading_agent.research import fresh_list2_sizing_test as fs
+    assert fs.trial_lines({}, "x") == ""

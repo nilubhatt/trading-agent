@@ -133,6 +133,18 @@ def stats(dl, days, years, trades=None) -> dict:
     return out
 
 
+def half_share(base: dict) -> dict:
+    """The research pair trades are scaled from $50 (risk_share 0.5). Nil's v12 signs 2.0 for QQQ, which would make
+    them $200 trades before scaling: pin 0.5 here. (The Dec 28 run missed this; its sizing tables were corrected by
+    research/fresh_list2_sizing_test.py.)"""
+    import copy
+    b = copy.deepcopy(base)
+    q = b.get("symbols", {}).get("QQQ", {}).get("strategies", {}).get("qqq_pair", {})
+    if "params" in q:
+        q["params"]["risk_share"] = 0.5
+    return b
+
+
 def option2_daily(bars, base, days) -> list[float]:
     """Option 2 as it runs now: overnight hold $33,333 a fund, QQQ pair $200 trimmed at $100,000, no stops applied."""
     oser = _ser([b for b in bars if b.symbol in ch.SYMS], ch.SYMS)
@@ -140,7 +152,7 @@ def option2_daily(bars, base, days) -> list[float]:
     on_unit = ons.on_trades(oser, 5_000.0)
     for t in on_unit:
         t["notional"] = 5_000.0
-    ptr = ss.pair_trades([b for b in bars if b.symbol == "QQQ"], base)
+    ptr = ss.pair_trades([b for b in bars if b.symbol == "QQQ"], half_share(base))
     p = pt.trimmed(ptr, 200.0, 100_000.0)
     dl = ss.simulate(odays, on_unit, p, 33_333.0 / 5_000.0, 1.0, "N")["daily"]
     m = dict(zip(odays, dl))

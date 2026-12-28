@@ -39,3 +39,11 @@ $1,000 (his 1% day stop), and the same together with option 2 as it runs now (QQ
 - What $100,000 held long in each of these windows every day would have made, per fund ($ a day), as a ceiling.
 - The QQQ pair at $50, $200, $500 and $1,000 a trade, trimmed at the $100,000 per-trade cap and untrimmed: $ a month,
   average money per trade against $50, share of trades trimmed, days losing over $1,000.
+
+## Result (Dec 28 2026, report knowledge-base/research/patterns/fresh-list2-2026-12-28.md)
+
+Nothing passed. DW1 -$11 a day (2/9 years up, beat random 18%), DW2 -$11 a day (1/9, 22%), both -$22 a day. Fresh
+count now 38 (old count on record 3,555). Costs of XLK and XLF ate most of the windows. Ceiling: $100,000 held long
+all day every day made $17 a day in SPY and $24 in QQQ after costs, and lost in the other six funds.
+Correction: that run's QQQ pair trades were already $200 trades (v12) before being scaled as $50 ones, so its option 2
+lines and pair-size table were wrong. Corrected, reporting only: knowledge-base/research/patterns/fresh-list2-sizing-*.md.
