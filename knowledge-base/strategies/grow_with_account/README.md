@@ -28,3 +28,13 @@ because live it pauses the hold for Nil's review).
 For each: end balance, average a month and a day in 2016-2018 and in 2022-2024, worst drop in dollars and percent,
 days the 1% stop hit, nights the night stop would hit, whether the 15% stop hit. Also how long growth alone would take
 from option 2's average daily result to $250 a day.
+
+## Result (Dec 28 2026, report knowledge-base/research/patterns/grow-2026-12-28.md)
+
+Grow both ways: $354,876 at the end of 2024 against $229,119 for fixed dollars; $57 a day in 2016-2018 and $148 a day
+in 2022-2024 (fixed: $48 and $51); worst drop -$17,465 (-8.6% from the high; fixed -$8,892, -6.4%); worst day -$9,288
+(a night, which the 1% day stop leaves out under option 2); 9 of 9 years up; no 1% day stop, 1 night review stop, the
+15% stop never hit. Shrink only: same as fixed dollars (the account never fell below $100,000). Fixed dollars made
+14.4% a year on $100,000, so growth alone takes about 11 years to reach $250 a day. Fresh count 53. Sized on the same
+years it is judged on, so it flatters. Draft lines: knowledge-base/plans/grow-with-account-lines.md on branch
+claude/grow-draft (not merged).
