@@ -26951,7 +26951,7 @@
 "trade_war 20260101: not asked (stopped early; next run fills it)",
 "trade_war 20260701: not asked (stopped early; next run fills it)"
 ],
-"fetched_at": "2026-12-28T09:49:03+00:00",
+"fetched_at": "2026-12-28T10:09:10+00:00",
 "source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)",
 "themes": {
 "bank_stress": "(bank OR banks) (collapse OR failure OR crisis OR bailout)",

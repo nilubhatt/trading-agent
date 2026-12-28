@@ -42,3 +42,10 @@
 {"key": "TDS|S4", "lift_judge": 1.003, "lift_pick": 1.116, "n": 2613, "passed": false, "run": "2026-12-28", "stage": "trend-selector"}
 {"key": "TDS|TRADE", "n": 136, "net_usd": -4688.39, "passed": false, "run": "2026-12-28", "stage": "trend-selector"}
 {"key": "TDS|CONTROL", "n": 4512, "net_usd": -2899.77, "passed": false, "run": "2026-12-28", "stage": "trend-selector"}
+{"key": "TDS2|P", "lift_judge": 1.605, "n": 930, "passed": true, "run": "2026-12-28", "stage": "trend-selector-2"}
+{"key": "TDS2|N", "lift_judge": 1.023, "n": 640, "passed": false, "run": "2026-12-28", "stage": "trend-selector-2"}
+{"key": "TDS2|T", "lift_judge": 1.256, "n": 650, "passed": true, "run": "2026-12-28", "stage": "trend-selector-2"}
+{"key": "TDS2|P+N", "lift_judge": 1.606, "n": 924, "passed": true, "run": "2026-12-28", "stage": "trend-selector-2"}
+{"key": "TDS2|P+N+T", "lift_judge": 1.599, "n": 952, "passed": true, "run": "2026-12-28", "stage": "trend-selector-2"}
+{"key": "TDS2|TRADE", "n": 1629, "net_usd": 10191.17, "passed": false, "run": "2026-12-28", "stage": "trend-selector-2"}
+{"key": "TDS2|CONTROL", "n": 6350, "net_usd": 5365.6, "passed": false, "run": "2026-12-28", "stage": "trend-selector-2"}
