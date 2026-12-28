@@ -1,0 +1,13 @@
+[
+ {
+  "ts": "2026-12-28T15:15:41+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLK",
+  "side": "long",
+  "qty": 156,
+  "stop_price": 166.24,
+  "client_id": "ta-2026-12-28-XLK-1",
+  "result_id": "66660f9f-3725-4192-b18f-292217bdd0e5"
+ }
+]
