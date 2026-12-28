@@ -30,15 +30,15 @@ FLATTEN_BY_ET = time(15, 55)
 
 # The one exception to flat by the close (Nil, Dec 24 2026): the overnight hold may keep SPY, QQQ and IWM from
 # its 15:55 buy to the next session's open. Every other strategy, and anything above these caps, is still closed by
-# FLATTEN_BY_ET. Caps as shares of the sizing value below (Nil, <date>: "We should let it grow"): a third of it a
-# fund, all of it in all (no borrowing). At $100,000 that is today's $33,333 and $100,000.
+# FLATTEN_BY_ET. Caps as shares of the sizing value below (Nil, Dec 28 2026: "We should let it grow"; these lines
+# approved: "Yes"): a third of it a fund, all of it in all (no borrowing). At $100,000: today's $33,333 and $100,000.
 OVERNIGHT_STRATEGY = "overnight_hold"
 OVERNIGHT_SYMBOLS = frozenset({"SPY", "QQQ", "IWM"})
 OVERNIGHT_MAX_SHARE_PER_SYMBOL = 1 / 3
 OVERNIGHT_MAX_SHARE_TOTAL = 1.0
 
-# The sizing value: what sizes grow with (Nil, <date>: "We should let it grow"). It is SIZING_BASE_EQUITY unless a
-# person has signed growth on for a strategy; then it is the account's value at the prior close, read once at the
+# The sizing value: what sizes grow with (Nil, Dec 28 2026, these lines approved: "Yes"). It is SIZING_BASE_EQUITY
+# unless a person has signed growth on for a strategy; then it is the account's value at the prior close, read once at the
 # session start, never more than SIZING_EQUITY_MAX_JUMP above our own last recorded end-of-day value (the smaller
 # one is used, with an alert), and SIZING_BASE_EQUITY when there is no usable reading.
 SIZING_BASE_EQUITY = 100_000.0
