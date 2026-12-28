@@ -134,3 +134,49 @@ The prediction works on unseen years; the trade does not pass. Fresh count 51 (o
 - TRADE (10:00 entry on flagged days, $250 a bet): +$10,191 over 9 years ($94 a month, $5 a day), 1,629 trades,
   7 of 9 years up, 2016-2020 +$4,630, 2021-2024 +$5,561, worst drop -$3,099, no day over -$1,000, beat random 96%.
   Failed deflated Sharpe (0.32) and PBO (0.48). CONTROL (every day) +$5,365. With option 2: $62 a day against $57.
+
+# Version 3, the news group with the missing free data (written Dec 28 2026, before any run of version 3)
+
+Why: version 2's news group ran with GDELT counts for only 2 of 10 themes and no CPI or jobs release days, so it was not
+a fair test. Version 3 reloads the free sources (bls.gov release archives; GDELT DOC 2.0 for every theme it returns)
+and runs the news group again. Nothing else changes: same label, funds, model, penalty, top-20% threshold, fit on
+2016-2020 and judged on 2021-2024.
+
+How much a second look at 2021-2024 can carry: those years were already used once to judge this predictor (version 2),
+and the news group failed there. A pass now is weaker evidence than a first look, because the inputs were rebuilt after
+seeing that result. So version 3 must pass two things on 2021-2024: the news group alone (lift at least 1.2 and beat
+random in at least 95% of 1,000 draws, as before), and adding it to the previous-sessions group must raise the AUC by
+at least 0.01 over previous sessions alone. Either way the real proof is paper trading; 2025-2026 stay locked.
+
+Inputs of the news group, each timed by when it was public: |gap| over D; CPI and jobs report that day (08:30); a
+scheduled FOMC day (14:00, known in advance); mega-cap tech earnings before the open or after the prior close; the
+number of GDELT themes with a surge, and with a build-up, in the days before (research/news.py); a no-news-counts flag.
+
+Trials: news alone, and previous sessions + news: 2 under the fresh count.
+
+# Version 4, the predictor as a filter on an opening-range breakout (written Dec 28 2026, before any run of version 4)
+
+Why: every earlier trend-day rule made money on real trend days and lost it on look-alike days. This takes the
+before-the-open predictor of version 2 (previous sessions + news and the open, the P+N weights fit on 2016-2020,
+frozen, top-20% threshold) and trades only the days it flags. Brooks: on a trend day a breakout of the opening range
+usually keeps going; on a range day it usually fails. The opening-range breakout has not been tested on the index funds
+on predicted days; the only opening-range rule run before (orb_placeholder, on sectors, every day) is not changed.
+
+The entry (SPY, QQQ, IWM; 5-minute bars):
+- Opening range: high and low of 09:30-10:00.
+- Signal: the first 5-minute close above the range high (long) or below the range low (short), between the 10:00 and
+  the 11:55 bars; enter at the next bar's open plus half the spread.
+- Stop: 1 cent beyond the other side of the opening range; trail 1 cent beyond each new confirmed swing (2 bars each
+  side), never loosened; stop fills at the stop or the bar's open if it gapped past, with the fund's stop slippage.
+- Exit: the stop or the 15:55 open. One trade a fund a day.
+- Size: $250 risk a bet, split across same-day same-direction funds, at most $33,333 a fund.
+- Control (reported, counted, not a pick): the same entry on every day.
+
+Weight of 2021-2024 here: the predictor was judged on those years in version 2, but this entry has not been run on any
+year; its results on 2021-2024 are reported apart from 2016-2020.
+
+Pass rules: net profit after costs; up in at least 7 of 9 years; beats the same entry on random days (same fund, same
+number of days a year) in at least 95% of 200 draws; deflated Sharpe at least 0.95 under the fresh count; PBO under 0.2
+across the trade and its control; and positive on 2021-2024 on its own.
+
+Trials: the trade and its control: 2 under the fresh count. Reported against Nil's $250 a day, alone and with option 2.
