@@ -120,3 +120,17 @@ Sharpe at least 0.95 under the fresh count; PBO under 0.2 across TRADE and CONTR
 
 5 predictors and 2 trade versions: 7 under the fresh count. Reported beside option 2 as it runs now, against Nil's
 $250 a day, with worst drop, worst day and days losing over $1,000.
+
+## Result of version 2 (Dec 28 2026, report knowledge-base/research/patterns/trend-selector2-2026-12-28.md)
+
+The prediction works on unseen years; the trade does not pass. Fresh count 51 (old count on record 3,559).
+- 2021-2024 (not used to fit): previous sessions alone AUC 0.68, lift 1.60, beat random 100%; before the open (P+N)
+  AUC 0.67, lift 1.61; all three AUC 0.68, lift 1.60; first half hour alone AUC 0.57, lift 1.26; news and the open
+  alone AUC 0.50, lift 1.02 (no help). Largest weights: number of strong trend days in the last 5 sessions (+),
+  volatility against its own median (+), the 5-day and 3-day moves (-, so after falls), the down-trend state (-), the
+  first half hour's range (+). In short, trend days cluster after other trend days, in volatile and falling markets.
+- News data was thin: GDELT counts exist for 2 of 10 themes (iran, russia_ukraine) from 2017; the CPI and jobs release
+  days were not fetched, so those inputs were empty; big-tech earnings 792 filings. The news group was not judged fairly.
+- TRADE (10:00 entry on flagged days, $250 a bet): +$10,191 over 9 years ($94 a month, $5 a day), 1,629 trades,
+  7 of 9 years up, 2016-2020 +$4,630, 2021-2024 +$5,561, worst drop -$3,099, no day over -$1,000, beat random 96%.
+  Failed deflated Sharpe (0.32) and PBO (0.48). CONTROL (every day) +$5,365. With option 2: $62 a day against $57.
