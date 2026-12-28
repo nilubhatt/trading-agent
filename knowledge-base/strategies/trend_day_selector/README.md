@@ -65,3 +65,58 @@ S1-S4, the trade on the selected rule and the control: 6 under the fresh count.
 Base rate and each rule's lift on 2016-2020 and 2021-2024. For the trade: $ a day against Nil's $250, years up, green
 days, worst drop, worst day, days losing over $1,000 (his 1% day stop), win rate, longs and shorts apart, and the same
 beside option 2 as it runs now (QQQ pair $200, hold $33,333 a fund).
+
+## Result of version 1 (Dec 28 2026, report knowledge-base/research/patterns/trend-selector-2026-12-28.md)
+
+Nothing passed. Strong trend days were 15.2% of fund-days in 2016-2020 and 23.5% in 2021-2024. S3 had the best lift on
+2016-2020 (2.03, 120 days) and none on 2021-2024 (0.97; beat random 33%). S1, the big gap, went from 1.32 to 1.05.
+The trade on S3 days lost $43 a month (2 of 9 years up); the control on every day lost $27 a month. Fresh count 44.
+
+# Version 2, with Nil's inputs (written Dec 28 2026, after version 1's result and before any run of version 2)
+
+Nil, Dec 28 2026: "Doesn't the news and the previous few sessions trends contribute to telling the trend early?"
+Version 1 is not changed or re-scored. This is its own version, counted on its own. Same strong-trend-day label, same
+funds, same design years, 2025-2026 locked.
+
+## Prediction time and inputs (three groups, each timed by when it was public)
+
+The prediction is made at 10:00 ET, so that the day's first half hour can be one of the groups. D = 14-session ATR.
+- P, previous sessions (known at the prior close): prior day's open-to-close move, 3-day and 5-day moves (each over D),
+  prior range over D, NR7 or inside day, prior close location in its range, number of strong trend days in the last 5
+  sessions, D against its own 100-session median, and the 100-day up-trend or down-trend state at the prior close.
+- N, news and the open (known by 09:30): |gap| over D; CPI, jobs report (both 08:30) or scheduled FOMC (14:00, known
+  in advance) that day; mega-cap tech earnings filed before the open or after the prior close; GDELT news surges and
+  build-ups from the days before (research/news.py, timed to the day before the session); and a flag for sessions with
+  no news counts. Pre-market trading itself is not in our history, so the gap stands for it.
+- T, today so far (known at 10:00): |09:30 open to 10:00| over D, range so far over D, efficiency of the first six
+  5-minute closes, and how far the 10:00 price sits from the middle of the range so far. Caution: T is close to the
+  10:30 one-way label that failed on Dec 17; it is here so its share can be measured, not as a retry on its own.
+
+## Model and versions (5 predictors)
+
+Logistic regression on standardised inputs (small L2 penalty, fixed now), fit once on 2016-2020 pooled over the three
+funds: P alone, N alone, T alone, P+N (before the open), and P+N+T (all). A day is flagged when its predicted chance is
+in the top 20% of the 2016-2020 fitted chances (threshold fixed on those years). Judged on 2021-2024 only: lift at
+least 1.2 against 2021-2024's own base rate, and the flagged days beat the same number of random days of the same fund
+and year in at least 95% of 1,000 draws. Each version's lift and AUC on 2021-2024 are reported, which shows what each
+group adds on its own. The trade uses P+N+T.
+
+## Trade (2 versions)
+
+- TRADE: on P+N+T flagged days, in the direction of the 09:30-10:00 move, buy (or sell short) at the 10:00 bar's open
+  plus half the spread; stop 1 cent beyond the day's opposite extreme of 09:30-10:00; trail 1 cent beyond each new
+  confirmed swing (2 bars each side), never loosened; exit at the stop or the 15:55 open. $250 risk a bet, split across
+  same-day same-direction funds, at most $33,333 a fund. Results shown for 2016-2020 (the model's own years) and
+  2021-2024 (unseen by the model) apart, as well as in total.
+- CONTROL: the same 10:00 entry on every day (reported, counted, not a pick).
+
+## Pass rules
+
+The P+N+T predictor passes on 2021-2024 as above, and the TRADE: net profit after costs; up in at least 7 of 9 years;
+beats the same entry on random days (same fund, same number of days a year) in at least 95% of 200 draws; deflated
+Sharpe at least 0.95 under the fresh count; PBO under 0.2 across TRADE and CONTROL.
+
+## Trials
+
+5 predictors and 2 trade versions: 7 under the fresh count. Reported beside option 2 as it runs now, against Nil's
+$250 a day, with worst drop, worst day and days losing over $1,000.
