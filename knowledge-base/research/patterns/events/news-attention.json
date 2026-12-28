@@ -14382,8 +14382,24 @@
 "n": 26
 },
 "2026-12-24": {
-"all": 2122,
-"n": 17
+"all": 8309,
+"n": 65
+},
+"2026-12-25": {
+"all": 5539,
+"n": 32
+},
+"2026-12-26": {
+"all": 4436,
+"n": 41
+},
+"2026-12-27": {
+"all": 56382,
+"n": 1047
+},
+"2026-12-28": {
+"all": 37575,
+"n": 793
 }
 },
 "natgas": {},
@@ -31751,22 +31767,28 @@
 "trade_war": {}
 },
 "errors": [
-"iran 20260701: esmooth=0&startdatetime=20260701000000&enddatetime=20261231235959: HTTP Error 429: Too Many Requests",
-"russia_ukraine 20220701: esmooth=0&startdatetime=20220701000000&enddatetime=20221231235959: HTTP Error 429: Too Many Requests",
+"russia_ukraine 20220701: datetime=20220701000000&enddatetime=20221231235959: <urlopen error [Errno 110] Connection timed out>",
 "russia_ukraine 20250101: esmooth=0&startdatetime=20250101000000&enddatetime=20250630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20180701: esmooth=0&startdatetime=20180701000000&enddatetime=20181231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20190101: esmooth=0&startdatetime=20190101000000&enddatetime=20190630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20200101: esmooth=0&startdatetime=20200101000000&enddatetime=20200630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20200701: esmooth=0&startdatetime=20200701000000&enddatetime=20201231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20210101: esmooth=0&startdatetime=20210101000000&enddatetime=20210630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20210701: esmooth=0&startdatetime=20210701000000&enddatetime=20211231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20220701: esmooth=0&startdatetime=20220701000000&enddatetime=20221231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20230701: esmooth=0&startdatetime=20230701000000&enddatetime=20231231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20240101: esmooth=0&startdatetime=20240101000000&enddatetime=20240630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20240701: esmooth=0&startdatetime=20240701000000&enddatetime=20241231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20250101: esmooth=0&startdatetime=20250101000000&enddatetime=20250630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20250701: esmooth=0&startdatetime=20250701000000&enddatetime=20251231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20260101: esmooth=0&startdatetime=20260101000000&enddatetime=20260630235959: HTTP Error 429: Too Many Requests",
+"russia_ukraine 20260701: esmooth=0&startdatetime=20260701000000&enddatetime=20261231235959: HTTP Error 429: Too Many Requests",
+"oil_opec 20170101: esmooth=0&startdatetime=20170101000000&enddatetime=20170630235959: HTTP Error 429: Too Many Requests",
+"oil_opec 20170701: not asked (stopped early; next run fills it)",
+"oil_opec 20180101: not asked (stopped early; next run fills it)",
+"oil_opec 20180701: not asked (stopped early; next run fills it)",
+"oil_opec 20190101: not asked (stopped early; next run fills it)",
+"oil_opec 20190701: not asked (stopped early; next run fills it)",
+"oil_opec 20200101: not asked (stopped early; next run fills it)",
+"oil_opec 20200701: not asked (stopped early; next run fills it)",
+"oil_opec 20210101: not asked (stopped early; next run fills it)",
+"oil_opec 20210701: not asked (stopped early; next run fills it)",
+"oil_opec 20220101: not asked (stopped early; next run fills it)",
+"oil_opec 20220701: not asked (stopped early; next run fills it)",
+"oil_opec 20230101: not asked (stopped early; next run fills it)",
+"oil_opec 20230701: not asked (stopped early; next run fills it)",
+"oil_opec 20240101: not asked (stopped early; next run fills it)",
+"oil_opec 20240701: not asked (stopped early; next run fills it)",
+"oil_opec 20250101: not asked (stopped early; next run fills it)",
+"oil_opec 20250701: not asked (stopped early; next run fills it)",
+"oil_opec 20260101: not asked (stopped early; next run fills it)",
 "oil_opec 20260701: not asked (stopped early; next run fills it)",
 "natgas 20170101: not asked (stopped early; next run fills it)",
 "natgas 20170701: not asked (stopped early; next run fills it)",
@@ -31909,7 +31931,7 @@
 "trade_war 20260101: not asked (stopped early; next run fills it)",
 "trade_war 20260701: not asked (stopped early; next run fills it)"
 ],
-"fetched_at": "2026-12-28T10:48:21+00:00",
+"fetched_at": "2026-12-28T10:49:02+00:00",
 "source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)",
 "themes": {
 "bank_stress": "(bank OR banks) (collapse OR failure OR crisis OR bailout)",
