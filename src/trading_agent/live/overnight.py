@@ -22,6 +22,7 @@ The tested rule (knowledge-base/strategies/fresh_list_1, overnight_sizing): on a
 from __future__ import annotations
 
 import json
+import math
 from datetime import datetime, time, timedelta, timezone
 
 from .. import guardrails
@@ -43,15 +44,44 @@ HISTORY_SESSIONS = 120
 STOP_FILE = "data/overnight/stop.json"   # written on a review alert; buys wait until a person removes it
 
 
-def caps() -> dict | None:
-    """The locked overnight exception, or None while it isn't in the guardrails."""
+def caps(value: float | None = None) -> dict | None:
+    """The locked overnight exception in dollars at the sizing ``value`` (the base unless growth is signed on), or
+    None while it isn't in the guardrails."""
     name = getattr(guardrails, "OVERNIGHT_STRATEGY", None)
-    per = float(getattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", 0.0) or 0.0)
-    total = float(getattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_TOTAL", 0.0) or 0.0)
+    base = float(getattr(guardrails, "SIZING_BASE_EQUITY", 0.0) or 0.0)
+    v = float(value) if value else base
+    per = float(math.floor(float(getattr(guardrails, "OVERNIGHT_MAX_SHARE_PER_SYMBOL", 0.0) or 0.0) * v))
+    total = float(math.floor(float(getattr(guardrails, "OVERNIGHT_MAX_SHARE_TOTAL", 0.0) or 0.0) * v))
     syms = frozenset(getattr(guardrails, "OVERNIGHT_SYMBOLS", frozenset()) or frozenset())
     if name != STRATEGY or per <= 0 or total <= 0 or not syms:
         return None
     return {"per": per, "total": total, "symbols": syms}
+
+
+def grows(params: dict, sym: str) -> bool:
+    """A person signed this fund's hold to grow with the account (grow_with_account = 1)."""
+    try:
+        cfg = params_mod.resolve(params, sym)["strategies"].get(STRATEGY) or {}
+        return int((cfg.get("params") or cfg).get("grow_with_account", 0) or 0) == 1
+    except Exception:  # noqa: BLE001  unreadable = fixed dollars, the safe side
+        return False
+
+
+def sizing_caps(params: dict, funds: list[str], sizing_equity: float | None) -> dict | None:
+    """Tonight's caps: grown with the checked account value only for funds signed to grow."""
+    if sizing_equity and any(grows(params, s) for s in funds):
+        c = caps(sizing_equity)
+        b = caps()
+        if c and b:
+            c["per_fund"] = {s: (c["per"] if grows(params, s) else b["per"]) for s in funds}
+            # each fund carries its own share of the total: a fund with growth off keeps the base's share
+            n = len(funds) or 1
+            c["total"] = float(math.floor(sum((c["total"] if grows(params, s) else b["total"]) for s in funds) / n))
+        return c
+    c = caps()
+    if c:
+        c["per_fund"] = {s: c["per"] for s in funds}
+    return c
 
 
 def funds_on(params: dict) -> list[str]:
@@ -169,7 +199,7 @@ def evening(broker, state: dict, engine, files, day: str, now: datetime, paused,
     if files.read(STOP_FILE):
         return skip_all("waiting for a review (see the alert that stopped it)")
     late = t >= BUY_UNTIL
-    c = caps()
+    c = sizing_caps(engine.params if hasattr(engine, "params") else {}, funds, state.get("sizing_equity"))
     if o.get("closes_day") != day:
         o["closes"] = daily_closes(broker, funds, day)
         o["closes_day"] = day
@@ -197,7 +227,7 @@ def evening(broker, state: dict, engine, files, day: str, now: datetime, paused,
         if not trend_ok(closes, p55):
             handled[sym] = {"skipped": "no up-trend"}
             continue
-        qty = int(min(c["per"], c["total"] - spent) // p)
+        qty = int(min(c["per_fund"].get(sym, c["per"]), c["total"] - spent) // p)
         if qty <= 0:
             handled[sym] = {"skipped": "over the overnight cap"}
             continue

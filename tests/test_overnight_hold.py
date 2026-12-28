@@ -30,8 +30,8 @@ def _log(state, msg):
 def exception_on(monkeypatch):
     monkeypatch.setattr(guardrails, "OVERNIGHT_STRATEGY", "overnight_hold", raising=False)
     monkeypatch.setattr(guardrails, "OVERNIGHT_SYMBOLS", frozenset({"SPY", "QQQ", "IWM"}), raising=False)
-    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", 5_000.0, raising=False)
-    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_TOTAL", 15_000.0, raising=False)
+    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_SHARE_PER_SYMBOL", 0.05, raising=False)   # $5,000 at the base
+    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_SHARE_TOTAL", 0.15, raising=False)       # $15,000
 
 
 def _params(*syms):
@@ -96,7 +96,7 @@ def _engine(params, early=None, halted=False):
 
 
 def test_off_without_the_guardrail_exception(tmp_path, monkeypatch):
-    for n in ("OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", "OVERNIGHT_MAX_NOTIONAL_TOTAL"):
+    for n in ("OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "OVERNIGHT_MAX_SHARE_PER_SYMBOL", "OVERNIGHT_MAX_SHARE_TOTAL"):
         monkeypatch.delattr(guardrails, n, raising=False)   # as on main until Nil says yes to the exact lines
     assert on.caps() is None
     files, b, state = LocalFileStore(tmp_path), Broker(), {}
@@ -148,7 +148,7 @@ def test_waits_for_the_day_trade_then_gives_up_at_1558(tmp_path, exception_on):
 
 
 def test_total_cap(tmp_path, monkeypatch, exception_on):
-    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_TOTAL", 7_000.0, raising=False)
+    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_SHARE_TOTAL", 0.07, raising=False)   # $7,000 at the base
     files, b, state = LocalFileStore(tmp_path), Broker(), {}
     on.evening(b, state, _engine(_params("SPY", "QQQ")), files, DAY, et(15, 56), None, _log)
     spent = sum(q * b.price[s] for s, _, q, *_ in b.sent)

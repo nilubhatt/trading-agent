@@ -308,3 +308,29 @@ def test_a_change_needs_the_long_history_check_too(tmp_path, monkeypatch):
         live, _ = signing.read_verified(files)
         assert live["groups"]["commodities"]["exits"]["trail_atr_mult"] == (3.0 if check is ok else 2.0)
     assert calls == [("commodities", ("UNG", "GLD"))]
+
+
+def test_runner_records_its_end_of_day_value_and_reads_the_sizing_value_next_morning(tmp_path):
+    """Sizes that grow (Dec 28 2026): our own end-of-day record is kept, and the next morning's sizing value is
+    checked against it. Without growth signed on, nothing in sizing changes and no alert is raised."""
+    files = LocalFileStore(tmp_path)
+    signing.write_signed(files, params.default_params(), "test", "defaults")
+    broker, res, day = _run_session(tmp_path, files)
+    store = LocalStateStore(tmp_path / ".state/runner.pkl")
+    st = store.load()
+    assert st["eod_equity"] == broker.equity
+    assert st["sizing_equity"] == 100_000.0
+    assert not any("sizes" in str(a) for a in st.get("alerts", []))
+
+
+def test_runner_with_growth_signed_on_starts_at_the_base_and_keeps_a_bounded_record(tmp_path):
+    files = LocalFileStore(tmp_path)
+    p = params.enable_by_human(params.default_params(), "symbols.QQQ.strategies.qqq_pair", True, "nil", "2026-12-28")
+    p = params.set_by_human(p, "symbols.QQQ.strategies.qqq_pair.params.grow_with_account", 1)
+    signing.write_signed(files, p, "test", "growth on")
+    broker, res, day = _run_session(tmp_path, files)
+    st = LocalStateStore(tmp_path / ".state/runner.pkl").load()
+    assert res["status"] == "finalized"
+    assert st["sizing_equity"] == 100_000.0                       # no record yet: a reading can't grow sizes
+    assert any("sizes grow with the account" in x for x in st.get("log", []))
+    assert st["eod_equity"] == min(broker.equity, 100_000.0 * 1.1)

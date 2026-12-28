@@ -94,8 +94,10 @@ class QQQPair(Strategy):
     param_space = {
         "risk_share": ParamSpec(0.5, 0.25, 2.0, help="Share of the account's risk budget per trade (0.5 = $50, 2.0 = $200 "
                                                      "at $100); above 1.0 needs the locked per-trade cap to allow it."),
+        "grow_with_account": ParamSpec(0, 0, 1, help="1 = trades grow and shrink with the account (Nil, Dec 28 2026: "
+                                                     "'We should let it grow'); 0 = fixed dollars. Only a named person."),
     }
-    human_only_params = frozenset({"risk_share"})
+    human_only_params = frozenset({"risk_share", "grow_with_account"})
     hold_exits = True        # stop never moves, held to 15:55 (as tested)
     risk_mult = 0.5          # default share (risk_share setting): half the account's risk budget, $50 = 0.05% of $100k
     warmup_sessions = KEEP_DAYS

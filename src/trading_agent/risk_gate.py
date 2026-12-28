@@ -11,7 +11,8 @@ What it refuses
 * a new trade while the day's loss stop or the drawdown halt is active, or if the worst-case
   loss of open trades plus this one could breach the 1% daily limit
 * risk above the settings' per-trade risk (with a small rounding allowance) or above
-  ``HARD_MAX_RISK_PER_TRADE_USD``; notional above the settings or ``HARD_MAX_NOTIONAL_PER_TRADE``
+  ``HARD_MAX_RISK_PER_TRADE_USD`` (a signed share above 1: ``HARD_MAX_RISK_SIGNED_SHARE_PCT`` of the sizing value);
+  notional above the settings or ``HARD_MAX_NOTIONAL_PER_TRADE`` (growing: ``HARD_MAX_NOTIONAL_SHARE_GROWING``)
 * a missing stop, or a stop on the wrong side of the price
 * new trades after the no-new-entries time or at/after the flatten time
 * more open positions or trades in a day than the settings or the hard caps allow
@@ -103,12 +104,17 @@ class RiskGate:
             return self._refuse(a, "stop is on the wrong side of the price", ts)
         risk = risk_usd(a.symbol, est_entry, a.stop_price, a.qty)
         share = signed_share(engine, a.symbol, a.strategy)
-        hard = guardrails.HARD_MAX_RISK_SIGNED_SHARE_USD if share > 1.0 else guardrails.HARD_MAX_RISK_PER_TRADE_USD
-        cap = min(settings["risk_per_trade_usd"] * share * RISK_ROUNDING_ALLOWANCE, hard)
+        g = engine.growth(a.symbol, a.strategy) if hasattr(engine, "growth") else 1.0
+        value = engine.sizing_value(a.symbol, a.strategy) if hasattr(engine, "sizing_value") else guardrails.SIZING_BASE_EQUITY
+        hard = guardrails.HARD_MAX_RISK_SIGNED_SHARE_PCT * value if share > 1.0 else guardrails.HARD_MAX_RISK_PER_TRADE_USD
+        cap = min(settings["risk_per_trade_usd"] * share * g * RISK_ROUNDING_ALLOWANCE, hard)
         if risk > cap:
             return self._refuse(a, f"risk ${risk:.2f} is above the ${cap:.2f} cap", ts)
         notional = est_entry * a.qty
-        ncap = min(acct["max_notional_per_trade"], guardrails.HARD_MAX_NOTIONAL_PER_TRADE)
+        if g != 1.0 or (hasattr(engine, "grows") and engine.grows(a.symbol, a.strategy)):
+            ncap = min(acct["max_notional_per_trade"] * g, guardrails.HARD_MAX_NOTIONAL_SHARE_GROWING * value)
+        else:
+            ncap = min(acct["max_notional_per_trade"], guardrails.HARD_MAX_NOTIONAL_PER_TRADE)
         if notional > ncap * RISK_ROUNDING_ALLOWANCE:
             return self._refuse(a, f"position ${notional:,.0f} is above the ${ncap:,.0f} cap", ts)
         open_n = len(engine.open_trades) + len([s for s in engine.pending if s != a.symbol])
@@ -121,6 +127,7 @@ class RiskGate:
         equity = engine.last_equity
         other_pending = sum(resolve(self.params, s)["risk_per_trade_usd"]
                             * signed_share(engine, s, getattr(engine.pending[s], "strategy", ""))
+                            * (engine.growth(s, getattr(engine.pending[s], "strategy", "")) if hasattr(engine, "growth") else 1.0)
                             for s in engine.pending if s != a.symbol)
         open_risk = engine.open_trade_risk_usd() + other_pending
         ok, why = engine.guard.can_open(equity, open_risk, risk)
