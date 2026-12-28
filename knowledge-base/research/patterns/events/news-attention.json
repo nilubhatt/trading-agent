@@ -26790,8 +26790,8 @@
 "russia_ukraine 20220701: esmooth=0&startdatetime=20220701000000&enddatetime=20221231235959: HTTP Error 429: Too Many Requests",
 "russia_ukraine 20250101: esmooth=0&startdatetime=20250101000000&enddatetime=20250630235959: HTTP Error 429: Too Many Requests",
 "russia_ukraine 20260701: esmooth=0&startdatetime=20260701000000&enddatetime=20261231235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20170101: esmooth=0&startdatetime=20170101000000&enddatetime=20170630235959: HTTP Error 429: Too Many Requests",
-"oil_opec 20170701: esmooth=0&startdatetime=20170701000000&enddatetime=20171231235959: HTTP Error 429: Too Many Requests",
+"oil_opec 20170101: not asked (stopped early; next run fills it)",
+"oil_opec 20170701: not asked (stopped early; next run fills it)",
 "oil_opec 20180101: not asked (stopped early; next run fills it)",
 "oil_opec 20180701: not asked (stopped early; next run fills it)",
 "oil_opec 20190101: not asked (stopped early; next run fills it)",
@@ -26951,7 +26951,7 @@
 "trade_war 20260101: not asked (stopped early; next run fills it)",
 "trade_war 20260701: not asked (stopped early; next run fills it)"
 ],
-"fetched_at": "2026-12-28T09:28:37+00:00",
+"fetched_at": "2026-12-28T09:49:03+00:00",
 "source": "GDELT DOC 2.0 API, daily article counts (timelinevolraw)",
 "themes": {
 "bank_stress": "(bank OR banks) (collapse OR failure OR crisis OR bailout)",
