@@ -39,12 +39,18 @@ def live_params(base: dict, grow: int) -> dict:
 
 
 def live_pair(qbars, p: dict, sizing: dict[str, float]) -> list[dict]:
-    """The pair through the live engine, its sizing value set each morning as the runner does."""
+    """The pair through the live engine, its sizing value set each morning as the runner does. Live, the 1% day
+    stop is worked from the whole account; here the engine only sees the pair's own results, so each year starts at
+    the sizing value and each day's stop is worked from that morning's sizing value (Dec 29 fix of this replay)."""
     def start(engine, day):
         engine.set_sizing_equity(sizing.get(day, gt.START))
+        if sizing:
+            engine.guard.state.day_start_equity = sizing.get(day, gt.START)
     out = []
     for _, yb in sorted(tt._by_year(qbars).items()):
-        for t in run_backtest(yb, p, start_equity=gt.START, symbols=["QQQ"], on_day_start=start).trades:
+        first = min(session_day(b.ts) for b in yb)
+        eq0 = sizing.get(first, gt.START) if sizing else gt.START
+        for t in run_backtest(yb, p, start_equity=eq0, symbols=["QQQ"], on_day_start=start).trades:
             day = session_day(tt._ts(t.entry_ts))
             out.append({"day": day, "ts": str(t.entry_ts), "net": float(t.net_pnl), "qty": t.qty,
                         "risk": float(t.initial_risk_usd), "notional": abs(t.qty * t.entry_price),
@@ -165,8 +171,8 @@ def report(r: dict, stamp: str) -> str:
              f"${r['pair_alone']['live_end']:,.0f} ({r['pair_alone']['live_trades']} trades) vs the test's sizing "
              f"${r['pair_alone']['test_end']:,.0f} ({r['pair_alone']['test_trades']} trades), "
              f"{r['pair_alone']['diff_pct']}%.", "",
-             "In the combined rows the engine's own 1% day stop is worked from the pair's own account, not the "
-             "whole account, so a growing pair is held back more there than it would be live.",
+             "In the combined rows each year starts at the sizing value and each day's 1% stop is worked from that "
+             "morning's sizing value, as live; the engine still sees only the pair's own results within a year.",
              "", f"Live, growing: worst drop {lg['worst_drop_pct']}%, pair {lg['pair_trades']} trades, "
              f"net ${lg['pair_net']:,.0f}; largest pair risk {lg['pair_risk_max_share_of_sizing'] * 100:.3f}% of the "
              f"sizing value (lock 0.21%), largest notional {lg['pair_notional_max_share_of_sizing'] * 100:.1f}% "
