@@ -41,11 +41,10 @@ def live_params(base: dict, grow: int) -> dict:
 def live_pair(qbars, p: dict, sizing: dict[str, float]) -> list[dict]:
     """The pair through the live engine, its sizing value set each morning as the runner does. Live, the 1% day
     stop is worked from the whole account; here the engine only sees the pair's own results, so each year starts at
-    the sizing value and each day's stop is worked from that morning's sizing value (Dec 29 fix of this replay)."""
+    that year's first sizing value and the stop is worked from the engine's own account from there (Dec 29). Setting
+    the day's start to the sizing value instead read the hold's missing gains as a loss and stopped most days."""
     def start(engine, day):
         engine.set_sizing_equity(sizing.get(day, gt.START))
-        if sizing:
-            engine.guard.state.day_start_equity = sizing.get(day, gt.START)
     out = []
     for _, yb in sorted(tt._by_year(qbars).items()):
         first = min(session_day(b.ts) for b in yb)
@@ -171,8 +170,8 @@ def report(r: dict, stamp: str) -> str:
              f"${r['pair_alone']['live_end']:,.0f} ({r['pair_alone']['live_trades']} trades) vs the test's sizing "
              f"${r['pair_alone']['test_end']:,.0f} ({r['pair_alone']['test_trades']} trades), "
              f"{r['pair_alone']['diff_pct']}%.", "",
-             "In the combined rows each year starts at the sizing value and each day's 1% stop is worked from that "
-             "morning's sizing value, as live; the engine still sees only the pair's own results within a year.",
+             "In the combined rows each year starts at that year's sizing value; within a year the engine's 1% day "
+             "stop is worked from the pair's own results only, so it is close to live but not the same.",
              "", f"Live, growing: worst drop {lg['worst_drop_pct']}%, pair {lg['pair_trades']} trades, "
              f"net ${lg['pair_net']:,.0f}; largest pair risk {lg['pair_risk_max_share_of_sizing'] * 100:.3f}% of the "
              f"sizing value (lock 0.21%), largest notional {lg['pair_notional_max_share_of_sizing'] * 100:.1f}% "
