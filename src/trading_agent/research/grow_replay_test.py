@@ -38,6 +38,18 @@ def live_params(base: dict, grow: int) -> dict:
     return p
 
 
+def signed_like(base: dict, grow: int) -> dict:
+    """The live settings as they would be once signed: v12 with grow_with_account set on the pair and the 3 holds.
+    (lab_params keeps only the pair, so the hold's caps are read from these.)"""
+    from .. import params as pm
+    q = copy.deepcopy(base)
+    if grow:
+        q = pm.set_by_human(q, "symbols.QQQ.strategies.qqq_pair.params.grow_with_account", 1)
+        for s in ("SPY", "QQQ", "IWM"):
+            q = pm.set_by_human(q, f"symbols.{s}.strategies.overnight_hold.params.grow_with_account", 1)
+    return q
+
+
 def live_pair(qbars, p: dict, sizing: dict[str, float]) -> list[dict]:
     """The pair through the live engine, its sizing value set each morning as the runner does. Live, the 1% day
     stop is worked from the whole account; here the engine only sees the pair's own results, so each year starts at
@@ -136,7 +148,7 @@ def run(bars, base: dict, files=None) -> dict:
     for grow in (0, 1):
         p = live_params(copy.deepcopy(base), grow)
         pair = live_pair(qbars, p, sizing if grow else {})
-        sim = combined(days, on_unit, pair, p)
+        sim = combined(days, on_unit, pair, signed_like(base, grow))
         by_year = {}
         for d, x in zip(days, sim["daily"]):
             by_year[d[:4]] = round(by_year.get(d[:4], 0.0) + x, 2)
