@@ -108,6 +108,14 @@ def trend_ok(closes: list[float], price: float) -> bool:
     return price > sma and sma > sma_prev
 
 
+def trend_levels(closes: list[float], price: float) -> dict:
+    """For the evening log only (Dec 29 2026): the numbers trend_ok compares, so each night's decision can be checked."""
+    if len(closes) < HISTORY_SESSIONS or not price:
+        return {}
+    return {"price": round(price, 4), "sma100": round((sum(closes[-99:]) + price) / 100, 4),
+            "sma100_20_sessions_before": round(sum(closes[-120:-20]) / 100, 4)}
+
+
 def daily_closes(broker, syms: list[str], day: str) -> dict[str, list[float]]:
     """Split- and dividend-adjusted daily closes before ``day`` (the test used adjusted prices)."""
     end = datetime.fromisoformat(f"{day}T00:00:00").replace(tzinfo=ET).astimezone(timezone.utc)
@@ -224,8 +232,11 @@ def evening(broker, state: dict, engine, files, day: str, now: datetime, paused,
         if len(closes) < HISTORY_SESSIONS or not p:
             handled[sym] = {"skipped": f"not enough daily history ({len(closes)} sessions)"}
             continue
+        lv = trend_levels(closes, p55)
+        log(state, f"overnight hold: {sym} trend check: price {lv['price']:.2f}, 100-day average {lv['sma100']:.2f}, "
+                   f"the same average 20 sessions before {lv['sma100_20_sessions_before']:.2f}")
         if not trend_ok(closes, p55):
-            handled[sym] = {"skipped": "no up-trend"}
+            handled[sym] = {"skipped": "no up-trend", "trend": lv}
             continue
         qty = int(min(c["per_fund"].get(sym, c["per"]), c["total"] - spent) // p)
         if qty <= 0:
