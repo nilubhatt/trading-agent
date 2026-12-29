@@ -34,12 +34,16 @@ At a $100,000 sizing value these give exactly today's dollars: $33,333 a fund, $
 - The record itself can rise at most 10% above that day's sizing value, so a bad closing value can't be recorded
   and then trusted the next morning (found by the independent review, fixed).
 
-## The signing step after approval, merge and deploy
+## The signing step (corrected Dec 29 2026)
 
-    PYTHONPATH=src python3 -m trading_agent sign-params --s3 --who nil --params config/params.json \
-      --set symbols.QQQ.strategies.qqq_pair.params.grow_with_account=1 \
-      --set symbols.SPY.strategies.overnight_hold.params.grow_with_account=1 \
-      --set symbols.QQQ.strategies.overnight_hold.params.grow_with_account=1 \
-      --set symbols.IWM.strategies.overnight_hold.params.grow_with_account=1
+The first version of this command had `--params config/params.json`. That signs whatever file sits in CloudShell's
+~/ta/config, which may be old: from a v5 copy it would sign v9 and drop option 2. Never use it. Without `--params`,
+signing starts from the settings signed in AWS now (v12). In CloudShell:
 
-Add --dry-run first to see the four changes. Until signed, nothing grows.
+    rm -rf ~/ta/src && aws s3 sync s3://trading-agent-489642051562-state/repo/src ~/ta/src --exclude "*__pycache__*"
+    python3 -c "import boto3" 2>/dev/null || pip3 install --user boto3
+    cd ~/ta && PYTHONPATH=src python3 -m trading_agent sign-params --s3 --bucket trading-agent-489642051562-state --who nil --set symbols.QQQ.strategies.qqq_pair.params.grow_with_account=1 --set symbols.SPY.strategies.overnight_hold.params.grow_with_account=1 --set symbols.QQQ.strategies.overnight_hold.params.grow_with_account=1 --set symbols.IWM.strategies.overnight_hold.params.grow_with_account=1 --dry-run
+
+The dry run must print exactly the four grow_with_account lines (None -> 1), then `version: 12 -> 16` and
+`dry run: nothing signed (would be v16)`. If it shows any other line or another version, stop. Then run the same last
+line without `--dry-run`; it prints `signed settings v16 as nil`. Until signed, nothing grows.
