@@ -12,14 +12,21 @@ def test_guardrail_values_are_pinned():
     assert guardrails.FLATTEN_BY_ET == time(15, 55)
     assert guardrails.ALPACA_PAPER_URL == "https://paper-api.alpaca.markets"
     assert guardrails.HARD_MAX_RISK_PER_TRADE_USD == 150.0
-    assert guardrails.HARD_MAX_RISK_SIGNED_SHARE_USD == 210.0
+    assert guardrails.HARD_MAX_RISK_SIGNED_SHARE_PCT == 0.0021
     assert guardrails.HARD_MAX_NOTIONAL_PER_TRADE == 100_000.0
+    assert guardrails.HARD_MAX_NOTIONAL_SHARE_GROWING == 1.0
+    assert guardrails.SIZING_BASE_EQUITY == 100_000.0
+    assert guardrails.SIZING_EQUITY_MAX_JUMP == 0.10
     assert guardrails.HARD_MAX_OPEN_POSITIONS == 6
     assert guardrails.HARD_MAX_TRADES_PER_DAY == 30
     assert guardrails.OVERNIGHT_STRATEGY == "overnight_hold"
     assert guardrails.OVERNIGHT_SYMBOLS == frozenset({"SPY", "QQQ", "IWM"})
-    assert guardrails.OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL == 33_333.0
-    assert guardrails.OVERNIGHT_MAX_NOTIONAL_TOTAL == 100_000.0
+    assert guardrails.OVERNIGHT_MAX_SHARE_PER_SYMBOL == 1 / 3
+    assert guardrails.OVERNIGHT_MAX_SHARE_TOTAL == 1.0
+    # at the base, the same dollars as option 2 (Dec 24): $33,333 a fund, $100,000 in all, $210 for the pair
+    from trading_agent.live import overnight
+    assert overnight.caps()["per"] == 33_333.0 and overnight.caps()["total"] == 100_000.0
+    assert round(guardrails.HARD_MAX_RISK_SIGNED_SHARE_PCT * guardrails.SIZING_BASE_EQUITY, 6) == 210.0
 
 
 def test_guardrails_are_not_tunable():

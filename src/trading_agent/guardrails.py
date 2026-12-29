@@ -29,12 +29,20 @@ MAX_DRAWDOWN_PCT = 0.15
 FLATTEN_BY_ET = time(15, 55)
 
 # The one exception to flat by the close (Nil, Dec 24 2026): the overnight hold may keep SPY, QQQ and IWM from
-# its 15:55 buy to the next session's open, at most $33,333 a fund and $100,000 in all. Every other strategy, and
-# anything above these caps, is still closed by FLATTEN_BY_ET.
+# its 15:55 buy to the next session's open. Every other strategy, and anything above these caps, is still closed by
+# FLATTEN_BY_ET. Caps as shares of the sizing value below (Nil, Dec 28 2026: "We should let it grow"; these lines
+# approved: "Yes"): a third of it a fund, all of it in all (no borrowing). At $100,000: today's $33,333 and $100,000.
 OVERNIGHT_STRATEGY = "overnight_hold"
 OVERNIGHT_SYMBOLS = frozenset({"SPY", "QQQ", "IWM"})
-OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL = 33_333.0
-OVERNIGHT_MAX_NOTIONAL_TOTAL = 100_000.0
+OVERNIGHT_MAX_SHARE_PER_SYMBOL = 1 / 3
+OVERNIGHT_MAX_SHARE_TOTAL = 1.0
+
+# The sizing value: what sizes grow with (Nil, Dec 28 2026, these lines approved: "Yes"). It is SIZING_BASE_EQUITY
+# unless a person has signed growth on for a strategy; then it is the account's value at the prior close, read once at the
+# session start, never more than SIZING_EQUITY_MAX_JUMP above our own last recorded end-of-day value (the smaller
+# one is used, with an alert), and SIZING_BASE_EQUITY when there is no usable reading.
+SIZING_BASE_EQUITY = 100_000.0
+SIZING_EQUITY_MAX_JUMP = 0.10
 
 # Paper trading only. The live broker refuses any other endpoint.
 ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
@@ -44,9 +52,13 @@ ALPACA_PAPER_URL = "https://paper-api.alpaca.markets"
 # strategy still cannot exceed them.
 HARD_MAX_RISK_PER_TRADE_USD = 150.0
 # The one higher cap (Nil, Dec 24 2026: option 2): a strategy whose own risk share a person has signed above 1
-# (only the QQQ pair has one), $200 a trade plus 5% for fills. Every other trade keeps the $150 cap above.
-HARD_MAX_RISK_SIGNED_SHARE_USD = 210.0
+# (only the QQQ pair has one), 0.2% of the sizing value a trade plus 5% for fills ($210 at $100,000). Every other
+# trade keeps the $150 cap above.
+HARD_MAX_RISK_SIGNED_SHARE_PCT = 0.0021
 HARD_MAX_NOTIONAL_PER_TRADE = 100_000.0
+# A strategy signed to grow may hold up to the whole sizing value in one trade ($100,000 at $100,000); every other
+# trade keeps the $100,000 cap above.
+HARD_MAX_NOTIONAL_SHARE_GROWING = 1.0
 HARD_MAX_OPEN_POSITIONS = 6
 HARD_MAX_TRADES_PER_DAY = 30
 
@@ -54,9 +66,10 @@ LOCKED_NAMES = frozenset(
     {"DAILY_LOSS_LIMIT_PCT", "MAX_DRAWDOWN_PCT", "FLATTEN_BY_ET", "ALPACA_PAPER_URL",
      "HARD_MAX_RISK_PER_TRADE_USD", "HARD_MAX_NOTIONAL_PER_TRADE", "HARD_MAX_OPEN_POSITIONS",
      "HARD_MAX_TRADES_PER_DAY", "OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "DAY_STOP_COUNTS_OVERNIGHT_HOLD",
-     "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", "OVERNIGHT_MAX_NOTIONAL_TOTAL"}
+     "OVERNIGHT_MAX_SHARE_PER_SYMBOL", "OVERNIGHT_MAX_SHARE_TOTAL"}
 )
-LOCKED_NAMES = LOCKED_NAMES | {"HARD_MAX_RISK_SIGNED_SHARE_USD"}   # option 2: the QQQ pair's own cap
+LOCKED_NAMES = LOCKED_NAMES | {"HARD_MAX_RISK_SIGNED_SHARE_PCT"}   # option 2: the QQQ pair's own cap
+LOCKED_NAMES = LOCKED_NAMES | {"SIZING_BASE_EQUITY", "SIZING_EQUITY_MAX_JUMP", "HARD_MAX_NOTIONAL_SHARE_GROWING"}
 
 
 @dataclass

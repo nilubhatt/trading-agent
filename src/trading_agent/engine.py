@@ -133,6 +133,8 @@ class Engine:
                  record_decisions: bool = False):
         self.params = params
         self.account = params["account"]
+        # The sizing value (guardrails.SIZING_*): only strategies a person signed to grow use it; set each morning
+        self.sizing_equity = guardrails.SIZING_BASE_EQUITY
         self.guard = guard
         self.bar = timedelta(minutes=bar_minutes)
         self.no_entries_after = parse_hhmm(self.account["no_new_entries_after"])
@@ -205,6 +207,35 @@ class Engine:
     def risk_for(self, symbol: str) -> float:
         return self.settings[symbol]["risk_per_trade_usd"]
 
+    def max_notional_for(self, symbol: str, strategy: str) -> float:
+        """The settings' per-trade cap, grown for a growing strategy and never above the locked caps."""
+        if not self.grows(symbol, strategy):
+            return float(self.account["max_notional_per_trade"])
+        return min(float(self.account["max_notional_per_trade"]) * self.growth(symbol, strategy),
+                   guardrails.HARD_MAX_NOTIONAL_SHARE_GROWING * self.sizing_value(symbol, strategy))
+
+    def set_sizing_equity(self, value: float) -> None:
+        """Once a day, before trading (sizing_equity.compute): what growing strategies are sized from."""
+        self.sizing_equity = float(value)
+
+    def grows(self, symbol: str, strategy: str) -> bool:
+        """A person signed this strategy to grow with the account (grow_with_account = 1)."""
+        strat = next((x for x in self.strategies.get(symbol, []) if x.name == strategy), None)
+        return bool(strat is not None and "grow_with_account" in getattr(strat, "param_space", {})
+                    and int(strat.p.get("grow_with_account", 0) or 0) == 1)
+
+    def growth(self, symbol: str, strategy: str) -> float:
+        """How much bigger (or smaller) than at the base a growing strategy trades; 1.0 for every other one."""
+        if not self.grows(symbol, strategy):
+            return 1.0
+        return float(getattr(self, "sizing_equity", guardrails.SIZING_BASE_EQUITY)) / guardrails.SIZING_BASE_EQUITY
+
+    def sizing_value(self, symbol: str, strategy: str) -> float:
+        """The sizing value for this strategy: the account's (checked) value if it grows, else the base."""
+        if not self.grows(symbol, strategy):
+            return guardrails.SIZING_BASE_EQUITY
+        return float(getattr(self, "sizing_equity", guardrails.SIZING_BASE_EQUITY))
+
     def warmup_sessions(self) -> dict[str, int]:
         """Symbol -> how many earlier sessions of 5-minute bars its strategies want before today."""
         out = {}
@@ -259,7 +290,7 @@ class Engine:
 
     def open_risk_usd(self) -> float:
         return self.open_trade_risk_usd() + sum(self.risk_for(s) * self._signed_share(s, self.pending[s].strategy)
-                                                for s in self.pending)
+                                                * self.growth(s, self.pending[s].strategy) for s in self.pending)
 
     def _signed_share(self, symbol: str, strategy: str) -> float:
         """A strategy's own risk share when a person signed it above 1 (only the QQQ pair); 1.0 otherwise."""
@@ -669,16 +700,19 @@ class Engine:
             # signed by a person (range checked); larger than 1.0 only for the QQQ pair, and the risk gate's
             # locked cap still applies to every order
             share = max(float(strat.p.get("risk_share", getattr(strat, "risk_mult", 1.0)) or 1.0), 0.0)
-            budget = budget * share
+            budget = budget * share * self.growth(sig.symbol, sig.strategy)
             if share > 1.0:  # never more than the locked cap allows, so a trade is sized down, not refused
-                budget = min(budget, guardrails.HARD_MAX_RISK_SIGNED_SHARE_USD / 1.05)
+                budget = min(budget, guardrails.HARD_MAX_RISK_SIGNED_SHARE_PCT
+                             * self.sizing_value(sig.symbol, sig.strategy) / 1.05)
+            elif self.growth(sig.symbol, sig.strategy) != 1.0:  # growing at a share of 1 or less: the $150 cap
+                budget = min(budget, guardrails.HARD_MAX_RISK_PER_TRADE_USD / 1.05)
         else:
             mult = float(getattr(strat, "risk_mult", 1.0) or 1.0)
             if mult != 1.0:  # a strategy can only ask for smaller trades
                 budget = budget * min(1.0, max(mult, 0.0))
         slip = entry_slip_per_share(atr)
-        qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price,
-                              budget, self.account["max_notional_per_trade"], slip=slip)
+        max_notional = self.max_notional_for(sig.symbol, sig.strategy)
+        qty = shares_for_risk(sig.symbol, est_entry, sig.stop_price, budget, max_notional, slip=slip)
         if qty <= 0:
             return self._reject(sig, ts, "size rounds to zero shares", inputs)
         trip_cost = round_trip_cost_per_share(sig.symbol, est_entry, stop_exit=True) * qty
@@ -702,7 +736,7 @@ class Engine:
                                        "risk_if_fill_that_much_worse_usd": round(risk_usd(
                                            sig.symbol, est_entry + sig.side.sign * slip, sig.stop_price, qty), 2)},
                        "notional": round(qty * est_entry, 2),
-                       "max_notional": self.account["max_notional_per_trade"],
+                       "max_notional": max_notional, "sizing_equity": self.sizing_value(sig.symbol, sig.strategy),
                        "open_risk_before_usd": round(open_risk, 2),
                        "spread_round_trip_usd": round(2 * half * qty, 2)},
         }

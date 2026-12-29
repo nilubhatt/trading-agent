@@ -330,6 +330,15 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
 
     engine.start_day(day, equity)
 
+    # The sizing value (Nil, Dec 28 2026: "We should let it grow"): read once, now, from the prior close, checked
+    # against our own last end-of-day record. Only strategies a person signed to grow use it.
+    from .. import sizing_equity
+    from . import overnight as _on
+    sizing_value, sizing_alert = sizing_equity.compute(equity, old.get("eod_equity"))
+    engine.set_sizing_equity(sizing_value)
+    growing = (any(engine.grows(s, st.name) for s, lst in engine.strategies.items() for st in lst)
+               or any(_on.grows(params, s) for s in _on.TESTED_SYMBOLS))
+
     # Range history for the sit-out filter (Nil's rule: sit out quiet markets). 5-minute bars over
     # the last few weeks give each ETF's normal regular-session range. If this fails, the filter
     # has no history and every ETF sits out today, which is the safe side.
@@ -375,7 +384,13 @@ def _start_session(old: dict, broker: Broker, files: FileStore, day: str, equity
         "gate": RiskGate(params), "last_good_params": params if alert is None else old.get("last_good_params"),
         "alerts": [alert] if alert else [],
         "engine_start": engine_start, "rulebook_note": rb_note,
+        "sizing_equity": sizing_value, "eod_equity": old.get("eod_equity"),
     }
+    if growing:
+        _log(state, f"sizes grow with the account: sizing value ${sizing_value:,.2f}")
+        if sizing_alert:
+            state["alerts"].append(sizing_alert)
+            _log(state, sizing_alert)
     _log(state, f"session {day} started, equity {equity:,.2f}, params v{params.get('version')} ({note})")
     _log(state, rb_note)
     if rb_note.startswith("ALERT"):
@@ -834,6 +849,14 @@ def end_of_day(broker: Broker, store: StateStore, files: FileStore, prepare_revi
     except Exception as e:  # noqa: BLE001  the day is still recorded; the report says it failed
         reconcile.write_failed(files, day, f"{type(e).__name__}: {e}")
         _log(state, f"ERROR reconciliation failed: {type(e).__name__}: {e}")
+    # our own record: tomorrow's sizing value is checked against it. It may rise at most SIZING_EQUITY_MAX_JUMP a day
+    # above today's sizing value, so a bad closing value can't be recorded and then trusted the next morning.
+    from .. import sizing_equity
+    rec, rec_alert = sizing_equity.record(acct.equity, state.get("sizing_equity"), state.get("eod_equity"))
+    state["eod_equity"] = rec
+    if rec_alert:
+        state.setdefault("alerts", []).append(rec_alert)
+        _log(state, rec_alert)
     state["finalized"] = True
     store.save(state)
     out = {"status": "finalized", "day": day, "trades": len(engine.closed)}

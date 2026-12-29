@@ -30,8 +30,8 @@ def _log(state, msg):
 def exception_on(monkeypatch):
     monkeypatch.setattr(guardrails, "OVERNIGHT_STRATEGY", "overnight_hold", raising=False)
     monkeypatch.setattr(guardrails, "OVERNIGHT_SYMBOLS", frozenset({"SPY", "QQQ", "IWM"}), raising=False)
-    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", 5_000.0, raising=False)
-    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_TOTAL", 15_000.0, raising=False)
+    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_SHARE_PER_SYMBOL", 0.05, raising=False)   # $5,000 at the base
+    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_SHARE_TOTAL", 0.15, raising=False)       # $15,000
 
 
 def _params(*syms):
@@ -96,7 +96,7 @@ def _engine(params, early=None, halted=False):
 
 
 def test_off_without_the_guardrail_exception(tmp_path, monkeypatch):
-    for n in ("OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "OVERNIGHT_MAX_NOTIONAL_PER_SYMBOL", "OVERNIGHT_MAX_NOTIONAL_TOTAL"):
+    for n in ("OVERNIGHT_STRATEGY", "OVERNIGHT_SYMBOLS", "OVERNIGHT_MAX_SHARE_PER_SYMBOL", "OVERNIGHT_MAX_SHARE_TOTAL"):
         monkeypatch.delattr(guardrails, n, raising=False)   # as on main until Nil says yes to the exact lines
     assert on.caps() is None
     files, b, state = LocalFileStore(tmp_path), Broker(), {}
@@ -148,7 +148,7 @@ def test_waits_for_the_day_trade_then_gives_up_at_1558(tmp_path, exception_on):
 
 
 def test_total_cap(tmp_path, monkeypatch, exception_on):
-    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_NOTIONAL_TOTAL", 7_000.0, raising=False)
+    monkeypatch.setattr(guardrails, "OVERNIGHT_MAX_SHARE_TOTAL", 0.07, raising=False)   # $7,000 at the base
     files, b, state = LocalFileStore(tmp_path), Broker(), {}
     on.evening(b, state, _engine(_params("SPY", "QQQ")), files, DAY, et(15, 56), None, _log)
     spent = sum(q * b.price[s] for s, _, q, *_ in b.sent)
@@ -334,3 +334,23 @@ def test_second_night_refreshes_the_prior_close(tmp_path):
     on.night_result(b, files, "2026-12-29", et(9, 31, "2026-12-29"))
     on.night_result(b, files, "2026-12-30", et(9, 31, "2026-12-30"))
     assert on.read_holdings(files)["SPY"]["prior_close"] == 580.0
+
+
+def test_trend_levels_log_the_numbers_trend_ok_compares():
+    closes = [100.0 + i * 0.1 for i in range(130)]
+    lv = on.trend_levels(closes, 115.0)
+    assert set(lv) == {"price", "sma100", "sma100_20_sessions_before"}
+    assert on.trend_ok(closes, 115.0) == (lv["price"] > lv["sma100"] and lv["sma100"] > lv["sma100_20_sessions_before"])
+    falling = list(reversed(closes))
+    lf = on.trend_levels(falling, 90.0)
+    assert on.trend_ok(falling, 90.0) == (lf["price"] > lf["sma100"] and lf["sma100"] > lf["sma100_20_sessions_before"])
+    assert on.trend_levels(closes[:50], 115.0) == {}
+
+
+def test_a_skip_for_no_up_trend_logs_and_records_the_levels(tmp_path, exception_on):
+    files, b, state, lines = LocalFileStore(tmp_path), Broker(rising=False), {}, []
+    on.evening(b, state, _engine(_params("SPY")), files, DAY, et(15, 56), None, lambda st, m: lines.append(m))
+    assert b.sent == []
+    got = state["overnight"]["handled"]["SPY"]
+    assert got["skipped"] == "no up-trend" and set(got["trend"]) == {"price", "sma100", "sma100_20_sessions_before"}
+    assert any("SPY trend check: price" in m for m in lines)
