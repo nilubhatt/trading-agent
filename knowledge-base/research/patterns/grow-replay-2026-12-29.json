@@ -1,0 +1,53 @@
+{
+ "test_G1_end": 354876.42,
+ "test_F_end": 229118.92,
+ "live_fixed": {
+  "end_balance": 229161.48,
+  "worst_drop_pct": -6.42,
+  "by_year": {
+   "2016": 6281.6,
+   "2017": 14030.66,
+   "2018": 15594.63,
+   "2019": 3603.31,
+   "2020": 26074.08,
+   "2021": 24678.44,
+   "2022": 8310.07,
+   "2023": 8094.29,
+   "2024": 22494.21
+  },
+  "pair_trades": 1737,
+  "pair_net": 52081.65,
+  "pair_risk_max_share_of_sizing": 0.00237,
+  "pair_notional_max_share_of_sizing": 1.0,
+  "pair_trades_over_the_lock": 1
+ },
+ "live_grow": {
+  "end_balance": 278222.97,
+  "worst_drop_pct": -6.32,
+  "by_year": {
+   "2016": 6209.66,
+   "2017": 14058.16,
+   "2018": 19599.46,
+   "2019": 3155.8,
+   "2020": 29886.86,
+   "2021": 42827.04,
+   "2022": 25256.17,
+   "2023": 13006.86,
+   "2024": 24222.77
+  },
+  "pair_trades": 1673,
+  "pair_net": 101143.14,
+  "pair_risk_max_share_of_sizing": 0.00237,
+  "pair_notional_max_share_of_sizing": 1.0001,
+  "pair_trades_over_the_lock": 1
+ },
+ "pair_alone": {
+  "live_end": 171109.95,
+  "live_trades": 1800,
+  "test_end": 167081.7,
+  "test_trades": 1728,
+  "diff_pct": 2.41
+ },
+ "live_vs_test_grow_pct": -21.6,
+ "live_vs_test_fixed_pct": 0.02
+}
