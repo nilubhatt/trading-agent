@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 12,
+  "version": 16,
   "account": {
     "risk_per_trade_usd": 100,
     "max_notional_per_trade": 100000,
@@ -80,7 +80,9 @@
         },
         "overnight_hold": {
           "enabled": false,
-          "params": {},
+          "params": {
+            "grow_with_account": 0
+          },
           "approval": null
         },
         "false_break_fade": {
@@ -345,7 +347,8 @@
         "qqq_pair": {
           "enabled": false,
           "params": {
-            "risk_share": 0.5
+            "risk_share": 0.5,
+            "grow_with_account": 0
           },
           "approval": null
         }
@@ -420,7 +423,9 @@
         },
         "overnight_hold": {
           "enabled": false,
-          "params": {},
+          "params": {
+            "grow_with_account": 0
+          },
           "approval": null
         },
         "false_break_fade": {
@@ -682,7 +687,8 @@
         "qqq_pair": {
           "enabled": false,
           "params": {
-            "risk_share": 0.5
+            "risk_share": 0.5,
+            "grow_with_account": 0
           },
           "approval": null
         }
@@ -757,7 +763,9 @@
         },
         "overnight_hold": {
           "enabled": false,
-          "params": {},
+          "params": {
+            "grow_with_account": 0
+          },
           "approval": null
         },
         "false_break_fade": {
@@ -1022,7 +1030,8 @@
         "qqq_pair": {
           "enabled": false,
           "params": {
-            "risk_share": 0.5
+            "risk_share": 0.5,
+            "grow_with_account": 0
           },
           "approval": null
         }
@@ -1044,7 +1053,8 @@
             "on": "2026-12-22"
           },
           "params": {
-            "risk_share": 2.0
+            "risk_share": 2.0,
+            "grow_with_account": 1
           }
         },
         "climax_range_fade": {
@@ -1056,6 +1066,9 @@
           "approval": {
             "by": "human:nil",
             "on": "2026-12-24"
+          },
+          "params": {
+            "grow_with_account": 1
           }
         }
       }
@@ -1067,6 +1080,9 @@
           "approval": {
             "by": "human:nil",
             "on": "2026-12-24"
+          },
+          "params": {
+            "grow_with_account": 1
           }
         }
       }
@@ -1078,6 +1094,9 @@
           "approval": {
             "by": "human:nil",
             "on": "2026-12-24"
+          },
+          "params": {
+            "grow_with_account": 1
           }
         }
       }
