@@ -1,0 +1,58 @@
+{
+ "GLD": {
+  "best_pace": 2.223,
+  "checks": 71,
+  "from": "2026-12-29T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "IWM": {
+  "best_pace": 1.466,
+  "checks": 71,
+  "from": "2026-12-29T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "QQQ": {
+  "best_pace": 1.29,
+  "checks": 71,
+  "from": "2026-12-29T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "SPY": {
+  "best_pace": 0.632,
+  "checks": 71,
+  "need": 0.75,
+  "reason": "market too quiet: moving at 47% of a normal day's pace, needs 75%",
+  "status": "sat out"
+ },
+ "UNG": {
+  "best_pace": 1.23,
+  "checks": 71,
+  "from": "2026-12-29T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "XLE": {
+  "best_pace": 1.789,
+  "checks": 71,
+  "from": "2026-12-29T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "XLF": {
+  "best_pace": 0.872,
+  "checks": 71,
+  "from": "2026-12-29T15:20:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ },
+ "XLK": {
+  "best_pace": 1.373,
+  "checks": 71,
+  "from": "2026-12-29T14:45:00+00:00",
+  "need": 0.75,
+  "status": "active"
+ }
+}
