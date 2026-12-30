@@ -1,0 +1,196 @@
+[
+ {
+  "symbol": "XLK",
+  "side": "short",
+  "qty": 147,
+  "entry_ts": "2026-12-30T15:45:44.295974+00:00",
+  "entry_price": 166.3522,
+  "exit_ts": "2026-12-30T15:50:41.410454+00:00",
+  "exit_price": 166.71,
+  "strategy": "orb_placeholder",
+  "entry_reason": "close 166.28 below opening range low 166.43",
+  "exit_reason": "setup no longer valid",
+  "gross_pnl": -52.59,
+  "fees": 0.7,
+  "spread_cost": 4.41,
+  "net_pnl": -53.29,
+  "initial_risk_usd": 78.06,
+  "tags": {
+   "locked_in": false
+  },
+  "decision": {
+   "entry": {
+    "bar": {
+     "start": "2026-12-30T15:40:00+00:00",
+     "minutes": 5,
+     "open": 166.6,
+     "high": 166.66,
+     "low": 166.22,
+     "close": 166.275,
+     "volume": 91125
+    },
+    "atr": 0.3607,
+    "vwap": 166.9903,
+    "minutes_since_open": 70,
+    "movement": "moving at 107% of normal pace",
+    "movement_needed": 0.75,
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.75,
+     "volatility": "normal",
+     "premarket_volume": 65914
+    },
+    "high_conviction": null,
+    "trend": "none",
+    "trend_filter": null,
+    "regime": "range",
+    "day_pnl_pct": 0.0,
+    "drawdown_pct": -0.0026,
+    "trades_today": 0,
+    "open_positions": 0,
+    "signal": "close 166.28 below opening range low 166.43",
+    "strategy": "orb_placeholder",
+    "side": "short",
+    "quality": null,
+    "signal_at": "2026-12-30T15:40:00+00:00",
+    "sizing": {
+     "price": 166.275,
+     "est_entry": 166.26,
+     "half_spread": 0.015,
+     "stop": 166.82,
+     "stop_distance": 0.56,
+     "stop_atr": 1.55,
+     "qty": 147,
+     "risk_usd": 91.62,
+     "risk_budget_usd": 100.0,
+     "fill_buffer": {
+      "per_share": 0.0541,
+      "risk_if_fill_that_much_worse_usd": 99.57
+     },
+     "notional": 24440.22,
+     "max_notional": 100000.0,
+     "sizing_equity": 100000.0,
+     "open_risk_before_usd": 0.0,
+     "spread_round_trip_usd": 4.41
+    },
+    "fill": {
+     "price": 166.352245,
+     "qty": 147,
+     "at": "2026-12-30T15:45:44.295974+00:00",
+     "vs_estimate": -0.0922
+    }
+   },
+   "stop_moves": [],
+   "exit": {
+    "reason": "setup no longer valid",
+    "price": 166.71,
+    "at": "2026-12-30T15:50:00+00:00",
+    "initial_stop": 166.82,
+    "final_stop": 166.82,
+    "best_price": 166.352245,
+    "best_unrealized_usd": -0.0,
+    "gain_locked": false,
+    "r_multiple": -0.68,
+    "why": "orb_placeholder says the setup is gone",
+    "bar_close": 166.62,
+    "atr": 0.3589,
+    "vwap": 166.9719
+   }
+  }
+ },
+ {
+  "symbol": "QQQ",
+  "side": "short",
+  "qty": 45,
+  "entry_ts": "2026-12-30T16:30:41.796940+00:00",
+  "entry_price": 671.24,
+  "exit_ts": "2026-12-30T20:56:05.967157+00:00",
+  "exit_price": 669.9896,
+  "strategy": "qqq_pair",
+  "entry_reason": "BH: Brooks hourly pattern (one of wedge, micro double, double, expanding triangle) on the 60-minute bar ending 11:30 ET; stop 675.41 beyond the signal bar",
+  "exit_reason": "flat by the close",
+  "gross_pnl": 56.27,
+  "fees": 0.85,
+  "spread_cost": 0.45,
+  "net_pnl": 55.42,
+  "initial_risk_usd": 191.12,
+  "tags": {
+   "locked_in": false
+  },
+  "decision": {
+   "entry": {
+    "bar": {
+     "start": "2026-12-30T16:25:00+00:00",
+     "minutes": 5,
+     "open": 670.9825,
+     "high": 671.76,
+     "low": 670.941,
+     "close": 671.25,
+     "volume": 295828
+    },
+    "atr": 1.1664,
+    "vwap": 674.4127,
+    "minutes_since_open": 115,
+    "movement": "moving at 121% of normal pace",
+    "movement_needed": 0.75,
+    "morning_bias": {
+     "direction": "up",
+     "gap_pct": 0.48,
+     "volatility": "normal",
+     "premarket_volume": 582142
+    },
+    "high_conviction": null,
+    "trend": "none",
+    "trend_filter": null,
+    "regime": "range",
+    "day_pnl_pct": -0.0005,
+    "drawdown_pct": -0.0031,
+    "trades_today": 1,
+    "open_positions": 0,
+    "signal": "BH: Brooks hourly pattern (one of wedge, micro double, double, expanding triangle) on the 60-minute bar ending 11:30 ET; stop 675.41 beyond the signal bar",
+    "strategy": "qqq_pair",
+    "side": "short",
+    "quality": null,
+    "signal_at": "2026-12-30T16:25:00+00:00",
+    "sizing": {
+     "price": 671.25,
+     "est_entry": 671.245,
+     "half_spread": 0.005,
+     "stop": 675.41,
+     "stop_distance": 4.165,
+     "stop_atr": 3.57,
+     "qty": 45,
+     "risk_usd": 190.9,
+     "risk_budget_usd": 202.25271999999998,
+     "fill_buffer": {
+      "per_share": 0.175,
+      "risk_if_fill_that_much_worse_usd": 198.77
+     },
+     "notional": 30206.03,
+     "max_notional": 101126.35999999999,
+     "sizing_equity": 101126.36,
+     "open_risk_before_usd": 0.0,
+     "spread_round_trip_usd": 0.45
+    },
+    "fill": {
+     "price": 671.24,
+     "qty": 45,
+     "at": "2026-12-30T16:30:41.796940+00:00",
+     "vs_estimate": 0.005
+    }
+   },
+   "stop_moves": [],
+   "exit": {
+    "reason": "flat by the close",
+    "price": 669.9896,
+    "at": "2026-12-30T20:56:05.967157+00:00",
+    "initial_stop": 675.41,
+    "final_stop": 675.41,
+    "best_price": 671.24,
+    "best_unrealized_usd": -0.0,
+    "gain_locked": false,
+    "r_multiple": 0.29
+   }
+  }
+ }
+]

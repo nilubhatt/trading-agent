@@ -1,0 +1,76 @@
+{
+ "day": "2026-12-30",
+ "revenge_sizing": {
+  "flag": true,
+  "trades_today": 2,
+  "risk_per_trade_today": 134.59,
+  "baseline_trades_per_day": 1.0,
+  "baseline_risk_per_trade": 80.47,
+  "losing_days_before": [
+   "2026-12-28"
+  ],
+  "status": "after a losing day: risk per trade $135 vs usual $80"
+ },
+ "strong_morning": {
+  "morning_net": 2.13,
+  "morning_trades": 2,
+  "afternoon_trades": 0,
+  "afternoon_net": 0,
+  "strong_morning": false,
+  "flag": false,
+  "history_strong_mornings_afternoon": {
+   "trades": 0,
+   "net": 0
+  },
+  "status": "no strong morning today"
+ },
+ "spike_entries": {
+  "today": {
+   "spike_entries": 0,
+   "spike_net": 0,
+   "trades": []
+  },
+  "window": {
+   "spike_trades": 0,
+   "spike_net": 0,
+   "normal_trades": 25,
+   "normal_net": -51.11
+  },
+  "flag": false,
+  "status": "no spike entries"
+ },
+ "cutting_winners": {
+  "winners": 1,
+  "captured": 56.27,
+  "further_run_after_exit": 37.33,
+  "exited_early": 0,
+  "detail": [
+   {
+    "symbol": "QQQ",
+    "exit_reason": "flat by the close",
+    "captured": 56.27,
+    "further_run": 37.33
+   }
+  ],
+  "flag": false,
+  "status": "1 winner(s) took $56; price ran another $37 our way after the exits (most it could have, not a sure thing)"
+ },
+ "overrides": {
+  "count": 0,
+  "actions": []
+ },
+ "sat_out": {
+  "symbols": [],
+  "all": false,
+  "flag": false
+ },
+ "change_gate": {
+  "min_live_trades": 20,
+  "min_sessions_since_change": 5,
+  "drift_run": 3,
+  "drift_range_fraction": 0.5
+ },
+ "flags": [
+  "revenge_sizing"
+ ]
+}
