@@ -43,10 +43,10 @@ def signed_like(base: dict, grow: int) -> dict:
     (lab_params keeps only the pair, so the hold's caps are read from these.)"""
     from .. import params as pm
     q = copy.deepcopy(base)
-    if grow:
-        q = pm.set_by_human(q, "symbols.QQQ.strategies.qqq_pair.params.grow_with_account", 1)
-        for s in ("SPY", "QQQ", "IWM"):
-            q = pm.set_by_human(q, f"symbols.{s}.strategies.overnight_hold.params.grow_with_account", 1)
+    v = 1 if grow else 0   # set either way: since v16 the live file has growth on
+    q = pm.set_by_human(q, "symbols.QQQ.strategies.qqq_pair.params.grow_with_account", v)
+    for s in ("SPY", "QQQ", "IWM"):
+        q = pm.set_by_human(q, f"symbols.{s}.strategies.overnight_hold.params.grow_with_account", v)
     return q
 
 
