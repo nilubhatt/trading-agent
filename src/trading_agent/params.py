@@ -211,6 +211,16 @@ def set_by_human(params: dict, path: str, value: Any) -> dict:
     from .strategies import registry
 
     p = path.split(".")
+    if len(p) == 4 and p[0] in ("groups", "symbols") and p[2] == "sit_out":
+        # the quiet-market rule's settings are a person's to set (Dec 31 2026: QQQ's switch), range checked
+        if p[3] not in SIT_OUT_PARAM_SPACE:
+            raise KeyError(f"unknown sit-out setting '{p[3]}'")
+        value = SIT_OUT_PARAM_SPACE[p[3]].validate(value)
+        new = copy.deepcopy(params)
+        new.setdefault(p[0], {}).setdefault(p[1], {}).setdefault("sit_out", {})[p[3]] = value
+        validate(new)
+        new["version"] = int(params.get("version", 0)) + 1
+        return new
     if p[-1] in ("enabled", "approval") or "approval" in p:
         raise KeyError("use --enable / --disable to turn a strategy on or off, not --set")
     if len(p) == 6 and p[0] in ("groups", "symbols") and p[2] == "strategies" and p[4] == "params":

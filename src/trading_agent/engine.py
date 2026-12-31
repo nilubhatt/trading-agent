@@ -375,8 +375,10 @@ class Engine:
             and len(self.open_trades) + len(self.pending) < self.account["max_concurrent_positions"]
             and not self.guard.must_flatten
         )
+        quiet = False
         if entries_allowed:
             entries_allowed = self._moving_enough(sym, bar_end)
+            quiet = not entries_allowed
         cache: dict = {}
         decision = None
         rb = getattr(self, "rulebook", None)
@@ -405,6 +407,8 @@ class Engine:
         signals = [s.on_bar(ctx) for s in self.strategies[sym]]
         if rec is not None:
             rec["sig"] = [f"{g.strategy}:{g.side.value}" for g in signals if g is not None]
+        if quiet and trade is None:
+            self._log_held_back(sym, bar, atr, equity, rec)
 
         if trade is not None:
             return self._manage_open_trade(trade, bar, ctx, end_t)
@@ -452,6 +456,19 @@ class Engine:
                 self.pending[sym] = action
                 return [action]
         return []
+
+    def _log_held_back(self, sym: str, bar: Bar, atr: float, equity: float, rec: dict | None) -> None:
+        """Logging only (Dec 31 2026): a signal that the quiet-market rule held back goes in the signals not taken,
+        so the report no longer says "no signal" when there was one. Changes no decision."""
+        why = (self.movement.get(sym) or {}).get("last_reason") or "market too quiet"
+        for strat in self.strategies[sym]:
+            held = getattr(strat, "held_back", None)
+            if held is None:
+                continue
+            strat.held_back = None
+            self._reject(held, bar.ts, f"held back by the quiet-market rule: {why}", self.inputs_for(sym, bar, atr, equity))
+            if rec is not None:
+                rec.setdefault("held", []).append(f"{held.strategy}:{held.side.value}")
 
     # -- the data points behind each decision (for the evening report) --------------------------
     def inputs_for(self, sym: str, bar: Bar, atr: float, equity: float) -> dict:

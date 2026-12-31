@@ -214,10 +214,17 @@ class QQQPair(Strategy):
         if ctx.symbol != SYMBOL:
             return None
         self.bars.append(ctx.bar)
+        self.held_back = None
         nb = self._shadow_bar(ctx)
         bh = self._brooks(ctx)
+        sig = self._combine(ctx, nb, bh)
         if not ctx.entries_allowed:
+            # logging only (Dec 31 2026): the signal it would have sent, so a held-back signal shows in the report
+            self.held_back = sig
             return None
+        return sig
+
+    def _combine(self, ctx: BarContext, nb: Signal | None, bh: Signal | None) -> Signal | None:
         if nb is not None and bh is not None:
             if nb.side is not bh.side:
                 return None
