@@ -1,37 +1,37 @@
-# Past-data test, 2026-12-29
+# Past-data test, 2026-12-31
 
-Period: 2016-01-04 to 2026-12-28 (2762 sessions).
+Period: 2016-01-04 to 2026-12-30 (2764 sessions).
 
 **The strategy is still the opening-range placeholder, so these figures test the machinery (data, rules, risk limits, logging), not a real trading edge.**
 
 ## Portfolio
 
-- Net after spread and fees: $37,046 (37.0% of $100,000). SPY bought and held with $100,000: $333,913.
+- Net after spread and fees: $37,033 (37.0% of $100,000). SPY bought and held with $100,000: $328,591.
 - Largest drop from a high: $7,668 (7.4%).
-- Days with no trades at all: 593 of 2762.
-- Trades: 4590, win rate 36%, average win $196, average loss $-96 (target at least $100 a win, risk about $100 a trade). Wins of $100 or more: 855. Losses worse than the $100 risk: 1100 (stop slippage and gaps).
+- Days with no trades at all: 594 of 2764.
+- Trades: 4592, win rate 36%, average win $196, average loss $-96 (target at least $100 a win, risk about $100 a trade). Wins of $100 or more: 855. Losses worse than the $100 risk: 1100 (stop slippage and gaps).
 - 1% daily loss stop fired on 0 days. 10% drawdown halt fired never.
 
 ## By ETF (buy-and-hold = $50,000 held for the whole period)
 
 | ETF | Group | Net | Buy-and-hold | Trades | Win rate | Days sat out |
 |---|---|---|---|---|---|---|
-| GLD | commodities | $-242 | $109,537 | 5 | 20% | 20 |
-| UNG | commodities | $-225 | $-46,800 | 18 | 39% | 23 |
-| IWM | equity_index | $375 | $88,399 | 55 | 56% | 7 |
-| QQQ | equity_index | $56,479 | $285,634 | 2223 | 40% | 15 |
-| SPY | equity_index | $-554 | $166,956 | 44 | 41% | 43 |
-| XLE | sectors | $-5,520 | $107,428 | 494 | 30% | 5 |
-| XLF | sectors | $-8,788 | $100,457 | 938 | 29% | 10 |
-| XLK | sectors | $-4,478 | $394,607 | 813 | 32% | 12 |
+| GLD | commodities | $-242 | $106,230 | 5 | 20% | 20 |
+| UNG | commodities | $-225 | $-46,796 | 18 | 39% | 23 |
+| IWM | equity_index | $375 | $85,918 | 55 | 56% | 7 |
+| QQQ | equity_index | $56,521 | $281,075 | 2224 | 40% | 15 |
+| SPY | equity_index | $-554 | $164,295 | 44 | 41% | 44 |
+| XLE | sectors | $-5,520 | $108,312 | 494 | 30% | 5 |
+| XLF | sectors | $-8,788 | $98,925 | 938 | 29% | 10 |
+| XLK | sectors | $-4,533 | $388,895 | 814 | 32% | 12 |
 
 ## By group
 
 | Group | Net | Buy-and-hold | Trades |
 |---|---|---|---|
-| commodities | $-468 | $62,736 | 23 |
-| equity_index | $56,300 | $540,990 | 2322 |
-| sectors | $-18,786 | $602,492 | 2245 |
+| commodities | $-468 | $59,434 | 23 |
+| equity_index | $56,342 | $531,288 | 2323 |
+| sectors | $-18,841 | $596,132 | 2246 |
 
 ## By year
 
@@ -47,7 +47,7 @@ Period: 2016-01-04 to 2026-12-28 (2762 sessions).
 | 2023 | $3,288 | $25,551 | 377 | 37% | 47 of 250 | $1,947 |
 | 2024 | $2,021 | $25,703 | 415 | 38% | 43 of 252 | $4,102 |
 | 2025 | $-1,262 | $17,043 | 520 | 36% | 39 of 250 | $3,057 |
-| 2026 | $455 | $8,921 | 743 | 33% | 5 of 248 | $5,072 |
+| 2026 | $442 | $7,585 | 745 | 33% | 6 of 250 | $5,072 |
 
 ## Each year as a fresh $100,000 account
 
@@ -67,13 +67,13 @@ Years with a profit: 8 of 11. Years that beat SPY buy-and-hold: 2 of 11.
 | 2023 | $3,864 | $25,551 | $4,587 | $-683 | $-40 | 358 | 38% | 53 of 250 | 0 | no | $1,947 |
 | 2024 | $1,894 | $25,703 | $792 | $1,101 | $0 | 399 | 38% | 51 of 252 | 0 | no | $3,996 |
 | 2025 | $-934 | $17,043 | $61 | $-826 | $-169 | 500 | 37% | 44 of 250 | 0 | no | $3,057 |
-| 2026 | $1,270 | $8,921 | $4,942 | $-3,597 | $-74 | 718 | 33% | 10 of 248 | 0 | no | $3,837 |
+| 2026 | $1,258 | $7,585 | $4,984 | $-3,652 | $-74 | 720 | 33% | 11 of 250 | 0 | no | $3,837 |
 
 ## Profit lock (Dec 16 lesson): on vs off
 
 With the lock on, once the best open profit reaches 1x the risk budget the stop keeps half of it. Same years, same settings otherwise, each year a fresh account.
 
-Total net with the lock: $35,295; without: $32,177. The lock did better in 8 of 11 years.
+Total net with the lock: $35,283; without: $32,165. The lock did better in 8 of 11 years.
 
 | Year | Net, lock on | Net, lock off | Largest drop, on | Largest drop, off | Win rate, on | Win rate, off |
 |---|---|---|---|---|---|---|
@@ -87,11 +87,11 @@ Total net with the lock: $35,295; without: $32,177. The lock did better in 8 of 
 | 2023 | $3,864 | $3,843 | $1,947 | $1,927 | 38% | 38% |
 | 2024 | $1,894 | $925 | $3,996 | $4,019 | 38% | 38% |
 | 2025 | $-934 | $-1,521 | $3,057 | $3,228 | 37% | 37% |
-| 2026 | $1,270 | $719 | $3,837 | $3,603 | 33% | 33% |
+| 2026 | $1,258 | $706 | $3,837 | $3,603 | 33% | 33% |
 
 ## Invariants (checked on every trade)
 
-- 2221 problems found. First ones: QQQ 2016-01-12T16:30:00+00:00: risk $190.35 above the $100 budget; QQQ 2016-01-13T15:30:00+00:00: risk $192.46 above the $100 budget; QQQ 2016-01-20T18:30:00+00:00: risk $186.98 above the $100 budget; QQQ 2016-01-21T19:30:00+00:00: risk $189.39 above the $100 budget; QQQ 2016-01-22T15:30:00+00:00: risk $186.55 above the $100 budget
+- 2222 problems found. First ones: QQQ 2016-01-12T16:30:00+00:00: risk $190.35 above the $100 budget; QQQ 2016-01-13T15:30:00+00:00: risk $192.46 above the $100 budget; QQQ 2016-01-20T18:30:00+00:00: risk $186.98 above the $100 budget; QQQ 2016-01-21T19:30:00+00:00: risk $189.39 above the $100 budget; QQQ 2016-01-22T15:30:00+00:00: risk $186.55 above the $100 budget
 
 ## Replay check (past sessions rebuilt from their logged inputs)
 
@@ -101,8 +101,8 @@ Total net with the lock: $35,295; without: $32,177. The lock did better in 8 of 
 
 | Group | Strategy net | Random median | Share of random runs beaten | Runs |
 |---|---|---|---|---|
-| equity_index | $3,515 | $-2,481 | 100% | 100 |
-| sectors | $-4,363 | $-1,270 | 0% | 100 |
+| equity_index | $3,557 | $-2,442 | 100% | 100 |
+| sectors | $-4,417 | $-1,235 | 0% | 100 |
 | commodities | $-242 | $-93 | 27% | 100 |
 
 A change only goes live if it beats random entries in at least 95% of runs, wins in at least 70% of years, and passes the overfitting checks (see knowledge-base/rules/decision-loop.md).
