@@ -1,0 +1,41 @@
+{
+ "step": "validator",
+ "who": "validator (plain code)",
+ "at": "2027-01-01T01:00:24+00:00",
+ "inputs": {
+  "facts.json": {
+   "sha256": "ae9fe138712fc24e5830246166da2d83482b1cd53587541c77457ba779c38efe",
+   "chars": 12306
+  },
+  "learning.json": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "chars": 0
+  },
+  "analysis.json": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "chars": 0
+  },
+  "proposals.json": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "chars": 0
+  },
+  "critiques.json": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "chars": 0
+  }
+ },
+ "output_sha256": "4406cca1295a9f159cd0e54dbe2c810d98ce36a2468fef7921a0daa221ab618c",
+ "note": "",
+ "output": {
+  "day": "2026-12-31",
+  "results": [],
+  "accepted": [],
+  "errors": [
+   "review/inbox/2026-12-31/analysis.json missing",
+   "review/inbox/2026-12-31/proposals.json missing",
+   "review/inbox/2026-12-31/critiques.json missing"
+  ],
+  "pulled_back": [],
+  "status": "no usable proposals; settings unchanged"
+ }
+}

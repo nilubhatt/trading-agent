@@ -1,0 +1,291 @@
+[
+ {
+  "ts": "2026-12-31T15:25:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "XLK",
+  "side": "short",
+  "qty": 131,
+  "stop_price": 164.41,
+  "client_id": "ta-2026-12-31-XLK-1",
+  "result_id": "650c8fef-1a27-480e-957c-d93f0da96616"
+ },
+ {
+  "ts": "2026-12-31T15:30:40+00:00",
+  "action": "submit_entry",
+  "source": "runner",
+  "symbol": "QQQ",
+  "side": "short",
+  "qty": 152,
+  "stop_price": 664.93,
+  "client_id": "ta-2026-12-31-QQQ-1",
+  "result_id": "f6b6578a-b33b-425c-a2d0-553e113bb999"
+ },
+ {
+  "ts": "2026-12-31T16:05:41+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "969ca2ba-e73e-4e9c-8014-ee739091e7af",
+  "stop_price": 163.39,
+  "result_id": "9ad657b6-0c58-426a-8ef2-d1d764914954"
+ },
+ {
+  "ts": "2026-12-31T16:10:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "9ad657b6-0c58-426a-8ef2-d1d764914954",
+  "stop_price": 163.34,
+  "result_id": "4ae59562-6b03-44e4-9810-7d62550f3791"
+ },
+ {
+  "ts": "2026-12-31T16:15:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "4ae59562-6b03-44e4-9810-7d62550f3791",
+  "stop_price": 163.28,
+  "result_id": "ad2ff915-f4c2-4d2e-9b15-b129af26dc2d"
+ },
+ {
+  "ts": "2026-12-31T16:20:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "ad2ff915-f4c2-4d2e-9b15-b129af26dc2d",
+  "stop_price": 163.13,
+  "result_id": "abf9263c-926f-4cc6-8675-a0b2a92c2567"
+ },
+ {
+  "ts": "2026-12-31T16:25:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "abf9263c-926f-4cc6-8675-a0b2a92c2567",
+  "stop_price": 163.02,
+  "result_id": "9d8ffe1d-5cf6-43dc-988f-85b0330a687a"
+ },
+ {
+  "ts": "2026-12-31T16:30:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "9d8ffe1d-5cf6-43dc-988f-85b0330a687a",
+  "stop_price": 162.97,
+  "result_id": "71a87067-fb79-4378-8870-544eb2632fdc"
+ },
+ {
+  "ts": "2026-12-31T16:35:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "71a87067-fb79-4378-8870-544eb2632fdc",
+  "stop_price": 162.93,
+  "result_id": "1b3fe08e-1449-4633-9df7-23ec1e5c6b7c"
+ },
+ {
+  "ts": "2026-12-31T16:40:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "1b3fe08e-1449-4633-9df7-23ec1e5c6b7c",
+  "stop_price": 162.88,
+  "result_id": "efbe8563-8444-4c35-98e4-05a93876fcfc"
+ },
+ {
+  "ts": "2026-12-31T16:45:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "efbe8563-8444-4c35-98e4-05a93876fcfc",
+  "stop_price": 162.85,
+  "result_id": "19f7a05c-bf89-4161-acbe-b52a721547a4"
+ },
+ {
+  "ts": "2026-12-31T16:50:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "19f7a05c-bf89-4161-acbe-b52a721547a4",
+  "stop_price": 162.75,
+  "result_id": "a40ca665-f565-4658-87fe-c1fe13c8ac36"
+ },
+ {
+  "ts": "2026-12-31T17:20:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "a40ca665-f565-4658-87fe-c1fe13c8ac36",
+  "stop_price": 162.69,
+  "result_id": "17f42d07-a2e2-4170-8e7c-010ee2643091"
+ },
+ {
+  "ts": "2026-12-31T17:25:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "17f42d07-a2e2-4170-8e7c-010ee2643091",
+  "stop_price": 162.64,
+  "result_id": "c2b6b647-22b7-441f-a5e4-0cb200a82124"
+ },
+ {
+  "ts": "2026-12-31T17:40:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "c2b6b647-22b7-441f-a5e4-0cb200a82124",
+  "stop_price": 162.6,
+  "result_id": "cbac63db-93a3-4f29-89d8-2b9342552c30"
+ },
+ {
+  "ts": "2026-12-31T17:45:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "cbac63db-93a3-4f29-89d8-2b9342552c30",
+  "stop_price": 162.51,
+  "result_id": "36cc4b50-697d-4dfb-b083-a6c288fa76aa"
+ },
+ {
+  "ts": "2026-12-31T17:50:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "36cc4b50-697d-4dfb-b083-a6c288fa76aa",
+  "stop_price": 162.24,
+  "result_id": "1b94ba79-ff4e-4a42-a288-ace39693b6a5"
+ },
+ {
+  "ts": "2026-12-31T17:55:40+00:00",
+  "action": "replace_stop",
+  "source": "runner",
+  "order_id": "1b94ba79-ff4e-4a42-a288-ace39693b6a5",
+  "stop_price": 162.07,
+  "result_id": "c99c2b52-a0c8-4c61-97a3-bf5c3d35e181"
+ },
+ {
+  "ts": "2026-12-31T20:55:40+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:41+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:41+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:41+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:42+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:42+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:43+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:43+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:43+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:44+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:44+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:44+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:45+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:45+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:45+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:46+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:46+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:47+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:47+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:47+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:48+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:48+00:00",
+  "action": "cancel",
+  "source": "runner",
+  "order_id": "1fcd9e16-c357-459b-a4cd-8c81b2e6fea3"
+ },
+ {
+  "ts": "2026-12-31T20:55:48+00:00",
+  "action": "close_position",
+  "source": "runner",
+  "symbol": "QQQ",
+  "result_id": "462662f2-0d39-4657-94b8-7751b384fda4"
+ }
+]
